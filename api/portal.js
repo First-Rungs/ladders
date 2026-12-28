@@ -76,8 +76,8 @@ export default async function handler(req, res) {
     }
     if (d.action === 'prepare') {
       if (mode !== 'demo') return no(404, 'Preparing a change is not open yet.');
-      const list = Array.isArray(d.proposals) ? d.proposals.slice(0, MAX_ANSWERS).filter((p) => p && typeof p === 'object') : [];
-      const out = prepareChange(String(d.ladder), list);
+      const some = (x) => (Array.isArray(x) ? x.slice(0, MAX_ANSWERS).filter((p) => p && typeof p === 'object') : []);
+      const out = prepareChange(String(d.ladder), some(d.proposals), { base: some(d.base) });
       return out.error ? no(400, out.error) : res.status(200).json({ ok: true, ...out, files: out.files.map(({ before, after, ...f }) => ({ ...f, lines: f.lines.slice(0, 60), more: Math.max(0, f.lines.length - 60) })) });
     }
     if (d.action === 'missing') {

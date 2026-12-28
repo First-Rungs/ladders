@@ -3,7 +3,7 @@
 // switch between them. This file is the home screen, the switch and the router. Apache-2.0.
 import * as C from './check.js';
 import * as I from './improve.js';
-import { DEMO, st, save, app, h, icon, plural, view, go, OFFLINE, ROLES, PEOPLE, fields, reload, quiet } from './core.js';
+import { DEMO, st, save, app, h, icon, plural, view, go, OFFLINE, ROLES, PEOPLE, fields, reload, quiet, number } from './core.js';
 
 const F = DEMO ? await import('./family.js') : null, D = DEMO ? await import('./decide.js') : null;
 const nav = document.getElementById('tabs'), who = document.getElementById('who');
@@ -39,12 +39,12 @@ ${DEMO || st.profile ? `<p class="foot"><a href="#/fields">My fields</a> <a href
 // ---------- router ----------
 async function render() {
   const hash = location.hash || '#/';
-  quiet();
+  quiet(); number();
   try {
-    if (hash.startsWith('#join=') && !DEMO) { history.replaceState(null, '', location.pathname); nav.hidden = true; return I.joinView(hash.slice(6)); }
+    if (hash.startsWith('#join=') && !DEMO) { history.replaceState(history.state, '', location.pathname); nav.hidden = true; return I.joinView(hash.slice(6)); }
     // A request or a result in the link: read it, then take it out of the address bar.
-    if (hash.startsWith('#r=')) { history.replaceState(null, '', location.pathname); if (DEMO && !st.profile) st.profile = { ...DANA }; const r = await C.openRequest(hash.slice(3)); chrome('#/check'); return r; }
-    if (hash.startsWith('#k=') && DEMO) { history.replaceState(null, '', location.pathname); const r = await F.receive(hash.slice(3)); chrome('#/'); return r; }
+    if (hash.startsWith('#r=')) { history.replaceState(history.state, '', location.pathname); if (DEMO && !st.profile) st.profile = { ...DANA }; const r = await C.openRequest(hash.slice(3)); chrome('#/check'); return r; }
+    if (hash.startsWith('#k=') && DEMO) { history.replaceState(history.state, '', location.pathname); const r = await F.receive(hash.slice(3)); chrome('#/'); return r; }
     const [, a = '', b = '', c = '', d = ''] = hash.split('/').map(decodeURIComponent);
     chrome(hash);
     if (DEMO && !st.role) return welcome();
@@ -52,11 +52,11 @@ async function render() {
     if (DEMO && ['maintainer', 'lead'].includes(st.role)) {
       if (a === 's') return await D.suggestion(b);
       if (a === 'ready') return await D.readyView(b);
-      if (st.role === 'lead') return a === 'verify' ? D.verifyView(b) : a === 'overview' ? await D.overview() : await D.leadHome();
+      if (st.role === 'lead') return a === 'verify' ? await D.verifyView(b, c) : a === 'overview' ? await D.overview() : await D.leadHome();
       return await D.maintainerHome();
     }
     if (a === 'check') return !b ? await C.checkHome() : !c ? await C.checkStart(b) : c === 'review' ? await C.checkReview(b) : c === 'done' ? await C.checkDone(b) : d === 'clear' ? await C.checkAsk(b, c) : await C.checkCard(b, c);
-    if (a === 'suggestions') return (I.mine(), chrome(hash));
+    if (a === 'suggestions') { await I.mine(); return chrome(hash); }
     // CHECK needs no sign-in. IMPROVE does.
     if (a === 'about') return I.about();
     if (a === 'improve' || a === 'fields') {

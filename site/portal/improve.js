@@ -2,7 +2,7 @@
 // and suggests changes. Every answer is saved in this browser first, then sent. On a preview (DEMO) answers go to a demo
 // store in the deployment and never to GitHub. The rules are in ./rules.js, shared with the server. Apache-2.0.
 import * as R from './rules.js';
-import { DEMO, st, save, app, h, icon, plural, view, go, fail, flash, api, reload, fields, samples, ladderDoc, ladderCards, rungOptions, select, radios, safetyBlock, cardBody, KIND, levelOf, nameOf, maintainersFor, forget, day } from './core.js';
+import { DEMO, st, save, app, h, icon, plural, view, go, swap, mark, rewind, fail, flash, api, reload, fields, samples, ladderDoc, ladderCards, rungOptions, select, radios, safetyBlock, cardBody, KIND, levelOf, nameOf, maintainersFor, forget, day } from './core.js';
 
 export const ME = DEMO ? 'dana' : 'me';
 const seen = () => new Set(st.records.map((r) => R.recordKey(r.id, r.version)));
@@ -89,6 +89,7 @@ export async function progress() {
   return { done: cards.filter((c) => done.has(R.recordKey(c.id, c.version))).length, all: cards.length };
 }
 export async function queue() {
+  mark('improve');
   const cards = await myCards(), done = seen(), q = R.queueOf(cards.filter((c) => !kind || c.kind === kind), done);
   // What a mentor flagged while checking comes first.
   const flagged = new Set(st.signals.filter((s) => s.say !== 'clear' && !s.used).map((s) => s.id));
@@ -99,16 +100,16 @@ export async function queue() {
   const missing = `<p class="missing"><a href="#/improve/add">${icon('contribute')}Something is missing. Add it</a></p>`;
   if (!current) return view(`${top}<h1>${own.length ? 'You have reviewed every card here' : 'Nothing of this kind in your fields yet'}</h1><p>${own.length ? 'Thank you.' : ''} <a href="#/fields">Choose another field</a>.</p>${missing}`);
   const advice = R.needsVerified(current) && level(current.ladder) === 'contributor' ? '<p class="hint">Only a verified Reviewer or the Ladder Maintainer can approve this card. Your answer is kept as advice.</p>' : '';
-  // A credential's link is opened before anyone answers, so its buttons come after it.
+  // A credential's link and a safety block are read before anyone answers, so the buttons come after them.
   view(`${top}<article class="revcard"><p class="pmeta">${h(current.ladder_name)} · ${h(current.rung_label)}</p>${cardBody(current)}${safetyBlock(current)}${advice}</article>
-<div class="pacts ${current.kind === 'credential' ? 'still' : ''}"><button class="btn primary" type="button" data-act="right">Looks right</button><button class="btn secondary" type="button" data-act="change">Needs a change</button><button class="btn plainbtn" type="button" data-act="not-mine">Not my area</button></div>${missing}`);
+<div class="pacts ${current.kind === 'credential' || R.needsVerified(current) || current.safety?.length ? 'still' : ''}"><button class="btn primary" type="button" data-act="right">Looks right</button><button class="btn secondary" type="button" data-act="change">Needs a change</button><button class="btn plainbtn" type="button" data-act="not-mine">Not my area</button></div>${missing}`);
 }
 const title = (c) => c.text || c.name;
 
 // ---------- Needs a change ----------
 const FIXES = (c) => [['change', 'Change the wording', c.kind === 'credential' ? 'The name, the issuer or the note' : ''], ...(c.kind === 'credential' ? [['link', 'Fix the link', 'It is broken or opens the wrong page']] : []), ['move', 'Move it to another rung', 'It is too easy or too hard for this one'], ['remove', 'Remove it', c.kind === 'credential' ? 'It is the wrong credential for this field' : 'It does not belong on this ladder']];
 export async function changeView() {
-  if (!current) return go('#/improve');
+  if (!current) return swap('#/improve');
   draft ||= { fix: '', pitch: '', to_rung: '', note: '', edit: null, why: '' };
   const doc = await ladderDoc(current.ladder);
   view(`<p class="pmeta">${h(current.ladder_name)} · ${h(current.rung_label)}</p><h1>What should change?</h1><blockquote>${h(title(current))}</blockquote>
@@ -121,7 +122,7 @@ export async function changeView() {
 const partsFor = () => R.partsOf(current).filter((p) => (draft.fix === 'link' ? p.part === 'url' : draft.fix === 'change' && current.kind === 'credential' ? p.part !== 'url' : true));
 const WHY = { off: '', unclear: 'The AI could not turn your sentence into new wording, so write it below if you can.', failed: 'The AI did not answer, so write the new wording below if you can.' };
 export function confirmView() {
-  if (!current || !draft?.note) return go('#/improve');
+  if (!current || !draft?.note) return swap('#/improve');
   const parts = partsFor(), e = draft.edit, p = parts.find((x) => x.part === (e?.part || draft.part)) || parts[0];
   view(`<p class="pmeta">${h(current.ladder_name)} · ${h(current.rung_label)}</p><h1>${e ? 'Is this what you meant?' : draft.fix === 'link' ? 'What is the right link?' : 'What should it say?'}</h1>
 ${WHY[draft.why] ? `<p class="hint">${WHY[draft.why]}</p>` : ''}
@@ -164,9 +165,9 @@ async function answer(verdict, extra = {}) {
   if (DEMO && st.proposals.some((p) => p.state === 'merged' && p.ladder === c.ladder)) rec.sent = true;
   st.records.push(rec); for (const s of st.signals) if (s.id === c.id) s.used = true;
   current = null; draft = null; save();
-  if (o.outcome === 'change') flash(`Sent to ${whoDecides(c.ladder)}.`);
+  if (o.outcome === 'change') flash(DEMO ? `Sent to ${whoDecides(c.ladder)}.` : 'Saved on this phone. Send it from Suggestions.');
   if (DEMO) sendAll();
-  go('#/improve');
+  if (location.hash.startsWith('#/improve/')) rewind('improve', '#/improve'); else go('#/improve');
 }
 export const whoDecides = (ladder) => { const m = maintainersFor(ladder)[ladder]; return m ? nameOf(m) : 'the Lead Maintainer'; };
 
@@ -180,13 +181,14 @@ const STATE = { open: ['Waiting', 'wait'], passed: ['Waiting', 'wait'], accepted
 export function stateLine(p) {
   const d = p.decision;
   if (p.state === 'open') return `With ${h(whoDecides(p.ladder))} since ${h(day(p.at))}.`;
-  if (p.state === 'passed') return `${h(d.by_name)} passed it to the Lead Maintainer${R.touchesGate(p) ? ', because it changes a Safety Gate' : ''}.`;
+  if (p.state === 'passed') return `${h(d.by_name)} passed it to the Lead Maintainer${p.passed_for === 'gate' ? ', because it changes a Safety Gate' : ''}.`;
   if (p.state === 'accepted') return `Accepted by ${h(d.by_name)}${d.edited ? ', with a small edit' : ''}. It goes into the ladder when a person merges it.`;
   if (p.state === 'merged') return `Accepted by ${h(d.by_name)}${d.edited ? ', with a small edit' : ''}. It has been in the ladder since ${h(day(p.merged_at))}.`;
   return `${h(d.by_name)} looked at it and decided against it.`;
 }
 export const news = () => st.proposals.filter((p) => p.by_id === ME && p.decision && !p.told);
-export function mine() {
+export async function mine() {
+  await fields(); // who decides depends on which field a skill ladder counts toward
   const ps = st.proposals.filter((p) => p.by_id === ME).reverse(), rs = [...st.records].reverse().filter((r) => !r.pid), unsent = st.records.filter((r) => !r.sent).length;
   const fresh = new Set(news().map((p) => p.pid)); for (const p of ps) if (p.decision) p.told = true; save();
   view(`<h1>What happened to my suggestions</h1>

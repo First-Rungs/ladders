@@ -33,6 +33,13 @@ export function flash(msg) { flash.at = Date.now(); const el = document.getEleme
 export const quiet = () => { if (Date.now() - (flash.at || 0) > 400) document.getElementById('flash').hidden = true; };
 export const view = (html) => { app.innerHTML = html; const t = app.querySelector('h1'); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); } window.scrollTo(0, 0); };
 export const go = (hash) => { if (location.hash === hash) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = hash; };
+// Moving without leaving a step behind, so that the phone's Back button never lands on a screen that sends you forward again.
+// Each history entry carries its place in line (number()); mark() remembers one, and rewind() goes back to it.
+let place = history.state?.fr ?? 0, swapping = false; const marks = {};
+export const number = () => { const known = history.state?.fr; place = known ?? (swapping ? place : place + 1); swapping = false; if (known === undefined) history.replaceState({ fr: place }, ''); };
+export const swap = (hash) => { if (location.hash === hash) return dispatchEvent(new HashChangeEvent('hashchange')); swapping = true; return location.replace(hash); };
+export const mark = (name) => { marks[name] = place; };
+export const rewind = (name, hash) => { const back = place - (marks[name] ?? place); delete marks[name]; if (back > 0) history.go(-back); else swap(hash); };
 export const fail = (msg) => { const e = document.getElementById('err'); if (e) { e.textContent = msg; e.scrollIntoView({ block: 'center' }); } else flash(msg); };
 export const OFFLINE = '<h1>The cards could not be loaded</h1><p>Check the connection, then try again. Your answers are saved in this browser.</p><p><button class="btn primary" type="button" data-act="retry">Try again</button></p>';
 // Shares a link with the phone's own share sheet, or copies it.

@@ -198,6 +198,7 @@ export function checkAddition(raw, rungs) {
     if (!FACETS.includes(a.facet)) return { error: 'Choose Head, Hands or Heart.' };
     if (!a.text.startsWith('Can ')) return { error: 'A can-do starts with "Can".' };
     if (!a.mentor_check) return { error: 'Say how a mentor checks it.' };
+    if (raw.gate) a.gate = oneLine(raw.gate, 600);
   } else if (a.kind === 'credential') {
     Object.assign(a, { name: oneLine(raw.name, 200), issuer: oneLine(raw.issuer, 200), url: oneLine(raw.url, 500) });
     if (!a.name || !a.issuer) return { error: 'Name the credential and who issues it.' };
@@ -229,8 +230,9 @@ export function canAccept(p, who, { maintainers = {}, proposerLevel = 'contribut
     return touchesGate(p) ? { ok: false, why: 'gate' } : { ok: true };
   }
   if (who.role !== 'lead' || (deciderOf(p.ladder, maintainers) === 'maintainer' && p.state !== 'passed')) return { ok: false, why: 'not-yours' };
-  // The Lead Maintainer is not an expert in every field: a hazard needs someone verified in it, or the field's own maintainer, who passed it on.
-  const verified = ['reviewer', 'maintainer'].includes(proposerLevel) || p.state === 'passed';
+  // The Lead Maintainer is not an expert in every field: a hazard needs someone verified in it, or the field's own maintainer, who supports it.
+  // Passing on a Safety Gate says that the maintainer supports it; passing on for a declared interest says nothing about the change.
+  const verified = ['reviewer', 'maintainer'].includes(proposerLevel) || (p.state === 'passed' && p.passed_for === 'gate');
   return isHazardous(p) && !verified ? { ok: false, why: 'needs-verified' } : { ok: true };
 }
 
@@ -246,23 +248,27 @@ export function nextId(ladder, rung, facet, taken) {
 }
 export function applyChange(doc, p) {
   const d = structuredClone(doc), { ladder, rungs } = d;
+  // What earlier changes to this copy did, so that a later one still finds a can-do that moved or a credential that was renamed.
+  d.moved ||= {}; d.creds ||= credentialCards(ladder, rungs).map((c) => c.id);
+  if (d.moved[p.id]) p = { ...p, id: d.moved[p.id] };
   const kind = p.verdict === 'add' ? p.add.kind : p.kind, at = (k) => rungs.find((r) => rungKey(ladder, r) === String(k));
   const taken = new Set(rungs.flatMap((r) => (r.can_dos || []).map((c) => c.id)));
   if (kind === 'can-do') {
-    if (p.verdict === 'add') { const r = at(p.add.rung); if (r) r.can_dos.push({ id: nextId(ladder, r, p.add.facet, taken), facet: p.add.facet, text: p.add.text, mentor_check: p.add.mentor_check }); return d; }
+    if (p.verdict === 'add') { const r = at(p.add.rung); if (r) r.can_dos.push({ id: nextId(ladder, r, p.add.facet, taken), facet: p.add.facet, text: p.add.text, mentor_check: p.add.mentor_check }); if (r && p.add.gate) r.safety = [...(r.safety || []), { can_do: r.can_dos.at(-1).id, tier: 'gate', why: p.add.gate }]; return d; }
     const r = rungs.find((x) => (x.can_dos || []).some((c) => c.id === p.id)); if (!r) return d;
     const c = r.can_dos.find((x) => x.id === p.id), own = (r.safety || []).filter((s) => s.can_do === p.id);
     if (p.verdict === 'change' && p.edit) { const m = /^safety\.(\d+)$/.exec(p.edit.part); if (m) { if (own[m[1]]) own[m[1]].why = p.edit.after; } else c[p.edit.part] = p.edit.after; }
     if (p.verdict === 'remove' || p.verdict === 'move') {
       const to = p.verdict === 'move' ? at(p.to_rung) : null; if (p.verdict === 'move' && !to) return d;
       r.can_dos = r.can_dos.filter((x) => x !== c); r.safety = (r.safety || []).filter((s) => s.can_do !== p.id);
-      if (to) { const id = nextId(ladder, to, c.facet, taken); to.can_dos.push({ ...c, id }); to.safety = [...(to.safety || []), ...own.map((s) => ({ ...s, can_do: id }))]; }
+      if (to) { const id = nextId(ladder, to, c.facet, taken); d.moved[p.id] = id; to.can_dos.push({ ...c, id }); to.safety = [...(to.safety || []), ...own.map((s) => ({ ...s, can_do: id }))]; }
     }
   }
   if (kind === 'credential') {
     ladder.credential_crosswalk ||= [];
-    if (p.verdict === 'add') { ladder.credential_crosswalk.push({ credential: p.add.name, issuer: p.add.issuer, rung: rungNumber(ladder, at(p.add.rung)), url: p.add.url, note: '' }); return d; }
-    const i = credentialCards(ladder, rungs).findIndex((c) => c.id === p.id); if (i < 0) return d;
+    if (p.verdict === 'add') { ladder.credential_crosswalk.push({ credential: p.add.name, issuer: p.add.issuer, rung: rungNumber(ladder, at(p.add.rung)), url: p.add.url, note: '' }); d.creds.push(null); return d; }
+    const known = d.creds.indexOf(p.id), i = known >= 0 ? known : credentialCards(ladder, rungs).findIndex((c) => c.id === p.id); if (i < 0) return d;
+    if (p.verdict === 'remove') d.creds.splice(i, 1);
     if (p.verdict === 'remove') ladder.credential_crosswalk.splice(i, 1);
     if (p.verdict === 'move') ladder.credential_crosswalk[i].rung = rungNumber(ladder, at(p.to_rung));
     if (p.verdict === 'change' && p.edit) ladder.credential_crosswalk[i][p.edit.part === 'name' ? 'credential' : p.edit.part] = p.edit.after;

@@ -98,7 +98,7 @@ export async function walkPortal(pg, base, onScreen) {
       if (!edited && await w.count() && !/^https:/.test(await w.inputValue())) { edited = true; await pg.getByText('Edit it first').click(); await w.fill(`${(await w.inputValue()).replace(/\.$/, '')} out loud.`); await pg.getByLabel(/Your reply/).fill('Thank you. I added two words.'); await onScreen('maintainer-edit'); await accept.click(); }
       else if (!declined) { declined = true; await press('Decline'); await pg.locator('#err').filter({ hasText: 'Say why' }).waitFor(); await pg.getByLabel(/Your reply/).fill('It belongs where it is, because the next rung builds on it.'); await press('Decline'); }
       else await accept.click();
-    } else { await onScreen('maintainer-gate'); await press('Pass to the Lead Maintainer'); }
+    } else { await onScreen('maintainer-gate'); await press('I support it. Pass it to the Lead'); }
     await pg.waitForFunction((u) => location.href !== u && (/Nothing is waiting/.test(document.querySelector('#portal h1')?.textContent) || location.hash.endsWith(document.querySelector('[data-form=decide]')?.dataset.pid || '?')), url);
   }
   if (!edited || !declined) throw new Error('the maintainer did not get to edit and decline');

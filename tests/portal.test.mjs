@@ -160,7 +160,8 @@ test('a hazard needs a verified reviewer or a maintainer; a Safety Gate needs th
   assert.ok(may(p(), lead, 'reviewer').ok); assert.ok(may(p({ ladder: 'x' }), robin, 'contributor').ok, 'the maintainer is the expert');
   const gate = p({ ladder: 'x', edit: { part: 'safety.0', touches_safety: true } });
   assert.equal(may(gate, robin, 'reviewer').why, 'gate'); assert.equal(may(p({ ladder: 'x', verdict: 'remove', gated: true, edit: null }), robin, 'reviewer').why, 'gate');
-  assert.ok(may({ ...gate, state: 'passed' }, lead).ok); assert.equal(may({ ...gate, state: 'passed' }, robin).why, 'not-yours');
+  assert.ok(may({ ...gate, state: 'passed', passed_for: 'gate' }, lead).ok, 'the maintainer supports it'); assert.equal(may({ ...gate, state: 'passed', passed_for: 'gate' }, robin).why, 'not-yours');
+  for (const passed_for of ['interest', undefined]) assert.equal(may({ ...gate, state: 'passed', passed_for }, lead).why, 'needs-verified', 'passing on for a declared interest vouches for nothing');
 });
 
 // ---------- what an accepted change does ----------
@@ -174,4 +175,13 @@ test('a change to a ladder: moved can-dos take their gate along under a new id, 
   assert.equal(R.applyChange(d, { verdict: 'change', kind: 'can-do', id: 'x-10-hands-1', edit: { part: 'safety.0', after: 'Two adults.' } }).rungs[1].safety[0].why, 'Two adults.');
   const cred = (p) => R.applyChange(d, { kind: 'credential', id: 'credential-x-rope-card', ...p }).ladder.credential_crosswalk;
   assert.equal(cred({ verdict: 'remove' }).length, 0); assert.equal(cred({ verdict: 'move', to_rung: '20' })[0].rung, 20); assert.equal(cred({ verdict: 'change', edit: { part: 'name', after: 'New' } })[0].credential, 'New');
+});
+test('a later change still finds what an earlier one moved or renamed', () => {
+  const d = withCred(), moved = R.applyChange(d, { verdict: 'move', kind: 'can-do', id: 'x-10-head-1', to_rung: '20' });
+  const both = R.applyChange(moved, { verdict: 'change', kind: 'can-do', id: 'x-10-head-1', edit: { part: 'text', after: 'Can new' } });
+  assert.equal(both.rungs[2].can_dos.find((c) => c.id === 'x-20-head-2').text, 'Can new');
+  const named = R.applyChange(d, { verdict: 'change', kind: 'credential', id: 'credential-x-rope-card', edit: { part: 'name', after: 'New' } });
+  assert.equal(R.applyChange(named, { verdict: 'change', kind: 'credential', id: 'credential-x-rope-card', edit: { part: 'url', after: 'https://example.org/z' } }).ladder.credential_crosswalk[0].url, 'https://example.org/z');
+  const gated = R.applyChange(d, { verdict: 'add', add: { kind: 'can-do', rung: '0', facet: 'hands', text: 'Can cut', mentor_check: 'Watch', gate: 'An adult holds it.' } });
+  assert.deepEqual(gated.rungs[0].safety, [{ can_do: 'x-00-hands-2', tier: 'gate', why: 'An adult holds it.' }]);
 });

@@ -19,7 +19,7 @@ const full = (L, r) => new Set(r.can_dos.map((c) => c.facet)).size === 3;
 const spare = (L) => cds(L).find((c) => c.r.can_dos.length > 3 && c.r.can_dos.filter((x) => x.facet === c.facet).length > 1);
 const room = (L, not) => L.rungs.find((r) => r !== not && r.can_dos?.length && r.can_dos.length < 6 && full(L, r));
 const add = (L) => ({ pid: 'add', verdict: 'add', add: { kind: 'can-do', rung: rungKey(L.ladder, room(L)), facet: 'head', risk: 'no', text: 'Can say: "thank you", with a # and a colon', mentor_check: 'Listen for it; ask why.' }, note: 'Needed.' });
-const L1 = loadLadder('skiing-field'), L2 = loadLadder('skiing'), L3 = loadLadder('baking-and-pastry'), L4 = loadLadder('welding'), L5 = loadLadder('cycling');
+const L1 = loadLadder('skiing-field'), L2 = loadLadder('skiing'), L3 = loadLadder('baking-and-pastry'), L4 = loadLadder('welding'), L5 = loadLadder('cycling'), L6 = loadLadder('building-inspection'); // the last one labels its safety lines on the page
 const cards = credentialCards(L3.ladder, L3.rungs), gateOf = (L) => cds(L).find((c) => (c.r.safety || []).some((s) => s.can_do === c.id));
 const moved = spare(L5) || cds(L5)[0];
 const sets = {
@@ -29,6 +29,8 @@ const sets = {
   welding: [{ pid: 'r', verdict: 'remove', kind: 'credential', id: credentialCards(L4.ladder, L4.rungs)[0].id }],
   cycling: [{ pid: 'mv', verdict: 'move', kind: 'can-do', id: moved.id, to_rung: rungKey(L5.ladder, room(L5, moved.r)) }],
 };
+const gates = cds(L6).filter((c) => (c.r.safety || []).some((s) => s.can_do === c.id)), g6 = gates.find((c) => c.r.can_dos.length > 3 && c.r.can_dos.filter((x) => x.facet === c.facet).length > 1);
+sets['building-inspection'] = [{ pid: 'g1', verdict: 'change', kind: 'can-do', id: gates.find((c) => c !== g6).id, edit: { part: 'safety.0', after: 'A licensed inspector is beside them.' }, hazard: true }, { pid: 'g2', verdict: 'move', kind: 'can-do', id: g6.id, to_rung: rungKey(L6.ladder, room(L6, g6.r)), hazard: true }, { pid: 'g3', verdict: 'change', kind: 'can-do', id: g6.id, edit: { part: 'text', before: g6.text, after: 'Can say it another way.' } }];
 const out = Object.fromEntries(Object.entries(sets).map(([id, ps]) => [id, prepareChange(id, ps, { now })]));
 
 test('every kind of accepted change makes files that pass the repository\'s own checks', () => {
@@ -58,4 +60,31 @@ test('what cannot be done is left out and explained; nothing is written', () => 
   const r = prepareChange('skiing', [{ pid: 'x', verdict: 'change', kind: 'can-do', id: 'gone', edit: { part: 'text', after: 'Can x' } }, { pid: 'y', verdict: 'change', kind: 'can-do', id: cds(L2)[0].id, note: 'Only a reason.' }, add(L2)], { now });
   assert.deepEqual(r.left_out.map((x) => x.pid), ['x', 'y']); assert.equal(r.files.length > 0, true);
   assert.ok(prepareChange('skiing', [{ pid: 'z', verdict: 'remove', kind: 'way', id: 'w' }]).error); assert.ok(prepareChange('../api', []).error);
+});
+test('a labelled safety line on the rung page is reworded and moved with its can-do, and nothing old is left behind', () => {
+  const r = out['building-inspection'], pages = r.files.filter((f) => f.path.includes('/rungs/')).map((f) => f.after).join('\n'), first = sets['building-inspection'][0];
+  assert.match(pages, new RegExp(`^- \`${first.id}\` \\([^)]+\\): A licensed inspector is beside them\\.$`, 'm'));
+  assert.ok(!pages.includes(`\`${g6.id}\``), 'the moved can-do is not named under its old id'); assert.match(pages, /`building-inspection-\d+-\w+-\d+` \(Safety Gate\):/);
+  assert.match(r.files.find((f) => f.path.endsWith('rescale-map.csv')).after, new RegExp(`^${g6.id},.*,reworded \\(moved to another rung\\)$`, 'm'));
+  assert.match(r.body, /read every safety line that changed/);
+});
+test('two edits of the same words: the second is left out, and credentials are found after a rename', () => {
+  const c = cds(L1)[0], e = (pid, after) => ({ pid, verdict: 'change', kind: 'can-do', id: c.id, edit: { part: 'text', before: c.text, after } });
+  const r = prepareChange('skiing-field', [e('a', 'Can one.'), e('b', 'Can two.')], { now }); assert.deepEqual([r.done, r.left_out.map((x) => x.pid)], [['a'], ['b']]);
+  const k = cards[0], q = (pid, part, after) => ({ pid, verdict: 'change', kind: 'credential', id: k.id, edit: { part, before: k[part], after } });
+  assert.deepEqual(prepareChange('baking-and-pastry', [q('n', 'name', 'New Name'), q('u', 'url', 'https://example.org/n')], { now }).done, ['n', 'u']);
+});
+test('a risky new can-do needs a Safety Gate; with one, it is written in both places', () => {
+  const risky = { ...add(L2), hazard: true, add: { ...add(L2).add, risk: 'yes' } };
+  assert.match(prepareChange('skiing', [risky], { now }).problems.join(), /has no Safety Gate/);
+  const r = prepareChange('skiing', [{ ...risky, add: { ...risky.add, gate: 'An adult rides beside them.' } }], { now }); assert.deepEqual(r.problems, []);
+  const page = r.files.find((f) => f.path.includes('/rungs/')).after; assert.match(page, /why: An adult rides beside them\./); assert.match(page, /^- `[^`]+`.*: An adult rides beside them\.$/m);
+});
+test('a mentor\'s words cannot call a person, open a tag, close an issue or name a private draft in the public description', () => {
+  const r = prepareChange('skiing', [{ ...add(L2), note: 'Hi @octocat, Closes #12 <img src=x> see fr-ski-12' }], { now });
+  assert.doesNotMatch(r.body, /@octocat|#12|<img|fr-ski-12/);
+});
+test('a second pull request builds on the first one the preview pretended to merge', () => {
+  const one = prepareChange('skiing', [add(L2)], { now }), two = prepareChange('skiing', [{ pid: 't', verdict: 'change', kind: 'can-do', id: cds(L2)[0].id, edit: { part: 'text', after: 'Can t.' } }], { now, base: [add(L2)] });
+  assert.equal(two.version, one.version.replace(/\d+$/, (n) => Number(n) + 1));
 });

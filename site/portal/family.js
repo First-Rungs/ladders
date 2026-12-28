@@ -46,7 +46,7 @@ export function askView(id) {
 // ---------- a result comes back ----------
 export async function receive(payload) {
   st.role = 'parent';
-  let rec; try { rec = await P.unpackRecord(payload); if (!P.validRecord(rec)) throw new Error('shape'); } catch { history.replaceState(null, '', '#/'); return view(`${STAND_IN}<h1>This result could not be read</h1><p>Ask the mentor to send it again.</p><p><a class="btn secondary" href="#/">Back</a></p>`); }
+  let rec; try { rec = await P.unpackRecord(payload); if (!P.validRecord(rec)) throw new Error('shape'); } catch { history.replaceState(history.state, '', '#/'); return view(`${STAND_IN}<h1>This result could not be read</h1><p>Ask the mentor to send it again.</p><p><a class="btn secondary" href="#/">Back</a></p>`); }
   const f = fam();
   if (!f.inbox.some((x) => x.record_id === rec.record_id) && !f.mentor_records.some((x) => x.record_id === rec.record_id)) f.inbox.push(rec);
   save(); go(`#/family/result/${rec.record_id}`);

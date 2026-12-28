@@ -98,10 +98,13 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 - Suggestions for their field, each with before, after and the mentor's reason. They accept it, edit it first, or decline it with a reply. A decline needs a reply.
 - A field with no Ladder Maintainer yet sends its suggestions to the Lead Maintainer.
-- Nobody accepts their own suggestion. A maintainer with an interest in one passes it on.
-- Rewording or removing a Safety Gate goes to the Lead Maintainer, after the Ladder Maintainer has seen it.
-- The Lead Maintainer cannot accept a change that carries a hazard on the word of someone who is not verified. They verify the person first, or the field's Ladder Maintainer passes it on.
+- Nobody accepts their own suggestion. A maintainer with an interest in one passes it on, which says nothing for or against it.
+- Rewording or removing a Safety Gate goes to the Lead Maintainer, once the Ladder Maintainer says that they support it.
+- A new can-do that may carry a risk is accepted only with a Safety Gate, which the decider writes.
+- If a verification is taken back, the changes that rested on it and are not merged yet are decided again.
+- The Lead Maintainer cannot accept a change that carries a hazard on the word of someone who is not verified. They verify the person first. The one exception is a Safety Gate change that the field's Ladder Maintainer supports.
 - Accepted changes become one pull request per ladder: the new text of each file with only the changed lines different, the version, the changelog entry and the reasons. Wording is a patch, a new can-do is a minor version, and a retired or moved can-do is a major version with a `rescale-map.csv`, so that no family's record is lost. People merge; the app never does.
+- Two changes to the same words cannot both go in. The second is left out and goes back to be decided.
 - If a change would leave a rung with too few or too many can-dos, or without Head, Hands or Heart, the app says so before it is accepted.
 - The mentor sees what happened to each suggestion: waiting, accepted, in the ladder, or not accepted, with the reply.
 

@@ -2,12 +2,13 @@
 // accept, edit or decline with a reply; the pull request the accepted ones make; and marking a reviewer as verified.
 // In previews only for now: production never gets this file (site/build.mjs). Who may accept what is R.canAccept. Apache-2.0.
 import * as R from './rules.js';
-import { st, save, h, icon, plural, view, go, fail, flash, api, fields, ladderDoc, ladderCards, rungOptions, select, list, cardBody, safetyBlock, hazardWord, KIND, PEOPLE, levelOf, nameOf, maintainersFor, verifiedIn } from './core.js';
+import { st, save, h, icon, plural, view, go, fail, flash, api, fields, ladderDoc, ladderCards, rungOptions, select, list, cardBody, safetyBlock, hazardWord, KIND, PEOPLE, levelOf, nameOf, maintainersFor, fieldsOf, verifiedIn } from './core.js';
 import { describe, beforeAfter, newProposal, refresh, myCards, ME } from './improve.js';
 
 const LEVEL = { contributor: 'Not verified', reviewer: 'Verified Reviewer', maintainer: 'Ladder Maintainer' };
 const who = () => (st.role === 'lead' ? { role: 'lead', id: 'lead' } : { role: 'maintainer', id: 'robin' });
 const check = (p) => R.canAccept(p, who(), { maintainers: maintainersFor(p.ladder), proposerLevel: levelOf(p.by_id, p.ladder) });
+const reopen = (p) => { p.state = p.passed_for ? 'passed' : 'open'; p.decision = p.passed_by || null; p.told = true; };
 const isMine = (p) => { const c = check(p); return c.ok || !['not-yours', 'closed'].includes(c.why); };
 const waiting = () => st.proposals.filter((p) => ['open', 'passed'].includes(p.state) && isMine(p));
 
@@ -46,19 +47,26 @@ async function signalLines(sig) {
   const out = []; for (const [id, ss] of by) { const c = (await ladderCards(ss[0].ladder)).find((x) => x.id === id); out.push(`<li>${h(c?.text || id)} <b>${[...new Set(ss.map((s) => s.say))].map((w) => `${ss.filter((s) => s.say === w).length} said ${WORD[w]}`).join(', ')}</b></li>`); }
   return out.join('');
 }
-const toVerify = () => ['dana', 'rosa', 'mikael'].filter((id) => !verifiedIn(id).includes(PEOPLE[id].field) && !st.looked[id]);
+// One row for each person in each field: the fields they chose, and any field they have suggested a change in.
+let names = new Map();
+const fieldOf = (ladder) => fieldsOf(ladder).find((f) => names.has(f)) || ladder;
+const inField = (id, field) => verifiedIn(id).includes(field);
+const chosen = () => ['dana', 'rosa', 'mikael'].flatMap((id) => [...new Set([...(id === ME && st.profile?.fields?.length ? st.profile.fields : [PEOPLE[id].field]), ...st.proposals.filter((p) => p.by_id === id && R.isHazardous(p)).map((p) => fieldOf(p.ladder)), ...(st.verified[id] || [])])].map((field) => ({ id, field })));
+const looked = ({ id, field }) => st.looked[`${id}/${field}`];
+const toVerify = () => chosen().filter((x) => !inField(x.id, x.field) && !looked(x));
+const loadNames = async () => { names = new Map((await fields()).map((f) => [f.id, f.name])); };
 export async function leadHome() {
-  await seed(); const ps = waiting(), people = toVerify(), done = ['dana', 'rosa', 'mikael'].filter((id) => !people.includes(id));
+  await seed(); await loadNames(); const ps = waiting(), people = toVerify(), done = chosen().filter((x) => inField(x.id, x.field) || looked(x));
   view(`<p class="eyebrow">Lead Maintainer</p><h1>Waiting for you</h1>
-<h2>${people.length ? `${plural(people.length, 'reviewer')} to verify` : 'No reviewers to verify'}</h2><ul class="plist">${people.map((id) => `<li><a class="rowlink" href="#/verify/${id}"><span><b>${h(PEOPLE[id].name)}</b><small>${h(PEOPLE[id].field_name)}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>
+<h2>${people.length ? `${plural(people.length, 'reviewer')} to verify` : 'No reviewers to verify'}</h2><ul class="plist">${people.map(({ id, field }) => `<li><a class="rowlink" href="#/verify/${id}/${h(field)}"><span><b>${h(PEOPLE[id].name)}</b><small>${h(names.get(field))}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>
 <h2>${ps.length ? plural(ps.length, 'suggestion') : 'No suggestions'}</h2><p class="hint">From fields with no Ladder Maintainer yet, and anything that changes a Safety Gate.</p><ul class="plist">${ps.map(row).join('')}</ul>
 ${ready().length ? `<h2>Ready to merge</h2><ul class="plist">${readyRows()}</ul>` : ''}
-${done.length ? `<h2>Decided</h2><ul class="plist tight">${done.map((id) => `<li><b>${h(PEOPLE[id].name)}</b>, ${h(PEOPLE[id].field_name)}: ${verifiedIn(id).length ? 'verified' : 'not verified'} <button class="linkbtn" type="button" data-act="unverify" data-id="${id}">Undo<span class="vh"> for ${h(PEOPLE[id].name)}</span></button></li>`).join('')}</ul>` : ''}
+${done.length ? `<h2>Decided</h2><ul class="plist tight">${done.map(({ id, field }) => `<li><b>${h(PEOPLE[id].name)}</b>, ${h(names.get(field))}: ${inField(id, field) ? 'verified' : 'not verified'} <button class="linkbtn" type="button" data-act="unverify" data-id="${id}" data-field="${h(field)}">Undo<span class="vh"> for ${h(PEOPLE[id].name)} in ${h(names.get(field))}</span></button></li>`).join('')}</ul>` : ''}
 <p><a href="#/overview">Safety cards still waiting for a sign-off</a></p>`);
 }
 export async function overview() {
   if (!st.profile) return go('#/');
-  const cards = await myCards(), signed = new Set(st.records.filter((r) => r.outcome === 'sign-off').map((r) => R.recordKey(r.id, r.version)));
+  const cards = await myCards(), signed = new Set(st.records.filter((r) => r.outcome === 'sign-off' && levelOf(ME, r.ladder) !== 'contributor').map((r) => R.recordKey(r.id, r.version)));
   const open = R.queueOf(cards.filter((c) => R.isWay(c) && R.needsVerified(c)), signed), ok = cards.filter((c) => R.isWay(c) && signed.has(R.recordKey(c.id, c.version)));
   view(`<p class="eyebrow">Lead Maintainer</p><h1>Safety cards</h1><p>Ways to climb and routines in ${h(PEOPLE[ME].name)}'s fields. All of them are samples.</p>
 <h2>Waiting for a verified Reviewer (${open.length})</h2>${open.length ? list(open.map((c) => `${h(c.name)} (${h(c.ladder_name)}, ${hazardWord(c).toLowerCase()})`)) : '<p>None.</p>'}
@@ -66,17 +74,17 @@ export async function overview() {
 }
 
 // ---------- one reviewer ----------
-export function verifyView(id) {
-  const p = PEOPLE[id]; if (!p?.field) return go('#/');
-  view(`<p class="eyebrow">Verify a reviewer</p><h1>${h(p.name)}</h1><div class="revcard"><dl><dt>Field</dt><dd>${h(p.field_name)}</dd><dt>Public record</dt><dd>${h(p.evidence)}</dd><dt>Interests declared</dt><dd>${h(p.interests)}</dd></dl></div>
-<p>A verified Reviewer can sign off cards in ${h(p.field_name)}, including those with a moderate or high hazard. This does not make them a Ladder Maintainer.</p>
-<form class="pform" data-form="verify" data-id="${h(id)}"><label class="tick"><input type="checkbox" name="looked"><span>I have looked at the public record, and it shows that this person practices or teaches ${h(p.field_name)}.</span></label><p class="perr" id="err" role="alert"></p>
+export async function verifyView(id, field) {
+  await loadNames(); const p = PEOPLE[id], name = names.get(field); if (!p?.field || !name) return go('#/');
+  view(`<p class="eyebrow">Verify a reviewer</p><h1>${h(p.name)}</h1><div class="revcard"><dl><dt>Field</dt><dd>${h(name)}</dd><dt>Public record</dt><dd>${h(p.evidence)}</dd><dt>Interests declared</dt><dd>${h(p.interests)}</dd></dl></div>
+<p>A verified Reviewer can sign off cards in ${h(name)}, including those with a moderate or high hazard. This does not make them a Ladder Maintainer.</p>
+<form class="pform" data-form="verify" data-id="${h(id)}" data-field="${h(field)}"><label class="tick"><input type="checkbox" name="looked"><span>I have looked at the public record, and it shows that this person practices or teaches ${h(name)}.</span></label><p class="perr" id="err" role="alert"></p>
 <p class="pacts2"><button class="btn primary wide" type="submit" name="v" value="yes">Mark as verified</button><button class="btn secondary wide" type="submit" name="v" value="no">Not this time</button><a class="btn plainbtn wide" href="#/">Back</a></p></form>`);
 }
 
 // ---------- one suggestion ----------
 const BLOCK = {
-  gate: 'This rewords or removes a Safety Gate. A Ladder Maintainer cannot decide that alone, so pass it to the Lead Maintainer.',
+  gate: 'This rewords or removes a Safety Gate. A Ladder Maintainer cannot decide that alone. If you support it, pass it to the Lead Maintainer.',
   'needs-verified': 'This card carries real risk, and the person who suggested the change is not verified. It needs a verified Reviewer or a Ladder Maintainer before it can be accepted.',
   own: 'This is your own suggestion. Someone else decides it.', closed: 'This one is decided.', 'not-yours': 'This one is not yours to decide.',
 };
@@ -87,28 +95,32 @@ const editForm = (p, card, doc) => {
   const parts = card ? R.partsOf(card).filter((x) => !p.edit || x.part === p.edit.part) : [];
   return parts.length ? `${parts.length > 1 ? `<label for="e-part">Which part?</label>${select('e-part', 'part', parts.map((x) => [x.part, x.label]), parts[0].part)}` : `<input type="hidden" name="part" value="${h(parts[0].part)}">`}<label for="e-after">New wording</label><textarea id="e-after" name="after" rows="4">${h(p.edit?.after ?? parts[0].value)}</textarea>` : '';
 };
+const needsGate = (p) => p.verdict === 'add' && p.add.kind === 'can-do' && p.add.risk !== 'no';
 let shown = null;
 export async function suggestion(pid) {
   const p = st.proposals.find((x) => x.pid === pid); if (!p) return go('#/');
-  await fields();
-  const c = check(p), doc = await ladderDoc(p.ladder), card = p.verdict === 'add' ? null : (await ladderCards(p.ladder)).find((x) => x.id === p.id), by = PEOPLE[p.by_id];
+  await loadNames();
+  const c = check(p), doc = await ladderDoc(p.ladder), card = p.verdict === 'add' ? null : (await ladderCards(p.ladder)).find((x) => x.id === p.id), by = PEOPLE[p.by_id], field = fieldOf(p.ladder);
+  const clash = p.id ? st.proposals.find((x) => x !== p && x.state === 'accepted' && x.ladder === p.ladder && x.id === p.id) : null;
   shown = { p, card, doc };
   const pub = ['can-do', 'credential'].includes(p.kind), was = new Set(R.rungProblems(doc)), breaks = c.ok && pub ? R.rungProblems(R.applyChange(doc, p)).filter((x) => !was.has(x)) : [];
   const noWords = p.verdict === 'change' && !p.edit, left = waiting().filter((x) => x !== p).length;
   view(`<p class="pmeta">${h(p.ladder_name)} · ${h(p.rung_label)}</p><h1>${describe(p)}</h1>${p.verdict === 'change' || p.verdict === 'move' ? `<p><b>${h(p.title)}</b></p>` : ''}${beforeAfter(p)}
 <h2>Why</h2><blockquote>${h(p.note)}<br><span class="hint">${h(by?.name)} · ${LEVEL[levelOf(p.by_id, p.ladder)]}${by?.interests && by.interests !== 'None' ? ` · Declared: ${h(by.interests.toLowerCase())}` : ''}</span></blockquote>
-${card ? `<details><summary>See the whole card</summary><div class="revcard">${cardBody(card, { heading: 'h2' })}${safetyBlock(card)}</div></details>` : p.verdict === 'add' && p.add.risk !== 'no' ? `<p class="hint">${p.add.risk === 'yes' ? 'The mentor says a learner could be badly hurt doing it.' : 'The mentor is not sure whether a learner could be badly hurt doing it.'} Add a Safety Gate before it is merged.</p>` : ''}
+${card ? `<details><summary>See the whole card</summary><div class="revcard">${cardBody(card, { heading: 'h2' })}${safetyBlock(card)}</div></details>` : p.verdict === 'add' && p.add.risk !== 'no' ? `<p class="hint">${p.add.risk === 'yes' ? 'The mentor says a learner could be badly hurt doing it.' : 'The mentor is not sure whether a learner could be badly hurt doing it.'} Write its Safety Gate below.</p>` : ''}
 ${p.verdict === 'remove' && pub && p.kind === 'can-do' ? '<p class="hint">Its ID is retired, so the ladder gets a new major version. Records families hold stay valid.</p>' : p.verdict === 'move' && p.kind === 'can-do' ? '<p class="hint">It gets a new ID on the new rung, so the ladder gets a new major version. Its safety lines move with it, and earlier checks still count.</p>' : ''}
 ${breaks.length ? `<p class="pnote"><b>One more change is needed with this.</b> ${breaks.map(h).join(' ')}</p>` : ''}
-${c.ok || c.why === 'needs-verified' || c.why === 'gate' ? `<form class="pform" data-form="decide" data-pid="${h(pid)}">${c.ok ? `${p.verdict === 'remove' ? '' : `<details class="own" id="edit"${noWords ? ' open' : ''}><summary>Edit it first</summary>${editForm(p, card, doc)}</details>`}${noWords ? '<p class="hint">The mentor gave a reason but no new wording. Write it above to accept.</p>' : ''}` : `<p class="pnote">${BLOCK[c.why]}${c.why === 'needs-verified' && toVerify().includes(p.by_id) ? ` <a href="#/verify/${h(p.by_id)}">Look at ${h(by.name)}'s record</a>.` : ''}</p>`}
+${clash && c.ok ? `<p class="pnote"><b>You have already accepted another change to this card:</b> ${describe(clash)}. If both change the same words, the second is left out and comes back to you.</p>` : ''}
+${c.ok || c.why === 'needs-verified' || c.why === 'gate' ? `<form class="pform" data-form="decide" data-pid="${h(pid)}">${c.ok ? `${p.verdict === 'remove' ? '' : `<details class="own" id="edit"${noWords ? ' open' : ''}><summary>Edit it first</summary>${editForm(p, card, doc)}</details>`}${noWords ? '<p class="hint">The mentor gave a reason but no new wording. Write it above to accept.</p>' : ''}${needsGate(p) ? `<label for="gate">Its Safety Gate</label><p class="hint" id="h-gate">What must be true before a learner tries it, and which adult is there. Needed to accept.</p><textarea id="gate" name="gate" rows="3" maxlength="600" aria-describedby="h-gate">${h(p.add.gate)}</textarea>` : ''}` : `<p class="pnote">${BLOCK[c.why]}${c.why === 'needs-verified' && toVerify().some((x) => x.id === p.by_id && x.field === field) ? ` <a href="#/verify/${h(p.by_id)}/${h(field)}">Look at ${h(by.name)}'s record</a>.` : ''}</p>`}
 <label for="reply">Your reply to ${h(by?.name)}</label><p class="hint" id="h-reply">Needed when you decline.</p><textarea id="reply" name="reply" rows="2" maxlength="600" aria-describedby="h-reply"></textarea><p class="perr" id="err" role="alert"></p>
-<div class="pacts still">${c.ok ? '<button class="btn primary" type="submit" name="v" value="accept">Accept</button>' : c.why === 'gate' ? '<button class="btn primary" type="submit" name="v" value="pass">Pass to the Lead Maintainer</button>' : ''}<button class="btn secondary" type="submit" name="v" value="decline">Decline</button>${c.ok && st.role === 'maintainer' ? '<button class="btn plainbtn" type="submit" name="v" value="pass">I have an interest in this. Pass it on</button>' : ''}</div></form>`
+<div class="pacts still">${c.ok ? '<button class="btn primary" type="submit" name="v" value="accept">Accept</button>' : c.why === 'gate' ? '<button class="btn primary" type="submit" name="v" value="support">I support it. Pass it to the Lead</button>' : ''}<button class="btn secondary" type="submit" name="v" value="decline">Decline</button>${st.role === 'maintainer' ? '<button class="btn plainbtn" type="submit" name="v" value="pass">I have an interest in this. Pass it on</button>' : ''}</div></form>`
     : `<p class="pnote">${BLOCK[c.why]}</p>`}<p class="hint">${left ? `${plural(left, 'more suggestion')} after this.` : 'This is the last one.'} <a href="#/">See the list</a></p>`);
 }
 // The change the decider wrote, as { edit | to_rung | add } plus whether it differs from what was suggested; or { error }.
+const words = (a) => ['text', 'mentor_check', 'name', 'issuer', 'url', 'what', 'often'].map((k) => a[k] || '');
 function edited(p, v) {
   if (p.verdict === 'move') { const k = v('to_rung') || p.to_rung; return { to_rung: k, to_label: rungOptions(shown.doc).find(([x]) => x === k)?.[1], edited: k !== p.to_rung }; }
-  if (p.verdict === 'add') { const a = { ...p.add }; for (const k of ['text', 'mentor_check', 'name', 'issuer', 'url', 'what', 'often']) if (k in a) a[k] = v(k); const r = R.checkAddition(a, rungOptions(shown.doc).map(([k]) => k)); return r.error ? r : { add: r.add, title: r.add.text || r.add.name, edited: JSON.stringify(Object.keys(r.add).map((k) => r.add[k])) !== JSON.stringify(Object.keys(r.add).map((k) => p.add[k])) }; }
+  if (p.verdict === 'add') { const a = { ...p.add }; if (needsGate(p)) { a.gate = v('gate'); if (!a.gate) return { error: 'Write its Safety Gate first.' }; } for (const k of ['text', 'mentor_check', 'name', 'issuer', 'url', 'what', 'often']) if (k in a) a[k] = v(k); const r = R.checkAddition(a, rungOptions(shown.doc).map(([k]) => k)); return r.error ? r : { add: r.add, title: r.add.text || r.add.name, edited: JSON.stringify(words(r.add)) !== JSON.stringify(words(p.add)) }; }
   if (p.verdict === 'remove') return { edited: false };
   if (!shown.card) return { error: 'This card has changed since. Decline it and say why.' };
   const r = R.checkEdit(shown.card, { part: v('part'), after: v('after') }); return r.error ? { error: r.error === 'The new wording is the same as the old.' ? 'Write the new wording under "Edit it first".' : r.error } : { edit: r.edit, edited: r.edit.after !== p.edit?.after };
@@ -118,27 +130,34 @@ function edited(p, v) {
 export async function readyView(ladder) {
   const ps = st.proposals.filter((p) => p.state === 'accepted' && p.ladder === ladder); if (!ps.length) return go('#/');
   const pub = ps.filter((p) => ['can-do', 'credential'].includes(p.kind)), priv = ps.filter((p) => !pub.includes(p)); let out = null, err = '';
-  if (pub.length) try { out = await api({ action: 'prepare', ladder, proposals: pub.map((p) => ({ pid: p.pid, verdict: p.verdict, kind: p.kind, id: p.id, edit: p.edit, to_rung: p.to_rung, add: p.add, note: p.note, level: levelOf(p.by_id, p.ladder), credit: p.credit, by: p.credit ? nameOf(p.by_id) : '' })) }); } catch (e) { err = e.message; }
+  const forServer = (p) => ({ pid: p.pid, verdict: p.verdict, kind: p.kind, id: p.id, edit: p.edit, to_rung: p.to_rung, add: p.add, note: p.note, hazard: p.hazard, level: levelOf(p.by_id, p.ladder), credit: p.credit, by: p.credit ? nameOf(p.by_id) : '' });
+  if (pub.length) try { out = await api({ action: 'prepare', ladder, proposals: pub.map(forServer), base: st.proposals.filter((p) => p.state === 'merged' && p.ladder === ladder && ['can-do', 'credential'].includes(p.kind)).map(forServer) }); } catch (e) { err = e.message; }
+  // Only what the pull request really holds can be merged. The rest goes back to be decided again.
+  const inIt = [...(out?.done || []), ...priv.map((p) => p.pid)], left = pub.filter((p) => !out?.done.includes(p.pid)), can = inIt.length && !out?.problems.length;
+  const undo = (ps2, label) => `<button class="btn secondary" type="button" data-act="again" data-pids="${h(ps2.map((p) => p.pid).join())}">${label}</button>`;
   const n = (f) => f.path.replace(`ladders/${ladder}/`, '');
   view(`<p class="eyebrow">Ready to merge</p><h1>${h(ps[0].ladder_name)}</h1><p class="lede">${out ? 'This is the pull request these changes make. A person reads it and merges it on GitHub. The app never does.' : ''}</p>
-${err ? `<p class="pnote">${h(err)}</p>` : ''}${out ? `<h2>${h(out.title)}</h2>${out.problems.length ? `<p class="pnote"><b>The checks will refuse this until it is fixed.</b> ${out.problems.map(h).join(' ')}</p>` : ''}${out.left_out.length ? `<p class="pnote"><b>Left out:</b> ${out.left_out.map((x) => h(`${ps.find((p) => p.pid === x.pid)?.title}. ${x.why}`)).join(' ')}</p>` : ''}
+${err ? `<p class="pnote">${h(err)}</p>` : ''}${left.length && err ? `<p>${undo(left, 'Decide these again')}</p>` : ''}${out ? `<h2>${h(out.title)}</h2>${out.problems.length ? `<p class="pnote"><b>The checks will refuse this until it is fixed.</b> ${out.problems.map(h).join(' ')}</p><p>${undo(pub, 'Decide these again')}</p>` : ''}${out.left_out.length ? `<p class="pnote"><b>Left out:</b> ${out.left_out.map((x) => h(`${ps.find((p) => p.pid === x.pid)?.title}. ${x.why}`)).join(' ')}</p><p>${undo(left, 'Decide the left out ones again')}</p>` : ''}
 ${out.files.map((f) => `<details class="own"><summary>${h(n(f))} (${plural(f.lines.length + f.more, 'line')})</summary><div class="lines" tabindex="0" role="region" aria-label="Changes in ${h(n(f))}">${f.lines.map((l) => ('was' in l ? `<p class="lw"><span class="vh">Removed: </span>${h(l.was)}</p>` : `<p class="ln"><span class="vh">Added: </span>${h(l.now)}</p>`)).join('')}${f.more ? `<p class="hint">and ${plural(f.more, 'more line')}</p>` : ''}</div></details>`).join('')}
 <details class="own"><summary>The description</summary><div class="lines" tabindex="0" role="region" aria-label="Pull request description">${h(out.body).replace(/\n/g, '<br>')}</div></details>` : ''}
 ${priv.length ? `<h2>In the private drafts</h2><p>Ways to climb and routines are not published yet, so these go to the private drafts instead.</p>${list(priv.map((p) => `${describe(p)}: ${h(p.title)}`))}` : ''}
-<p><button class="btn primary wide" type="button" data-act="merged" data-ladder="${h(ladder)}">Pretend a person merged it</button></p><p class="hint">In this preview nothing reaches GitHub. The ladder changes in this browser only.</p>`);
+${can ? `<p><button class="btn primary wide" type="button" data-act="merged" data-pids="${h(inIt.join())}">Pretend a person merged it</button></p>` : ''}<p class="hint">In this preview nothing reaches GitHub. The ladder changes in this browser only.</p>`);
 }
 
 export const forms = {
   verify(f, v, d, button) {
-    const id = f.dataset.id, p = PEOPLE[id];
-    if (button?.value === 'yes') { if (!d.has('looked')) return fail('Look at the public record first, then tick the box.'); st.verified[id] = [p.field]; flash(`${p.name} is verified in ${p.field_name}.`); } else { st.looked[id] = true; flash(`${p.name} is not verified. Their suggestions still count as advice.`); }
+    const { id, field } = f.dataset, p = PEOPLE[id];
+    if (button?.value === 'yes') { if (!d.has('looked')) return fail('Look at the public record first, then tick the box.'); st.verified[id] = [...new Set([...(st.verified[id] || []), field])]; flash(`${p.name} is verified in ${names.get(field)}.`); } else { st.looked[`${id}/${field}`] = true; flash(`${p.name} is not verified. Their suggestions still count as advice.`); }
     save(); return go('#/');
   },
   decide(f, v, d, button) {
     const p = st.proposals.find((x) => x.pid === f.dataset.pid), act = button?.value, me = who(), reply = v('reply'), decision = { by: me.id, by_name: nameOf(me.id), at: new Date().toISOString(), reply };
     const c = check(p); if (['closed', 'not-yours', 'own'].includes(c.why)) return fail(BLOCK[c.why]);
     if (act === 'decline') { if (!reply) { fail('Say why in one sentence, so that the mentor learns from it.'); return f.reply.focus(); } Object.assign(p, { state: 'declined', decision, told: false }); }
-    else if (act === 'pass') Object.assign(p, { state: 'passed', decision, told: false });
+    else if (act === 'pass' || act === 'support') {
+      if (act === 'support' && c.why !== 'gate') return fail(BLOCK[c.why] || 'You can accept this one yourself.');
+      Object.assign(p, { state: 'passed', passed_for: act === 'support' ? 'gate' : 'interest', passed_by: decision, decision, told: false });
+    }
     else {
       if (!c.ok) return fail(BLOCK[c.why]);
       const e = edited(p, v); if (e.error) return fail(e.error);
@@ -146,12 +165,18 @@ export const forms = {
       const again = check(now); if (!again.ok) return fail(BLOCK[again.why]); // an edit can bring in a safety line
       Object.assign(p, change, { state: 'accepted', told: false, decision: { ...decision, edited: isEdited } });
     }
-    save(); flash({ decline: 'Declined. The mentor sees your reply.', pass: 'Passed to the Lead Maintainer.' }[act] || 'Accepted. The mentor sees your reply.');
+    save(); flash({ decline: 'Declined. The mentor sees your reply.', pass: 'Passed to the Lead Maintainer.', support: 'Passed to the Lead Maintainer.' }[act] || 'Accepted. The mentor sees your reply.');
     const nextOne = waiting()[0]; return go(nextOne ? `#/s/${nextOne.pid}` : '#/');
   },
 };
 export const clicks = {
-  unverify(t) { delete st.verified[t.dataset.id]; delete st.looked[t.dataset.id]; save(); return leadHome(); },
-  merged(t) { for (const p of st.proposals) if (p.state === 'accepted' && p.ladder === t.dataset.ladder) Object.assign(p, { state: 'merged', merged_at: new Date().toISOString(), told: false }); refresh(); save(); flash('Done. The mentor hears about it.'); return go('#/'); },
+  // Taking a verification back also takes back what rested on it and is not merged yet.
+  unverify(t) {
+    const { id, field } = t.dataset; st.verified[id] = (st.verified[id] || []).filter((f) => f !== field); delete st.looked[`${id}/${field}`];
+    const back = st.proposals.filter((p) => p.by_id === id && p.state === 'accepted' && p.decision.by === 'lead' && !R.canAccept({ ...p, state: p.passed_for ? 'passed' : 'open' }, { role: 'lead', id: 'lead' }, { maintainers: maintainersFor(p.ladder), proposerLevel: levelOf(id, p.ladder) }).ok);
+    back.forEach(reopen); save(); if (back.length) flash(`${plural(back.length, 'accepted change is', 'accepted changes are')} waiting for you again.`); return leadHome();
+  },
+  again(t) { const left = t.dataset.pids.split(','); st.proposals.filter((p) => p.state === 'accepted' && left.includes(p.pid)).forEach(reopen); save(); flash('Back on the list to decide.'); return go('#/'); },
+  merged(t) { const held = t.dataset.pids.split(','); for (const p of st.proposals) if (p.state === 'accepted' && held.includes(p.pid)) Object.assign(p, { state: 'merged', merged_at: new Date().toISOString(), told: false }); refresh(); save(); flash('Done. The mentor hears about it.'); return go('#/'); },
 };
 export const changes = { part(t) { if (t.form.dataset.form !== 'decide') return; t.form.after.value = R.partsOf(shown.card).find((x) => x.part === t.value).value; } };
