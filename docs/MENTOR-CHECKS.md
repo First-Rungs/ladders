@@ -1,6 +1,6 @@
 # First Rungs Mentor Checks protocol, draft v0.1
 
-**Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Section 18 is a separate Draft for v0.2 (organization-issued mentor credentials), not final, and changes nothing in v0.1. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
+**Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Sections 18 (organization-issued mentor credentials) and 19 (mentor accounts and receipts) are separate Drafts for v0.2, not final, and change nothing in v0.1. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
 
 Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds nothing that identifies a child.
 
@@ -159,7 +159,7 @@ A conforming mentor app MUST:
 1. Show no ads and run no third-party tracking or analytics.
 2. Keep nothing after hand-off (section 4).
 3. Offer no mentor directory, profiles, discovery or messaging.
-4. Ask only for what a record needs: a display name and an on-device key. It MUST NOT require an account.
+4. Ask only for what a record needs: a display name and an on-device key. It MUST NOT require an account. (Section 19, a Draft for v0.2, replaces this sentence.)
 
 ## 11. Portability
 
@@ -285,6 +285,12 @@ Ruled by the maintainer on 4 Dec 2026, and reflected in the sections above:
 5. **Climb Card records bound to the nickname (now):** a check counts on a card only when the nickname in its signed record matches the card's; mismatched checks show as **Not this card's** (section 12).
 6. **Checks bound to the family app's key (v0.2, soon):** each check will be tied to the requesting family app's key, so only that family can put it on a card (section 17).
 
+Ruled by the maintainer on 28 Dec 2026, for v0.2 (section 19). Each replaces an earlier ruling only as far as it says:
+
+7. **Families use an app that has built in First Rungs.** Parent is not a First Rungs role and has no First Rungs account. Everything about a child is kept by the family's app. This replaces the plan for one First Rungs app with a parent side and a mentor side (5 and 6 Dec 2026, section 14).
+8. **Mentors sign with an account.** The First Rungs mentor app requires one. This replaces "It MUST NOT require an account" (section 10) and, for mentors, contributors and maintainers, the 6 Dec 2026 ruling that there are no accounts ([PEOPLE.md](PEOPLE.md)).
+9. **First Rungs keeps a receipt for each signed check:** the mentor's account, the day and a fingerprint. This replaces decision 2 only in part: requests and records still never touch a First Rungs server, and the receipt does.
+
 ## 16. Open questions
 
 1. **Mentor identity:** display name and key only, or allow an optional verifiable credential for gated can-dos (for example, a lifeguard certificate)? (Section 18, a Draft for v0.2, proposes organization-issued mentor credentials; it does not yet cover gate qualifications.)
@@ -301,7 +307,8 @@ Decided direction, not yet specified in detail. v0.1 documents stay valid alongs
 1. **Bind each check to the requesting family app's key (decided, ruled by the maintainer 4 Dec 2026).** Only the family whose app asked for a check can put it on a card. The direction: the request's `issuer_app.public_key` (or its thumbprint) is copied into the record and covered by the mentor's signature, card form included, and a viewer counts a record only on a card signed by that same key. To work out in v0.2: what happens when a parent app loses or rotates its key (for example, the old key signs a hand-over to the new one, or the parent re-requests checks), and how a card signed by a key the parent holds (`issuer.kind` `parent`) can carry checks the family app requested. The nickname rule (section 12) stays as a second check.
 2. **Align records with W3C Verifiable Credentials 2.0 and Open Badges 3.0** (section 6), so each `yes` can travel as its own credential and a card can become a verifiable presentation, held in a wallet. The family app key binding above should map onto the credential's subject and holder, not sit beside them.
 3. **Name RFC 8785 as the canonicalisation rule** (section 6).
-4. **Organization-issued mentor credentials** (proposed 6 Dec 2026; Draft, not final): an organization that screens its own adults signs an "approved mentor" credential for a mentor's key, and each record and Climb Card shows whether the mentor was organization-credentialed or parent-vouched. See section 18.
+4. **Mentor accounts and receipts** (ruled 28 Dec 2026; details in Draft). See section 19.
+5. **Organization-issued mentor credentials** (proposed 6 Dec 2026; Draft, not final): an organization that screens its own adults signs an "approved mentor" credential for a mentor's key, and each record and Climb Card shows whether the mentor was organization-credentialed or parent-vouched. See section 18.
 
 ## 18. Draft v0.2: organization-issued mentor credentials
 
@@ -415,3 +422,77 @@ Binding each check to the family app's key (section 17, item 1) and expressing e
 
 ---
 Schemas, examples and this spec: Apache 2.0. Comments and changes welcome by pull request.
+
+## 19. Draft v0.2: mentor accounts and receipts
+
+> **Draft, not final.** The maintainer ruled the direction on 28 Dec 2026 (section 15, decisions 7 to 9). The details below are open for comment. Nothing here changes how v0.1 requests, records or Climb Cards are read or verified. Nothing is switched on: a preview of the mentor app shows it with made-up people, and no First Rungs server keeps a receipt yet.
+
+### 19.1 Why
+
+In v0.1 a mentor is a key on one phone. If the phone is lost, the mentor becomes a stranger, and a check exists only in the family's app. An account gives a mentor a lasting identity. A receipt gives a family a second place that can say "this check was signed, on this day, by this account", without that place knowing anything about the child.
+
+### 19.2 What changes
+
+| Rule | v0.1 | v0.2 |
+|---|---|---|
+| Account for a mentor (section 10) | MUST NOT be required | A mentor app MAY require one. The First Rungs mentor app does, at the moment of signing |
+| Account for a parent or child with First Rungs | None | None. First Rungs MUST NOT offer one |
+| What First Rungs receives (section 2) | Nothing | The receipt in 19.3, and nothing else about a check |
+| Mentor app after hand-off (section 4) | Keeps nothing | Keeps nothing on the phone. The account lists receipts by day and short code |
+| Knowing the mentor (section 6) | Display name and key | The same, and the name on the account when there is a receipt |
+
+Requests and records still travel only between the family's app and the mentor's app.
+
+### 19.3 The receipt
+
+First Rungs keeps exactly these:
+
+| Field | Meaning |
+|---|---|
+| `mentor` | The mentor's account. Empty once the account is closed |
+| `on` | The day, set by First Rungs' own clock, never the phone's, so that a check cannot be dated back |
+| `fingerprint` | `sha256:` and the hash of the canonical JSON of the record's card form (section 6) |
+| `withdrawn_on` | Only when the mentor withdrew the check |
+
+- The fingerprint covers the card form, so it is the same with or without notes, and a record on a Climb Card has the same fingerprint as the record it came from. It therefore does not cover notes. The record's own signature does.
+- To add a receipt, the mentor app sends a **claim**: `type`, `fingerprint`, `public_key` and a `proof` made with the key that signed the record. First Rungs MUST refuse a claim that carries any other member, whose signature does not verify, or whose key is not on the signed-in account.
+- First Rungs MUST NOT ask for, accept or keep the nickname, the results, the notes, the can-dos, the ladder, the family's app, the time of day or the mentor's location with a receipt.
+- A mentor MAY sign without a signal. The claim is sent when the phone is next online, and the receipt then carries that day.
+
+### 19.4 Can a receipt be traced to a child?
+
+Not from the receipt. A record holds two random UUIDs, so nobody can find its fingerprint by trying nicknames, ladders and dates. Two checks of one child have unrelated fingerprints, so receipts cannot be grouped by child. What is left:
+
+- **Someone who already holds the record** can match it to its receipt. That is the receipt's purpose, and it tells them nothing new about the child.
+- **Someone who sees a mentor's receipts and knows the mentor well** could guess whom they saw on a day. So a mentor's list of receipts is shown only to that mentor, a receipt holds a day and not a time, and it does **not** name the ladder: a rare field with a day and a name would say much more.
+- **The question itself** shows First Rungs that some app holds a check. So an app asks with the fingerprint in the body of the request, never in its address, and First Rungs MUST NOT log fingerprints or link questions to an app or a person.
+
+A fingerprint may still count as personal data about a child under some laws, because the family's app can link it to one. First Rungs treats it with that care.
+
+### 19.5 Asking whether a check is genuine
+
+A parent app that holds a record MAY send its fingerprint, and hears one of three answers: `signed` with the day and the name on the account, `withdrawn` with both days, or `none`.
+
+- A parent app MUST still verify the record itself (section 6). A receipt adds to that and never replaces it.
+- `none` is not a sign of forgery: v0.1 records, other mentor apps and phones that are offline have no receipt. A parent app SHOULD show it plainly and let the parent decide.
+- A parent app MAY say "Confirmed by First Rungs" only for `signed`, and MUST NOT suggest that First Rungs has checked the mentor's skill, identity or background. An account shows only that a person controls an email address.
+- The parent still chooses the mentor. First Rungs MUST NOT offer a directory, search or public count of a mentor's receipts.
+
+### 19.6 Withdrawing, and closing an account
+
+- **A mentor withdraws a check** signed by mistake. The receipt stays, marked with the day it was withdrawn, so that the history remains true. A parent app SHOULD stop counting a withdrawn check and MUST tell the parent.
+- **A parent deletes a record** in their own app (section 9). The receipt then matches nothing that First Rungs or anyone else can read. A family MAY ask First Rungs to delete the receipt as well, by its fingerprint.
+- **A mentor closes their account.** Name, email, keys and details are deleted. Receipts keep the day and the fingerprint with no account, so that a family can still confirm that a mentor signed.
+- **A parent revokes a mentor** exactly as in section 9. First Rungs is not told.
+
+### 19.7 Known limits
+
+- A receipt shows that an account signed a fingerprint. First Rungs never sees the check, so it cannot tell a real one from an invented one. A number of receipts is not a measure of a mentor, and is never shown as one. A daily limit on each account keeps invented ones down.
+- The name on an account is what the person typed.
+- Receipts depend on First Rungs being there. A record verifies without them, as in v0.1.
+
+### 19.8 Open questions
+
+1. Should the family's app be able to add its own confirmation to a receipt, so that invented ones stand out?
+2. Should another mentor app be able to add receipts for its own mentors?
+3. How long is a receipt kept?

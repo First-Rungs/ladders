@@ -1,10 +1,12 @@
 // CHECK: a mentor answers a parent's request (docs/MENTOR-CHECKS.md). One can-do at a time, "Yes" or "Not yet", then a
 // signed result that goes back to the family's own app. First Rungs receives none of it: the request arrives in the
 // link's fragment, the key and the answers stay in this browser, and the result leaves as a link to the family's app.
+// Signing needs a mentor account, and First Rungs keeps a receipt that says nothing about the learner (account.js).
 // Protocol code is shared with the First Rungs app (site/app/protocol.js). Apache-2.0.
 import * as P from './protocol.js';
 import { get, set, del } from './store.js';
 import * as R from './rules.js';
+import { account, keepReceipt, receiptNote } from './account.js';
 import { DEMO, st, save, h, icon, view, go, swap, mark, rewind, fail, flash, share, plural, facetChip, gateBox, ladderDoc, entryOf, day } from './core.js';
 
 // ---------- the mentor's own key: made on this phone, never leaves it ----------
@@ -45,7 +47,7 @@ export async function checkHome() {
   view(`<h1>Check</h1>${rows.length ? `<ul class="plist">${rows.join('')}</ul>` : '<p class="lede">No checks are waiting. When a parent asks you, they send you a link. Open it on this phone and it appears here.</p>'}
 ${DEMO ? '<p><button class="btn primary wide" type="button" data-act="sample-request">Open a sample request</button></p><p class="hint">A made-up parent asks you to check a made-up learner called Juniper. To see the parent\'s side, <button class="linkbtn" type="button" data-act="role" data-role="family">open the sample family app</button>.</p>' : ''}
 <details class="own"><summary>Paste a link instead</summary><form class="pform" data-form="paste"><label for="rq">The parent's link</label><input id="rq" name="rq" type="url" required autocomplete="off"><p class="perr" id="err" role="alert"></p><p><button class="btn secondary" type="submit">Open it</button></p></form></details>
-<h2>How it works</h2><ul class="plain"><li>The parent chooses you, and chooses what you see.</li><li>Your answers go to the family's own app. First Rungs keeps nothing about the learner.</li><li>When a check has arrived, one tap makes this phone forget it.</li></ul>`);
+<h2>How it works</h2><ul class="plain"><li>The parent chooses you, and chooses what you see.</li><li>Your answers go to the family's own app. First Rungs keeps nothing about the learner.</li><li>You sign with your mentor account. You make one when you sign your first check.</li><li>When a check has arrived, one tap makes this phone forget it.</li></ul>`);
 }
 
 // ---------- one check ----------
@@ -102,7 +104,7 @@ export async function checkReview(id) {
   view(`<p class="eyebrow">Check</p><h1>Ready to sign</h1><p>Your answers for ${h(req.kid_nickname)}. Tap one to change it.</p>
 <ul class="plist">${ids.map((x, i) => { const a = w.answers[x]; return `<li><a class="rowlink" href="${h(at(id, `/${i}`))}"><span><b class="ans ${a?.result || 'none'}">${a ? (a.result === 'yes' ? 'Yes' : 'Not yet') : 'Not seen'}</b><small>${h(canDo(doc, x).text)}</small>${a?.note ? `<small>Note: ${h(a.note)}</small>` : ''}</span>${icon('chevron-right')}</a></li>`; }).join('')}</ul>
 <p class="perr" id="err" role="alert"></p>
-<p><button class="btn primary wide" type="button" data-act="sign" data-id="${h(id)}"${n ? '' : ' disabled'}>Sign ${plural(n, 'answer')}</button></p><p class="hint">Signing seals your answers so that nobody can change them on the way. Notes go to the parent.</p>`);
+<p><button class="btn primary wide" type="button" data-act="sign" data-id="${h(id)}"${n ? '' : ' disabled'}>${account() ? `Sign ${plural(n, 'answer')}` : 'Continue to sign'}</button></p>${account() ? `<p>Signing as <b>${h(st.check.name)}</b> with your mentor account.</p>` : ''}<p class="hint">Signing seals your answers so that nobody can change them on the way. Notes go to the parent.</p>`);
 }
 const backLink = async (w) => (w.req.return.methods.includes('link') && w.req.return.link ? `${w.req.return.link}#k=${await P.packRecord(w.record)}` : null);
 export async function checkDone(id) {
@@ -115,6 +117,7 @@ ${back ? `<p><a class="btn ${w.sent ? 'secondary' : 'primary'} wide" href="${h(b
 ${w.sent ? `<p><button class="btn primary wide" type="button" data-act="check-forget" data-id="${h(id)}">It arrived. Forget it on this phone</button></p>` : ''}
 <p class="acts2">${back ? `<button class="btn secondary sm" type="button" data-act="share-back" data-id="${h(id)}">Share the link instead</button>` : ''}${w.req.return.methods.includes('file') || !back ? `<button class="btn secondary sm" type="button" data-act="file-back" data-id="${h(id)}">Save as a file</button>` : ''}</p>
 ${back && !own ? `<p class="hint">It opens ${h(host)}.</p>` : ''}
+${receiptNote(w)}
 ${flagged.length ? `<h2>You flagged ${plural(flagged.length, 'can-do')}</h2><p>Suggest a fix while it is fresh.</p><ul class="plist">${flagged.map((s) => `<li><button class="rowlink" type="button" data-act="fix-signal" data-id="${h(s.id)}" data-ladder="${h(s.ladder)}" data-say="${h(s.say)}"><span><b>${SAY[s.say]}</b><small>${h(canDo(doc, s.id)?.text)}</small></span>${icon('chevron-right')}</button></li>`).join('')}</ul>` : ''}`);
 }
 
@@ -136,11 +139,12 @@ export const clicks = {
   async say(t) { const c = await load(t.dataset.id), i = Number(t.dataset.n), id = c.ids[i]; st.signals = st.signals.filter((x) => x.id !== id || x.req !== t.dataset.id); st.signals.push({ id, req: t.dataset.id, ladder: c.req.ladder.id, say: t.dataset.say, at: P.now() }); save(); return next(t.dataset.id, i, c.ids); },
   async 'say-off'(t) { const c = await load(t.dataset.id); c.w.quiet = true; save(); return next(t.dataset.id, Number(t.dataset.n), c.ids); },
   async sign(t) {
+    if (!account()) return go(at(t.dataset.id, '/sign-in'));
     const c = await load(t.dataset.id), { w, req, doc } = c, results = [];
     for (const id of c.ids) { const a = w.answers[id]; if (!a) continue; if (P.isGated(doc, id) && !a.gate) return fail('A can-do here has a Safety Gate that is not confirmed. Tap it to confirm.'); results.push({ can_do_id: id, result: a.result, note: a.note, checked_at: a.at, ...(a.gate ? { safety_gate: { affirmed: true, statement: a.gate } } : {}) }); }
     const bad = await P.checkRequest(req); if (bad) return fail(bad);
     try { w.record = await P.makeRecord({ mentor: { ...(await keyFor('portal-mentor')), display_name: st.check.name }, request: req, results }); } catch { return fail('This browser cannot sign. Update the phone, or open the link in its newest browser.'); }
-    save(); return rewind('check', at(t.dataset.id, '/done'));
+    await keepReceipt(w); save(); return rewind('check', at(t.dataset.id, '/done'));
   },
   sent(t) { const w = work(t.dataset.id); w.sent = true; save(); return 'default'; },
   async 'share-back'(t) { const w = work(t.dataset.id); await share(`Checks for ${w.req.kid_nickname}. Open this link in ${w.req.issuer_app.name}:`, await backLink(w)); w.sent = true; save(); return checkDone(t.dataset.id); },

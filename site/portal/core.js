@@ -11,6 +11,7 @@ const KEY = 'fr-mentor-v1';
 export const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const icon = (n) => ICONS[n] || '';
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+export const dayYear = (iso) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 export const day = (iso) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 export const list = (items) => `<ul class="plain">${items.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 export const link = (url, text) => (/^https:\/\//.test(url || '') ? `<a href="${h(url)}" target="_blank" rel="noopener noreferrer">${h(text)}<span class="vh"> (opens a new tab)</span></a>` : h(text));
@@ -24,7 +25,7 @@ export const KIND = { 'can-do': 'Can-do', way: 'Way to climb', credential: 'Cred
 // Families have no role in First Rungs: they use an app that has built it in. On a preview, this value means that the
 // sample family app (family.js) is open instead of the mentor app.
 export const OUTSIDE = 'family';
-const blank = () => ({ role: '', session: null, profile: null, records: [], proposals: [], verified: {}, looked: {}, signals: [], check: { name: '', work: [] }, family: null });
+const blank = () => ({ role: '', session: null, profile: null, records: [], proposals: [], verified: {}, looked: {}, signals: [], check: { name: '', work: [] }, family: null, ledger: null });
 export let st = blank();
 try { st = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* nothing saved, or saving is blocked */ }
 if (st.role === 'parent') st.role = OUTSIDE; // saved by an earlier preview

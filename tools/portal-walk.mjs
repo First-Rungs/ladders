@@ -16,9 +16,10 @@ export async function portalApi(req, res) {
 }
 
 // Goes through the whole loop as three made-up people, plus a parent in the sample family app; `onScreen(name)` runs on each screen. Fails if a step does not work.
-//   1 a parent asks for a check in the family's app · 2 the mentor checks and signs · 3 the parent accepts it there · 4 the mentor suggests changes to all
+//   1 a parent asks for a check in the family's app · 2 the mentor checks, makes an account and signs · 3 the parent accepts it there · 4 the mentor suggests changes to all
 //   four kinds of card · 5 the maintainer accepts, edits, declines and passes on · 6 the Lead verifies a reviewer, which lets
-//   a change to a hazardous card through · 7 the change is merged (pretend) and the mentor hears about it.
+//   a change to a hazardous card through · 7 the change is merged (pretend) and the mentor hears about it ·
+//   8 the mentor withdraws a check, the family's app shows it, and the mentor closes the account.
 export async function walkPortal(pg, base, onScreen) {
   const heading = (re) => pg.locator('#portal h1').filter({ hasText: re }).first().waitFor();
   const press = (name, exact = false) => pg.getByRole('button', { name, exact }).first().click();
@@ -57,10 +58,13 @@ export async function walkPortal(pg, base, onScreen) {
     await press(i === 1 ? 'Too hard for this rung' : 'Yes, clear and right');
   }
   await onScreen('check-review');
+  await press('Continue to sign'); await heading(/Sign in with your email/); await onScreen('check-sign-in');
+  await press('Email me a link'); await heading(/Check your email/); await pg.getByLabel(/I am 18 or older/).check(); await onScreen('check-email');
+  await press(/Act as if/); await heading(/Ready to sign/); await pg.getByText('with your mentor account').waitFor();
   await press(/^Sign/); await heading(/Signed/); await onScreen('check-signed');
 
   // 3 the result returns
-  await follow("Send it to the family's app"); await heading(/checked Juniper/); await pg.getByText('The signature is valid').waitFor(); await outside(); await onScreen('parent-result');
+  await follow("Send it to the family's app"); await heading(/checked Juniper/); await pg.getByText('The signature is valid').waitFor(); await pg.getByText('Confirmed by First Rungs', { exact: true }).waitFor(); await outside(); await onScreen('parent-result');
   await press('Accept', true); await pg.getByText(/Yes, checked by Dana/).first().waitFor(); await onScreen('parent-accepted');
   await press('Back to the mentor app'); await heading(/Hello, Dana/); await pg.locator('.phead').waitFor(); await onScreen('home');
   await tab('Check'); await heading(/^Check$/); await onScreen('check-list');
@@ -123,6 +127,15 @@ export async function walkPortal(pg, base, onScreen) {
   await tab('Suggestions'); await heading(/What happened/); await pg.getByText('In the ladder', { exact: true }).first().waitFor(); await onScreen('suggestions-answered');
   await tab('Home'); await follow('My fields'); await heading(/Choose one to three/); await onScreen('fields');
   await tab('Home'); await follow('My details'); await heading(/About you/); await onScreen('about');
+
+  // 8 the mentor's account, a withdrawn check, and what the family's app then shows
+  await tab('Home'); await follow('My account'); await heading(/My account/); await pg.getByText('Checks I signed: 1').waitFor(); await onScreen('account');
+  await press(/Withdraw this check/); await pg.getByText(/You withdrew this check/).waitFor();
+  await tab('Check'); await press('open the sample family app'); await pg.getByText(/The mentor withdrew this check/).waitFor();
+  if (await pg.getByText(/Yes, checked by Dana/).count()) throw new Error('a withdrawn check still counts');
+  await onScreen('parent-withdrawn'); await press('Back to the mentor app');
+  await follow('My account'); await pg.locator('summary', { hasText: 'Close my account' }).click(); await press('Close my account', true); await heading(/Hello, Dana/);
+  await follow('My account'); await pg.getByText('You do not have an account yet').waitFor();
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

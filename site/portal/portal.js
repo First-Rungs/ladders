@@ -3,6 +3,7 @@
 // app (family.js) that stands in for the other end of a check. This file is the home screen, the switch and the router. Apache-2.0.
 import * as C from './check.js';
 import * as I from './improve.js';
+import * as A from './account.js';
 import { DEMO, st, save, app, h, icon, plural, view, go, OFFLINE, ROLES, OUTSIDE, PEOPLE, fields, reload, quiet, number } from './core.js';
 
 const F = DEMO ? await import('./family.js') : null, D = DEMO ? await import('./decide.js') : null;
@@ -36,7 +37,7 @@ async function home() {
 ${news.length ? `<a class="rowlink new" href="#/suggestions"><span><b>${plural(news.length, 'suggestion has', 'suggestions have')} an answer</b><small>See what happened</small></span>${icon('chevron-right')}</a>` : ''}
 <div class="jobs"><a class="job" href="#/check">${icon('mentor-check')}<span><b>Check</b><small>Say "Yes" or "Not yet" to the can-dos a learner is working on.</small><small class="now">${waiting ? `${plural(waiting, 'check')} waiting` : 'No checks waiting'}</small></span></a>
 <a class="job" href="#/improve">${icon('contribute')}<span><b>Improve</b><small>Make the ladder in your field better, one card at a time.</small><small class="now">${names ? h(names) : 'Choose your field'}</small></span></a></div>
-${DEMO || st.profile ? `<p class="foot"><a href="#/fields">My fields</a> <a href="#/about">My details</a> <button class="linkbtn" type="button" data-act="reset">${DEMO ? 'Start the demo again' : 'Sign out and clear this browser'}</button></p>` : ''}`);
+${DEMO || st.profile ? `<p class="foot"><a href="#/fields">My fields</a> <a href="#/about">My details</a> <a href="#/account">My account</a> <button class="linkbtn" type="button" data-act="reset">${DEMO ? 'Start the demo again' : 'Sign out and clear this browser'}</button></p>` : ''}`);
 }
 
 // ---------- router ----------
@@ -58,9 +59,10 @@ async function render() {
       if (st.role === 'lead') return a === 'verify' ? await D.verifyView(b, c) : a === 'overview' ? await D.overview() : await D.leadHome();
       return await D.maintainerHome();
     }
-    if (a === 'check') return !b ? await C.checkHome() : !c ? await C.checkStart(b) : c === 'review' ? await C.checkReview(b) : c === 'done' ? await C.checkDone(b) : d === 'clear' ? await C.checkAsk(b, c) : await C.checkCard(b, c);
+    if (a === 'account') return A.accountView();
+    if (a === 'check') return !b ? await C.checkHome() : !c ? await C.checkStart(b) : c === 'review' ? await C.checkReview(b) : c === 'sign-in' ? A.signInView(b) : c === 'done' ? await C.checkDone(b) : d === 'clear' ? await C.checkAsk(b, c) : await C.checkCard(b, c);
     if (a === 'suggestions') { await I.mine(); return chrome(hash); }
-    // CHECK needs no sign-in. IMPROVE does.
+    // CHECK asks for an account only when the mentor is ready to sign (account.js). IMPROVE asks at the start.
     if (a === 'about') return I.about();
     if (a === 'improve' || a === 'fields') {
       if (!st.profile?.agree) return I.about();
@@ -73,12 +75,12 @@ async function render() {
 
 // ---------- events ----------
 const clicks = {
-  ...C.clicks, ...I.clicks, ...F?.clicks, ...D?.clicks,
+  ...C.clicks, ...A.clicks, ...I.clicks, ...F?.clicks, ...D?.clicks,
   role(t) { st.role = t.dataset.role; if (!st.profile) st.profile = { ...DANA }; if (!st.check.name) st.check.name = PEOPLE.dana.name; save(); return go('#/'); },
   retry() { I.refresh(); reload(); return render(); },
   async reset() { I.reset(); await C.forgetKeys(); return go('#/'); },
 };
-const forms = { ...C.forms, ...I.forms, ...D?.forms };
+const forms = { ...C.forms, ...A.forms, ...I.forms, ...D?.forms };
 const changes = [I.changes, F?.changes, D?.changes].filter(Boolean);
 const guard = (p) => Promise.resolve(p).catch((e) => { console.error(e); view(OFFLINE); });
 document.addEventListener('click', (ev) => { const t = ev.target.closest('[data-act]'); if (t && clicks[t.dataset.act]) guard((async () => clicks[t.dataset.act](t))()); });

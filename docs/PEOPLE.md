@@ -8,6 +8,8 @@ Status: **Draft, built and switched off.** The code is in the repository and doe
 - Contributions are tied to the sender's email address, confirmed by a link. There are no accounts and no passwords.
 - The records are kept in the private intake repository, not a hosted database.
 
+> **Ruled on 28 Dec 2026, replacing the second ruling in part:** contributors, mentors, Ladder Maintainers and the Lead Maintainer have accounts. Sign-in stays what this page describes, a link sent by email, with no password. Sending a form still needs no account. Mentors need one to sign a check ([MENTOR-CHECKS.md section 19](MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts)). Where the records are kept has not changed.
+
 ## Why email, not accounts
 
 Full accounts (sign-up, sign-in with email, GitHub or Google) were weighed against an email confirm link.

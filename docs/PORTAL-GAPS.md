@@ -6,6 +6,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 |---|---|---|---|---|
 | A | Home screen with two jobs | **Yes** | `site/portal/portal.js` | Not opened on a real phone |
 | B | Check | **Yes** | `site/portal/check.js`, protocol in `site/app/protocol.js` | Real checks wait for a separate decision. The Sample Family App in the preview stands in for an app that has built in First Rungs, `site/portal/family.js` |
+| C | Accounts and receipts | **Preview only** | `site/portal/account.js`, rules `site/app/receipts.js` | A private store on a server, the question a family's app asks, and sign-in by email from the signing step. Live mode keeps no receipt yet |
 | 1 | Who | **Yes** | Rules `site/portal/rules.js`, levels `api/_portal.js` | Nobody is verified yet |
 | 2 | Getting in | **Part** | `api/_portal-people.js` | No email has been sent. A signed-in person cannot change their profile yet |
 | 3 | The four cards | **Yes** for can-dos, credentials and ways to climb. **Preview only** for routines | `site/portal/core.js`, the public drafts in `ways-to-climb/`, 8 marked sample routines in `site/portal/samples.json` | A hazard level and safety lines in the public files, without which no way to climb can be signed off. First Rungs has no routines yet |
@@ -22,7 +23,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 
 ## What is left, in build order
 
-1. **One private store for suggestions and decisions** (4, 8): today they live in one browser. Until it exists, a maintainer cannot see what another person suggested.
+1. **One private store for accounts, receipts, suggestions and decisions** (C, 4, 8): today they live in one browser. Until it exists, no receipt is real and a maintainer cannot see what another person suggested.
 2. **Open the pull request** (8): the text and files are ready; a person presses the button that opens it, and a person merges it.
 3. **A hazard level and safety lines for the public ways to climb** (3), so that a verified Reviewer can sign them off and rungs with a safety line can have some.
 4. **The live screen for verifying** (9). The server side and the tool exist.
@@ -32,6 +33,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 
 - Signing needs a browser from about 2025 or later (Ed25519). An older phone is told to update.
 - The mentor's key lives in one browser. A mentor who changes phones signs with a new key, and the family's app asks the parent to accept them again.
+- A mentor who opens the email link in another browser does not find their answers there. A short code typed into the first screen would avoid that.
 - A mentor's name on a check is what they typed. The parent knows who they asked; the app does not prove it.
 - "The rungs learners climb most" has no data behind it; the lowest rungs come first instead.
 - In live mode the page shows a verified Reviewer the Contributor's wording until the server answers. The server's answer is the one kept.

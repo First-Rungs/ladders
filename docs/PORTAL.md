@@ -15,11 +15,22 @@ After each answer in a check, the mentor is asked "Was this can-do clear and at 
 
 ### Rules for Check
 
-- First Rungs receives nothing. The request arrives in the part of the link that browsers never send to a server. The mentor's key and answers stay in their browser, and the result leaves as a link to the family's app.
+- First Rungs receives nothing about the learner. The request arrives in the part of the link that browsers never send to a server. The mentor's key and answers stay in their browser, and the result leaves as a link to the family's app. First Rungs keeps a receipt: the mentor's account, the day and a fingerprint (below).
 - The mentor sees the nickname and the can-dos the parent chose, and nothing else. The app finds no mentors and carries no messages.
-- No sign-in. The mentor says they are 18 or older and know the field. Above rung 30 they also say they are not the learner's parent or caregiver.
+- A mentor opens a check and answers every card without signing in. Signing needs an account, asked for with the answers already saved on the phone. The mentor says they are 18 or older and know the field. Above rung 30 they also say they are not the learner's parent or caregiver.
 - Every can-do with a Safety Gate asks for the gate to be confirmed, on every check and for both answers.
 - The parent accepts or refuses the result in their own app. Once it has arrived, the mentor's phone forgets it. A request that expires is forgotten too.
+
+### Accounts and receipts
+
+Ruled on 28 Dec 2026. The rules are in [MENTOR-CHECKS.md section 19](MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts) and `site/app/receipts.js`.
+
+- One account for each adult who works on First Rungs: contributor, mentor, Ladder Maintainer, Lead Maintainer. A role is something an account gains, never a second account. Parents have none.
+- Sign-in is a link sent by email. There is no password.
+- An account holds nothing about a learner, and nothing about a check beyond its receipts. Only the mentor sees their own list of receipts.
+- A mentor can withdraw a check. The receipt stays, marked, and the family's app sees that.
+- A mentor can close the account. Receipts then keep the day and the fingerprint, without a name.
+- The app never says that an account means First Rungs has checked someone's skill or background.
 
 ## Why
 
@@ -55,7 +66,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 ### 2. Getting in
 
-- An email link, with no account and no password, on the design in [PEOPLE.md](PEOPLE.md). Opening the link does nothing until the person presses the button and says they are 18 or older.
+- An account opened by an email link, with no password, on the design in [PEOPLE.md](PEOPLE.md). Opening the link does nothing until the person presses the button and says they are 18 or older.
 - First visit: name, one to three fields, a public evidence link, interests to declare, consent to be credited by name, and agreement to the Code of Conduct, CC BY 4.0 and the rule that nothing about a real child is ever written.
 
 ### 3. The card

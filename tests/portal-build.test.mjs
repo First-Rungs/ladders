@@ -51,5 +51,9 @@ test('no other page links to the portal', { skip: publish }, () => {
   assert.deepEqual(bad, []);
 });
 test('production leaves the portal out until site/portal.json says publish', { skip: publish }, () => {
-  assert.equal(fs.existsSync(path.join(build('production'), 'portal')), false);
+  const live = build('production'), page = (dir, f) => fs.readFileSync(path.join(dir, f, 'index.html'), 'utf8');
+  assert.equal(fs.existsSync(path.join(live, 'portal')), false);
+  // The public pages describe accounts and receipts only where the mentor app is.
+  for (const f of ['privacy', 'terms', 'about', 'parents', 'developers', 'developers/mentor-checks']) assert.doesNotMatch(page(live, f), /receipt|Mentors? .*have accounts/i, f);
+  assert.match(page(live, 'privacy'), /no names, no accounts and nothing that identifies a child/); assert.match(page(preview, 'privacy'), /id="accounts"/); assert.doesNotMatch(page(preview, 'terms'), /No accounts/);
 });

@@ -3,6 +3,7 @@
 // shared with the browser, api/research.js and the tests; the page logic is
 // site/public/js/questionnaire.js and the PDF reports site/public/js/report-pdf.js.
 // Method and sources: docs/QUESTIONNAIRE.md. Apache-2.0.
+import { words, RECEIPT } from './accounts.mjs';
 import { privacyForms } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -169,10 +170,16 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <h2>The six interest types</h2><ul>${TYPES.map((t) => `<li><b>${esc(t.name)}</b> (${esc(t.holland)})</li>`).join('')}</ul>` }));
 
   // ---------- /privacy/ ----------
-  write('privacy', page({ title: 'Privacy', desc: 'What First Rungs keeps and what it never keeps: no names, no accounts, no data that identifies a child.', crumbs: '<a href="/">Home</a>', body: `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft, pending legal review.</strong> This notice is written in plain words and has not yet been reviewed by a lawyer. It may change.</p></div>
-<h1>Privacy</h1><p class="lede">First Rungs holds no names, no accounts and nothing that identifies a child.</p>
+  write('privacy', page({ title: 'Privacy', desc: words('What First Rungs keeps about the adults who help, and what it never keeps: anything that identifies a child.', 'What First Rungs keeps and what it never keeps: no names, no accounts, no data that identifies a child.'), crumbs: '<a href="/">Home</a>', body: `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft, pending legal review.</strong> This notice is written in plain words and has not yet been reviewed by a lawyer. It may change.</p></div>
+<h1>Privacy</h1><p class="lede">${words(`First Rungs holds nothing that identifies a child. It keeps accounts only for the adults who help: mentors, contributors and maintainers.`, `First Rungs holds no names, no accounts and nothing that identifies a child.`)}</p>
 <h2>Visits</h2><p>We count visits with cookieless <a href="https://plausible.io/data-policy">Plausible Analytics</a>, which collects no personal data. Climb Card pages are never counted. More in the <a href="/terms/#privacy">terms of use</a>.</p>
-<h2 id="questionnaire">The parent questionnaire</h2>
+${words(`<h2 id="accounts">Accounts for mentors, contributors and maintainers</h2>
+<ul><li><strong>Who has one.</strong> Adults, 18 or older, who sign checks, review ladders or look after them. Parents and children never have an account with First Rungs.</li>
+<li><strong>What it holds.</strong> Your name and email, and what you choose to add: your fields, your experience, a public link that shows your work, interests to declare, and whether to credit you by name. It also holds the public keys your phones sign with, your suggestions and decisions, and the fields a person has verified you in.</li>
+<li><strong>Receipts.</strong> When you sign a check, First Rungs keeps ${RECEIPT}. It never receives the learner's nickname, your answers, your notes, the ladder or the name of the family's app.</li>
+<li><strong>Who sees it.</strong> Your email and your list of receipts are never published. A family's app that holds a check can ask whether it is genuine. It hears the day and the name on your account.</li>
+<li><strong>If you leave.</strong> You can close your account at any time. Your name, email, keys and details are deleted. Receipts keep the day and the fingerprint without your name, so that a family can still confirm a check. Suggestions already published on GitHub stay there.</li></ul>
+`, '')}<h2 id="questionnaire">The parent questionnaire</h2>
 <ul><li><strong>No names, no birth dates.</strong> The questionnaire asks for an age band and answers about what a child chooses to do. It never asks for a name, school, place or anything else that identifies a child, and has no box to type one.</li>
 <li><strong>Your child numbers stay on your device.</strong> "Child 1" and "Child 2" and their answers are saved in your browser's storage so you can come back. They are never sent to First Rungs. "Forget this child" on the questionnaire page removes them.</li>
 <li><strong>Reports are made on your device.</strong> The one-page and eleven-page reports are made in your browser. Nothing is uploaded to make them.</li>
