@@ -1,0 +1,264 @@
+id: technical-writing
+name: Technical Writing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: technical-writing
+summary: >
+  Writing that helps people understand and use technical things: from telling
+  the steps of an everyday task so someone else can do it, through how-to
+  guides, lab reports, user guides and documentation tested with real readers,
+  to planning, researching and leading the documentation and content systems
+  of an organization at the depth of a master's degree in technical
+  communication.
+why_it_matters: >
+  Every product, machine, medicine and piece of software needs instructions
+  and explanations that people can trust. AI tools now draft, reword and
+  reformat text in seconds, so the technical writers who climb are the ones
+  who find out what users need, get the facts right with the people who build
+  the product, design how information is organized and judge whether a draft,
+  human or machine, is accurate and safe to publish.
+who_masters:
+  summary: >
+    People who master technical writing tend to keep looking for better ways
+    to explain a thing, and keep asking how it works until they could teach it.
+    They check every step and term, finish documentation on the product's
+    schedule, and start writing before every detail is settled, adjusting as
+    the product changes. The work is orderly and creative at once, with an
+    investigative side, and it rewards independence and the sense of a job
+    done well. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 30 the learner chooses between a list, a table and a diagram for the same content, at rung 50 rewrites a guide after watching readers struggle with it, and at rung 90 designs templates and workflows that change how a whole team writes."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner works out why a reader got stuck on one step, at rung 40 interviews someone who knows a process well, and at rung 70 learns a product from its specifications and builders well enough to answer a new user's questions."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 20 the learner starts every step with an action word, at rung 70 applies a published style guide and terminology list consistently and checks an AI-drafted procedure step by step against the real product."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 40 the learner finishes a user guide with a troubleshooting section, at rung 70 delivers accurate first drafts on deadline, and at rung 80 updates a product area's documentation and release notes with every release."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 60 the learner weighs conflicting review comments, at rung 70 drafts from what the experts know so far and marks what is still open, and at rung 80 keeps documentation right while a product is still changing."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3042.00, 27-3041.00, 27-3043.00, 25-9031.00, 15-1255.00, 13-1041.07]
+workforce_entry:
+  rung: 70
+  roles: ["junior technical writer", "documentation specialist", "technical writer apprentice"]
+  basis:
+    method: credential
+    note: "Rung 70 is where the learner is first ready to be paid to write a product's documentation under a senior writer: learning the product from its experts, applying a style guide, drafting on deadline and checking every step, with a tested portfolio to show. The Department of Labor's Technical Writer apprenticeship (RAPIDS 3037), whose apprentices interview subject-matter experts and develop documentation under supervision, opens at this rung; many employers hire with a bachelor's degree, which is rung 80."
+    sources:
+      - title: "New National Occupational Framework apprenticeable occupation: Technical Writer (Bulletin 2024-98)"
+        publisher: "U.S. Department of Labor, Office of Apprenticeship"
+        url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-98%20New%20NOF%20Technical%20Writer_0.docx"
+      - title: "Technical Writers (27-3042.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/27-3042.00
+scope: >
+  Technical writing and technical communication: instructions, procedures,
+  user guides and manuals, online help and knowledge bases, developer and API
+  documentation, lab and technical reports, proposals, specifications and
+  standard operating procedures, release notes, and specialist documents such
+  as medical and regulatory writing. It covers audience and task analysis,
+  plain language, document design and visuals (diagrams, screenshots, tables
+  and charts), accessibility, the kinds of documentation (tutorial, how-to,
+  reference and explanation), topic-based and structured authoring,
+  docs-as-code workflows, information architecture, preparing content for
+  translation, usability testing of documentation, working with
+  subject-matter experts and reviewers, content strategy, documentation
+  metrics and the responsible use of AI writing tools. The bottom rungs use
+  household tasks, building toys and science fair reports; the middle rungs
+  use club and team guides, Science Olympiad's "Write It Do It" event in the
+  years it runs, high school and first-year college writing and open source
+  documentation; the top rungs follow the Department of Labor's Technical
+  Writer apprenticeship, bachelor's and master's programs in technical
+  communication and the specialist credentials of medical writing.
+  Automation check: AI tools now draft, reword, check grammar and reformat
+  routinely, so no can-do asks only for those. From rung 50 the can-dos ask
+  the learner to check AI drafts against the real task (50), take
+  responsibility for checked drafts (70), set the rules for AI use in a team's
+  workflow (90) and judge new tools on evidence of what helps users (100).
+  Neighbouring ladders: Writing owns writing as a craft across forms and what
+  a master writer can do across them; this ladder deepens the technical forms
+  and does not repeat its can-dos. Editing and Publishing owns editing other
+  people's work for publication and the publishing business; UX Design owns
+  interface design, user research as its own field and the words inside an
+  interface, and overlaps on purpose with this ladder's usability testing of
+  documentation; Software Development owns writing code; Translation and
+  Interpreting owns carrying meaning between languages; Regulatory Affairs and
+  Compliance owns regulatory strategy and submissions, while this ladder
+  writes the documents; Journalism owns reporting the news; Marketing owns
+  persuasive copy; Research and Citation owns a student's own research
+  practice. No skill ladder counts toward a rung yet; Keyboarding supports
+  the lower rungs.
+  Safety: interviews with people outside the family (40) use the approved
+  Broadcasting and Podcasting rung 25 gate word for word; paid documentation
+  work for clients while a minor (70) uses the approved Illustration rung 70
+  commissions gate word for word. Parent notes cover testing guides with
+  readers (50), AI tools (50, the Computer Science rung 30 note word for
+  word), open source accounts (60, the Software Development rung 50 note word
+  for word), a public portfolio (70, the Web Development rung 20 note word for
+  word) and confidential product information in a first job (70). No new
+  Safety Gate.
+  Placement: the field has no license. College technical writing courses sit
+  at 60; the first job, the Technical Writer apprenticeship (RAPIDS 3037) and
+  tekom's first-level certificate at 70; a bachelor's degree in technical or
+  professional communication and AMWA's Essential Skills certificate at 80; a
+  graduate certificate in technical communication, tekom's advanced
+  certificate and AMWA's Medical Writer Certified credential at 90; and 100 is
+  a highly capable graduate of a master's program in technical communication
+  (the University of Minnesota's MS in Technical Communication is one
+  example). The Society for Technical Communication's CPTC certification is
+  not mapped: the Society announced in January 2025 that it was closing, and
+  no current holder of the certification was confirmed this run.
+  Beyond 100 (a note, not a rung): directing documentation and content
+  strategy for a large company or government, many years of specialist
+  practice such as leading medical writing for drug development, doctoral
+  research and teaching in technical communication, and shaping international
+  standards for user documentation.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [writing, keyboarding, research-and-citation]
+  feeds: [editing-and-publishing, ux-design, regulatory-affairs-and-compliance, software-development]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad, "Write It Do It" (Division B), regional placing
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/write-it-do-it-b
+    note: About this rung for middle school teams, in the years the event is on the slate (one partner writes a description of a built object and the other builds it from the writing alone). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, "Write It Do It" (Division C), regional or state placing
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/write-it-do-it-c
+    note: About this rung for high school teams, in the years the event runs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP English Language and Composition, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-english-language-and-composition
+    note: About this rung, as Writing places it; the course covers rhetoric and argument, so the technical can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: College course in technical and professional writing, passed
+    issuer: Colleges and universities
+    rung: 60
+    url: https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/index.html
+    note: About this rung; the link is Purdue University's Online Writing Lab section on professional and technical writing, which covers the genres such a course teaches. Proposal until a maintainer confirms.
+  - credential: Technical Writer registered apprenticeship (RAPIDS 3037), admission
+    issuer: U.S. Department of Labor, Office of Apprenticeship, through registered sponsors
+    rung: 70
+    url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-98%20New%20NOF%20Technical%20Writer_0.docx"
+    note: About this rung for admission; the national framework (Bulletin 2024-98, July 2024) sets time-based programs at 2,500 hours, hybrid programs at 2,500 to 3,000 hours and competency-based programs at about a year and a quarter. Proposal until a maintainer confirms.
+  - credential: tekom first-level certificate in technical communication (TCTrainNet)
+    issuer: tekom Europe
+    rung: 70
+    url: https://www.tcworld.info/e-magazine/education-and-training/tekom-technical-communication-training-and-certification-an-insider-report-610
+    note: About this rung; an introductory certificate for new technical communicators that ends in an exam across the field's basic competencies. Proposal until a maintainer confirms.
+  - credential: Technical Writer registered apprenticeship (RAPIDS 3037), completion
+    issuer: U.S. Department of Labor, Office of Apprenticeship, through registered sponsors
+    rung: 80
+    url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-98%20New%20NOF%20Technical%20Writer_0.docx"
+    note: About this rung on completion, beside a bachelor's degree. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in technical or professional communication, with a portfolio or internship
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.onetonline.org/link/summary/27-3042.00
+    note: About this rung; the link is O*NET's profile of technical writers, a Job Zone Four occupation for which most hires hold a bachelor's degree. Degrees in English, communication, engineering or a science with technical writing coursework and a portfolio sit here too. Proposal until a maintainer confirms.
+  - credential: AMWA Certificate in Essential Skills
+    issuer: American Medical Writers Association
+    rung: 80
+    url: https://www.amwa.org/page/Essential_Skills
+    note: About this rung on the medical writing path; seven self-study workbooks, each with a quiz. amwa.org refuses automated requests, so the page was read through AMWA's own blog this run. Proposal until a maintainer confirms.
+  - credential: Graduate certificate in technical communication (example, University of Minnesota)
+    issuer: Accredited universities (example, University of Minnesota)
+    rung: 90
+    url: https://online.umn.edu/technical-communication-certificate
+    note: About this rung; the core courses of a master's program without the electives and capstone. One example, not the standard. Proposal until a maintainer confirms.
+  - credential: tekom advanced certificate in technical communication (TCTrainNet)
+    issuer: tekom Europe
+    rung: 90
+    url: https://www.tcworld.info/e-magazine/education-and-training/tekom-technical-communication-training-and-certification-an-insider-report-610
+    note: About this rung; offered to experienced practitioners. Proposal until a maintainer confirms.
+  - credential: Medical Writer Certified (MWC)
+    issuer: American Medical Writers Association
+    rung: 90
+    url: https://www.amwa.org/page/MWC
+    note: About this rung on the medical writing path; it asks for at least two years of paid medical writing work and an exam. amwa.org refuses automated requests, so eligibility was read through AMWA's own blog this run. Proposal until a maintainer confirms.
+  - credential: Master's degree in technical communication (example, University of Minnesota MS in Technical Communication)
+    issuer: Accredited universities (example, University of Minnesota)
+    rung: 100
+    url: https://cla.umn.edu/writing-studies/graduate/professional-programs/ms-technical-communication
+    note: About this rung; thirty credits with core courses in information design, usability, digital writing and editing, a specialty and a capstone with a professional portfolio. One example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: MS in Technical Communication, program requirements
+    publisher: University of Minnesota, Department of Writing Studies
+    url: https://cla.umn.edu/writing-studies/graduate/professional-programs/ms-technical-communication
+    used_for: one worked example, not the standard, of master's outcomes used to define rung 100 and check rung 90 (information design, usability and human factors, writing with digital technologies, editing and style, a specialty such as medical writing or UX, and a capstone with a portfolio); no wording reused
+  - title: Technical Communication certificate
+    publisher: University of Minnesota
+    url: https://online.umn.edu/technical-communication-certificate
+    used_for: rung 90 (graduate certificate built from the master's core courses)
+  - title: "New National Occupational Framework apprenticeable occupation: Technical Writer (Bulletin 2024-98)"
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-98%20New%20NOF%20Technical%20Writer_0.docx"
+    used_for: rungs 70 and 80 and workforce_entry (RAPIDS 3037, O*NET-SOC 27-3042.00, term lengths, duties such as conferring with stakeholders and interviewing subject-matter experts); summarized, never copied
+  - title: Technical Writers, 27-3042.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/27-3042.00
+    used_for: rungs 60 to 100, who_masters and workforce_entry
+  - title: tekom technical communication training and certification, an insider report
+    publisher: tcworld (tekom Europe)
+    url: https://www.tcworld.info/e-magazine/education-and-training/tekom-technical-communication-training-and-certification-an-insider-report-610
+    used_for: rungs 70 and 90 (TCTrainNet's first-level and advanced certificates)
+  - title: Certificate vs. Certification, which path is right for you?
+    publisher: American Medical Writers Association
+    url: https://blog.amwa.org/certificate-vs-certification-which-path-is-right-for-you
+    used_for: rungs 80 and 90 (the Essential Skills certificate and the Medical Writer Certified eligibility of two years of paid medical writing)
+  - title: "ISO/IEC/IEEE 26514:2022, Systems and software engineering: design and development of information for users"
+    publisher: International Organization for Standardization
+    url: https://www.iso.org/standard/77451.html
+    used_for: rung 90 (cited by name as the international standard for user documentation; its text was not read or used)
+  - title: "Write It Do It event (Divisions B and C)"
+    publisher: Science Olympiad
+    url: https://www.soinc.org/write-it-do-it-c
+    used_for: rungs 30 to 50 (a team of two in which one rebuilds a hidden model using nothing but the other's written account of it)
+  - title: Society for Technical Communication (STC) shutting down
+    publisher: Eric Holscher (Write the Docs co-founder), blog
+    url: https://ericholscher.com/blog/2025/jan/29/society-for-technical-communication/
+    used_for: the decision not to map the STC's CPTC certification
+  - title: Technical Writing courses
+    publisher: Google for Developers
+    url: https://developers.google.com/tech-writing
+    used_for: checking the knowledge placed at rungs 40 to 70 against a free professional course; no wording reused
+  - title: Diátaxis, a systematic approach to technical documentation authoring
+    publisher: Daniele Procida
+    url: https://diataxis.fr/
+    used_for: "rung 50 and up (the four kinds of documentation: tutorials, how-to guides, reference and explanation); named, never copied"
+  - title: Write the Docs documentation guide
+    publisher: Write the Docs
+    url: https://www.writethedocs.org/guide/
+    used_for: rungs 60 to 80 (docs-as-code, documentation in open source, measuring documentation)
+  - title: Plain language guides
+    publisher: Digital.gov (U.S. General Services Administration)
+    url: https://digital.gov/guides/plain-language
+    used_for: rung 40 (plain language principles)
+  - title: Writing for web accessibility
+    publisher: W3C Web Accessibility Initiative
+    url: https://www.w3.org/WAI/tips/writing/
+    used_for: "rung 40 (accessible writing: headings, alternative text, link text)"
+  - title: Broadcasting and Podcasting, Illustration, Computer Science, Software Development and Web Development ladders (Safety Gates and parent notes)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/broadcasting-and-podcasting/
+    used_for: the Safety Gates reused word for word (Broadcasting and Podcasting rung 25, Illustration rung 70) and the parent notes reused word for word (Computer Science rung 30, Software Development rung 50, Web Development rung 20)
+license: CC-BY-4.0

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (28 Dec 2026)
+- Scope: Creative Writing, Journalism, Technical Writing and Editing and Publishing now exist, so the scope says they have their own deeper ladders instead of "will have". No can-do changed.
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable writer with an MFA, or a professional writer and editor with published work in more than one form, can do at the start of a career.
 - Eleven rungs, 0 to 100 by tens, 60 can-dos. Rung titles: 0 Tells it so it can be written down; 10 Writes their own words; 20 Writes a whole short piece; 30 Writes for a reason and a reader; 40 Writes in paragraphs and revises; 50 Writes the main forms well; 60 Writes at college level; 70 Writes for readers beyond school; 80 Writes and edits to a professional standard; 90 Shapes long work; 100 Writes as a master of the craft.
