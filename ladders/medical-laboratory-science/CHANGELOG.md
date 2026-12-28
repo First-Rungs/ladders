@@ -1,5 +1,9 @@
 # Changelog — Medical Laboratory Science
 
+## 1.0.2 — 27 Dec 2026
+
+- Scope: the science of microbes outside the clinic (research, industry, food, water and the environment) now points to the new Microbiology field ladder (`microbiology`); clinical microbiology testing stays here. No can-do changed.
+
 ## 1.0.1 — 24 Dec 2026
 
 - Scope: research genetics now points to the new Genetics and Molecular Biology field ladder beside Biology and Chemistry; clinical molecular and cytogenetic testing stays here. No can-do changed.

@@ -3,7 +3,7 @@ name: Food Science
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: food-science
 summary: >
   The science and technology of food: what food is made of and how it changes,
@@ -65,6 +65,7 @@ scope: >
   food behaves as it does and how it is made safely at scale), Nutrition (what
   food does in the body and eating well; this ladder sets no diet or body
   goals), Chemistry and Biology (general science, with their own lab gates),
+  Microbiology (microbes as a science, in food and beyond),
   Food Safety and Handling (the reference ladder for retail food handler and
   manager certificates under the FDA Food Code) and Food Preservation (home
   canning, drying and fermenting from tested recipes, with its own canner

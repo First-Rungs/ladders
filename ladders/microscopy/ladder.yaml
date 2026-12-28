@@ -3,10 +3,10 @@ name: Microscopy
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: Seeing the small living world clearly and honestly, from a hand lens and stereo microscope to focusing a compound light microscope, making wet mounts of pond water, staining and comparing plant, animal and protist cells at a school lab bench, and measuring and photographing cells with an accurate scale.
 why_it_matters: The microscope is where most young people first meet cells and the crowded life in a drop of pond water. Careful looking, drawing to scale and honest images are habits every biologist, clinician, lab technician and materials scientist relies on, and they are the part an image-recognition tool cannot do for the learner.
-scope: 'Light microscopy for school and club science: hand lenses, stereo (dissecting) and handheld digital microscopes, the parts and care of a compound light microscope, focusing from low to high power, magnification, field of view and resolution, plain water wet mounts, pond-water microorganisms, simple stains (iodine, methylene blue) in a school lab, plant, animal and protist cells, mitosis on prepared slides, biological drawing to scale, measuring with an eyepiece scale and stage micrometer, digital imaging with a scale bar and honest image handling, and checking AI image identification against a key. Electron microscopy is named, not practiced. Rungs 1 to 3 can happen at home or in a club with a hand lens, a student microscope, prepared slides and plain water wet mounts, with an adult; stains, blades and lab specimens wait for rung 4, which sits behind the existing lab Safety Gate (Lab Safety and Technique rung 5, the same gate as Biology rung 35 and Chemistry rung 25), and no new gate is written here. Microbes are never cultured at home. Cell biology beyond what the microscope shows, genetics, evolution and field surveys belong to the Biology field ladder; plant tissues and keys to Botany and Plant Science; bench safety to Lab Safety and Technique. The ladder counts toward no field rung, because no single field rung is fully met: its top rung meets Biology rung 40 head-1 (cells, their parts and how they divide) and hands-1 (wet mount, low to high power, drawing to scale), but not that rung''s genetics, natural selection, field survey and dissection can-dos; rung 1 meets Biology rung 20 hands-2 and Botany and Plant Science rung 10 hands-2 (a hand lens and a sketch), which sit beside content can-dos this ladder does not teach.'
+scope: 'Light microscopy for school and club science: hand lenses, stereo (dissecting) and handheld digital microscopes, the parts and care of a compound light microscope, focusing from low to high power, magnification, field of view and resolution, plain water wet mounts, pond-water microorganisms, simple stains (iodine, methylene blue) in a school lab, plant, animal and protist cells, mitosis on prepared slides, biological drawing to scale, measuring with an eyepiece scale and stage micrometer, digital imaging with a scale bar and honest image handling, and checking AI image identification against a key. Electron microscopy is named, not practiced. Rungs 1 to 3 can happen at home or in a club with a hand lens, a student microscope, prepared slides and plain water wet mounts, with an adult; stains, blades and lab specimens wait for rung 4, which sits behind the existing lab Safety Gate (Lab Safety and Technique rung 5, the same gate as Biology rung 35 and Chemistry rung 25), and no new gate is written here. Microbes are never cultured at home. Cell biology beyond what the microscope shows, genetics, evolution and field surveys belong to the Biology field ladder; plant tissues and keys to Botany and Plant Science; bench safety to Lab Safety and Technique. The ladder counts toward Microbiology rung 20 (three of its five can-dos: why microbes and viruses need or escape a microscope, a focused wet mount drawn to scale, and honest records), and the last rung lists which can-dos are met. It counts toward no other field rung, because no other single field rung is fully met: its top rung meets Biology rung 40 head-1 (cells, their parts and how they divide) and hands-1 (wet mount, low to high power, drawing to scale), but not that rung''s genetics, natural selection, field survey and dissection can-dos; rung 1 meets Biology rung 20 hands-2 and Botany and Plant Science rung 10 hands-2 (a hand lens and a sketch), which sit beside content can-dos this ladder does not teach.'
 rungs:
 - slug: looking-closer
   name: Looking Closer
@@ -18,7 +18,9 @@ rungs:
   name: Stained Cells at the Lab Bench
 - slug: measuring-and-imaging
   name: Measuring and Imaging Cells
-counts_toward: []
+counts_toward:
+- ladder: microbiology
+  rung: 20
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -29,6 +31,7 @@ related_ladders:
   feeds:
   - biology
   - botany-and-plant-science
+  - microbiology
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

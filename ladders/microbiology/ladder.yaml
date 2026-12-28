@@ -1,0 +1,266 @@
+id: microbiology
+name: Microbiology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: microbiology
+summary: >
+  Understanding and working with microbes (bacteria, archaea, fungi, protists
+  and viruses): from watching yeast raise a balloon and seeing pond life under
+  a microscope, through growing, staining, counting and identifying cultures
+  safely in a lab, to planning and leading original research on microbial
+  physiology, genetics, ecology and disease at the depth of a master's degree.
+why_it_matters: >
+  Microbes make food and medicines, clean water, recycle the nutrients in soil
+  and cause the infections that antibiotic resistance makes harder to treat.
+  Instruments, sequencing pipelines and AI now identify and count microbes
+  faster than any person, so the microbiologists who climb are the ones who
+  ask the right question, work safely with living cultures, judge whether a
+  machine's answer is right and explain what the results mean.
+who_masters:
+  summary: >
+    People who master microbiology tend to check every label, count and step,
+    because an unlabelled plate or a skipped control can waste weeks or put
+    others at risk. They finish what they start, keep asking why a microbe
+    behaves as it does, record results exactly as they happened and think
+    before they act around living cultures. The work is investigative first,
+    hands-on second, with an orderly side, and it rewards achievement and the
+    freedom to pursue a question of one's own. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 30 the learner labels and tapes every plate, at rung 40 counts only the plate in the countable range and checks the working, and at rung 70 records every step and sample so another person could repeat the work."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 20 the learner keeps the yeast test going to the last measurement, at rung 70 follows a written procedure to the last step, and at rung 80 carries an independent project through to a finished thesis."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner works out why only the sugar bottle's balloon fills, at rung 60 explains why a microbe's metabolism decides where it can live, and at rung 90 states a new hypothesis that fills a gap in published work."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 20 the learner writes that nothing was seen when nothing was seen, at rung 40 reports both counts when two plates disagree, and at rung 70 reports a contamination at once even when it means repeating the work."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 0 the learner asks an adult before touching mould, at rung 30 never opens a plate of grown cultures outside the lab's rules, and at rung 90 weighs biosafety and possible misuse of a research plan before work starts."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1022.00, 19-4021.00, 19-1042.00, 19-4013.00, 19-1029.02, 25-1042.00]
+workforce_entry:
+  rung: 70
+  roles: ["microbiology laboratory technician", "quality control microbiology technician", "research technician"]
+  basis:
+    method: credential
+    note: "Rung 70 is where the learner is first hired into a microbiology lab's own work: following procedures exactly, keeping strains pure, working at biosafety level 2 after training and reporting problems at once. The entry credentials that sit here are a community college biotechnology or laboratory science certificate or associate degree and England's level 3 Laboratory technician apprenticeship (ST0248). Many microbiology technicians are hired with a bachelor's degree, which is rung 80; Biology and Genetics and Molecular Biology place their research technician at 70 for the same reason."
+    sources:
+      - title: "Biological Technicians (19-4021.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4021.00
+      - title: "Laboratory technician (level 3), ST0248"
+        publisher: "Skills England"
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0248-v1-3
+      - title: "Microbiologists (19-1022.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-1022.00
+scope: >
+  The science of microbes in research, industry, food, water and the
+  environment: what bacteria, archaea, fungi, protists and viruses are and
+  how they differ; microscopy and staining; culture, sterile technique,
+  counting and identification; microbial growth, metabolism and physiology;
+  microbial genetics and genomics, including gene sharing and antibiotic
+  resistance; virology; immunology foundations; microbial ecology in soil,
+  water and hosts; applied, food, industrial and environmental microbiology,
+  including quality control microbiology; biosafety and biosecurity; and
+  experimental design, statistics, reading research and communicating it.
+  The bottom rungs use yeast, kitchen ferments from tested recipes, pond
+  water and a student microscope; the middle rungs use school labs,
+  Science Olympiad's "Microbe Mission" event in the years it runs and the
+  Regeneron ISEF Microbiology category; the top rungs follow the American
+  Society for Microbiology's curriculum guidelines, a bachelor's and a
+  master's degree in microbiology, England's laboratory apprenticeships and
+  the Science Council registers.
+  Neighbouring ladders: Medical Laboratory Science owns testing patient
+  specimens, clinical microbiology diagnostics included; Biology owns general
+  biology across scales; Genetics and Molecular Biology owns gene-level and
+  molecular work in general; Public Health owns disease patterns in
+  populations and outbreak response; Fermentation and Brewing owns making
+  fermented foods and drinks; Food Science owns food as a whole;
+  Bioinformatics owns building analysis methods for biological data. This
+  ladder uses them for microbes and does not repeat their can-dos.
+  Microscopy (skill) counts toward rung 20 (three of five can-dos); Lab
+  Safety and Technique (skill) and the approved Biology rung 35 gate come
+  before rung 30. No microbes are cultured at home at any rung. Rungs 0 to
+  20 use only food-grade materials, yeast, kitchen ferments from a tested
+  recipe and pond water an adult chooses; rungs 30 to 60 culture only
+  harmless strains a teacher chooses, at biosafety level 1, with level 2 work
+  only in a level 2 lab under a qualified scientist with committee approval;
+  from rung 70 work follows the institution's biosafety training and rules.
+  Safety Gates reuse approved wording word for word: Microscopy Wet Mounts
+  and Pond Life at 20; Biology rung 35 (bench and biosafety rule) and
+  Chemistry rung 25 at 30 to 60; Biology rung 70 at 70 to 100 (at 70 with
+  one added autoclave sentence, held for Jordan).
+  Placement: microbiology is not a licensed field for most work. A community
+  college certificate or associate degree, the level 3 Laboratory technician
+  apprenticeship and the RSciTech register sit at 70 with the first job; the
+  bachelor's degree with a research project, the Technologist in
+  Microbiology M(ASCP) (clinical path, as on Medical Laboratory Science),
+  the level 6 Laboratory scientist degree apprenticeship and the RSci
+  register at 80; the Specialist in Microbiology SM(ASCP) at 90; and 100 is a
+  highly capable master's graduate in microbiology who has completed a
+  research thesis.
+  Beyond 100 (a note, not a rung): a doctorate and an independent research
+  program, Chartered Scientist (CSci) registration after years of practice,
+  board certification in medical or public health microbiology (the American
+  Board of Medical Microbiology, which needs a doctorate), directing a
+  biosafety program, and setting a field's direction.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, chemistry, microscopy, lab-safety-and-technique]
+  feeds: [medical-laboratory-science, genetics-and-molecular-biology, public-health, food-science, fermentation-and-brewing, bioinformatics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad, "Microbe Mission" (Division B), regional placing
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/node/601
+    note: About this rung for middle school knowledge of microbes and lab methods, in the years the event is on the slate (it has 2025 rules for Divisions B and C). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, "Microbe Mission" (Division C), regional or state placing
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/node/601
+    note: About this rung for high school knowledge, in the years the event runs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, in the Microbiology category
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/microbiology/
+    note: About this rung for a student-designed, review-approved microbiology project (the category covers bacteria, viruses, fungi, simple eukaryotes and antimicrobial substances). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP Biology, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-biology
+    note: About this rung, as on Biology and Genetics and Molecular Biology; the course covers general biology, so the microbiology can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: IB Diploma Programme Biology, higher level
+    issuer: International Baccalaureate
+    rung: 60
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/biology/
+    note: About this rung, beside AP Biology. ibo.org refuses automated requests, so the page was not read this run. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF finalist, in the Microbiology category
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/microbiology/
+    note: About this rung, as Biology places ISEF finalists; many finalist projects are done in research labs. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Laboratory technician apprenticeship, level 3 (ST0248), completion
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0248-v1-3
+    note: About this rung; England's level 3 apprenticeship (typically two years) for laboratory technicians and assistants in any sector, microbiology labs included. Proposal until a maintainer confirms.
+  - credential: Community college biotechnology or laboratory science certificate or associate degree
+    issuer: Community and technical colleges
+    rung: 70
+    url: https://innovatebio.org/
+    note: About this rung, as Genetics and Molecular Biology places it; the link is the U.S. national biotechnology education center that lists such programs. Proposal until a maintainer confirms.
+  - credential: Registered Science Technician (RSciTech)
+    issuer: Science Council, through a licensed body such as the Royal Society of Biology
+    rung: 70
+    url: https://sciencecouncil.org/your-career-in-science/science-council-professional-registration/how-to-apply-for-professional-registration/
+    note: About this rung; the Science Council asks for a relevant level 3 qualification or equivalent learning and at least a year of recent, relevant work. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in microbiology, with an independent research project or thesis
+    issuer: Accredited universities
+    rung: 80
+    url: https://asm.org/guideline/asm-curriculum-guidelines-for-undergraduate-microb
+    note: About this rung when it includes an independent research project; the link is the American Society for Microbiology's curriculum guidelines for undergraduate microbiology (fundamental statements and scientific thinking and laboratory skills), which many programs follow. Proposal until a maintainer confirms.
+  - credential: Technologist in Microbiology, M(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification
+    rung: 80
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/M
+    note: About this rung on the clinical path, as Medical Laboratory Science places the categorical certifications; it asks for a bachelor's degree and clinical laboratory training or experience. ASM and ASCP offer it together. ascp.org refuses automated requests, so the page was not read this run. Proposal until a maintainer confirms.
+  - credential: Laboratory scientist (degree) apprenticeship, level 6 (ST0626), completion
+    issuer: Skills England
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0626-v1-2
+    note: About this rung; England's degree apprenticeship for laboratory scientists in the life, chemical, analytical and research disciplines (microbiology is one accepted degree subject), with a shortened route to Registered Scientist. Proposal until a maintainer confirms.
+  - credential: Registered Scientist (RSci)
+    issuer: Science Council, through a licensed body such as the Royal Society of Biology
+    rung: 80
+    url: https://sciencecouncil.org/your-career-in-science/science-council-professional-registration/how-to-apply-for-professional-registration/
+    note: About this rung; the Science Council asks for a relevant level 5 qualification or equivalent learning and at least two years of recent, relevant work. Proposal until a maintainer confirms.
+  - credential: Specialist in Microbiology, SM(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification
+    rung: 90
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/SM
+    note: About this rung on the clinical path, as Medical Laboratory Science places the ASCP specialist certifications; it asks for further degrees or years of clinical microbiology experience. Proposal until a maintainer confirms.
+  - credential: Master of Science in microbiology with a research thesis (example, University of New Hampshire Microbiology M.S.)
+    issuer: Accredited universities (example, University of New Hampshire)
+    rung: 100
+    url: https://catalog.unh.edu/graduate/programs-study/microbiology/microbiology-ms/
+    note: About this rung for a research (thesis) master's; course-only master's degrees sit lower. The University of New Hampshire's program (thirty credits with a thesis, a defence and a manuscript submitted to a journal) is one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Microbiology (M.S.), program requirements and student learning outcomes
+    publisher: University of New Hampshire
+    url: https://catalog.unh.edu/graduate/programs-study/microbiology/microbiology-ms/
+    used_for: one worked example, not the standard, of research master's outcomes used to define rung 100 and check rung 90 (knowledge of microbiology and a research specialty, critical reading of research, designing and interpreting research, lab safety and specialized methods, communicating to scientists and the public); no wording reused
+  - title: ASM Curriculum Guidelines for Undergraduate Microbiology (2024 update)
+    publisher: American Society for Microbiology
+    url: https://asm.org/guideline/asm-curriculum-guidelines-for-undergraduate-microb
+    used_for: rungs 50 to 80 (fundamental statements broadened from bacteria to all microbes, scientific thinking skills and laboratory skills of a microbiology degree); summarized by topic, never copied
+  - title: National Registry of Certified Microbiologists
+    publisher: American Society for Microbiology
+    url: https://asm.org/certifications/national-registry-of-certified-microbiologists
+    used_for: confirming that the NRCM has phased out its exams and takes no new applications, so it is not mapped to a rung; and that ASM and ASCP offer the M(ASCP) and SM(ASCP) clinical microbiology credentials
+  - title: Microbiology category, Regeneron ISEF categories and subcategories
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/microbiology/
+    used_for: rungs 50 and 70 (the category and its subcategories, such as antimicrobials and antibiotics, applied microbiology and bacteriology)
+  - title: Potentially Hazardous Biological Agents rules
+    publisher: Society for Science (Regeneron ISEF)
+    url: https://www.societyforscience.org/isef/international-rules/potentially-hazardous-biological-agents/
+    used_for: rungs 30 to 50 (review before work with microbes, biosafety level 1 in school labs, no culturing at home), as cited by Biology rung 35
+  - title: '"Microbe Mission" event'
+    publisher: Science Olympiad
+    url: https://www.soinc.org/node/601
+    used_for: rungs 40 and 50 (a team event on microbes for Divisions B and C, with 2025 rules; it rotates on and off the event slate)
+  - title: Laboratory technician (level 3), ST0248
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0248-v1-3
+    used_for: rung 70 and workforce_entry (level 3, typically two years, typical titles laboratory technician and laboratory assistant)
+  - title: Laboratory scientist (degree), ST0626
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0626-v1-2
+    used_for: rung 80 (level 6 degree apprenticeship linked to Registered Scientist; version 1.0 read, version 1.2 is the current approved version)
+  - title: How to apply for professional registration (RSciTech, RSci, CSci)
+    publisher: Science Council
+    url: https://sciencecouncil.org/your-career-in-science/science-council-professional-registration/how-to-apply-for-professional-registration/
+    used_for: rungs 70 and 80 and the Beyond 100 note (qualification level and years of work each register asks for)
+  - title: Tiny Earth
+    publisher: University of Wisconsin-Madison, Wisconsin Institute for Discovery
+    url: https://tinyearth.wisc.edu/
+    used_for: rungs 70 and 80 (a course-based undergraduate research network in which students culture soil bacteria and test them for antibiotics against safe relatives of pathogens)
+  - title: Microbiologists, 19-1022.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/19-1022.00
+    used_for: rungs 70 to 100, who_masters and workforce_entry
+  - title: Biological Technicians, 19-4021.00; Food Science Technicians, 19-4013.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/19-4021.00
+    used_for: rung 70 and workforce_entry (technician and quality control work)
+  - title: Microbiology
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/details/books/microbiology
+    used_for: checking the knowledge placed at rungs 20 to 60 against an introductory college microbiology text (free); no wording reused
+  - title: Laboratory Biosafety Manual, fourth edition
+    publisher: World Health Organization
+    url: https://www.who.int/publications/i/item/9789240011311
+    used_for: rungs 70 to 100 (risk-based biosafety, biological safety cabinets, decontamination and waste)
+  - title: Biology, Chemistry and Microscopy field and skill ladders (Safety Gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/biology/
+    used_for: the Safety Gates reused word for word (Biology rungs 35 and 70, Chemistry rung 25, Microscopy Wet Mounts and Pond Life) and the parent notes reused word for word (Biology rungs 50 and 80, Food Science rung 25)
+license: CC-BY-4.0
