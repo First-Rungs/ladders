@@ -16,6 +16,7 @@ const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
 const MAX_BYTES = 60000;
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/; // ladder IDs; capped at 43 chars so `ladder:<id>` fits GitHub's 50-char label limit
 const CANDO = /^[a-z0-9]+(-[a-z0-9]+)*-(head|hands|heart)-[1-9][0-9]*$/;
+const WAY = /^[a-z0-9]+(-[a-z0-9]+)*$/; // an activity in ways-to-climb/
 const VERDICTS = new Set(['keep', 'change', 'remove']);
 const PITCH = { easy: 'pitched too low', right: 'about right', hard: 'pitched too high' };
 
@@ -71,6 +72,7 @@ export default async function handler(req, res) {
 
   const rungs = Array.isArray(d.rungs) ? d.rungs.slice(0, 40) : [];
   let kept = 0, changed = 0, removed = 0, unreviewed = 0;
+  const ways = { keep: 0, change: 0, remove: 0 };
   const sections = [];
   const written = []; // only the reviewer's own words, for the repeat check
   for (const r of rungs) {
@@ -91,19 +93,34 @@ export default async function handler(req, res) {
       if (verdict === 'keep' && !note) continue;
       lines.push(`- **${verdict.toUpperCase()}** \`${c.id}\`: ${safe(c.text, 400)}${note ? `\n${quote(note)}` : ''}`);
     }
+    // Activities (docs/WAYS-TO-CLIMB.md). Each kept one is named, so maintainers can see which an expert has read.
+    const wayLines = [];
+    for (const w of Array.isArray(r.ways) ? r.ways.slice(0, 40) : []) {
+      if (!w || typeof w !== 'object') continue;
+      const id = clean(w.id, 80);
+      if (!WAY.test(id)) continue;
+      const note = clean(w.note, 2000);
+      if (note) written.push(note);
+      const verdict = w.verdict || (note ? 'change' : '');
+      if (!VERDICTS.has(verdict)) continue;
+      ways[verdict]++;
+      wayLines.push(`- **${verdict.toUpperCase()}** \`${id}\`: ${safe(w.name, 160)}${note ? `\n${quote(note)}` : ''}`);
+    }
     const pitch = PITCH[r.pitch];
     const missing = clean(r.missing, 2000);
     if (missing) written.push(missing);
-    if (!lines.length && !missing && (!pitch || r.pitch === 'right')) continue;
-    sections.push(`### ${safe(r.label, 40)} — ${safe(r.title, 160)}\n${pitch ? `Rung is **${pitch}**.\n` : ''}${lines.join('\n')}${missing ? `\n\n**Missing at this rung:**\n${quote(missing)}` : ''}`);
+    if (!lines.length && !wayLines.length && !missing && (!pitch || r.pitch === 'right')) continue;
+    sections.push(`### ${safe(r.label, 40)} — ${safe(r.title, 160)}\n${pitch ? `Rung is **${pitch}**.\n` : ''}${lines.join('\n')}${missing ? `\n\n**Missing at this rung:**\n${quote(missing)}` : ''}${wayLines.length ? `\n\n**Ways to climb:**\n${wayLines.join('\n')}` : ''}`);
   }
   const overall = clean(d.overall, 6000);
+  const waysReviewed = ways.keep + ways.change + ways.remove;
   const shownName = credit ? safe(name, 120) : 'An expert reviewer (asked not to be named)';
 
   const body = [
     `**Reviewer:** ${shownName}`,
     `**Experience in this field:**\n${quote(expertise)}`,
     `**Summary:** ${kept} kept, ${changed} to change, ${removed} to remove${unreviewed ? `, ${unreviewed} not reviewed (left blank)` : ''}.`,
+    waysReviewed ? `**Ways to climb:** ${ways.keep} kept, ${ways.change} to change, ${ways.remove} to remove.` : '',
     sections.length ? `## By rung\n\n${sections.join('\n\n')}` : '_No rung-level changes suggested._',
     overall ? `## Overall\n\n${quote(overall)}` : '',
     `---\nSent through the review form on firstrungs.org. Ladder Maintainers: reply here; the reviewer's contact details, if they left any, are in the private intake repo. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`,
@@ -119,7 +136,7 @@ export default async function handler(req, res) {
     const issue = await gh(`/repos/${PUBLIC_REPO}/issues`, {
       title: `[Review] ${ladderName} — ${credit ? plain(name, 80) : 'expert reviewer'}`,
       body,
-      labels: ['review', 'from-website', `ladder:${ladder}`],
+      labels: ['review', 'from-website', `ladder:${ladder}`, ...(waysReviewed ? ['ways-to-climb'] : [])],
     });
     if (email || !credit || referredBy) {
       try {
