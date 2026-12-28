@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (28 Dec 2026)
+
+- Credential mapping: ABRSM Music Theory Grade 3 moves from rung 30 to 20, because it tests theory on paper, not composing. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable young composer or songwriter can do at the start of a career, at the level of a strong master's degree in composition or screen scoring: a major work for a large group or a full film or game score at professional quality, defended before a panel, a portfolio with a voice of its own, a fair professional practice, rules for generative tools, and mentoring younger composers.
 - Fourteen rungs: 0 to 100 by tens, plus finer rungs 5, 15 and 25, because most learners will be on the first rungs. Rung titles: 0 Plays with sounds; 5 Makes up little tunes; 10 Shapes a short piece; 15 Writes a tune down; 20 Composes with a plan; 25 Puts a tune over chords; 30 Finishes and shares an original piece; 40 Writes for a small group; 50 Composes and arranges with style; 60 Ready to apply for a composition degree; 70 Studies composition seriously, in college or its equal; 80 Graduates as a composition or songwriting major; 90 Composes at graduate depth; 100 Composes at master level.

@@ -3,7 +3,7 @@ name: Botany and Plant Science
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: botany-and-plant-science
 summary: >
   Understanding and investigating plants, from noticing that a dandelion has
@@ -124,9 +124,9 @@ credential_crosswalk:
     note: About this rung for knowledge across natural resource areas, matching Ecology and Wildlife Biology 60. Proposal until a maintainer confirms.
   - credential: Regeneron ISEF finalist, Plant Sciences category
     issuer: Society for Science
-    rung: 70
+    rung: 60
     url: https://www.societyforscience.org/isef/
-    note: About this rung, matching Biology 70; the field season can-do needs its own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+    note: About this rung, as the Animal Sciences category is on Animal Science. Rung 70 is a trusted field or lab technician, which a fair project does not show. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor's degree in botany or plant biology
     issuer: Accredited universities
     rung: 80
@@ -189,7 +189,7 @@ sources:
   - title: Regeneron International Science and Engineering Fair
     publisher: Society for Science
     url: https://www.societyforscience.org/isef/
-    used_for: placing science fair credentials at 50 and 70 in the Plant Sciences category, following Biology
+    used_for: placing science fair credentials at 50 and 60 in the Plant Sciences category
   - title: Field Research Safety
     publisher: Cornell University Environment, Health and Safety
     url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety

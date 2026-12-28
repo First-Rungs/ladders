@@ -3,7 +3,7 @@ name: Physics
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: physics
 summary: >
   Understanding how matter, energy, forces, fields, waves and time behave,
@@ -124,9 +124,9 @@ credential_crosswalk:
     note: Division II is for second-year physics students. Award tier names not yet confirmed, as for Division I. About this rung. A proposal until a maintainer confirms.
   - credential: "AP Physics 1: Algebra-Based, score of 4 or 5"
     issuer: College Board
-    rung: 60
+    rung: 50
     url: https://apstudents.collegeboard.org/courses/ap-physics-1
-    note: College Board's equivalent is a first-semester introductory college course in algebra-based physics. Placed at 60 to match the other AP exams on First Rungs ladders (AP Chemistry, AP Biology, AP Calculus AB and BC at 60, score of 4 or 5). It covers only part of rung 60 (no calculus, no thermodynamics); it shows the mechanics and circuits strand. A proposal until a maintainer confirms.
+    note: College Board's equivalent is a first-semester introductory college course in algebra-based physics. Placed at 50, below the other AP Physics exams, because it has no calculus, fields or thermodynamics, which rung 60 asks for. The investigation can-dos need their own evidence. A proposal until a maintainer confirms.
   - credential: "AP Physics 2: Algebra-Based, score of 4 or 5"
     issuer: College Board
     rung: 60
@@ -198,7 +198,7 @@ sources:
   - title: AP Physics 1, AP Physics 2, AP Physics C Mechanics, AP Physics C Electricity and Magnetism (course pages)
     publisher: College Board
     url: https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics
-    used_for: rung 60 (college course equivalents, first- and second-semester algebra-based; semester-long calculus-based mechanics and electricity and magnetism)
+    used_for: rungs 50 and 60 (college course equivalents, first- and second-semester algebra-based; semester-long calculus-based mechanics and electricity and magnetism)
   - title: U.S. Physics Team, for students
     publisher: American Association of Physics Teachers
     url: https://aapt.org/physicsteam/PT-students.cfm

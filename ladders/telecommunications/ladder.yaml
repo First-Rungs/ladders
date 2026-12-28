@@ -3,7 +3,7 @@ name: Telecommunications and Low-Voltage Systems
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: telecommunications
 summary: >
   Installing, testing and designing the cabling and low-voltage systems that
@@ -105,15 +105,15 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+  - credential: Digital Technology merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/digital-technology
+    note: About this rung. The badge covers digital technology in general, not fiber or building systems, so it fits this ladder loosely. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Radio merit badge
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/radio/
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Digital Technology merit badge
-    issuer: Scouting America
-    rung: 30
-    url: https://www.scouting.org/merit-badges/digital-technology
     note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: OSHA 10-Hour Construction card
     issuer: U.S. Department of Labor, OSHA Outreach Training Program
