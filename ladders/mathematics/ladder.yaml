@@ -3,7 +3,7 @@ name: Mathematics
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: mathematics
 summary: >
   Thinking with number, shape, change and chance: from counting a handful of
@@ -59,7 +59,9 @@ scope: >
   reasoning, and modeling (using mathematics on real problems). Every rung
   touches at least four of them; proof and modeling grow to lead the upper
   rungs. Statistics as a full field, computer science, physics and teaching
-  as a profession are separate ladders; the can-dos here ask for statistics,
+  as a profession are separate ladders, and so is Actuarial Science, the
+  mathematics of insurance, pensions and financial risk as a profession; the
+  can-dos here ask for statistics,
   code and teaching only as far as a mathematician needs them.
   Contest results (MATHCOUNTS, the AMC series, AIME, USAMO, the Putnam
   Competition) are listed as credentials for the problem-solving and proof
@@ -75,7 +77,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [statistics, data-science, physics, artificial-intelligence, software-development, teaching]
+  feeds: [statistics, data-science, physics, artificial-intelligence, software-development, teaching, actuarial-science]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
