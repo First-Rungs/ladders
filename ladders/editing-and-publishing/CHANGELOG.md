@@ -1,5 +1,9 @@
 # Changelog — Editing and Publishing
 
+## 1.0.1 (28 Dec 2026)
+
+- Scope: writing manuals and documentation now points to the new Technical Writing field ladder (`technical-writing`) instead of "a later Technical Writing ladder". No can-do changed.
+
 ## 1.0.0 (23 Dec 2026)
 
 - First draft of the Editing and Publishing field ladder (queue C38, coverage gap rank 11), Language & communication, rungs 0 to 100 every 10, 60 can-dos. Strands run through the rungs: proofreading and copy editing, stylistic and structural editing (after the kinds of edit in Editors Canada's Professional Editorial Standards), fact-checking, permissions and legal flags, conscious language and accessibility, production and ebooks, metadata and marketing, rights and contracts, acquisitions and leading a list. 100 is master's depth in publishing (NYU's and Pace's MS in Publishing, Oxford Brookes' MA Publishing Media, Emerson's graduate program in Publishing and Writing) with the practice to lead a list and set editorial standards. Status draft until a publisher or editorial director, a professional editor certified by Editors Canada or the CIEP, and a working editorial assistant review it.
