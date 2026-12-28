@@ -1,0 +1,469 @@
+{
+ "ladder": "nuclear-science-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-nuclear-science-basics-inside-the-atom-1",
+   "name": "Build a Carbon Atom",
+   "summary": "The learner builds a model of a carbon atom from beads, clay or paper circles with the right number of protons, neutrons and electrons, then changes it into an isotope and into an ion. It ends with the model and a short show of all three versions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet the particles",
+     "do": [
+      "Read about protons, neutrons and electrons in a library book about atoms",
+      "Make a key card: one color for each particle, where it sits and what charge it carries",
+      "Gather beads, clay balls or paper circles in three colors"
+     ]
+    },
+    {
+     "name": "Build the atom",
+     "do": [
+      "Build a carbon nucleus with six protons and six neutrons pressed together",
+      "Place six electrons around it, far out from the nucleus",
+      "Count every particle twice and label the model with its name"
+     ]
+    },
+    {
+     "name": "Change it and show it",
+     "do": [
+      "Add two neutrons and say what stayed the same and what the atom is called now",
+      "Go back to the first atom, take one electron away and say why it is now an ion",
+      "Show a family member all three versions and explain why adding a proton would make a different element"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "inside-the-atom",
+     "can_dos": [
+      "nuclear-science-basics-1-hands-1",
+      "nuclear-science-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-inside-the-atom-2",
+   "name": "Periodic Table Particle Count",
+   "summary": "The learner learns to read atomic numbers on a periodic table and works out the protons, neutrons and electrons for ten named isotopes, starting easy and getting harder. It ends with a set of ten solved cards and a live count of two new isotopes a parent picks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the table",
+     "do": [
+      "Find a periodic table in a book or print one",
+      "Find the atomic number of hydrogen, helium, carbon, oxygen and iron",
+      "Write the rule: protons equal the atomic number, and neutrons equal the isotope's number minus the protons"
+     ]
+    },
+    {
+     "name": "Ten isotope cards",
+     "do": [
+      "Make a card for each of ten named isotopes, such as hydrogen-1, helium-4, carbon-12 and carbon-14",
+      "On the back, write the number of protons, neutrons and electrons in the neutral atom",
+      "Check each card by adding protons and neutrons to get the isotope's number"
+     ]
+    },
+    {
+     "name": "Solve two on the spot",
+     "do": [
+      "Ask a parent to name two isotopes that are not on your cards",
+      "Find each element on the table and work out all three particle counts out loud",
+      "Explain each step as you go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "inside-the-atom",
+     "can_dos": [
+      "nuclear-science-basics-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-inside-the-atom-3",
+   "name": "Isotope Twins Card Game",
+   "summary": "In one weekend sprint, the learner invents and makes a matching card game where players pair up isotopes of the same element and sort them into stable or radioactive. It ends with a playable deck, a rules card and a game played with the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design day",
+     "do": [
+      "Read about isotopes and write what makes two atoms isotopes of one element",
+      "Look up six pairs, such as carbon-12 and carbon-14, and note which are stable and which are radioactive",
+      "Decide how players win and write the rules on one card"
+     ]
+    },
+    {
+     "name": "Make and play",
+     "do": [
+      "Make the deck, with proton and neutron counts on every card",
+      "Play one full game with family and fix any rule that did not work",
+      "Hold up carbon-12 and carbon-14 and explain what is the same, what is different, and that the radioactive one changes over time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "inside-the-atom",
+     "can_dos": [
+      "nuclear-science-basics-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-inside-the-atom-4",
+   "name": "Pace Out a Giant Atom",
+   "summary": "The learner takes the family to a big open field and paces out an atom at true scale: if the atom were a hundred meters wide, its nucleus would be only a few millimeters across, about a grain of rice. It ends with photos of the giant atom and a talk about what textbook pictures get wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Picture and plan",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find a textbook-style picture of an atom and measure how big the nucleus is drawn next to the whole atom",
+      "Read how small a real nucleus is next to its atom: tens of thousands of times smaller across",
+      "Pack a grain of rice, a long tape or a counted pace, and markers for the edge"
+     ]
+    },
+    {
+     "name": "Pace it out",
+     "do": [
+      "Put the grain of rice in the middle of an open field as the nucleus",
+      "Pace fifty meters out in a few directions and stand family members there as the edge of the atom",
+      "Take a photo from the edge looking toward the nucleus you cannot see"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "What the picture gets wrong",
+     "do": [
+      "Show the textbook picture and your field photo side by side",
+      "Explain two things the picture gets wrong: the nucleus is far smaller, and electrons do not run on neat tracks",
+      "Say why scientists still draw simple models anyway"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "inside-the-atom",
+     "can_dos": [
+      "nuclear-science-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-inside-the-atom-5",
+   "name": "Family Atom Science Night",
+   "summary": "The learner teaches the family or a group of younger children how an atom is put together, using people as protons, neutrons and electrons and a free atom-building simulation as a second look. It ends with a short lesson taught live and three quiz questions the audience answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan and try",
+     "do": [
+      "Write the three facts to teach: each particle's name, place and charge, and that the proton count decides the element",
+      "With a parent's okay, build helium and lithium in a free atom-building simulation and watch the element name change",
+      "Make paper badges marked plus, zero and minus for people to wear"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Gather family or younger children and hand out the badges",
+      "Build a helium atom from people: two protons and two neutrons huddled together, two electrons far out",
+      "Add one more proton and ask the group what element it is now",
+      "Ask three quiz questions at the end and fix any wrong answers kindly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "inside-the-atom",
+     "can_dos": [
+      "nuclear-science-basics-1-head-1",
+      "nuclear-science-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-radiation-around-us-2",
+   "name": "The Dose Staircase",
+   "summary": "The learner learns what dose means and its units, then uses a trustworthy dose table to build a paper staircase comparing a dental X-ray, a long airline flight and a year of natural background. It ends with the staircase on the wall and the learner placing two new items on it correctly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Dose in words",
+     "do": [
+      "Write in your own words what dose measures: how much radiation energy the body takes in",
+      "Name the two units and where each is used",
+      "With a parent, find a dose table from a national health or radiation safety agency and say why it can be trusted"
+     ]
+    },
+    {
+     "name": "Build the staircase",
+     "do": [
+      "Copy the table's numbers for a dental X-ray, a long airline flight and a year of natural background, keeping the same unit",
+      "Pick a scale, cut paper strips whose lengths match the numbers, and tape them up in order; if one is too tiny to cut, draw it as a dot and say so",
+      "Label each step with its number, unit and source"
+     ]
+    },
+    {
+     "name": "Place two new steps",
+     "do": [
+      "Ask a parent to pick two more rows from the table",
+      "Place each one on the staircase and say which steps it sits between",
+      "Explain to the parent which step is tallest and why that surprises many people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "radiation-around-us",
+     "can_dos": [
+      "nuclear-science-basics-2-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-radiation-around-us-3",
+   "name": "The Calm Radon Talk",
+   "summary": "The learner prepares and gives a short, calm talk to the family about where background radiation comes from, why it is no cause for fear, and why radon and medical scans still call for care. It ends with the talk given, questions answered, and a one-page fact sheet the family keeps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the facts",
+     "do": [
+      "From a public health agency's pages, list the main natural sources: radon from the ground, some rocks, cosmic rays, and potassium in food and the body",
+      "List the main man-made sources, such as medical X-rays and scans",
+      "Read what a home radon test is for and why radon is the source to check"
+     ]
+    },
+    {
+     "name": "Write the fact sheet",
+     "do": [
+      "Write one page in plain words with three parts: always around us, no cause for fear, worth some care",
+      "Add two questions a worried person might ask, with honest answers",
+      "Practice the talk once out loud"
+     ]
+    },
+    {
+     "name": "Give the talk",
+     "do": [
+      "Give the talk to the family in about five minutes",
+      "Answer their questions, and say so when you do not know",
+      "Explain what a home radon test is for, and leave the choice about testing to the adults"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "radiation-around-us",
+     "can_dos": [
+      "nuclear-science-basics-2-heart-1",
+      "nuclear-science-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-radiation-around-us-5",
+   "name": "Background Radiation Walk",
+   "summary": "The learner leads the family on a walk to find where natural background radiation comes from: rock such as granite in walls, curbs or outcrops, the open sky for cosmic rays, the ground that radon seeps from, and the food in a picnic. Nothing is collected or measured, and it ends with a map of the walk marked with each natural source and one man-made source the learner can name.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Read a national agency's page on where background radiation comes from",
+      "List the natural sources: radon from the ground, rocks such as granite, cosmic rays, and potassium in food and the body",
+      "Draw a simple map of a walk near home or in a park"
+     ]
+    },
+    {
+     "name": "Walk and mark",
+     "do": [
+      "Walk the route with the family and mark a stop for each natural source",
+      "Look at granite or other stone without chipping or collecting any",
+      "Eat a picnic with a banana or potatoes and say which natural source is in it"
+     ]
+    },
+    {
+     "name": "Explain the map",
+     "do": [
+      "Show the family the finished map",
+      "Explain each stop and name the main man-made sources, such as medical X-rays and scans",
+      "Say which source a trustworthy table says gives most people the biggest share"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "radiation-around-us",
+     "can_dos": [
+      "nuclear-science-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-fission-fusion-and-their-uses-6",
+   "name": "Dominoes With Control Rods",
+   "summary": "Set two chain reactions in dominoes, one that runs wild and one that holds steady, and time the difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build wild",
+     "do": [
+      "Set each domino to tip two more for five rows",
+      "Count how many fall in each row",
+      "Predict row six"
+     ]
+    },
+    {
+     "name": "Build steady",
+     "do": [
+      "Set it so each falling piece tips only one",
+      "Time both with slow-motion video"
+     ]
+    },
+    {
+     "name": "Add rods",
+     "do": [
+      "Pull chosen pieces from the wild layout",
+      "Find the fewest you can take out to stop it",
+      "Lay a ruler in as a block and compare"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Name what stands for a neutron, a uranium-235 nucleus and a control rod",
+      "Say two ways that dominoes are not like a reactor",
+      "Contrast it with fusion in the sun"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "fission-fusion-and-their-uses",
+     "can_dos": [
+      "nuclear-science-basics-4-hands-1",
+      "nuclear-science-basics-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-fission-fusion-and-their-uses-7",
+   "name": "Follow the Heat to the Switch",
+   "summary": "Draw a power plant as one path from splitting atoms to a lit lamp, and compare it fairly with a coal and a gas plant.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Draw fuel, control rods, coolant, steam, turbine, generator and containment",
+      "Color the water loops apart",
+      "Mark what the tower's white cloud really is"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use a national energy agency's figures",
+      "Put emissions per kilowatt-hour, fuel used, waste and land in a table",
+      "Note whether building and mining are counted"
+     ]
+    },
+    {
+     "name": "Be fair",
+     "do": [
+      "Write one strong argument for and one against",
+      "Say what happens to used fuel now"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find two trustworthy sources for every fact",
+      "List them",
+      "Have a science teacher circle one line and show them where it came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "fission-fusion-and-their-uses",
+     "can_dos": [
+      "nuclear-science-basics-4-head-2",
+      "nuclear-science-basics-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nuclear-science-basics-fission-fusion-and-their-uses-9",
+   "name": "Badge, Lead Apron and a Career",
+   "summary": "Visit or call, with a parent, someone who uses radiation at work and find out what they do, how they trained and how exposure is tracked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a radiation therapist, nuclear medicine technologist, health physicist, reactor operator or engineer",
+      "Ask through a hospital, college or plant's public office"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Read what the job needs in schooling and license",
+      "Write eight questions, with one on time, distance and shielding"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what a dose badge records, what a normal day holds and what the public gets wrong",
+      "Stay in public areas and follow staff rules"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Make a page with job, training, tool, use for people and one surprise",
+      "Have the person correct it",
+      "Compare the job with one other from your list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nuclear-science-basics",
+     "rung": "fission-fusion-and-their-uses",
+     "can_dos": [
+      "nuclear-science-basics-4-head-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

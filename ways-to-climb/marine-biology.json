@@ -1,0 +1,487 @@
+{
+ "ladder": "marine-biology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-marine-biology-090-5",
+   "name": "Gap or Just Unread",
+   "summary": "The student checks if a research gap is real before building a proposal on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Search and ask",
+     "do": [
+      "Use different terms, older work and other languages where possible",
+      "Check with two experts"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep, change or drop the question",
+      "Explain the choice in one page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-6",
+   "name": "Oyster Reef, Port and Fishing Boat",
+   "summary": "Solve one coastal problem with evidence from ecology, physiology, fisheries, oceanography and conservation.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use an oyster, eelgrass, crab or mangrove restoration case",
+      "Draw how currents, larvae, animal tolerance and harvest join",
+      "Add who uses the place now"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write three options with likely gains, losses and uncertainties",
+      "Find an effect on a neighbor habitat or community",
+      "Reject one option with evidence and not preference"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Brief a scientist, manager and fisher separately",
+      "Change a claim each can disprove",
+      "Give a next measurement that could change the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-7",
+   "name": "Marine Law in Eight Cases",
+   "summary": "Explain eight fishing, animal, development or protected-area cases by the correct law, agency and unresolved fact.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Compare marine mammal, endangered species, fisheries and protected-area rules that apply to your coast",
+      "Use the current text",
+      "Map federal, state and Indigenous authority where they meet"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Include a stranded seal, a listed turtle, fishing catch, dredging, drone, sample and closed zone",
+      "Separate enforcement from science advice",
+      "Mark missing dates and permits"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Brief four cases to a marine policy adviser",
+      "Change the coastline or species and answer again",
+      "Correct a broad claim with a section of the actual rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-8",
+   "name": "Tidal Study to a Finished Thesis",
+   "summary": "Complete a senior marine thesis from existing monitoring data that survives a reproducibility check and oral defense.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Agree a question and dataset an adviser approves",
+      "Define the main comparison and failure rule before testing",
+      "Obtain written permission for restricted locations"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Keep raw files and code versions",
+      "Check time, tide, missing values and influential sites",
+      "Test a rival cause and show uncertainty in each figure"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give the project to another student to rerun",
+      "Answer one outside expert",
+      "Submit the accepted thesis, data notes and a talk that names the study's limits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-9",
+   "name": "Shore Day Survives the Weather Card",
+   "summary": "Write a complete shore or boat field safety plan and test it through a table drill before any trip.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Include permits, route, crew skills, life jackets, tide, waves, wind, contacts, check-ins, first aid and emergency access",
+      "Use the program's exact water-work rules"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change the tide, engine, weather or number of crew on cards",
+      "Make the lead decide to continue, delay or cancel",
+      "Account for everyone at every step"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Send it to the boating, field and permit staff",
+      "Replace every \"watch out\" with a control and person",
+      "Keep the signed plan with the date it expires"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-10",
+   "name": "The Fishery's Side of the Graph",
+   "summary": "Work through a marine conservation disagreement with affected users and write what research can and cannot settle.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Arrange a moderated session through the program",
+      "Hear fishers, coastal residents, Indigenous representatives and managers without treating one voice as all of them",
+      "Ask what evidence each distrusts"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put costs, catches, habitat, rights and uncertainty beside each other",
+      "Name a promise earlier studies broke",
+      "Find a question no more data can decide alone"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Let participants correct your summary",
+      "Credit approved knowledge",
+      "Give a decision memo to the program with disagreement still visible"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-heart-1",
+      "marine-biology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-080-11",
+   "name": "Talk Through the Unwelcome Result",
+   "summary": "Prepare a thesis talk that explains a result working against the project's first idea without hiding the study's value.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Shape",
+     "do": [
+      "Show the question, design and full data before the preferred explanation",
+      "Include missing trials",
+      "Make one figure readable from the back row"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Ask a statistician and fisher or manager for the weakest point",
+      "Replace a slogan with a measured claim",
+      "Time a three-minute and a fifteen-minute version"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Answer a hostile question by naming what evidence would change your mind",
+      "Have a listener restate the main uncertainty",
+      "Archive the final slides with data access notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 80,
+     "can_dos": [
+      "marine-biology-80-hands-1",
+      "marine-biology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-090-6",
+   "name": "Two Ocean Models, Different Questions",
+   "summary": "Choose a mixed, time-series or spatial model for a marine question and show what each would assume.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Use one data design with repeated sites and years",
+      "Draw the dependency between readings",
+      "Simulate small examples for two model choices"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check time order, missing data, random effects and spatial links",
+      "Compare fit with predictions on data left out",
+      "Name the result a wrong model would exaggerate"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the simpler choice to a supervisor",
+      "List where a statistician must check it",
+      "Keep the simulation with the final analysis plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-090-7",
+   "name": "Permit Gantt Through the Season",
+   "summary": "Build a graduate field calendar in which permits, animal care, boat, diver, budget and research dates can truly fit together.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Put application, renewal, site access, animal protocol, crew training, bad weather and data deadlines on one chart",
+      "Assign a named person to each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Move one permit by three weeks and lose a boat day",
+      "Decide which method and site survive",
+      "Rework labor and travel hours instead of assuming a perfect season"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Take the revised budget and calendar to the committee and safety staff",
+      "Keep approved dates with the original signed permits",
+      "Name the point at which sampling must stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-090-8",
+   "name": "Defend the Question Before the Boat",
+   "summary": "Win approval for a marine research question by tying its literature gap to a design that could prove it wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Compare recent and older studies, not just the newest title",
+      "Map a real disagreement or missing measurement",
+      "Explain why a local site matters to a wider question"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Name competing predictions, sampling unit, analysis, permits and minimum useful sample",
+      "Plan what happens when a site or season fails"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Get questions from the adviser, a field lead and a skeptical committee member",
+      "Answer with a page or change",
+      "Obtain written approval before field spending or handling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-head-1",
+      "marine-biology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-090-9",
+   "name": "Train the Second Counter",
+   "summary": "Train an undergraduate or technician to count, record and stop to the same standard as the first observer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose archived video, photographs or bench samples",
+      "Make a hidden expert answer and permitted error",
+      "List three times the trainee must ask for help"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Demonstrate one full record",
+      "Let the trainee explain each decision aloud",
+      "Review an unknown count without giving the answer first"
+     ]
+    },
+    {
+     "name": "Sign",
+     "do": [
+      "Compare twenty fresh counts and two bad-condition cards",
+      "Decide whether to approve or repeat",
+      "Ask what instruction the trainee would change for the next person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-biology-090-10",
+   "name": "Partners Write the Data Terms",
+   "summary": "Negotiate a data-sharing agreement with a marine partner that lets both sides use results without exposing sensitive places.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "With the institution's agreement staff, ask fishers, managers, community representatives or labs which data they need and why",
+      "Mark locations, names or traditional knowledge that need limits"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write authorship, access, storage, publication, withdrawal and correction rules",
+      "Solve one conflict over early sharing",
+      "Let each authorized partner approve the exact wording"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Use a test record to follow every rule",
+      "Let the partner object to a planned map",
+      "Keep the signed version and annual review date with the project"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-biology",
+     "rung": 90,
+     "can_dos": [
+      "marine-biology-90-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "ladder": "gerontology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-gerontology-000-1",
+   "name": "Post a Picture to Grandma",
+   "summary": "With a parent, the learner makes a card or drawing for an older relative or neighbor, with a short message the parent helps write. Together they post it or hand it over, and the learner hears how it was received.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Choose an older relative or neighbor to make something for",
+      "Draw a picture of something you did lately or something they like",
+      "Tell a parent a short message to write inside, or write it yourself"
+     ]
+    },
+    {
+     "name": "Send or give it",
+     "do": [
+      "Put it in an envelope and post it with a parent, or hand it over at their door",
+      "Tell your parent who it was for and why you chose that picture"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-000-2",
+   "name": "Neighborhood Know-How Map",
+   "summary": "With a parent, the learner chats to two older people they already know, in the family or nearby, and finds out one thing each knows how to do or has done. The learner draws a know-how map with each person's picture and skill.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Go and chat",
+     "do": [
+      "With a parent, choose two older people you already know",
+      "Ask each one, 'What is something you know how to do?' or 'What job did you used to do?'",
+      "Say thank you to each one"
+     ]
+    },
+    {
+     "name": "Draw the know-how map",
+     "do": [
+      "Draw each person and the thing they know how to do",
+      "Show your map to the family and say each person's name and their skill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-000-3",
+   "name": "Slow and Kind Hellos",
+   "summary": "The learner practices a polite hello with a parent playing an older person who talks and moves slowly. Then, on a real visit or walk, the learner greets an older person, waits while they finish speaking or moving, and does not hurry them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Practice saying hello, looking at the person and smiling",
+      "While a parent pretends to talk and walk slowly, practice waiting quietly without hurrying them",
+      "Practice holding a door and waiting for the person to pass"
+     ]
+    },
+    {
+     "name": "Do it for real",
+     "do": [
+      "Greet an older relative or neighbor politely on a visit or walk",
+      "Wait for them to finish speaking or moving without rushing them",
+      "Tell your parent afterwards how you showed patience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-000-4",
+   "name": "Grandparent Games Afternoon",
+   "summary": "The learner hosts an older relative for an afternoon and asks them to teach a game they played when they were young. The learner learns it, plays it at the older person's pace, and afterwards tells the family what game it was and who taught it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Welcome your guest",
+     "do": [
+      "With a parent, invite an older relative for an afternoon",
+      "Greet them at the door and wait while they come in and sit down, leaving any help with walking to your parent"
+     ]
+    },
+    {
+     "name": "Learn their game",
+     "do": [
+      "Ask them to teach you a game they played when they were young",
+      "Play it together, letting them take their time",
+      "Tell the family what the game was and who taught it to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-head-1",
+      "gerontology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-000-5",
+   "name": "Doorstep Card Round",
+   "summary": "The learner makes a card for each of three older neighbors or relatives nearby and, with a parent, delivers them door to door, greeting each person and waiting patiently while they come to the door. At the end the learner can say who got a card and something about each one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "With a parent, choose three older neighbors or relatives who live nearby",
+      "Make a card for each one with a picture and a short message",
+      "Ask a parent to help write each person's name on the front"
+     ]
+    },
+    {
+     "name": "Deliver them",
+     "do": [
+      "Walk to each door with a parent, staying beside them near roads",
+      "Say hello, hand over the card and wait while they read it or talk",
+      "Stay on the doorstep unless your parent says otherwise"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "Tell your family who got a card and one thing each person said or knows how to do",
+      "Say how you showed patience at the door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-hands-1",
+      "gerontology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-000-6",
+   "name": "Sing Their Old Favorite",
+   "summary": "Learn a song an older relative loved when they were small and sing it with them at their pace.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask for the song",
+     "do": [
+      "Call the relative and hear them sing or hum it",
+      "Write down who taught it to them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Listen, clap and sing one line each day",
+      "Add the hand movements they showed you"
+     ]
+    },
+    {
+     "name": "Sing together",
+     "do": [
+      "Wait until they are ready to start",
+      "Stop to listen when they tell a story and say thank you by the name they like"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 0,
+     "can_dos": [
+      "gerontology-00-head-1",
+      "gerontology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-6",
+   "name": "Night Path Light Check",
+   "summary": "Check the path from bed to bathroom in your own home with a parent and make a ranked list for them to decide about.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look by day",
+     "do": [
+      "Walk the route with a parent and note rugs, cords, uneven edges and things left on steps",
+      "Move nothing yourself"
+     ]
+    },
+    {
+     "name": "Look at dusk",
+     "do": [
+      "Stand still at each doorway and mark dark spots, glare and switches you cannot reach before walking",
+      "Keep a flashlight on"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Score each item by how often people pass it and how badly a trip could end",
+      "Suggest one free fix and one that needs an adult"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Give the list to your parent",
+      "Write what they decide and check with them again after two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-hands-1",
+      "gerontology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-7",
+   "name": "Rephrase Not Repeat Challenge",
+   "summary": "Practice clear speech through background noise until your partner can follow without you raising your voice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put soft radio sound beside your partner",
+      "Sit face to face with light on your mouth, about an arm's length or two apart"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Say ten short messages at an even pace",
+      "When one is missed, change its words instead of repeating it louder"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Count messages understood facing away and facing in noise",
+      "Count again with the radio off"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write three habits for family meals",
+      "Ask a relative with hearing loss which one truly helps them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-8",
+   "name": "Three Falls Questions Talk",
+   "summary": "Prepare a respectful talk with an older relative about falls, then listen to what they want.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Find public fall-prevention advice from a health agency",
+      "Learn three screening questions about falling, feeling unsteady and worrying about a fall"
+     ]
+    },
+    {
+     "name": "Practice with a parent",
+     "do": [
+      "Ask permission first and say why you care",
+      "Remove words such as \"you must\" or \"at your age\""
+     ]
+    },
+    {
+     "name": "Talk with the parent there",
+     "do": [
+      "Offer strength and balance practice, eye care, better light and medicine review as choices",
+      "Leave health advice to a professional"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Repeat the relative's own goal and decision",
+      "Write down only what they want written"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-head-1",
+      "gerontology-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-9",
+   "name": "Ear to Brain Conversation Poster",
+   "summary": "Create a poster that shows how hearing loss changes a conversation even when sounds are loud enough.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Draw outer ear, middle ear, inner ear and hearing nerve",
+      "Find why consonants such as s, f and th are easily missed"
+     ]
+    },
+    {
+     "name": "Show the gap",
+     "do": [
+      "Take six sentences and leave out those sounds",
+      "Ask readers what each person might think was said"
+     ]
+    },
+    {
+     "name": "Link to life",
+     "do": [
+      "Show effects on alarms, jokes at dinner and phone calls",
+      "Include tired listening as well as loneliness"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add what an audiologist and hearing test do",
+      "Ask a person with hearing loss whether the poster respects their experience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-10",
+   "name": "Quiet Table Finder",
+   "summary": "Compare three eating places with a family adult and choose the table where conversation is easiest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Visit at a normal busy time",
+     "do": [
+      "Listen near the door, kitchen and wall",
+      "Note music, hard surfaces, lighting and round or long tables"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Say the same five menu words at each table while your partner looks down, then up",
+      "Count the words heard"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the best table, not only the best restaurant",
+      "Ask politely whether staff can lower the music"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Draw a seating plan that puts light on faces and a wall behind the listener",
+      "Ask your guest whether it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-head-2",
+      "gerontology-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gerontology-025-11",
+   "name": "Steady at Home Library Talk",
+   "summary": "Host a short falls and hearing information session with a health professional answering the medical questions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with an adult",
+     "do": [
+      "Ask the library for a room with level entry, chairs with arms and a microphone",
+      "Confirm a qualified guest"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain five changes that reduce falls and one way hearing affects safety",
+      "Do not lead balance exercises"
+     ]
+    },
+    {
+     "name": "Make it accessible",
+     "do": [
+      "Print handouts in 18-point type",
+      "Face the audience and repeat every question into the microphone"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Give local program contacts checked by the host",
+      "Ask people what they may try and what gets in their way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gerontology",
+     "rung": 25,
+     "can_dos": [
+      "gerontology-25-head-1",
+      "gerontology-25-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

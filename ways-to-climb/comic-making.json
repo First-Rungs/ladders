@@ -1,0 +1,706 @@
+{
+ "ladder": "comic-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-comic-making-story-in-panels-1",
+   "name": "My First Four-Panel Comic",
+   "summary": "The learner invents one simple character and draws a four-panel story about them with a beginning, a middle and an end, then adds a speech balloon. At the end there is a finished strip on the fridge that the learner has read aloud to someone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent a character you can draw again",
+     "do": [
+      "Draw a simple character made of easy shapes, with one thing that makes them easy to spot, like a hat, a tail or spiky hair",
+      "Draw the same character three more times: happy, surprised and walking",
+      "Ask someone if all four drawings look like the same character, and fix the one that does not"
+     ]
+    },
+    {
+     "name": "Plan the story",
+     "do": [
+      "Say out loud what happens first, what goes wrong or changes in the middle, and how it ends",
+      "Fold a sheet of paper into four boxes and write one or two words in each box to remember what goes there"
+     ]
+    },
+    {
+     "name": "Draw it and read it",
+     "do": [
+      "Draw the four panels in order, with your character in every one",
+      "Add at least one speech balloon: write the words first, draw the balloon around them, and point the tail at the character who is talking",
+      "Read your comic aloud to someone, pointing to each panel as you go",
+      "Hang it where the family can see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "story-in-panels",
+     "can_dos": [
+      "comic-making-1-hands-1",
+      "comic-making-1-hands-2",
+      "comic-making-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-hands-1",
+      "comics-and-cartooning-05-hands-2",
+      "comics-and-cartooning-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 10,
+     "can_dos": [
+      "comics-and-cartooning-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "digital-illustration",
+     "rung": "characters-and-comics",
+     "can_dos": [
+      "digital-illustration-4-hands-1"
+     ]
+    },
+    {
+     "ladder": "illustration",
+     "rung": 30,
+     "can_dos": [
+      "illustration-30-hands-1",
+      "illustration-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-story-in-panels-2",
+   "name": "Comic Shelf Treasure Hunt",
+   "summary": "The learner goes to a library or a classroom shelf, hunts for the comics section, picks one comic and reads it to the end. They come home able to say one thing they liked, one thing they did not, and how the book showed talking and thinking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt the shelf",
+     "do": [
+      "Agree with your grown-up that the library's front desk is your meeting spot if you get separated",
+      "Go with a grown-up to a library or ask at school where the comics and graphic novels are kept",
+      "Pull out three comics, look at the covers and flip through a few pages of each",
+      "Choose the one you most want to read and borrow it yourself"
+     ]
+    },
+    {
+     "name": "Read it all the way through",
+     "do": [
+      "Read a bit each day until you reach the last page",
+      "Put a slip of paper in a page with a speech balloon and another in a page with a thought balloon"
+     ]
+    },
+    {
+     "name": "Give your review",
+     "do": [
+      "Show someone your two marked pages and explain how you can tell a character is speaking and how you can tell they are thinking",
+      "Say one thing you liked about the comic and one thing you did not",
+      "Return the comic and say whether you would pick another by the same maker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "story-in-panels",
+     "can_dos": [
+      "comic-making-1-heart-2",
+      "comic-making-1-head-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 10,
+     "can_dos": [
+      "comics-and-cartooning-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-story-in-panels-3",
+   "name": "A Strip Every Week",
+   "summary": "For one season the learner draws a new three- or four-panel strip each week starring the same character, and the family reads it together on a set day. At the end there is a stack of strips clipped into a first collection.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the weekly strip",
+     "do": [
+      "Choose one character to star in every strip and draw a reminder sheet of what they look like",
+      "Pick the day of the week your strip comes out and write it on the family calendar",
+      "Fold or rule a pile of paper strips with three or four boxes ready to draw in"
+     ]
+    },
+    {
+     "name": "Draw the strips",
+     "do": [
+      "Each week, draw one strip with a beginning, a middle and an end",
+      "Check your reminder sheet so the character still looks like themselves",
+      "Put a speech balloon with a pointing tail in every strip"
+     ]
+    },
+    {
+     "name": "Make the collection",
+     "do": [
+      "Put the strips in order and clip or staple them with a cover you drew",
+      "Lay the first strip beside the newest one and say what you do better now",
+      "Ask each person which strip they would most like to read again and why, and tell them how you thought of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "story-in-panels",
+     "can_dos": [
+      "comic-making-1-hands-1",
+      "comic-making-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-story-in-panels-5",
+   "name": "Speech or Thought Balloons",
+   "summary": "The learner cuts out big paper speech balloons and thought balloons on sticks, uses them on toys and family members, then draws both kinds neatly on paper. They finish by explaining the difference to someone and showing a page of balloons with tails pointing the right way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Balloons on sticks",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find a speech balloon and a thought balloon in a comic at home or from the library and say how they look different",
+      "Cut one of each from card, as big as a plate, with child scissors, cutting away from your fingers and closing the scissors whenever you put them down, then tape each to a stick or ruler",
+      "Hold them over toys, pets or family members and say what each one is saying out loud and what it is secretly thinking"
+     ]
+    },
+    {
+     "name": "Balloons on paper",
+     "do": [
+      "Draw three pairs of characters talking, writing the words first and then drawing the balloon around them",
+      "Point every tail at the mouth of the character who speaks, and use little bubbles for a thought",
+      "Show the page to someone and explain what a speech balloon shows and what a thought balloon shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "story-in-panels",
+     "can_dos": [
+      "comic-making-1-head-1",
+      "comic-making-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-head-1",
+      "comics-and-cartooning-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "manga-drawing",
+     "rung": "a-short-manga-page",
+     "can_dos": [
+      "manga-drawing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-script-and-thumbnails-1",
+   "name": "Take a Comic Page Apart",
+   "summary": "The learner copies or traces a page from a printed comic and labels its parts: panel, gutter, caption, speech balloon and sound effect. Then they draw a two-panel test of their own and explain what the reader imagines in the gap between the panels.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Label a real page",
+     "do": [
+      "Pick a page from a printed comic that has captions and a sound effect as well as balloons",
+      "Photocopy it, or lay thin paper over it and trace the panel outlines",
+      "Draw an arrow to and name a panel, a gutter, a caption, a speech balloon and a sound effect"
+     ]
+    },
+    {
+     "name": "Test the gutter",
+     "do": [
+      "Draw two panels of your own where something big happens between them, such as a glass on a table edge and then a puddle on the floor",
+      "Show them to two people and ask each what happened in between",
+      "Write one sentence about what the reader's mind adds in the gutter"
+     ]
+    },
+    {
+     "name": "Teach the page",
+     "do": [
+      "Using a different printed page with no labels, point to and name all five parts for someone",
+      "Pick one gutter on that page and explain what you imagined happening inside it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "script-and-thumbnails",
+     "can_dos": [
+      "comic-making-2-head-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 20,
+     "can_dos": [
+      "comics-and-cartooning-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-script-and-thumbnails-2",
+   "name": "One Page, Script to Pencils",
+   "summary": "The learner takes one story idea through the whole planning chain: a one- or two-sentence idea, a script for a single page, small rough thumbnails, and a full-size penciled page. At the end the script, the thumbnails and the page sit side by side.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Idea and script",
+     "do": [
+      "Write your story idea in one or two sentences: who it is about, what they want and what happens",
+      "Decide how many panels the page needs, between four and six",
+      "Write the script: for each panel, one line that describes the picture, then the exact words for any caption, balloon or sound effect"
+     ]
+    },
+    {
+     "name": "Thumbnails",
+     "do": [
+      "Circle the most important moment in your script",
+      "Sketch two or three tiny rough versions of the page, each no bigger than a playing card, giving the biggest panel to that moment",
+      "Check each one reads in the right order and leave room for the words, then pick the best"
+     ]
+    },
+    {
+     "name": "Pencil the page",
+     "do": [
+      "Rule the panel borders on a full sheet, copying your chosen thumbnail",
+      "Pencil in the lettering and balloons first, then the drawings around them",
+      "Lay the script, the thumbnails and the page side by side and walk someone through how one became the next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "script-and-thumbnails",
+     "can_dos": [
+      "comic-making-2-hands-1",
+      "comic-making-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 20,
+     "can_dos": [
+      "comics-and-cartooning-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-script-and-thumbnails-3",
+   "name": "Pass the Page Comics Jam",
+   "summary": "The learner hosts a comics jam for family or friends: everyone starts a strip, then passes it on so the next person adds a panel that follows the story. It ends with a wall of finished jam strips and a kind, specific word about each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the jam",
+     "do": [
+      "Invite at least two other people and rule long paper strips with four to six empty panels each",
+      "Write the two jam rules on a card: read everything before you draw, and your panel must follow on from the last one",
+      "Set a timer for a few minutes per panel so nobody gets stuck"
+     ]
+    },
+    {
+     "name": "Run the jam",
+     "do": [
+      "Everyone draws a first panel, then passes the strip to the next person",
+      "On each strip you receive, read what is there and add a panel that keeps the same characters and carries the story on",
+      "Keep passing until every strip is full, with the last person drawing an ending"
+     ]
+    },
+    {
+     "name": "Read and praise",
+     "do": [
+      "Hang up the finished strips and read each one aloud",
+      "For each strip, say one kind thing that names a panel or a choice, not just that it is good",
+      "Point to one panel you added and explain how it followed from the panel before"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "script-and-thumbnails",
+     "can_dos": [
+      "comic-making-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 15,
+     "can_dos": [
+      "comics-and-cartooning-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-script-and-thumbnails-5",
+   "name": "A Character All Your Own",
+   "summary": "Over a few weeks the learner moves from drawing a favorite character that belongs to someone else to building an original one, a little each week. They end with a character sheet, a one-page script starring the new character, and a clear answer to why many contests and shows take only original work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fan art and what it is",
+     "do": [
+      "Draw a character you love from a comic or show and label the drawing fan art",
+      "List what somebody else invented about that character: the name, the look, the world and the story",
+      "Ask a librarian, an art teacher or the rules sheet of a local art show whether fan art can be entered, and note the answer"
+     ]
+    },
+    {
+     "name": "Build an original",
+     "do": [
+      "Invent a new character with your own name, look, home and one big wish",
+      "Draw a character sheet: front view, side view and three faces",
+      "Check the sheet against your fan art list and change anything that is still borrowed"
+     ]
+    },
+    {
+     "name": "Give them a page",
+     "do": [
+      "Write a one- or two-sentence story idea for your character",
+      "Turn it into a one-page script, with each panel's picture described and its words written out",
+      "Show someone the fan art, the character sheet and the script, and explain the difference between fan art and original work and why many contests accept only original work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "script-and-thumbnails",
+     "can_dos": [
+      "comic-making-2-head-2",
+      "comic-making-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 20,
+     "can_dos": [
+      "comics-and-cartooning-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-1",
+   "name": "Letter a Page the Pro Way",
+   "summary": "The learner letters a penciled comic page properly: ruled guidelines, the words written first, balloons drawn around them and tails aimed at each speaker. The finished page has even letters that fit every balloon and reads in the right order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the guidelines",
+     "do": [
+      "Choose a penciled page of your own with at least four panels and some talking",
+      "With a ruler, draw light pencil guidelines where the words will go, all the same distance apart",
+      "Practice a line of capital letters between the guidelines until every letter is the same height"
+     ]
+    },
+    {
+     "name": "Letter the words first",
+     "do": [
+      "Write every line of dialogue between the guidelines before you draw any balloon",
+      "Draw each balloon around its words, leaving an even space all round",
+      "Point every tail toward the speaker's mouth"
+     ]
+    },
+    {
+     "name": "Check the placement",
+     "do": [
+      "Move any balloon that covers a face or the key action",
+      "Number the balloons in the order they should be read",
+      "Hand the page to someone and watch whether they read the balloons in your numbered order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-hands-1",
+      "comic-making-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 20,
+     "can_dos": [
+      "comics-and-cartooning-20-hands-2"
+     ]
+    },
+    {
+     "ladder": "manga-drawing",
+     "rung": "a-short-manga-page",
+     "can_dos": [
+      "manga-drawing-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-2",
+   "name": "Six Kinds of Words Sampler",
+   "summary": "The learner makes a sampler sheet of the six kinds of comic words: a speech balloon, a thought balloon, a shout, a whisper, a caption and a sound effect, each lettered the way it should look. They finish by explaining to someone how a reader tells them apart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the six kinds",
+     "do": [
+      "Look through comics from home or the library and find one example of each kind",
+      "For each, write down how its lettering or balloon looks different, such as big jagged letters for a shout or a dashed balloon for a whisper"
+     ]
+    },
+    {
+     "name": "Make the sampler",
+     "do": [
+      "Divide a sheet into six boxes and draw one simple character in each",
+      "Letter one example of each kind in its own box, using ruled guidelines",
+      "Label each box with its name"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Cover the labels and ask someone to guess which kind each box is",
+      "Explain how a reader can tell each kind apart and how its lettering looks different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-head-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-3",
+   "name": "Read It Right to Left",
+   "summary": "The learner shows a parent or mentor the reading order of comic pages, both a page read left to right and a manga page read from right to left. They finish by pointing through every panel and balloon, in order, on two pages they have not seen before.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn both directions",
+     "do": [
+      "Borrow from the library a comic read left to right and a manga printed to be read right to left",
+      "Find where each book starts and say why the manga begins at what looks like the back"
+     ]
+    },
+    {
+     "name": "Number practice pages",
+     "do": [
+      "Lay thin paper over a page from each book and number the panels in reading order",
+      "Number the balloons inside each panel in the order they are read",
+      "Check your numbers against the book's reading guide page, if it has one"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Have a parent or mentor pick two pages you have not seen, one of each direction",
+      "Point through every panel and balloon in order, out loud",
+      "Explain why many manga pages are read from right to left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-head-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 10,
+     "can_dos": [
+      "comics-and-cartooning-10-head-1"
+     ]
+    },
+    {
+     "ladder": "manga-drawing",
+     "rung": "a-short-manga-page",
+     "can_dos": [
+      "manga-drawing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-4",
+   "name": "Watch a Reader, Fix the Page",
+   "summary": "For a few weeks, each time the learner letters a page they watch someone read it without help, mark where the reader got lost, and letter a second version that fixes it. A folder of first and second versions shows what changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Choose two or three family members or friends who will read pages for you",
+      "Make a test sheet with columns for the page, the reader, where they got lost and what you changed"
+     ]
+    },
+    {
+     "name": "Watch without helping",
+     "do": [
+      "Each week, hand a reader your newest lettered page and watch quietly, saying nothing",
+      "Mark every place their eyes went back, they asked a question or they read balloons in the wrong order"
+     ]
+    },
+    {
+     "name": "Fix it in version two",
+     "do": [
+      "Reletter or move the parts where readers got lost, such as a balloon in the wrong place or too many words",
+      "Give version two to a new reader and check they no longer get lost",
+      "Show the two versions side by side and explain each fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-heart-1",
+      "comic-making-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-5",
+   "name": "Letter a Friend's Page",
+   "summary": "The learner does the letterer's job for another young artist, such as a sibling or a friend from a school art club. They agree the page, the words and the deadline before starting, letter the page, and hand it back on time for the artist to check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask the artist for a penciled page and the exact words for every balloon and caption",
+      "Agree the deadline and how the artist wants shouts and sound effects to look",
+      "Write the agreement on a card and both keep a copy"
+     ]
+    },
+    {
+     "name": "Do the lettering",
+     "do": [
+      "Rule guidelines and letter every word before drawing the balloons",
+      "Place balloons so they do not cover faces or key action, with tails toward each speaker",
+      "Check the page against the script word by word"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Deliver the page on time and walk the artist through the reading order",
+      "Ask the artist what they would change, and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-hands-1",
+      "comic-making-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-comic-making-balloons-and-lettering-6",
+   "name": "Picture Steps for a Younger Child",
+   "summary": "The learner makes a short lettered comic that shows a younger sibling or cousin how to do one household routine, such as setting the table, then watches them use it and fixes the parts that confused them. The second version goes up where the routine happens.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the routine",
+     "do": [
+      "With a parent, choose a routine the younger child is learning",
+      "Break it into four to six steps, one panel each"
+     ]
+    },
+    {
+     "name": "Draw and letter it",
+     "do": [
+      "Draw each step with a short balloon or caption, lettered on guidelines",
+      "Place the balloons so they read in order and never cover the hands doing the step"
+     ]
+    },
+    {
+     "name": "Test it with the reader",
+     "do": [
+      "Watch the younger child follow the comic with a parent nearby, without helping",
+      "Mark where they got stuck and make a second version that fixes it",
+      "Hang the second version where the routine happens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "comic-making",
+     "rung": "balloons-and-lettering",
+     "can_dos": [
+      "comic-making-3-hands-2",
+      "comic-making-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 20,
+     "can_dos": [
+      "comics-and-cartooning-20-hands-2",
+      "comics-and-cartooning-20-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

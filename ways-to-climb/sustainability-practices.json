@@ -1,0 +1,89 @@
+{
+ "ladder": "sustainability-practices",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sustainability-practices-water-audit-1",
+   "name": "Bucket and Stopwatch Flow Test",
+   "summary": "The learner times how long each tap and shower head takes to fill a container of known size, works out how much water an ordinary use takes, and reads the water bill or meter with a parent. At the end there is a one-page table of every fixture's flow and a sentence saying what the number on the bill measures and in what unit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test the fixtures",
+     "do": [
+      "Find a jug or bucket with its size marked on it",
+      "Using cold water, time how long the kitchen tap takes to fill it, three times, and take the middle time",
+      "Do the same for each bathroom tap and the shower head, and pour the water on plants afterwards"
+     ]
+    },
+    {
+     "name": "Do the sums",
+     "do": [
+      "Work out each fixture's flow: how much water comes out in one minute",
+      "Time one ordinary shower and one hand wash, and work out how much water each one takes",
+      "Write it all in a table, with the fixture that uses the most at the top"
+     ]
+    },
+    {
+     "name": "Read the bill or meter",
+     "do": [
+      "Sit with a parent and find the amount of water used on the water bill, or read the number on the water meter together",
+      "Write down the unit it is measured in and how many buckets that would be",
+      "Explain your table and the bill number to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sustainability-practices",
+     "rung": "water-audit",
+     "can_dos": [
+      "sustainability-practices-2-hands-1",
+      "sustainability-practices-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sustainability-practices-water-audit-4",
+   "name": "One Habit Six Weeks",
+   "summary": "The learner picks one water-saving habit, such as shorter showers or catching rinse water for plants, takes a reading before starting, keeps the habit for six weeks and takes the reading again. At the end there is a before-and-after chart reported honestly, even if the change is small.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take the before reading",
+     "do": [
+      "Choose what you will measure, such as minutes in the shower or jugs of rinse water caught",
+      "Measure it on five ordinary days before changing anything and write the numbers down",
+      "With a parent, note the water meter reading or the amount on the latest water bill"
+     ]
+    },
+    {
+     "name": "Keep the habit",
+     "do": [
+      "Choose one habit and tell the family what it is",
+      "Keep a count every day for six weeks, including the days you forgot",
+      "At the halfway point, change how you remind yourself if you are forgetting often"
+     ]
+    },
+    {
+     "name": "Report honestly",
+     "do": [
+      "Measure the same thing on five days at the end and read the meter or bill again with a parent",
+      "Draw a before-and-after chart with the real numbers, whatever they are",
+      "Present it to the family, saying how big the change was and what else could have moved the meter or bill number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sustainability-practices",
+     "rung": "water-audit",
+     "can_dos": [
+      "sustainability-practices-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

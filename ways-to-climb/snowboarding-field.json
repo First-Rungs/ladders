@@ -1,0 +1,433 @@
+{
+ "ladder": "snowboarding-field",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-snowboarding-field-000-5",
+   "name": "Warm, Hungry, Scared Check",
+   "summary": "The beginner practices telling an adult early about cold, hunger or fear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Name how each starts in your body",
+      "Dress in layers",
+      "Say what you'd take off or add"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Choose check-in times for a snow day",
+      "Try them outside for a few minutes with a grown-up beside you, on flat ground"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 0,
+     "can_dos": [
+      "snowboarding-field-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-000-1",
+   "name": "Build the Snow Gear Board",
+   "summary": "The learner makes a big labeled poster of a snowboard setup and a layering chart for cold, wet days, then uses it to pack their own bag. At the end there is a gear board on the wall and a packed bag the learner can explain piece by piece.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look at real gear",
+     "do": [
+      "Look at a snowboard, bindings, boots and helmet up close at a rental shop, a friend's house or in a library book about snowboarding",
+      "Touch each part and say out loud what you think it does",
+      "Write down any part you could not name so you can find out"
+     ]
+    },
+    {
+     "name": "Draw and label the setup",
+     "do": [
+      "Draw a rider with a board on a big sheet of paper",
+      "Label the board, the two bindings, the boots and the helmet",
+      "Write one short line next to each label saying what that part is for"
+     ]
+    },
+    {
+     "name": "Make the layer chart",
+     "do": [
+      "Lay out your own clothes in three piles: next to skin, warm middle and wind and wet outside",
+      "Draw each layer on the chart and add hat, neck warmer, gloves and warm socks",
+      "Add a box at the bottom that says what to tell a grown-up when you are cold, hungry or scared"
+     ]
+    },
+    {
+     "name": "Pack it and explain it",
+     "do": [
+      "Pack your own snow day bag using only the chart",
+      "Get dressed in all your layers while a grown-up times you",
+      "Point to each part on the gear board and say what it is for, then show a grown-up how you would tell them you are cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 0,
+     "can_dos": [
+      "snowboarding-field-00-head-1",
+      "snowboarding-field-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-000-6",
+   "name": "Penguin Boots Up the Hill",
+   "summary": "Practice walking in snow boots or snowboard boots until you can go up, down and around without tipping over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Dress",
+     "do": [
+      "Fit boots snug at the heel with toes free to wiggle",
+      "Pick a small, soft slope away from sleds and riders",
+      "Stay within reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Stamp flat footprints on the level",
+      "Go up sideways like a crab with your uphill boot first",
+      "Come down with bent knees and small steps"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Follow a wavy line of mittens in the snow",
+      "Stop when a grown-up says freeze",
+      "Do it again on another day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 0,
+     "can_dos": [
+      "snowboarding-field-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-000-7",
+   "name": "Turtle Roll to Standing",
+   "summary": "Learn two ways to get up from the snow with your feet held together as if they were strapped to a board.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use a rug or flat soft snow",
+      "Loop a loose scarf around both boots",
+      "Keep a hand ready to steady your child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Sit with knees bent and push up from your bottom",
+      "Roll over to your knees like a turtle and push up from your fists",
+      "Rest between tries"
+     ]
+    },
+    {
+     "name": "Pick",
+     "do": [
+      "Do each way three times",
+      "Tell which was easier and why",
+      "Show it to someone wearing big mittens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 0,
+     "can_dos": [
+      "snowboarding-field-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-000-8",
+   "name": "Carry the Board Like a Tray",
+   "summary": "Carry a snowboard through a pretend crowd without a bump, then put it down so it cannot slide away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name",
+     "do": [
+      "Point to nose, tail, edges and the two bindings",
+      "Find the boots and helmet that go with it",
+      "Let an adult check that the board is not too heavy for you"
+     ]
+    },
+    {
+     "name": "Carry",
+     "do": [
+      "Hold it at your side or behind your back with both hands",
+      "Look before you turn",
+      "Go through a doorway and around four chairs that are people"
+     ]
+    },
+    {
+     "name": "Park",
+     "do": [
+      "Lay it upside down with the bindings in the snow or on the rug",
+      "Say why it could run off the other way up",
+      "Carry it back with a partner on the other end if you need help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 0,
+     "can_dos": [
+      "snowboarding-field-00-head-1",
+      "snowboarding-field-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-020-8",
+   "name": "Twist, Tilt and Pivot Lab",
+   "summary": "Find out how small foot movements change a turn by testing one movement at a time and writing what the board did.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Flex a board on a rug by pressing one foot's toes and the other's heels",
+      "Watch the twist",
+      "Guess how it will start a turn"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ride one gentle groomed run three ways, with early front-foot pressure, with more tilt and with your back foot pushing",
+      "Keep speed the same"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the three tracks",
+      "Say which movement made the smoothest start",
+      "Have an instructor watch your best and name what your upper body did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-020-9",
+   "name": "Sweep and Junction Captain",
+   "summary": "Pick the day's blue runs for a mixed group and bring everybody through each junction together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Read the grooming report and map",
+      "Ask who is new or tired",
+      "Pick two runs and an easier way out of each"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Name a meeting place at the side below each junction",
+      "Stop where riders above can see you",
+      "Wait until the last rider arrives and has rested"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask the slowest rider if they ever felt rushed",
+      "Count stops made in a blind spot",
+      "Change the last run to fix what they said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-heart-1",
+      "snowboarding-field-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-020-10",
+   "name": "Blue Run Menu for Five Riders",
+   "summary": "You plan a day for five invented riders from a real trail map and that morning's grooming report, so nobody is bored or scared.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet them",
+     "do": [
+      "Write five cards with level, fear, speed and lunch wish",
+      "Make one of them someone's cautious grandparent"
+     ]
+    },
+    {
+     "name": "Read the report",
+     "do": [
+      "Mark groomed blues, closed lifts and wind",
+      "Cross out any blue that needs a black or a long flat to get back"
+     ]
+    },
+    {
+     "name": "Build the menu",
+     "do": [
+      "Choose warm-up, two shared runs, a split and a meeting place",
+      "Put waiting spots at the side of the trail where riders above can see them"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Close one lift and change the plan in five minutes",
+      "Show an adult rider why each run suits the slowest person who will be on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-020-11",
+   "name": "Pencil Line or Paintbrush",
+   "summary": "You read the tracks boards leave in photos and say what the rider's edge, weight and twist were doing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "With a parent, collect 12 photos of tracks taken from lifts, videos or books",
+      "Choose thin lines, wide smears and some that change halfway"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put carved, skidded and mixed in three rows",
+      "Look for a trench, a fan of snow or a flat gap between turns"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the board on four of the tracks and show where the edge started to grip",
+      "Say what the rider could change to turn a paintbrush into a pencil"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask an instructor or strong rider to argue with two",
+      "Pick the kind of track you will ask them to help you find on snow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-head-1",
+      "snowboarding-field-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-field-020-12",
+   "name": "Flat Ahead on the Contour Map",
+   "summary": "You use contour lines to find the flats where snowboarders get stuck and plan where to let the board run.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get two maps",
+     "do": [
+      "Print a contour map and the trail map of the same mountain",
+      "Match a lift and two runs on both"
+     ]
+    },
+    {
+     "name": "Read the lines",
+     "do": [
+      "Mark close lines steep and wide lines flat",
+      "Work out the drop over the distance for three stretches"
+     ]
+    },
+    {
+     "name": "Plan the glide",
+     "do": [
+      "Color the last clear place to keep speed before each flat",
+      "Add merging trails and slow signs where you may not"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check with a rider who knows the hill or a recorded run",
+      "Tell someone which flat calls for a flat board and which is better avoided by another trail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-hands-2",
+      "snowboarding-field-20-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

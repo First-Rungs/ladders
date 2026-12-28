@@ -1,0 +1,515 @@
+{
+ "ladder": "sheet-metal",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sheet-metal-000-1",
+   "name": "Sheet Metal Spotter Walk",
+   "summary": "The learner and a grown-up walk around their home and street looking up and around for things made of thin metal sheet: gutters, downspouts, roof flashing, vent grilles and metal roofs or walls. The learner ticks each one on a picture card and ends by pointing out five from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the spotter card",
+     "do": [
+      "Look at pictures of a gutter, a downspout, roof flashing, a vent grille and a metal roof panel with your grown-up",
+      "Draw each one in a box on a card"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk and spot",
+     "do": [
+      "Walk round the outside of your home and along the street with your grown-up, staying on the ground",
+      "Tick each thing you find and say what you think it is for",
+      "Look inside your home for one more thing made of thin metal sheet"
+     ]
+    },
+    {
+     "name": "Point out five",
+     "do": [
+      "Take another family member outside and point out five sheet metal things without the card",
+      "Tell them where the rain goes after it lands on the roof"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-000-2",
+   "name": "Cereal Box Unfolded",
+   "summary": "The learner opens an empty cereal box out flat, traces round it on paper, cuts the tracing out and folds it back into a box. At the end there are two boxes side by side: the real one and the paper copy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open it flat",
+     "do": [
+      "Gently pull apart the glued flaps of an empty cereal box, with help if they stick",
+      "Press the box flat and count how many sides and flaps you can see"
+     ]
+    },
+    {
+     "name": "Trace and fold",
+     "do": [
+      "Lay the flat box on a big sheet of paper and trace all the way round it",
+      "Mark where the folds go by pressing over the creases",
+      "Cut the tracing out with children's scissors and fold it along the lines"
+     ]
+    },
+    {
+     "name": "Show the two boxes",
+     "do": [
+      "Tape your paper box closed and stand it next to the real box",
+      "Show a grown-up which flat part became the front, the sides and the lid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-and-packaging",
+     "rung": 5,
+     "can_dos": [
+      "paper-and-packaging-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-000-3",
+   "name": "Follow the Air",
+   "summary": "The learner hunts for the air vents in a building with a heating or cooling system, feels the air with a ribbon, and draws a simple picture of the hidden ducts carrying air from the machine to each room. If the home has no ducts, the hunt happens in a building that does, such as a library.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Vent hunt",
+     "do": [
+      "Walk through the rooms with your grown-up and count every air vent you can find",
+      "Hold a ribbon or a strip of tissue near a vent while the system is running and see it move"
+     ]
+    },
+    {
+     "name": "Where the air comes from",
+     "do": [
+      "Have your grown-up show you, from a safe distance, the machine that heats or cools the air",
+      "Listen while they explain that metal tubes called ducts are hidden in the walls, floor or ceiling"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw the machine, the rooms and lines for the ducts joining them",
+      "Use your drawing to tell someone how the air gets to the vent in your room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-000-5",
+   "name": "Which Flat Makes Which Box",
+   "summary": "In one afternoon the learner opens three different empty card boxes flat, traces each one, and runs a family guessing game: which flat shape folds into which box. The learner proves each answer by folding the tracing back up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open and trace three boxes",
+     "do": [
+      "Keep a grown-up nearby",
+      "Collect three empty card boxes of different shapes from the recycling",
+      "Open each one out flat along its glued flaps",
+      "Trace each flat box on its own sheet of paper and cut the tracings out"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Lay out the three tracings and ask the family to guess which box each one makes",
+      "Fold each tracing into its box shape to show who was right",
+      "Tell the family one thing that is the same about all three flat shapes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-1",
+   "name": "Lidded Box From Scratch",
+   "summary": "The learner draws their own flat pattern for a small box with a lid on card, with glue tabs, then cuts, folds and glues it into a box that stands square. No kit and no printed template: the pattern is the learner's own drawing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the pattern",
+     "do": [
+      "Keep a grown-up nearby",
+      "Decide the length, width and height of your box and write them down",
+      "Draw the base, four sides and lid as one flat shape on card using a ruler and a set square or the corner of a book",
+      "Add a glue tab wherever two edges will meet"
+     ]
+    },
+    {
+     "name": "Fold a test and fix it",
+     "do": [
+      "Cut the pattern out and score the fold lines with a blunt point against a ruler",
+      "Fold it up without glue and look for gaps, overlaps or a lid that will not close",
+      "If it does not fit, redraw the pattern instead of forcing the card, and note what went wrong"
+     ]
+    },
+    {
+     "name": "Finish and show",
+     "do": [
+      "Glue the final box and check each corner against a square corner",
+      "Show the box and an unglued copy of the pattern, and explain what the tabs are for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-hands-1",
+      "sheet-metal-10-head-1",
+      "sheet-metal-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-2",
+   "name": "Wrap the Tin Challenge",
+   "summary": "In one session the learner works out how long a strip must be to wrap once around five different round cans, first by measuring across and using pi, then by wrapping and marking a paper strip. The best sum is turned into a card sleeve that fits one tin snugly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict and check",
+     "do": [
+      "Collect five round cans or jars and measure straight across the top of each",
+      "Multiply each measurement by pi to predict the length of strip that wraps round once",
+      "Wrap a paper strip round each tin, mark where it meets, measure it and write it beside your prediction"
+     ]
+    },
+    {
+     "name": "Make the sleeve",
+     "do": [
+      "Pick one tin and draw a card strip as long as its wrap plus a glue tab",
+      "Cut it out, roll it into an open cylinder and glue the tab",
+      "Slide the sleeve over the tin in front of a parent and explain how you found the length"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-head-2",
+      "sheet-metal-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-3",
+   "name": "Card Gutter Rain Test",
+   "summary": "The learner designs and builds a card model of a length of gutter with two end caps and a downspout outlet, all from patterns they drew, then pours a jug of water through it. The test is passed when the joints do not leak.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study and draw",
+     "do": [
+      "Look at a real gutter and downspout from the ground and sketch the parts",
+      "Draw flat patterns on card for the trough, two end caps and a short outlet tube, with tabs for every joint"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Cover the card with clear tape or wax crayon so water will not soak in",
+      "Cut, fold and join the parts using the tabs",
+      "Redraw and remake any part that does not fit instead of bending it to fit"
+     ]
+    },
+    {
+     "name": "Rain test",
+     "do": [
+      "Hold the gutter at a gentle slope over a sink or outdoors and pour a jug of water in at the high end",
+      "Mark any drips at the joints, fix them and test again",
+      "Run the final test in front of a parent and say what you changed to stop the leaks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-hands-2",
+      "sheet-metal-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-4",
+   "name": "Pattern Detective",
+   "summary": "The learner takes apart three kinds of card packaging to study their flat patterns, colors in the seams, laps and tabs, and then proves the idea by predicting the pattern of a fourth package before unfolding it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Unfold and mark",
+     "do": [
+      "Carefully unfold a box, a tube and an envelope or carton along their joins",
+      "Color the parts you see on the finished package in one color and the hidden tabs, laps and seams in another",
+      "Write one sentence on what each hidden strip was doing"
+     ]
+    },
+    {
+     "name": "Predict a fourth",
+     "do": [
+      "Pick a new package you have not opened and draw what you think its flat pattern looks like",
+      "Unfold it and lay it beside your drawing",
+      "Circle what you got right and what you missed"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the four patterns to a parent or mentor",
+      "Explain that a flat pattern is the part unfolded and why extra strips are left on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-5",
+   "name": "Pencil Pots for a Classroom",
+   "summary": "The learner draws flat patterns for open card cylinders and small lidded boxes, makes a matching set of desk tidies, and gives them to a classroom, club room or neighbor that can use them. Every one has to stand square before it is given away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the set",
+     "do": [
+      "Ask a teacher, club leader or neighbor you know what size of pots and boxes would be useful",
+      "Draw a flat pattern with glue tabs for an open cylinder with a base and for a small lidded box",
+      "Make one of each as a test and redraw any pattern that does not fit"
+     ]
+    },
+    {
+     "name": "Make the set",
+     "do": [
+      "Trace your final patterns onto strong card and cut out at least four pieces",
+      "Fold, glue and decorate each one",
+      "Check that every piece stands square and does not wobble, and remake any that do"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Deliver the set with a parent",
+      "Show the person one flat pattern and explain how it folds into the pot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-hands-1",
+      "sheet-metal-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-000-6",
+   "name": "Air Duct for a Dollhouse",
+   "summary": "Build a cardboard branch duct that carries moving air from one opening to two toy rooms.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Cut two holes in the end of a shoebox and tape on card tubes",
+      "Set a small fan where only you will switch it on",
+      "Keep fingers and hair away from it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Lead each tube to a toy room",
+      "Tape every gap you can find",
+      "Hang one tissue strip at each room opening"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Have a parent turn on the fan",
+      "See which strip moves more",
+      "Partly cover one opening and look again"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Point along the way the air goes",
+      "Show which part is the big duct and which are branches",
+      "Find a real vent and say that metal ducts can hide behind it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-000-7",
+   "name": "Shiny Edge Freeze Game",
+   "summary": "Practice stopping, keeping hands back and calling a grown-up when a picture shows an open can or a cut piece of metal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw a can lid, a spoon, a metal scrap and a closed can on large cards",
+      "Use pictures only",
+      "Put the cards around one room"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Walk until you see a card",
+      "Freeze and put your hands on your tummy if it shows a cut edge",
+      "Call \"metal here\" and point"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Play for a few minutes on five days",
+      "Let the grown-up be the finder once",
+      "Tell them if they forget to freeze"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Find the lid card without a reminder",
+      "Leave it where it is",
+      "Tell the adult exactly where to look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 0,
+     "can_dos": [
+      "sheet-metal-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sheet-metal-010-6",
+   "name": "Three Tab Widths, One Winner",
+   "summary": "Make the same small box with three different glue tab widths and find which seam holds without spoiling the shape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Lay out three matching boxes on card",
+      "Use tabs of 5, 10 and 20 millimeters",
+      "Mark cuts as solid lines and folds as dashes"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Score the folds with an empty ballpoint pen and a ruler",
+      "Cut with school scissors",
+      "Use the same glue and drying time for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hang each box by one side and add coins slowly",
+      "Watch whether the glue slides, the card tears or the corner twists",
+      "Check each corner with a square"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain what the tab adds that does not show on the outside",
+      "Redraw the worst pattern",
+      "Show the new one beside it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sheet-metal",
+     "rung": 10,
+     "can_dos": [
+      "sheet-metal-10-head-1",
+      "sheet-metal-10-hands-1",
+      "sheet-metal-10-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

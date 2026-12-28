@@ -1,0 +1,614 @@
+{
+ "ladder": "english-conversation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-english-conversation-everyday-conversations-4",
+   "name": "Which Phrase Fits",
+   "summary": "The learner matches everyday phrases with the places people use them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and sort",
+     "do": [
+      "Write twenty phrases on cards",
+      "Group them by ordering, buying, asking the way or planning"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Draw a card",
+      "Make a short scene with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "everyday-conversations",
+     "can_dos": [
+      "english-conversation-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-everyday-conversations-5",
+   "name": "Ask the Way Walk",
+   "summary": "The learner asks for directions or help in English with an adult close by.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice and ask",
+     "do": [
+      "Say two questions and listen for left, right and next to",
+      "Try them with a librarian or shop worker"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Say the answer back",
+      "Follow it together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "everyday-conversations",
+     "can_dos": [
+      "english-conversation-2-hands-1",
+      "english-conversation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-greetings-and-introductions-5",
+   "name": "Mistake Medal",
+   "summary": "The learner earns a mark for every brave try, right or wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start and try",
+     "do": [
+      "Learn three sentences about yourself",
+      "Each day, speak to someone your parent picks",
+      "Mark each attempt"
+     ]
+    },
+    {
+     "name": "Laugh",
+     "do": [
+      "Tell about one funny mix-up",
+      "Say it the right way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-heart-1",
+      "english-conversation-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-greetings-and-introductions-1",
+   "name": "Hello and Goodbye Card Game",
+   "summary": "A learner makes two sets of cards, one of people they meet and one of English greetings and goodbyes, then plays a matching game where they pick the right words for each person and say them aloud. At the end there is a card game the family can play again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw eight people cards, such as a classmate, a teacher, a shopkeeper, a friend's parent and a baby cousin",
+      "Write eight greeting cards and eight goodbye cards, some friendly like Hi and See you, some polite like Good morning and Goodbye",
+      "Say each card aloud after an English speaker or a recording until it sounds right"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Turn over a person card and choose a greeting and a goodbye that fit that person",
+      "Say both aloud as if the person were in the room, with a wave or a smile",
+      "Teach the game to a family member and say why a teacher and a classmate get different greetings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-greetings-and-introductions-2",
+   "name": "Ten Minute English Suppers",
+   "summary": "For two weeks the family speaks only English for the first ten minutes of supper, asking each other simple questions about names, family, likes and where they are from. Mistakes are welcome, and at the end the learner introduces themself in English to the whole table without notes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Agree which meal and which ten minutes, and put a timer on the table",
+      "Write six question cards together, such as What is your name, Who is in your family and What do you like",
+      "Agree the mistake rule: a mistake is fine, everyone keeps going, and nobody corrects until the timer ends"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the ten minutes",
+     "do": [
+      "Start the timer yourself each night and pull the first question card",
+      "Answer every question you are asked in a short English sentence",
+      "When you get stuck or mix up a word, laugh, try again, and keep going in English"
+     ]
+    },
+    {
+     "name": "Give your introduction",
+     "do": [
+      "On the last night, stand up and say your name, your family, three things you like and where you are from",
+      "Answer two surprise questions from the table in English",
+      "Tell the family your funniest mix-up from the two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-hands-1",
+      "english-conversation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-greetings-and-introductions-3",
+   "name": "Three Rescue Phrases",
+   "summary": "A learner learns three rescue phrases for when English goes too fast, asking someone to repeat, slow down or explain a word, and uses each one five times in real talk. At the end there is a pocket card of the phrases and a full count sheet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the phrases",
+     "do": [
+      "Write three phrases on a pocket card: Could you say that again, please, Could you speak more slowly, please, and What does that word mean",
+      "Say each one ten times until you can say it without looking",
+      "Tell a parent where you plan to use them first, such as at school or a club"
+     ]
+    },
+    {
+     "name": "Play the fast-talk game",
+     "do": [
+      "Ask an English speaker to talk too fast, too quietly or with a hard word on purpose",
+      "Use the right rescue phrase each time instead of nodding or going quiet",
+      "Repeat back what they said once you understand it"
+     ]
+    },
+    {
+     "name": "Use them for real",
+     "do": [
+      "Use a rescue phrase in real talk at school, at home or at a club, and mark the count sheet each time",
+      "Keep going until each phrase has five marks",
+      "Show the full count to a parent and act out the time a phrase helped the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-hands-2",
+      "english-conversation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-greetings-and-introductions-4",
+   "name": "Three Hellos Walk",
+   "summary": "A learner goes out with a parent and introduces themself in English to three people the family already knows, such as a neighbor, a teacher or a librarian. They come home with three short chats done and a note of what each person asked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and rehearse",
+     "do": [
+      "Choose three people with a parent, all people the family knows",
+      "Decide for each one whether a friendly or a polite greeting fits",
+      "Rehearse with a family member: greeting, your name, one thing about you, one question for them, goodbye"
+     ]
+    },
+    {
+     "name": "Do the three hellos",
+     "do": [
+      "Walk there with a parent, who stays beside you but lets you do the talking",
+      "Greet each person, introduce yourself and answer what they ask in short English sentences",
+      "If you miss something, ask them to say it again or more slowly"
+     ]
+    },
+    {
+     "name": "Tell it back",
+     "do": [
+      "Write or draw what each person asked you",
+      "Act out one of the three chats for the family, playing both parts",
+      "Say which greeting you chose for each person and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-hands-1",
+      "english-conversation-1-head-1",
+      "english-conversation-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-everyday-conversations-1",
+   "name": "Open a Pretend Cafe",
+   "summary": "A learner builds a pretend cafe and shop at home with a menu, signs and a counter, and writes a phrase sheet for ordering and buying. The family comes as customers and the learner plays both server and customer, all in English.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the phrases",
+     "do": [
+      "While out with a parent, listen at a real counter, or ask an English speaker at home, and write down what the customer and the server say",
+      "Make a phrase sheet with two columns: ordering food and buying something",
+      "Add polite extras such as Could I have, How much is this and Thank you"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Write a menu in English with at least eight things to eat and drink",
+      "Set up a counter with a few things to sell, and label them in English",
+      "Make an Open sign and play money"
+     ]
+    },
+    {
+     "name": "Open for business",
+     "do": [
+      "Serve three family customers in English from greeting to goodbye",
+      "Swap sides and be the customer: order a meal and buy one thing without switching languages",
+      "Afterwards, tell a parent which phrases fit ordering and which fit buying"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "everyday-conversations",
+     "can_dos": [
+      "english-conversation-2-head-1",
+      "english-conversation-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-everyday-conversations-2",
+   "name": "The Follow-Up Question Pact",
+   "summary": "For a few weeks a child has a weekly English chat with a fluent speaker the family knows, such as a relative, a neighbor or a family friend, about routines, school and interests. The goal is to keep each chat going with follow-up questions, and the learner ends with a chat log that shows the chats getting longer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready to chat",
+     "do": [
+      "With a parent, ask a fluent English speaker the family knows to chat with you once a week, where a parent can see or hear",
+      "Write ten follow-up starters, such as What happened next, Why do you like it and How often do you go",
+      "Practice five ways to show interest, such as Really, That sounds fun and Oh no"
+     ]
+    },
+    {
+     "name": "Hold the weekly chats",
+     "do": [
+      "Start each chat by asking about their week, their work or school, or something they enjoy",
+      "Listen to the end of each answer before you speak",
+      "Ask at least three follow-up questions in each chat and show interest in the answers",
+      "After each chat, write in your log how long it lasted and one new thing you learned about them"
+     ]
+    },
+    {
+     "name": "Show how far you came",
+     "do": [
+      "Hold the last chat with a parent listening quietly nearby",
+      "Keep it going for five minutes with follow-up questions and no switching languages",
+      "Show the parent your log and tell them three things you learned about your chat partner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "everyday-conversations",
+     "can_dos": [
+      "english-conversation-2-hands-2",
+      "english-conversation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-everyday-conversations-3",
+   "name": "Plan an Outing in English",
+   "summary": "In one weekend a child plans a small outing with a friend or relative entirely in English: suggesting ideas, agreeing a time and place, and on the day asking someone for the way. At the end the outing has happened and the learner can show the plan they made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the plan",
+     "do": [
+      "Write the phrases for making plans, such as Shall we, What time is good for you and Let's meet at",
+      "Talk with your friend or relative in English and suggest two things to do",
+      "Ask what they would like, agree the day, time and meeting place, and write the plan down"
+     ]
+    },
+    {
+     "name": "Go and ask the way",
+     "do": [
+      "Practice the phrases for asking the way, such as Excuse me, where is and Is it far",
+      "On the outing, with a parent beside you, ask a staff member or a helper at a desk how to find something",
+      "Repeat the directions back in English, then lead the way"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Tell the family in English where you went and what you asked",
+      "Say which phrases fit making plans and which fit asking the way",
+      "Ask each listener one follow-up question about an outing they would like"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "everyday-conversations",
+     "can_dos": [
+      "english-conversation-2-head-1",
+      "english-conversation-2-hands-1",
+      "english-conversation-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-stories-and-opinions-1",
+   "name": "My Weekend Comic Story",
+   "summary": "A learner draws a six-panel comic of something that happened over a weekend or at an event, writes a linking word under each panel, and tells the story aloud in English, in order, without reading. At the end there is a comic and a story told to the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the story",
+     "do": [
+      "Choose something that happened over a weekend or at an event",
+      "List what happened in order, in English, in short past-tense sentences",
+      "Learn linking words: first, then, after that, next, finally"
+     ]
+    },
+    {
+     "name": "Make the comic",
+     "do": [
+      "Draw six panels, one for each part of the story",
+      "Write one linking word under each panel",
+      "Check the past-tense words with an English speaker"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Tell the whole story to the family in English, looking at the pictures, not the words",
+      "Answer two questions about what happened",
+      "Tell it again to someone else without the comic"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "stories-and-opinions",
+     "can_dos": [
+      "english-conversation-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 0,
+     "can_dos": [
+      "comics-and-cartooning-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-stories-and-opinions-2",
+   "name": "Opinion Question Supper",
+   "summary": "Once a week for a few weeks, the family discusses one fun question in English at supper, such as which season is best, and each person gives an opinion with a reason and an example. The learner practices polite ways to agree, disagree and change their mind, and ends by leading the discussion.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Make a phrase card: I think, because, for example, I agree, I see what you mean, but, and you have changed my mind",
+      "Write six fun questions for the family, such as which pet is best or what makes a good weekend",
+      "Explain to the family how to disagree politely, using the card"
+     ]
+    },
+    {
+     "name": "Discuss each week",
+     "do": [
+      "Give your opinion with a reason and an example",
+      "Answer at least one other person's opinion, agreeing or disagreeing politely",
+      "If someone gives a good reason, say that they have changed your mind"
+     ]
+    },
+    {
+     "name": "Lead the last one",
+     "do": [
+      "Choose the last question and lead the talk",
+      "Make sure every person gives an opinion and gets an answer",
+      "Tell the family which phrase you now use without thinking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "stories-and-opinions",
+     "can_dos": [
+      "english-conversation-3-hands-2",
+      "english-conversation-3-head-1",
+      "english-conversation-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-stories-and-opinions-3",
+   "name": "Say It Another Way",
+   "summary": "A learner practices describing things whose English names they do not know or pretend not to know, such as the thing you use to open a can, until a listener guesses each one. When an English teacher, tutor or fluent family member is satisfied, the learner is trusted to get round any missing word in real talk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the phrases",
+     "do": [
+      "Write the describing phrases: it is a thing you use to, it is a kind of, it looks like, it is the opposite of",
+      "Practice them on five objects around the home",
+      "Make twenty object cards with pictures, not words"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Play with a family member: describe each card without saying its name",
+      "Keep going until they guess, trying a new phrase if one does not work",
+      "Time yourself and try to get faster"
+     ]
+    },
+    {
+     "name": "Take the check",
+     "do": [
+      "Ask an English teacher, tutor or fluent family member to choose ten cards for you",
+      "Describe each one in English until they guess it",
+      "Tell them about a time you used this in real talk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "stories-and-opinions",
+     "can_dos": [
+      "english-conversation-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-stories-and-opinions-5",
+   "name": "Retell a Family Story",
+   "summary": "A learner asks a grandparent or older relative to tell a story from their past, in whatever language they prefer, and then retells it in English, in order and in the past tense, for the relative's English-speaking friends, a class or the family. At the end the relative's story has been shared in English the way they wanted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear the story",
+     "do": [
+      "Ask a grandparent or older relative to tell you a story from their past",
+      "Ask what they would like shared and what they want kept private",
+      "Write down what happened, in order"
+     ]
+    },
+    {
+     "name": "Plan the English version",
+     "do": [
+      "Write the story in English in short past-tense sentences with linking words",
+      "Where you do not know a word, describe it another way instead of stopping",
+      "Practice telling it out loud twice"
+     ]
+    },
+    {
+     "name": "Retell and check",
+     "do": [
+      "Tell the story in English to the people the relative chose, such as a class with the teacher's agreement",
+      "Answer one or two questions about it",
+      "Tell the relative how it went and ask if you told it the way they wanted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "stories-and-opinions",
+     "can_dos": [
+      "english-conversation-3-hands-1",
+      "english-conversation-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-english-conversation-stories-and-opinions-6",
+   "name": "I See What You Mean, But",
+   "summary": "Practice polite disagreement every day with one new phrase until you can use five without stopping to think.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write \"I see what you mean, but,\" \"That's true, although,\" \"I'm not sure about that,\" \"I agree up to a point\" and \"Could it be that\"",
+      "Put each on a card"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have a partner say a harmless opinion, such as cats are better than dogs",
+      "Answer with a phrase, a reason and an example"
+     ]
+    },
+    {
+     "name": "Listen to tone",
+     "do": [
+      "Record two answers",
+      "Hear whether your voice falls gently or snaps",
+      "Say the first words more slowly"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Talk about three topics for five minutes",
+      "Use five phrases",
+      "Change your mind once with \"You've got a point there\"",
+      "Ask your partner if any answer felt rude"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-conversation",
+     "rung": "stories-and-opinions",
+     "can_dos": [
+      "english-conversation-3-head-1",
+      "english-conversation-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

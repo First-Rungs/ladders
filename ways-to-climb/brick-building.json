@@ -1,0 +1,629 @@
+{
+ "ladder": "brick-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-brick-building-original-builds-1",
+   "name": "Ramp Rider Challenge",
+   "summary": "In one weekend the learner designs and builds their own vehicle that carries one figure down a ramp without losing a single part. They sketch it first, test it, show it to someone and try one suggestion.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sketch and build",
+     "do": [
+      "Keep a grown-up nearby",
+      "Write the brief at the top of a page: carries one figure, rolls down the ramp, loses no parts",
+      "Sketch your vehicle from the side and mark where the figure sits and how it is held in",
+      "Build it from your sketch with no instructions"
+     ]
+    },
+    {
+     "name": "Test on the ramp",
+     "do": [
+      "Make a ramp from a board or a big book propped on a chair",
+      "Run the vehicle five times and note each time whether the figure stayed in and whether any part fell off",
+      "Change the build to fix the weakest spot and run it five more times"
+     ]
+    },
+    {
+     "name": "Show it and try a suggestion",
+     "do": [
+      "Explain to a family member or friend how your model meets the brief",
+      "Ask for one suggestion and listen to the whole idea before answering",
+      "Try the suggestion, test it on the ramp and say whether it made the model better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-hands-1",
+      "brick-building-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-original-builds-2",
+   "name": "Three Joints Demo Board",
+   "summary": "The learner builds three small working samples on one base plate, each showing a way to join parts that is not plain stacking: a hinge, a turning axle and a sideways connection. At the end there is a labeled demo board the learner can use to teach someone else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt for joints",
+     "do": [
+      "Keep a grown-up nearby",
+      "Look through your models and parts for anything that swings, spins or sticks out sideways",
+      "Sort what you find into three piles: hinges, turning axles and sideways connections",
+      "For each pile, say one thing a model can do with it that stacking alone cannot"
+     ]
+    },
+    {
+     "name": "Build three samples",
+     "do": [
+      "Build a small door or lid that opens on a hinge",
+      "Build a wheel, propeller or crank that spins on an axle",
+      "Build a wall with something attached to its side, such as a sign or a headlight"
+     ]
+    },
+    {
+     "name": "Teach with the board",
+     "do": [
+      "Fix all three samples to one base and add a paper label with each joint's name",
+      "Show a family member each joint working and say what it lets a model do",
+      "Point to one joint in a model you already own and name which kind it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-original-builds-3",
+   "name": "One Set, Four Builds",
+   "summary": "For four weeks the learner takes apart the same instruction set each weekend and builds a different design of their own using only its parts. At the end there is a gallery of four drawings or photos and a favorite build left standing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick one finished instruction model that you are willing to take apart",
+      "Agree the rule with your family: only parts from this set, and no instructions",
+      "Draw or photograph the first model before you take it apart"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rebuild each week",
+     "do": [
+      "Take the model apart and lay out the parts so you can see what you have",
+      "Build something of a different kind each week, such as an animal, a building, a vehicle and a machine",
+      "Draw or photograph each build and write its name and one part you used in a clever way"
+     ]
+    },
+    {
+     "name": "Hold the final showing",
+     "do": [
+      "Lay out the four pictures in order for your family",
+      "Rebuild your favorite and say which parts were hardest to find a use for",
+      "Show one part that did a different job in each of two builds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-original-builds-4",
+   "name": "Open Build Table",
+   "summary": "The learner hosts a build afternoon for friends, cousins or neighbors at home or in a community room, with one shared pile of parts and a theme everyone builds to. The learner sets the sharing rules, builds beside the others and runs a show-and-tell at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the table and the rules",
+     "do": [
+      "Pick a theme everyone can build to, such as a town, a zoo or a space base",
+      "Write three table rules on a sign: share the pile, ask before you take a part someone is using, ask before you change someone else's model",
+      "Ask a grown-up to help choose the place and to be there on the day, and invite only builders old enough for small parts"
+     ]
+    },
+    {
+     "name": "Build side by side",
+     "do": [
+      "Read the rules out at the start and put all the parts in the middle",
+      "Build your own model, and at least once offer someone a part they are hunting for",
+      "Ask before adding to or moving anyone else's model, and wait for a yes"
+     ]
+    },
+    {
+     "name": "Run the show-and-tell",
+     "do": [
+      "Invite each builder to explain their model in a few sentences, and go last yourself",
+      "Ask the group for one suggestion for your model and try it there and then",
+      "Lead the clear-up so every part is back in its container and the floor is checked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-heart-2",
+      "brick-building-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-original-builds-5",
+   "name": "Build What You Saw",
+   "summary": "The learner goes on a walk to find one real thing with a moving part, such as a gate, a crane, a drawbridge or a playground swing, and sketches it on the spot. Back home they build their own model of it, with a joint that moves the way the real one does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk and sketch",
+     "do": [
+      "Go for a walk with a grown-up around your neighborhood or a nearby town and spot five things with a part that swings, spins or slides",
+      "Pick one and sketch it from a safe spot, well back from roads and machines",
+      "Draw an arrow on the sketch to show which part moves and how"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build it your own way",
+     "do": [
+      "Write a short brief under your sketch, such as a gate that swings open wide enough for a toy car",
+      "Decide whether the moving part needs a hinge, a turning axle or a sideways connection",
+      "Build the model from your sketch and test that it meets the brief"
+     ]
+    },
+    {
+     "name": "Explain model and real thing",
+     "do": [
+      "Put the model beside the sketch and show a family member the moving part",
+      "Name the kind of joint you used and what it lets the model do",
+      "Say one thing the real one does that your model cannot do yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-hands-1",
+      "brick-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-strong-structures-2",
+   "name": "Triangle Versus Square",
+   "summary": "The learner builds a square frame and a braced frame of the same size, pushes on each, then builds two walls, one stacked in straight columns and one with overlapping joints, and tests both. They show a family member or mentor the tests and explain why the triangle and the overlap hold, and from then on design their own braces.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Frames",
+     "do": [
+      "Build a square frame and a second one with a diagonal brace that makes triangles",
+      "Push gently on a corner of each and watch which one folds"
+     ]
+    },
+    {
+     "name": "Walls",
+     "do": [
+      "Build one wall with bricks stacked in straight columns and one with joints overlapped like a real brick wall",
+      "Press on the top of each with the same push and note which comes apart first"
+     ]
+    },
+    {
+     "name": "Explain and get signed off",
+     "do": [
+      "Show both tests to a family member or mentor",
+      "Explain why the triangle keeps its shape and why overlapping joints hold better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "strong-structures",
+     "can_dos": [
+      "brick-building-3-head-1",
+      "brick-building-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-head-2",
+      "masonry-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-strong-structures-3",
+   "name": "Tower Trial Weeks",
+   "summary": "For a few weeks the learner takes on one structure brief each week, such as the tallest tower that holds a cup of coins, tests it to failure, changes one thing and tests again. At the end there is a log of every change and whether it made the structure stronger.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the briefs",
+     "do": [
+      "Keep a grown-up nearby",
+      "Write a short brief for each week, such as a tower that holds a cup of coins at the top",
+      "Agree the building spot is out of reach of children under 3 and pets"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build, test and change one thing",
+     "do": [
+      "Build to the brief and test it until it fails",
+      "Point to where it failed first, then change just one thing, like adding a brace",
+      "Test again and write whether the change helped"
+     ]
+    },
+    {
+     "name": "Read the log",
+     "do": [
+      "At the end, read the log to the family and name the change that helped most",
+      "Rebuild your strongest structure and test it once more while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "strong-structures",
+     "can_dos": [
+      "brick-building-3-hands-2",
+      "brick-building-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-strong-structures-4",
+   "name": "Triangle Hunt Walk",
+   "summary": "The learner goes on a walk with a grown-up to find triangles in bridges, cranes, roofs and fences, and overlapping joints in brick walls, and sketches the best three. Back home they build a model of one, braced the same way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and spot",
+     "do": [
+      "Walk with a grown-up on sidewalks and paths and look for triangles and overlapping bricks",
+      "Sketch three structures from a safe spot, well back from roads and machines"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build one",
+     "do": [
+      "Build a model of one sketch from set parts, using the same triangles or overlaps",
+      "Push on it gently to check the bracing works"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the sketch and model to your family and explain why the real one is braced that way",
+      "Point to the part of your model that would fail first without its brace"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "strong-structures",
+     "can_dos": [
+      "brick-building-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-strong-structures-5",
+   "name": "Strong Tower Challenge Host",
+   "summary": "The learner runs a strong-tower afternoon for cousins or friends old enough for small parts: everyone builds to the same brief, the learner runs the load test fairly, and helps each builder point to where their tower failed first. At the end every builder has tested a tower and the parts are packed away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Write a simple brief and a fair test, like adding coins one cup at a time",
+      "Ask a grown-up to be there and invite only builders old enough for small parts"
+     ]
+    },
+    {
+     "name": "Run the tests",
+     "do": [
+      "Give everyone the same time and parts to build",
+      "Load each tower the same way and write down its result",
+      "Ask each builder to point to where their tower failed first before rebuilding"
+     ]
+    },
+    {
+     "name": "Clear up",
+     "do": [
+      "Tell each builder one thing their tower did well",
+      "Lead the clear-up so every part is back in its container and the floor is checked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "strong-structures",
+     "can_dos": [
+      "brick-building-3-hands-1",
+      "brick-building-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-original-builds-6",
+   "name": "The House That Folds Open",
+   "summary": "Design an original house that swings open to show three rooms and closes again with no gap a finger could feel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Write who lives there, three rooms and the largest base allowed",
+      "Choose how it opens, by one hinge side or two halves"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw it shut and open",
+      "Mark the hinge line",
+      "Plan furniture so nothing hits when it closes"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make and test the hinge alone twenty times",
+      "Build rooms outward from it",
+      "Join one detail sideways so it hides the studs"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Close it and run a finger along the seam",
+      "Carry it across the room",
+      "Let someone suggest one change and try it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "original-builds",
+     "can_dos": [
+      "brick-building-2-hands-1",
+      "brick-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-gears-and-mechanisms-6",
+   "name": "Predict the Turns Table",
+   "summary": "Predict and test ten gear pairs until you can call the output turns before the crank moves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "List the teeth on each gear you own",
+      "Write driver teeth over driven teeth, such as 24 over 8"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Say output turns for one crank turn, which way it goes and whether you gain speed or force",
+      "Add an idler gear between and predict again"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Mark one tooth with tape",
+      "Crank once slowly",
+      "Count",
+      "Note slips, such as a gear not pushed fully onto its axle"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone build two hidden-tooth pairs",
+      "Count and call them",
+      "Pinch the output axle lightly to show which pair is stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "gears-and-mechanisms",
+     "can_dos": [
+      "brick-building-5-head-2",
+      "brick-building-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-gears-and-mechanisms-7",
+   "name": "The Bird That Bobs on a Cam",
+   "summary": "Build a crank toy in which a shaped wheel, called a cam, makes a figure rise and fall exactly twice for each turn of the crank.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw crank, axle, cam and a follower rod in a guide",
+      "Decide how a cam could lift twice each turn, such as two bumps"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the frame stiff first",
+      "Seat the axle in two walls",
+      "Let the rod slide freely but not wobble"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Mark the lowest and highest point against a ruler",
+      "Count lifts for ten turns",
+      "Note any sticking spot"
+     ]
+    },
+    {
+     "name": "Fix one thing",
+     "do": [
+      "Change only the cam, the guide or the weight on the rod",
+      "Test again",
+      "Show someone the plan beside the toy and what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "gears-and-mechanisms",
+     "can_dos": [
+      "brick-building-5-hands-1",
+      "brick-building-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-gears-and-mechanisms-8",
+   "name": "Four Triggers, One-Minute Reset",
+   "summary": "Build a four-step chain reaction from set parts that runs three times in a row and resets in under a minute.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose four different actions, such as lift, ramp, tipping lever and gate",
+      "Draw what each one must push or release"
+     ]
+    },
+    {
+     "name": "Test singly",
+     "do": [
+      "Run each step ten times by itself",
+      "Write successes",
+      "Do not join a step that works fewer than nine times"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Connect two, then three, then four",
+      "When it stalls, find the last thing that moved",
+      "Fix only that handover"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run it three times for a watcher with a stopwatch on the reset",
+      "Say which step failed most and what cured it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "gears-and-mechanisms",
+     "can_dos": [
+      "brick-building-5-hands-2",
+      "brick-building-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-brick-building-gears-and-mechanisms-9",
+   "name": "Tour of a Marble's Energy",
+   "summary": "Turn a ball-passing machine into a guided tour that shows younger visitors where the energy is kept and where it leaks away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one ball from crank to finish",
+      "Mark the highest point, the fastest point and each click or scrape"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Make flags for \"stored by height,\" \"stored in a spring,\" \"moving\" and \"lost to rubbing and sound\"",
+      "Place them on the machine"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Roll the ball down a ramp and up another",
+      "Mark how much lower it stops",
+      "Try a smoother track and compare"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Keep balls away from children who still mouth things",
+      "Let visitors guess each flag before you turn it",
+      "Have a mentor ask where the first push of energy came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "brick-building",
+     "rung": "gears-and-mechanisms",
+     "can_dos": [
+      "brick-building-5-head-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

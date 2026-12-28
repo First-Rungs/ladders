@@ -1,0 +1,224 @@
+{
+ "ladder": "citizenship",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-citizenship-rights-and-fair-votes-1",
+   "name": "Run the Club Vote",
+   "summary": "With the leader's okay, the learner helps a club, team or class write a simple rule for a shared job or game, explains it to someone who missed the meeting, and runs a fair paper-ballot vote on it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the rule",
+     "do": [
+      "Ask the club leader or teacher if the group can vote on a rule for a shared job or game",
+      "Help the group write the rule in one or two plain sentences",
+      "Explain the rule to someone who was not there and check they understood"
+     ]
+    },
+    {
+     "name": "Run the vote",
+     "do": [
+      "Make paper ballots with yes and no boxes",
+      "Set up a way for everyone to vote without others seeing",
+      "Count the ballots with a second person watching and announce the result"
+     ]
+    },
+    {
+     "name": "Explain the vote",
+     "do": [
+      "Tell a parent what the election was for and how the secret ballot kept it fair",
+      "Say one thing you would change next time to make it fairer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "citizenship",
+     "rung": "rights-and-fair-votes",
+     "can_dos": [
+      "citizenship-2-hands-1",
+      "citizenship-2-head-2"
+     ]
+    },
+    {
+     "ladder": "civics-and-government",
+     "rung": 15,
+     "can_dos": [
+      "civics-and-government-15-hands-1"
+     ]
+    },
+    {
+     "ladder": "running-a-meeting",
+     "rung": "motions-and-votes",
+     "can_dos": [
+      "running-a-meeting-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-citizenship-rights-and-fair-votes-3",
+   "name": "Talking Stone Season",
+   "summary": "For a season the family holds a weekly meeting where only the person holding a talking stone may speak, and the learner practices waiting their turn and repeating back what each speaker said.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a talking stone or other object and write the meeting rules",
+      "Pick a weekly time with the family"
+     ]
+    },
+    {
+     "name": "Meet every week",
+     "do": [
+      "Hold the meeting each week and decide one real thing together",
+      "The learner keeps a count of times they waited and times they jumped in"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the listening",
+     "do": [
+      "In the last meeting, repeat back in your own words what each speaker said before you speak",
+      "Show the family your count and say what got easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "citizenship",
+     "rung": "rights-and-fair-votes",
+     "can_dos": [
+      "citizenship-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-citizenship-rights-and-fair-votes-4",
+   "name": "Rights and Duties Library Hunt",
+   "summary": "The learner goes to the library to find out about the rights people have and the responsibilities they carry in their country, and makes a chart sorting which belong to everyone who lives there and which belong to citizens.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Library trip",
+     "do": [
+      "Ask a librarian for a children's book about rights and responsibilities in your country",
+      "Write down at least three rights and three responsibilities you find"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Make a chart with three columns: rights for everyone, responsibilities for everyone, rights and duties only for citizens such as voting in national elections and jury service",
+      "Add a drawing for each one"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain two rights and two responsibilities to your family using the chart",
+      "Say why many rights protect everyone who lives in the country, not only citizens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "citizenship",
+     "rung": "rights-and-fair-votes",
+     "can_dos": [
+      "citizenship-2-head-1"
+     ]
+    },
+    {
+     "ladder": "civics-and-government",
+     "rung": 15,
+     "can_dos": [
+      "civics-and-government-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-citizenship-rights-and-fair-votes-5",
+   "name": "Lose the Vote, Win the Day",
+   "summary": "The learner hosts a game afternoon for friends or cousins where the group votes on which games to play, and practices listening to every pitch, playing the winning game with full effort, and being kind to whoever's choice lost.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the afternoon",
+     "do": [
+      "Invite friends or cousins with a parent's okay and ask each to bring a game idea",
+      "Make slips for a fair vote"
+     ]
+    },
+    {
+     "name": "Pitch and vote",
+     "do": [
+      "Let each person pitch their game without interrupting them",
+      "Run the vote and count the slips with someone watching"
+     ]
+    },
+    {
+     "name": "Play the winner",
+     "do": [
+      "Play the winning game with full effort, even if it wasn't yours",
+      "Say something kind to a friend whose game lost",
+      "Tell a parent afterwards how it felt to accept the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "citizenship",
+     "rung": "rights-and-fair-votes",
+     "can_dos": [
+      "citizenship-2-heart-2",
+      "citizenship-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-citizenship-nation-and-founding-documents-4",
+   "name": "Read a Monument",
+   "summary": "The family visits a historic site, national monument or memorial, or takes its official virtual tour, and the learner finds out what event or people it remembers and why it was set aside, then explains it to someone else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and prepare",
+     "do": [
+      "With a parent, choose a historic site, monument or memorial you can visit, or one with an official virtual tour",
+      "Read the site's official page and write two questions to answer there"
+     ]
+    },
+    {
+     "name": "Read it up close",
+     "do": [
+      "Visit with your family, staying with your adult in crowds and on roads",
+      "Read every sign or plaque and note who or what is remembered",
+      "Ask a ranger or guide one of your questions, with your parent beside you"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to a relative or friend what event or people the site remembers and why it was set aside",
+      "Say one thing about it that surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "citizenship",
+     "rung": "nation-and-founding-documents",
+     "can_dos": [
+      "citizenship-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

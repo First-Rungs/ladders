@@ -1,0 +1,208 @@
+{
+ "ladder": "chemistry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chemistry-000-5",
+   "name": "Melt Race",
+   "summary": "The learner watches ice melt in different places and tells what changed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess and watch",
+     "do": [
+      "A grown-up stays close; ice is not for mouths",
+      "Put an ice cube in three spots",
+      "Pick a winner",
+      "Draw each one every ten minutes"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Use words like cold, drip and puddle",
+      "Wipe up the water"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chemistry",
+     "rung": 0,
+     "can_dos": [
+      "chemistry-00-head-1",
+      "chemistry-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chemistry-000-1",
+   "name": "Solid, Liquid, Gas Kitchen Hunt",
+   "summary": "The learner hunts through the kitchen with a parent sorting things into solids, liquids and gases, then tests which ones melt, freeze or dissolve in water, and ends with a sorting poster for the fridge.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt and sort",
+     "do": [
+      "With a parent, find out how a solid, a liquid and a gas behave: keeps its shape, pours, fills the space",
+      "Find at least ten things in the kitchen and sort them into solids, liquids and gases",
+      "Find a gas you cannot see, like the air in a bag or the bubbles in fizzy water"
+     ]
+    },
+    {
+     "name": "Test melt, freeze and dissolve",
+     "do": [
+      "Put an ice cube and a piece of chocolate in your warm hand or on a sunny windowsill and watch which melts",
+      "Put a little juice in the freezer and check it later",
+      "Stir a spoon of sugar and a spoon of rice into two cups of water and see which one dissolves"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw three columns, solids, liquids and gases, and put each thing you found in its column",
+      "Mark the ones that melted, froze or dissolved",
+      "Explain the poster to a family member and hang it on the fridge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chemistry",
+     "rung": 0,
+     "can_dos": [
+      "chemistry-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chemistry-000-2",
+   "name": "The Salt That Came Back",
+   "summary": "The learner stirs salt into warm tap water with an adult until it seems to vanish, pours it into a shallow dish on a sunny windowsill, and draws what they see each day until the water is gone and salt crystals are left behind.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make it vanish",
+     "do": [
+      "With an adult, stir spoonfuls of salt into a cup of warm tap water until no more will dissolve",
+      "Look closely and tell the adult where you think the salt went",
+      "Pour a little into a shallow dish and put it on a sunny windowsill"
+     ]
+    },
+    {
+     "name": "Watch every day",
+     "do": [
+      "Each day, draw what the dish looks like",
+      "Write or tell one word about what changed, like less water, white edges or sparkly bits"
+     ]
+    },
+    {
+     "name": "Show the crystals",
+     "do": [
+      "When the water is gone, look at the crystals with a magnifying glass",
+      "Show the family your daily drawings and the dish, and explain how the salt came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chemistry",
+     "rung": 0,
+     "can_dos": [
+      "chemistry-00-hands-1",
+      "chemistry-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chemistry-000-3",
+   "name": "Fizz and Change Picture Journal",
+   "summary": "Once a week for a few weeks an adult sets out a kitchen mix, like baking soda and vinegar, milk and lemon juice, or ice in juice, and the learner watches closely and draws or tells what changed using words like bubbles, color, fizz, hot, cold or smell.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the journal",
+     "do": [
+      "Make a journal with one page for each week",
+      "Write a word list at the front: bubbles, color, fizz, hot, cold, smell",
+      "Agree the rule with the adult: the adult picks every ingredient and nothing gets tasted"
+     ]
+    },
+    {
+     "name": "Watch a mix each week",
+     "do": [
+      "Watch while the adult mixes the week's ingredients in an open cup or bowl",
+      "Touch the outside of the cup to feel if it got warmer or colder",
+      "Draw before and after pictures and circle the words from your list that fit"
+     ]
+    },
+    {
+     "name": "Share the journal",
+     "do": [
+      "After at least four weeks, pick your favorite change",
+      "Tell the family what changed in each mix using your journal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chemistry",
+     "rung": 0,
+     "can_dos": [
+      "chemistry-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chemistry-000-6",
+   "name": "Stir and Vanish Race",
+   "summary": "Find out with a grown-up which kitchen foods vanish in water, which sink and which float, then draw what you saw.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Put sugar, salt, flour, rice and cooking oil in small bowls",
+      "Fill five clear cups with cool water and keep all else off the table"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Guess and stir",
+     "do": [
+      "Point to the ones you think will vanish",
+      "Stir each cup the same number of times"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Draw each cup and tell what you see, using words like cloudy, clear, sink and float",
+      "Have your grown-up write your words under the picture"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Line up the cups from \"vanished\" to \"still there\"",
+      "Ask your grown-up before you smell or taste anything and help pour it all away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chemistry",
+     "rung": 0,
+     "can_dos": [
+      "chemistry-00-head-1",
+      "chemistry-00-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

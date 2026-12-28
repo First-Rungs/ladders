@@ -1,0 +1,228 @@
+{
+ "ladder": "masonry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-masonry-000-2",
+   "name": "The Push Test",
+   "summary": "A learner builds two toy block walls, one in straight stacks and one with every joint overlapped, and gives each a gentle push. They finish able to say why real brick walls overlap.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Copy a real wall",
+     "do": [
+      "Look closely at a real brick wall and trace with your finger where one brick sits across the gap below it",
+      "Draw four rows of bricks the way the real wall has them"
+     ]
+    },
+    {
+     "name": "Build both walls",
+     "do": [
+      "Build a wall five rows high with the blocks in straight stacks",
+      "Build a second wall five rows high with every block sitting across a gap",
+      "Check each row of the second wall and fix any block that sits right on top of a gap"
+     ]
+    },
+    {
+     "name": "Push and explain",
+     "do": [
+      "Give each wall the same gentle push and watch what happens",
+      "Tell a grown-up why the overlapped wall held together better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-head-2",
+      "masonry-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "brick-building",
+     "rung": "strong-structures",
+     "can_dos": [
+      "brick-building-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-masonry-000-3",
+   "name": "Family Wall Build-Off",
+   "summary": "In one afternoon the whole family builds toy block walls and tries to make one that stands as tall as the learner's knee. Each time a wall falls, the builder changes one thing and tries again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the build-off",
+     "do": [
+      "Share out the blocks and clear a flat piece of floor for each builder",
+      "Agree the goal: a wall as tall as the youngest builder's knee that stands with no hands"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build, fall, build again",
+     "do": [
+      "Build your wall with every joint overlapped",
+      "When it falls, say one thing you will change, then build it again",
+      "Keep going until your wall stands while you count to twenty"
+     ]
+    },
+    {
+     "name": "Show the wall",
+     "do": [
+      "Show the family your standing wall and point to the overlapped joints",
+      "Tell them the change that made it stand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-hands-1",
+      "masonry-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-masonry-000-4",
+   "name": "A Wall a Day",
+   "summary": "For one week a child builds a small overlapped wall every day, each day from something different: wooden blocks, books, shoe boxes, cushions. A chart on the wall shows which ones stood.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the week",
+     "do": [
+      "Choose seven safe things to build with and draw one in each box of a week chart",
+      "Pick a wall-building time for each day"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build every day",
+     "do": [
+      "Build the day's wall at least three rows high with the joints overlapped",
+      "If it falls, change one thing and rebuild it",
+      "Put a tick on the chart when the wall stands by itself"
+     ]
+    },
+    {
+     "name": "Tell the week's story",
+     "do": [
+      "Show the finished chart to someone in the family",
+      "Rebuild your best wall in front of them and say why it stood so well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-hands-1",
+      "masonry-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-masonry-000-5",
+   "name": "Giant Box Brick Wall",
+   "summary": "A learner turns empty cardboard boxes into big bricks and builds a wall outdoors that is as tall as they are. The wall stands on its own because every box sits across a joint.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the bricks",
+     "do": [
+      "Save up at least fifteen empty boxes of about the same size",
+      "Tape each box shut so it is a firm brick",
+      "Color or paint a few so they look like bricks"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the wall",
+     "do": [
+      "Lay the first row in a straight line on flat ground",
+      "Lay each new row so every box sits across a joint",
+      "Rebuild any part that tumbles until the wall is as tall as you"
+     ]
+    },
+    {
+     "name": "Open the wall",
+     "do": [
+      "Invite someone to see the wall standing with no one holding it",
+      "Show them a joint and explain why the box above sits across it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-hands-1",
+      "masonry-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-masonry-000-6",
+   "name": "Brick, Block and Stone Rubbings",
+   "summary": "Take a walk with a parent and bring home crayon rubbings of brick, concrete block and stone with the right name on each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose steps, paths and walls you can reach from the sidewalk",
+      "Ask before you touch a neighbor's",
+      "Carry paper and a fat crayon"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rub",
+     "do": [
+      "Hold the paper flat on one brick",
+      "Rub until its edges show",
+      "Do the same on a block and a stone"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Put your finger on a joint and see what sits right above it",
+      "Count bricks that cover the crack below",
+      "Find the gray one, the red one and the bumpy one"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Spread your papers on the floor",
+      "Say brick, block or stone for each",
+      "Show a grown-up how the bricks overlap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "masonry",
+     "rung": 0,
+     "can_dos": [
+      "masonry-00-head-1",
+      "masonry-00-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

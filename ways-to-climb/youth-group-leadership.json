@@ -1,0 +1,214 @@
+{
+ "ladder": "youth-group-leadership",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-youth-group-leadership-youth-officer-1",
+   "name": "Run the Meeting Opening",
+   "summary": "The learner writes a short plan for one part of their club or youth group meeting, such as the opening or a game, and runs it with the adult leader in the room. It ends with that part run from the written plan and a short note on what to change next time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask your group's adult leader which part of a coming meeting you may run",
+      "Find out how many minutes you have and what the adult leader wants that part to do"
+     ]
+    },
+    {
+     "name": "Write the plan",
+     "do": [
+      "Write the steps of your part on one card, with a time for each step",
+      "List anything you need and gather it the day before",
+      "Show the card to the adult leader and change anything they ask you to"
+     ]
+    },
+    {
+     "name": "Run it and look back",
+     "do": [
+      "Run your part from the card while the adult leader is in the room",
+      "Afterwards ask the adult leader for one thing that went well and one to change",
+      "Write both on the back of your card and keep it for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "youth-group-leadership",
+     "rung": "youth-officer",
+     "can_dos": [
+      "youth-group-leadership-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-youth-group-leadership-youth-officer-2",
+   "name": "The Group Picks the Outing",
+   "summary": "The learner leads a short planning talk with the other members to choose the group's next outing from options the adult leaders have approved, helps the group decide, and writes down who does what. The outing then happens with the adult leaders in charge, and the learner checks the jobs got done.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare the talk",
+     "do": [
+      "Ask the adult leaders which kinds of outing, dates and costs they will allow",
+      "Plan a ten-minute talk: collect ideas, narrow to two or three, then choose"
+     ]
+    },
+    {
+     "name": "Lead the planning talk",
+     "do": [
+      "Write every idea on a big sheet so everyone can see it",
+      "Ask the quieter members for their idea by name before the group decides",
+      "Help the group choose by a show of hands or by narrowing down"
+     ]
+    },
+    {
+     "name": "Jobs and the outing",
+     "do": [
+      "Write who does what, such as snacks, a game or a checklist, and give the list to the adult leader",
+      "Check before the outing that each job is ready and remind anyone who needs it",
+      "After the outing, tell the group what worked about the plan and what to change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "youth-group-leadership",
+     "rung": "youth-officer",
+     "can_dos": [
+      "youth-group-leadership-1-hands-2",
+      "youth-group-leadership-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-youth-group-leadership-youth-officer-3",
+   "name": "Write Your Role Card",
+   "summary": "The learner writes a one-page role card for the youth office they hold in their group, listing its duties and which decisions the members make and which the adult leaders keep. It ends with a card the adult leader has checked and the learner has explained to the group.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the duties",
+     "do": [
+      "Read any written description of your role that your group has",
+      "Ask the adult leader and the last person who held the role what the job really involves",
+      "Write the duties as a short list of things you do"
+     ]
+    },
+    {
+     "name": "Sort the decisions",
+     "do": [
+      "Make two columns, decisions the members make and decisions the adult leaders keep",
+      "Put at least four real examples in each column, such as which game to play or whether a trip is safe",
+      "Write one sentence on why the adult leaders keep the decisions in their column"
+     ]
+    },
+    {
+     "name": "Check it and explain it",
+     "do": [
+      "Go over the card with the adult leader and fix anything they correct",
+      "Explain your role in two minutes at a meeting, using the card",
+      "Keep the card to hand to whoever holds the role after you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "youth-group-leadership",
+     "rung": "youth-officer",
+     "can_dos": [
+      "youth-group-leadership-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-youth-group-leadership-youth-officer-4",
+   "name": "Welcome Buddy for a Season",
+   "summary": "For a season the learner makes sure every new or quiet member of their group is welcomed, given a real part in an activity and asked afterwards how it went. It ends with a short welcome log and a list of tips handed to the adult leader.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the job",
+     "do": [
+      "Tell the adult leader you want to be the welcome buddy and ask how new members usually arrive",
+      "Write three easy questions you can ask someone new to get talking"
+     ]
+    },
+    {
+     "name": "Welcome and include",
+     "do": [
+      "Greet each new or quiet member by name at the start of the meeting",
+      "Find them a real job in the activity, such as keeping score or handing out gear, not just watching",
+      "Sit or stand near them during the first activity"
+     ]
+    },
+    {
+     "name": "Check in and look back",
+     "do": [
+      "After the meeting ask them how it went and what would make next time better",
+      "Keep a short log of who you welcomed and what they said, with no private details",
+      "At the end of the season, give the adult leader your top three tips for welcoming new members"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "youth-group-leadership",
+     "rung": "youth-officer",
+     "can_dos": [
+      "youth-group-leadership-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-youth-group-leadership-leader-trainer-6",
+   "name": "Thirty Days After Training",
+   "summary": "Measure whether one leader course changed what trained leaders do a month later, not just what they liked that day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "With the training team, choose three observable actions from the course, such as copying a parent on messages",
+      "Get a before-course measure"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Visit or interview leaders after thirty days with the organization's approval",
+      "Mark used, not used and what stood in the way"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put reactions, learning, use on the job and group result in different columns",
+      "Do not blame a leader for a rule the unit made hard to follow"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rewrite one practice exercise and one follow-up step",
+      "Show the training team what you will measure next and what would prove you wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "youth-group-leadership",
+     "rung": "leader-trainer",
+     "can_dos": [
+      "youth-group-leadership-5-head-1",
+      "youth-group-leadership-5-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

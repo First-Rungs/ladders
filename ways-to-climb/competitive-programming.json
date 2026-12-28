@@ -1,0 +1,261 @@
+{
+ "ladder": "competitive-programming",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-competitive-programming-puzzle-solver-1",
+   "name": "Kitchen Table Puzzle Sprint",
+   "summary": "The learner runs a timed puzzle sprint at the kitchen table: a printed set of short logic and computational thinking tasks, a timer, and a rule that every answer gets checked against the puzzle's own rules before it counts. At the end there is a marked answer sheet and one puzzle explained aloud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the sprint",
+     "do": [
+      "With a parent, print or borrow about ten short logic tasks for your age, from a library puzzle book or a free practice set of computational thinking tasks",
+      "Keep the answer pages folded away where you cannot see them",
+      "Do two tasks with no timer to warm up, saying aloud what is given and what is asked before you start each one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the sprint",
+     "do": [
+      "Set a timer for a few minutes per task and work through six tasks on paper",
+      "Before you write a final answer, reread the rules of the puzzle and check your answer breaks none of them",
+      "Put a star beside any task where you guessed"
+     ]
+    },
+    {
+     "name": "Mark and explain",
+     "do": [
+      "Mark your answers against the answer pages and write down how many you got right",
+      "Pick one task you got right and explain to someone what was given, what was asked and how your answer fits the rules",
+      "Run a second sprint with fresh tasks another day and compare which kinds of task you missed each time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-hands-1",
+      "competitive-programming-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-competitive-programming-puzzle-solver-2",
+   "name": "The Every Case Book",
+   "summary": "The learner makes a small booklet of how many ways puzzles, each one solved by writing out every case in a neat table so none is missed. The finished book holds four tables and the trick the learner used to be sure each one is complete.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to list in order",
+     "do": [
+      "Lay out three shirts and two pairs of trousers and make every outfit for real, one at a time",
+      "Write the outfits in a table, changing only one thing at a time so the list has an order",
+      "Count the rows and say how you know no outfit is missing"
+     ]
+    },
+    {
+     "name": "Fill the tables",
+     "do": [
+      "Make a table of every result of flipping a coin three times",
+      "Make a table of every way three friends can stand in a line",
+      "Make a table of every way to pay a small amount with the coins your family uses",
+      "Invent one puzzle of your own and table every case"
+     ]
+    },
+    {
+     "name": "Check and bind",
+     "do": [
+      "Swap one table with a family member and ask them to hunt for a missing or repeated row",
+      "Staple the tables into a booklet with a cover",
+      "Show the book to someone and explain, for one table, the order you used so that no case was missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-competitive-programming-puzzle-solver-3",
+   "name": "The Idea I Missed Journal",
+   "summary": "For a few weeks the learner tries a few short logic puzzles a week, and only after a real try reads the worked solution and writes down the idea they missed. The journal that builds up shows which ideas keep coming back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the journal",
+     "do": [
+      "Choose a puzzle book or printed set that has worked solutions, not just answers",
+      "Pick three puzzle days a week and mark them on the calendar",
+      "Rule a notebook page into four columns: the puzzle, my try, right or wrong, and the idea I missed"
+     ]
+    },
+    {
+     "name": "Try, then read",
+     "do": [
+      "On each puzzle day, give one puzzle an honest timed try before looking at anything",
+      "Read the worked solution slowly, even if you got the answer right",
+      "Write one sentence that starts with I did not think of, or if you missed nothing, what the solution did more neatly than you"
+     ]
+    },
+    {
+     "name": "Find the patterns",
+     "do": [
+      "After a few weeks, read back through the missed-idea column and circle ideas that show up more than once",
+      "Redo two old puzzles you got wrong, without looking, to see if the idea stuck",
+      "Show the journal to someone and tell them the idea you miss most often and how you now watch for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-heart-1",
+      "competitive-programming-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-competitive-programming-puzzle-solver-4",
+   "name": "Given and Asked Check",
+   "summary": "The learner learns to say a puzzle back in their own words before touching it: what is given, and what is asked. They practice on six puzzles with two-color cards and finish by restating a puzzle they have never seen in front of a listener.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Card six puzzles",
+     "do": [
+      "Pick six short logic puzzles or riddles from a library book",
+      "For each, underline what you are told in one color and what you must find in another",
+      "Write a card for each puzzle with two lines in your own words: given, and asked"
+     ]
+    },
+    {
+     "name": "Tell them without reading",
+     "do": [
+      "Using only your cards, tell three of the puzzles to a family member so that they could try to solve them",
+      "If they ask a question your card cannot answer, go back to the puzzle and fix the card",
+      "Cross out any words on a card that the puzzle did not really say"
+     ]
+    },
+    {
+     "name": "Restate a fresh one",
+     "do": [
+      "Ask someone to pick a puzzle you have not seen and read it to yourself once or twice",
+      "Close the book and say what is given and what is asked in your own words",
+      "Have the listener check your version against the book for anything left out or added"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-competitive-programming-puzzle-solver-5",
+   "name": "Act Out the River Crossing",
+   "summary": "The family takes a classic crossing puzzle outdoors: a chalk or rope river, family members playing the travelers, and the learner as the solver who records every safe and unsafe arrangement in a table. They come home with the full table and a solved crossing they can direct from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene outside",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Choose a crossing puzzle from a puzzle book, such as a farmer taking a wolf, a goat and a cabbage across in a boat for two",
+      "If you play in a park, agree a meeting spot first and keep every player where the family can see them",
+      "Go to a yard or a nearby park and mark a river with chalk, rope or sticks",
+      "Tell your players in your own words what is given, what the rules are and what you are asked to do"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Table every arrangement",
+     "do": [
+      "On a clipboard, list every way the travelers can be split between the two banks",
+      "Have the players stand in each arrangement and mark it safe or not safe by the rules",
+      "Count the rows and check none is missing or written twice"
+     ]
+    },
+    {
+     "name": "Solve and direct it",
+     "do": [
+      "Using only the safe rows, find a chain of boat trips from the start to the finish",
+      "Direct your players through the whole crossing without breaking a rule",
+      "Show your table to someone who was not there and explain how it made sure you missed no case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-hands-2",
+      "competitive-programming-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-competitive-programming-puzzle-solver-6",
+   "name": "Beaver Style Task Writer",
+   "summary": "Write three original logic tasks in the style of the Bebras challenge and prove that each has exactly one right answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Solve four past tasks",
+      "Name the idea hidden in each, such as sorting, shortest path or a code",
+      "Notice that no programming is needed"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set a tiny scene with clear rules",
+      "Add one picture",
+      "Give four answer choices where each wrong one comes from a likely mistake"
+     ]
+    },
+    {
+     "name": "Prove and test",
+     "do": [
+      "List every case in a table to show only one answer fits",
+      "Time two people for three minutes each",
+      "Rewrite any sentence they read in two ways"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "competitive-programming",
+     "rung": "puzzle-solver",
+     "can_dos": [
+      "competitive-programming-1-head-1",
+      "competitive-programming-1-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

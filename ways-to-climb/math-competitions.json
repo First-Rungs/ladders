@@ -1,0 +1,255 @@
+{
+ "ladder": "math-competitions",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-math-competitions-clear-solutions-1",
+   "name": "Patterns That Break Booklet",
+   "summary": "The learner collects patterns that hold for the first few cases and then fail, such as counting the pieces a circle splits into when points on it are joined, and makes a small booklet that shows each one breaking. The booklet ends with a page on the difference between finding an answer and proving it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch one break",
+     "do": [
+      "Put two, three, four and five points on a circle, join every pair, and count the pieces",
+      "Guess the count for six points from the pattern, then draw six points so that no three lines meet at one spot, and count carefully",
+      "Write down where the guess went wrong"
+     ]
+    },
+    {
+     "name": "Collect more",
+     "do": [
+      "Find two more patterns that break in a library book of contest problems or from your math club",
+      "Give each one a page: the pattern, the cases that fit, and the case that fails"
+     ]
+    },
+    {
+     "name": "Explain the difference",
+     "do": [
+      "Write a last page on the difference between finding an answer and proving it",
+      "Walk a parent or mentor through one broken pattern and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-math-competitions-clear-solutions-2",
+   "name": "One Full Write-Up a Week",
+   "summary": "For six weeks the learner writes one complete solution a week to a contest problem, in sentences and symbols, with what is assumed, a reason for every step and a clear conclusion. A family reader checks each one without asking any questions, and marks the first place they got lost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Choose six contest problems you have already solved from a library book or your math club",
+      "Agree with a family member that they will read one write-up each week without asking questions"
+     ]
+    },
+    {
+     "name": "Write each week",
+     "do": [
+      "Start each write-up by saying what is given and what you will show",
+      "Give a reason for every step, in a full sentence where you can",
+      "End with a clear sentence that answers the question"
+     ]
+    },
+    {
+     "name": "Fix where they got lost",
+     "do": [
+      "Ask your reader to mark the first place they could not follow",
+      "Rewrite that part, and keep both versions",
+      "After six weeks, show a mentor your best write-up and the one that changed the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-math-competitions-clear-solutions-3",
+   "name": "Three Kinds of Proof",
+   "summary": "The learner writes three short proofs, one by cases, one by contradiction and one about divisibility and remainders, and says which method each one uses and why it fits. A mentor or teacher reads all three and signs them off.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the methods",
+     "do": [
+      "Read a worked proof by cases, one by contradiction and one about remainders in a library book or with your math club",
+      "Write one sentence for each method that says when it is a good choice"
+     ]
+    },
+    {
+     "name": "Write three proofs",
+     "do": [
+      "Prove by cases that the square of any whole number leaves remainder 0 or 1 when divided by 4",
+      "Prove by contradiction that there is no largest whole number",
+      "Prove a divisibility fact of your own choice, such as that the product of three numbers in a row is divisible by 6"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Give your mentor the three proofs, each with the method named at the top",
+      "Answer their questions about why each method fits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-math-competitions-clear-solutions-4",
+   "name": "Solution Swap Partners",
+   "summary": "At a math club or with a teammate, the learner becomes a solution checker: they read a teammate's written solution, find the first step that does not follow, and point it out kindly and exactly. Over a few weeks they check at least six solutions and get better at saying what is wrong without making anyone feel bad.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree how to give feedback",
+     "do": [
+      "With your teammate or club, agree to swap written solutions each week",
+      "Write three sentence starters you will use, such as 'I followed you until…'"
+     ]
+    },
+    {
+     "name": "Check the solutions",
+     "do": [
+      "Read each solution line by line and mark the first step that does not follow",
+      "Write exactly what is missing, without fixing it for them",
+      "Point out one thing the solution does well"
+     ]
+    },
+    {
+     "name": "Ask what helped",
+     "do": [
+      "After six solutions, ask your teammates which feedback helped most",
+      "Show the club leader or a mentor two of your notes and what you changed in how you give feedback"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-math-competitions-clear-solutions-6",
+   "name": "Remainders of Squares Proof",
+   "summary": "You prove a small fact about square numbers in two ways and use it to show that an equation has no solution.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "Divide the first ten squares by four and write the remainders",
+      "State what you believe is always true"
+     ]
+    },
+    {
+     "name": "Prove by cases",
+     "do": [
+      "Write an even number as 2k and an odd one as 2k + 1",
+      "Square each and show the remainder for every whole number k"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Show that no square ends up with remainder two or three when divided by four",
+      "Prove by contradiction that a sum of two squares can never be 4k + 3"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give both proofs to a reader who may ask \"why?\" at any line",
+      "Rewrite any step they question and name each method you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-hands-2",
+      "math-competitions-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-math-competitions-clear-solutions-7",
+   "name": "First False Step in a Machine Proof",
+   "summary": "You referee a contest solution written by an AI tool or website and mark exactly where it holds and where it breaks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a problem you have already solved",
+      "Get a solution from a tool a parent allows, or use one your coach supplies"
+     ]
+    },
+    {
+     "name": "Number every claim",
+     "do": [
+      "Mark each as given, proved, computed or only stated",
+      "Redo the arithmetic and try the smallest case and an odd case"
+     ]
+    },
+    {
+     "name": "Find the break",
+     "do": [
+      "Circle the first step that does not follow, even if the final answer is right",
+      "Give a counterexample or say what reason is missing"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write three sentences a teammate could use to fix it",
+      "Have your coach agree with the line you marked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "math-competitions",
+     "rung": "clear-solutions",
+     "can_dos": [
+      "math-competitions-3-heart-2",
+      "math-competitions-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

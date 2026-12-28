@@ -1,0 +1,138 @@
+{
+ "ladder": "railroading",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-railroading-how-railroads-work-1",
+   "name": "Tabletop Dispatcher Game",
+   "summary": "The learner designs a paper railroad with one main track, passing sidings, switches and signals, then runs a game night where the family plays engineer, conductor and dispatcher and must move three trains without two ever meeting on the same piece of track. It ends with a working game and a written rule sheet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn who does what",
+     "do": [
+      "From a library book about railroads, find out what the engineer, the conductor and the dispatcher each do",
+      "Find out what a signal tells a crew and what a switch does to a train's path",
+      "Write a job card for each of the three roles in your own words"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Draw a railroad on a big sheet with one main track, two passing sidings and a switch at each end of every siding",
+      "Make signal cards that show stop and go for each stretch of track",
+      "Make three trains from blocks or card and give each a starting station and a place it must reach"
+     ]
+    },
+    {
+     "name": "Run game night",
+     "do": [
+      "Hand out the job cards so the dispatcher sets the signals and switches and the crews move only on a go signal",
+      "Play until all three trains arrive, and stop the game any time two trains are on the same stretch",
+      "Afterwards, explain to the players how the signals, switches and crew jobs kept the trains apart"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "railroading",
+     "rung": "how-railroads-work",
+     "can_dos": [
+      "railroading-2-head-1"
+     ]
+    },
+    {
+     "ladder": "rail-operations",
+     "rung": 20,
+     "can_dos": [
+      "rail-operations-20-head-1",
+      "rail-operations-20-head-2",
+      "rail-operations-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-railroading-railroads-in-history-2",
+   "name": "In Their Own Words",
+   "summary": "The learner reads first-person accounts from people who built, worked or rode a railroad in the past, such as letters, diaries, interviews or memoirs in library collections, and writes how those people saw their world before judging it. It ends with a short piece in two parts: how it looked to them, and what the learner thinks now and why.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the voices",
+     "do": [
+      "With help from a librarian, find accounts by at least two different kinds of people, such as a track worker and a passenger, or a builder and a town that was bypassed",
+      "Note who each person was, when they wrote, and who they were writing for"
+     ]
+    },
+    {
+     "name": "Read them in their own terms",
+     "do": [
+      "Copy three lines from each account that show what mattered to that person",
+      "Write down what they hoped for, feared or took for granted, using their words where you can",
+      "Note who gained and who paid in their story, such as the workers, the farmers or the towns"
+     ]
+    },
+    {
+     "name": "Write and share",
+     "do": [
+      "Write part one: how the railroad looked to these people at the time",
+      "Write part two: what you think about it now, and why your view is different or the same",
+      "Read it to your family and answer one hard question about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "railroading",
+     "rung": "railroads-in-history",
+     "can_dos": [
+      "railroading-3-heart-1",
+      "railroading-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-railroading-railroads-in-history-4",
+   "name": "Old Newspaper Saturdays",
+   "summary": "Every week for a few weeks, the learner spends an hour reading old local newspapers from the library's collection for stories about the railroad, logging each find with its date and page. It ends with a dated log of finds and a short talk on what the papers show about who the railroad helped and who it hurt.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With a grown-up, ask the library how to read its old local newspapers, on film, in print or in its online collection",
+      "Make a log with columns for the paper's name, the date, the page and what the story says"
+     ]
+    },
+    {
+     "name": "Read every week",
+     "do": [
+      "Each week, read for one hour and log every railroad story you find: accidents, new stations, fares, strikes, towns growing or fading",
+      "Copy one headline each week exactly as it was printed",
+      "Note words or ideas from the time that surprise you, without judging them yet"
+     ]
+    },
+    {
+     "name": "Spot the pattern",
+     "do": [
+      "Read back over your log and pick out who gained from the railroad and who paid, with a dated example of each",
+      "Give a five-minute talk to your family using your log, and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "railroading",
+     "rung": "railroads-in-history",
+     "can_dos": [
+      "railroading-3-hands-1",
+      "railroading-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

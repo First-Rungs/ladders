@@ -1,0 +1,681 @@
+{
+ "ladder": "mock-trial",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mock-trial-courtroom-roles-and-the-case-packet-1",
+   "name": "Case Packet One-Pager",
+   "summary": "The learner reads a beginner mock trial case packet from cover to cover and boils it down to one page in their own words. At the end there is a summary page and a both-sides card, and the learner tells a listener which side the evidence favors and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get a packet and read it",
+     "do": [
+      "Ask a teacher, librarian or mock trial coach for a free beginner practice case packet",
+      "Read the whole packet and mark the charge or claim, each witness and each exhibit",
+      "Find the list of facts both sides have agreed and put a star by it"
+     ]
+    },
+    {
+     "name": "Write the one-page summary",
+     "do": [
+      "Write the charge or claim in one or two sentences of your own",
+      "List the witnesses for each side with one line on what each one says",
+      "List the exhibits and the agreed facts, and keep the whole summary to one page"
+     ]
+    },
+    {
+     "name": "Both sides, then your view",
+     "do": [
+      "On a card, write one strong point for each side of the case",
+      "Add one reason the other side could give for the opposite verdict",
+      "Tell a listener which side you think the evidence favors, using the word because",
+      "Let the listener check your summary against the packet for anything you added or left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "courtroom-roles-and-the-case-packet",
+     "can_dos": [
+      "mock-trial-1-hands-1",
+      "mock-trial-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-courtroom-roles-and-the-case-packet-2",
+   "name": "Shoebox Courtroom",
+   "summary": "The learner builds a model mock trial courtroom in a box, with a figure for every person in the room placed where they sit. At the end the learner gives a guided tour of the model, saying what each person does and how a criminal case differs from a civil case.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out who is in the room",
+     "do": [
+      "Read a library book or a mock trial beginner guide about how a courtroom is laid out",
+      "List the people: judge, attorneys for each side, witnesses, bailiff, timekeeper, and jury or scoring panel",
+      "Write one line for each on what that person does"
+     ]
+    },
+    {
+     "name": "Build and label the model",
+     "do": [
+      "Turn a box into a courtroom with a bench, a witness stand, two tables and seats for the jury or scoring panel, asking an adult to make any cut that needs a knife",
+      "Make a figure for each person from card, clay or pegs and put each one in the right place",
+      "Add a small label to every figure"
+     ]
+    },
+    {
+     "name": "Give the guided tour",
+     "do": [
+      "Walk a family member through the model, saying what each person does during a trial",
+      "Explain the difference between a criminal case and a civil case, with an example of each",
+      "Answer two questions from your listener, and look up any answer you are not sure of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "courtroom-roles-and-the-case-packet",
+     "can_dos": [
+      "mock-trial-1-head-1"
+     ]
+    },
+    {
+     "ladder": "criminal-justice-and-corrections",
+     "rung": 15,
+     "can_dos": [
+      "criminal-justice-and-corrections-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-courtroom-roles-and-the-case-packet-3",
+   "name": "The Same Packet Test",
+   "summary": "In one evening the family argues a tiny made-up case twice: once with one side holding a secret fact card, and once with both sides working from the same sheet and the same rules. The learner ends with a poster of courtroom rules and can explain why the first round was unfair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the tiny case",
+     "do": [
+      "Write a half-page made-up case with six facts, such as who left the gate open, and copy it for both sides",
+      "Write one extra fact on a secret card for the first round only"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Run both rounds",
+     "do": [
+      "Say what a rule is, and name one rule at home or school and who made it",
+      "Argue round one, in which one side may use the secret card, with a family member as judge",
+      "Argue round two with both sides using only the shared sheet and the same rules",
+      "In both rounds, raise a hand and wait for the judge to call on you, and let the other side finish before you answer"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the rules poster",
+     "do": [
+      "Explain to the family why round one was unfair and what changed in round two",
+      "Write a poster of three courtroom rules, with who makes the rules in a mock trial competition",
+      "Add the line about why both teams work only from the same case packet, in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "courtroom-roles-and-the-case-packet",
+     "can_dos": [
+      "mock-trial-1-head-2",
+      "mock-trial-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-1",
+   "name": "Become the Witness",
+   "summary": "The learner takes one witness statement from a practice case packet and learns it well enough to tell the character's account in order without notes. At the end the learner takes the stand at home while a listener follows along in the statement and checks that nothing was invented.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the statement",
+     "do": [
+      "Read your witness statement three times and underline every event",
+      "Put the events on a timeline in the order they happened",
+      "Make two lists: what your character saw or heard, and what your character only guesses"
+     ]
+    },
+    {
+     "name": "Learn the line you cannot cross",
+     "do": [
+      "Explain to a parent why a witness keeps to the statement and what fairly follows from it",
+      "Write three questions the statement does not answer, and practice saying that you do not know",
+      "Say why making up a new helpful fact breaks the competition's rules"
+     ]
+    },
+    {
+     "name": "Take the stand",
+     "do": [
+      "Tell your character's account in order, without notes, to a listener who holds the statement",
+      "Say I saw for what the character saw and I think for what the character guesses",
+      "Ask the listener to mark anything you added or got out of order, then tell it once more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-hands-1",
+      "mock-trial-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-2",
+   "name": "Open Question Interview",
+   "summary": "The learner interviews a relative or family friend who has a good story about a day they remember well, at home or by phone or video call with a parent in the room, and draws it out using open questions only. At the end there is a written account of the day and a count of every leading question that slipped out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two kinds of question",
+     "do": [
+      "Write five open questions, such as What happened next, and five leading questions that suggest their own answer",
+      "Turn each leading question into an open one",
+      "Explain to a parent why direct examination uses open questions"
+     ]
+    },
+    {
+     "name": "Do the interview",
+     "do": [
+      "Ask a relative or family friend you know if they will tell you about a day they remember well",
+      "Hold the interview at home, or by phone or video call, with a parent in the room, and ask only open questions so the story comes out in order",
+      "Have a helper, or a recording made with the person's permission, keep a count of any leading questions you ask"
+     ]
+    },
+    {
+     "name": "Write up the story and the count",
+     "do": [
+      "Write the person's story in order, using only what they told you",
+      "Show a parent your count and rewrite each leading question as an open one",
+      "Read the story back to the person and fix anything they say you got wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-head-2"
+     ]
+    },
+    {
+     "ladder": "family-history",
+     "rung": 30,
+     "can_dos": [
+      "family-history-30-head-1",
+      "family-history-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-3",
+   "name": "Direct Exam Script and Exhibit",
+   "summary": "The learner writes a short direct examination for one of their own side's witnesses from a practice case packet, and prepares one exhibit to bring in through that witness. At the end there is a question script and a marked exhibit, and the learner runs the examination with a family member on the stand.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the question script",
+     "do": [
+      "Pick one witness for your side and list the five or six facts the court must hear from them",
+      "Write eight to ten open questions that bring those facts out in the order they happened",
+      "Check each question: if it suggests its own answer, rewrite it"
+     ]
+    },
+    {
+     "name": "Prepare the exhibit",
+     "do": [
+      "Choose one exhibit from the packet that your witness knows about, and make a clean copy marked with its exhibit number",
+      "Find the steps for introducing an exhibit in the competition's rules and copy them onto a card",
+      "Write the questions for each step into your script at the place the exhibit fits the story"
+     ]
+    },
+    {
+     "name": "Conduct the examination",
+     "do": [
+      "Give a family member the witness statement to study, and ask another to act as judge",
+      "Stand and conduct the direct examination from your script, introducing the exhibit by the steps on your card",
+      "Ask the judge which questions were leading and where the story was hard to follow, then fix the script"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-hands-2",
+      "mock-trial-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-4",
+   "name": "Witness Swap Scrimmage",
+   "summary": "In one afternoon a group of friends or family draws witness roles from a hat, and each child must play the witness they like least or whose side they would not choose. Each witness is questioned for three minutes, and the learner ends with feedback from the group on staying fair to the character and inside the statement.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to swap",
+     "do": [
+      "Gather two or more friends or family members and one practice case packet",
+      "Rank the witnesses from the one you would most like to play to the one you would least like to play",
+      "Take your least liked witness, or one from the side you would not choose, and study the statement for half an hour",
+      "Write two things your character cares about, so you can play them as a real person"
+     ]
+    },
+    {
+     "name": "Play it straight",
+     "do": [
+      "Answer three minutes of questions as your witness, without a silly voice or making fun of the character",
+      "Keep to the statement and say you do not know when it gives no answer",
+      "When others are on the stand, hold up a card if they add a fact that is not in their statement"
+     ]
+    },
+    {
+     "name": "Read the feedback",
+     "do": [
+      "Ask each person for one line of feedback on two things: fair to the character, and kept to the statement",
+      "Say one thing you learned about the case from playing a witness you did not like",
+      "Explain why inventing a helpful fact would be cheating even if nobody caught it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-heart-1",
+      "mock-trial-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-5",
+   "name": "The Weekly Theory Board",
+   "summary": "For four weeks the learner and a teammate or parent meet once a week at a board showing the learner's idea of what happened in a practice case. Each week the partner brings a fact from the packet that tests the idea, and the learner says out loud what changes and why, building a changed-my-mind log.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Post the first theory",
+     "do": [
+      "Read the practice case packet and write your idea of what happened in five sentences",
+      "Pin it to a board or wall, with the packet page that backs up each sentence",
+      "Agree a weekly meeting time with a teammate, friend or parent who has read the packet too"
+     ]
+    },
+    {
+     "name": "Meet and test it each week",
+     "do": [
+      "At each meeting, listen while your partner shows a fact in the packet that does not fit your idea",
+      "Find the fact on the page yourself and decide whether it proves part of your idea wrong",
+      "If it does, say out loud, I changed my mind because, and rewrite that sentence on the board",
+      "Write each change in a log with the page number that changed your mind"
+     ]
+    },
+    {
+     "name": "Present the final theory",
+     "do": [
+      "After four meetings, read your final theory to the family",
+      "Walk them through the log, saying what you used to think and which fact changed it",
+      "Bring one fact that tests your partner's idea, and listen to how they answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-witnesses-and-direct-examination-6",
+   "name": "Fair Inference or Invention",
+   "summary": "You write sneaky questions a witness statement does not answer, then take the stand yourself and stay inside it without freezing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark the statement",
+     "do": [
+      "Underline what the character saw in one color and what they guessed in another",
+      "Look up your rules on unfair extrapolation or invented facts"
+     ]
+    },
+    {
+     "name": "Write ten traps",
+     "do": [
+      "Ask for things the statement leaves out, such as the weather or a license plate",
+      "Mix in three that follow fairly from it"
+     ]
+    },
+    {
+     "name": "Take the stand",
+     "do": [
+      "Answer from the statement, or say what the rules allow when it is silent",
+      "Never add a fact that helps your side"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have a teammate rule each answer stated, fair inference or invention and point to the line",
+      "Retry every invention until all ten hold up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "witnesses-and-direct-examination",
+     "can_dos": [
+      "mock-trial-2-head-1",
+      "mock-trial-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-6",
+   "name": "One Fact per Question Cross",
+   "summary": "You write a cross-examination of about a dozen short leading questions that walk the witness to one point without asking for an explanation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the target",
+     "do": [
+      "Choose one thing the closing needs from this witness",
+      "Find each fact for it by page and line in the statement"
+     ]
+    },
+    {
+     "name": "Cut to one fact",
+     "do": [
+      "Turn each into a statement that ends in \"correct?\" or a plain rise in the voice",
+      "Split every question holding an \"and\""
+     ]
+    },
+    {
+     "name": "Order it",
+     "do": [
+      "Put the safest facts first and stop before asking the conclusion",
+      "Cross out every \"why\" and \"how\""
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Run it against a teammate who answers only yes or no unless you slip",
+      "Have the coach mark each question that let the witness explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-hands-1",
+      "mock-trial-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-7",
+   "name": "Commit, Credit, Confront",
+   "summary": "You drill the three steps for showing that a witness has strayed from the statement until you can do it calmly by page and line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn your rule",
+     "do": [
+      "Find how your program allows a witness to be impeached with a statement",
+      "Copy the exact words needed to approach or show it"
+     ]
+    },
+    {
+     "name": "Drill the steps",
+     "do": [
+      "Commit the witness to what was just said",
+      "Credit the earlier signed statement",
+      "Confront by reading the line exactly"
+     ]
+    },
+    {
+     "name": "Mix it up",
+     "do": [
+      "Have a teammate change one fact during a two-minute direct",
+      "Decide whether it matters enough to use your one trip to the statement"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Do three in a row in under a minute each with no sarcasm",
+      "Let the coach check your page and line numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-hands-1",
+      "mock-trial-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-8",
+   "name": "Opening With No Argument",
+   "summary": "You write and time an opening statement that tells the case as a story and passes a line-by-line hunt for argument.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Begin with a one-sentence theme",
+      "Tell the events in order and name which witness will show each one"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Highlight words that judge, such as \"clearly\" or \"lied\"",
+      "Turn each into a fact a witness will actually say"
+     ]
+    },
+    {
+     "name": "Add the frame",
+     "do": [
+      "State the burden of proof your case materials give",
+      "End by saying what verdict you will ask for later"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give it from a five-word outline within the limit",
+      "Have a listener retell the story and name any line that argued"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-head-1",
+      "mock-trial-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-9",
+   "name": "Closing From the Trial Notes",
+   "summary": "You build a closing argument after a scrimmage from what witnesses truly said, with evidence tied to every reason.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take notes live",
+     "do": [
+      "Rule a page into witness, exact words and exhibit",
+      "Mark anything your plan needed that never came in"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Write two or three reasons and put a quote, exhibit or agreed fact under each",
+      "Drop any reason left empty"
+     ]
+    },
+    {
+     "name": "Face the worst",
+     "do": [
+      "State the other side's strongest point fairly in one sentence",
+      "Answer it with evidence, not scorn"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Tie each reason to what the law in the packet requires and ask for the verdict",
+      "Have the coach stop you at any fact not in the trial notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-hands-2",
+      "mock-trial-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-10",
+   "name": "Planted Fact Hunt",
+   "summary": "You act as your team's fact checker and clear a drafted closing of everything the record does not support.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get a draft",
+     "do": [
+      "Ask a teammate to hide five false or missing facts in a closing, or use one an AI tool wrote from the public packet",
+      "Keep teammates' names out of the tool"
+     ]
+    },
+    {
+     "name": "Mark every fact",
+     "do": [
+      "Put a page and line or an exhibit number beside each",
+      "Use a second mark for facts in the packet that nobody brought out at trial"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Cut, soften or replace each unsupported line",
+      "Read the new version aloud so the argument still flows"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show how many plants you caught out of five",
+      "Hand the speaker a clean copy with sources in the margin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mock-trial-cross-examination-openings-and-closings-11",
+   "name": "The Stubborn Witness Test",
+   "summary": "You cross-examine a witness who dodges, argues and laughs at you, and show your coach that your voice never changes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Brief the witness",
+     "do": [
+      "Give a teammate four tactics, such as answering a different question, giving a speech, asking you a question or sighing",
+      "Keep the order secret"
+     ]
+    },
+    {
+     "name": "Choose your tools",
+     "do": [
+      "Repeat the same question word for word",
+      "Break it smaller or ask the judge for help only as your rules allow"
+     ]
+    },
+    {
+     "name": "Take the round",
+     "do": [
+      "Hold eye contact and let the witness finish before you repeat",
+      "Thank the witness and sit down once you have the fact"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count raised voices and interruptions on a recording kept by the team",
+      "Repeat until the coach scores both at zero"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mock-trial",
+     "rung": "cross-examination-openings-and-closings",
+     "can_dos": [
+      "mock-trial-4-heart-1",
+      "mock-trial-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

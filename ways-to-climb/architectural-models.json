@@ -1,0 +1,168 @@
+{
+ "ladder": "architectural-models",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-architectural-models-card-rooms-2",
+   "name": "Small but the Same",
+   "summary": "The learner hunts for small copies of big things around the home, like a toy car, a doll's chair or a map, and compares them with the real thing. At the end they make a half-size card copy of a cereal box and explain what makes it a scale model.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for small copies",
+     "do": [
+      "Find three small copies of bigger things at home, like a toy car, a doll's chair or a map",
+      "For each one, say what real thing it copies",
+      "Spot one that is the right shape and one that is squashed or stretched"
+     ]
+    },
+    {
+     "name": "Make a half-size copy",
+     "do": [
+      "Measure an empty cereal box's height, width and depth with a ruler",
+      "Halve every number and draw the new box flat on card",
+      "Cut it out with scissors, fold it and tape it shut"
+     ]
+    },
+    {
+     "name": "Explain scale",
+     "do": [
+      "Stand your copy next to the real box and show a mentor that it is smaller but the same shape",
+      "Explain what would go wrong if you had halved only the height"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architectural-models",
+     "rung": "card-rooms",
+     "can_dos": [
+      "architectural-models-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architectural-models-card-rooms-3",
+   "name": "Family Dream Room Build",
+   "summary": "In one afternoon every family member builds a card model of a dream room, from a treehouse den to a reading nook, with walls, a door opening and a window. The learner runs the cleanup at the end so the table is clear and every tool is back in its place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the build table",
+     "do": [
+      "Put out card, scissors, tape and glue sticks for everyone",
+      "Set a scrap box in the middle of the table"
+     ]
+    },
+    {
+     "name": "Build against the clock",
+     "do": [
+      "Everyone has an hour to build a dream room with walls, a door opening and a window",
+      "The learner builds their own room and helps anyone stuck on standing the walls up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show and clean up",
+     "do": [
+      "Hold a showing where each builder points out their door and window",
+      "Lead the cleanup: scraps in the recycling, lids on the glue, scissors and tape back where they live",
+      "Show a mentor your room and the clean table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architectural-models",
+     "rung": "card-rooms",
+     "can_dos": [
+      "architectural-models-1-hands-1",
+      "architectural-models-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architectural-models-card-rooms-4",
+   "name": "Furnish a Room to Give",
+   "summary": "The learner builds a sturdy card room full of matching-size card furniture as a gift for a younger child, a cousin or a neighbor's family. At the end the gift is handed over with a short show of what each piece is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the gift",
+     "do": [
+      "Choose who the room is for and ask what kind of room they would love",
+      "Build a strong card room with walls, a door opening and a window"
+     ]
+    },
+    {
+     "name": "Make matching furniture",
+     "do": [
+      "Make at least four pieces of card furniture",
+      "Use a small toy figure as a size guide so the bed fits it and the chair is not taller than the table",
+      "Put scraps and tools away after each build session"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the room and show what each piece is",
+      "Show a mentor a photo or the room itself and explain how you kept the furniture the same scale"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architectural-models",
+     "rung": "card-rooms",
+     "can_dos": [
+      "architectural-models-1-hands-2",
+      "architectural-models-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architectural-models-card-rooms-5",
+   "name": "Model the Library Corner",
+   "summary": "The learner visits a favorite public room, like the children's corner at the library or a waiting room, sketches it, and builds a small card model of it at home. At the end they take the model back to show someone who uses that room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Visit and sketch",
+     "do": [
+      "Visit a public room you like, such as a library reading corner",
+      "Sketch it from above, marking the door, the windows and the big furniture",
+      "Count your steps along two walls"
+     ]
+    },
+    {
+     "name": "Build the room",
+     "do": [
+      "Cut card walls with scissors so the longer real wall is the longer model wall",
+      "Cut a door opening and windows, then tape or glue the walls together",
+      "Add two or three card pieces of furniture"
+     ]
+    },
+    {
+     "name": "Show it back",
+     "do": [
+      "Take the model back on your next visit, or a photo of it",
+      "Explain to a mentor how the model is smaller than the real room but keeps the same shape"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architectural-models",
+     "rung": "card-rooms",
+     "can_dos": [
+      "architectural-models-1-hands-1",
+      "architectural-models-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

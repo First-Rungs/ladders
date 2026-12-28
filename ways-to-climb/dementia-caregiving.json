@@ -1,0 +1,226 @@
+{
+ "ladder": "dementia-caregiving",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-dementia-caregiving-dementia-aware-2",
+   "name": "My Gentle Hello Plan",
+   "summary": "Before a visit to a relative or neighbor living with dementia, the learner practices a gentle hello at home: face them, say who they are, speak simply, give one choice at a time and wait. Then they make the visit with the family caregiver there and use the plan for real.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice the gentle hello",
+     "do": [
+      "Learn the steps: face them, say your name and who you are, speak in short sentences, give one choice, wait",
+      "Practice with a parent playing the relative until it feels natural",
+      "Pick two simple choices to offer, like two songs or two photos, and leave all food and drink to the caregiver"
+     ]
+    },
+    {
+     "name": "Make the visit",
+     "do": [
+      "Visit with the family caregiver in the room the whole time",
+      "Greet the person using your steps and offer one choice at a time",
+      "Wait for each answer, even if it takes a while"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "Tell a parent which step worked best and which was hard",
+      "Show the caregiver your steps and ask if there is anything to add for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dementia-caregiving",
+     "rung": "dementia-aware",
+     "can_dos": [
+      "dementia-caregiving-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dementia-caregiving-dementia-aware-3",
+   "name": "Kind Answers Card Game",
+   "summary": "The learner makes a deck of cards with tricky moments, like being asked the same question for the third time or being called by the wrong name, and a kind answer that does not argue or correct on the back. The family plays it together and the learner explains why arguing makes things worse.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn why it happens",
+     "do": [
+      "With a parent, read why a person with dementia may repeat questions, forget recent events or get upset",
+      "Write in your own words why correcting them often makes them more upset"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write ten tricky moments on cards, such as 'Where is my mother?' or being called the wrong name",
+      "On the back of each, write a calm answer that does not argue, like answering the feeling or changing the subject gently",
+      "Ask a parent or the family caregiver to check the answers"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Play the game with the family, taking turns to draw a card and answer it",
+      "Explain why a kind answer works better than saying 'You already asked that'"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dementia-caregiving",
+     "rung": "dementia-aware",
+     "can_dos": [
+      "dementia-caregiving-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dementia-caregiving-dementia-aware-4",
+   "name": "Visit and Talk It Through",
+   "summary": "For a season, the learner visits or calls a relative living with dementia on a regular day, with the family caregiver there, and afterward talks with a parent about how it went and how they felt. They keep a visit journal and end the season by sharing what they learned about staying patient.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the visits",
+     "do": [
+      "Agree a regular day with the family caregiver for a visit or video call",
+      "Agree that a parent and the learner talk for a few minutes after every visit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Visit and journal",
+     "do": [
+      "Visit or call on your day and greet the person gently",
+      "Write or draw in your journal what you did and how you felt",
+      "Keep the family caregiver in the room the whole time",
+      "If the person does not know you, gets upset or says something hurtful, step back, let the caregiver take over and tell a parent afterward"
+     ]
+    },
+    {
+     "name": "Share what you learned",
+     "do": [
+      "At the end of the season, read your parent two journal pages",
+      "Say one thing that helped you stay patient and one feeling that was hard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dementia-caregiving",
+     "rung": "dementia-aware",
+     "can_dos": [
+      "dementia-caregiving-1-heart-1",
+      "dementia-caregiving-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "family-caregiving",
+     "rung": 10,
+     "can_dos": [
+      "family-caregiving-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dementia-caregiving-dementia-aware-6",
+   "name": "Not Just Getting Old Quiz Night",
+   "summary": "Host a family quiz that sorts ordinary aging from signs worth a doctor's visit, using a trusted health source.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "With a parent, read the Alzheimer's Association or National Institute on Aging page on warning signs",
+      "Note that dementia is a group of symptoms caused by brain diseases"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make twelve cards, such as \"forgets a name, remembers it later\" and \"gets lost on a street they know well\"",
+      "Put the source on the back of each"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have each person choose \"can be ordinary\" or \"talk to a doctor\"",
+      "Read the source's reason aloud"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Explain dementia in two sentences of your own",
+      "Say why only a doctor can tell what causes the signs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dementia-caregiving",
+     "rung": "dementia-aware",
+     "can_dos": [
+      "dementia-caregiving-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dementia-caregiving-dementia-aware-7",
+   "name": "Asked Seven Times Tonight",
+   "summary": "Practice for three weeks answering a repeated question kindly, and know where your own tired feelings go.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find out why a new memory may not stay when an old song does",
+      "Explain why \"I just told you\" makes a person feel worse"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have a parent ask one question seven times over an evening",
+      "Answer short and warm each time",
+      "Then try offering a photo or a job to do together"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Ask the questions yourself",
+      "Notice how a sigh feels from the other side"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "After each round, tell your parent the hard part",
+      "Agree on a quiet signal for when you need a break on a real visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dementia-caregiving",
+     "rung": "dementia-aware",
+     "can_dos": [
+      "dementia-caregiving-1-head-2",
+      "dementia-caregiving-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

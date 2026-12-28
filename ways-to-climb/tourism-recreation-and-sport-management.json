@@ -1,0 +1,2249 @@
+{
+ "ladder": "tourism-recreation-and-sport-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-5",
+   "name": "Come Play With Us",
+   "summary": "The learner invites someone into a game and shares turns.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and ask",
+     "do": [
+      "With your grown-up near, notice a child playing alone",
+      "Say your name and what you're playing"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Explain the rule",
+      "Let them choose the next game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-heart-1",
+      "tourism-recreation-and-sport-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-020-5",
+   "name": "Change It So They Can Join",
+   "summary": "The game leader notices who's left out and changes the game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and ask",
+     "do": [
+      "Look every few minutes for someone unhappy or idle",
+      "Find out what would help"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Try a new rule, role or space",
+      "See if they stay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 20,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-20-heart-1",
+      "tourism-recreation-and-sport-management-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-4",
+   "name": "I'll Find Someone Who Knows",
+   "summary": "The volunteer practices honest, friendly answers to visitors' questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Study the map, times and who to call",
+      "Answer ten questions",
+      "Don't guess"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Work one event with an adult nearby",
+      "Write what people asked most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-5",
+   "name": "Plan Against the Real Day",
+   "summary": "The planner compares a day-trip plan with what truly happened.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and track",
+     "do": [
+      "Add times, costs, travel and breaks",
+      "Write changes during the trip"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the biggest wrong guess",
+      "Improve your planning rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-060-5",
+   "name": "Read the Season's Money",
+   "summary": "The planner explains a season's income and costs in plain words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get and mark",
+     "do": [
+      "Use a public or made-up statement",
+      "Find biggest income, cost and surprise"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell someone if it made or lost money and why",
+      "Suggest one question to ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 60,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-1",
+   "name": "My Favorite Places Book",
+   "summary": "The learner makes a little picture book of their favorite places to play or visit, such as a park, a pool, a field or a museum, with a drawing of what they like doing at each. At the end they read the book to someone and name each place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the pages",
+     "do": [
+      "Tell a grown-up three places you love to play or visit",
+      "Draw one page for each place, showing what you like to do there",
+      "Have a grown-up help you write the name of each place"
+     ]
+    },
+    {
+     "name": "Share the book",
+     "do": [
+      "Staple or tie the pages together and draw a cover",
+      "Read the book to someone, naming each place and saying what you like doing there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-2",
+   "name": "Playground Rules Walk",
+   "summary": "The learner and a grown-up visit a playground or a nature path and hunt for its simple rules, like waiting for a turn on the slide and staying on the path, then follow them for the whole visit. At the end the learner can show two rules by doing them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the rules",
+     "do": [
+      "Look for a rules sign with a grown-up and listen while they read it",
+      "Pick two rules to be in charge of today, like waiting your turn and staying on the path"
+     ]
+    },
+    {
+     "name": "Follow them all visit",
+     "do": [
+      "Wait at the bottom of the ladder until the slide is clear",
+      "Stay on the path when you walk from one place to the next",
+      "At home, show someone your two rules by acting them out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-3",
+   "name": "Come and Play Week",
+   "summary": "For a week or two, each time the family goes somewhere to play, the learner tries to invite one other child into a game and take turns with them. At the end there is a list of every invitation and the learner can do it without a nudge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice the words",
+     "do": [
+      "Practice saying 'do you want to play with us?' with a grown-up pretending to be a new child",
+      "Practice what to say if the answer is no: 'okay, maybe later'"
+     ]
+    },
+    {
+     "name": "Invite and take turns",
+     "do": [
+      "On each outing, with your grown-up close by, invite one child into your game",
+      "Let them have a turn before your next turn",
+      "After each outing, help your grown-up write in the list who you asked and what you played, whatever the answer was"
+     ]
+    },
+    {
+     "name": "Tell how it went",
+     "do": [
+      "Read back the list with your family",
+      "Tell about one game where someone joined in and how you took turns"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-4",
+   "name": "Three Games Afternoon",
+   "summary": "In one afternoon the family plays three simple games with rules, such as a board game, a ball game and a hiding game, and the learner follows the rules and waits for their turn in each. At the end the learner picks their favorite and invites one more person to play it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play three games",
+     "do": [
+      "Choose three simple games together, one for the table, one with a ball and one for running or hiding",
+      "Before each game, the learner says one of its rules back to a grown-up",
+      "Play each game with everyone waiting for their turn"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Invite one more player",
+     "do": [
+      "Choose your favorite of the three games",
+      "Invite someone who was not playing, such as a sibling, a neighbor or a grandparent, to join in",
+      "Play one more round and wait for your turn without being reminded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-hands-1",
+      "tourism-recreation-and-sport-management-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-head-1",
+      "gaming-and-recreation-operations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-010-1",
+   "name": "Plan Our Day Out",
+   "summary": "The learner helps a grown-up plan a real family day out: where to go, when to leave, how long it takes and what to bring. The plan is ready on one page the night before, and the family uses it on the day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose where and when",
+     "do": [
+      "Ask each person in the family what they most hope to do on the day",
+      "Suggest two places, and choose one together",
+      "Find out with a grown-up when it opens, how to get there and how long the trip takes"
+     ]
+    },
+    {
+     "name": "Write the plan",
+     "do": [
+      "Write the time to leave, the time to eat and the time to head home",
+      "Write a list of what to bring for the weather, for eating and for the activity",
+      "Show the one-page plan to the family the night before"
+     ]
+    },
+    {
+     "name": "Go and check the plan",
+     "do": [
+      "Tick off the packing list before leaving",
+      "Keep an eye on the times during the day",
+      "Afterwards, tell a grown-up one thing the plan got right and one thing you would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 10,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-010-2",
+   "name": "Map Reader at the Gate",
+   "summary": "On a visit to a park, a zoo, a museum or another site with a map, the learner is the family's map reader. At the end they have found the entrance, the toilets and the place they most want to see on the map, and led the family to each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the map",
+     "do": [
+      "Pick up a paper map at the entrance or find the big map board",
+      "Find 'you are here' or the entrance, and turn the map to match what you see",
+      "Point to the toilets and to the one place you most want to visit"
+     ]
+    },
+    {
+     "name": "Lead the way",
+     "do": [
+      "Lead the family to your chosen place, staying where your grown-up can see you",
+      "When someone needs the toilets, find the nearest ones on the map and lead the way",
+      "Before leaving, show a grown-up on the map the route you walked and where the exit is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 10,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-010-3",
+   "name": "Leave It As We Found It",
+   "summary": "For a whole season of outings the learner is in charge of their own litter and of the look-don't-take rule for plants, animals and exhibits. At the end there is a log of every outing and the learner packs out their trash without being asked.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Talk about what happens to a place when every visitor drops one wrapper or picks one flower",
+      "Agree the pact: my litter comes home with me, and plants, animals and exhibits stay as they are",
+      "The learner makes a small litter bag to keep in the outing backpack"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it every outing",
+     "do": [
+      "Before leaving each place, check your spot and pick up everything that is yours",
+      "Take photos or make drawings of flowers, bugs and shells instead of taking them",
+      "Write one line in the log after each outing"
+     ]
+    },
+    {
+     "name": "Look back at the log",
+     "do": [
+      "Count the outings in the log with your family",
+      "On the last outing, do the leaving check on your own while a grown-up watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 10,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-010-5",
+   "name": "Pocket Guide for a Visitor",
+   "summary": "The learner makes a fold-out pocket guide to a favorite local place for a visiting cousin or friend, with a hand-drawn map, what to bring, how long to allow and one rule with its reason. At the end the visitor uses the guide on a real visit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scout the place",
+     "do": [
+      "Visit the place with a grown-up and note where the entrance, the toilets and the best spot are",
+      "Time how long a good visit takes",
+      "Copy down one rule and work out why it is there"
+     ]
+    },
+    {
+     "name": "Make the guide",
+     "do": [
+      "Draw a simple map with the entrance, the toilets and the best spot marked",
+      "Add what to bring, the best time to go and how long to allow",
+      "Add the rule and its reason"
+     ]
+    },
+    {
+     "name": "Test it on a visitor",
+     "do": [
+      "Give the guide to a visiting friend or relative and go with them and a grown-up, who stays with you both the whole visit",
+      "Let them find the toilets and the best spot using only your map",
+      "Fix anything in the guide that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 10,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-10-head-1",
+      "tourism-recreation-and-sport-management-10-hands-1",
+      "tourism-recreation-and-sport-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-020-3",
+   "name": "Game Leader's Card Deck",
+   "summary": "The learner writes a deck of five game cards for younger children, each with what you need, the rules in three steps, how the game ends, and one way to change it so everyone can play. At the end they have tested each explanation on younger children and fixed the cards that confused them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the cards",
+     "do": [
+      "Collect five games that work for younger children by asking family and neighbors what they played",
+      "Write each on a card: what you need, the rules in three short steps, and how the game ends",
+      "Add an 'everyone plays' line to each card, with one change for a child who is smaller, slower or shy"
+     ]
+    },
+    {
+     "name": "Test the explanations",
+     "do": [
+      "Read each card's rules out loud to a younger sibling, cousin or neighbor, with a grown-up around",
+      "Notice where they look puzzled or ask a question",
+      "Rewrite those steps in plainer words"
+     ]
+    },
+    {
+     "name": "Finish and show the deck",
+     "do": [
+      "Make neat final cards and keep them together in a bag or on a ring",
+      "Explain one game from the deck to a group of younger children and have a grown-up watch whether they can start playing straight away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 20,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-20-head-1",
+      "tourism-recreation-and-sport-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-000-6",
+   "name": "Museum Feet at Home",
+   "summary": "Turn your living room into a pretend museum, practice its rules, and then use the same rules on a real visit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Help a grown-up stand five toys on chairs",
+      "Put a yarn line on the floor",
+      "Say the three rules, \"walk, look, wait your turn\""
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Stop with your toes behind the yarn",
+      "Hold your hands behind your back while you look",
+      "Let the next person have a turn"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Visit a museum, zoo or garden with your family",
+      "Show your museum feet",
+      "Tell someone your favorite thing there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 0,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-00-hands-1",
+      "tourism-recreation-and-sport-management-00-head-1",
+      "tourism-recreation-and-sport-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-010-6",
+   "name": "Ask Why the Rope Is There",
+   "summary": "Visit a park, garden or museum with a parent and find out the reason behind three of its rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Find a map or board with a parent and point to the desk where workers answer questions",
+      "Look for three rules on signs, ropes or fences",
+      "Draw each one"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Say what might happen if everyone broke it for one day",
+      "Check for clues, such as a bare path through the grass"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With your parent beside you, ask a worker about one rule",
+      "Say it back",
+      "Thank them"
+     ]
+    },
+    {
+     "name": "Follow and share",
+     "do": [
+      "Keep all three rules until you leave",
+      "Carry out your own litter",
+      "Draw a new sign that tells the reason too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 10,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-10-heart-1",
+      "tourism-recreation-and-sport-management-10-hands-2",
+      "tourism-recreation-and-sport-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-020-6",
+   "name": "Two Watches at the Finish",
+   "summary": "Time a family or club race with a second timer and give results that nobody can argue with.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Start your watch on the drop of a flag, not the sound",
+      "Stop it when the runner's chest crosses the line",
+      "Time ten jogs with a partner and see how far apart you are"
+     ]
+    },
+    {
+     "name": "Set the finish",
+     "do": [
+      "Chalk a line",
+      "Give one person the order of finish and one the times",
+      "Have an adult check the start signal can be seen"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Write place, name and time for each",
+      "If the two watches differ, record the slower one as your rule says",
+      "Never guess a missed time"
+     ]
+    },
+    {
+     "name": "Post",
+     "do": [
+      "Match the order to the times",
+      "Have the adult check three rows",
+      "Correct a mistake openly and read out the results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 20,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-020-7",
+   "name": "Rules in Sixty Seconds",
+   "summary": "Learn to teach any tag, ball or circle game in one minute so that younger children can start playing at once.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cut it down",
+     "do": [
+      "Write one game as goal, how to move, how you get out and how it ends",
+      "Leave every rare rule for later"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Explain with a demonstration round, not more words",
+      "Stand where the sun is in your eyes and not in theirs",
+      "Ask one child to show you the start"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "Try three games on family with a stopwatch",
+      "Count the questions they ask after you say go"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Change the words behind the most common question",
+      "Watch for someone hanging back and give them a real part",
+      "Test again a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 20,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-20-head-1",
+      "tourism-recreation-and-sport-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-020-8",
+   "name": "Forty Minutes, Four Games",
+   "summary": "Plan and run the games part of a family party or club meeting, from the first whistle to everyone calm at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask ages and numbers",
+      "Pick a running game, a team game, a quiet game and one spare",
+      "List what each needs"
+     ]
+    },
+    {
+     "name": "Check the ground",
+     "do": [
+      "Walk the space with an adult",
+      "Move chairs, sticks and cords",
+      "Mark the edge with cones or jackets"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Gather everyone with one signal you taught them",
+      "Stop each game while they still want more",
+      "Change sides or rules if one team always loses"
+     ]
+    },
+    {
+     "name": "End",
+     "do": [
+      "Finish with the quiet game",
+      "Have the players carry the equipment back",
+      "Ask a younger child which game to keep and write down why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 20,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-20-hands-1",
+      "tourism-recreation-and-sport-management-20-head-1",
+      "tourism-recreation-and-sport-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-6",
+   "name": "Two Places, One Saturday",
+   "summary": "Compare two day trips for your family on one page and recommend the one that fits the day, not only the one you like.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the needs",
+     "do": [
+      "Ask everyone's must-have, the money limit and the time you must be home",
+      "Write needs a grandparent or toddler has"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Look up hours, last entry, ticket types, parking and travel time for both",
+      "Note the date you looked",
+      "Have a parent help you call about one missing fact"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out the full cost for your family with food and parking",
+      "Count hours there against hours on the road"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Put both in one table",
+      "Name the winner and the reason",
+      "Say what would make you switch, such as rain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-7",
+   "name": "Out and Back on the Bus",
+   "summary": "Plan and take a day trip by public transport, with a parent, that lands you at the gate when it opens and home on time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the timetable",
+     "do": [
+      "Find the right day's column",
+      "Choose the ride there, a backup and the last ride that still gets you home",
+      "Write walking time at both ends"
+     ]
+    },
+    {
+     "name": "Build the plan",
+     "do": [
+      "Put times in 24-hour or a.m. and p.m. form, fares for each age, tickets, lunch and one free hour",
+      "Leave ten minutes at every change"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Lead your parent through it",
+      "Write the real time beside each planned one",
+      "Decide together when something slips"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare money and minutes with the plan",
+      "Name the worst guess",
+      "Fix the page and give it to another family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-hands-1",
+      "tourism-recreation-and-sport-management-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-8",
+   "name": "Next in Line, Please",
+   "summary": "Rehearse an event registration table until you can check in twenty people in ten minutes, then serve one hour on the real one with an adult.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the table",
+     "do": [
+      "Sort name tags by last name in two boxes",
+      "Put pens, waiver forms and a problem sheet in reach",
+      "Keep the list face down when nobody needs it"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have family play people who are late, not on the list, or signing for a child",
+      "Greet, find, mark, point the way",
+      "Send every payment or medical question to the adult"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Work the table beside the adult in charge",
+      "Count arrivals every fifteen minutes",
+      "Keep names private"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Hand over the count and problem sheet",
+      "Tell the organizer which sign would have saved the most questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-hands-2",
+      "tourism-recreation-and-sport-management-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-030-9",
+   "name": "Every Ball Comes Back",
+   "summary": "Run the equipment table for a sports day or tournament with an adult, and return everything counted, clean and ready.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "List each item with its number and condition",
+      "Pump balls to the pressure printed beside the valve with a gauge",
+      "Put a color mark on each set"
+     ]
+    },
+    {
+     "name": "During",
+     "do": [
+      "Sign items out to a named coach or station",
+      "Keep a spare of each thing that stops a game",
+      "Call the adult for anything broken or for an injury"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Count against the list",
+      "Wipe, dry and pack so that the first thing needed is on top",
+      "Look for the missing piece before people leave"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Write what broke, what ran out and what nobody used",
+      "Give the organizer a better packing list for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 30,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-30-hands-2",
+      "tourism-recreation-and-sport-management-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-060-6",
+   "name": "Break-Even at Forty-Two Runners",
+   "summary": "Build a budget for a fun run or club event, find how many entries cover its costs, and compare it with what really happened.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List costs",
+     "do": [
+      "Split the fixed ones, such as permit, insurance and timing, from those that grow with each runner, such as bibs and water",
+      "Get two quotes for the biggest line with an adult"
+     ]
+    },
+    {
+     "name": "Find the point",
+     "do": [
+      "Divide the fixed cost by the entry fee less the cost per runner",
+      "Test the budget at low, expected and high turnout"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Record each payment on the day it happens",
+      "Note promises apart from money received"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put budget, actual and difference side by side after the event",
+      "Explain the three widest gaps",
+      "Hand next year's team your corrected numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 60,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-60-hands-1",
+      "tourism-recreation-and-sport-management-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-060-7",
+   "name": "First Thirty Seconds of Trouble",
+   "summary": "Write a risk management plan for one real event so that any helper could open it and know the first thing to do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the hazards",
+     "do": [
+      "Go through the event from setup to teardown with the organizer",
+      "Include people, weather, traffic, food, money and lost children"
+     ]
+    },
+    {
+     "name": "Rate and act",
+     "do": [
+      "Score each for likelihood and harm",
+      "Choose avoid, reduce, pass on or accept",
+      "Put one name and one deadline beside every action"
+     ]
+    },
+    {
+     "name": "Write the front page",
+     "do": [
+      "Give the address, emergency numbers, first aid point, who calls and who meets the ambulance",
+      "Write triggers for stop and evacuate"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the organizer read out two emergencies at a table",
+      "Watch helpers find the answer in the plan",
+      "Fix what took over thirty seconds and get the organizer's approval"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 60,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-060-8",
+   "name": "Ask the Street First",
+   "summary": "Learn what neighbors, players and staff think of a planned event change before the plan is fixed, and show what their answers changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a sponsoring organizer, state what is open to change and what is not",
+      "List who is affected but seldom asked",
+      "Write four neutral questions"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hold a table at a public meeting or library with the adult organizer",
+      "Let people place dots on a map or write a card",
+      "Take no names"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group the comments by theme and by kind of person, such as resident, participant or worker",
+      "Report a small group's strong worry even if few share it"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Write \"you said, we changed, we could not and here is why\"",
+      "Take it to the organizer for a decision",
+      "Post it where the people you asked will see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 60,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-60-heart-1",
+      "tourism-recreation-and-sport-management-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-060-9",
+   "name": "When a Trail Gets Too Loved",
+   "summary": "Study one crowded destination for three weeks and advise what mix of limits, spreading and fees would help the place and its people.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Week one",
+     "do": [
+      "Find visits, seasons, jobs and housing data from public sources",
+      "Write who gains money and who carries noise, traffic or rent"
+     ]
+    },
+    {
+     "name": "Week two",
+     "do": [
+      "Learn how carrying capacity and limits of acceptable change differ",
+      "Choose three signs to watch, such as path width, bus waiting time or residents' complaints"
+     ]
+    },
+    {
+     "name": "Week three",
+     "do": [
+      "Compare timed entry, shuttle, higher fee and closing in nesting season",
+      "Name who each one shuts out"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write a one-page choice with evidence, a trial period and the number that would end it",
+      "Let a parent argue as a shop owner and a mentor as a resident"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 60,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-6",
+   "name": "Read the Waiver Before the Lawyer",
+   "summary": "Take apart a recreation or tour company's paperwork and tell the owner what it does, what it does not do and what counsel must check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get a waiver, a facility rental contract and a refund rule from your workplace or a class",
+      "Find your state's guide on waivers, including those signed for minors"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Underline duty of care, assumed risk, negligence, insurance, cancellation and who may sign",
+      "Flag tiny print and any claim to excuse everything"
+     ]
+    },
+    {
+     "name": "Look past paper",
+     "do": [
+      "List the inspections, training and records that prevent the harm a waiver only talks about",
+      "Check the booking steps against accessibility duties"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write five questions for a lawyer",
+      "Explain one to a new staff member in plain words",
+      "Change nothing until legal review is done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-7",
+   "name": "Six Clubs, One Fair Grid",
+   "summary": "Write a facility's allocation rules and build a season schedule that every club can check for fairness.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the rules first",
+     "do": [
+      "Rank uses in writing, such as maintenance, youth, adult leagues and private rental",
+      "Decide how you treat late requests, lapsed permits and new groups"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Enter setup, rest days for turf, lights-out and travel between games",
+      "Let the booking tool or a colleague draft the grid, then test twenty slots by hand against the rules"
+     ]
+    },
+    {
+     "name": "Settle clashes",
+     "do": [
+      "Bring the two groups the rule, the facts and three options",
+      "Record the reason for the decision",
+      "Give the same answer to the next group in that place"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count prime hours by group, age and sex",
+      "Show who gained and lost since last year",
+      "Take one rule change to the manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-hands-1",
+      "tourism-recreation-and-sport-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-8",
+   "name": "Eight Seasonal Hires in Three Weeks",
+   "summary": "Hire, train and supervise a small seasonal team with one standard for every applicant and no surprise in the last review.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Hire",
+     "do": [
+      "Write the duties and the four skills that matter",
+      "Ask everyone the same questions",
+      "Score before you talk with the panel",
+      "Complete the checks and age rules your employer requires"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Spend more time doing than listening",
+      "Run opening, a complaint and a missing-person drill",
+      "Sign off each task by watching it"
+     ]
+    },
+    {
+     "name": "Supervise",
+     "do": [
+      "Post schedules early",
+      "Give private feedback within a day, with what you saw and what to do next",
+      "Meet each person at mid-season"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Hold a last talk with every worker",
+      "Compare those who stayed with those who left",
+      "Correct the job notice and training for next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-9",
+   "name": "The Program Nobody Came Back To",
+   "summary": "Evaluate one program with attendance, return rate and a short survey, then make a change you can test next session.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set success",
+     "do": [
+      "Write what should be different for a participant",
+      "Choose three measures, such as percent of places filled, sessions attended and return rate"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Clean the registration list",
+      "Survey people who quit as well as those who stayed, by the organization's privacy rules",
+      "Report the response rate"
+     ]
+    },
+    {
+     "name": "Find the story",
+     "do": [
+      "Compare by time, age, fee and instructor",
+      "Read comments in groups",
+      "Avoid blaming a teacher for a bad time slot"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Write the prediction",
+      "Run the next session",
+      "Compare with the last one and with a similar program that did not change",
+      "Keep, drop or adjust"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-10",
+   "name": "Who Never Signs Up",
+   "summary": "Find a group missing from your program's enrollment, remove one barrier with their advice, and check for a year if it worked.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Compare participants with census figures for the area by age, income, language, disability and distance",
+      "Write which gap is large and which numbers are too thin"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Meet with a trusted local organization at its place",
+      "Pay or credit advisers as your employer allows",
+      "Listen for cost, bus times, childcare, clothing and welcome"
+     ]
+    },
+    {
+     "name": "Try one change",
+     "do": [
+      "Move the hour, offer a fare or a sliding fee, or translate the form and staff it",
+      "Set a target and a budget"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look at sign-up, attendance and return at three, six and twelve months",
+      "Ask those who still do not come",
+      "Keep funding what worked and say what did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-heart-1",
+      "tourism-recreation-and-sport-management-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-070-11",
+   "name": "Tour Contract Fire Drill",
+   "summary": "Show a mentor that you can carry a group tour through three failures using only its contracts, budget and call list.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect a sample itinerary with coach, hotel, guide and ticket agreements",
+      "Put deposit, cutoff and cancellation dates on one line",
+      "Mark who bears the loss at each"
+     ]
+    },
+    {
+     "name": "Run three failures",
+     "do": [
+      "Have the mentor draw a broken-down coach, an overbooked hotel and ten late cancellations",
+      "For each, say who you call first and what the contract lets you ask for"
+     ]
+    },
+    {
+     "name": "Protect travelers",
+     "do": [
+      "Solve access needs, medicine and rooms for the night before money",
+      "Write the message the group gets within fifteen minutes"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Work out the final margin",
+      "List the clause you would change",
+      "Have the mentor decide which kind of tour you may run alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 70,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-70-head-1",
+      "tourism-recreation-and-sport-management-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-080-6",
+   "name": "Take Out the Locals' Money",
+   "summary": "Rebuild the economic impact claim for an event so that only truly new spending is left, and show how much the headline shrinks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the study",
+     "do": [
+      "Choose a published one",
+      "Find who paid for it, how visitors were counted, the area drawn and the multiplier used"
+     ]
+    },
+    {
+     "name": "Clean it",
+     "do": [
+      "Remove residents, people who came anyway and those who only changed dates",
+      "Keep only spending that stayed in the area",
+      "Separate sales from income and jobs"
+     ]
+    },
+    {
+     "name": "Recalculate",
+     "do": [
+      "Show low, middle and high cases",
+      "Subtract public costs",
+      "List benefits money does not catch, with no fake number"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Put the old and new claims on one page",
+      "Have an economist or finance officer test one step",
+      "Write five questions to ask of the next big claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 80,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-080-7",
+   "name": "Four Quarters of One Division",
+   "summary": "Manage a division, venue or tour operation through a full year with a budget, staff and partners that you review in the open.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Write three goals with a number and an owner",
+      "Build a monthly budget with the season's shape, not twelve equal parts",
+      "List each partner's promise and renewal date"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Meet weekly on service, staffing, safety and cash",
+      "Forecast the year-end every month",
+      "Move money early and write why"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Give each supervisor one stretch duty and a date to talk about it",
+      "Take one routine decision off your own desk each quarter"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare budget with actual to the dollar",
+      "Explain attendance, incidents, staff turnover and repairs",
+      "Ask staff and partners to rate how you led"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 80,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-80-hands-1",
+      "tourism-recreation-and-sport-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-080-8",
+   "name": "Field House on Paper",
+   "summary": "Lead a concept plan for a new or renewed facility that tests need, site, public opinion and forty years of cost before any drawing is fixed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prove the need",
+     "do": [
+      "Count present use, turn-aways and nearby supply",
+      "Separate what vocal groups want from what data show",
+      "Include \"fix the old one\""
+     ]
+    },
+    {
+     "name": "Ask the public",
+     "do": [
+      "Hold sessions at different hours and places",
+      "Show trade-offs with a fixed number of dots to spend",
+      "Publish what you heard"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Estimate building, staff, energy, repair and replacement",
+      "Test low use and high interest",
+      "Name the yearly subsidy in plain words"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Score three options against criteria set in advance",
+      "Have an architect and accountant challenge the risky line",
+      "Take a recommendation and the no-build choice to the board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 80,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-80-hands-2",
+      "tourism-recreation-and-sport-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-080-10",
+   "name": "Coach Your Coordinators",
+   "summary": "Meet each person who reports to you every two weeks for a season and help them grow through their real work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the base",
+     "do": [
+      "Ask where they want to be in two years",
+      "Watch them run a meeting, budget talk or event",
+      "Agree on one strength and one skill to build"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Let them bring the agenda",
+      "Ask what they tried and what they think comes next",
+      "Give advice only after two real questions"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Hand over one whole decision, such as a tournament weekend, the pool's season hours or a tour departure, with its limit, money and deadline",
+      "Stay out of it unless the limit is reached"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask them to describe the change with evidence",
+      "Compare with a partner's or customer's view",
+      "Write what you will do differently as their manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 80,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-080-11",
+   "name": "Public Meeting, Hard Room",
+   "summary": "Rehearse and then lead a public input session on a disputed plan, and send people a record they agree is true.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the decision, who makes it, what is already fixed and what input can change",
+      "Put maps at tables",
+      "Arrange access, interpreters and an adult for a children's corner"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have colleagues shout, wander, stay silent and ask for a promise",
+      "Practice stopping a speech and inviting a quiet person in one kind sentence each"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Start and end on time",
+      "Give everyone a way to write as well as speak",
+      "Record questions word for word and never argue a feeling"
+     ]
+    },
+    {
+     "name": "Return the record",
+     "do": [
+      "Publish themes, exact questions and answers within the time you promised",
+      "Let people correct it",
+      "Have a senior planner review how you handled the hardest five minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 80,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-80-hands-2",
+      "tourism-recreation-and-sport-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-6",
+   "name": "Ten Years for the Parks",
+   "summary": "Write a ten-year strategic plan for a parks department, destination organization or athletic program that says what will stop as well as what will start.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Know the ground",
+     "do": [
+      "Gather population forecasts, visits, facility condition, staff, revenue and climate risk",
+      "Map who lives within a ten-minute walk of a park or program"
+     ]
+    },
+    {
+     "name": "Find the direction",
+     "do": [
+      "Hold sessions with residents, visitors, athletes and staff",
+      "Compare with peer agencies without copying them",
+      "Test three futures"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write no more than five goals with a measure, start point, owner and money",
+      "List the services to shrink or end and why"
+     ]
+    },
+    {
+     "name": "Make it live",
+     "do": [
+      "Tie the first two years to the budget",
+      "Publish a yearly scorecard",
+      "Have an outside peer review and the governing board adopt it in public"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-head-1",
+      "tourism-recreation-and-sport-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-7",
+   "name": "First Hour After the Storm",
+   "summary": "Lead a tabletop crisis exercise for a closed park, venue or destination and prove that your team can speak clearly before it knows everything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the case",
+     "do": [
+      "Use a storm, a serious accident or a sudden closure",
+      "Add six timed messages with rumors, a missing fact and an injured worker's family"
+     ]
+    },
+    {
+     "name": "Run the hour",
+     "do": [
+      "Name the lead, safety, operations and public voice",
+      "Decide who is cared for first, what closes and who must be notified",
+      "Keep a decision log"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Draft the first statement with what we know, what we are doing and when you will hear next",
+      "Hold a practice press briefing",
+      "Never name a victim"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an emergency manager judge the log and statement",
+      "Mark each late or doubled decision",
+      "Fix the plan and rerun the weakest ten minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-hands-1",
+      "tourism-recreation-and-sport-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-8",
+   "name": "Reopen in Stages",
+   "summary": "Write the recovery plan for a program or destination after a long closure, with a test for each stage and a budget to match.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take stock",
+     "do": [
+      "Study a real published closure and your own site's records",
+      "List damage, lost income, staff, permits, visitors' trust and nature that needs rest"
+     ]
+    },
+    {
+     "name": "Stage it",
+     "do": [
+      "Set what must be true to open each part, who signs and what would shut it again",
+      "Put essential public use before the profitable"
+     ]
+    },
+    {
+     "name": "Fund and tell",
+     "do": [
+      "Match insurance, reserve, disaster aid and donors to proper uses",
+      "Write honest messages for residents, workers and booked visitors"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Track visits, complaints, staff hours and the condition of the site for a year",
+      "Publish what is behind schedule",
+      "Carry one lesson into the normal emergency plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-hands-1",
+      "tourism-recreation-and-sport-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-9",
+   "name": "Grant to the Last Receipt",
+   "summary": "Win or renew outside funding for one program and account for it so cleanly that the funder's auditor has nothing to ask.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Fit first",
+     "do": [
+      "Read the rules, match requirement and past awards",
+      "Write why your need fits",
+      "Turn down money that would bend the program"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State need with local data, the plan, the budget and measures",
+      "Have finance check indirect costs and matching time",
+      "Submit two days early"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Open a separate account code",
+      "File every receipt with its purpose and approval",
+      "Compare spending and results each month",
+      "Ask before you move funds"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Report results, including targets missed",
+      "Reconcile to the cent",
+      "Show the public and the funder what will continue when the money ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-10",
+   "name": "Four People Who Can't All Win",
+   "summary": "Decide and explain openly one real conflict among visitors, residents, athletes and the environment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it out",
+     "do": [
+      "Choose a clash such as night lights, a trail in nesting habitat or a race that closes streets",
+      "Write each side's interest in words it would accept"
+     ]
+    },
+    {
+     "name": "Get facts",
+     "do": [
+      "Ask a scientist, police or traffic planner and those affected",
+      "Mark what is known, disputed and valued",
+      "Include people without a lobby"
+     ]
+    },
+    {
+     "name": "Decide by criteria",
+     "do": [
+      "Publish the test before the answer",
+      "Compare options",
+      "Choose, with a trial period and what would reverse it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell each side in person before the public notice",
+      "Name who loses and what you will do for them",
+      "Have a neutral colleague grade the explanation for candor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-090-11",
+   "name": "Sponsor at Arm's Length",
+   "summary": "Build a sponsor package and an ethics rule that brings in support without selling the public's trust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Value it",
+     "do": [
+      "List real benefits, such as signs, seats and staff time",
+      "Price them from audience data and comparable deals",
+      "Subtract the cost of delivering them"
+     ]
+    },
+    {
+     "name": "Draw the lines",
+     "do": [
+      "Write which businesses you will not take, what children's data is never shared, who may use the logo and who keeps program control",
+      "Get the board's approval"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Rehearse with a colleague who offers more for a line you will not cross",
+      "Write scope, term, payment, exit and approval rights",
+      "Have counsel review"
+     ]
+    },
+    {
+     "name": "Prove delivery",
+     "do": [
+      "Send a report with photos, attendance and missed items",
+      "Survey participants on fit",
+      "Renew only if benefit exceeds cost and complaint"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 90,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-90-hands-2",
+      "tourism-recreation-and-sport-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-6",
+   "name": "Study the Field Can Use",
+   "summary": "Carry out an evaluation study on recreation, sport or tourism and present it to the profession with its weak points in plain sight.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Review what is known",
+      "Choose a question a manager could act on",
+      "Get ethics review and written permission for any data about people"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose a comparison, such as sites that start at different times",
+      "Fix the outcome and analysis before you look",
+      "Plan for people who drop out"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Report the size of the effect with its uncertainty",
+      "Show who benefited less",
+      "Have another researcher rerun the main result"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Submit to a conference or journal",
+      "Answer reviewers point by point",
+      "Give practitioners a two-page version and the survey or data tool you may share"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-7",
+   "name": "One Cycle From Evidence to Encore",
+   "summary": "Design a new program, event or destination plan from evidence and lead it through its first full cycle to an honest decision to repeat, alter or end it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose from evidence",
+     "do": [
+      "Write the need, the best comparable programs and the parts that made them work",
+      "List what will not transfer to your place"
+     ]
+    },
+    {
+     "name": "Build small",
+     "do": [
+      "Set a pilot with partners, staff, budget, access plan and stop points",
+      "Agree in writing how success will be judged and by whom"
+     ]
+    },
+    {
+     "name": "Run and learn",
+     "do": [
+      "Review results, cost and staff load each month",
+      "Protect the parts that matter and adapt the rest",
+      "Log every change"
+     ]
+    },
+    {
+     "name": "Decide in public",
+     "do": [
+      "Have an outside evaluator report first",
+      "Compare with the promise",
+      "Repeat, alter or end it, and give the full file to someone who wants to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-8",
+   "name": "Mock Accreditation Visit",
+   "summary": "Judge an agency, venue or program against a published accreditation standard and lead the changes that close its three largest gaps.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the standard",
+     "do": [
+      "Get the current edition",
+      "Separate required items from others",
+      "Train a small team to score the same three samples until they agree"
+     ]
+    },
+    {
+     "name": "Gather proof",
+     "do": [
+      "Ask for policy, record and live practice for every item",
+      "Mark met, partly met or not met",
+      "Never accept \"we always do that\""
+     ]
+    },
+    {
+     "name": "Close gaps",
+     "do": [
+      "Rank by risk to people, then effort",
+      "Name owners and dates",
+      "Test the new practice with staff who will use it"
+     ]
+    },
+    {
+     "name": "Invite judgment",
+     "do": [
+      "Hold a two-day mock visit by an experienced outside assessor",
+      "Compare scores",
+      "Publish an action list, including what the standard misses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-9",
+   "name": "Open the Side Door",
+   "summary": "Mentor three new professionals for a year, at least one from a group the field has left out, and change one hiring or promotion habit along the way.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Meet well",
+     "do": [
+      "Ask each person's aim and what has blocked it",
+      "Agree on time, privacy and how to end",
+      "Do not make them the spokesperson for a group"
+     ]
+    },
+    {
+     "name": "Give real access",
+     "do": [
+      "Bring them into a budget meeting, a board talk or a bid",
+      "Name their work in the room",
+      "Introduce them to two people who hire"
+     ]
+    },
+    {
+     "name": "Change a habit",
+     "do": [
+      "Study who hears of jobs, who is interviewed and who leaves",
+      "Remove one needless degree or unpaid step",
+      "Watch the results"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Help each lead something others will see",
+      "Ask them to review you without fear",
+      "Bring one of them in to plan the next year's mentoring"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-10",
+   "name": "Honest History of a Destination",
+   "summary": "Redesign one tour or interpretive route with historians and local people so that its hard history is told as fully as its scenery.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Walk the old one",
+     "do": [
+      "Go with an experienced guide",
+      "Log every story, whose voice tells it, who is missing and which fact has no source",
+      "Note access and time"
+     ]
+    },
+    {
+     "name": "Work with others",
+     "do": [
+      "Ask a historian and descendants or local groups, through their own organizations, what should and should not be told",
+      "Agree on credit, pay and review"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Choose five stops with evidence, sound, object or silence",
+      "Write how a guide handles denial, grief and a young child's question"
+     ]
+    },
+    {
+     "name": "Try and judge",
+     "do": [
+      "Run it with partners and first-time visitors",
+      "Compare what they recall a week later",
+      "Publish the sources and let partners correct the next edition"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-hands-1",
+      "tourism-recreation-and-sport-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tourism-recreation-and-sport-management-100-11",
+   "name": "Edit the Field's Next Practice Guide",
+   "summary": "Lead a small group of professionals to write a practice guide in which every recommendation shows its evidence and its doubt.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick a gap",
+     "do": [
+      "Choose a problem managers argue over, such as heat at youth sports, volunteer loss or crowding",
+      "Gather a researcher, a front-line worker, a small agency and a participant"
+     ]
+    },
+    {
+     "name": "Grade evidence",
+     "do": [
+      "Read studies, standards and local evaluations on one form",
+      "Mark strong, mixed or opinion",
+      "Write down who paid for each"
+     ]
+    },
+    {
+     "name": "Meet every two weeks",
+     "do": [
+      "Draft one recommendation at a time",
+      "Record dissent",
+      "Test each in a poor site and a well-funded one"
+     ]
+    },
+    {
+     "name": "Release and revise",
+     "do": [
+      "Send it for open comment",
+      "Answer every major point",
+      "Name new authors first where they led",
+      "Set the date it must be checked again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tourism-recreation-and-sport-management",
+     "rung": 100,
+     "can_dos": [
+      "tourism-recreation-and-sport-management-100-head-1",
+      "tourism-recreation-and-sport-management-100-hands-2",
+      "tourism-recreation-and-sport-management-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2645 @@
+{
+ "ladder": "accounting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-accounting-000-4",
+   "name": "Where Our Money Goes Picture",
+   "summary": "The learner asks about family money in simple terms and draws what they learn.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out one way money comes in",
+      "Find two things it pays for"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Make arrows in and arrows out",
+      "Leave out private numbers",
+      "Explain the picture to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-4",
+   "name": "The Jar and the List",
+   "summary": "The learner shows how a written list can tell what is in a jar without counting it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start and change",
+     "do": [
+      "Count a jar and write the amount",
+      "Have someone add and take some",
+      "Write each one"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Work out the total from the list",
+      "Count to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-head-1",
+      "accounting-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-5",
+   "name": "Something Doesn't Match",
+   "summary": "The learner practices speaking up when the count and the list are different.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up and find",
+     "do": [
+      "Change the jar by one small amount in secret",
+      "Count it and check the list",
+      "Say it doesn't match"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Look for the missing entry",
+      "Write the correction without erasing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-heart-1",
+      "accounting-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-4",
+   "name": "Month of Honest Entries",
+   "summary": "The learner records every bit of money for a month, even things they regret buying.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set and write",
+     "do": [
+      "Choose one time each day to write",
+      "Add date, description and amount"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Circle one surprise",
+      "Say what you'd do differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-hands-1",
+      "accounting-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-5",
+   "name": "Explain a Receipt",
+   "summary": "The learner shows someone how to read a receipt and why it is worth keeping.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and match",
+     "do": [
+      "Mark the date, seller, items and total",
+      "Find the same purchase in a money record"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Tell someone what it could prove",
+      "File it by date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-head-2",
+      "accounting-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-015-5",
+   "name": "Balance Before Bed",
+   "summary": "The learner updates a running balance on the same evening every week.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a day",
+      "Put the ledger where you'll see it"
+     ]
+    },
+    {
+     "name": "Update",
+     "do": [
+      "Enter each item",
+      "Work out the new balance"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count the cash",
+      "Catch up within the week if you miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 15,
+     "can_dos": [
+      "accounting-15-hands-1",
+      "accounting-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-5",
+   "name": "Statements for a Small Club",
+   "summary": "The learner prepares simple statements for a small club and keeps its details private.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather and prepare",
+     "do": [
+      "Get the adult leader's okay",
+      "Collect the records",
+      "Make an income statement and balance sheet"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the leader what each one tells",
+      "Share it only with those who should see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-hands-1",
+      "accounting-25-head-2",
+      "accounting-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-000-1",
+   "name": "Open the Play Shop",
+   "summary": "The learner builds a pretend shop at home with price tags made from a few real coins' worth, and a till of real coins. The family comes shopping, and at closing time the learner counts the till and says how much is there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet the coins",
+     "do": [
+      "With a grown-up, lay out one of each coin and bill your family uses",
+      "Say the name of each one and line them up from worth least to worth most",
+      "Sort a small pile of mixed coins into groups by kind"
+     ]
+    },
+    {
+     "name": "Build the shop",
+     "do": [
+      "Choose five toys or packets from home to sell and make a price tag for each with a small amount",
+      "Make a till from a box or tray with a space for each kind of coin"
+     ]
+    },
+    {
+     "name": "Open and count",
+     "do": [
+      "Sell to family members who pay with real coins from a grown-up's pocket",
+      "At closing time, count the coins in the till with a grown-up beside you",
+      "Say how much is there and give the coins back to their owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-2",
+      "accounting-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-000-2",
+   "name": "Shopping Trip Money Spotter",
+   "summary": "Before a family shopping trip a grown-up explains where the household's money comes from, and the learner draws it. At the shop the learner helps pay, checks the change with the grown-up and hands back any extra, then finishes a money-in, money-out picture at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk about money in",
+     "do": [
+      "Tell the learner in simple words where the family's money comes from, such as a job",
+      "Bring a little cash on the trip so the learner can watch change being given"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "At the shop",
+     "do": [
+      "Point out two things the family's money is spent on today",
+      "Hand over the money at the till with a grown-up",
+      "Count the change with your grown-up, and if there is too much, give the extra back to the shop worker"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Draw a picture with money coming in on one side, from where it is earned, and going out on the other side to two things",
+      "Tell someone in the family about your picture and why giving back extra change was right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-1",
+      "accounting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-1",
+   "name": "Pretend Bank Afternoon",
+   "summary": "For one afternoon the learner runs a pretend bank from a jar of coins, writing every deposit and withdrawal family members make on a count sheet. At closing the learner works out what should be in the jar, counts it, and reports honestly whether the two match.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the bank",
+     "do": [
+      "Count a starting jar of coins and write the amount at the top of a count sheet",
+      "Draw two columns on the sheet, money in and money out"
+     ]
+    },
+    {
+     "name": "Open the bank",
+     "do": [
+      "Let family members pay in or take out coins during the afternoon, and write each amount in the right column",
+      "Do not count the jar again until closing time"
+     ]
+    },
+    {
+     "name": "Close and check",
+     "do": [
+      "Add up the money in, take away the money out, and work out what should be in the jar",
+      "Count the jar and write that number under your answer",
+      "If they do not match, tell a grown-up straight away instead of changing a number",
+      "Explain why the written list told you the answer without counting everything again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-head-1",
+      "accounting-05-hands-2",
+      "accounting-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-2",
+   "name": "Four Weeks of Jar Count",
+   "summary": "For four weeks the learner keeps a count card taped to their own money jar or envelope, writing every amount that goes in or out. Each weekend they add it up, count the jar, and check that the two agree.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the count card",
+     "do": [
+      "Count what is in your jar or envelope now and write it at the top of a card",
+      "Draw money in and money out columns and tape the card to the jar"
+     ]
+    },
+    {
+     "name": "Write every amount",
+     "do": [
+      "Each time money goes in or out, write the amount on the card before you close the jar",
+      "Keep going for four weeks, even when the amounts are tiny"
+     ]
+    },
+    {
+     "name": "Weekend checks",
+     "do": [
+      "Every weekend, add and subtract your count to find what should be in the jar",
+      "Count the jar with a grown-up watching and compare",
+      "If it does not match, tell the grown-up and look for the missing amount together, without changing the numbers",
+      "After four weeks, show the grown-up your card and say how many checks matched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-hands-1",
+      "accounting-05-hands-2",
+      "accounting-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 10,
+     "can_dos": [
+      "personal-finance-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-3",
+   "name": "Make My Own Money Book",
+   "summary": "The learner makes a small money book with columns for date, description and amount, plus a receipt pocket in the back, and keeps it for a month. At the end every line has a receipt or a note, including the spending they would rather forget.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the book",
+     "do": [
+      "Fold and staple paper into a small book and rule columns for date, description and amount",
+      "Glue an envelope inside the back cover as a receipt pocket"
+     ]
+    },
+    {
+     "name": "Write every entry",
+     "do": [
+      "For a month, write a line for every bit of money you get or spend, the same day",
+      "Write down every spend, even the ones you wish you had not made",
+      "Put each receipt in the pocket, and write a note for anything with no receipt"
+     ]
+    },
+    {
+     "name": "Match and show",
+     "do": [
+      "At the end of the month, put the receipts in date order and tick each line that has one",
+      "Show a grown-up your book and talk through one line you found hard to write down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-hands-1",
+      "accounting-10-hands-2",
+      "accounting-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-3",
+   "name": "Keeper of the Change Jar",
+   "summary": "A grown-up hands the learner an envelope of coins and a short written list of money in and out, and the learner works out what should be inside, counts it, and says honestly whether it matches. After getting it right on three different days, the learner becomes the keeper of the family's spare-change jar count.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Count a starting amount of coins into an envelope with the learner, then write a short list of coins going in and out",
+      "Put the matching coins in the envelope, and on one of the tests quietly take one coin out"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Add the money in and take away the money out to find what should be in the envelope",
+      "Explain why the list tells you the answer before you count"
+     ]
+    },
+    {
+     "name": "Count and report",
+     "do": [
+      "Count the envelope and compare it with your answer",
+      "If they do not match, tell the grown-up both numbers instead of changing either one",
+      "Do the test on three different days"
+     ]
+    },
+    {
+     "name": "Take over the jar",
+     "do": [
+      "Keep the count list for the family's spare-change jar from now on",
+      "Show the grown-up the list and the jar whenever they ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-head-1",
+      "accounting-05-hands-2",
+      "accounting-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-005-6",
+   "name": "Paper Coin In and Out Race",
+   "summary": "Play a money game where the list must say what is in the box before anyone is allowed to look.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Draw twenty-four big paper coins and put twelve in a shoebox",
+      "Write start 12 at the top of a page with a grown-up"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Flip a coin for in or out and choose to move one or two paper coins",
+      "Write a plus or minus and the number each time"
+     ]
+    },
+    {
+     "name": "Say it first",
+     "do": [
+      "Work out what should be in the box after six turns",
+      "Open it and count"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "If the count and the list differ, leave both as they are and tell a grown-up",
+      "Look back turn by turn for the one you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 5,
+     "can_dos": [
+      "accounting-05-head-1",
+      "accounting-05-hands-2",
+      "accounting-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-6",
+   "name": "Money Came, Money Went Sort",
+   "summary": "Sort forty everyday money events into income and expense and settle the tricky ones with a reason.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write cards",
+     "do": [
+      "Ask a parent for events from a normal month, such as wages, rent, a refund, a birthday gift and a loan from a friend",
+      "Leave off the amounts"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each card under income, expense or not sure",
+      "Say who the money is for, because one person's expense is another's income"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Decide on moving money from a jar to a bank, borrowing and paying back",
+      "Explain why none of these made anyone richer"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a parent add six new cards",
+      "Sort them aloud and give a reason for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-7",
+   "name": "Thirty Receipts on a String",
+   "summary": "Keep a month of your own receipts in date order and match every one to a line in your money record.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose one folder or string with clips",
+      "Write a note slip for anything you buy without a receipt"
+     ]
+    },
+    {
+     "name": "File daily",
+     "do": [
+      "Put the newest at the back and write its number in your record",
+      "Copy the total onto any that will fade"
+     ]
+    },
+    {
+     "name": "Match weekly",
+     "do": [
+      "Check the date, seller and amount against the record line",
+      "Put a small check mark on both"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "List lines with no receipt and receipts with no line",
+      "Show a parent that both lists end at zero or have a written reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-010-8",
+   "name": "Shoebox Receipt Mystery",
+   "summary": "Rebuild one family day out from nothing but its receipts and find what the paper cannot tell you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Go on an errand trip with a parent and save every receipt",
+      "Mix in two old ones from another day"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Point out the seller, date, time, items, tax and total on each",
+      "Set aside the two that do not belong and say how you knew"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Put the stops in order and add up the day",
+      "Find which receipt you would need to return each item"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write three reasons a business keeps receipts",
+      "Ask the parent which one matters most in your home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 10,
+     "can_dos": [
+      "accounting-10-head-2",
+      "accounting-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-015-6",
+   "name": "Ten Planted Errors Cash Book",
+   "summary": "Find ten mistakes a partner hid in a cash book and fix each one without erasing a thing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Write a thirty-line cash book with date, description, in, out and balance",
+      "Hide errors such as a skipped line, swapped digits and an amount in the wrong column"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Recompute",
+     "do": [
+      "Work down the balance one line at a time",
+      "Mark the first line where yours and the page part ways"
+     ]
+    },
+    {
+     "name": "Name it",
+     "do": [
+      "Write what kind of mistake each one is",
+      "Explain why one wrong line makes every balance after it wrong"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Add a dated correction line at the end for each",
+      "Show that the final balance equals the cash count your partner wrote down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 15,
+     "can_dos": [
+      "accounting-15-hands-2",
+      "accounting-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-015-7",
+   "name": "Bank Statement Check-Off Night",
+   "summary": "Match a savings statement to a written record line by line and explain every difference to a parent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Ask a parent for a statement you may see",
+      "Cover the account number before you copy anything"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Check off each deposit and withdrawal that appears in both",
+      "Circle what is on only one side"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Sort the circles into not cleared yet, missing from my record and bank item such as interest",
+      "Add lines to your record where it was missing something"
+     ]
+    },
+    {
+     "name": "Sign",
+     "do": [
+      "Show that your balance plus or minus the uncleared items equals the bank's",
+      "Have the parent pick two lines for you to trace"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 15,
+     "can_dos": [
+      "accounting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-015-8",
+   "name": "Second Person's Cash Book",
+   "summary": "Keep a running-balance book for a family member's allowance or snack money for two months, without needing to be asked.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Decide with the owner what gets written, when you will ask and who may read it",
+      "Count the starting cash together"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Update date, description, in, out and balance on the same two days each week",
+      "Catch up in the same week if you miss one"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Compare the cash with the book at each month's end",
+      "Look for the cause before you write a correction line"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give the owner two month-end pages that agree with the cash",
+      "Ask whether they could follow it without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 15,
+     "can_dos": [
+      "accounting-15-hands-1",
+      "accounting-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-6",
+   "name": "Equation on the Living Room Floor",
+   "summary": "Show the accounting equation with objects and paper loans until any event keeps both sides equal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tape",
+     "do": [
+      "Mark three areas for assets, liabilities and owner's equity",
+      "Put an equals sign and a plus sign between them"
+     ]
+    },
+    {
+     "name": "Start",
+     "do": [
+      "Invent a bike repair business with cash, tools and a loan",
+      "Make the amounts balance"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Act out ten events such as buying tools on credit, repairing a bike for cash and paying the loan",
+      "Say which two spots change"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a partner invent three awkward events, including the owner taking cash out",
+      "Keep both sides equal and explain why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-7",
+   "name": "Movie or Snapshot Statement Sort",
+   "summary": "Make a short lesson that teaches someone which facts belong on an income statement and which on a balance sheet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put twenty items on cards, such as cash in bank, repairs earned, rent used and a loan owed",
+      "Add three statement headings with a period or a date"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Place each card and say over the period or on that day",
+      "Find the one figure that links the two statements"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give the lesson to a family member in fifteen minutes",
+      "Let them sort and correct you"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask them to find what is wrong with a balance sheet headed for the year",
+      "Improve the lesson where they hesitated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-8",
+   "name": "Break My Spreadsheet Formulas",
+   "summary": "Build a money record whose formulas survive being sorted, extended and attacked by a partner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set columns for date, description, in, out and balance",
+      "Write the balance as last balance plus in minus out and fill it down"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Total both columns and test that opening plus in minus out equals the last balance",
+      "Work the same thirty lines by hand"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Have a partner insert a row, type a number as text and overwrite a formula",
+      "Find each with a check cell"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Lock the formula cells and add a note on how to use it",
+      "Show that the hand and sheet totals agree to the cent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-9",
+   "name": "Bike Shop Statements From Scraps",
+   "summary": "Prepare an income statement and balance sheet for a practice repair shop from a messy packet of records.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the packet",
+     "do": [
+      "Write a month of sales slips, bills, a loan note and a stock count for an invented shop",
+      "Leave one bill unpaid"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Decide what belongs to this month and what is still owed",
+      "Write a question for anything unclear"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Put the shop's name, the statement name and the period or date at the top",
+      "Carry the profit into owner's equity"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Check that assets equal liabilities plus equity",
+      "Explain to the pretend owner why profit and cash are different amounts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-hands-1",
+      "accounting-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-025-10",
+   "name": "Who Gets to See This Figure",
+   "summary": "Decide and practice who is allowed to see a family's or club's money details, and pass a test of keeping quiet kindly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write eight kinds of information such as dues unpaid, a parent's pay and the club's total",
+      "Name who needs each one"
+     ]
+    },
+    {
+     "name": "Redact",
+     "do": [
+      "Take a made-up member list and produce one version for the treasurer and one for the whole club",
+      "Check that names cannot be worked out from the second"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a friend, a grandparent and a club member press you for details",
+      "Answer politely without giving a hint"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have a parent check your files, printouts and screen for anything left open",
+      "Fix it and explain your rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 25,
+     "can_dos": [
+      "accounting-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-030-6",
+   "name": "Normal Balance Quick Draw",
+   "summary": "Practice until you can say in two seconds whether a debit raises or lowers any account you are shown.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Write thirty accounts across assets, liabilities, equity, revenue and expenses",
+      "Include owner's drawings and accumulated depreciation"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Name the type, the normal side and what a debit does",
+      "Do two rounds a day and set aside misses"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Turn the cards into entries by drawing two and inventing a transaction that could join them",
+      "Write it as a full entry with an explanation"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Get thirty in a row inside a minute",
+      "Explain to a mentor why drawings and expenses both rise with a debit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 30,
+     "can_dos": [
+      "accounting-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-030-7",
+   "name": "Bakery Month, Journal to Trial Balance",
+   "summary": "Take an invented bakery through a full month of entries and finish with a trial balance that agrees.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Write a chart of twelve to twenty accounts with numbers",
+      "Record the opening balances"
+     ]
+    },
+    {
+     "name": "Journalize",
+     "do": [
+      "Enter at least thirty transactions with date, accounts, amount and explanation",
+      "Include credit sales, a loan payment split with interest and an owner withdrawal"
+     ]
+    },
+    {
+     "name": "Post",
+     "do": [
+      "Carry each line to its ledger account with a cross-reference",
+      "Balance every account at month end"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "List the balances in a trial balance",
+      "Have a mentor pick five and trace them back to the journal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 30,
+     "can_dos": [
+      "accounting-30-hands-1",
+      "accounting-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-030-8",
+   "name": "Divide by Nine Error Hunt",
+   "summary": "Track down five faults in a trial balance using the clues hidden in the size of the difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the clues",
+     "do": [
+      "Test why swapped digits leave a difference that divides by nine",
+      "Test why an entry on the wrong side leaves twice its amount"
+     ]
+    },
+    {
+     "name": "Plant",
+     "do": [
+      "Hide a transposition, a one-sided posting, a wrong-side posting, a skipped account and an entry in the wrong account of the same type",
+      "Keep the answers sealed"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Work from the difference to the ledger and then the journal",
+      "Write the trail for each find"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which planted error left the trial balance equal and how you still caught it",
+      "Correct all five"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 30,
+     "can_dos": [
+      "accounting-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-030-9",
+   "name": "Reverse and Re-Enter Exam",
+   "summary": "Correct six posted mistakes so that a stranger can still see what went wrong and who fixed it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Compare erasing, overwriting and a dated correcting entry",
+      "Write what each would hide from an owner or auditor"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Reverse and re-enter wrong amount, wrong account and duplicate entries",
+      "Add the date, reason and reference to the original"
+     ]
+    },
+    {
+     "name": "Resist",
+     "do": [
+      "Have a partner ask you to just change it before anyone sees",
+      "Answer with one reason about trust"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Give a mentor only your journal",
+      "Have them explain all six errors back without your help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 30,
+     "can_dos": [
+      "accounting-30-heart-1",
+      "accounting-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-030-10",
+   "name": "Teach Double Entry With Two Cups",
+   "summary": "Teach one adult or older child double entry in half an hour, using their own week as the example.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose six events from ordinary life, such as buying groceries by card",
+      "Work out both accounts for each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask where the value came from and where it went before you say debit or credit",
+      "Use one cup for each account"
+     ]
+    },
+    {
+     "name": "Let them try",
+     "do": [
+      "Have the learner record four new events",
+      "Keep your hands off the pencil"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have them explain why total debits equal total credits",
+      "Rewrite the example that confused them most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 30,
+     "can_dos": [
+      "accounting-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-6",
+   "name": "Full Cycle for a Bike Courier",
+   "summary": "Carry an invented courier business through two complete accounting periods, from first journal entry to closed books.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Write the chart of accounts and opening entry",
+      "Record a month with at least forty transactions"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Work out depreciation, unpaid wages, used supplies and unearned income",
+      "Prepare the adjusted trial balance"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Make the income statement, statement of owner's equity and balance sheet",
+      "Close revenue, expenses and drawings"
+     ]
+    },
+    {
+     "name": "Do it again",
+     "do": [
+      "Run the second period from the closed balances",
+      "Have a mentor check that the post-closing trial balance holds only permanent accounts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-hands-1",
+      "accounting-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-7",
+   "name": "Four Kinds of Adjusting Entries",
+   "summary": "Practice accruals and deferrals until you can write the adjusting entry from a plain sentence alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four",
+     "do": [
+      "Separate prepaid expense, unearned revenue, accrued expense and accrued revenue",
+      "Draw when cash moves and when it is earned or used on a timeline"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Write ten entries a day from short stories",
+      "Add depreciation and bad debt estimates in the second week"
+     ]
+    },
+    {
+     "name": "Show the harm",
+     "do": [
+      "Leave out one entry of each kind",
+      "Write which figures on both statements are now too high or too low"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Take twelve mixed cases with no hints",
+      "Explain why none of your adjusting entries touches cash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-head-1",
+      "accounting-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-8",
+   "name": "Bank Reconciliation With Six Traps",
+   "summary": "Reconcile a practice bank account that disagrees with the books for six different reasons.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Write a statement and cash ledger with outstanding checks, a deposit in transit, a fee, interest, a bounced customer check and a swapped-digit error",
+      "Include last month's list of outstanding checks"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Check off cleared items",
+      "Start with last month's outstanding list"
+     ]
+    },
+    {
+     "name": "Reconcile",
+     "do": [
+      "Adjust the bank side and the book side separately until they agree",
+      "Write journal entries only for the book side"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Hand the finished form to a mentor and say why outstanding checks need no entry",
+      "Name the oldest one and what you would do about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-9",
+   "name": "Five Accountants, One Transaction",
+   "summary": "Ask people in different accounting jobs what they would each do with the same transaction.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write one case, such as a company buying a delivery van with a loan",
+      "Make a guess for bookkeeper, staff accountant, auditor, tax accountant and management accountant"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Meet at least two through people your family knows, with a parent along",
+      "Ask what they check, produce and worry about"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "Find what a CPA and a CMA each require from the state board or the credential body",
+      "Note which work needs a license"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw the van moving through all five desks",
+      "Have one interviewee correct your drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-10",
+   "name": "Ship It Next Week, Book It Now",
+   "summary": "Lead a family or class discussion of a case where a manager wants a sale recorded before it is earned.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the case",
+     "do": [
+      "Give the clerk's name, the deadline, the bonus at stake and the real delivery date",
+      "Make the manager likable"
+     ]
+    },
+    {
+     "name": "Show numbers",
+     "do": [
+      "Prepare the income statement both ways",
+      "Mark who would decide something from the wrong one"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Let each person play the clerk, owner, lender or worker",
+      "Ask what each would want to know"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write what you would say, to whom and what you would do if told again",
+      "Have an accountant or teacher test the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-heart-1",
+      "accounting-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-040-11",
+   "name": "Cash Basis to Accrual Conversion",
+   "summary": "Convert a practice lawn business from cash records to accrual and explain to its owner why the profit changed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use a one-year cash summary with opening and closing amounts owed to and by the business",
+      "Add a prepaid insurance figure"
+     ]
+    },
+    {
+     "name": "Convert",
+     "do": [
+      "Turn cash collected into revenue earned and cash paid into expense incurred",
+      "Use a T-account for each"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Reconcile accrual profit back to the change in cash",
+      "Find any amount used with the wrong sign"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write the owner four plain sentences on which year really went better",
+      "Have a mentor act as the owner and object"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 40,
+     "can_dos": [
+      "accounting-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-6",
+   "name": "Five Steps Through a Software Contract",
+   "summary": "Work out when revenue is earned on a bundled contract and support each step from the Codification.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the contract",
+     "do": [
+      "Combine a license, setup, a year of support and a volume discount",
+      "Add a right to cancel"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Identify the contract, performance obligations, price, allocation and timing under Topic 606",
+      "Use stand-alone selling prices"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Prepare the entries for signing, delivery and each quarter",
+      "Show the contract liability moving"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Cite the paragraph for the two hardest judgments",
+      "Have a working accountant argue that setup is not distinct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-7",
+   "name": "Lease or Buy Entry Marathon",
+   "summary": "Practice hard long-term asset, lease and inventory problems until your entries hold through the last year.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Leases",
+     "do": [
+      "Classify five leases under Topic 842 and build the liability and right-of-use schedules",
+      "Compare operating and finance expense by year"
+     ]
+    },
+    {
+     "name": "Assets",
+     "do": [
+      "Work disposal, impairment and a change in useful life",
+      "Check each against the balance sheet"
+     ]
+    },
+    {
+     "name": "Inventory",
+     "do": [
+      "Compute FIFO, LIFO and average cost in rising prices",
+      "Test FIFO and average cost against net realizable value, and LIFO by lower of cost or market"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Finish a mixed set with no notes and find the guidance for each miss",
+      "Have a reviewer pick one schedule to rebuild from the lease"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-8",
+   "name": "Audit Plan for a Hardware Store",
+   "summary": "Plan the audit of an invented store from its story and draft figures, down to which test answers which risk.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Understand",
+     "do": [
+      "Write how the store sells, buys, counts stock and pays people",
+      "List pressures on the owner"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Set planning materiality with a stated basis",
+      "Rate risk by assertion, such as existence for inventory and completeness for payables"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Choose control tests, analytical procedures and detail tests for the three highest risks",
+      "Say why direction of testing matters"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Match three possible findings to the opinion each would lead to",
+      "Have an auditor find a risk with no procedure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-9",
+   "name": "Workpaper a Stranger Can Reperform",
+   "summary": "Document one piece of supervised or practice work so completely that a reviewer reaches your answer without calling you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the top",
+     "do": [
+      "State purpose, source, procedure, results and conclusion",
+      "Add preparer, date and reference"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Do the procedure on a sample such as twenty-five expense payments",
+      "Show what each check mark means and every exception"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Tie totals to the ledger and cross-reference the evidence",
+      "Remove private data the file does not need"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have someone uninvolved repeat three items from the page alone",
+      "Clear their notes in writing without deleting the note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-10",
+   "name": "Odd Hour Journal Entry Test",
+   "summary": "Test a full practice ledger for unusual entries and say honestly what each flag does and does not prove.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prove completeness",
+     "do": [
+      "Roll opening balances and all entries forward to the closing trial balance",
+      "Stop if they do not agree"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Search for duplicate payments, weekend posting, round amounts, rare account pairs and entries by senior users",
+      "Write each rule in code or a formula"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Rank the flags and list the evidence that would settle the top ten",
+      "Note the innocent explanation first"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show how many flags turned out to matter",
+      "Have a mentor plant one odd entry and see whether your tests catch it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-070-11",
+   "name": "Shares in the Client Case",
+   "summary": "Reason through an independence and conflict case using the AICPA code and defend it to a licensed CPA.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the principles, the conceptual framework and the independence rules in the current code",
+      "List the threats and safeguards"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Analyze a staff member whose spouse owns client shares and a second who is offered a job there",
+      "Decide each separately"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the facts, rule, threat, safeguard and answer in one page",
+      "Say who must be told and when"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take ten minutes of questions",
+      "Note the fact that would reverse your answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 70,
+     "can_dos": [
+      "accounting-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-6",
+   "name": "First Exam Section Study Block",
+   "summary": "Prepare one section of the Uniform CPA Examination from the published blueprint to exam-ready practice scores.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Download the current blueprint and turn its areas and weights into weeks",
+      "Choose the order of sections with your state's credit window in mind"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Do timed questions daily and one simulation set weekly",
+      "Explain each miss in your own words"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Keep an error log by topic and cause",
+      "Retest each weak topic after one, two and four weeks"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Sit two full timed mock exams",
+      "Have a mentor who passed judge from your scores and log whether to test or wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-7",
+   "name": "State License Route Comparison",
+   "summary": "Work out exactly which education and experience route would license you in two states, using only board sources.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find each state board's current rules on credit hours, required courses, experience and ethics",
+      "Write the date you checked"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Match your transcript line by line to the required accounting and business hours",
+      "Mark courses a board may not accept"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set the 150-hour route beside any bachelor's route with more experience",
+      "Include time, cost and moving your license to another state"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Meet a college adviser or the board's staff with your sheet",
+      "Correct it and choose the next course or job step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-8",
+   "name": "Receivables Area From Plan to Clear",
+   "summary": "Carry the receivables section of a supervised engagement or close from planning to the reviewer's last note.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Read last year's file and this year's risks",
+      "Write procedures for existence, valuation and cutoff"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Send or trace confirmations, test later cash receipts and recompute the allowance",
+      "Chase every non-reply another way"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "List misstatements found and projected",
+      "Compare them with the threshold set by the team"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Answer each review note with evidence and not a promise",
+      "Have the reviewer sign and name the note that should never have been needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-hands-1",
+      "accounting-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-9",
+   "name": "Two Page Technical Research Memo",
+   "summary": "Answer an unfamiliar accounting, audit or tax question in a two-page memo a partner could rely on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the facts and one precise question",
+      "List the facts that would change the answer"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Go to the Codification, auditing standards or tax code and regulations first",
+      "Use commentary only to find primary sources"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give facts, issue, guidance, analysis and conclusion",
+      "Include the strongest argument against you"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a senior look up each citation",
+      "Revise until the conclusion says exactly what the source supports"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-10",
+   "name": "Show Me the Invoice Log",
+   "summary": "Practice professional skepticism for three weeks by recording what you were told, what you asked for and what the evidence showed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Write each explanation you receive at work or in case study as a claim",
+      "Add what document or outside source would prove it"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Request the evidence in a friendly and exact way",
+      "Note when you felt pressure to let it go"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark each claim as supported, partly supported or contradicted",
+      "Watch for evidence made by the same person who gave the story"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Teach a newer colleague two of the cases without client details",
+      "Have a senior judge whether your questions were enough or too many"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-080-11",
+   "name": "Pass a CPA Exam Section",
+   "summary": "Sit one section of the CPA Examination and turn the score report into a plan for the next.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Apply",
+     "do": [
+      "Confirm eligibility with your board and get the notice to schedule",
+      "Check the name on your identification matches"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice with the testing body's sample test so the tools are familiar",
+      "Set your time for each testlet"
+     ]
+    },
+    {
+     "name": "Sit",
+     "do": [
+      "Work the simulations by reading the requirement before the exhibits",
+      "Keep to your time plan"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "File the passing score or compare weak areas on the report",
+      "Have your mentor approve the date and method for the next section"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 80,
+     "can_dos": [
+      "accounting-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-6",
+   "name": "Assertion Heat Map Planning Meeting",
+   "summary": "Find where a set of financial statements is most likely to be wrong and move the work hours to match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the statements, estimates, industry and last year's errors",
+      "List accounts by size, judgment, change and fraud risk"
+     ]
+    },
+    {
+     "name": "Rate",
+     "do": [
+      "Place each important assertion on a map of likelihood and size",
+      "Mark significant risks separately"
+     ]
+    },
+    {
+     "name": "Shift",
+     "do": [
+      "Cut hours from low-risk areas and put experienced people on the hard ones",
+      "Write why each cut is acceptable"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Hold a team discussion where a junior argues for a risk you left out",
+      "Have the responsible professional approve the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-7",
+   "name": "COSO Walkthrough of Payables",
+   "summary": "Walk one business process from purchase to payment and assess its controls against the COSO framework.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Follow one real transaction with the people who do each step",
+      "Collect the screen, form and approval at every point"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Tie what you saw to control environment, risk assessment, control activities, information and monitoring",
+      "Note components with nothing behind them"
+     ]
+    },
+    {
+     "name": "Check access",
+     "do": [
+      "Compare who can add vendors, approve and pay with who should",
+      "Include administrators and people who left"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Separate a missing control from one that is not followed",
+      "Rate each deficiency and agree on the facts with the process owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-8",
+   "name": "Full Population Three-Way Match",
+   "summary": "Direct a test of every purchase in a year against its order, receipt and invoice, and settle the exceptions with evidence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write the match rules, tolerances and required fields before any tool runs",
+      "Prove the data is complete"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have software or an AI tool produce the exceptions",
+      "Hand-check a random sample of matches as well as misses"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Group exceptions by cause and choose follow-up by risk and amount",
+      "Say what evidence closes each group"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "State error rate, amount and control cause",
+      "Have a specialist rerun the test from your written specification"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-9",
+   "name": "Review Notes That Teach",
+   "summary": "Lead two junior accountants through a piece of work and measure whether your notes stop the same error coming back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assign",
+     "do": [
+      "Brief purpose, risk, example and hours",
+      "Ask each person to say the plan back"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Write notes as a question or reason and never only a fix",
+      "Check the riskiest conclusion yourself before the formatting"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Sit with each person on one repeated error and have them correct a new case",
+      "Sign only what is supported"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Count notes by type at the start and end",
+      "Ask the juniors which note helped least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-10",
+   "name": "Six Day Close Calendar",
+   "summary": "Lead a month-end close to a shorter calendar without losing one reconciliation or review.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List every close task with owner, input, hours and who waits for it",
+      "Find the chain that sets the finish day"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Move accruals, recurring entries and intercompany matching earlier",
+      "Name a materiality for estimates in writing"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Lead a ten-minute check-in each day of the close",
+      "Review high-risk balances first and hold unsupported entries"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare days, late entries and errors found later across three closes",
+      "Have the controller sign the new calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-hands-1",
+      "accounting-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-090-11",
+   "name": "Client Pressure Conversation Exam",
+   "summary": "Hold a supported position through a hard conversation with a client, a boss and a deadline, and escalate at the right point.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the case",
+     "do": [
+      "Write a dispute over an understated reserve with evidence, amount and the client's best argument",
+      "Decide what new evidence would change your mind"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have three experienced colleagues play the client, the partner and the schedule",
+      "Listen for facts and set aside threats and flattery"
+     ]
+    },
+    {
+     "name": "Escalate",
+     "do": [
+      "Name the point where it stops being a disagreement and becomes an integrity problem",
+      "Follow the code and firm policy on who comes next"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Write the file note the same hour",
+      "Have a licensed professional judge whether a stranger could see what was asked, answered and decided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 90,
+     "can_dos": [
+      "accounting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-6",
+   "name": "Specialist Reading and Thesis Paper",
+   "summary": "Write a graduate-level paper on one open question in your area and connect it to two other branches of accounting.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a question that standard setters or researchers still debate",
+      "Write why both sides have a case"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Review at least twenty sources, including standards, comment letters and peer-reviewed studies",
+      "Chart method, data and finding"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Take a position and test it on one real public filing",
+      "Show its effect on audit, tax, reporting or control work"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a professor and a practitioner",
+      "Revise and submit it to a professional journal, conference or standard setter's comment process"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-7",
+   "name": "Going Concern Judgment Memo",
+   "summary": "Decide whether substantial doubt exists for a troubled company and write the judgment so it could survive hindsight.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use a case or public filing with losses, a debt covenant and a refinancing plan",
+      "Mark the look-forward period the applicable standard sets"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Rebuild the cash forecast with delayed collections and lower sales",
+      "Find the month cash runs out"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Judge management's plans on whether they are probable of being carried out and of working",
+      "Write what disclosure each outcome needs"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have one reader play the lender and one the chief executive",
+      "Record the evidence that decided it and who relies on the words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-8",
+   "name": "Lead Partner's Seat, One Cycle",
+   "summary": "Lead a whole engagement, tax matter or reporting cycle from planning to sign-off by the responsible licensed professional.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set scope, risk, team, budget and dates",
+      "Confirm independence and acceptance before work starts"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold weekly reviews of open risks",
+      "Move people when the facts change and write why"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Resolve every significant matter and difference of opinion in the file",
+      "Get the licensed professional's review and signature"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Explain the results to a board, client or senior leaders in fifteen minutes",
+      "Collect their hardest question and what you would do differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-9",
+   "name": "Automated Process With Proof",
+   "summary": "Rebuild one accounting process with automation or AI and design the controls that show its output can be trusted.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Measure volume, time, errors and review steps for the current process",
+      "Write what a wrong answer would cost"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set input checks, access, change approval, exception limits and human review",
+      "Keep a log that shows which version produced each result"
+     ]
+    },
+    {
+     "name": "Parallel run",
+     "do": [
+      "Operate old and new together for two closes",
+      "Investigate every difference and not only the large ones"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have an internal auditor test the controls and try to slip a bad record through",
+      "Hand over the monitoring plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-10",
+   "name": "Gray Area Case and Aftermath",
+   "summary": "Work a real or closely modeled ethical case where the code gives no direct answer, act on it and explain it to those affected.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Write the facts, people harmed either way, relevant principles and what the rules leave open",
+      "Hide anything confidential"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Use the code's conceptual framework and speak with an ethics adviser and someone who disagrees",
+      "Note how each changed your view"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose, document and carry out the decision within your authority",
+      "Decide in advance what would make you resign or report"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Explain it to an affected person without hiding behind the rules",
+      "Have a senior CPA question you on what you would now do sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-accounting-100-11",
+   "name": "Year of Coaching Three Accountants",
+   "summary": "Coach three newer accountants for a year and show their growth in the quality of their own judgment.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Review a real piece of each person's work together",
+      "Agree on one technical and one judgment goal"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Meet every two weeks and have them reason aloud before you speak",
+      "Give feedback on one decision within a day of it"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Put each in charge of something slightly too hard with a safety net",
+      "Let them present to the client or leaders"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare early and late work with names removed and have another manager rate it",
+      "Ask each for honest feedback on your coaching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "accounting",
+     "rung": 100,
+     "can_dos": [
+      "accounting-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

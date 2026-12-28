@@ -1,0 +1,216 @@
+{
+ "ladder": "memory-techniques",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-memory-techniques-memory-games-1",
+   "name": "Covered Tray Strategy Rounds",
+   "summary": "The learner runs four family rounds of the covered-tray game: a tray of objects, one minute to look, then a cloth goes over it. In each round the learner tries a new strategy, keeps going after misses, and ends by telling the family which strategy worked best.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the rounds",
+     "do": [
+      "Collect forty small household objects and sort them into four trays of ten",
+      "Make a record sheet with a row for each player and each round",
+      "Find a cloth and a one-minute timer, and invite the family"
+     ]
+    },
+    {
+     "name": "Play four rounds",
+     "do": [
+      "Look at a tray for one minute, cover it, and write down every object you can remember",
+      "After each round, say what you forgot and one thing you will try differently",
+      "Try a new strategy each round, such as grouping by color, making a silly story, or saying the names aloud",
+      "Play all four rounds even if a round goes badly"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Name the best strategy",
+     "do": [
+      "Look at your four results next to the strategy you used in each round",
+      "Tell the family which strategy helped most and how you used it",
+      "Play one last tray of twelve objects with your best strategy while a parent watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "memory-techniques",
+     "rung": "memory-games",
+     "can_dos": [
+      "memory-techniques-1-hands-3",
+      "memory-techniques-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-memory-techniques-memory-games-3",
+   "name": "The Distraction Test",
+   "summary": "The learner runs a simple fair test on their own attention: learning short word lists in a quiet room, with a screen playing nearby, and with people chatting in the room. They finish with a results chart and a 'focus spot' sign for the place where they do homework.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Ask a parent to write three different lists of ten everyday words and keep them hidden",
+      "Plan three settings: a quiet room, a room with a screen playing, and a room with people talking",
+      "Guess which setting will give your best score and write the guess down"
+     ]
+    },
+    {
+     "name": "Run the three tests",
+     "do": [
+      "In each setting, study one list for one minute",
+      "Wait two minutes, then write down every word you remember",
+      "Score each test and draw a bar chart of the three scores"
+     ]
+    },
+    {
+     "name": "Share what you learned",
+     "do": [
+      "Show the family your chart and explain why people remember what they pay attention to",
+      "Name two things that pull your attention away when you are learning",
+      "Make a 'focus spot' sign that lists what stays out of that spot, and put it up where you do homework"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "memory-techniques",
+     "rung": "memory-games",
+     "can_dos": [
+      "memory-techniques-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-memory-techniques-memory-games-4",
+   "name": "Ten Digits a Day",
+   "summary": "For ten days the learner deals a fresh ten-digit number from a pile of number cards each day, breaks it into small chunks and says it back from memory. By the end they can also say a parent's phone number by heart, which is worth knowing for real.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "Write the digits zero to nine on cards, three of each",
+      "Deal ten cards in a row and try to remember them as one long string, then write down how it went",
+      "Deal ten more, split them into groups of three or four, and try again"
+     ]
+    },
+    {
+     "name": "Play every day",
+     "do": [
+      "Each day deal a new ten-digit number, chunk it and study it for one minute",
+      "Turn the cards over and say the number back to a family member",
+      "If you miss, say what you will try differently, such as smaller chunks or a rhythm, and have one more go",
+      "Write each day's number of digits remembered and the chunk size you used in a log"
+     ]
+    },
+    {
+     "name": "Learn a number that matters",
+     "do": [
+      "Ask a parent for their phone number and chunk it the way you chunked the cards",
+      "Say it from memory on three different days",
+      "On the last day, say a fresh ten-digit number and the phone number from memory in front of a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "memory-techniques",
+     "rung": "memory-games",
+     "can_dos": [
+      "memory-techniques-1-hands-2",
+      "memory-techniques-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-memory-techniques-memory-palace-2",
+   "name": "Twenty Digit Peg Weeks",
+   "summary": "Over three weeks the learner builds a number-to-image peg list for the digits zero to nine, then uses it twice a week to learn a fresh twenty-digit number and recall it the next day. At the end there is a peg chart and a log of every number tried.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the peg list",
+     "do": [
+      "Pick an image for each digit from zero to nine that looks or sounds like it, such as a swan for two",
+      "Draw the ten images on a peg chart and say them in order until you know them cold",
+      "Explain to a parent why a picture for each number is easier to hold than a plain digit"
+     ]
+    },
+    {
+     "name": "Practice twice a week",
+     "do": [
+      "Have a parent write a new number, starting at ten digits and growing to twenty",
+      "Chunk the digits and turn each chunk into a short picture story using your pegs",
+      "The next day, say the number back, then write in your log how many digits were right and what you will change"
+     ]
+    },
+    {
+     "name": "Show a fresh number",
+     "do": [
+      "Have a parent write a twenty-digit number you have never seen",
+      "Learn it with your pegs and chunks, then say it back the next day while the parent checks every digit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "memory-techniques",
+     "rung": "memory-palace",
+     "can_dos": [
+      "memory-techniques-3-hands-3",
+      "memory-techniques-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-memory-techniques-memory-palace-3",
+   "name": "Teach One Memory Trick",
+   "summary": "The learner picks one memory technique they use well and teaches it to a family member who wants to remember something real, such as the names of a grandparent's new neighbors or a sibling's list of capital cities. A few days later they quiz their learner kindly and talk about when a trick helps and when understanding is needed instead.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to teach",
+     "do": [
+      "Pick one technique you know well, such as a memory palace, a peg list or chunking",
+      "Ask a family member what they would like to remember and check it is a list, names or a sequence",
+      "Plan a short lesson with one example you will show first"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Show your example, then help your learner use the trick on their own list",
+      "Let them try it twice and say one thing they did well each time"
+     ]
+    },
+    {
+     "name": "Quiz and talk it over",
+     "do": [
+      "A few days later, quiz your learner on the list and cheer on every try, including the misses",
+      "Help them fix any item they missed with a stronger picture",
+      "Talk together about one thing the trick helped with and one subject where it would not be enough, because you need to understand it, not just recall it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "memory-techniques",
+     "rung": "memory-palace",
+     "can_dos": [
+      "memory-techniques-3-heart-1",
+      "memory-techniques-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

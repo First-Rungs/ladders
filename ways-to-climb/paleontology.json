@@ -1,0 +1,2239 @@
+{
+ "ladder": "paleontology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-paleontology-015-4",
+   "name": "Sea Where the Hill Is",
+   "summary": "The learner uses fossil clues to draw what a place looked like long ago.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and read",
+     "do": [
+      "Choose a place from a museum or state source",
+      "List its fossils",
+      "Say where such things live now"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show then and now",
+      "Mark what is still a guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 15,
+     "can_dos": [
+      "paleontology-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-015-5",
+   "name": "Why Did They Vanish",
+   "summary": "The learner explains one mass extinction and how scientists know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and explain",
+     "do": [
+      "Use a museum or university source",
+      "Give the main evidence, not only the story"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Find one mistake in a movie or book",
+      "Say who survived"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 15,
+     "can_dos": [
+      "paleontology-15-head-2",
+      "paleontology-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-5",
+   "name": "Read the Family Branches",
+   "summary": "The learner reads a simple branching diagram and explains who is closest to whom.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and compare",
+     "do": [
+      "Trace two groups back to where they meet",
+      "Do it for three pairs"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Fix a common mistake, like reading the tips as a ladder",
+      "Let someone try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-050-5",
+   "name": "Who Owns This Bone",
+   "summary": "The student studies the argument over selling important fossils.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and compare",
+     "do": [
+      "Find a scientist's, landowner's and seller's view",
+      "List what is gained and lost each way"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give a fair page",
+      "State your own view last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 50,
+     "can_dos": [
+      "paleontology-50-head-2",
+      "paleontology-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-005-2",
+   "name": "Then and Now Match",
+   "summary": "In one weekend a child learns which living animals are related to extinct ones, like birds to dinosaurs and elephants to mammoths, makes a memory game of the pairs, and explains them to the players.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the pairs",
+     "do": [
+      "Read a library book about extinct animals with a grown-up",
+      "Find which living animal is related to non-bird dinosaurs and which to mammoths"
+     ]
+    },
+    {
+     "name": "Make the matching cards",
+     "do": [
+      "Draw cards for at least four extinct animals and their living relatives",
+      "Write one way each pair is alike on the back of the cards"
+     ]
+    },
+    {
+     "name": "Play then and now",
+     "do": [
+      "Play a memory game where a match is an extinct animal and its living relative",
+      "Explain to the players what extinct means and name the living relatives of two extinct animals"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 5,
+     "can_dos": [
+      "paleontology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-005-3",
+   "name": "Living Dinosaur Bird Walk",
+   "summary": "The family watches birds at a nearby park or yard, compares bird feet with dinosaur feet, and hunts for real tracks in mud, sand or snow to read how the animal moved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot living dinosaurs",
+     "do": [
+      "Watch birds at a nearby park or yard for twenty minutes",
+      "Draw a bird's feet and set it beside a picture of a dinosaur's feet"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Find real tracks",
+     "do": [
+      "Look for bird or animal tracks in mud, sand or snow on a path",
+      "Draw a line of tracks and guess whether the animal walked, hopped or ran"
+     ]
+    },
+    {
+     "name": "Tell the bird and dinosaur story",
+     "do": [
+      "Show your drawings to a grown-up and explain that birds are the living relatives of dinosaurs",
+      "Say what your line of tracks shows about the animal that made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 5,
+     "can_dos": [
+      "paleontology-05-head-1",
+      "paleontology-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-005-4",
+   "name": "Fossil Question Jar",
+   "summary": "For a few weeks a child drops every fossil question they wonder about into a jar, and each week they pull one and find the answer with a grown-up from a book, a museum sign or a librarian.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the question jar",
+     "do": [
+      "Write or draw a question each time you wonder about a fossil or an extinct animal",
+      "Put each question in a jar"
+     ]
+    },
+    {
+     "name": "Find an answer each week",
+     "do": [
+      "Each week, pull one question and look for the answer together in a library book, on a museum sign, or by asking a librarian",
+      "Write the answer and where you found it on the back of the question"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Share the answer book",
+     "do": [
+      "Glue the questions and answers into a small book",
+      "Read your favorite question and answer to the family and say where you found the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 5,
+     "can_dos": [
+      "paleontology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-015-6",
+   "name": "Hallway of Deep Time",
+   "summary": "Lay out Earth's 4.6-billion-year story on a 46-meter paper strip, where one centimeter is a million years.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scale it",
+     "do": [
+      "Work out that one meter holds 100 million years",
+      "Mark every meter from today backward"
+     ]
+    },
+    {
+     "name": "Place events",
+     "do": [
+      "Look up dates at a museum or geological survey source",
+      "Mark first life, first animals with shells, first dinosaurs, the end of the non-bird dinosaurs and first humans"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Start at the oldest end and call out each event",
+      "Notice how far you go before any animal appears"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show how thin the mark for our own species is, only about 3 millimeters",
+      "Have a listener guess one distance before you measure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 15,
+     "can_dos": [
+      "paleontology-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-015-7",
+   "name": "Shell and Tooth Measuring Table",
+   "summary": "Measure twelve fossils or true-scale fossil pictures the same way each time until two people get the same numbers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Decide where length and width start and stop",
+      "Draw it on a sketch",
+      "Use the millimeter side of the ruler"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record each fossil's number, length and width in a table",
+      "For pictures, use the scale bar to find the real size"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Measure all twelve again a week later",
+      "Circle any that differ by more than 2 millimeters and find out why"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Name the longest and the widest",
+      "Say how many times longer the largest is than the smallest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 15,
+     "can_dos": [
+      "paleontology-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-015-8",
+   "name": "Extinction Evidence Courtroom",
+   "summary": "Put the asteroid explanation for the end of the non-bird dinosaurs on trial with real evidence and no myths.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather exhibits",
+     "do": [
+      "Draw the thin clay layer rich in iridium, the buried crater in Mexico and the shocked quartz",
+      "Write what each one shows and its museum source"
+     ]
+    },
+    {
+     "name": "Add the rival",
+     "do": [
+      "Find what huge lava eruptions in India may have done",
+      "Put it in a fair sentence"
+     ]
+    },
+    {
+     "name": "Bust myths",
+     "do": [
+      "Have a parent read five claims, such as \"cave people hunted dinosaurs\"",
+      "Rule each true or false and name your source"
+     ]
+    },
+    {
+     "name": "Give the verdict",
+     "do": [
+      "Tell a mentor what a mass extinction is and which explanation has the strongest support",
+      "Add one thing still argued over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 15,
+     "can_dos": [
+      "paleontology-15-head-2",
+      "paleontology-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-025-6",
+   "name": "Three Columns, One Missing Bed",
+   "summary": "Correlate three drawn rock columns by their fossils and prove which place is missing time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Copy three columns at one scale with standard patterns for sandstone, shale and limestone",
+      "Mark where each fossil starts and stops"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Join layers by shared index fossils, not by rock type",
+      "Use dashed lines where you are unsure"
+     ]
+    },
+    {
+     "name": "Find the gap",
+     "do": [
+      "Spot the column that jumps from an older fossil to a much younger one",
+      "Mark the unconformity with a wavy line"
+     ]
+    },
+    {
+     "name": "Test yourself",
+     "do": [
+      "Make a fourth column with a trick, such as the same sandstone at two different ages",
+      "See if a friend falls for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 25,
+     "can_dos": [
+      "paleontology-25-hands-1",
+      "paleontology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-025-7",
+   "name": "Index Fossil Wanted Posters",
+   "summary": "Design four posters that show why some fossils date rocks well and others are nearly useless.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Write the four marks of a good index fossil: easy to recognize, widespread, common and short-lived as a species",
+      "Add one reason each mark matters"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Research two strong ones, such as a graptolite and an ammonoid",
+      "Add two poor ones, such as a shell type that hardly changed for ages"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Add a range bar in millions of years and a world map of finds",
+      "Circle the feature that identifies it"
+     ]
+    },
+    {
+     "name": "Use them",
+     "do": [
+      "Hand a friend a made-up layer with two of your fossils",
+      "Have them narrow its age from where the bars overlap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 25,
+     "can_dos": [
+      "paleontology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-025-8",
+   "name": "Five Great Dyings Ladder",
+   "summary": "Learn to draw the eras, periods and five largest mass extinctions from memory with one life event for each era.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Order",
+     "do": [
+      "Set out cards for the Paleozoic, Mesozoic and Cenozoic and their periods",
+      "Make your own memory line"
+     ]
+    },
+    {
+     "name": "Place the five",
+     "do": [
+      "End-Ordovician, Late Devonian, end-Permian, end-Triassic, end-Cretaceous",
+      "Note which was the worst and one group each hit hard"
+     ]
+    },
+    {
+     "name": "Add life",
+     "do": [
+      "Choose one event per era, such as first forests, first birds and spread of grasslands",
+      "Check each date in the current geological time scale"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Draw it on a blank page three days later",
+      "Have a mentor point at any spot and ask what lived there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 25,
+     "can_dos": [
+      "paleontology-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-025-9",
+   "name": "Mystery Fossil File",
+   "summary": "Identify six unknown fossils from photos over three weeks using a museum or atlas resource, and defend each one with its features.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have an adult pull six photos with names hidden from the Digital Atlas of Ancient Life or a museum site",
+      "Note scale and place"
+     ]
+    },
+    {
+     "name": "Narrow",
+     "do": [
+      "Write what you can see before searching",
+      "Choose group, then shape, then ornament",
+      "Reject two look-alikes in writing"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "List the three features that match",
+      "Rate yourself sure, fairly sure or unsure"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Uncover the names",
+      "Study the ones you missed",
+      "Compare your confidence with your results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 25,
+     "can_dos": [
+      "paleontology-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-025-10",
+   "name": "Dinosaur Claim Check Desk",
+   "summary": "Check eight fossil claims from videos, posts or a chatbot for your class or family and publish the verdicts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write each claim word for word with where you met it",
+      "Have a parent screen the sources"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Find a museum, university or society page that speaks to it",
+      "Look for the original specimen or study behind the news"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Mark it holds up, partly or false",
+      "Explain in two sentences, naming the evidence",
+      "Add \"scientists disagree\" when they do"
+     ]
+    },
+    {
+     "name": "Correct one of your own",
+     "do": [
+      "Find a dinosaur fact you used to repeat",
+      "Show what replaced it and when the evidence changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 25,
+     "can_dos": [
+      "paleontology-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-6",
+   "name": "Shark Tooth Two-Layer Test",
+   "summary": "Compare the sizes of shark teeth from two layers or sites and say honestly whether they differ.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write the question and your guess",
+      "Use at least thirty teeth from each place, from a loaned set or scaled photos"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Take crown height the same way each time",
+      "Leave out broken teeth by a rule you write first"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Draw two histograms on the same scale",
+      "Compare medians and ranges",
+      "See how five random teeth can mislead you"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say what fits and what does not",
+      "Explain how tooth position in the jaw or careless collecting could have changed the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-hands-1",
+      "paleontology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-7",
+   "name": "Fish to Feet Evidence Strip",
+   "summary": "Draw a five-animal series from lobe-finned fish to four-legged animals and explain both the pattern and the gaps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use Eusthenopteron, Panderichthys, Tiktaalik, Acanthostega and Ichthyostega",
+      "Look up the age and place of each"
+     ]
+    },
+    {
+     "name": "Track the bones",
+     "do": [
+      "Color the upper-arm bone, forearm bones and fin rays or digits the same way in each",
+      "Mark where digits first appear"
+     ]
+    },
+    {
+     "name": "Say it carefully",
+     "do": [
+      "Write why these are relatives showing steps, not a grandparent line",
+      "List what soft parts never fossilized"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show a mentor why a missing form is expected",
+      "Name the age and kind of rock where you would look for another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-8",
+   "name": "Museum Label Transcriber",
+   "summary": "Transcribe fifty specimen labels or measure fifty photos for a museum's online project, exactly to its instructions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Choose a museum-run project",
+      "Set up the account in your name if the rules ask",
+      "Read the instructions together"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Do ten with the help page open",
+      "Type what is written, not what you think it means",
+      "Use the project's code for unreadable words"
+     ]
+    },
+    {
+     "name": "Do fifty",
+     "do": [
+      "Check dates written day first and old place names",
+      "Flag doubts instead of guessing"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Recheck five from day one",
+      "Tell a mentor what a scientist could learn from place and date alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-9",
+   "name": "Science Fair Table, Odd Data Included",
+   "summary": "Take your fossil investigation to a fair, club or class and answer questions about the results that did not fit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the board",
+     "do": [
+      "Put the question first, one graph in the center and the sample size beside it",
+      "Show the odd points in a bright color"
+     ]
+    },
+    {
+     "name": "Write limits",
+     "do": [
+      "Say who collected the fossils and what sizes get missed",
+      "Name one thing the sample cannot show"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give it in two minutes",
+      "Have a parent ask \"how do you know?\" five times"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Present",
+      "Write down the best question you could not answer",
+      "Add your plan for testing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-030-10",
+   "name": "Whale Ankles and Ear Bones",
+   "summary": "Use the fossils linking land mammals with whales to build a simple cladogram and defend it to a mentor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect facts",
+     "do": [
+      "Study Pakicetus, Ambulocetus, Rodhocetus, Dorudon, a hippo and a modern whale",
+      "Note ear bone, ankle, hind limb and nostril position"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Group by shared new features, not by looking whale-like",
+      "Mark where each feature appears on the tree"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with a museum tree",
+      "Explain why the double-pulley ankle ties whales to even-toed hoofed mammals"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Point to the most recent shared ancestor of two groups",
+      "Say why the fossils give no complete chain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 30,
+     "can_dos": [
+      "paleontology-30-head-1",
+      "paleontology-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-050-6",
+   "name": "Hand-Drawn Cladogram of Seven",
+   "summary": "Score a feature table for seven fossil and living animals, draw the shortest tree by hand and compare it with a published one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick seven vertebrates and one outgroup, such as a ray-finned fish",
+      "List ten features you can truly see"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Write 0, 1 or a question mark for missing parts",
+      "Define each state so another person would score it alike"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Try at least three trees",
+      "Count the steps each needs",
+      "Keep the one with fewest and mark where a feature evolved twice"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set it beside a published tree",
+      "Explain each difference by missing data, few features or a poor choice of feature"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 50,
+     "can_dos": [
+      "paleontology-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-050-7",
+   "name": "Database Bias Investigation",
+   "summary": "Download records from the Paleobiology Database, answer one question about ancient life and show how sampling could fool you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Choose a group, a time span and a place",
+      "Write the download settings so the search can be repeated"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Remove records with vague ages or doubtful names by a written rule",
+      "Keep a log of what went"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Plot diversity beside the number of collections",
+      "Draw equal-sized samples to see if the peak survives"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the finding with its uncertainty at a fair or symposium",
+      "State whether you measured life or digging"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 50,
+     "can_dos": [
+      "paleontology-50-hands-2",
+      "paleontology-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-050-8",
+   "name": "Chatbot Under the Hand Lens",
+   "summary": "Grade an identification app and a chatbot on twenty fossils and ten questions, then publish the corrected answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Use fossils whose names a museum already gives",
+      "Include worn pieces, casts and look-alikes, such as rudists and corals"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Record the first answer and its stated confidence",
+      "Ask ten paleontology questions, such as why pterosaurs are not dinosaurs"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find each fact in a textbook or museum source",
+      "Mark wrong, outdated, invented reference or right for a bad reason"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show error rates by group",
+      "Write the three uses you would allow and the ones you would not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 50,
+     "can_dos": [
+      "paleontology-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-050-9",
+   "name": "Extinction and Recovery Seminar",
+   "summary": "Lead a three-week study of one mass extinction and recovery for a class or club, reading climate and environment from the rocks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take one event, such as the end-Permian",
+      "Gather a textbook chapter and two articles",
+      "List evidence from fossils, isotopes and rock types"
+     ]
+    },
+    {
+     "name": "Teach week one and two",
+     "do": [
+      "Draw who vanished and who survived",
+      "Explain how natural selection works on survivors",
+      "Use a leaf-margin or shell-chemistry example for climate"
+     ]
+    },
+    {
+     "name": "Debate week three",
+     "do": [
+      "Give teams rival causes",
+      "Score them on evidence, not volume"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write one page on what refilled the empty roles and how long it took",
+      "Have a teacher check the claims"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 50,
+     "can_dos": [
+      "paleontology-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-060-6",
+   "name": "First-Year Stratigraphy Notebook",
+   "summary": "Keep a semester's drawn notebook that ties sedimentary environments to the fossils and evolution of each period.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Weekly page",
+     "do": [
+      "Draw one environment, such as a tidal flat, reef or river plain, with its structures and typical life",
+      "Add one modern place where it is forming now"
+     ]
+    },
+    {
+     "name": "Apply the laws",
+     "do": [
+      "Use Walther's law on one shifting shoreline",
+      "Explain why neighbors on the map become neighbors in the column"
+     ]
+    },
+    {
+     "name": "Trace the groups",
+     "do": [
+      "Add a range chart for major invertebrates and vertebrates",
+      "Tie one change to drift, selection or speciation"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask an instructor for an unlabeled column",
+      "Write its story of environments in a page and discuss it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 60,
+     "can_dos": [
+      "paleontology-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-060-7",
+   "name": "Collection Record Audit",
+   "summary": "Enter forty specimens in a museum's database under a collection manager and find the mistakes in another person's forty.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the standard",
+     "do": [
+      "Read the collection's data guide",
+      "Study fields for locality, unit, age, determiner and date of identification"
+     ]
+    },
+    {
+     "name": "Enter",
+     "do": [
+      "Copy label text exactly before interpreting it",
+      "Keep old identifications",
+      "Record who found and prepared each piece"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Compare forty records with labels and drawers",
+      "Log swapped numbers, modern names passed off as original and rounded coordinates"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Walk the manager through the error rate",
+      "Correct only what they approve",
+      "Write a tip sheet for the next volunteer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 60,
+     "can_dos": [
+      "paleontology-60-hands-1",
+      "paleontology-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-060-8",
+   "name": "Shell Shape by Spreadsheet and Script",
+   "summary": "Measure fifty shells, analyze them two ways and prove your code gives the same answers as your hand.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Take length, width and height with calipers",
+      "Remeasure ten blind to find your own error"
+     ]
+    },
+    {
+     "name": "Hand-check",
+     "do": [
+      "Work the mean, standard deviation and one slope for ten shells on paper",
+      "Keep the page as your answer key"
+     ]
+    },
+    {
+     "name": "Code it",
+     "do": [
+      "Do the same in a spreadsheet and a script",
+      "If a tool wrote any of it, test it on the ten and on a file with a missing value"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Plot on log axes",
+      "Say whether shape changes with growth",
+      "Show the largest error you caught"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 60,
+     "can_dos": [
+      "paleontology-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-060-9",
+   "name": "Core and Outcrop Log on Paper",
+   "summary": "Log a measured section from core photos or a teaching slab set before doing it in the field, and have a field leader mark it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a scale",
+      "Draw columns for thickness, grain size, structures, fossils and samples"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Use a grain size card",
+      "Draw contacts as sharp, gradual or eroded",
+      "Mark burrows and shell beds where they start and stop"
+     ]
+    },
+    {
+     "name": "Interpret last",
+     "do": [
+      "Keep observations apart from meaning",
+      "Propose the environment for each unit with its evidence"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Overlay your log on an expert's",
+      "Find where you lumped or split",
+      "Redo two meters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 60,
+     "can_dos": [
+      "paleontology-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-060-10",
+   "name": "Credit Trail of One Specimen",
+   "summary": "Trace everyone who made one museum fossil possible, from finder to author, and write the credit it should carry.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Read the label, field notes, accession file, preparation record and papers",
+      "Ask the registrar what is private"
+     ]
+    },
+    {
+     "name": "Build the chain",
+     "do": [
+      "List landowner, permit, collector, preparator, identifier and illustrator with dates",
+      "Attach the document that proves each"
+     ]
+    },
+    {
+     "name": "Find the silence",
+     "do": [
+      "Look for names left out, such as local guides or technicians",
+      "Note the evidence, not a guess"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a credit line and acknowledgment",
+      "Have the curator approve what goes on the record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 60,
+     "can_dos": [
+      "paleontology-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-070-6",
+   "name": "Species Description Apprentice",
+   "summary": "Write a full practice description of an already named species under the rules of nomenclature and compare it with the original.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the code",
+     "do": [
+      "Read the zoological or botanical code on type specimens, priority and publication",
+      "Make a one-page checklist"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Work from a cast or scan",
+      "Write diagnosis, description, measurements, type, horizon and repository",
+      "Draw it with a scale"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Diagnose it against its two closest relatives",
+      "State which characters could just be age or crushing"
+     ]
+    },
+    {
+     "name": "Mark yourself",
+     "do": [
+      "Open the original paper",
+      "List what it saw that you missed and what the code would now require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 70,
+     "can_dos": [
+      "paleontology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-070-7",
+   "name": "Living Community or Current's Heap",
+   "summary": "Judge whether three fossil assemblages lived together, using numbers a professor can challenge.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect data",
+     "do": [
+      "Use published bed descriptions or teaching slabs",
+      "Count left and right valves, breakage, sorting and orientation"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Plot a rose diagram",
+      "Compare bone types with the groups water moves first",
+      "Check weathering against Behrensmeyer's stages"
+     ]
+    },
+    {
+     "name": "Weigh time",
+     "do": [
+      "Look for mixed ages, encrusted shells and worn beside fresh",
+      "Estimate how much time one bed may average"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Rule lived here, washed in or mixed",
+      "Name the measurement that would overturn you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 70,
+     "can_dos": [
+      "paleontology-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-070-8",
+   "name": "Support for Every Branch",
+   "summary": "Run a parsimony and a Bayesian analysis on one published character matrix and explain why some branches cannot be trusted.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Load the matrix in standard software",
+      "Reproduce the published tree length before changing anything"
+     ]
+    },
+    {
+     "name": "Measure support",
+     "do": [
+      "Run a bootstrap",
+      "Find Bremer values or posterior probabilities",
+      "Mark every branch below your stated cutoff"
+     ]
+    },
+    {
+     "name": "Shake it",
+     "do": [
+      "Drop the most incomplete taxon, then reweight or remove a doubtful character",
+      "See which groups collapse"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write one page for a non-specialist on the strongest branch and the weakest",
+      "Describe the fossil that would settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 70,
+     "can_dos": [
+      "paleontology-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-070-9",
+   "name": "Poster That Survived the Red Pen",
+   "summary": "Make a first research poster for a regional or student meeting and keep a record of every criticism and what you did about it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Put the finding in the title",
+      "Use one map, one graph and one specimen figure with scales",
+      "Keep text under 400 words"
+     ]
+    },
+    {
+     "name": "Take criticism",
+     "do": [
+      "Show it to two faculty and two peers",
+      "Log each comment as accepted, argued or unsure"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Print a small copy and read it from two meters away",
+      "Cut whatever nobody needed"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Stand by it for the session",
+      "Note five questions",
+      "Add them to the log and thank the reviewers by name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 70,
+     "can_dos": [
+      "paleontology-70-heart-1",
+      "paleontology-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-070-10",
+   "name": "Thin Section to Microfossil Count",
+   "summary": "Count microfossils from prepared slides each week until your counts repeat and tell one clear story of an ancient sea.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study foraminifera, ostracods and conodonts from reference slides",
+      "Draw the wall, chambers and openings used to name them"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Identify 300 specimens per prepared sample",
+      "Plot a curve to see if more counting adds new kinds"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Recount one slide blind each week",
+      "Report how far you agree with yourself and a classmate"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Compare floating with bottom-living kinds",
+      "Propose the change in water depth and what else could explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 70,
+     "can_dos": [
+      "paleontology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-080-6",
+   "name": "Seven-Day Unfamiliar Problem",
+   "summary": "Take a sealed problem from a professor or mentor outside your thesis area and answer it in seven days with a bachelor's full breadth.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Open it",
+     "do": [
+      "Expect something like a bone bed with mixed ages or a leaf layer with odd chemistry",
+      "List what each field would ask"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Use stratigraphy, comparative anatomy, statistics and evolution",
+      "Make one quick calculation that could kill your best idea"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give two pages with one figure and two rival explanations",
+      "Name the next observation worth paying for"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take half an hour of questions",
+      "Mark which course you had to relearn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 80,
+     "can_dos": [
+      "paleontology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-080-7",
+   "name": "Monitoring Plan for a Road Cut",
+   "summary": "Write the paleontological monitoring plan for a sample construction project as a consulting office would, and have a practitioner review it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Overlay the project on geologic maps",
+      "Search museum locality records",
+      "Rate each unit's fossil potential by the agency's own scale"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Say where a monitor stands watch, how a find stops work and who decides how quickly",
+      "Name the repository that has agreed to receive it"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Price monitoring days, screen-washing, preparation and curation",
+      "Show what changes if a bone bed turns up"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a working consultant mark it against the state or federal rules",
+      "Revise the stop-work wording until it is clear to a foreman"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 80,
+     "can_dos": [
+      "paleontology-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-080-8",
+   "name": "Diversity Curve Anyone Can Rerun",
+   "summary": "Publish a scripted study of diversity through time that a stranger can rerun to the same figure.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Freeze the data",
+     "do": [
+      "Save the download with its date and settings",
+      "Script every cleaning step"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Plot raw counts, then use shareholder quorum subsampling",
+      "Compare origination and extinction rates by interval"
+     ]
+    },
+    {
+     "name": "Test the code",
+     "do": [
+      "Feed in a made-up group with a known history",
+      "Check any AI-written part line by line",
+      "Plant an error and see if your tests catch it"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have a classmate rerun it on a clean machine",
+      "Fix what broke",
+      "Archive code, data and license together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 80,
+     "can_dos": [
+      "paleontology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-080-9",
+   "name": "Landowner's Kitchen Table Report",
+   "summary": "Prepare and rehearse the talk and two-page letter that tell a landowner what a fossil find means and what comes next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get facts",
+     "do": [
+      "Use a real past find from a museum file, or a set case",
+      "Separate known, likely and unknown"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what it is, how old, how sure you are, who owns it under the law there and what choices they have",
+      "Avoid hinting at price"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague play an owner who hopes for a fortune and one who fears losing the land",
+      "Answer plainly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a collections manager and someone with no science read it",
+      "Rewrite each line either one misreads"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 80,
+     "can_dos": [
+      "paleontology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-080-10",
+   "name": "Capstone From Drawer to Podium",
+   "summary": "Complete a senior thesis on specimens already in a museum's drawers and present it at a professional meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Find an understudied drawer with a curator",
+      "Write a question the specimens can answer",
+      "Agree on access and handling"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Photograph, measure and score to a written protocol",
+      "Repeat a tenth to find your error"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put methods, results and limits in the form of a journal",
+      "Deposit data with specimen numbers"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the talk or poster at a society meeting",
+      "Ask a specialist for one hard criticism",
+      "Answer it in the final thesis"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 80,
+     "can_dos": [
+      "paleontology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-090-6",
+   "name": "Journal Club With Specimens Named",
+   "summary": "Lead a season of journal club in your subfield where every paper is judged down to its specimens and code.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose six",
+     "do": [
+      "Include one classic, one you disbelieve and one from outside your group",
+      "Send three questions a week before"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Look up the listed specimens, sample size and repository",
+      "Rerun one table or measure one figure yourself"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Keep evidence, methods and claims apart",
+      "Ask the newest member first",
+      "Let nobody score points on absent authors"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write a half-page verdict on each",
+      "Revisit the first one at the end and see if you would still sign it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 90,
+     "can_dos": [
+      "paleontology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-090-7",
+   "name": "Committee-Ready Thesis Proposal",
+   "summary": "Write a thesis proposal and get it past a committee that is trying to find the weak plank.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "State it",
+     "do": [
+      "Give a hypothesis with a result that would refute it",
+      "Say why it matters in two sentences"
+     ]
+    },
+    {
+     "name": "Prove it can be done",
+     "do": [
+      "List specimens by number, loans, permits, machine time and money",
+      "Run a pilot on five"
+     ]
+    },
+    {
+     "name": "Plan the failure",
+     "do": [
+      "Write what you will do if the permit is refused, or the sample is half the size",
+      "Keep a question that still works if the signal is absent"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hold a mock with senior students",
+      "Meet the committee",
+      "Log each demand and the revised page that answers it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 90,
+     "can_dos": [
+      "paleontology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-090-8",
+   "name": "Repository Agreement Before the Shovel",
+   "summary": "Complete all the paper for a field or collections campaign: permit application, safety plan and signed repository agreement.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Permit",
+     "do": [
+      "Use the land manager's form",
+      "Describe methods, disturbance, crew skills and reclamation",
+      "Name who holds the title to finds"
+     ]
+    },
+    {
+     "name": "Repository",
+     "do": [
+      "Agree in writing on numbers, storage space, preparation, data and cost",
+      "Have it signed before anything is collected"
+     ]
+    },
+    {
+     "name": "Safety",
+     "do": [
+      "Write hazards, first aid, nearest hospital, check-in times, and heat and storm limits",
+      "Add conduct rules and who can stop work"
+     ]
+    },
+    {
+     "name": "Dry run",
+     "do": [
+      "Walk an outsider through an injury at the far end of the site",
+      "Fix every delay the walk exposes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 90,
+     "can_dos": [
+      "paleontology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-090-9",
+   "name": "Lab Section From Fossil to Inference",
+   "summary": "Teach a term's lab section on fossils so that students can argue from a specimen, not recite its name.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write each lab around one question, such as \"could this animal swim?\"",
+      "Put casts out before any slides"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask what they see, what else it could be and what would tell them",
+      "Watch hands and correct handling gently"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Give a practical with unknowns",
+      "Grade the reasoning apart from the name",
+      "Check your grading on ten papers a second time"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Have a colleague observe one session",
+      "Change the lab with the worst results",
+      "Leave the kit and notes for next term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 90,
+     "can_dos": [
+      "paleontology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-090-10",
+   "name": "Volunteer Records Coach",
+   "summary": "Coach four museum volunteers in lawful collecting rules and careful records, indoors, until their work passes a blind audit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the start",
+     "do": [
+      "Have each label the same five specimens",
+      "Compare",
+      "Choose the one habit to fix first"
+     ]
+    },
+    {
+     "name": "Teach the why",
+     "do": [
+      "Show a specimen that lost its locality and what it can no longer tell",
+      "Work through cases of land ownership"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Set mock field slips with missing coordinates and swapped bags",
+      "Have them find and query errors, not fill them in"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Draw records at random from each",
+      "Give the results one to one",
+      "Hand the collection manager a list of who can work alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 90,
+     "can_dos": [
+      "paleontology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-6",
+   "name": "State of the Subfield Essay",
+   "summary": "Write a critical review of where your subfield stands now and exactly where your own work sits in it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Gather forty papers",
+      "Group them by the question they fight over, not by date",
+      "Mark who uses which data"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Choose the five that carry the argument",
+      "Test sample, dating, phylogeny and statistics",
+      "Name the assumption all sides share"
+     ]
+    },
+    {
+     "name": "Place yourself",
+     "do": [
+      "Draw the gap your thesis fills and write the result that would make it irrelevant",
+      "Cite the two papers nearest to it"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Have a rival-minded reader attack it",
+      "Revise",
+      "Send it to a society bulletin or student journal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-7",
+   "name": "Trait or Climate Hypothesis Test",
+   "summary": "Test one hypothesis about extinction or ancient environments by joining fossils, rock data and a statistical model.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Combine occurrences, traits, a time-scaled tree and an environmental record",
+      "Document how ages were matched"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Write rival models before looking",
+      "Account for shared ancestry and uneven sampling",
+      "Compare them by a stated criterion"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Simulate data with no effect and see how often your method finds one",
+      "Vary the dates within their errors"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "State effect size and uncertainty",
+      "Say what a geologist, a biologist and a statistician would each still object to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-8",
+   "name": "Segmentation Model on Trial",
+   "summary": "Direct an AI segmentation or image-sorting pipeline on CT scans or a fossil image set and design the tests that expose its errors.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set truth",
+     "do": [
+      "Have two experts label a sample by hand",
+      "Measure how well they agree",
+      "That is the ceiling"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Split training and test by specimen and scanner, never by slice",
+      "Log versions and settings"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Test on crushed fossils, metal-rich rock and a group it never saw",
+      "Map where bone is swallowed or invented"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Set when a person must redraw",
+      "Report the effect of errors on one measured trait",
+      "Release labels and code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-9",
+   "name": "Thesis and Type Drawer",
+   "summary": "Finish a master's thesis that adds something new, with every specimen in a public repository and every number traceable.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Lock the evidence",
+     "do": [
+      "Get repository numbers for all material",
+      "Check each figure and table against the specimens themselves"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give a result per chapter in one sentence",
+      "Put failed analyses in an appendix, not a drawer"
+     ]
+    },
+    {
+     "name": "Deposit",
+     "do": [
+      "Release measurements, scans and code with a stable identifier and terms agreed with the repository",
+      "Test the links from another computer"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer the committee",
+      "Complete corrections",
+      "Send plain copies to the landowner, preparators and field crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-10",
+   "name": "Two Rooms, One Result",
+   "summary": "Present the same research within a month to specialists at a meeting and to the public near the field site.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "For experts",
+     "do": [
+      "Show the matrix, dates and test",
+      "Open with the weakest point",
+      "Leave five minutes for a fight"
+     ]
+    },
+    {
+     "name": "For the public",
+     "do": [
+      "Arrange an evening with the local library or museum",
+      "Put a cast in hands",
+      "Explain who owns the fossils and where they are kept"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Collect questions from both rooms",
+      "Find the one neither audience believed"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fix that part of the paper or talk",
+      "Share slides and data openly",
+      "Thank the landowner by permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paleontology-100-11",
+   "name": "Field Conduct and Permit Handbook",
+   "summary": "Write the handbook your institution's field teams will work under, from permits to landowner relations to how people treat each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Read the last ten incident and near-miss reports",
+      "Interview crew at every level about what was never said aloud"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Cover permits, landowner promises, heat, vehicles, first aid, tents and alcohol",
+      "Add harassment rules and who to call outside the chain of command"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run three written cases with leaders, such as a verbal permission withdrawn mid-dig",
+      "Rewrite rules people read two ways"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Get safety and legal approval",
+      "Train two leaders to teach it",
+      "Set the yearly date for revising it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paleontology",
+     "rung": 100,
+     "can_dos": [
+      "paleontology-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "ladder": "election-work",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-election-work-understands-how-elections-run-1",
+   "name": "Follow One Ballot Home",
+   "summary": "The learner traces one ballot's whole journey, from a voter registering to the results being certified, and draws it as a big comic-strip map. At the end there is a poster they can walk the family through, step by step, naming which office does each job.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out who runs elections here",
+     "do": [
+      "With a grown-up, look up your state election office and your local (county or city) election office on their official pages",
+      "Write down one job the state office does and one job the local office does",
+      "Find out whether your local office has a public counter or open house you could visit"
+     ]
+    },
+    {
+     "name": "List the steps of an election",
+     "do": [
+      "Using the election office's own pages or a library book about how elections work, list the main steps: registering, getting a ballot, voting, counting, checking the count and certifying",
+      "Next to each step, write who does it: the voter, poll workers or election office staff",
+      "Find out why poll workers are picked from different parties or from no party, and write it in one sentence"
+     ]
+    },
+    {
+     "name": "Draw the ballot's journey and explain it",
+     "do": [
+      "Draw each step as one box of a comic strip, with the ballot as the main character",
+      "Add a speech bubble at the polling place explaining why the workers there come from different parties or none",
+      "Walk the family through the poster and answer their questions without reading from notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "understands-how-elections-run",
+     "can_dos": [
+      "election-work-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-understands-how-elections-run-2",
+   "name": "Run the Family Snack Election",
+   "summary": "In one weekend the family builds and runs a real mini election for something that matters at home, like the next movie-night snack, with a sign-in table, secret ballots, two poll workers from rival snack teams and a public count. At the end there is a signed results sheet the learner can use to explain how a real election keeps every step fair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design the election",
+     "do": [
+      "Pick the question and the choices, and make a sign-in list of everyone allowed to vote",
+      "Make paper ballots and a closed box with a slot",
+      "Choose two poll workers who back different choices so each can watch the other"
+     ]
+    },
+    {
+     "name": "Run the vote",
+     "do": [
+      "Set up a sign-in table and a private corner for marking ballots",
+      "Check each voter off the list and hand out one ballot each",
+      "Keep the box closed and in sight of both poll workers until the polls close"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Count, check and explain",
+     "do": [
+      "Count the ballots out loud with both poll workers watching, then check the count matches the number of people signed in",
+      "Write and sign a results sheet, with both poll workers signing too",
+      "Tell the family which step of your mini election matches which step of a real one, and why the rival poll workers made it fairer",
+      "Shake hands with whoever's choice lost, and say one kind thing about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "understands-how-elections-run",
+     "can_dos": [
+      "election-work-1-head-1",
+      "election-work-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "civics-and-government",
+     "rung": 15,
+     "can_dos": [
+      "civics-and-government-15-head-2",
+      "civics-and-government-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-understands-how-elections-run-3",
+   "name": "Can I Work the Polls",
+   "summary": "The learner finds out, from official sources, whether a student can serve as a poll worker where they live, at what age, and what training it takes, then checks it in person at the local election office with a parent. At the end there is a one-page plan showing the year they could first serve and the steps to get there.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the official rules",
+     "do": [
+      "With a parent, use the national election help lookup or your state election office's own website to find the student poll worker rules for your area",
+      "Write down the youngest age allowed, any school permission needed and the training that is required",
+      "Note anything you could not find, as a question to ask in person"
+     ]
+    },
+    {
+     "name": "Check it at the election office",
+     "do": [
+      "Visit the local election office's public counter with a parent during open hours",
+      "Ask your written questions yourself and note the answers",
+      "Ask whether they have a printed sheet or sign-up form for student poll workers"
+     ]
+    },
+    {
+     "name": "Make your poll worker plan",
+     "do": [
+      "Make a one-page plan: the first election you would be old enough to work, what you must do before then and who has to sign",
+      "Explain the plan to your family, including where each rule came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "understands-how-elections-run",
+     "can_dos": [
+      "election-work-1-hands-1",
+      "election-work-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-understands-how-elections-run-4",
+   "name": "Check It Before You Share",
+   "summary": "Through an election season, the family keeps a claim-check board: whenever someone hears a claim about how voting works, the learner checks it against the election office's own information before anyone repeats it. At the end there is a board full of checked claims and a child who can talk about elections calmly with people who vote differently.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the claim-check board",
+     "do": [
+      "Make a board with three columns: the claim, what the election office says, and true, false or not sure",
+      "Agree the family rule: nobody repeats a voting claim until it has been checked"
+     ]
+    },
+    {
+     "name": "Check claims all season",
+     "do": [
+      "Each week, add any claim heard at school, at home or in the news about how voting works, such as deadlines or what to bring",
+      "Check each one against your state or local election office's own information and write what it really says",
+      "Mark which claims were wrong and where they seemed to come from"
+     ]
+    },
+    {
+     "name": "Talk with respect",
+     "do": [
+      "Role-play with a parent a talk about elections where the parent takes a side you disagree with, and keep it calm and kind",
+      "Practice saying what the election office says without calling anyone stupid or a liar",
+      "At the end of the season, show the board to the family and explain the three claims that surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "understands-how-elections-run",
+     "can_dos": [
+      "election-work-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-understands-how-elections-run-6",
+   "name": "Unofficial Night, Certified Later",
+   "summary": "Make a timeline showing what happens between election night and certified results where you live.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Open your state and local election offices' websites with a parent",
+      "Look up the canvass, provisional ballot, audit and certification deadlines"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put unofficial totals, late-arriving eligible ballots, checks for errors and certification in order",
+      "Name who does each and why members of both parties take part"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Write a true or false claim about results changing after election night",
+      "Check it against the timeline",
+      "Explain to your family why a changed total is not by itself a sign of cheating"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "understands-how-elections-run",
+     "can_dos": [
+      "election-work-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-6",
+   "name": "One-Page Check-In Job Aid",
+   "summary": "Turn eight pages of check-in procedure into a table card and prove that it cuts errors.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Have three past poll workers do check-in from the manual",
+      "Note where they stop, skip or guess"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Use one action per line in the order the hand moves",
+      "Add a stop sign for cases that go to the chief judge",
+      "Cite the manual page"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give six fresh volunteers ten scripted voters, half with the card",
+      "Compare errors and minutes",
+      "Have the election office approve the wording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-7",
+   "name": "Hands on the Scanner Class",
+   "summary": "Teach a two-hour equipment session where every trainee opens, uses, clears and closes a training unit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask the office for enough units to keep groups at four or fewer",
+      "List the steps each person must perform",
+      "Prepare a paper jam and a rejected ballot"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Demonstrate once in silence and once with reasons",
+      "Let each trainee do it while another reads the manual",
+      "Keep your hands off the unit"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Score each person against the office's checklist",
+      "Give a second try the same day",
+      "Send the office a list of steps that most people missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-8",
+   "name": "Bring Up Politics, Bring It Back",
+   "summary": "Demonstrate how you correct partisan talk in a training room while treating the trainee with respect.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make eight remarks, from a joke about one party to a claim of fraud",
+      "Note the rule and the harm to voter trust in each"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Pause the class, name the standard and return to the procedure in under thirty seconds",
+      "Speak in private if it happens again"
+     ]
+    },
+    {
+     "name": "Demonstrate",
+     "do": [
+      "Take the remarks in random order from a colleague of another party",
+      "Have them judge if both sides were treated the same",
+      "Decide when the office must be told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-9",
+   "name": "What Stays Out of the Chatbot",
+   "summary": "Write the election office's one-page rule on AI tools in training and recruiting, with cases staff can practice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Separate",
+     "do": [
+      "List what never goes in, such as voter records, worker contacts, security steps and incident reports",
+      "List low-risk uses such as drafting a flyer"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Give a tool five made-up procedure questions",
+      "Compare every answer with the manual",
+      "Mark wrong states, old rules and invented steps"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Require a named person to check each public sentence",
+      "Teach the rule with six cases",
+      "Have the election official approve it and set a review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-10",
+   "name": "Student Poll Worker Class Visit",
+   "summary": "Recruit student poll workers through a nonpartisan high school visit arranged with the election office and the school.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get approval from both",
+      "Bring the state's age, school absence and pay rules",
+      "Make sure a teacher stays in the room"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Let students process three pretend voters",
+      "Explain the long day honestly",
+      "Give take-home forms for parents and collect no private details yourself"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "With the office, count applications, completed training and shifts served",
+      "Ask why some stopped",
+      "Change one part of the visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-election-work-poll-worker-trainer-11",
+   "name": "Error Reports Back to Class",
+   "summary": "Use one election's incident and paperwork errors to measure training and rebuild its weakest lesson.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask the office for error counts with names removed",
+      "Divide by polling places",
+      "Match each type to the lesson that taught it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Replace a lecture with a scenario repeated once after a gap",
+      "Write a short check of the skill for the last week before voting"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare the next election's error rate and trainee scores",
+      "State what else changed",
+      "Present the finding and its limits to the election official"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "election-work",
+     "rung": "poll-worker-trainer",
+     "can_dos": [
+      "election-work-5-head-1",
+      "election-work-5-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

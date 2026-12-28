@@ -1,0 +1,2687 @@
+{
+ "ladder": "databases-and-data-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-databases-and-data-engineering-000-5",
+   "name": "Find It in Ten Seconds",
+   "summary": "The learner puts a list in order and races to find things in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and search",
+     "do": [
+      "Write fifteen names, books or toys on cards",
+      "Find five while mixed up",
+      "Time it"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Sort them by one rule",
+      "Time it again and say why it changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-hands-2",
+      "databases-and-data-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-000-1",
+   "name": "Great Toy Sort Afternoon",
+   "summary": "In one afternoon the learner tips out the toy bins, sorts everything into groups by one rule, like color, size or kind, then picks the best rule for the shelves and labels each bin. It ends with labeled bins and the learner explaining the rule and putting things back by it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try sorting rules",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Sort a pile of toys by color and say your rule",
+      "Mix them up and sort again by size, then by kind, like cars, animals, blocks"
+     ]
+    },
+    {
+     "name": "Label the bins",
+     "do": [
+      "Choose the rule that makes things easiest to find",
+      "Draw a picture label for each bin",
+      "Put every toy in the bin its label shows"
+     ]
+    },
+    {
+     "name": "Show it works",
+     "do": [
+      "Explain your sorting rule to someone in the family",
+      "Ask them to find a named toy, then put it back in the right bin yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-hands-1",
+      "databases-and-data-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-000-3",
+   "name": "Book Swap Helpers",
+   "summary": "The learner helps sort donated books for a school book swap, a neighborhood book box or a waiting-room shelf, grouping them by a rule and helping make a list with the title and author of each. It ends with sorted books on the shelf and the learner explaining why every line of the list has the same details.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the shelf",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find a school, neighborhood book box or waiting room that welcomes donated children's books",
+      "Collect spare books from family and neighbors"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort the books",
+     "do": [
+      "Sort the books into groups by one rule, like picture books and chapter books",
+      "Say your rule out loud"
+     ]
+    },
+    {
+     "name": "List and stock",
+     "do": [
+      "Help write a list with the title and the author of every book",
+      "Explain why each line on the list has the same two details",
+      "Put the books on the shelf in their groups"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-head-1",
+      "databases-and-data-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-005-1",
+   "name": "Bug and Bird Count",
+   "summary": "The learner visits the same backyard, park or trail spot three times and counts every bug and bird they see in a table they drew. It ends with a finished table the learner uses to answer which creature was seen most and which spot was busiest.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the table",
+     "do": [
+      "Draw a table with a heading on each column: creature, visit 1, visit 2, visit 3, total",
+      "Explain that each row is one kind of creature and each column is one detail"
+     ]
+    },
+    {
+     "name": "Count outdoors",
+     "do": [
+      "With a grown-up beside you, sit for ten minutes at the same spot, away from water and roads, on three visits and count what you see, by looking only, never picking anything up",
+      "Add a new row for any creature you hadn't listed"
+     ]
+    },
+    {
+     "name": "Read the table",
+     "do": [
+      "After each visit, check your skin and clothes for ticks with a grown-up",
+      "Add up each row and write the totals",
+      "Read down the total column to say which creature you saw most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 5,
+     "can_dos": [
+      "databases-and-data-engineering-05-hands-1",
+      "databases-and-data-engineering-05-hands-2",
+      "databases-and-data-engineering-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-010-1",
+   "name": "Family Library Spreadsheet",
+   "summary": "The learner enters every book on the family shelves into a spreadsheet, with one value per cell and the same spelling for each author, then sorts and filters it to answer questions. It ends with the learner answering three family questions live by sorting, filtering and counting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the sheet",
+     "do": [
+      "On paper first, list the columns: title, author last name, author first name, type, pages, read yet",
+      "Make the columns in a spreadsheet a parent opens for you, and explain why each cell holds just one value"
+     ]
+    },
+    {
+     "name": "Enter the books",
+     "do": [
+      "Enter at least forty books, spelling each author the same way every time",
+      "Use only yes or no in the read-yet column"
+     ]
+    },
+    {
+     "name": "Answer questions",
+     "do": [
+      "Ask each family member for one question, like 'How many unread chapter books do we have?'",
+      "Sort and filter the sheet to answer each one and count the matching rows",
+      "Show the family how you found each answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 10,
+     "can_dos": [
+      "databases-and-data-engineering-10-hands-1",
+      "databases-and-data-engineering-10-hands-2",
+      "databases-and-data-engineering-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-010-2",
+   "name": "Recycling Bin Data Sprint",
+   "summary": "For one weekend, the learner logs every item that goes into the family recycling and trash in a spreadsheet, the same way every time, then filters and counts to find what the family throws out most. It ends with a short report of what the data showed, even if it surprised everyone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Write down your guess for what the family throws out most",
+      "Make columns for day, item, material and bin, with a fixed list of words for material, like paper, plastic, metal, glass, food"
+     ]
+    },
+    {
+     "name": "Log everything",
+     "do": [
+      "Put a paper count sheet by the bins and ask everyone to mark each item for two days",
+      "Never reach into the bins; mark each item as it goes in",
+      "Type the paper sheet into the spreadsheet using only your fixed words"
+     ]
+    },
+    {
+     "name": "Report the truth",
+     "do": [
+      "Filter by material and count the rows for each one",
+      "Tell the family what the numbers show, including where your guess was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 10,
+     "can_dos": [
+      "databases-and-data-engineering-10-hands-1",
+      "databases-and-data-engineering-10-heart-1",
+      "databases-and-data-engineering-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-010-3",
+   "name": "Pantry Count for the Shopper",
+   "summary": "The learner counts what is in the family pantry into a spreadsheet for whoever does the shopping, with one format for every use-by date and one spelling for every item. It ends with the shopper's list for the week, made by filtering for what is running low or close to its date.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the shopper",
+     "do": [
+      "Ask the person who does the shopping what they most want to know, like what is running low",
+      "Plan columns for item, kind, how many and use-by date, and pick one way to write every date"
+     ]
+    },
+    {
+     "name": "Count the pantry",
+     "do": [
+      "Count the shelves you can reach from the floor, and ask a grown-up to read out anything higher",
+      "Enter every item with the same spelling each time, like beans, not Beans or bean",
+      "Write down what is really there, even if a shelf is emptier than anyone thought"
+     ]
+    },
+    {
+     "name": "Hand over the list",
+     "do": [
+      "Filter for items with fewer than two left and sort the rest by use-by date",
+      "Count the rows that match and turn them into a shopping list",
+      "Give the shopper the list and show them how you found each line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 10,
+     "can_dos": [
+      "databases-and-data-engineering-10-hands-1",
+      "databases-and-data-engineering-10-hands-2",
+      "databases-and-data-engineering-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "statistics",
+     "rung": 10,
+     "can_dos": [
+      "statistics-10-hands-1",
+      "statistics-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-005-3",
+   "name": "Houseplant Watering Table",
+   "summary": "For two weeks the learner keeps a paper table of every houseplant, with a column for each day's soil check and watering. It ends with the learner reading down the table to say which plant drinks most, and fixing any day the table and the plants don't match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the table",
+     "do": [
+      "List every houseplant down the side, one row each",
+      "Put a heading on each column: plant, then one column per day"
+     ]
+    },
+    {
+     "name": "Check every day",
+     "do": [
+      "Touch the soil with one finger and mark dry or damp in the table",
+      "Water the dry ones with a grown-up's okay and mark a W",
+      "Wash your hands after touching soil, and never taste leaves or soil"
+     ]
+    },
+    {
+     "name": "Show what it says",
+     "do": [
+      "Check the table against the plants and fix any wrong mark",
+      "Read down the table to say which plant needed water most, and show a grown-up how you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 5,
+     "can_dos": [
+      "databases-and-data-engineering-05-hands-1",
+      "databases-and-data-engineering-05-hands-2",
+      "databases-and-data-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-005-4",
+   "name": "Game Shelf Check",
+   "summary": "The learner makes a table of the family's board games, one row per game, with columns for players and pieces, then checks three games against it in front of a parent. It ends with the parent trusting the learner to keep the games table right from then on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the table",
+     "do": [
+      "Draw a table with headings: game, number of players, pieces in the box",
+      "Fill in one row per game and explain that each row is one game"
+     ]
+    },
+    {
+     "name": "Check it in front of a parent",
+     "do": [
+      "Let a parent pick three games",
+      "Count what is in each box and compare it with your table, at a table away from any child under 4",
+      "Fix any row that is wrong and say what the mistake was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 5,
+     "can_dos": [
+      "databases-and-data-engineering-05-head-1",
+      "databases-and-data-engineering-05-hands-1",
+      "databases-and-data-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-010-4",
+   "name": "Honest Reading Log",
+   "summary": "For four weeks the learner logs each day's reading in a spreadsheet, with one date format and one spelling for each book, and writes the real minutes even on days that fall short. It ends with the learner filtering and counting to show how the month really went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the format",
+     "do": [
+      "Make columns for date, book title, minutes read, and pick one way to write every date",
+      "Write down how many minutes a day you hope to read"
+     ]
+    },
+    {
+     "name": "Log every day",
+     "do": [
+      "Enter each day's real minutes, including zero days",
+      "Spell each book title the same way every time"
+     ]
+    },
+    {
+     "name": "Tell it straight",
+     "do": [
+      "Filter for days below your hope and count them",
+      "Show a parent what the numbers say, even if they are not what you hoped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 10,
+     "can_dos": [
+      "databases-and-data-engineering-10-hands-2",
+      "databases-and-data-engineering-10-heart-1",
+      "databases-and-data-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-010-5",
+   "name": "Show Me the Filter",
+   "summary": "A parent hands over a made-up table of fifty class pets with five questions, and the learner answers each one live by sorting, filtering and counting. It ends with the learner explaining why each column holds one kind of value and being trusted to run the family's lists from then on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Make a fifty-row table of made-up class pets with name, kind, age in years and date adopted",
+      "Write five questions only sorting, filtering and counting can answer"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Answer live",
+     "do": [
+      "Answer each question by sorting or filtering and counting the matching rows",
+      "Explain why the age column must hold only whole numbers and the date column only dates",
+      "Find and point out any cell that breaks the one-value rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 10,
+     "can_dos": [
+      "databases-and-data-engineering-10-head-1",
+      "databases-and-data-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-000-4",
+   "name": "Sort the Recipe Card Box",
+   "summary": "The learner sorts the family cook's pile of recipe cards or clipped recipes into groups by one rule, puts each group in A-to-Z order, and labels it. At the end the cook has a recipe box where any card can be found fast and put back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask the family cook which recipes they want sorted and how they look for one now",
+      "Lay every card out on a clear table so you can see them all"
+     ]
+    },
+    {
+     "name": "Sort by one rule",
+     "do": [
+      "Sort the cards into groups by one rule, such as breakfast, main meals and baking",
+      "Write the rule on a label card at the front of each group",
+      "Put the cards in each group in A-to-Z order by recipe name"
+     ]
+    },
+    {
+     "name": "Find it fast for the cook",
+     "do": [
+      "Tell the cook what your sorting rule was",
+      "Ask the cook to name three recipes and find each one quickly",
+      "After the cook uses a card, put it back in its right place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-hands-1",
+      "databases-and-data-engineering-00-hands-2",
+      "databases-and-data-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-005-5",
+   "name": "Family Facts Table",
+   "summary": "The learner draws a big paper table with one row for each person in the household and a headed column for each detail, such as height and foot length, then fills it in by measuring and asking. At the end there is a wall poster table the family can ask questions of, checked against the real people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the table",
+     "do": [
+      "Choose three or four details to collect about each person, such as height, foot length and favorite fruit",
+      "Draw a grid on a big sheet with one row per person and a heading on each column",
+      "Tell a grown-up why each row is one person and each column is one kind of detail"
+     ]
+    },
+    {
+     "name": "Fill it in",
+     "do": [
+      "Measure each person's height against a wall and their foot length with a ruler",
+      "Ask each person the other details and write each answer in the right box"
+     ]
+    },
+    {
+     "name": "Check and ask the table",
+     "do": [
+      "Measure two people again and compare with the table",
+      "Fix any box that was wrong so it is neat and easy to read",
+      "Read down the height column to say who is tallest, then answer one question a family member asks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 5,
+     "can_dos": [
+      "databases-and-data-engineering-05-hands-1",
+      "databases-and-data-engineering-05-hands-2",
+      "databases-and-data-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-000-6",
+   "name": "Sock Pair Detective Basket",
+   "summary": "Match a basket of clean socks into pairs, group the pairs by whose feet they fit, and put every pair away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Pull out one big sock",
+      "Look for its twin with the same color and stripes",
+      "Lay the two side by side"
+     ]
+    },
+    {
+     "name": "Group",
+     "do": [
+      "Make one pile for each person",
+      "Say your rule out loud, such as \"these are all Dad's\""
+     ]
+    },
+    {
+     "name": "Put back",
+     "do": [
+      "Carry each pile to the right drawer",
+      "Put any sock with no twin in one \"lost twin\" bag so everyone knows where to look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-hands-1",
+      "databases-and-data-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-000-7",
+   "name": "A to Z Name Line",
+   "summary": "Put the first names of family and friends in alphabetical order on cards, then find any name a grown-up calls out in a few seconds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "With a grown-up, put each first name on its own big card",
+      "Circle the first letter",
+      "Name one other detail every card could hold, such as a favorite animal"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Sing the alphabet and lay the cards in a line",
+      "When two start the same, look at the second letter"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a grown-up call out five names one at a time",
+      "Start near the front, middle or end instead of at the first card",
+      "Slip in a new card without breaking the order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 0,
+     "can_dos": [
+      "databases-and-data-engineering-00-hands-2",
+      "databases-and-data-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-005-6",
+   "name": "Coin Jar Year Table",
+   "summary": "Turn a jar of coins into a table with one row for each coin, then use it to find the oldest coin and the busiest year.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Ask a grown-up for twenty coins, keep them away from little ones and count them out",
+      "Draw a table with the headings Coin, Kind, Year and Shiny or Dull"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Give each coin its own row and use a magnifier for the year",
+      "Put a dash when the year is worn away, never a guess"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Run your finger down the Year column to find the oldest",
+      "Count which year turns up most"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone pick five rows and hold the real coins next to them",
+      "Fix any mistake with one neat line and the right word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 5,
+     "can_dos": [
+      "databases-and-data-engineering-05-hands-1",
+      "databases-and-data-engineering-05-hands-2",
+      "databases-and-data-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-6",
+   "name": "Two Sams, One Roster",
+   "summary": "Build a roster for an invented club where three pairs of members share a name, and prove that an ID column keeps them apart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trap",
+     "do": [
+      "Make up twelve members with three pairs of matching names, including two called Sam Lee",
+      "List who paid for a trip using names only",
+      "Show the line where nobody can tell which Sam paid"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Add a Member ID that never repeats and never changes, such as M001",
+      "Rewrite the payment list with IDs only"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change one Sam's last name and check that every payment still points to the right person",
+      "Try a birthday as the ID and explain why it fails"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Cross out three columns the club does not need, such as home address",
+      "Write one reason for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-head-1",
+      "databases-and-data-engineering-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-7",
+   "name": "Column Plan Before Data",
+   "summary": "Write a data dictionary for a lending library of games or tools, then build the sheet so that wrong entries are refused.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List six columns",
+      "For each write the type (text, whole number, date or yes-no), the allowed values and whether a blank is allowed"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set a drop-down for Condition with exactly four choices",
+      "Add a rule that the return date cannot come before the borrowed date"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Have a partner try ten bad entries, such as \"tomorrow\" in a date column",
+      "Write which got through"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Tighten the rules until all ten are refused",
+      "Walk a mentor through the dictionary column by column"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-8",
+   "name": "Messy Fifty Clean-Up",
+   "summary": "Clean one deliberately messy practice table each week and keep a change log good enough for someone else to repeat your work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Receive",
+     "do": [
+      "Have a partner take a fifty-row table of invented pets and hide twelve faults in it, such as \"Cat\", \"cat \" and \"CAT\"",
+      "Keep an untouched copy"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Sort each column to bring odd spellings together",
+      "Count the blanks",
+      "Use a count for each ID to catch duplicates"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write row, old value, new value and reason for every change",
+      "Mark an unknown as unknown instead of filling it in"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Compare with the partner's list of hidden faults",
+      "Aim for all twelve found and no good row harmed by week three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-9",
+   "name": "Pantry List Rescue",
+   "summary": "Take on the job of replacing your home's muddled pantry list with one clean table the whole family can add to.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Gather the shelf labels, old lists and packets",
+      "Write down every way one item is named, such as \"rice\", \"Rice\" and \"basmati\""
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose one name and one unit for each item, grams or count but not both",
+      "Make drop-downs for shelf and unit",
+      "Ask a parent to check the plan"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Enter thirty items",
+      "Merge duplicates only after looking at the shelf",
+      "Log each merge"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Teach two family members to add a row",
+      "Look again after a week and fix the rule behind any new mess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-hands-1",
+      "databases-and-data-engineering-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-10",
+   "name": "Needed or Nosy Form Edit",
+   "summary": "Help an adult who runs a club or event shorten its sign-up form so that it collects only what it will use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask the adult for the blank form only, never the filled-in ones",
+      "Copy its questions onto cards"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Ask what each answer is used for, who sees it and when it is thrown away",
+      "Make piles for needed, nice to have and nosy"
+     ]
+    },
+    {
+     "name": "Redraft",
+     "do": [
+      "Replace birth date with age group if that is all the event needs",
+      "Turn open questions into fixed choices"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give the adult the old and new forms side by side with a reason for each cut",
+      "Let the adult decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-heart-1",
+      "databases-and-data-engineering-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-015-11",
+   "name": "Public Table Field Trip",
+   "summary": "Visit a public library and use its catalog to see how a real collection tells one copy of a book from another.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look up",
+     "do": [
+      "Find a book with several editions and branch copies",
+      "Write the ISBN, call number and copy barcode for two of them"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Decide which number names the edition, which gives the place on the shelf and which names one physical copy",
+      "Ask a librarian to correct you, with a parent there"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Search one author spelled two ways",
+      "See whether the catalog joins them under one heading"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw a small table in which two copies of one book sit in two rows with different IDs",
+      "Show it to someone at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 15,
+     "can_dos": [
+      "databases-and-data-engineering-15-hands-2",
+      "databases-and-data-engineering-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-020-6",
+   "name": "Say It Before You Run It",
+   "summary": "Predict in plain words what twenty short SQL queries will return, then run each one and score your predictions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Load a small public or sample table into SQLite",
+      "Write or generate queries using SELECT, WHERE, ORDER BY, LIMIT and COUNT"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Before running each, write one sentence for what comes back",
+      "Guess the number of rows"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Compare",
+      "Underline the word you misread, such as AND for OR or a missing NOT"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do four a day until you call five in a row correctly",
+      "Include one with a mix of AND and OR without parentheses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 20,
+     "can_dos": [
+      "databases-and-data-engineering-20-head-2",
+      "databases-and-data-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-020-7",
+   "name": "Twenty Questions for a Table",
+   "summary": "Write a set of twenty tested queries that answer real questions about one public table of planets, birds or ball games.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Load",
+     "do": [
+      "With an adult's help, open a small table in SQLite or an online course's practice space",
+      "List its columns and types"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Go from choosing columns, to filters with BETWEEN, LIKE and IN, to sorting by two columns, to counting",
+      "Put each question above its query as a comment"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Work out three answers by hand from a printed copy",
+      "Hunt for the cause if one does not match"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have someone ask three new questions",
+      "Write each query while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 20,
+     "can_dos": [
+      "databases-and-data-engineering-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-020-8",
+   "name": "Blank Is Not Zero",
+   "summary": "Show a mentor how missing values change SQL answers, using one tiny table and six queries.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make a ten-row table of rainfall readings",
+      "Give it two NULLs and one true zero"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Write what COUNT(*), COUNT(rain), AVG(rain) and WHERE rain = NULL will each give",
+      "Run them and mark the surprises"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Use IS NULL to find the gaps",
+      "Explain why the average divides by eight, not ten"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the mentor hand you a claim such as \"it rained on every day we measured\"",
+      "Say plainly what the table does and does not support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 20,
+     "can_dos": [
+      "databases-and-data-engineering-20-hands-1",
+      "databases-and-data-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-020-10",
+   "name": "Referee the Robot Query",
+   "summary": "Act as the checker for five queries drafted by an AI tool and hand back a verdict on each with evidence.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Give the tool your table's column names, with made-up data only, and five plain questions",
+      "Save each query as written"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Put into words what each will return before running it",
+      "Mark the ones that seem to answer a slightly different question"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Make an eight-row table whose answers you know by counting",
+      "Run every query on it",
+      "Look hard at ties, blanks and the edges of dates"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write pass, fail or unclear for each with the row that proves it",
+      "Rewrite the failures and test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 20,
+     "can_dos": [
+      "databases-and-data-engineering-20-head-2",
+      "databases-and-data-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-020-11",
+   "name": "Club Records Question Desk",
+   "summary": "Answer five questions for a chess, garden or sports club from its own scores or harvest table, with no personal details in it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "With the club's leader, list five questions worth answering",
+      "Have the leader supply a file with names already replaced by numbers"
+     ]
+    },
+    {
+     "name": "Query",
+     "do": [
+      "Load it and write one query per question",
+      "Run a row count first and compare it with the number the leader expects"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "Look for an answer that seems too good, such as a plot that yielded ten times the rest",
+      "Ask before passing it on"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over a page with each answer and its query",
+      "Add anything the data cannot tell them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 20,
+     "can_dos": [
+      "databases-and-data-engineering-20-hands-1",
+      "databases-and-data-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-025-6",
+   "name": "Third Table for Many to Many",
+   "summary": "Design and create a three-table database for a band, theater or club in which one person can fill many roles and one role many people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fail first",
+     "do": [
+      "Try to store players and songs in two tables",
+      "Show where a list of names squeezed into one cell breaks a count"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Add a junction table with two foreign keys",
+      "Draw the diagram in crow's foot notation with one and many marked at each end"
+     ]
+    },
+    {
+     "name": "Create",
+     "do": [
+      "Write the CREATE TABLE statements with primary and foreign keys",
+      "Turn on foreign key checking if you use SQLite",
+      "Add sample rows"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Try to give a part to a player who does not exist and show the refusal",
+      "List every player for one song with a join"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 25,
+     "can_dos": [
+      "databases-and-data-engineering-25-head-1",
+      "databases-and-data-engineering-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-025-7",
+   "name": "Join Row Count Forecast",
+   "summary": "Practice joins by forecasting how many rows each will return, until the forecast is right ten times running.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a small authors table and a books table",
+      "Include one author who has no books and one book with no author"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Sketch the matching lines between rows on paper",
+      "Write the row count for an inner join and a left join",
+      "Run both"
+     ]
+    },
+    {
+     "name": "Group",
+     "do": [
+      "Add GROUP BY with COUNT and SUM",
+      "Explain why the author with no books shows 0 with COUNT of a column but 1 with COUNT(*)"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Keep a card for every wrong forecast with the row that fooled you",
+      "Retry it two days later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 25,
+     "can_dos": [
+      "databases-and-data-engineering-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-025-8",
+   "name": "Design Swap and Objection Hour",
+   "summary": "Present a linked-table design to two critics, take their strongest objection and bring back a changed diagram.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw a two- or three-table design for a real collection such as records or seeds",
+      "Write one reason for each table and key"
+     ]
+    },
+    {
+     "name": "Face it",
+     "do": [
+      "Have the critics ask for things it cannot do, such as two owners for one item",
+      "Write each objection without answering yet"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Decide which objections matter to the collection's real use",
+      "Change the design for at least one and say why another was left"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put the old and new diagrams side by side",
+      "Have a critic explain the change back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 25,
+     "can_dos": [
+      "databases-and-data-engineering-25-heart-1",
+      "databases-and-data-engineering-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-025-9",
+   "name": "Recipe Box Relational Rebuild",
+   "summary": "Turn a family's recipes into linked tables that can answer what to cook with what is in the house.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask the family's cooks for the questions they really have, such as which dishes use up spinach",
+      "Choose ten recipes"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Separate Recipes, Ingredients and a linking table that holds amount and unit",
+      "Store each ingredient name once only"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Enter the ten",
+      "Write a join that lists a full recipe and a grouped query that counts how many recipes use each ingredient"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Let the cook choose three ingredients and get a ranked list of dishes",
+      "Fix one thing they found awkward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 25,
+     "can_dos": [
+      "databases-and-data-engineering-25-hands-1",
+      "databases-and-data-engineering-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-030-6",
+   "name": "Constraint Wall Attack Test",
+   "summary": "Build a small club database whose constraints refuse twenty bad rows that a partner throws at it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use NOT NULL, UNIQUE, CHECK and FOREIGN KEY on at least three tables",
+      "Fill them with made-up members"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Beside each constraint write one bad row it should stop",
+      "Include one such as a loan returned before it was made"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Have a partner write twenty inserts, good and bad mixed",
+      "Run them and record accepted or refused with the error text"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Add a constraint for any bad row that got in",
+      "Show a mentor one kind of wrong fact that no constraint can catch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 30,
+     "can_dos": [
+      "databases-and-data-engineering-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-030-7",
+   "name": "Repeatable CSV Load Script",
+   "summary": "Load a public data set from CSV into a database with one script that gives the same result every time it is run.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scout",
+     "do": [
+      "Choose a weather, transit or census file of at least a thousand rows",
+      "Read its documentation",
+      "Note the encoding, date format and missing-value codes such as -999"
+     ]
+    },
+    {
+     "name": "Stage",
+     "do": [
+      "Load everything as text into a staging table first",
+      "Count the rows and compare with the file"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Convert types, turn -999 into NULL and move rows that fail into a rejects table with a reason",
+      "Number every step in the script"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Drop everything and run again",
+      "Show that the counts of loaded plus rejected rows equal the source both times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 30,
+     "can_dos": [
+      "databases-and-data-engineering-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-030-8",
+   "name": "Known Answer Test Bench",
+   "summary": "Make a bench of tiny tables with known answers and use it to judge ten AI-written queries.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "For one database, make a miniature copy of five to ten rows per table",
+      "Include a tie, a NULL, a duplicate name and a parent with no matching rows"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Work out the right result for ten questions by hand",
+      "Store it before asking for any query"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Run each AI-written query on the miniature",
+      "Mark it right, wrong or right by luck",
+      "Find the row that exposed each failure"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "For a query that passed by luck, add a row that breaks it",
+      "Keep the bench in a file that rebuilds from empty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 30,
+     "can_dos": [
+      "databases-and-data-engineering-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-030-9",
+   "name": "Club Database Built to Order",
+   "summary": "Deliver a small working database to a club, with saved queries that answer the questions its members agreed on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Meet the club leader and two members",
+      "Write down five questions in their words and get the leader to sign off on them"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Create the tables with constraints",
+      "Fill them with invented people only",
+      "Save each question as a named query or view"
+     ]
+    },
+    {
+     "name": "Demonstrate",
+     "do": [
+      "Run all five in front of the users",
+      "Change what they misread",
+      "Note any request you turned down because it needed private details"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write a one-page guide with the diagram, how to add a row and how to restore from a copy",
+      "Have the leader do all three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 30,
+     "can_dos": [
+      "databases-and-data-engineering-30-hands-1",
+      "databases-and-data-engineering-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-030-10",
+   "name": "Fake Folk Data Factory",
+   "summary": "Produce a realistic but wholly invented practice data set that other learners can use without touching anyone's private details.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "List the details a real clinic or school file would hold",
+      "Explain what could happen to a person if each one leaked"
+     ]
+    },
+    {
+     "name": "Invent",
+     "do": [
+      "Write a script or spreadsheet that makes 200 people from separate lists of first and last names",
+      "Use dates and phone formats that cannot belong to anyone real"
+     ]
+    },
+    {
+     "name": "Plant",
+     "do": [
+      "Hide ten documented faults for learners to find",
+      "Keep the answer key in a separate file"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand it to a class or study group with a note saying it is invented",
+      "Have one person finish the exercise and improve what confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 30,
+     "can_dos": [
+      "databases-and-data-engineering-30-heart-1",
+      "databases-and-data-engineering-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-6",
+   "name": "Buffer Pool From Scratch",
+   "summary": "Write a buffer pool manager with a replacement policy and pin counts that passes a test suite and beats plain file reads.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Fix a page size such as 4 KB",
+      "Draw the page table, frames, dirty flags and pin counts",
+      "Decide what happens when every frame is pinned"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Implement fetch, unpin, flush and evict with LRU or clock",
+      "Write a dirty page back before its frame is reused"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the course's tests or write your own for eviction order, concurrent pins and exhaustion",
+      "Check with a memory or race detector"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record the hit rate for a random and a repeated sequential scan",
+      "Explain why the scan floods LRU and what LRU-K changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-head-1",
+      "databases-and-data-engineering-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-7",
+   "name": "Slotted Page Autopsy",
+   "summary": "Open a real database file at the byte level and explain to a mentor how one page holds its rows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Create a small SQLite or PostgreSQL table of invented rows",
+      "Delete two and update one to be longer"
+     ]
+    },
+    {
+     "name": "Dissect",
+     "do": [
+      "Dump one page with a hex viewer or page inspection tool",
+      "Mark the header, slot array, free space and each cell using the documented file format"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Find what is left of the deleted rows",
+      "Show why slots let a record move inside its page without changing its address"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run vacuum and dump again",
+      "Account for every byte range that changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-8",
+   "name": "Join Three Ways Bake-Off",
+   "summary": "Implement nested loop, hash and sort-merge joins and find by measurement where each one wins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Write the page-read cost formula for each join for tables of M and N pages and B buffers",
+      "Mark the crossover points you expect"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Code all three against the same iterator interface",
+      "Include duplicate keys and a build side that will not fit in memory"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check that all three return the same multiset of rows on random inputs",
+      "Compare with an established engine"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Chart time and pages read against size, skew and memory",
+      "Say where the formula was wrong and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-hands-1",
+      "databases-and-data-engineering-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-9",
+   "name": "Pull the Plug Recovery Lab",
+   "summary": "Crash a toy or teaching engine at chosen moments and show that its write-ahead log brings it back to a correct state.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Work an ARIES example on paper through analysis, redo and undo",
+      "Include log sequence numbers and a checkpoint"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Add write-ahead logging to a small store",
+      "Make the log reach disk before the page and before commit is reported"
+     ]
+    },
+    {
+     "name": "Crash",
+     "do": [
+      "Kill the process at ten points, including halfway through undo",
+      "Restart after each and compare with the list of committed transactions"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain to a mentor what breaks if the log flush is skipped",
+      "Say what steal and no-force each demand of the log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-head-1",
+      "databases-and-data-engineering-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-10",
+   "name": "Star Schema for One Decision",
+   "summary": "Design and load a dimensional model that answers one reporting need for a course client or a public data set.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask the person who needs the report what decisions they make",
+      "State the business process and the grain of the fact table in one sentence"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Choose additive facts and conformed dimensions",
+      "Use surrogate keys",
+      "Decide which attributes need type 2 history"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Build it in a warehouse",
+      "Handle a late-arriving fact and a customer who moved",
+      "Reconcile totals to the source to the cent"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have the client answer three questions alone",
+      "Note one question the grain cannot answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-060-11",
+   "name": "Migration Pull Request Crew",
+   "summary": "Run a team project's schema for a month entirely through version-controlled migrations with careful review.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set a naming rule, one change per script, and a tested way back for each",
+      "Ban edits by hand on the shared database"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Make at least six migrations, including a column rename done as add, copy, switch and drop",
+      "Test each on a full copy with invented data"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Comment on every teammate's script for locks, defaults, lost data and names",
+      "Approve only what you have run"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Rebuild the schema from empty using the scripts alone",
+      "Compare it with the live one and explain any drift"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 60,
+     "can_dos": [
+      "databases-and-data-engineering-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-6",
+   "name": "Partition Game Day",
+   "summary": "Cut the network inside a replicated lab cluster and show a team exactly which promises it kept and which it broke.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "For a three- or five-node cluster, write what readers and writers on each side of a split should see at each consistency level",
+      "Seal the predictions before the test"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Drive a steady load of numbered writes",
+      "Isolate the leader, then a minority",
+      "Heal the network after several minutes"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Search the results for lost, repeated and stale values",
+      "Place each result against CAP and against latency in normal running"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Walk the team through the timeline",
+      "Agree on which setting suits one of its real systems and what its users would notice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-7",
+   "name": "Design Review Under Fire",
+   "summary": "Take a data platform design for one product or department through a formal review and record what changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Cover ingestion, storage, transformation, serving, security and cost in one document with a diagram",
+      "Estimate volume today and at ten times today"
+     ]
+    },
+    {
+     "name": "Alternate",
+     "do": [
+      "Describe two rejected options fairly",
+      "Put a monthly cost and a failure mode beside each"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Send it a week ahead",
+      "Have an operator, a security engineer and a user of the data question it",
+      "Answer in the document, not only aloud"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Record each decision with its reason and the sign that would reopen it",
+      "List the risks someone has agreed to accept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-8",
+   "name": "Dual-Write Move With a Way Back",
+   "summary": "Move a live pipeline or database to a new design in reversible stages and lose no rows.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the stages of expand, backfill, dual-run, switch and contract",
+      "Give every stage a check, a stop signal and a tested way back"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run the whole move on a copy",
+      "Time it",
+      "Go back once from the worst point"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Compare old and new by counts, checksums and sampled rows until differences are explained",
+      "Switch readers in small groups"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Keep the old path for an agreed time",
+      "Show the owner the reconciliation",
+      "Retire it and update the runbook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-9",
+   "name": "Definition Treaty Between Departments",
+   "summary": "Get two departments that report different numbers for the same thing to agree on one written, tested definition.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Take a disputed measure such as active customer",
+      "Trace both versions to source tables",
+      "Show the exact records that differ"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Bring the owners together",
+      "Settle grain, time boundary, exclusions and who may change it",
+      "Keep two named measures if there truly are two"
+     ]
+    },
+    {
+     "name": "Enforce",
+     "do": [
+      "Write the lineage, retention and access rules beside the definition",
+      "Turn it into code with tests that fail when it drifts"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "When a deadline tempts someone to skip the test, record who decided and what was published",
+      "Review it after a quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-10",
+   "name": "Cost Per Question Report",
+   "summary": "Work out what a data platform costs for each question it answers and present three changes that save money without hurting users.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Split a month's bill into storage, compute and transfer by team or pipeline",
+      "Label what cannot be assigned"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Find the tables nobody has read in ninety days",
+      "List the largest full scans and the jobs that run more often than anyone looks"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try partitioning, a coarser schedule or a retention rule on one workload",
+      "Record cost and response time before and after"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the owners three proposals with saving, risk and effort",
+      "Get a decision and a date for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-hands-1",
+      "databases-and-data-engineering-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-080-11",
+   "name": "Data Platform Rookie Workshop",
+   "summary": "Teach newer engineers to design a small platform by running a series of three hands-on sessions built on a flawed example.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write a believable design with six planted flaws",
+      "Include some such as a single point of failure, no deletion path and a time zone mix-up"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Cover partition keys and hot spots, replication lag, and retention, one per session",
+      "Have learners calculate before they discuss"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Let pairs find the flaws and redesign one part",
+      "Ask questions instead of giving fixes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have each pair defend its design to a guest reviewer",
+      "Keep the scores against a rubric and improve the weakest session"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 80,
+     "can_dos": [
+      "databases-and-data-engineering-80-head-1",
+      "databases-and-data-engineering-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-6",
+   "name": "Vendor Claim Stress Test",
+   "summary": "Test a data product's claims against your own workload and give leaders a recommendation they can act on without being engineers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the workload in numbers, such as queries at peak, data age and recovery need",
+      "Agree on the pass marks before seeing a demonstration"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run your ten hardest queries on realistic synthetic data",
+      "Include a node failure, a restore and an export of everything"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare three-year cost, skills, privacy terms and the cost of leaving",
+      "Keep staying put as a real option"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Write two pages with the risks in plain words",
+      "Answer leaders' questions",
+      "Record the decision and what would reverse it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-7",
+   "name": "Ghost Rows Across Three Systems",
+   "summary": "Trace a cross-system fault, such as events that vanish or totals that drift, to its cause using logs and metrics alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Bound",
+     "do": [
+      "State the fault as a number and a time window",
+      "Choose one identifier to follow from source to report"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Line up clocks",
+      "Count records at every handoff",
+      "Form one hypothesis at a time and write what would disprove it"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Reproduce the fault in a test system, such as a consumer that commits its position before it finishes writing",
+      "Fix it and rerun"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Add a reconciliation that alerts on the drift",
+      "Repair the damaged data",
+      "Have a peer check the case file from evidence to conclusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-8",
+   "name": "House Rules for Generated SQL",
+   "summary": "Set and enforce a team standard for reviewing SQL and pipeline code produced with AI tools.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Sample thirty recent changes with the team",
+      "Sort faults such as wrong grain, invented columns, silent NULL loss and missing filters on personal data"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a one-page standard covering tests required and who must review",
+      "State what data may never be pasted into a tool and how authorship is recorded"
+     ]
+    },
+    {
+     "name": "Automate",
+     "do": [
+      "Add linting, a plan-cost check and a small known-answer test to the build",
+      "Let a person decide the rest"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare escaped faults and review time a quarter before and after",
+      "Drop any rule that caught nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-9",
+   "name": "No, and Here Is Why Memo",
+   "summary": "Refuse or reshape a data request that would break privacy law or policy, in writing, with a lawful way to meet the need.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Examine",
+     "do": [
+      "Take a real or composite request, such as matching customer files for a new purpose",
+      "Write whose data it is, what they were told and which law or policy applies"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Get the privacy officer's or counsel's reading",
+      "Note what is settled and what is judgment"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Say no plainly in one page and name the rule",
+      "Offer aggregates, consent or a narrower extract"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Rehearse the talk with a mentor playing an impatient executive",
+      "Log the decision and where to appeal it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-heart-1",
+      "databases-and-data-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-10",
+   "name": "Six-Month Engineer Apprenticeship",
+   "summary": "Mentor a newer data engineer from supervised fixes to owning a system on call, with evidence at every stage.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Agree on three abilities to build, such as reading plans, leading a design and running an incident",
+      "Collect a sample of current work"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Meet weekly",
+      "Review the reasoning before the code",
+      "Hand over one harder problem each month and stay out of the keyboard"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Let them lead a design review and a restore drill while you sit silent",
+      "Debrief the same day"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare early and late work with them",
+      "Have another lead confirm they can own the system",
+      "Credit their work by name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-heart-1",
+      "databases-and-data-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-090-11",
+   "name": "Three-Year Map of One Domain",
+   "summary": "Write the architecture direction for one business area, tie it to real constraints and win agreement from the teams that must live with it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Interview the owners of every system in the area",
+      "Draw what exists, including the spreadsheets",
+      "Mark the parts nobody can safely change"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set a few principles with teeth, such as one owner per data set",
+      "Name what will be retired and in what order"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run the riskiest step as a small working slice with a team",
+      "Use its results to change the map"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Publish the first year's steps with owners and measures",
+      "Hold a quarterly review",
+      "Record exceptions with an end date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 90,
+     "can_dos": [
+      "databases-and-data-engineering-90-head-1",
+      "databases-and-data-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-6",
+   "name": "Reproduce a Systems Paper",
+   "summary": "Rebuild the central experiment of a database systems paper and report whether its result holds on your hardware and workload.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a recent paper from a conference such as SIGMOD, VLDB or CIDR with a claim you could use",
+      "Write its claim, baseline and hidden assumptions"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Run the authors' artifact or implement the core idea",
+      "Tune the baseline as hard as the new method"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Repeat runs and report spread",
+      "Vary skew, data size and thread count beyond the paper's figures"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write where it holds and fails and whether your problem fits",
+      "Share code and notes that let another person repeat every figure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-7",
+   "name": "Baseline Before Brilliance Thesis",
+   "summary": "Complete a master's thesis or capstone that builds a data system component and evaluates it against a strong baseline.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Write the question, the gap in prior work and the result that would prove you wrong",
+      "Get an adviser's approval"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Implement the smallest version that tests the idea",
+      "Keep a baseline running from the first week"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "Use a standard benchmark such as TPC-H or YCSB plus one real workload",
+      "Add an ablation that shows which part earns the gain"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the threats to validity before the committee finds them",
+      "Archive code, configuration and data so that the results can be rebuilt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-8",
+   "name": "Critical System, Zero to Reviewed",
+   "summary": "Design the complete data architecture of a system that people depend on and bring it through independent review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Require",
+     "do": [
+      "Agree on the recovery time, recovery point, availability and growth with the owner",
+      "Calculate what each one costs"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Cover the data model, regions, failover, backup isolation, encryption, retention, audit and deletion",
+      "Write a failure table with a response for every row"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run a load test at the projected peak and a full recovery exercise",
+      "Compare both with the targets"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have security, operations, privacy and an outside architect sign or object",
+      "Close each finding or record who accepted the risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-9",
+   "name": "People Behind the Rows Standard",
+   "summary": "Write a standard for how a team's data systems treat the people they describe, and teach it until the team applies it unprompted.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask privacy staff, support staff and willing users how data has harmed or failed people",
+      "Gather three anonymous cases"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set testable rules about purpose, minimum collection and correction",
+      "Add deletion that reaches backups and review of automated decisions"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run the team through a real design with the standard",
+      "Have them find the breach you planted",
+      "Revise what they misread"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Audit two systems a quarter later",
+      "Publish what fell short, including your own work, with dates for repair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-10",
+   "name": "Open Engine Contribution Trail",
+   "summary": "Carry one worthwhile change to an open-source database or data tool from discussion to accepted code and care for it afterward.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Read the contributor guide and a month of design talk",
+      "Choose a reported problem that you can reproduce"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Write the smallest useful change with its effect on correctness, speed and compatibility",
+      "Ask the maintainers before building"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Include tests, documentation and benchmark results",
+      "Answer review point by point and accept a no with grace"
+     ]
+    },
+    {
+     "name": "Tend",
+     "do": [
+      "Respond to reports on your change for two releases",
+      "Help one newcomer make a first contribution"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-head-1",
+      "databases-and-data-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-databases-and-data-engineering-100-11",
+   "name": "Architects' Case Seminar",
+   "summary": "Lead a semester-style seminar in which experienced engineers judge data architectures from evidence and set a shared standard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Curate",
+     "do": [
+      "Choose eight cases, half of them failures, with public post-incident reports or papers",
+      "Write the question each one forces"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Assign one person to defend and one to attack each week",
+      "Make everyone commit to a written prediction before the outcome is revealed"
+     ]
+    },
+    {
+     "name": "Distill",
+     "do": [
+      "Turn the arguments into a short decision guide",
+      "Give the conditions under which each rule fails"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Let two participants lead the last sessions",
+      "Review their judgment of an unseen design with an outside expert"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "databases-and-data-engineering",
+     "rung": 100,
+     "can_dos": [
+      "databases-and-data-engineering-100-heart-1",
+      "databases-and-data-engineering-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

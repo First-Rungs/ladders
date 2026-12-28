@@ -1,0 +1,168 @@
+{
+ "ladder": "ground-transportation-operations",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ground-transportation-operations-ready-for-a-transportation-job-7",
+   "name": "Which Order Closes That Job",
+   "summary": "Look up ten first jobs near vehicles and write for each which federal or state rule allows it, limits it or closes it to minors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Include forklift, powered hoist, delivery driving, riding on a loading truck, car wash, cart collecting and flagging",
+      "Add three jobs advertised near you"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "Use the Department of Labor's Hazardous Occupations Orders on motor vehicles and on power-driven hoisting",
+      "Use your state labor office's hours and permit page",
+      "Copy the rule's name"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Apply the stricter rule each time",
+      "Mark what the law says at 14, 16 and 18",
+      "Give the sheet to a parent or school counselor to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations",
+     "rung": "ready-for-a-transportation-job",
+     "can_dos": [
+      "ground-transportation-operations-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-ready-for-a-transportation-job-8",
+   "name": "Diesel Exhaust Fluid Sheet Hunt",
+   "summary": "Race yourself through three Safety Data Sheets until you can find the hazard, first aid and protective gear facts in under a minute each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get sheets",
+     "do": [
+      "Download with a parent the sheets for diesel exhaust fluid, windshield washer fluid and a lead-acid battery",
+      "Do not open the products",
+      "Number the 16 sections in the margin"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Find Sections 2, 4 and 8",
+      "Copy the signal word, the eye first aid and the glove type",
+      "Note which sheet has the worst hazard"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Take an unseen sheet and answer five questions aloud",
+      "Time each",
+      "Explain what the battery sheet says about acid and about gas"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations",
+     "rung": "ready-for-a-transportation-job",
+     "can_dos": [
+      "ground-transportation-operations-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-ready-for-a-transportation-job-9",
+   "name": "Would You Show Me First",
+   "summary": "Rehearse asking a supervisor about a hazard until you can be clear, polite and specific in three sentences.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Choose a forklift crossing a walkway, a request to back a van, a torn glove and a blocked exit",
+      "Write what you saw, why it worries you and what you are asking for"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have an adult answer as busy, joking or annoyed",
+      "Keep your voice level",
+      "End by repeating back what was agreed"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Record the sound and play it back",
+      "Cut every \"sorry\"",
+      "Choose the one you would use on a first day and say it cold a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations",
+     "rung": "ready-for-a-transportation-job",
+     "can_dos": [
+      "ground-transportation-operations-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-ready-for-a-transportation-job-11",
+   "name": "No to the Quick Favor",
+   "summary": "Face five pressured job requests in role play and refuse each one with a reason, an offer and a report afterward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Write cards such as move the forklift a few feet, ride on the forks, back the van, stand in the lane with a sign, skip the gloves",
+      "Shuffle them"
+     ]
+    },
+    {
+     "name": "Refuse",
+     "do": [
+      "Say no in the first sentence",
+      "Give the law or the hazard",
+      "Offer something you can do"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write the date, words and place as you would for your own record",
+      "Tell the adult playing your parent",
+      "Have a working adult judge whether each no would hold up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations",
+     "rung": "ready-for-a-transportation-job",
+     "can_dos": [
+      "ground-transportation-operations-4-head-1",
+      "ground-transportation-operations-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

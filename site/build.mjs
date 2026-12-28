@@ -27,6 +27,7 @@ import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
 import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
+import { loadWays, waysByRung, waysFor, waysSection } from './ways-to-climb.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -1018,6 +1019,7 @@ ${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
 <div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
 ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
 };
+const climbWays = waysByRung(loadWays(root));
 const canDosSection = (r, l) => {
   const cds = r.can_dos || [];
   const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
@@ -1180,7 +1182,7 @@ ${tableWrap(`<table class="stdtable"><tr><th scope="col">Standard or exam</th><t
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), ld: [rungLd(l, r, { summary: summaryOf(r), canDos: isRef ? [] : (r.can_dos || []).map((c) => c.text).filter(Boolean) }), ladderCrumbs(l, r.title)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${rungHead(l, r)}${isFirstJob(l, r.rung) ? `<p class="firstjob">${ui('first-job', 20)}<span><b>First job.</b> ${esc(firstJobText(l))} <a href="/glossary/#first-job">About first jobs</a></span></p>` : ''}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
 ${nav}
-${refTable}${canDos}${tell}${extra}${safety}${credentials}${ways}
+${refTable}${canDos}${tell}${extra}${safety}${credentials}${waysSection((r.safety || []).length ? [] : waysFor(climbWays, l.id, r.key), { esc, accordion, plural })}${ways}
 <p class="helpline">${ui('contribute', 20)}<span>Something wrong? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a> · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
 <p class="vh" id="copy-status" role="status" aria-live="polite"></p>
 <script>${RUNG_JS}</script>` }));
@@ -1356,7 +1358,8 @@ ${adoptWays()}
 <h2 id="made">How every ladder is made</h2><ol class="steps">${MADE_STEPS.map(([, label, , long]) => `<li><b>${label}.</b> ${long}</li>`).join('')}</ol>
 <p>${REVIEW_LINE} So far: ${n(ladders.length)} ladders and ${n(canDoCount)} can-dos.</p>
 ${articleList.length ? `<h2 id="articles">Articles</h2><p>What reaching 100 opens up, field by field: the jobs, pay and growth at the top of a ladder, and how AI is changing the first rungs. Every number links to its source.</p><ul class="artlist">${articleList.map(articleItem).join('')}</ul>` : ''}
-<h2>What's not in the standard</h2><p>Lessons, activities and curricula. Families, schools, clubs, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
+<h2 id="ways-to-climb">Ways to climb</h2><p>Many rungs list activities that practice their can-dos. They sit beside the standard and are not part of it: finishing one does not confirm a can-do, and any other way of learning it counts the same. They are drafts, written and checked with AI and not yet reviewed by experts. Rungs with a Safety Gate or a parent note have none until a qualified person has reviewed them.</p>
+<h2>What's not in the standard</h2><p>Lessons and curricula. Families, schools, clubs, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
 
 // ---------- /parents/, /mentors/, /programs/: one page per audience (docs/SITE-PLAN.md), built from the ruled audience text ----------
 // Each page reuses the /how-it-works/ text and links to tools that already exist; no new claims.
@@ -2015,6 +2018,7 @@ const GLOSSARY = [
   ['ladder', 'Ladder', 'A sequence of rungs that describes what a person can do in one field or skill, from the first step to mastery. Every ladder is a <a href="#field-ladder">field ladder</a> or a <a href="#skill-ladder">skill ladder</a>, and is authored or a <a href="#reference-ladder">reference ladder</a>.'],
   ['rung', 'Rung', 'One step on a ladder. On a field ladder a rung is a number from 0 to 100; on a skill ladder it is a named step. Each rung has its own page with a summary, its <a href="#can-do">can-dos</a>, evidence, what it looks like, signs of "not yet", safety notes, credentials and ways to learn.'],
   ['can-do', 'Can-do', 'One observable statement of what the learner can do at a rung. Every can-do begins with "Can", can be answered yes or no by watching or asking, and carries a permanent ID (for example <code>leadership-50-hands-2</code>) and a one-line description of how a mentor checks it.'],
+  ['way-to-climb', 'Way to climb', 'An activity that practices one or more of a rung\'s <a href="#can-do">can-dos</a>. It is guidance beside the standard: finishing one confirms nothing until someone checks the can-do.'],
   ['facet', 'Facet: Head, Hands, Heart', 'The three aspects every rung covers. <strong>Head</strong>: what the learner knows. <strong>Hands</strong>: what the learner can do. <strong>Heart</strong>: how the learner carries it, meaning character, judgment and care for others. Every rung has at least one can-do in each facet.'],
   ['field-ladder', 'Field ladder', 'A ladder the size of a working life. It always runs from 0 (knows nothing) to 100 (<a href="#mastery">master level</a>), with a rung at least every 10 and finer rungs where a step is too large.'],
   ['skill-ladder', 'Skill ladder', 'A short ladder of three to five named rungs: one skill within a field. Each skill ladder counts toward a rung of a field ladder, so the climb toward mastery never starts over.'],

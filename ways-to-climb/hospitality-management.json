@@ -1,0 +1,2054 @@
+{
+ "ladder": "hospitality-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hospitality-management-000-3",
+   "name": "Guest of the Day",
+   "summary": "The learner takes care of one family member as if they were a guest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Greet and ask",
+     "do": [
+      "Offer a seat and a drink of water",
+      "Find out what would make them comfortable"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask what felt welcoming",
+      "Do it for a real visitor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 0,
+     "can_dos": [
+      "hospitality-management-00-hands-1",
+      "hospitality-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-000-4",
+   "name": "Ready for Company",
+   "summary": "The learner gets a room ready so a visitor feels expected.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think and prepare",
+     "do": [
+      "Name what helps you feel at home",
+      "Clear a seat",
+      "Put out something nice"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Sit there yourself",
+      "Fix what's missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 0,
+     "can_dos": [
+      "hospitality-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-000-5",
+   "name": "Hello, New Neighbor",
+   "summary": "The learner goes with an adult to say a friendly hello to someone they don't know well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and greet",
+     "do": [
+      "Choose the person with a parent",
+      "Say your first name",
+      "Ask one easy question"
+     ]
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Learn their name",
+      "Greet them again another day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 0,
+     "can_dos": [
+      "hospitality-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-000-1",
+   "name": "The Welcome Spot",
+   "summary": "The learner sets up a welcome spot near the door, with a cleared seat, a cup and water ready, and a welcome sign they made. The next visitor is greeted there and offered a seat and a drink.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "What feels welcoming",
+     "do": [
+      "Remember a time you visited someone and say what made you feel glad you came",
+      "Tell a grown-up three things that help a guest feel welcome, like a smile, a seat or a drink",
+      "Draw one of the three things"
+     ]
+    },
+    {
+     "name": "Build the welcome spot",
+     "do": [
+      "Pick a seat near the door or in the main room and clear it off",
+      "Make a welcome sign with paper and crayons and put it where a visitor will see it",
+      "With a grown-up, choose a cup and a jug of water that you are allowed to carry"
+     ]
+    },
+    {
+     "name": "Welcome a visitor",
+     "do": [
+      "Practice on a family member who knocks and pretends to be a visitor",
+      "When a real visitor comes and a grown-up has opened the door, say hello and show them the seat",
+      "Ask if they would like a drink of water and bring it with two hands",
+      "Afterwards, tell your grown-up what you think helped the visitor feel welcome"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 0,
+     "can_dos": [
+      "hospitality-management-00-head-1",
+      "hospitality-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-000-2",
+   "name": "Three Friendly Hellos",
+   "summary": "The learner learns a four-step greeting and uses it with three real visitors they do not know well, telling a grown-up after each visit what went well. At the end they show the whole greeting to someone in the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the four steps",
+     "do": [
+      "Learn the steps: look up, smile, say hello and your name, offer a seat or a drink",
+      "Practice the steps on a row of soft toys",
+      "Practice on a family member who pretends to be a shy visitor"
+     ]
+    },
+    {
+     "name": "Three real hellos",
+     "do": [
+      "Make a hello page with space for three visits",
+      "Greet a visitor you do not know well, with your grown-up beside you, after the grown-up has opened the door",
+      "Offer the visitor a seat or a drink of water",
+      "After each visit, draw or write on the page one thing the visitor said or did"
+     ]
+    },
+    {
+     "name": "Show the full greeting",
+     "do": [
+      "Show the four steps from start to finish to someone in your family",
+      "Say which step was hardest when the visitor was someone new, and what helped you stay friendly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 0,
+     "can_dos": [
+      "hospitality-management-00-hands-1",
+      "hospitality-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-010-1",
+   "name": "Host an Overnight Guest",
+   "summary": "For a real guest who is coming to stay, such as a grandparent, cousin or friend, the learner writes the needs list, gets the sleeping space ready, gives the house tour and checks on the guest during the stay. At the end the guest says how the stay went.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan for the stay",
+     "do": [
+      "Find out who is coming, for how many nights, and anything they need or cannot eat",
+      "Write a list of what a guest needs for a stay: a bed, a towel, a place for their bag, light, water, and meal times",
+      "Tick off what your home already has ready and circle what you still need to sort out"
+     ]
+    },
+    {
+     "name": "Ready the room",
+     "do": [
+      "Clear a space for the guest's bag and clothes",
+      "Make the bed with clean sheets, with help only for the heavy parts",
+      "Set out a towel, a glass for water and a small welcome note",
+      "Walk through the room as if you were the guest and fix one thing you notice"
+     ]
+    },
+    {
+     "name": "Welcome, tour and check in",
+     "do": [
+      "Greet the guest, carry what you can and show them their room",
+      "Give a house tour: the bathroom, the light switches, where to find water and when meals happen",
+      "Check on the guest each morning and each evening and ask if they need anything",
+      "Do what they ask, or tell them kindly who can help, then ask them at the end what made the stay good"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-head-1",
+      "hospitality-management-10-hands-1",
+      "hospitality-management-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-010-2",
+   "name": "The Guest Guide Folder",
+   "summary": "The learner makes a guest guide to their own home, with a hand-drawn map, how things work, meal times and quiet times, and a welcome page. It lives in the guest space and is tested on a real visitor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what guests wonder",
+     "do": [
+      "Ask two people who have stayed in someone else's home what they did not know and were shy to ask",
+      "Walk through your home and list the things that work in a tricky way, like a stiff tap or a hidden light switch",
+      "Pick the eight most useful things for a guest to know"
+     ]
+    },
+    {
+     "name": "Make the folder",
+     "do": [
+      "Draw a simple map of your home with the guest's room, the bathroom and the kitchen marked",
+      "Write a page on how things work and a page on meal times and quiet times",
+      "Write a welcome page that says what the guest may help themselves to without asking"
+     ]
+    },
+    {
+     "name": "Test it on a visitor",
+     "do": [
+      "Give the folder to a visitor and ask them to find the bathroom and a glass of water using only the folder",
+      "Ask what was missing or confusing and fix it",
+      "Show the finished folder to your family and put it where the next guest will find it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-head-1",
+      "hospitality-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-010-3",
+   "name": "Host of the Season",
+   "summary": "For one season the learner is the family's host. Every time someone visits, they welcome them without being asked, check on them part way through, and write what they learned in a small guest notebook.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the host job",
+     "do": [
+      "Keep a grown-up nearby",
+      "Agree as a family that you are the host for every visit this season",
+      "Write your host routine: welcome at the door, coats and bags, a seat, a drink, a check-in half way",
+      "Start a guest notebook with a page for each visitor"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Host every visit",
+     "do": [
+      "Once a grown-up has opened the door, start your routine before anyone reminds you",
+      "Check in half way through each visit and ask if they need anything",
+      "Do what the visitor asks if you can, or fetch the person who can",
+      "Write one line in the notebook after each visit: who came, what they liked, what they asked for"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Read back through the notebook, find a visit where you started your routine without a reminder, and say what helped",
+      "Use the notebook to get one thing ready ahead of time for a visitor who is coming back",
+      "Show the notebook to your family and tell the story of one check-in where you fixed something for a guest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-hands-2",
+      "hospitality-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-010-4",
+   "name": "Ready a Room for Visiting Family",
+   "summary": "When relatives are coming to stay at a grandparent's or another relative's home, the learner helps that household get the guest room ready, with the relative or parent working beside them. The room is ready, with a short list of what the guests will need left by the bed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask what the guests need",
+     "do": [
+      "Ask the relative who is coming, for how long, and anything the guests cannot eat or need help with",
+      "Write a list of what the guests will need for the stay"
+     ]
+    },
+    {
+     "name": "Ready the room together",
+     "do": [
+      "With the relative beside you, clear space for bags and clothes and make the bed, leaving heavy lifting to two people or a grown-up",
+      "Dust with a dry or damp cloth only, and leave any cleaning products to the grown-ups",
+      "Set out towels, a glass for water and a night light if the room is dark"
+     ]
+    },
+    {
+     "name": "Walk it as a guest",
+     "do": [
+      "Walk from the front door to the room and the bathroom as if you had never been there, and fix one thing that would confuse a guest",
+      "Show the relative the room and the list, and change anything they ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-head-1",
+      "hospitality-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-010-5",
+   "name": "Notice the Hotel Welcome",
+   "summary": "On a family stay at a hotel, inn or guesthouse, the learner notices everything the hosts have ready before a guest asks, and asks the front desk one question with a parent beside them. They come home with a list of ideas to use for the next guest at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrive and notice",
+     "do": [
+      "From the door to the room, write or draw everything the hosts had ready before you asked",
+      "With your grown-up, find the exit route from your room before you unpack"
+     ]
+    },
+    {
+     "name": "Ask one question",
+     "do": [
+      "With your grown-up beside you, ask someone at the front desk what guests ask for most",
+      "Write down the answer"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Make a list of three ideas from the stay that would help a guest at your home",
+      "Use one idea for the next visitor and tell your family how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-head-1",
+      "hospitality-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-040-6",
+   "name": "Rate Code Decoder",
+   "summary": "Build a one-page decoder of rates, room types and policies and use it to quote twenty bookings without an error.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List flexible, prepaid, member, group, corporate and government rates",
+      "Write what each includes, who qualifies and when it can be canceled"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw each room type with bed, view and access features",
+      "Note which upgrades cost the hotel little and which displace a sale"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the front office manager give you twenty requests",
+      "Quote total with taxes and fees",
+      "Correct any quote that hides a condition"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 40,
+     "can_dos": [
+      "hospitality-management-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-040-7",
+   "name": "Complaint to Closed File",
+   "summary": "Own six real guest complaints from first word to follow-up and leave a record another agent could act on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear it",
+     "do": [
+      "Stop typing, listen and repeat the problem",
+      "Ask what would put it right",
+      "Tell them when you will be back"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Choose repair, room move, credit or manager help inside your authority",
+      "Match it to the harm and not to the volume of the voice",
+      "Keep the promised time"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Call the guest or speak at the desk after the fix, and never go alone into a room with a guest present",
+      "Record fact, cause, action and cost",
+      "Look for repeats by room or shift and report one pattern"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 40,
+     "can_dos": [
+      "hospitality-management-40-hands-1",
+      "hospitality-management-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-040-9",
+   "name": "Patience Under the Third Complaint",
+   "summary": "Train yourself to stay warm with the third difficult guest in a row, using timed role-plays and your own warning signs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know your tells",
+     "do": [
+      "Ask family or coworkers what your face and voice do when you are annoyed",
+      "Choose one physical reset, such as both feet flat and one slow breath"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Take three angry guests in ten minutes",
+      "Greet the next as if no one came before",
+      "Say what you can do before what you cannot"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Listen to a recording made with everyone's consent",
+      "Count interruptions and sighs",
+      "Repeat weekly until a listener cannot tell which guest came third"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 40,
+     "can_dos": [
+      "hospitality-management-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-040-10",
+   "name": "Walked Guest Table Drill",
+   "summary": "Teach a front office team what to do when the hotel is overbooked and a guest with a confirmed room must be moved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the property's policy",
+      "Write one case at eleven at night with a tired family and one with a guest who uses a wheelchair"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Cover the order of choice, a comparable accessible room, transport, a call home, cost and a written apology",
+      "Have staff say the news in two sentences"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run both cases against the clock",
+      "Mark missed steps",
+      "Send the manager one change that would keep people from being moved at all"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 40,
+     "can_dos": [
+      "hospitality-management-40-head-1",
+      "hospitality-management-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-040-11",
+   "name": "Front Desk Handoff Walk",
+   "summary": "Follow three ordinary guest requests through housekeeping, engineering and the restaurant, as an observer, and find where the front desk loses them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask each manager",
+      "Stay with a staff member",
+      "Do not enter an occupied room"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Note the time each request was made, received, started, done and confirmed",
+      "Copy the words used at each handoff"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Draw the path",
+      "Choose one missing confirmation or unclear phrase",
+      "Try the new wording for a week",
+      "Compare completion times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 40,
+     "can_dos": [
+      "hospitality-management-40-head-1",
+      "hospitality-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-6",
+   "name": "Rooms Per Hour Reality Check",
+   "summary": "Build a housekeeping and front office staffing model that turns tomorrow's arrivals into hours, posts and room release times.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Use recent records and staff input for checkout rooms, stayovers, suites and public areas",
+      "Do not set the pace from the fastest person"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Combine departures, stayovers and early arrivals",
+      "Add inspection, breaks and laundry limits",
+      "Show when the first rooms can be sold as ready"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare with five real days",
+      "Ask a room attendant what the sheet ignores",
+      "Correct times that would push people to skip steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-head-1",
+      "hospitality-management-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-7",
+   "name": "Ten Minute Pre-Shift Lineup",
+   "summary": "Lead a pre-shift briefing every working day for three weeks and get it down to ten useful minutes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose one guest fact, one safety point, one menu or room change and one skill to try",
+      "Write who needs to act"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Start on time",
+      "Ask instead of reading",
+      "Have one person show the skill",
+      "Name yesterday's good work exactly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask two people mid-shift what they remember",
+      "Log which points were used",
+      "Cut anything nobody needed and have your manager watch the last one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-8",
+   "name": "Service Standard Walk Sheet",
+   "summary": "Inspect ten shifts against written service and safety standards and show that three repeated gaps have closed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write standards someone could see, such as a greeting within thirty seconds or dated food labels",
+      "Add safety checks, such as a clear fire exit and sanitizer strength on the maker's test strip"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Check early, at peak and near close",
+      "Note place, time and evidence",
+      "Fix urgent hazards at once with the trained person"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Find the cause, such as missing stock or an unclear job",
+      "Name an owner",
+      "Check three times before you call it fixed and have the department head verify"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-9",
+   "name": "Cross-Department Swap Day",
+   "summary": "Observe two departments that depend on yours for half a day each and settle three problems your team causes them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask the heads of housekeeping, kitchen, engineering or sales",
+      "Stay beside a trained worker and use no equipment"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note what arrives late, wrong or without warning from your department",
+      "Ask what they do to cover for it"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Agree on three changes with an owner and time",
+      "Report them at your team meeting",
+      "Ask both departments in two weeks whether life got easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-10",
+   "name": "Fair Schedule Referee",
+   "summary": "Run a season of schedules by published fairness rules and answer every complaint about them in writing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "With staff, agree on rotation of weekends, late closes followed by early opens, swaps and time-off requests",
+      "Check labor law and any union contract"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Count undesirable shifts, hours and changes per person",
+      "Look for favorites and for the quiet person who always says yes"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Explain any exception",
+      "Fix one unfair pattern each month",
+      "Ask staff to rate fairness without names and share the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-heart-1",
+      "hospitality-management-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-050-11",
+   "name": "Back Your Server Scenarios",
+   "summary": "Train shift leads to support a worker in front of a demanding guest without humiliating either one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Include a false claim of rudeness and a real staff mistake",
+      "Add unwanted touching and a guest demanding that someone be fired"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Practice hearing the worker first and taking over with one clear sentence",
+      "End service when conduct crosses the line"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Write what is checked, documented and said to the worker afterward",
+      "Have each lead run one case",
+      "Get the department head's approval"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 50,
+     "can_dos": [
+      "hospitality-management-50-heart-1",
+      "hospitality-management-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-6",
+   "name": "RevPAR and Food Cost Clinic",
+   "summary": "Calculate a week of occupancy, average rate, revenue per available room, food cost and labor cost and explain what moved each one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Divide rooms sold by rooms available and room revenue by rooms sold",
+      "Multiply the two to check revenue per available room",
+      "Use opening stock plus purchases minus closing stock for food used"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set each beside budget and last year",
+      "Separate change from rate, volume, waste and wage",
+      "Note one ratio that improved while profit fell"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain it to two supervisors with one example from their own area",
+      "Have the controller correct your worksheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-7",
+   "name": "Season Budget With Three Forecasts",
+   "summary": "Manage a department through a season with low, expected and high forecasts and labor that flexes before the money is gone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use bookings, events and past seasons",
+      "Write the staffing trigger for each level",
+      "Protect minimum staffing, training and breaks"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Reforecast each week",
+      "Explain gaps in hours, wage rate or productivity",
+      "Move spending early and in writing"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare forecast error by week",
+      "Show which decisions saved or cost money",
+      "Hand next season's manager a corrected base budget"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-8",
+   "name": "Guest Comment to Proven Change",
+   "summary": "Turn one hundred guest comments into one tested change and prove whether it worked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Code comments by cause and touchpoint, not only by score",
+      "Have a second person code twenty",
+      "Keep praise as well as complaints"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Choose a cause that is frequent and in your control, such as breakfast line time or shower drainage",
+      "Set a baseline and one test area"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare at least four weeks before and after with occupancy in mind",
+      "Ask staff what the change cost them",
+      "Keep, alter or stop it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-9",
+   "name": "Menu Engineering Matrix",
+   "summary": "Sort every item on one menu by popularity and contribution margin and defend five changes to the chef and controller.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Cost it",
+     "do": [
+      "Use exact recipe yields, trim, garnish and current invoices",
+      "Subtract food cost from price to get contribution margin"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Place items as stars, plowhorses, puzzles or dogs against the menu's own averages",
+      "Mark kitchen time and shared ingredients"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Reprice, resize, rename, move or remove five",
+      "Explain guest effect",
+      "Review sales mix and waste after four weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-head-1",
+      "hospitality-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-10",
+   "name": "Promises Ledger in a Lean Month",
+   "summary": "Keep a public list of commitments to guests and staff through a tight month and be honest about each one you cannot meet.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write every promise made, such as repair dates, days off, training, event extras and refunds",
+      "Add owner and date"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "When money gets tight, protect safety, pay, rest and written guest promises first",
+      "Cut your own nice-to-haves before theirs"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Speak to each affected person before the date passes",
+      "Offer a real new date or a clear no",
+      "Review kept, late and broken with staff each week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-060-11",
+   "name": "Supplier and Staff Table Visit",
+   "summary": "Visit a supplier with two frontline staff and find one change that improves both cost and the guest's experience.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a product with waste, complaints or poor delivery",
+      "Bring usage, defect photos and price history",
+      "Ask staff what they see that invoices do not"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Learn how grade, pack size, delivery time and handling affect the product",
+      "Watch from visitor areas only",
+      "Ask for trade-offs and not just a discount"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Test one change for two weeks",
+      "Measure yield, guest response and labor",
+      "Let the staff members present the result to the department"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 60,
+     "can_dos": [
+      "hospitality-management-60-hands-2",
+      "hospitality-management-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-6",
+   "name": "Read the P&L Line by Line",
+   "summary": "Explain a full year's profit and loss statement for a small hotel or restaurant and find the three levers that matter most.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Reorganize",
+     "do": [
+      "Put it into the lodging industry's uniform accounts or a standard restaurant format",
+      "Separate department profit, overhead, rent and debt"
+     ]
+    },
+    {
+     "name": "Test drivers",
+     "do": [
+      "Change volume, price, food cost, labor and utilities one at a time by five percent",
+      "Find break-even for a slow month"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Walk an owner through it without reading the lines aloud",
+      "Answer why profit and cash differ",
+      "Get your weakest answer checked by an accountant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-7",
+   "name": "Twelve Month Operating Plan",
+   "summary": "Run a small property for a year against one plan for money, safety, people and guest goals.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Map seasons, repairs, permits, inspections, hiring and cash low points",
+      "Choose two measures for each goal and who owns them"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold a weekly review and monthly close",
+      "Walk the property at different hours",
+      "Settle overdue safety items before cosmetic ones"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare results with the plan each quarter",
+      "Tell the owner what you misjudged",
+      "Finish with next year's plan built from this year's errors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-8",
+   "name": "Manager Hiring Audition",
+   "summary": "Hire one department manager through a structured audition that shows how they work and not only how they interview.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the first-year results, authority, budget and hardest part",
+      "Choose five behaviors to score before you read a resume"
+     ]
+    },
+    {
+     "name": "Audition",
+     "do": [
+      "Give each finalist a schedule, stock variance and staff conflict to solve",
+      "Use the same questions",
+      "Let future team members ask theirs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Score separately before discussion",
+      "Check work references",
+      "Set thirty, sixty and ninety day goals and review the hire against your scores"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-9",
+   "name": "Peak Week Staff Care Plan",
+   "summary": "Plan the property's busiest week around the team's rest, meals, breaks and family needs as carefully as around the guests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look back",
+     "do": [
+      "Find last year's overtime, sick calls, injuries, errors and guest complaints by hour",
+      "Ask staff what broke them"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Cap long runs of shifts",
+      "Schedule real meals and cover for breaks",
+      "Set up ride, childcare and swap requests early",
+      "Stop low-value services for the week"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Speak with every person midweek",
+      "Act on one problem the same day",
+      "Compare results with last year and thank people by what they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-10",
+   "name": "Slow Tuesday Experiment",
+   "summary": "Run four small tests to earn profit from the slowest day of the week without draining the staff or cheapening the name.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Study who already comes and who lives or works nearby",
+      "Estimate extra sales, food, labor and lost sales on other days"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try one offer for three weeks, such as a set menu, a maker's table or a midweek stay",
+      "Keep price, service and hours clear"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Use added profit, not covers or occupancy",
+      "Ask guests why they came",
+      "Keep one, change one and stop what fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-hands-1",
+      "hospitality-management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-070-11",
+   "name": "Open Book Owner's Tour",
+   "summary": "Trade tours with another small property owner and compare statements, department leadership and back-of-house habits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose someone who is not a direct rival",
+      "Sign or state what stays private",
+      "Swap percentages where exact figures are too sensitive"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Walk receiving, storage, laundry, desk and staff area with the owner",
+      "Keep clear of working equipment",
+      "Ask how department managers report trouble"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Compare labor, food, repairs and turnover with context",
+      "Copy one habit",
+      "Tell the owner in two months whether it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 70,
+     "can_dos": [
+      "hospitality-management-70-head-1",
+      "hospitality-management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-6",
+   "name": "Displacement Math for a Group",
+   "summary": "Decide whether a large property should accept one group booking by calculating what business it would push out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Estimate unconstrained demand by segment and night",
+      "Use booking pace, past pickup, cancellations and events"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Add group room, food and meeting profit",
+      "Subtract displaced guests, commissions, service cost and rebates",
+      "Test arrival a day earlier and later"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Accept, reject or counter with rate, dates and cutoff",
+      "Explain it to sales and revenue leaders",
+      "Compare with the real outcome later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-7",
+   "name": "Hundred Day Property Turnaround",
+   "summary": "Lead a large property or several units through a hundred-day plan toward two financial and two guest goals.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Spend the first two weeks with guests, staff, accounts and buildings",
+      "Separate symptoms from the few causes that drive them"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose four priorities",
+      "Give each a leader, money and date",
+      "Stop projects that compete",
+      "Review obstacles every week"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show gross operating profit, market share, guest and staff results against the start",
+      "Tell owners what improved, what did not and what will take longer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-8",
+   "name": "Robot, Chatbot or Human",
+   "summary": "Test one pricing, chat or service robot tool in a limited area and write the rules for when a person takes over.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Decide first",
+     "do": [
+      "Name the guest problem and the job it changes",
+      "Set limits on price, privacy, accessibility and safety",
+      "Ask staff what the vendor's demonstration skips"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare with current service for speed, accuracy, cost and guest effort",
+      "Try accents, disabilities, odd requests and an internet failure"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write human handoff in one step, owner, stop conditions and training",
+      "Decide keep, change or drop with staff in the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-hands-2",
+      "hospitality-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-9",
+   "name": "Distribution Cost Truth Table",
+   "summary": "Show the true net revenue of every booking channel at one property and defend a new channel mix.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List direct web, phone, online travel agents, wholesale, corporate and groups",
+      "Add commission, loyalty, marketing, card and labor costs"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate net rate and guest value by channel",
+      "Note cancellations, length of stay and spending",
+      "Check rate rules in each contract"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Move one slice of demand with a stated risk",
+      "Set a limit where you reverse course",
+      "Present to owner, revenue and sales leaders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-10",
+   "name": "Wellbeing Clause in the Strategy",
+   "summary": "Put measurable staff and guest wellbeing limits into a property's strategy and use them to change one major decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Review injury, turnover, overtime, noise, sleep and accessibility data",
+      "Meet night and contract workers during their own hours"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set limits, such as rest between shifts, room workload or hours of construction noise",
+      "Make breaches visible beside financial results"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Run one strategic choice through the limits",
+      "Alter the plan where it fails",
+      "Report the cost and benefit to owners and workers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-080-11",
+   "name": "Competitive Set Field Study",
+   "summary": "Visit five true competitors and rebuild your property's position from guest evidence and lawful market data.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Test whether guests really compare these properties",
+      "Include one new type of competitor",
+      "Use aggregated benchmark reports and never share future rates"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Walk public areas, buy one service and read recent guest reviews",
+      "Compare arrival, sleep promise, food, access, value and staff behavior"
+     ]
+    },
+    {
+     "name": "Position",
+     "do": [
+      "Write whom you will serve better, whom you will let go and what must be funded",
+      "Test the claim with ten guests before you print it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 80,
+     "can_dos": [
+      "hospitality-management-80-head-1",
+      "hospitality-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-6",
+   "name": "Portfolio Plan in Four Lenses",
+   "summary": "Build a one-year plan for a group of properties that compares money, guests, people and building condition without punishing unlike markets.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Group properties by type, market, age and stage",
+      "Choose fair measures, such as revenue index, profit flow-through, turnover and overdue repairs"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give each property a role, two priorities and an investment decision",
+      "Test the whole group against a drop in demand"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have two general managers attack the comparisons",
+      "Correct them",
+      "Present capital and support choices to the group's owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-7",
+   "name": "General Manager Operating Reviews",
+   "summary": "Lead several properties through their general managers with a monthly review that ends in decisions and not presentations.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get the same short report from each two days ahead",
+      "Ask for one forecast, one risk and one place they need help"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Spend most of the time on causes and choices",
+      "Separate the manager's control from market change",
+      "Leave with owner and date"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Visit and talk with staff on each property",
+      "Compare what you hear with the report",
+      "Track whether your help made the next month better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-hands-1",
+      "hospitality-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-8",
+   "name": "Managers in Waiting Program",
+   "summary": "Run a development program that moves department managers through real assignments to a general manager readiness panel.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Build it from the job's hardest decisions in finance, owners, people, sales, safety and buildings",
+      "Open selection beyond the obvious favorites"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Give each person a cross-property assignment, coach and acting general manager period",
+      "Require proof and not attendance"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Hold a panel with owner, peer, staff and finance views",
+      "Name the next gap",
+      "Report promotions, exits and performance after a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-9",
+   "name": "First Year GM Sunday Call",
+   "summary": "Mentor a new general manager through a hard first year with a protected weekly call that deals with the person before the property.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Decide what stays private and what cannot",
+      "Ask about family, sleep and the decision they are avoiding",
+      "Choose a time both can keep"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Use one live choice each week, such as a failing leader or an angry owner",
+      "Ask for options and consequences",
+      "Do not take the job back"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Every quarter look at confidence, relationships and results",
+      "Adjust your support",
+      "Finish with the new manager mentoring someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-10",
+   "name": "Owner Meeting Under Fire",
+   "summary": "Lead a simulated owner meeting for a property that missed profit, needs repairs and has a tired team, and leave with a funded plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write bridge figures from budget to actual",
+      "Rank repairs by life safety, income and brand",
+      "Bring three choices with cost"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Open with the miss and your part in it",
+      "Answer an owner who wants cuts only",
+      "Hold firm on law, pay and safety"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have two experienced executives play owner and critic",
+      "Get a clear decision, funding source and review date",
+      "Correct any number you defended wrongly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-head-1",
+      "hospitality-management-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-090-11",
+   "name": "Best Practice Transplant",
+   "summary": "Take one successful practice from a property to another with a visit led by the staff who invented it, and test whether it survives the move.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose a result that lasted at least six months, such as faster room release or lower turnover",
+      "Check it was not caused by season or staffing"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Bring frontline people from both properties",
+      "Let the hosts explain what failed first",
+      "List the conditions it needs"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Adapt it, run six weeks and compare with a similar property",
+      "Give inventors credit by name with consent",
+      "Stop it if local staff show it does harm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 90,
+     "can_dos": [
+      "hospitality-management-90-hands-1",
+      "hospitality-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-6",
+   "name": "New Property Type Thesis",
+   "summary": "Write and defend a master's-depth study that applies hospitality research to a new kind of property, such as senior living with hotel service or modular eco-lodging.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Review service quality, labor, demand and design studies",
+      "State which findings may not transfer",
+      "Interview future guests and workers with proper consent"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the concept, staffing, pro forma and guest path",
+      "Test sensitivity to rate, occupancy, construction and wages"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face an academic, an operator and an investor",
+      "Revise the assumption that fails",
+      "Publish or present the finding, not only the pitch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-7",
+   "name": "Executive Decision Lab",
+   "summary": "Create and teach a case-based course for leaders who run hotels and restaurants, using decisions with incomplete facts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write six cases on owners, service failure, wages, food safety, technology and expansion",
+      "Get permission and remove private details"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask for a decision before discussion",
+      "Make participants price it and speak to the worker affected",
+      "Use research to challenge habit"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Have each leader test one decision at work",
+      "Collect evidence after sixty days",
+      "Replace the case that changed nobody's practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-hands-2",
+      "hospitality-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-8",
+   "name": "Service After Automation Charter",
+   "summary": "Write a charter that keeps warm service and fair staff treatment at the center when automation changes the work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List tasks gained, lost and made harder",
+      "Meet affected staff before purchase",
+      "Mark the moments when guests most need a person"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Set rules on human help, data, pace, retraining, redeployment and shared savings",
+      "Include agency and night workers"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Apply it to one live tool",
+      "Survey guests and staff at three months",
+      "Publish breaches and what leaders did about them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-heart-1",
+      "hospitality-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-9",
+   "name": "Enterprise Year in Review",
+   "summary": "Lead several hospitality properties for a year and publish a review that puts financial, guest, staff and community results side by side.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree with owners on strategy, risk and minimum standards",
+      "Give each property room to act differently",
+      "Fix how results will be counted"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Move people and capital by evidence",
+      "Face the weakest property in person",
+      "Protect safety and pay during a downturn"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Explain failures and trade-offs in plain words",
+      "Have finance and staff representatives check the claims",
+      "Use questions from both to set the next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-hands-1",
+      "hospitality-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-10",
+   "name": "Hospitality School Exchange",
+   "summary": "Partner with a hospitality school to rebuild one part of its training around the jobs graduates really do.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Bring instructors, recent graduates, room attendants, cooks and managers together",
+      "Match lessons to first-year problems"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Write one module with a live brief, practice, feedback and fair paid placements",
+      "Give the school the right to criticize your company"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Teach it twice",
+      "Compare student skill, job retention and supervisor views",
+      "Leave the material open for other schools to adapt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-hands-2",
+      "hospitality-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hospitality-management-100-11",
+   "name": "Host the Hosts Retreat",
+   "summary": "Lead a yearly two-day retreat at which senior leaders do the serving, study their own operations and commit to one fair-work change each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask frontline staff to set the first topic",
+      "Choose three short research readings",
+      "Have leaders bring one uncomfortable staff or guest fact"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have leaders set tables, welcome and serve invited staff and families with a trained host in charge",
+      "Debrief what they failed to notice"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Each writes one change, cost and proof",
+      "Pair leaders as monthly partners",
+      "Publish kept and missed commitments before the next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hospitality-management",
+     "rung": 100,
+     "can_dos": [
+      "hospitality-management-100-heart-1",
+      "hospitality-management-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

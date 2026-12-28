@@ -1,0 +1,171 @@
+{
+ "ladder": "animal-training-and-care",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-animal-training-and-care-080-6",
+   "name": "One Specialty, Its Whole Rulebook",
+   "summary": "Write a practitioner's handbook to one animal training specialty with its laws, standards, methods and limits.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick assistance, detection, search, sport, shelter or zoo husbandry work",
+      "Collect the current standard, test rules and welfare guidance",
+      "Separate legal duties from common custom"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Trace selection, foundation, proofing, handler skill, maintenance and retirement",
+      "Give the pass criteria for one real test",
+      "Name frequent false claims"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Interview two specialists who use different approaches",
+      "Ask each to mark one error",
+      "Publish the corrected version to your team with review dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-training-and-care",
+     "rung": 80,
+     "can_dos": [
+      "animal-training-and-care-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-training-and-care-080-7",
+   "name": "Advice on Trial",
+   "summary": "Judge one popular piece of training advice each week and give clients or staff a fair, sourced correction.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Capture",
+     "do": [
+      "Quote the exact claim from a book, video or AI answer",
+      "Ask what result would prove it wrong",
+      "Identify the animal, setting and risk it leaves out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Find primary studies or a professional position statement",
+      "Check sample, comparison and welfare measures",
+      "Score it supported, partly supported, unsupported or harmful"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Write a three-sentence reply without ridicule",
+      "Have a colleague check whether the source says what you claim",
+      "Update old corrections when evidence changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-training-and-care",
+     "rung": 80,
+     "can_dos": [
+      "animal-training-and-care-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-training-and-care-080-10",
+   "name": "Feedback on the Teaching, Too",
+   "summary": "Mentor two junior trainers from recorded lessons until both can assess their own handling and client coaching.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose one handling goal and one teaching goal",
+      "Obtain consent for video",
+      "Decide how each trainer likes to receive correction"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Watch the same three minutes separately",
+      "Begin with the trainer's own view",
+      "Give one behavior to keep and one to change with a time stamp"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Compare first and sixth recordings with a shared scoring sheet",
+      "Let each junior review the other",
+      "Write what independent work you now support and what still needs watching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-training-and-care",
+     "rung": 80,
+     "can_dos": [
+      "animal-training-and-care-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-training-and-care-080-11",
+   "name": "Blind Hide, Honest Record",
+   "summary": "Design a detection or search training trial on paper that can tell true skill from handler cueing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Draw target, blank and distracting locations",
+      "Decide which people know the answers",
+      "Randomize positions and include trials with nothing to find"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Define hit, miss, false alert and correct rejection",
+      "Set search area and time",
+      "Plan how weather, order and an accidental cue will be recorded"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Feed twenty invented results into the score sheet",
+      "Have a detection specialist look for clues the team could use",
+      "Revise the design before any animal work is planned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-training-and-care",
+     "rung": 80,
+     "can_dos": [
+      "animal-training-and-care-80-head-1",
+      "animal-training-and-care-80-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

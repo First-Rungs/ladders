@@ -1,0 +1,1840 @@
+{
+ "ladder": "emergency-communications",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-emergency-communications-020-5",
+   "name": "Where Exactly Are You",
+   "summary": "The learner describes a spot so clearly that someone else can find it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and say",
+     "do": [
+      "Pick five places on a map",
+      "Use an address, cross street or landmark"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone point to it",
+      "Try again where they got lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 20,
+     "can_dos": [
+      "emergency-communications-20-hands-2",
+      "emergency-communications-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-5",
+   "name": "Radio Words That Work",
+   "summary": "The learner runs a radio check and message using correct procedure.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Say the steps for calling, talking and ending",
+      "Send three messages from different rooms"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Add noise",
+      "Make each message shorter and clearer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-head-1",
+      "emergency-communications-30-hands-1"
+     ]
+    },
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-1",
+   "name": "Find the Helpers",
+   "summary": "On a trip to a shop and a library with a grown-up, the learner hunts for the people who work there and could help if they got lost or scared. At the end they can point to the right helper in each place and say how they knew.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk about helpers",
+     "do": [
+      "Name the grown-ups you would go to for help at home and at school",
+      "Learn the clues that show someone works in a shop, such as a name badge, a uniform or standing at the till"
+     ]
+    },
+    {
+     "name": "Hunt for helpers",
+     "do": [
+      "In a shop, holding your grown-up's hand, point to three people who work there",
+      "In a library, find the desk where the helpers sit"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "Draw one helper from each place: home, school, the shop and the library",
+      "Show the drawings and say who you would go to in each place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-2",
+   "name": "I Know My Names",
+   "summary": "The learner learns to say their own full name and a parent's or carer's full name clearly, using a clapping song and a pretend helper game. At the end they say both names to a grown-up who is not family, with their parent beside them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the names",
+     "do": [
+      "Say your first and last name, and your grown-up's first and last name",
+      "Make up a clapping song or rhyme with both names in it"
+     ]
+    },
+    {
+     "name": "Practice with a pretend helper",
+     "do": [
+      "Play a game where a family member is a shop helper who asks 'What's your name? Who is your grown-up?'",
+      "Say the names loud and clear, three times a day for a week"
+     ]
+    },
+    {
+     "name": "Say them for real",
+     "do": [
+      "With your parent standing next to you, tell a friendly grown-up such as a librarian or a neighbor both names",
+      "Afterwards, tell your parent what you would say to a shop helper if you ever lost sight of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-3",
+   "name": "Call Out for a Grown-Up",
+   "summary": "In a playful afternoon of quick rounds, a teddy 'gets hurt' somewhere in the house or yard and the learner practices staying beside it and calling out loudly for a grown-up. At the end the learner can do it every time without leaving the teddy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Learn the rule: stay with the hurt one and shout for a grown-up",
+      "Practice your biggest, clearest 'Help, I need a grown-up' voice"
+     ]
+    },
+    {
+     "name": "Play the rounds",
+     "do": [
+      "Find the 'hurt' teddy hidden in a room and stay right next to it while you call out",
+      "Play five rounds in different rooms and the yard",
+      "Tell the grown-up who comes what happened to the teddy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-4",
+   "name": "My Helper Book",
+   "summary": "The learner makes a small picture book about who helps them: one page for each place they go, with the helper there, and a last page with their own full name and their grown-up's. At the end they can read the whole book aloud to their family or teacher.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the helpers",
+     "do": [
+      "Pick four places you go, such as home, school, a shop and a playground",
+      "Draw the grown-up you would go to for help in each place"
+     ]
+    },
+    {
+     "name": "Make the name page",
+     "do": [
+      "Write or copy your full name and your grown-up's full name with help",
+      "Staple the pages into a book and decorate the cover"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "Read your book to a family member, saying each helper and both names without looking",
+      "Put the book in your backpack"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-head-1",
+      "emergency-communications-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-5",
+   "name": "Spot the Helper First",
+   "summary": "For a whole season, every time the family arrives somewhere new, the learner's job is to spot the helper first and say who they would go to. At the end there is a count chart of places and a child for whom finding help is a habit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the habit",
+     "do": [
+      "Make a count chart for the fridge with a space for each outing",
+      "Agree the family rule: when we arrive somewhere, the learner spots the helper"
+     ]
+    },
+    {
+     "name": "Spot on every outing",
+     "do": [
+      "At each new place, point to the helper and say why you picked them",
+      "Now and then, say your full name and your grown-up's name as if telling that helper"
+     ]
+    },
+    {
+     "name": "Count up the season",
+     "do": [
+      "Add up your count at the end of the season",
+      "Tell the family which place had the hardest helper to spot and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-head-1",
+      "emergency-communications-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-020-1",
+   "name": "Draw Our Block Map",
+   "summary": "The learner walks the streets around home and draws a map with every street name, the cross streets and the landmarks a helper could spot. At the end the map hangs by the phone and the learner can describe five spots on it so a stranger could find them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Walk and note",
+     "do": [
+      "Walk the blocks around home with a grown-up, writing down every street sign",
+      "Note the landmarks, such as a school, a bridge, a big tree or a corner shop"
+     ]
+    },
+    {
+     "name": "Draw and check the map",
+     "do": [
+      "Draw the map with streets, names, cross streets and landmarks",
+      "Find the same area on a printed or library map and fix anything you got wrong"
+     ]
+    },
+    {
+     "name": "Describe five spots",
+     "do": [
+      "Have a grown-up point to five spots on your map",
+      "Describe each one using the nearest address, cross streets or landmark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 20,
+     "can_dos": [
+      "emergency-communications-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-020-2",
+   "name": "Eyewitness Report Drill",
+   "summary": "The family stages short pretend scenes, such as a fallen bike rider or a smoking toaster, and the learner has thirty seconds to give a calm, ordered report: what, where, who and what is happening now. At the end the learner has a report card template and five timed reports.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the report order",
+     "do": [
+      "Make a pocket card with four lines: what, where, who, what is happening now",
+      "Practice a slow breath before speaking"
+     ]
+    },
+    {
+     "name": "Report five scenes",
+     "do": [
+      "Watch each pretend scene the family acts out for a few seconds, such as a cold, unplugged toaster with a paper smoke cloud, never real smoke or fire",
+      "Give your report to a grown-up playing the call-taker within thirty seconds, in a calm, clear voice",
+      "Ask the family which report was clearest and why"
+     ]
+    },
+    {
+     "name": "Show your best report",
+     "do": [
+      "Do one last surprise scene with no card",
+      "Give the full report in order while staying calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 20,
+     "can_dos": [
+      "emergency-communications-20-hands-1",
+      "emergency-communications-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-020-3",
+   "name": "Cross Streets Scavenger Hunt",
+   "summary": "On a walk or ride through a nearby town center, the learner stops at each corner, names the cross streets and the closest landmark, and marks the spot on a paper map. At the end there is a marked map and a child who can say where they are anywhere on the route.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the route",
+     "do": [
+      "Pick a walking route of ten corners on a paper map with a grown-up",
+      "Make a list with a space for each corner's two street names and a landmark"
+     ]
+    },
+    {
+     "name": "Walk and mark",
+     "do": [
+      "At each corner, read the two street signs and name one landmark you can see",
+      "Mark each corner on the paper map with a number"
+     ]
+    },
+    {
+     "name": "Quiz at the end",
+     "do": [
+      "At three surprise stops, tell your grown-up exactly where you are as if telling a call-taker",
+      "Find each of those stops on your map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 20,
+     "can_dos": [
+      "emergency-communications-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-020-4",
+   "name": "Who Answers the Call",
+   "summary": "The learner finds out what a call-taker and a dispatcher do and which services they send, then makes a poster that shows the path from a call to help arriving. At the end the learner teaches it to a younger group and makes thank-you cards for the people who answer emergency calls.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out what they do",
+     "do": [
+      "Read a library book or a page a grown-up picks about emergency call-takers and dispatchers",
+      "List the services they send: police, fire, ambulance and others"
+     ]
+    },
+    {
+     "name": "Make and teach the poster",
+     "do": [
+      "Draw a poster that shows a call going in and help going out",
+      "Teach it in five minutes to younger siblings, cousins or a club, and answer their questions"
+     ]
+    },
+    {
+     "name": "Say thank you",
+     "do": [
+      "Make thank-you cards for the call-takers and dispatchers who serve your area",
+      "Drop them off with a grown-up at a local fire or police station to pass on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 20,
+     "can_dos": [
+      "emergency-communications-20-head-1"
+     ]
+    },
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-000-6",
+   "name": "Their Real Name, Not Mommy",
+   "summary": "Learn your grown-up's real first and last name and say it with yours to a shop helper while your grown-up stands beside you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Teach it",
+     "do": [
+      "Sing both full names to a tune your child knows",
+      "Ask who am I, and wait for your real name instead of Mommy or Daddy"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Tell your two names to a stuffed animal",
+      "Tell them to someone you love on the phone",
+      "Say them once in a loud voice and once in a soft one"
+     ]
+    },
+    {
+     "name": "Try the shop",
+     "do": [
+      "Find the worker with the name badge or at the checkout",
+      "Hold your grown-up's hand",
+      "Say your name and your grown-up's name so the worker can hear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 0,
+     "can_dos": [
+      "emergency-communications-00-hands-1",
+      "emergency-communications-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-6",
+   "name": "Alfa Bravo Readback Relay",
+   "summary": "Pass ten tricky messages by radio with the phonetic alphabet until every one comes back word for word.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the alphabet",
+     "do": [
+      "Make cards from Alfa to Zulu",
+      "Spell a street name and a license plate you made up, never your own",
+      "Say numbers one digit at a time"
+     ]
+    },
+    {
+     "name": "Relay",
+     "do": [
+      "Listen for a clear channel, then say who you are calling and who you are",
+      "Hold the button a second before you talk",
+      "Have the other person read the message back"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Write every message as sent and as received",
+      "Circle mix-ups such as fifteen and fifty",
+      "Send those again until all ten match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-head-1",
+      "emergency-communications-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-7",
+   "name": "Dead Spot Radio Map",
+   "summary": "Walk a park with a pair of family radios and map where the signal is clear, scratchy or gone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the bounds",
+     "do": [
+      "Choose a park with clear edges",
+      "Put an adult with each radio",
+      "Agree on one channel and a meeting place if contact is lost"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test ten spots",
+     "do": [
+      "Call the other station by name and give your spot number",
+      "Ask how do you hear me",
+      "Write clear, broken or nothing on the map"
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Shade hills, buildings and thick trees",
+      "Try a dead spot again from ten steps uphill",
+      "Show your family which two spots would make good radio posts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-hands-1",
+      "emergency-communications-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-8",
+   "name": "Out-of-Town Contact Plan",
+   "summary": "Make a one-page emergency plan with two meeting places and a faraway contact, then prove that everyone can use it from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one meeting place outside your door and one outside the neighborhood",
+      "Ask a trusted relative far away to pass messages",
+      "Decide who picks up whom from school"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "List numbers on paper, because phones die",
+      "Add medicines, pets and anyone who needs help moving",
+      "Make a wallet card for each person"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Ask each person three questions with the page turned over",
+      "Send the far contact one agreed text",
+      "Fix whatever anyone forgot and put a review date on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-9",
+   "name": "Net Control Treasure Hunt",
+   "summary": "Run the radio for a backyard treasure hunt as the one station that decides who talks next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the net",
+     "do": [
+      "Name each team",
+      "Make a check-in list",
+      "Explain clear channel, short words, over when you want an answer and out when you finish"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Call teams one at a time",
+      "Answer the urgent word break first",
+      "Send each clue once and make the team read it back"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Check every team in by name before you sign off",
+      "Count how often two people talked at once",
+      "Run a second hunt and cut that number in half"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-hands-1",
+      "emergency-communications-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-030-10",
+   "name": "Lights Out, Little Voices Calm",
+   "summary": "Lead a younger child through three pretend power outages so that they know the plan and stay calm.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Tell everyone that it is practice",
+      "Choose a time that is not bedtime",
+      "Keep flashlights ready and use no candles"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Get down to their eye level and speak slowly",
+      "Say what is happening and what comes next",
+      "Give them a job, such as holding the light or counting people"
+     ]
+    },
+    {
+     "name": "Get better",
+     "do": [
+      "Ask how their body felt",
+      "Try slow breaths blowing on a pretend soup",
+      "Run it on two more days and let them teach you the plan at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 30,
+     "can_dos": [
+      "emergency-communications-30-heart-1",
+      "emergency-communications-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-040-6",
+   "name": "Bake Sale Command Chart",
+   "summary": "Organize a bake sale on paper with the Incident Command System, then change commanders without losing control.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the chart",
+     "do": [
+      "Choose one incident commander",
+      "Add operations, planning, logistics and finance only if there is work for them",
+      "Keep three to seven people under any one leader"
+     ]
+    },
+    {
+     "name": "Add trouble",
+     "do": [
+      "Write a power cut, a lost child and an allergic reaction",
+      "Show who decides, who carries it out and who is told",
+      "Use plain words instead of codes"
+     ]
+    },
+    {
+     "name": "Transfer it",
+     "do": [
+      "Brief a new commander on situation, goals, people and hazards",
+      "Say clearly when command changes",
+      "Explain to a listener why nobody has two bosses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 40,
+     "can_dos": [
+      "emergency-communications-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-040-7",
+   "name": "Two-Minute Message Log",
+   "summary": "Keep written logs of six live events until a stranger could rebuild what happened and who was told.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the sheet",
+     "do": [
+      "Make columns for 24-hour time, from, to, message and action",
+      "Choose family game nights or team practices you attend",
+      "Get the adult in charge's yes"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write within two minutes of each message",
+      "Use the speaker's words and no guesses",
+      "Strike an error with one line and initial it"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have someone ask five questions from your log alone",
+      "Mark every answer that is missing",
+      "Keep going until two logs in a row answer all five"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 40,
+     "can_dos": [
+      "emergency-communications-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-040-9",
+   "name": "Say It Without the Name",
+   "summary": "Rewrite twelve radio messages so responders get what they need and bystanders learn nothing private.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Invent messages about a fall, a missing child, a sick teacher and a family argument",
+      "Mark what the helper must know now",
+      "Cross out names, diagnoses and gossip"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Use location, need and urgency",
+      "Move private details to a face-to-face talk or phone call",
+      "Keep each under ten seconds aloud"
+     ]
+    },
+    {
+     "name": "Be tested",
+     "do": [
+      "Have an event leader play a curious friend, a reporter and a parent who wants news",
+      "Send each to the right person",
+      "Have the leader check that all twelve still work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 40,
+     "can_dos": [
+      "emergency-communications-40-heart-1",
+      "emergency-communications-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-040-10",
+   "name": "School Drill Check-In Post",
+   "summary": "Run a check-in table at a planned school drill and account for every person on the list.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Meet the adult coordinator who will stay beside your post",
+      "Learn the drill's start and stop words",
+      "Make a sheet for present, absent and sent elsewhere"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Check people in by class or group",
+      "Radio totals, never names",
+      "Tell the coordinator at once when a count does not match"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Match the final count to the starting list",
+      "Return every sheet with names to the coordinator",
+      "Write two fixes for the next drill, such as a second line or bigger signs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 40,
+     "can_dos": [
+      "emergency-communications-40-hands-1",
+      "emergency-communications-40-hands-2",
+      "emergency-communications-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-040-11",
+   "name": "Net Log at the Fun Run",
+   "summary": "Serve as communications post for a community event and hand in a complete log at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Meet the named adult coordinator",
+      "Learn the command chart, course map and first aid location",
+      "Check battery, spare and channel"
+     ]
+    },
+    {
+     "name": "Operate",
+     "do": [
+      "Stay at the indoor or tented command post with the adult",
+      "Check each course post in every thirty minutes",
+      "Pass medical messages to the first aid lead first"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Confirm that every post has closed",
+      "Sign and time the last entry",
+      "Go over one slow message and one unclear one with the coordinator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 40,
+     "can_dos": [
+      "emergency-communications-40-hands-1",
+      "emergency-communications-40-hands-2",
+      "emergency-communications-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-6",
+   "name": "Where the Protocol Forks",
+   "summary": "Work twenty paper calls and mark the exact answer that changes the protocol, the priority or the units sent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write or borrow de-identified medical, fire and police cases",
+      "Include a fall that was a faint, smoke with someone inside and an argument with a weapon nearby"
+     ]
+    },
+    {
+     "name": "Work them",
+     "do": [
+      "Name the first card you would open and the answer that moves you to another",
+      "Mark scene danger before patient care",
+      "Write when the call-taker shares information with radio"
+     ]
+    },
+    {
+     "name": "Justify departures",
+     "do": [
+      "Find two cases that the script does not fit",
+      "State the policy that lets you depart and what you must document",
+      "Go over all twenty with a quality reviewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-7",
+   "name": "First Compression Clock",
+   "summary": "Coach a role-play caller through CPR on a manikin and cut the time from answer to first compression.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Use the center's telephone CPR script in a training room",
+      "Put a caller who has not heard it beside a manikin",
+      "Start the clock at the greeting"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask the awake and breathing-normally questions",
+      "Treat gasping as not normal",
+      "Get hands placed and count aloud between 100 and 120 a minute"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Mark time to recognize the arrest and time to first compression",
+      "Compare them with your center's goals",
+      "Run five more with a language barrier, an exhausted caller and an AED arriving"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-hands-1",
+      "emergency-communications-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-8",
+   "name": "Six Units, One Channel",
+   "summary": "Train on simulated radio traffic until you can say where six units are at any second without asking twice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the board",
+     "do": [
+      "List six units with status, location and time",
+      "Have a partner read overlapping traffic from a script",
+      "Write in the center's own status codes"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Answer in order of danger, not order of arrival",
+      "Repeat critical facts, such as address, weapon or trapped person",
+      "Start a status check when a timer ends"
+     ]
+    },
+    {
+     "name": "Freeze it",
+     "do": [
+      "Stop at a random moment and state each unit's status",
+      "Compare with the script",
+      "Finish when five freezes in a row are correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-9",
+   "name": "Hazard Flags Worth Trusting",
+   "summary": "Clean a batch of premise warnings so units get accurate information instead of old rumors.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull the batch",
+     "do": [
+      "Get the supervisor's approval for fifty old location notes",
+      "Record source, date and reason",
+      "Keep the work inside the center"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Verify each with the owning agency",
+      "Separate a hazard to responders from a label on a person",
+      "Remove or renew by policy"
+     ]
+    },
+    {
+     "name": "Prevent it",
+     "do": [
+      "Propose required fields and an expiry date",
+      "Report how many were wrong, outdated or duplicate",
+      "Have the supervisor spot-check ten"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-10",
+   "name": "Shift Sleep and Reset Plan",
+   "summary": "Run a season-long recovery plan for shift work and use peer support before you are worn down.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take a baseline",
+     "do": [
+      "Log sleep, caffeine, meals, mood and overtime for two weeks",
+      "Mark which shift change hits hardest",
+      "Share anything worrying with your own doctor"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Protect one dark, quiet sleep block",
+      "Set a caffeine cutoff",
+      "Take a real break after a hard call and say so"
+     ]
+    },
+    {
+     "name": "Use support",
+     "do": [
+      "Meet a peer supporter once while things are calm",
+      "Write the signs that mean call today",
+      "Review the log each month and change the plan with someone who will be honest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-070-11",
+   "name": "Ten of My Own Calls",
+   "summary": "Review ten of your own recordings through your center's quality process and correct one habit that shows up more than once.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose fairly",
+     "do": [
+      "Ask quality staff to pick ten across call types",
+      "Listen once without scoring",
+      "Keep the recordings in the center's system"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Mark protocol, address check, tone, notes and time to dispatch",
+      "Find what the responder needed sooner",
+      "Compare your marks with the reviewer's"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Write one habit as a behavior, such as talking over answers",
+      "Drill it for two weeks",
+      "Have ten new calls scored blind and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 70,
+     "can_dos": [
+      "emergency-communications-70-head-1",
+      "emergency-communications-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-080-6",
+   "name": "Score the Audio, Not the Software",
+   "summary": "Audit thirty calls that automated software already scored and report where its judgment cannot be used.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Draw calls across type, shift, accent and noise level",
+      "Hide the software scores",
+      "Work inside the center's confidentiality rules"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Listen to the entire call beside the protocol",
+      "Score what was said, not what the transcript claims",
+      "Mark every misheard address or missed question"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare item by item",
+      "List false faults separately from missed faults",
+      "Tell the manager which items need a human ear every time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 80,
+     "can_dos": [
+      "emergency-communications-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-080-7",
+   "name": "Three Raters, One Call",
+   "summary": "Lead calibration sessions until three reviewers score the same call the same way for the same reasons.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one plain call and one that is hard to judge",
+      "Have each reviewer score alone",
+      "Collect the scores before anyone talks"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Start with the item that differs most",
+      "Point to the standard's words and the audio time",
+      "Write a ruling where the standard is vague"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Score three new calls",
+      "Measure item agreement, not just totals",
+      "Repeat until the group meets the center's limit and publish the rulings to everyone who is scored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 80,
+     "can_dos": [
+      "emergency-communications-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-080-8",
+   "name": "Behavior, Standard, Next Step",
+   "summary": "Practice writing daily observation reports from recorded training calls until a trainee could act on every line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch the recording",
+     "do": [
+      "Note times and exact words",
+      "Rate against the center's anchors and not against yourself",
+      "Mark one strength you can prove"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State behavior, standard, effect and next practice",
+      "Delete words such as careless or bad attitude",
+      "Assign one drill for the next shift"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have an experienced training officer guess the drill from your report alone",
+      "Compare ratings",
+      "Rewrite until five reports in a row need no explaining"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 80,
+     "can_dos": [
+      "emergency-communications-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-080-9",
+   "name": "Simulator Steps for New Hires",
+   "summary": "Build a twelve-call simulation sequence that brings a new hire from a clean address to several emergencies at once.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map the skills",
+     "do": [
+      "List what a trainee must do before live calls",
+      "Put one new demand in each scenario",
+      "Leave the hardest combination for last"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Script caller facts, background sound, radio traffic and trigger points",
+      "Set pass standards that can be observed",
+      "Use invented addresses and disconnected training lines"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Run it with two recent trainees",
+      "Change any scenario that tests acting more than call-taking",
+      "Hand it over with an instructor guide and scoring sheets"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 80,
+     "can_dos": [
+      "emergency-communications-80-hands-1",
+      "emergency-communications-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-080-11",
+   "name": "Quiet Colleague Check-In",
+   "summary": "Practice noticing strain in colleagues and connecting them with support without playing counselor.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Take the center's peer support training",
+      "Read its limits on privacy",
+      "List changes to notice, such as sharp replies, missed breaks or silence after a hard call"
+     ]
+    },
+    {
+     "name": "Reach out",
+     "do": [
+      "Ask in private and name what you saw",
+      "Use open questions",
+      "Offer to walk with them to peer support, a supervisor or the assistance program"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Check back when you said you would",
+      "Get urgent help at once if someone may harm themselves",
+      "Once a month, ask the peer lead what you could do better without sharing private talk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 80,
+     "can_dos": [
+      "emergency-communications-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-6",
+   "name": "Go Dark, Keep Answering",
+   "summary": "Lead a planned exercise in which the floor loses its computers and moves to backup without losing a call.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with managers",
+     "do": [
+      "Get written approval and extra staff",
+      "Run it on spare positions so live calls stay untouched",
+      "Set the word that ends the exercise"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Hand out paper cards and status boards",
+      "Assign call-taking, police, fire and medical radio",
+      "Brief the backup center on active incidents in a set order"
+     ]
+    },
+    {
+     "name": "Account for it",
+     "do": [
+      "Match paper records to the simulated calls",
+      "Time how long each function was down",
+      "Fix the slowest handoff and have the manager approve the new checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-7",
+   "name": "Every Wire and Agreement",
+   "summary": "Map how the center's phones, location data, dispatch system, radio, power, staff and mutual aid depend on each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Interview technology, radio, training and neighboring agency staff",
+      "Draw every feed and its owner",
+      "Mark any single point that could stop service"
+     ]
+    },
+    {
+     "name": "Add the promises",
+     "do": [
+      "Attach each agreement's activation method, contact role and limits",
+      "Check dates and signatures",
+      "Note who pays or decides overtime"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Run three failures across the map",
+      "Ask a new senior telecommunicator to find the workaround in one minute",
+      "Store it under the center's security rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-8",
+   "name": "Staff the Busy Quarter Hour",
+   "summary": "Build an hourly staffing case from your center's real call pattern and its answer-time standard.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the data",
+     "do": [
+      "Pull a year of calls by quarter hour with answer time and handling time",
+      "Include radio seats and breaks",
+      "Remove test calls"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Use an Erlang calculation or simulation",
+      "Compare with the current national goal and local policy",
+      "Test sick calls and a storm night"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Show the hours most likely to miss the goal",
+      "Offer a schedule change before asking for more staff",
+      "Have dispatchers and the budget lead attack the assumptions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-9",
+   "name": "Debrief Without Blame",
+   "summary": "Lead a major-incident debrief that turns one timeline into changes that the supervisor can approve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the timeline",
+     "do": [
+      "Join recordings, dispatch entries and radio logs",
+      "Mark gaps and clock differences",
+      "Meet one-on-one with anyone hit hardest first"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask what was expected, what happened, why and what to change",
+      "Let the quietest position speak early",
+      "Keep emotional support separate from the performance review"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give three to five proposals with evidence, owner and cost",
+      "Include what worked",
+      "Return to the floor with the supervisor's answer on each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-10",
+   "name": "Fair Share of Hard Seats",
+   "summary": "Balance the heaviest positions and worst calls across a season so that the same people do not carry them all.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "List hours on each position, overtime, surge shifts and serious incidents",
+      "Let staff correct it",
+      "Keep health details out"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Set a relief trigger after a hard call",
+      "Pair a less experienced person with support, not a surprise",
+      "Explain any time the plan must bend"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare the spread each month",
+      "Ask staff privately whether it feels fair",
+      "Change one rule and show whether the load became more even"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-090-11",
+   "name": "Transfer Partner Visit",
+   "summary": "Visit a neighboring center and fix three problems that slow calls between you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Pull examples of slow or repeated transfers without private details",
+      "Read the mutual aid agreement",
+      "Ask the other center for its own list"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Watch how they verify address, announce a transfer and enter a shared incident",
+      "Match terms and unit names",
+      "Note which backup lines each side believes exist"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Agree on one transfer script and one overflow trigger",
+      "Have both managers approve them",
+      "Review twenty transfers later and report the change in time and repeated questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 90,
+     "can_dos": [
+      "emergency-communications-90-head-1",
+      "emergency-communications-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-6",
+   "name": "How Good Is That Blue Circle",
+   "summary": "Evaluate the center's wireless location data and tell the floor how far to trust the circle on the map.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use approved historical calls with a confirmed location",
+      "Record estimated position, uncertainty, building type and time to update",
+      "Place no test calls outside the official procedure"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Measure distance error and how often the true place fell inside the stated circle",
+      "Separate indoor, rural and high-rise calls",
+      "Check vertical location claims too"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare findings with the current federal rules and maker's claims",
+      "Write a floor guide that keeps verbal verification first",
+      "Have responders and staff challenge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-7",
+   "name": "Video to 911, Yes or Not Yet",
+   "summary": "Recommend whether to accept live video from callers, with rules for the people who would have to see it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Review pilots, research and legal duties",
+      "List calls where video could change the response and where it could delay it",
+      "Ask Deaf callers and disability advocates how they would use it"
+     ]
+    },
+    {
+     "name": "Set limits",
+     "do": [
+      "Decide who opens it, how it is stored, when it stops and how staff may decline",
+      "Include exposure to trauma in the staffing cost"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Test the rules in closed simulations",
+      "Name success, harm and stop measures",
+      "Give managers a yes, no or limited trial with your reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-head-1",
+      "emergency-communications-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-8",
+   "name": "Write the Call That Teaches",
+   "summary": "Design and lead four simulations that show a clear difference between following a script and understanding it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Begin with one protocol decision in each",
+      "Plant facts callers would reveal only when asked",
+      "Prepare branches for right, late and missed questions"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Brief the performers and protect telecommunicators from real emergency lines",
+      "Let mistakes develop until the planned pause",
+      "Have two judges score separately"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare scores with protocol and settle disagreements",
+      "Debrief with replay and one new attempt",
+      "Retire any scenario that fails to separate strong work from weak"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-hands-3",
+      "emergency-communications-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-9",
+   "name": "Faster Arrest Recognition Project",
+   "summary": "Lead a year-long project that improves cardiac arrest recognition or another key measure, and prove whether it worked.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose one measure with an exact start and stop",
+      "Gather a year of baseline cases",
+      "Add a balancing measure, such as wrong CPR starts"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Map the causes with floor staff",
+      "Test one change on one shift",
+      "Use a run chart rather than two averages"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Train every shift and track for six months",
+      "Report misses as openly as gains",
+      "Assign an owner and the point at which the project must be reopened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-10",
+   "name": "Bring Your Center's Numbers",
+   "summary": "Present a finished improvement to a professional meeting in a form that another center can copy or dispute.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get clearance",
+     "do": [
+      "Have managers and records staff approve data and audio use",
+      "Remove identifying details",
+      "State what your center's size and staffing may have changed"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Show problem, method, chart and cost in twenty minutes",
+      "Include the change that failed",
+      "Make a one-page adoption guide"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Rehearse for skeptical floor staff",
+      "Take questions with data in hand",
+      "Help one other center define its baseline and report back what differs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-communications-100-11",
+   "name": "Mentor Through the First Year",
+   "summary": "Mentor two newer telecommunicators for a year with goals that belong to them, not to their evaluation file.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set privacy, meeting rhythm and limits",
+      "Keep mentoring separate from discipline",
+      "Ask what kind of telecommunicator they want to become"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Replay approved calls together",
+      "Invite them to question your choices",
+      "Connect each to a position, class or committee that stretches them"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Ask what they now do without asking",
+      "Compare goals with real examples",
+      "Support one of them as they mentor someone newer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-communications",
+     "rung": 100,
+     "can_dos": [
+      "emergency-communications-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

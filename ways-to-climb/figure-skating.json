@@ -1,0 +1,3003 @@
+{
+ "ladder": "figure-skating",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-figure-skating-000-1",
+   "name": "Sock Skating",
+   "summary": "The learner slides in socks on a smooth, clear floor with a grown-up close and learns to bend the knees and glide.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clear a lane",
+     "do": [
+      "Hold both of a grown-up's hands",
+      "Move furniture and rugs",
+      "Wear long sleeves and pants"
+     ]
+    },
+    {
+     "name": "March and glide",
+     "do": [
+      "Take three small marches, then slide on two feet",
+      "Keep your knees soft"
+     ]
+    },
+    {
+     "name": "Make a show",
+     "do": [
+      "Add arms like an airplane",
+      "Bow at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-000-2",
+   "name": "Falling and Getting Up Game",
+   "summary": "The learner practices on carpet how skaters fall softly to the side and stand up again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it and get up",
+     "do": [
+      "With a grown-up beside you, bend low, sit to one side and tuck your fingers in",
+      "Go to hands and knees",
+      "Put one foot flat, then the other"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Do three calm falls and stands",
+      "Teach it to a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-000-3",
+   "name": "Watch the Ice Being Made Smooth",
+   "summary": "The family visits a rink to watch skaters and the resurfacing machine before anyone puts on skates.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check times",
+     "do": [
+      "Find a public session",
+      "Dress warmly"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "See how the ice changes after the machine",
+      "Find a skater who bends their knees"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Draw the rink",
+      "Say what you'd like to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-000-4",
+   "name": "Warm Clothes Checklist",
+   "summary": "The learner learns what to wear for the ice and gets dressed for it without help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a list",
+     "do": [
+      "Draw gloves, thin socks, helmet and layers",
+      "Check with the rink's advice"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Put it all on in order",
+      "Take off what's too hot"
+     ]
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Get the bag ready the night before",
+      "Check it against the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-000-5",
+   "name": "Cheer Squad for a Skater",
+   "summary": "The learner makes a sign and cheers for a skater the family knows, at practice or a show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a sign",
+     "do": [
+      "Write or draw something kind",
+      "Use big shapes"
+     ]
+    },
+    {
+     "name": "Learn when",
+     "do": [
+      "Ask when clapping helps",
+      "Stay quiet at the start"
+     ]
+    },
+    {
+     "name": "Cheer",
+     "do": [
+      "Wave the sign",
+      "Tell them what you liked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-005-3",
+   "name": "Snow Angel to Stand-Up Race",
+   "summary": "The family invents carpet games that practice low knees, quick stand-ups and marching.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Make three stations",
+      "Use cushions as goals"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Go for smooth, not fast",
+      "Help each other up"
+     ]
+    },
+    {
+     "name": "Pick",
+     "do": [
+      "Choose the best game",
+      "Play it before rink day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-005-5",
+   "name": "Lend a Hand on the Bench",
+   "summary": "The learner helps a friend or sibling get ready for the ice and finds the right place for everything.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and help",
+     "do": [
+      "Learn where to put shoes and guards",
+      "Keep walkways clear",
+      "Hold gloves and check helmets with a grown-up"
+     ]
+    },
+    {
+     "name": "Cheer",
+     "do": [
+      "Tell them one tip that helped you",
+      "Wait patiently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-5",
+   "name": "Ice Show Night",
+   "summary": "The family watches a local ice show and the learner spots basics hidden inside fancy skating.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and spot",
+     "do": [
+      "Choose a club show",
+      "Read the program",
+      "Find a glide, a turn, a crossover and a stop"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Create",
+     "do": [
+      "Make up your own thirty seconds on paper with only basics",
+      "Name it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-4",
+   "name": "Show Helper: Costumes or Music",
+   "summary": "The learner does a small helpful job for a club show, such as labeling costumes or timing music with an adult.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask what the show needs",
+      "Agree on time and any pay"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Label, time or sort carefully",
+      "Check your work twice"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Hand it over early",
+      "Ask how it was used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-040-3",
+   "name": "Test Session Volunteer",
+   "summary": "The skater helps run a test day by checking in skaters, playing music or carrying papers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Contact the test chair",
+      "Learn your job"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Be calm and quiet",
+      "Keep results private"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a judge what makes edges look strong",
+      "Share it with a friend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-040-4",
+   "name": "Adult and Teen Skaters Together",
+   "summary": "The skater meets skaters who started at different ages and learns why they keep going.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find them and talk",
+     "do": [
+      "Do this with a parent beside you",
+      "Ask the club about adult sessions",
+      "Ask three skaters what helped them past a hard patch"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a short piece for the club board",
+      "Get permission for names"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-2",
+   "name": "Strength and Flexibility Season",
+   "summary": "The skater follows an off-ice plan from a qualified trainer and tracks how it helps skating.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get a plan and train",
+     "do": [
+      "Tell the trainer your goals and past injuries",
+      "Follow it as written",
+      "Report pain"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have the trainer check balance, power and landings each month",
+      "Tell the trainer what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-3",
+   "name": "Judging Seminar or Trial",
+   "summary": "The skater learns how judges score by attending a session or trial-judging recordings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and try",
+     "do": [
+      "Read how elements and skating quality are scored",
+      "Score five programs",
+      "Compare with real marks"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Watch your own",
+      "Pick two easy gains"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-3",
+   "name": "Injury Prevention Check",
+   "summary": "The skater gets screened by a sports medicine professional and follows the advice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Screen",
+     "do": [
+      "Bring skates and a training log",
+      "Mention every ache"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Do the exercises",
+      "Adjust jump numbers with the coach"
+     ]
+    },
+    {
+     "name": "Recheck",
+     "do": [
+      "Go back on time",
+      "Update the log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-4",
+   "name": "Mind Skills for Competition",
+   "summary": "The skater practices breathing, cue words and a pre-skate routine until they hold on hard days.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Choose three cues",
+      "Time the routine"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Use it at every run-through",
+      "Add noise and delays only when practicing the routine off the ice"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Rate focus after events",
+      "Swap a cue that fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-100-1",
+   "name": "Senior Season Plan",
+   "summary": "The skater, coach and family plan a senior season with events, rest, study and costs.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick key events",
+      "List qualifying rules"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Set training blocks and school deadlines",
+      "Write the budget"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check it monthly",
+      "Change it when health needs it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-100-4",
+   "name": "Career on and off the Ice",
+   "summary": "The skater studies paths after competing and makes a plan with someone already doing the job.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Explore and shadow",
+     "do": [
+      "A parent arranges and approves the day",
+      "Compare coaching, shows, judging, medicine and study",
+      "Spend a day with one professional",
+      "Ask about pay and hours"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the training you'd need",
+      "Set the first step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-000-6",
+   "name": "Penguin Feet and Ice Shapes",
+   "summary": "Practice a skater's marching steps on a rug at home and draw the marks that skates leave on ice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Clear a rug",
+      "Show hands in front and knees soft",
+      "Stay within reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "March",
+     "do": [
+      "Put feet in a little V like a penguin",
+      "Take eight tiny steps",
+      "Bend down and touch your knees",
+      "Stand up again"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use a thick crayon to make a long glide, a wiggle and a circle",
+      "Follow each with one finger"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Show the grown-up which line would be a skater going straight",
+      "Say what goes on your head, hands and feet at the rink"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-005-6",
+   "name": "Who Goes Which Way at the Rink",
+   "summary": "Make a tabletop rink with paper skaters and use it to learn traffic, falling and getting-out rules before your next visit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "With a grown-up, look at the rink's own rules",
+      "Draw the oval, gate, boards and a center area",
+      "Add arrows for skating direction"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Slide paper skaters",
+      "Let one fall",
+      "Show how others go round and how the fallen one tucks fingers in and stands up"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show where a slow skater goes, where nobody stops",
+      "Point to who you call if someone is hurt"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Explain three rules to a new skater with your paper people",
+      "Take the board along and match it to the real rink from outside the boards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-010-6",
+   "name": "Swizzle Track Decoder",
+   "summary": "Learn to read the tracks of a two-foot glide, a swizzle, a one-foot glide and a snowplow stop from pictures and make a matching game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask a coach or use a skating book for clear track pictures",
+      "Draw each large with a thick marker"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Push two fingers like skates along each line",
+      "Feel the swizzle open and close",
+      "Make the stop wide with scraped lines"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Put a name or a picture beside each",
+      "Turn them over and find pairs"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have your coach draw one with a finger in the air or on paper",
+      "Name it and show the foot shapes standing on the floor in shoes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-015-1",
+   "name": "Two Edges Under One Blade",
+   "summary": "Build a paper-and-foil model of a blade and use it to explain inside edge, outside edge, hollow and why flat is different.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Have an adult hold a skate with its guard on, then show the blade without letting you touch the edge",
+      "Draw the two edges and groove between them"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Fold a thick foil or card strip into a long U shape",
+      "Tilt it one way and the other on soft clay",
+      "Compare the lines it leaves"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Draw right foot and left foot from behind",
+      "Mark inside and outside on each",
+      "Show which way each edge curves"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Explain it to your coach",
+      "Answer what a dull blade or worn guard changes",
+      "Mark one edge you will feel for in class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-6",
+   "name": "Three Turn, Mohawk, Name That Turn",
+   "summary": "Identify twelve recorded turns by foot, edge and direction and draw each one's print from memory.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "List what each turn changes: the three-turn changes edge and direction on one foot",
+      "The mohawk changes feet and keeps the same kind of edge"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "With a coach's clips, slow each to quarter speed",
+      "Write entry foot, forward or back, and inside or outside"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch the cusp or foot change",
+      "Mark arrows and edge letters, such as RFO for right forward outside"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the coach shuffle six clips",
+      "Get five right",
+      "Stand in shoes on a line and show which shoulder leads one of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-6",
+   "name": "Blade Hours Logbook",
+   "summary": "Keep a season log of skating hours, sharpenings, mounting screws and boot fit so faults are caught before they cause a fall.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a skilled skate technician, with an adult, about your hollow, how many hours between sharpenings and what a rocker is",
+      "Write the answers for your blades"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "After each session, let an adult wipe and dry the blade while you look for rust, nicks and loose screws",
+      "Put soft covers on for storage and hard guards on for walking"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write hours on ice, any slip on an edge and new rubbing or blisters",
+      "Never test an edge with your thumb"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show the coach the log before the next sharpening",
+      "Compare how the first hour felt after two of them and choose the interval together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-030-1",
+   "name": "Test Sheet From the Judge's Chair",
+   "summary": "Read the official form for your next test and score a recorded sample against each required element.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a coach, get the current test requirements and passing standard",
+      "Copy the elements in order",
+      "List what earns a retry if the rules allow one"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Use a practice video from the federation, coach or club",
+      "Mark edge quality, speed, posture and control for each"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Let the coach mark the same video",
+      "Discuss the element where you differ most"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write what a judge must see in your weakest one",
+      "Bring the coach one question and a date by which you both think it could be ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-050-1",
+   "name": "Moves Pattern on a Paper Rink",
+   "summary": "Draw one skating skills pattern to scale and use it to plan where speed, depth of edge and eye line must change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scale",
+     "do": [
+      "Draw the rink from its real length and width",
+      "Mark hockey lines if your ice has them",
+      "Get the current pattern diagram from the rulebook"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Draw every lobe with foot and edge",
+      "Count strokes",
+      "Mark the end pattern and where your version drifts"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write where to press, rise and look",
+      "Mark the lobe that usually shrinks",
+      "Compare left with right"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Put your last practice video beside it with your coach",
+      "Choose two landmarks on the real rink",
+      "Explain what a judge at the side would see"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-6",
+   "name": "Program Component Notes on Ten Skaters",
+   "summary": "Score composition, presentation and skating skills for ten recorded programs and learn to back each number with something seen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the current component criteria",
+      "Write one visible sign for each, such as use of the whole ice or speed kept through turns"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "See each program once without stopping",
+      "Score the three components apart from jumps and falls",
+      "Write two proofs each"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check with the official results only after five",
+      "Look for your habit of raising all three together"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Ask a judge or coach to go through two with you",
+      "Write the lowest component in your own program and one choreographic change to discuss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-070-1",
+   "name": "Cut the Music, Keep the Phrase",
+   "summary": "Edit a legal program track to its exact time without breaking a musical phrase, and map the elements onto it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Get current length, tolerance, vocal and file rules for your event",
+      "Pick music you may use and note its composer and performer"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Mark phrase starts, climaxes and quiet places in seconds",
+      "Choose joins where key and beat agree"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Work on a copy",
+      "Crossfade briefly",
+      "Keep peaks from clipping",
+      "Test on rink-size speakers with an adult at a low level first"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Put each planned element and transition at a timestamp",
+      "Have your coach and a musician listen for joins",
+      "Hand over the final file and a backup"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-6",
+   "name": "Protocol Sheet Detective",
+   "summary": "Work through three published score sheets by hand and show where points were really won and lost.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Choose three official result sheets from one event",
+      "Use that season's scale of values and rules"
+     ]
+    },
+    {
+     "name": "Decode",
+     "do": [
+      "Write out each element code, base value, grade of execution, calls such as under-rotation and any bonus or deduction",
+      "Recompute one skater to the hundredth"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Total points lost to falls, calls, levels and components",
+      "Find a skater who gained by doing fewer hard elements well"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Make two layouts for your own program with your coach",
+      "Give the expected score of each if one jump goes wrong",
+      "Choose with reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-090-1",
+   "name": "Edge Class Lesson Plan and Cues",
+   "summary": "Write a thirty-minute lesson on one edge or turn for newer skaters, with cues, faults and ways to include every body.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "With a coach, break the skill into off-ice stance, boards, glide and full pattern",
+      "Find the three commonest faults and a cue for each"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Plan warm-up, two ways to show it, traffic pattern and rest",
+      "Add changes for an adult beginner, a nervous child and a skater with low vision"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Teach the off-ice version in shoes on a marked floor to two people with the coach present",
+      "Count how many cues they remember"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Cut any cue longer than six words",
+      "Hand the plan to the coach to use or correct before anyone tries it on ice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-100-6",
+   "name": "Skating Skills Compulsory Archive",
+   "summary": "Document one historic figure, pattern dance or step sequence so that a future skater could reconstruct it accurately.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick something at risk of being lost",
+      "Ask a coach, judge or archive which sources and rights apply"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Compare a rulebook diagram, a film and one skilled skater's account",
+      "Note where they disagree on edge, timing or shape"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw it to scale with edge letters, beats and arm positions",
+      "Add slow-motion stills from existing film",
+      "Explain each decision"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have another senior skater reconstruct it from paper alone and mark every guess",
+      "Revise it and place it with a club or museum library"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-005-7",
+   "name": "Penguin March on the Rug",
+   "summary": "You learn the shapes of a first skating lesson on a soft rug with bare feet, one animal at a time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Be a penguin",
+     "do": [
+      "Stand with heels close and toes a little apart",
+      "Take tiny marching steps with your hands low in front of you"
+     ]
+    },
+    {
+     "name": "Dip like a duck",
+     "do": [
+      "Bend your knees and bob down a little, then come up",
+      "Hold a grown-up's hands if you wobble"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "March to music and stop when it stops, with knees soft",
+      "Look at a picture on the wall, not at your toes"
+     ]
+    },
+    {
+     "name": "Show your three",
+     "do": [
+      "March, dip and freeze for the family",
+      "Tell them which one you will show your skating teacher first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-005-8",
+   "name": "Ice Resurfacer From the Seats",
+   "summary": "You sit in the public seats at a rink and solve how one big machine turns scratched ice smooth again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick your seat",
+     "do": [
+      "Choose a spot behind the glass with a grown-up",
+      "Look at the ice first and find scratches, snow and holes"
+     ]
+    },
+    {
+     "name": "Watch the drive",
+     "do": [
+      "Trace its path in the air with your finger",
+      "Spot the wet shiny trail and guess whether the water is warm or cold"
+     ]
+    },
+    {
+     "name": "Ask why",
+     "do": [
+      "Find out that a blade shaves the ice, the snow is carried away and hot water melts the scratches level",
+      "Count how many laps it takes"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Draw the pattern the driver used on a paper rink",
+      "Tell why skaters must stay off until the doors close and the ice is hard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-010-7",
+   "name": "Toe Pick or No Toe Pick",
+   "summary": "You draw a figure blade, a hockey blade and a long speed blade side by side and show what each shape is good at.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Study pictures or skates in a shop window",
+      "Notice the toe pick, how long the flat part is and whether the blade curves up at the ends"
+     ]
+    },
+    {
+     "name": "Draw to size",
+     "do": [
+      "Make each blade twelve inches long on paper",
+      "Rock a cardboard copy on a table to feel how a curved blade touches at one small place"
+     ]
+    },
+    {
+     "name": "Match the job",
+     "do": [
+      "Put spinning, quick turning and going fast in a straight line beside the right blade",
+      "Say why the toe pick trips beginners who push with their toes"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Look at the rental skates your class uses, with a grown-up",
+      "Tell your teacher which kind they are and what you will do about the toe pick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-010-8",
+   "name": "Scrape a Snowplow in Salt",
+   "summary": "You push a cardboard blade through a tray of salt to see why a snowplow stop needs a sideways push and a flat scrape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the ice",
+     "do": [
+      "Spread a thin layer of salt on a dark tray",
+      "Cut two thick cardboard strips for blades"
+     ]
+    },
+    {
+     "name": "Slide",
+     "do": [
+      "Push a strip straight ahead along its edge and see the thin line it leaves",
+      "Turn it across the path and see the pile of snow it scrapes"
+     ]
+    },
+    {
+     "name": "Make the stop",
+     "do": [
+      "Point the toes of both strips in and push the heels out",
+      "Compare a hard lean that digs in with a gentle flat scrape"
+     ]
+    },
+    {
+     "name": "Say it in feet",
+     "do": [
+      "Tell what your toes, heels and knees will do on the ice",
+      "Show your teacher the salt picture before class and ask if you have it right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-010-9",
+   "name": "March Four, Glide Four",
+   "summary": "You make a short list of songs that fit marching, gliding and dipping, and practice hearing the change with your feet on the floor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the beat",
+     "do": [
+      "Clap to six songs",
+      "Keep the ones where you can count to four without rushing"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "March on the spot for four counts and hold still like a glide for four",
+      "Add a slow dip in the middle of the hold"
+     ]
+    },
+    {
+     "name": "Listen for the turn",
+     "do": [
+      "Raise a hand when you hear the music change",
+      "Let a family member stop the song as a surprise and check that your knees are bent"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Put three songs in order from slowest to quickest",
+      "Count one out loud from start to end for your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-010-10",
+   "name": "From Bone Skates to Steel",
+   "summary": "You go to the library to find out how people skated on bones, then wood and iron, then steel, and make a timeline of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find a book or museum page on early skates with a librarian",
+      "Look for bone skates found in northern Europe and Dutch skates tied to shoes"
+     ]
+    },
+    {
+     "name": "Work out how",
+     "do": [
+      "Learn that bone skates have no edge, so the skater pushed along with a pole",
+      "Say what changed when a metal edge could grip"
+     ]
+    },
+    {
+     "name": "Draw five",
+     "do": [
+      "Put five skates on a line with place, age and material",
+      "Add Jackson Haines, who screwed blades to his boots and danced on ice in the 1860s"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Explain to your family which skate could do a snowplow stop",
+      "Name one thing on your own skates that is newer than all of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-015-2",
+   "name": "Crossover Feet on a Paper Circle",
+   "summary": "You cut out ten paper feet and lay a full forward crossover around a circle so you know which foot goes where.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the circle",
+     "do": [
+      "Tape a big circle on the floor and an arrow for direction",
+      "Color left feet one color and right feet another"
+     ]
+    },
+    {
+     "name": "Lay the steps",
+     "do": [
+      "Put down the push from the outside foot, the cross in front and the push under of the inside foot",
+      "Mark which edge each blade would be on"
+     ]
+    },
+    {
+     "name": "Walk it slowly",
+     "do": [
+      "Step beside the paper feet in socks with grips or bare feet",
+      "Keep hips level and look where you are going around the curve"
+     ]
+    },
+    {
+     "name": "Turn it around",
+     "do": [
+      "Lay the feet for the other direction",
+      "Show your coach the map and ask which step you leave out on the ice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-015-3",
+   "name": "Stork Balance Log",
+   "summary": "You practice a quiet one-foot balance on the floor every day and find out which small habit steadies you most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the place",
+     "do": [
+      "Stand barefoot beside a counter you can touch",
+      "Have a grown-up count or hold the clock"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Bend the standing knee a little and lift the other foot",
+      "Aim for ten calm seconds on each side with arms out at waist height"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Try eyes on a spot, then eyes wandering",
+      "Try a soft knee, then a stiff one, and draw a smile or a wobble in your log"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find your steadier foot after three weeks",
+      "Tell your coach which habit helped and ask how it fits a one-foot glide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-015-4",
+   "name": "Toe Push or Blade Push",
+   "summary": "You watch recorded skaters in slow motion and learn to spot whether each stroke comes from the side of the blade or the toe pick.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the film",
+     "do": [
+      "Ask a parent to find a stroking lesson and one race or show clip",
+      "Watch once at full speed just to enjoy it"
+     ]
+    },
+    {
+     "name": "Slow it down",
+     "do": [
+      "Stop at the end of each push",
+      "Look for a foot turned out with the whole blade on the ice, or a toe that scratches behind"
+     ]
+    },
+    {
+     "name": "Count ten",
+     "do": [
+      "Mark ten pushes as side, toe or cannot tell",
+      "Note whether the knee was bent before the push or stayed straight"
+     ]
+    },
+    {
+     "name": "Bring it back",
+     "do": [
+      "Pick the skater you want to copy",
+      "Draw their push from behind and ask your coach whether yours looks more like it than it did last month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-015-5",
+   "name": "Backward Traffic Board Game",
+   "summary": "You make a rink board game that teaches a younger skater to look over their shoulder before they go backward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the rink",
+     "do": [
+      "Mark the lesson area, the free lane, the door and the center",
+      "Add skaters going the usual way around"
+     ]
+    },
+    {
+     "name": "Make the pieces",
+     "do": [
+      "Give each player a paper skater with an arrow for where it is looking",
+      "Say it may move back only if a look card is played first"
+     ]
+    },
+    {
+     "name": "Write surprise cards",
+     "do": [
+      "Use a fallen skater, a tiny beginner, a class lining up and someone playing with a phone",
+      "Decide who stops, who goes around and who tells a rink guard"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Play with a new skater and a grown-up",
+      "Ask them afterward what they do before the first backward step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-7",
+   "name": "Arms In, Arms Out",
+   "summary": "You turn gently on a swivel chair to feel why skaters pull their arms in, then measure it with a phone in a parent's hand.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use a steady swivel chair on a rug with an adult holding its back",
+      "Keep feet tucked, hands empty and the space clear"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Have the adult give one slow push with your arms out",
+      "Bring your arms to your chest and feel the change, then open them again"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Record five tries and time one turn with arms wide against one with arms in",
+      "Stop between tries until the room stands still"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the skater from above with wide arms and tucked arms",
+      "Tell your coach why a spin speeds up with no extra push and why opening up helps you finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-8",
+   "name": "Thirty Seconds on a Paper Rink",
+   "summary": "You make up a half-minute skating routine from moves you have already passed and draw where each one goes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List what is ready",
+     "do": [
+      "Write only the moves your coach has checked off",
+      "Circle one stop, one turn, one spin or spiral and one step you love"
+     ]
+    },
+    {
+     "name": "Find the music",
+     "do": [
+      "Choose thirty seconds with a clear beginning and end",
+      "Mark the big note where something should happen"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Put start, path, moves and finish on a rink outline",
+      "Use both ends and the middle, and change direction at least once"
+     ]
+    },
+    {
+     "name": "Walk it through",
+     "do": [
+      "Walk the pattern on a clear floor while counting",
+      "Show it to your coach and let them say when and where it may be skated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-9",
+   "name": "Stick Figure Spiral Gallery",
+   "summary": "You draw great skating positions as five-line stick figures until you can see what makes a spiral or a spin look finished.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect ten photos",
+     "do": [
+      "Choose spirals, upright spins and lunges from books or competition pictures",
+      "Include skaters of different sizes and ages"
+     ]
+    },
+    {
+     "name": "Reduce each",
+     "do": [
+      "Use one line each for back, standing leg, free leg and arms and a dot for the eyes",
+      "Mark a bent free knee or a dropped head in red"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put the two most different spirals side by side",
+      "Decide whether height or line makes you look longer"
+     ]
+    },
+    {
+     "name": "Pick your one",
+     "do": [
+      "Draw the shape you want for your own spiral",
+      "Ask your coach which line on your drawing to work on first and what must be strong before the leg goes higher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-020-10",
+   "name": "Soakers, Guards and a Dry Towel",
+   "summary": "You set up a small care station at home so your blades never rust and your boots dry before the next lesson.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn the two covers",
+     "do": [
+      "Find out that hard guards are for walking and soft soakers are for the bag",
+      "Learn why a wet blade left in a hard guard rusts"
+     ]
+    },
+    {
+     "name": "Set the station",
+     "do": [
+      "Lay out a thick towel, soakers and a spot with moving air away from a heater",
+      "Hang a card with the four steps in order"
+     ]
+    },
+    {
+     "name": "Do it each time",
+     "do": [
+      "Have an adult show you how to wipe from the back of the blade with the towel folded thick",
+      "Check the screws by eye and pull the insoles to dry"
+     ]
+    },
+    {
+     "name": "Spot trouble",
+     "do": [
+      "Note rust, a nick, a loose screw or a wet lining on the card",
+      "Tell your coach or the skate shop instead of trying to fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-7",
+   "name": "Six Jumps by Their Takeoffs",
+   "summary": "You make a deck that lets you name any of the six jumps from the last half second before the skater leaves the ice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the edges",
+     "do": [
+      "Write the takeoff for toe loop, Salchow, loop, flip, Lutz and Axel",
+      "Mark which three use the toe pick and which one leaves forward"
+     ]
+    },
+    {
+     "name": "Draw clue cards",
+     "do": [
+      "Show the foot, the edge and the picking foot from behind",
+      "Put the name on the back"
+     ]
+    },
+    {
+     "name": "Practice on film",
+     "do": [
+      "Stop recorded jumps just before takeoff and call it",
+      "Learn the trick question of flip and Lutz, where only the edge is different"
+     ]
+    },
+    {
+     "name": "Reach nine of ten",
+     "do": [
+      "Have someone run ten clips",
+      "Tell your coach which pair you still mix up and which jump you are allowed to learn first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-8",
+   "name": "Boot Check on the Kitchen Table",
+   "summary": "You and a parent examine your skates for fit and wear and write down what to ask a skate fitter.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Handle the blades",
+     "do": [
+      "Put soakers on and hold the skates while the learner looks",
+      "Bring the date they were bought and last sharpened"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Trace both bare feet on paper and measure heel to toe",
+      "Pull an insole and see how much room is left past the big toe"
+     ]
+    },
+    {
+     "name": "Look for tired boots",
+     "do": [
+      "Check for a deep crease at the ankle, soft sides, loose hooks and one boot leaning",
+      "Take a photo from behind"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Write whether anything hurts, where and when",
+      "Take the page to the fitter or coach and let them decide on size, stiffness and blade"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-9",
+   "name": "One Cue Notebook",
+   "summary": "You keep a notebook with one short cue from every lesson, in your own words, and learn which cues work for you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Catch it fast",
+     "do": [
+      "Before you untie your boots, say the one thing your coach repeated most",
+      "Write it in six words or fewer"
+     ]
+    },
+    {
+     "name": "Draw the feel",
+     "do": [
+      "Sketch where your weight, eyes and arms were",
+      "Add what it felt like when it was right"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Read last week's cue before the next lesson",
+      "Mark it as helped, no change or confusing"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "After ten lessons, group the cues by jump, spin, edge and nerves",
+      "Show your coach the best three and ask to trade one that never helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-025-10",
+   "name": "Cut Through the Ice Sheet",
+   "summary": "You build a cutaway model of an indoor rink floor that shows how an inch or so of ice stays frozen in a warm building.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the layers",
+     "do": [
+      "Learn about the insulation, the slab with cold pipes, the thin first ice, white paint, lines and logos and the clear ice on top",
+      "Note that the pipes carry a salty liquid that does not freeze"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Use cardboard, straws, white paper and clear plastic for the layers",
+      "Make it thicker than life and write the real sizes beside it"
+     ]
+    },
+    {
+     "name": "Add the temperatures",
+     "do": [
+      "Find why figure skaters like softer, warmer ice than hockey players do",
+      "Mark the range on a paper thermometer"
+     ]
+    },
+    {
+     "name": "Guide a tour",
+     "do": [
+      "Explain to your family what happens if the building gets damp or the cooling stops",
+      "Ask rink staff one question from the public side of the counter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-030-2",
+   "name": "Air Time by Frame Count",
+   "summary": "You time jumps on recorded film frame by frame and work out how high the skater really went.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find clear film",
+     "do": [
+      "Choose side-on clips of single and double jumps with a known frame rate",
+      "Mark the last frame of contact and the first frame of landing"
+     ]
+    },
+    {
+     "name": "Do the sum",
+     "do": [
+      "Divide the frames by the rate to get seconds in the air",
+      "Multiply that time by itself and by 1.23 to get height in meters"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put five jumps on a chart of height and turns",
+      "See whether doubles always go higher or sometimes just turn faster"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Show your coach the chart",
+      "Ask which matters more for your next jump and leave filming on the ice to their plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-030-3",
+   "name": "Where the Hard Jump Goes",
+   "summary": "You plan the order of a first competition program so the hardest element comes when your legs and head are ready.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the elements",
+     "do": [
+      "Get the allowed jumps, spins and steps for your level from the current rules with your coach or parent",
+      "Give each a tired score from one to five"
+     ]
+    },
+    {
+     "name": "Draw three orders",
+     "do": [
+      "Put them on a paper rink with entries and recoveries",
+      "Leave at least one place to breathe and smile"
+     ]
+    },
+    {
+     "name": "Check the traffic",
+     "do": [
+      "Make sure two jumps do not land in the same corner and the ending faces the judges",
+      "Count the music for each part"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Walk each version to the music on the floor without jumping",
+      "Give your coach the best one with a reason and one worry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-030-4",
+   "name": "Living Room Test Session",
+   "summary": "You hold a pretend test at home with a judge's table, a name call and a restart, so the real day has fewer surprises.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Give a parent a pencil and a paper, a sibling the job of calling names and a chair as the rink door",
+      "Wear your test outfit and wait your turn quietly"
+     ]
+    },
+    {
+     "name": "Walk the test",
+     "do": [
+      "Walk each pattern on the floor and say its name before you begin",
+      "Hold your starting position until someone nods"
+     ]
+    },
+    {
+     "name": "Practice the wobble",
+     "do": [
+      "Have the caller stop the music or say \"please repeat that part\"",
+      "Breathe, go to your place and start again"
+     ]
+    },
+    {
+     "name": "Hear the result",
+     "do": [
+      "Receive one \"pass\" and one \"retry\" and answer both politely",
+      "Tell your coach which part made your stomach jump and what you will do about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-030-5",
+   "name": "First Test Guide for New Families",
+   "summary": "You write the two-page guide you wish your family had been given before the first test day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Remember",
+     "do": [
+      "List what confused you, such as arrival time, where to put skates on, who calls you and how results come",
+      "Ask two other families the same thing"
+     ]
+    },
+    {
+     "name": "Check the facts",
+     "do": [
+      "Have a coach or club test chair correct your page",
+      "Take out anything that changes often and say whom to ask instead"
+     ]
+    },
+    {
+     "name": "Design it",
+     "do": [
+      "Make a packing list, a morning timeline and a small map of the public areas",
+      "Add one line on what to say to a skater who has to try again"
+     ]
+    },
+    {
+     "name": "Give it away",
+     "do": [
+      "Ask the club if it may be handed out",
+      "Get one new parent to tell you what was still missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-040-6",
+   "name": "Ice Time Ledger for a Season",
+   "summary": "You and a parent build the true yearly budget for your skating and find one change that saves money without losing learning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List it all",
+     "do": [
+      "Count lessons, practice ice, sharpening, boots, music, tests, club fees and travel",
+      "Mark each as monthly, seasonal or one time"
+     ]
+    },
+    {
+     "name": "Fill in",
+     "do": [
+      "Use last year's records or quotes from the rink",
+      "Add a line for something breaking"
+     ]
+    },
+    {
+     "name": "Work out the hour",
+     "do": [
+      "Divide the total by hours on the ice",
+      "See how the number changes with a group class, a shared lesson or off-ice work at home"
+     ]
+    },
+    {
+     "name": "Decide together",
+     "do": [
+      "Offer one saving and one thing you would protect",
+      "Agree who tracks the real spending and when you will look again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-040-7",
+   "name": "Program Against the Rule Book",
+   "summary": "You check your planned program against the current rules as if you were a stranger looking for a mistake.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the right page",
+     "do": [
+      "Get this season's rules for your level and event",
+      "Note the year and what changed since last season"
+     ]
+    },
+    {
+     "name": "Check each line",
+     "do": [
+      "Compare number of jumps, repeats, combinations, spin turns, step sequence and music length",
+      "Mark pass, fail or ask"
+     ]
+    },
+    {
+     "name": "Try a slip",
+     "do": [
+      "Decide what happens if you single a planned double and then repeat it later",
+      "Write a backup plan that stays legal"
+     ]
+    },
+    {
+     "name": "Get it signed off",
+     "do": [
+      "Take the page to your coach with your two questions",
+      "Fix the plan sheet so it matches what you will really do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-040-8",
+   "name": "Who Were Axel, Lutz and Salchow",
+   "summary": "You use a library to find the people behind the jump names and design a museum label for each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Look up Axel Paulsen, Ulrich Salchow and Alois Lutz with a librarian",
+      "Find why many Europeans call the loop a Rittberger"
+     ]
+    },
+    {
+     "name": "Fill the label",
+     "do": [
+      "Write place, years, jump and first known date in fifty words",
+      "Mark a fact that two sources give differently"
+     ]
+    },
+    {
+     "name": "Look for who was left out",
+     "do": [
+      "Find a woman who changed jumping or free skating, such as Theresa Weld or Cecilia Colledge",
+      "Give her a label of the same size"
+     ]
+    },
+    {
+     "name": "Open the show",
+     "do": [
+      "Hang the labels at home and give a tour",
+      "Say which jump had the oddest path to its name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-050-2",
+   "name": "Count It, Center It, Hold It",
+   "summary": "You judge spins on film with a pencil and learn why two spins that both look fast can earn different credit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the counts",
+     "do": [
+      "Find how many turns your level's rules ask for in all and in each position",
+      "Learn what makes a position count"
+     ]
+    },
+    {
+     "name": "Trace it",
+     "do": [
+      "Lay clear film over the screen and mark the blade's spot each turn",
+      "See whether the dots stay in a coin or wander off"
+     ]
+    },
+    {
+     "name": "Score ten",
+     "do": [
+      "Note entry, turns, position, travel and exit for ten spins",
+      "Rank them, then watch at full speed and see whether you agree"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose the one fault that hurt most spins",
+      "Ask your coach whether it is yours too and what to watch for from the boards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-050-3",
+   "name": "Commentary Booth for Four Minutes",
+   "summary": "You record your own live commentary over a skating program, with the sound off, and make a listener see the skating.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a published program and watch it twice silently",
+      "Write the element order, one fact about the music and how the skater says their own name"
+     ]
+    },
+    {
+     "name": "Learn restraint",
+     "do": [
+      "Name each jump within two seconds of landing",
+      "Stay quiet in at least two places so the skating can speak"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Do three takes",
+      "Explain one hard thing in plain words, such as a change of edge in a spin"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Compare your jump calls with the official result sheet",
+      "Play it for someone who knows nothing about skating and ask what they learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-050-4",
+   "name": "Rinkside Buddy Plan",
+   "summary": "You help your club welcome new skaters off the ice, in the lobby and stands, with a coach or club officer in charge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Have the club name the adult who oversees it and explain the youth-protection rules",
+      "Agree that buddies meet only in open, watched places"
+     ]
+    },
+    {
+     "name": "Plan the first visit",
+     "do": [
+      "List what a new skater needs, such as where to tie boots, where parents sit, who is who and what words like \"patch\" or \"freestyle\" mean",
+      "Put it on one card"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Role-play a shy skater, one whose friends quit and one with an anxious parent",
+      "Learn when to fetch the adult"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After a month, ask three newcomers what helped",
+      "Give the club one change to keep and one to drop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-7",
+   "name": "Heavy Week, Light Week",
+   "summary": "You and your coach map a training season so hard weeks, tests, school exams and rest stop landing on top of each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the load",
+     "do": [
+      "For two weeks write minutes trained and how hard it felt from one to ten",
+      "Multiply them for each day"
+     ]
+    },
+    {
+     "name": "Draw the season",
+     "do": [
+      "Mark competitions, tests, exams, travel and family dates",
+      "Shade planned heavy, medium and light weeks"
+     ]
+    },
+    {
+     "name": "Look for trouble",
+     "do": [
+      "Find sudden jumps in load, too little sleep and weeks with no full rest day",
+      "Write what you tell a parent, coach or doctor if pain lasts"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Take the map to your coach and a parent",
+      "Change two weeks because of what they see and set the date to look again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-8",
+   "name": "Ideas From a Dance Concert",
+   "summary": "You watch a live dance performance and bring home three ideas about timing, space and stillness for your own program.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go with a question",
+     "do": [
+      "Choose ballet, modern, tap or a folk style far from your music",
+      "Ask yourself how the dancer shows the music without jumping"
+     ]
+    },
+    {
+     "name": "Take notes in the dark",
+     "do": [
+      "Draw paths and write one-word qualities such as heavy, sharp, held or falling",
+      "Note the moment the audience stopped moving"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Pick three ideas and write how a blade would do them, such as a long edge for a slow reach",
+      "Credit the dance and, for a cultural style, learn whose it is before borrowing"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Walk the ideas on the floor to eight bars of your music",
+      "Ask your choreographer which one belongs and which is only decoration"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-060-9",
+   "name": "Welcome Sheet for Adaptive Skaters",
+   "summary": "You work with a program director to write a clear guide for skaters with disabilities and the volunteers who will meet them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Ask the director, a skater or a family what gets in the way, with a parent or club adult present",
+      "Do not guess about anyone's needs"
+     ]
+    },
+    {
+     "name": "Check the building",
+     "do": [
+      "Look from public areas at doors, ramps, benches, noise, lights and restrooms",
+      "Write facts and measurements, not opinions"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what to expect step by step, with photos of the entrance, skate counter and door to the ice",
+      "Add how to ask for a quiet spot or an aid"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let the people it is for correct the words",
+      "Give the director the file and a list of barriers only the rink can fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-070-2",
+   "name": "Step Sequence in Shorthand",
+   "summary": "You write a step sequence in skater's shorthand and see whether another skater can walk it exactly from your page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the code",
+     "do": [
+      "Use foot, direction and edge, such as RFO for right forward outside",
+      "Add three, bracket, rocker, counter, loop, choctaw and mohawk marks"
+     ]
+    },
+    {
+     "name": "Take dictation",
+     "do": [
+      "Write out twenty seconds of a recorded sequence",
+      "Check that every turn starts on the edge the last one left"
+     ]
+    },
+    {
+     "name": "Compose",
+     "do": [
+      "Write one of your own with at least five kinds of turn in both directions",
+      "Mark the beat over each one"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Have a partner walk it on the floor from paper only",
+      "Fix every spot where they stopped and ask your coach which turn is not truly on its edge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-070-3",
+   "name": "Technical Panel for an Evening",
+   "summary": "Your family or skating friends run a pretend technical panel at home and argue every call on a recorded competition.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Give out the chairs",
+     "do": [
+      "Choose a technical specialist, an assistant and a controller, plus someone on replay",
+      "Print the current level features for spins and steps"
+     ]
+    },
+    {
+     "name": "Call it live",
+     "do": [
+      "Name each element as it happens and say \"review\" when unsure",
+      "Allow no rewinding until the program ends"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Settle edge, rotation and level by vote, with the reason said aloud",
+      "Write the final sheet"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open the published result sheet",
+      "Find where you were too kind or too strict and take the hardest call to a judge or coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-070-4",
+   "name": "College Skating Folder",
+   "summary": "You research where skating could go with you after high school and write a real first inquiry to one program.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the kinds",
+     "do": [
+      "Compare collegiate teams, synchronized skating, theater on ice, club ice time and coaching while studying",
+      "Find which hold tryouts and which take all levels"
+     ]
+    },
+    {
+     "name": "Check the school too",
+     "do": [
+      "List majors, cost, rink distance and aid",
+      "Drop any place you would not attend without skates"
+     ]
+    },
+    {
+     "name": "Build the folder",
+     "do": [
+      "Add tests passed, results, service, a coach's name as reference and two program links",
+      "Have a parent check what personal detail is shown"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Send one short letter with three good questions, copied to a parent",
+      "Track the reply and what you would ask on a visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-7",
+   "name": "Base Value Trade Sheet",
+   "summary": "You compare three versions of a free skate in a spreadsheet and find when a harder jump is worth less than a clean one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Enter this season's base values, limits and any bonus for late jumps",
+      "Add a line for deductions"
+     ]
+    },
+    {
+     "name": "Use honest odds",
+     "do": [
+      "Take success rates from your coach's practice records",
+      "Work out what each element earns on an average day, not a perfect one"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Swap one jump, move one element and raise one spin level",
+      "See which change adds most for the least risk"
+     ]
+    },
+    {
+     "name": "Decide with your coach",
+     "do": [
+      "Bring the sheet and one chart",
+      "Listen for what the numbers miss, such as fatigue, flow or a sore ankle, and write the plan you both accept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-8",
+   "name": "Costume Brief That Survives a Spin",
+   "summary": "You write the brief a dressmaker needs for a competition costume that stretches, stays put, meets the rules and suits the music.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the job",
+     "do": [
+      "List the positions it must follow, such as a catch-foot, a sit spin and raised arms",
+      "Find the current rules on clothing, props and parts that fall off"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Compare fabrics for stretch both ways, weight, washing and feel",
+      "Decide where trim must never go, such as under a partner's or your own grip"
+     ]
+    },
+    {
+     "name": "Draw and measure",
+     "do": [
+      "Make front, back and side drawings with a parent helping to measure",
+      "Add budget, fitting dates and who keeps repair thread"
+     ]
+    },
+    {
+     "name": "Test at home",
+     "do": [
+      "Walk, lunge and reach in a trial version on a mat",
+      "Mark every ride-up, itch and loose bead, and send the maker one clear list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-080-9",
+   "name": "Mixed Zone Rehearsal",
+   "summary": "You practice short interviews for good days and bad ones until you can be honest, kind and finished in thirty seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the setting",
+     "do": [
+      "Watch six skaters speak right after they skate",
+      "Note who answers the question and who hides behind \"I'm just happy to be here\""
+     ]
+    },
+    {
+     "name": "Write three truths",
+     "do": [
+      "Prepare one line each for a clean skate, a fall and a placement you disagree with",
+      "Name something specific you did"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have a parent fire five questions, including one about another skater and one that is too personal",
+      "Learn to say \"I would rather keep that private\""
+     ]
+    },
+    {
+     "name": "Set the rules",
+     "do": [
+      "Agree with a parent and coach who may interview you, where and who stands beside you",
+      "Record a last take and ask what a young fan would hear in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-090-2",
+   "name": "Element Reliability Table",
+   "summary": "You turn a season of practice records into percentages and use them to decide what belongs in the program.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define a clean one",
+     "do": [
+      "Agree with your coach what counts, such as full rotation, one foot and no hand down",
+      "Write it at the top so the standard cannot drift"
+     ]
+    },
+    {
+     "name": "Fill it in off the ice",
+     "do": [
+      "Copy each day's attempts and results from your coach's sheet",
+      "Mark whether it was fresh, late in the session or in a full run-through"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Compare the first try of the day with the fifth",
+      "Find the element that is strong alone and weak in the program"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Set the percentage that earns a place and the one that sends it back to training",
+      "Show your coach one element the numbers defend and your nerves do not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-090-3",
+   "name": "Brief for a Choreographer",
+   "summary": "You write a one-page brief and gather the material a choreographer needs before the first hour of ice time is paid for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know what you want",
+     "do": [
+      "Describe the character or idea in one sentence and what you do not want to repeat",
+      "Pick three pieces of music and say why each scares or suits you"
+     ]
+    },
+    {
+     "name": "State the facts",
+     "do": [
+      "List required elements, program length, strongest direction, injuries to protect and hours available",
+      "Attach recent video chosen by your coach"
+     ]
+    },
+    {
+     "name": "Agree the work",
+     "do": [
+      "Write dates, fee terms, number of revisions, music rights and who may post clips",
+      "Have a parent sign if you are under eighteen"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Talk it through at a table",
+      "Rewrite the brief in the choreographer's words and see whether you both mean the same program"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-090-4",
+   "name": "Parent Night on Load and Limits",
+   "summary": "You help a coach and a club officer run an evening that teaches skating parents about growth, rest, pressure and clear boundaries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather sound material",
+     "do": [
+      "Use medical, federation and athlete-protection sources on overuse, food, sleep and private contact between adults and minors",
+      "Check that each is current"
+     ]
+    },
+    {
+     "name": "Plan with experts",
+     "do": [
+      "Ask a sports medicine clinician and the club's safety officer to speak or correct your notes",
+      "Decide what a skater may share and what stays private"
+     ]
+    },
+    {
+     "name": "Tell a true story",
+     "do": [
+      "Give five minutes on what helped you most when skating was hard",
+      "Offer three things parents can say on the ride home"
+     ]
+    },
+    {
+     "name": "Leave tools",
+     "do": [
+      "Hand out who to call for a worry about injury, eating or an adult's conduct",
+      "Collect questions without names and see that each gets an answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-100-7",
+   "name": "Clip Book for New Callers",
+   "summary": "You build a teaching set of recorded elements that helps new technical officials make hard calls the same way.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose thirty",
+     "do": [
+      "Pick published clips of unclear edges, short rotation, doubtful spin positions and borderline step features",
+      "Include different angles and film quality"
+     ]
+    },
+    {
+     "name": "Get a true key",
+     "do": [
+      "Have two certified officials call each one apart",
+      "Keep the clips they disagree on and record both reasons"
+     ]
+    },
+    {
+     "name": "Write the lesson",
+     "do": [
+      "Put the rule, what to look at first and the common mistake beside each",
+      "Order them so each corrects a habit formed by the last"
+     ]
+    },
+    {
+     "name": "Trial it",
+     "do": [
+      "Run it with trainees and measure agreement before and after",
+      "Offer it to the officials' education group with a date when the rules must be checked again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-figure-skating-100-8",
+   "name": "Open Ice Fund Charter",
+   "summary": "You write the founding papers for a fund that pays for ice, boots and tests for skaters who would otherwise stop.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask clubs, rinks and school staff where skaters drop out and what it cost them",
+      "Separate first lessons from the years when costs climb"
+     ]
+    },
+    {
+     "name": "Write the rules",
+     "do": [
+      "Set who may apply, what is paid, how much goes to beginners and how conflicts of interest are handled",
+      "Keep family finances private and the form to one page"
+     ]
+    },
+    {
+     "name": "Build the board",
+     "do": [
+      "Recruit a treasurer, a coach, a parent and someone outside skating",
+      "Choose a fiscal sponsor or legal form with a qualified adviser"
+     ]
+    },
+    {
+     "name": "Prove it works",
+     "do": [
+      "Test the scoring on ten invented applicants and see who is missed",
+      "Publish the first year's plan, its limits and how results will be reported"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "figure-skating",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

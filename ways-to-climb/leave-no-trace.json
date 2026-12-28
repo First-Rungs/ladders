@@ -1,0 +1,90 @@
+{
+ "ladder": "leave-no-trace",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-leave-no-trace-cares-for-the-trail-2",
+   "name": "Photo Not Pocket Collection",
+   "summary": "On three walks the learner finds natural treasures, leaves each one where it lies, and takes a photo or makes a drawing instead. The finished thing is a treasure album of everything they found and left behind.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the leave-it rule",
+     "do": [
+      "Talk with a grown-up about who needs a feather, a shell or a flower after you walk away",
+      "Pack a sketchbook and pencil, or borrow a camera, for your walks",
+      "Make up your own short saying for leaving things where you found them"
+     ]
+    },
+    {
+     "name": "Hunt treasures on three walks",
+     "do": [
+      "With a grown-up beside you the whole walk, find at least four natural treasures each time, such as a flower, a rock, a shell or a feather",
+      "Take a photo or make a drawing of each one without picking it or moving it",
+      "Write or tell a grown-up where each one was so it goes in the album"
+     ]
+    },
+    {
+     "name": "Build the album and show it",
+     "do": [
+      "Put your best pictures and drawings in a book or on a poster with a label for each",
+      "Show the album to someone who did not come on the walks",
+      "Tell them about one treasure that was hard to leave and why you left it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leave-no-trace",
+     "rung": "cares-for-the-trail",
+     "can_dos": [
+      "leave-no-trace-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leave-no-trace-cares-for-the-trail-3",
+   "name": "Muddy Boots Trail Pact",
+   "summary": "The family agrees to walk four short marked trails in a season, and the learner stays on the trail for every whole walk, going straight through the mud and not around it. The learner ends with a walk chart and can explain what the trail's edges are protecting.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Pick four short marked trails near home and put the walks on the calendar",
+      "Agree on shoes that are allowed to get muddy",
+      "Draw a chart with a box for each walk"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk the four trails",
+     "do": [
+      "Stay on the marked trail from start to finish on each walk",
+      "Walk through the middle of any muddy patch and do not step around it",
+      "Find one place where people have stepped off the trail and look at what happened to the plants and soil there",
+      "Tick the chart after each walk you stayed on the trail the whole way"
+     ]
+    },
+    {
+     "name": "Explain the trail's edges",
+     "do": [
+      "Draw a picture of a trail with healthy edges and one that has been walked wide",
+      "Use your pictures to explain to a grown-up why walking on the trail protects the plants and soil beside it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leave-no-trace",
+     "rung": "cares-for-the-trail",
+     "can_dos": [
+      "leave-no-trace-1-hands-2",
+      "leave-no-trace-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

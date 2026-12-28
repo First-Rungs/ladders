@@ -1,0 +1,186 @@
+{
+ "ladder": "gis-and-mapping",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-gis-and-mapping-000-1",
+   "name": "Find the Park from Above",
+   "summary": "With an adult, the learner finds familiar places on a picture map or aerial photo.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Open an aerial photo of your town with an adult",
+      "Find something green"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Point to a park, a road and water",
+      "Say what marks show each one"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Visit one of them",
+      "Say what looks different from the ground"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gis-and-mapping-000-2",
+   "name": "Indoor Treasure Map",
+   "summary": "The learner follows a simple drawn map to a hidden object.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hide it",
+     "do": [
+      "Draw the room",
+      "Mark the spot with an X"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Hold the map the right way round",
+      "Walk to the X"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Hide something yourself",
+      "Help draw the next map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gis-and-mapping-000-3",
+   "name": "Block Bedroom",
+   "summary": "The learner lays out blocks to show where things are in a room they know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and place",
+     "do": [
+      "Pick a block for the bed, door and window",
+      "Put each block where it belongs",
+      "Check by standing in the doorway"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Pretend to move the bed",
+      "Show it with the blocks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gis-and-mapping-000-4",
+   "name": "Who May Know Our Address",
+   "summary": "The learner learns that a home address is shared only with people the family trusts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk",
+     "do": [
+      "Name the adults your family trusts",
+      "Say why addresses are private"
+     ]
+    },
+    {
+     "name": "Practice and tell",
+     "do": [
+      "Act out someone asking where you live",
+      "Say \"I'll ask my parent\"",
+      "Explain the rule to another family member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gis-and-mapping-000-5",
+   "name": "Walk and Point",
+   "summary": "The family takes a short walk with a simple map and matches it to real places.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose three places to pass",
+      "Mark them on a drawing"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Point to each place when you reach it",
+      "Check it off"
+     ]
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Tell the route at home",
+      "Draw one thing you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-head-1",
+      "gis-and-mapping-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

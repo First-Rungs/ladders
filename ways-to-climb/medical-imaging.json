@@ -1,0 +1,875 @@
+{
+ "ladder": "medical-imaging",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-medical-imaging-000-5",
+   "name": "See Without Cutting",
+   "summary": "The learner explains how special pictures show what's hidden inside.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shine and look",
+     "do": [
+      "Put a hand near a small flashlight",
+      "Look at the glow and shadow",
+      "Find pictures of bones in a library book"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say why a doctor would want one",
+      "Draw what's inside a closed box"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-000-1",
+   "name": "Life-Size Body Map",
+   "summary": "A learner lies down on a big sheet of paper while a grown-up draws round them, then makes a paper brain, heart, lungs and stomach and sticks each one where it belongs. The finished body map goes up on a door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace and find",
+     "do": [
+      "Lie on a big sheet of paper while a grown-up draws round you",
+      "Look at a body picture in a library book and find the brain, heart, lungs and stomach",
+      "Put your own hand on your body where each one is"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make and place the parts",
+     "do": [
+      "Draw and cut out a brain, a heart, two lungs and a stomach from colored paper",
+      "Stick each part on your outline where it belongs",
+      "Check your map against the book and move any part that is in the wrong place"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Hang the map up and point to each part while you say its name",
+      "Point to the same four places on your own body for someone in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-head-1"
+     ]
+    },
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-head-1"
+     ]
+    },
+    {
+     "ladder": "medicine",
+     "rung": 10,
+     "can_dos": [
+      "medicine-10-head-1"
+     ]
+    },
+    {
+     "ladder": "physician-assistant",
+     "rung": 10,
+     "can_dos": [
+      "physician-assistant-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-000-2",
+   "name": "Feel and Draw My Bones",
+   "summary": "A learner presses gently along their own fingers, hand and arm to find the hard bones and the soft parts, then draws round their hand and fills in the bones they think are inside. They compare their guess with a picture of a real hand's bones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel hard and soft",
+     "do": [
+      "Press gently along each finger, your palm and your arm and say 'hard' or 'soft'",
+      "Bend your fingers and find the places where the hard parts meet",
+      "Count how many hard pieces you can feel in one finger"
+     ]
+    },
+    {
+     "name": "Draw the guess",
+     "do": [
+      "Draw round your hand and arm on paper",
+      "Draw the bones you think are inside, using what your fingers felt"
+     ]
+    },
+    {
+     "name": "Compare and show",
+     "do": [
+      "Look at a picture of the bones of a hand in a library book",
+      "Say one thing your drawing got right and one thing that surprised you",
+      "Show a grown-up your drawing and let them feel for a bone in their own hand as you point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-000-3",
+   "name": "Still as a Statue",
+   "summary": "The family spends an afternoon playing statue games that practice the two things a picture of the inside of the body needs: holding still for a short time, and speaking up if something feels wrong. It ends with a set of sharp, unblurred family photographs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See why stillness matters",
+     "do": [
+      "Take one photograph of someone wriggling and one of them holding still, and look at the difference",
+      "Agree the speak-up words: 'stop, something feels wrong'"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the rounds",
+     "do": [
+      "Hold still like a statue while a grown-up counts slowly to ten",
+      "Try again lying down, then sitting, each time for a little longer",
+      "In one round, use the speak-up words when a grown-up gives you a pretend itch or a pretend sore arm"
+     ]
+    },
+    {
+     "name": "Take the sharp photos",
+     "do": [
+      "Hold calm and still for three photographs in a row",
+      "Pick the sharpest one and tell the family how you stayed so still"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-000-4",
+   "name": "Inside Pictures Library Trip",
+   "summary": "A learner goes to the library with a grown-up to hunt for books that show pictures of the inside of the body taken without any cutting. They bring one home and can tell the family how doctors look inside.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt at the library",
+     "do": [
+      "Guess out loud how a doctor could find out what is inside you",
+      "Ask the librarian where the books about the body are",
+      "Find at least three pictures that show bones or other inside parts of a living person"
+     ]
+    },
+    {
+     "name": "Study the pictures",
+     "do": [
+      "Borrow one book and look at the inside pictures together",
+      "Point on your own body to the part each picture shows",
+      "Ask a grown-up in the family if they have ever had a picture like this taken and what it was like"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "Show your favorite inside picture to someone who has not seen it",
+      "Tell them that doctors can see inside the body with special pictures, without cutting it open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-head-2",
+      "medical-imaging-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-010-1",
+   "name": "Ten Bone Paper Skeleton",
+   "summary": "A learner builds a jointed paper skeleton as tall as they are and labels at least ten major bones on it. It hangs on a door, and the learner can name every labeled bone with the labels covered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the skeleton",
+     "do": [
+      "Find a skeleton chart in a library book and pick out the skull, spine, ribs, collarbone, pelvis and thigh bone",
+      "Find the bones of the upper arm and forearm, and feel for each bone on your own body",
+      "Measure yourself so the skeleton can be your height"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Draw and cut out the main bones from card, sized to your own body",
+      "Join them with paper fasteners or string so the joints move",
+      "Write a label for at least ten bones and fix each beside its bone"
+     ]
+    },
+    {
+     "name": "Pass the covered-label test",
+     "do": [
+      "Hang the skeleton where the family can see it",
+      "Cover the labels and name at least ten bones as a mentor points to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 10,
+     "can_dos": [
+      "medical-imaging-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-010-2",
+   "name": "Meet a Real Skeleton",
+   "summary": "A learner visits a place nearby with a full skeleton model or real animal skeletons on show, such as a museum, a science center or a school lab on an open day. They name the major bones on it and bring back a sketch page comparing a human skeleton with an animal's.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Find a place near you that has a skeleton model or skeletons on show",
+      "Write the names of ten major bones on a pocket checklist before you go"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Name the bones",
+     "do": [
+      "Stand at the skeleton and name each bone on your checklist to the person with you",
+      "Find the same bones on an animal skeleton and note which look different",
+      "Look for any X-ray pictures on show and say which body part each one is"
+     ]
+    },
+    {
+     "name": "Share the sketch page",
+     "do": [
+      "Sketch the human skeleton and one animal skeleton side by side, with the shared bones labeled",
+      "Show the page to a mentor and name ten bones without your checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 10,
+     "can_dos": [
+      "medical-imaging-10-head-1",
+      "medical-imaging-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-010-3",
+   "name": "Three Ways to See Inside",
+   "summary": "A learner learns what X-ray, ultrasound and MRI each use to make a picture and what each is good at showing. They make a three-column sorting board with clue cards and can sort any card and say why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three kinds",
+     "do": [
+      "Read about X-ray, ultrasound and MRI in a library book about how doctors see inside the body",
+      "Write one line for each: invisible rays, sound echoes, or a strong magnet with radio waves",
+      "Note one thing each is good at showing, such as a broken bone, a baby before birth, or the brain"
+     ]
+    },
+    {
+     "name": "Make the sorting board",
+     "do": [
+      "Draw a board with three columns and a heading for each kind of picture",
+      "Make at least twelve clue cards: what it uses, what it shows well, what it is like for the patient",
+      "Sort the cards yourself and check each against the book"
+     ]
+    },
+    {
+     "name": "Sort and teach",
+     "do": [
+      "Shuffle the cards and sort them in front of a mentor, saying why each goes where it does",
+      "Teach someone in the family to sort the cards and correct them kindly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 10,
+     "can_dos": [
+      "medical-imaging-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-010-4",
+   "name": "X-ray Match Night",
+   "summary": "The family makes a matching game in one evening from teaching X-ray pictures of a hand, a chest, a skull and other body parts, copied or traced from library books. The learner is the expert who checks every match and says how they can tell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "Find teaching X-ray pictures of a hand, a chest, a skull and three more body parts in library books",
+      "Trace or copy each one onto a card with white pencil on dark paper",
+      "Make a matching card for each with a drawing of the outside of that body part"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play and check",
+     "do": [
+      "Lay the cards face down and take turns finding the pairs",
+      "Check every pair the family makes and say whether it is right",
+      "Point out the clue in each picture, such as the finger bones, the ribs or the eye sockets"
+     ]
+    },
+    {
+     "name": "Show what you can spot",
+     "do": [
+      "Match the hand, chest and skull pictures to their body parts in front of a mentor",
+      "Explain the clue you used for each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 10,
+     "can_dos": [
+      "medical-imaging-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-010-5",
+   "name": "The Scan Stays Private",
+   "summary": "The family agrees a simple privacy rule about each other's health news, scans and check-ups, and the learner keeps it for a few weeks. They practice what to say when someone asks, and end with a signed family privacy agreement.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the family rule",
+     "do": [
+      "Talk about why a person gets to choose who hears about their health, scans or check-ups",
+      "Write the rule together: we only share someone's health news if that person says we may",
+      "Everyone signs it and it goes somewhere the family will see it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice the answers",
+     "do": [
+      "Think of three times a friend or neighbor might ask about a family member's health",
+      "Act out each one with a parent and practice a kind answer, such as 'that is theirs to tell'",
+      "Practice asking a family member, 'is it all right if I tell anyone about this?'"
+     ]
+    },
+    {
+     "name": "Keep it and look back",
+     "do": [
+      "Keep the rule for three weeks, asking before you share anything about someone's health",
+      "Tell a mentor about one time you kept something private, without saying what the news was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 10,
+     "can_dos": [
+      "medical-imaging-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-020-1",
+   "name": "Sharp Shadow Lab",
+   "summary": "A learner sets up a flashlight, an object and a wall and measures how the shadow changes as the object and the light are moved. They end with a results table and a pair of shadow tracings, one sharp and true to size and one big and blurry.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up and measure",
+     "do": [
+      "In a dark room, tape paper to a wall and stand a flashlight on a table pointing at it",
+      "Measure a simple object such as a key or a spoon and write its real length down",
+      "Hold the object close to the wall, trace its shadow and measure the tracing"
+     ]
+    },
+    {
+     "name": "Change one thing at a time",
+     "do": [
+      "Move the object away from the wall in steps, tracing and measuring the shadow each time",
+      "Put the object back near the wall and move the light further away in steps",
+      "Record every shadow's length and whether its edge is sharp or fuzzy in a table"
+     ]
+    },
+    {
+     "name": "Show the rule",
+     "do": [
+      "Set up the sharpest, truest-size shadow you can in front of a mentor",
+      "Use your table to explain why: object near the wall, light far away",
+      "Say why someone making a shadow picture of a bone would care about this"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 20,
+     "can_dos": [
+      "medical-imaging-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-020-2",
+   "name": "Why Bone Shows White",
+   "summary": "A learner tests how much light different materials stop, then builds a model hand with thick card bones inside thin paper and photographs it lit from behind. They use the model to explain why bone looks white and air looks dark on a real X-ray.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test the materials",
+     "do": [
+      "Shine a flashlight through tissue paper, printer paper, thin card and thick card, one at a time",
+      "Rank them from the one that stops the least light to the one that stops the most",
+      "Read in a library book how an X-ray picture is made and which parts of the body stop the most rays"
+     ]
+    },
+    {
+     "name": "Build the model",
+     "do": [
+      "Cut hand bones from thick card and sandwich them between two sheets of thin paper cut to a hand shape",
+      "Tape the model over a window or a lit screen and photograph it",
+      "Notice that your photo is dark where the light was stopped, and find out why a real X-ray shows those places white instead"
+     ]
+    },
+    {
+     "name": "Explain a real X-ray",
+     "do": [
+      "Put your photo beside a teaching X-ray of a hand or chest from a book",
+      "Explain to a mentor why the bone is white and the air in the lungs is dark, using 'stops more of the rays'",
+      "Say one way your light model is different from real X-rays"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 20,
+     "can_dos": [
+      "medical-imaging-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-020-3",
+   "name": "Echo Hunt",
+   "summary": "A learner goes out to find a place with a clear echo, such as a big blank wall across an open field, and uses the echo's delay to work out how far away the wall is. They come back able to explain how bats, ships and ultrasound machines all find things the same way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the echo idea",
+     "do": [
+      "Read how a bat or a ship's sonar sends out sound and listens for what comes back",
+      "Look up roughly how far sound travels through air in one second"
+     ]
+    },
+    {
+     "name": "Hunt and time an echo",
+     "do": [
+      "With a parent, find an open field facing the big blank wall of a building, never a cliff or quarry, well away from roads",
+      "Clap two blocks of wood together and listen for the echo from different distances",
+      "Clap in a steady beat so each clap lands on the last echo, count the claps in ten seconds, and work out the echo's delay",
+      "Work out the distance to the wall from the delay, then pace it out to check"
+     ]
+    },
+    {
+     "name": "Link it to ultrasound",
+     "do": [
+      "Draw one diagram showing a bat, a ship and an ultrasound probe each sending sound and catching the echo",
+      "Explain your echo measurement to a mentor and how an ultrasound machine uses the same idea inside the body"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 20,
+     "can_dos": [
+      "medical-imaging-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-020-4",
+   "name": "Wave Lab Afternoon",
+   "summary": "In one afternoon a child explores pitch and loudness twice over: first with a ruler twanged on a table edge and stretched rubber bands, then with a free sound wave simulation on a screen. They finish with screenshots or sketches that show a higher pitch making shorter waves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hear it first",
+     "do": [
+      "Twang a ruler held over a table edge and change how much hangs over to change the pitch",
+      "Stretch rubber bands over an open box and pluck them softly and hard, keeping your face back from the bands",
+      "Write down what changed the pitch and what changed the loudness"
+     ]
+    },
+    {
+     "name": "See it in the simulation",
+     "do": [
+      "With a parent, find a free sound wave simulation made for schools and open it",
+      "Raise the pitch in steps and sketch or capture the wave each time",
+      "Change only the loudness and note what happens to the height of the wave"
+     ]
+    },
+    {
+     "name": "Show the rule",
+     "do": [
+      "Put a low-pitch and a high-pitch wave side by side and mark one wavelength on each",
+      "Run the simulation for a mentor and show that a higher pitch makes shorter waves",
+      "Find out why ultrasound uses a pitch far too high to hear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 20,
+     "can_dos": [
+      "medical-imaging-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-020-5",
+   "name": "Kind Words Before a Scan",
+   "summary": "A learner asks family and friends who have had a scan what worried them beforehand and what helped. They turn the answers into a small comfort card of kind things to say, ready to give to someone they know who has a scan coming up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Ask three family members, or family friends with a parent nearby, if they would tell you what having a scan was like",
+      "Ask what worried them before it, such as noise, a small space, holding still or pain, and what helped",
+      "Promise to keep their names and health details off anything you make, and keep the promise"
+     ]
+    },
+    {
+     "name": "Make the comfort card",
+     "do": [
+      "List the worries you heard and write one kind, true thing to say for each",
+      "Keep to kind words and listening; leave every medical question for the staff doing the scan",
+      "Make a neat folded card with the kind words and a place to write a personal note"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Read the card to a mentor, name one worry and say the kind thing you would say",
+      "Give the card to someone you know with a scan coming up, or keep it ready for the next person who has one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 20,
+     "can_dos": [
+      "medical-imaging-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-6",
+   "name": "Clay Kidney, Three Cuts",
+   "summary": "Model a clay kidney and cut it in three planes until each face matches a CT or MRI teaching image.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Use a labeled anatomy drawing",
+      "Make outer cortex, inner medulla and collecting space in different colors",
+      "Put a small mark on the top and front"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Make three copies",
+      "Slice one axial, one coronal and one sagittal with string or a plastic knife",
+      "Keep each cut in order and photograph its face"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Find a teaching image for each plane with a parent",
+      "Point to the same parts and note which side is left",
+      "Explain why a bean-shaped organ looks like a C in a slice through its middle and a plain oval near its top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-hands-1",
+      "medical-imaging-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-7",
+   "name": "Patient Left, Viewer Right",
+   "summary": "Read twenty slice images until plane, side and direction are quick and correct.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use named teaching cases without patient details",
+      "Learn that a standard axial view is seen from the patient's feet, so patient right appears on viewer left",
+      "Check each image's side marker"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Name axial, sagittal or coronal",
+      "Tell front, back, top and side",
+      "Locate liver, kidneys or spine in relation to another organ"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Shuffle twenty new images",
+      "Say medial, lateral, anterior, posterior, superior or inferior in complete sentences",
+      "Repeat the misses until eighteen are right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-8",
+   "name": "A Year of Background Dose",
+   "summary": "Estimate your family's yearly natural radiation and place one chest X-ray on the same scale.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use a public health or nuclear agency calculator",
+      "Enter elevation, radon if known and flights",
+      "Choose one source and write its units"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw bars for ground, space, food and radon",
+      "Add a typical two-view chest X-ray",
+      "Turn it into days of natural background"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell the difference between dose and the amount of harm",
+      "Say why a needed exam can still be the right choice",
+      "Have a listener name time, distance and shielding from your chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-9",
+   "name": "Flashlight Distance Law",
+   "summary": "Use light on graph paper to demonstrate why stepping back lowers exposure so quickly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Put a small flashlight behind a square hole in card",
+      "Keep the card fixed and hold graph paper at one, two and three equal distances measured from the bulb",
+      "Count the lit squares and dim the room"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Find how the same light spreads over four times the area at twice the distance",
+      "Compare one minute with three minutes",
+      "Hold thick and thin card in the path to show a barrier"
+     ]
+    },
+    {
+     "name": "Demonstrate",
+     "do": [
+      "Predict four distances before you measure",
+      "Explain where visible light is a fair model for X-rays and where it is not",
+      "Have a science teacher check your graph"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-10",
+   "name": "Scrub a Teaching Image",
+   "summary": "Prepare an invented medical image for class and prove that no private detail travels with it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a practice file",
+     "do": [
+      "Draw or use a licensed teaching image",
+      "Add a fake name, birth date, hospital, face and file details",
+      "Save a separate working copy"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Crop or cover burned-in words",
+      "Remove hidden file information",
+      "Check the file name, slide notes and screenshot edges"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the copy to an adult who hunts for ten identifiers",
+      "Explain why a rare case or face could still reveal someone",
+      "Write a five-step check for the class to use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-imaging-030-11",
+   "name": "First Aid Card, Imaging Ready",
+   "summary": "Earn a current first aid and CPR/AED certificate and connect the response to common trouble in an imaging waiting room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a recognized instructor-led course with a parent",
+      "Read about fainting, choking, stroke and cardiac arrest",
+      "Know the course age and renewal rules"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Practice on manikins until the instructor accepts compressions and AED use",
+      "Learn the course's response for a person who collapses",
+      "Complete the test"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Show the card",
+      "Explain why a visitor calls trained staff first in a hospital and does not enter an MRI room",
+      "Talk through a waiting-room faint in the right order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-imaging",
+     "rung": 30,
+     "can_dos": [
+      "medical-imaging-30-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

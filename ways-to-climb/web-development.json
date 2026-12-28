@@ -1,0 +1,1927 @@
+{
+ "ladder": "web-development",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-web-development-000-1",
+   "name": "Build a Paper Website",
+   "summary": "Before touching a screen, the learner builds a three-page website out of paper, with a heading, text, a picture, buttons and links that are flaps leading to the other pages. Family members browse it, and the learner explains what each part is for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look at a real page",
+     "do": [
+      "With a grown-up, open a child-friendly web page and point to its heading, text, pictures, links and buttons",
+      "Say what you think each one is for"
+     ]
+    },
+    {
+     "name": "Make the paper pages",
+     "do": [
+      "Make a home page and two more pages on paper about something you love",
+      "Give each page a big heading, some text and a drawn picture",
+      "Draw a home button on every page and a back arrow"
+     ]
+    },
+    {
+     "name": "Give the family a tour",
+     "do": [
+      "Use sticky notes or flaps as links that point to the page they open",
+      "Let a family member browse your paper site while you play the browser and turn to the right page",
+      "Point to each part and say what it is for, and show how the home button gets you back to the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-head-1",
+      "web-development-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-000-2",
+   "name": "Make the Starter Page Yours",
+   "summary": "In one afternoon the learner opens a starter page in a free beginner web editor and changes its words and picture to be about a favorite animal, watching each change appear in the browser. The page uses the learner's own drawing, with no name, address or photo of the learner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get set up",
+     "do": [
+      "Open a free beginner web editor with a simple starter page on a family computer, with sharing turned off",
+      "Sit beside the learner while they work"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Change the words",
+     "do": [
+      "Find the heading in the editor and change it to the name of your favorite animal",
+      "Change the text to three facts about the animal",
+      "Refresh the browser after each change and check that it shows up"
+     ]
+    },
+    {
+     "name": "Swap the picture and show it",
+     "do": [
+      "Draw the animal on paper and have a grown-up help you take a photo of the drawing",
+      "Put your drawing on the page in place of the starter picture",
+      "Show the page to your family and point out that it has no name, address or photo of you, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-hands-1",
+      "web-development-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-hands-1",
+      "web-page-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-000-3",
+   "name": "Website Treasure Hunt",
+   "summary": "A parent picks a child-safe site and writes a clue list, and the learner travels through it using only links, the back button and the address bar to find each treasure. The hunt ends with the learner finding their way back to the start page and showing the route.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the hunt",
+     "do": [
+      "Pick a child-safe site with many pages, such as a library's or a museum's children's page",
+      "Write five clues that each lead to a different page, and stay beside the learner during the hunt"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Follow the clues",
+     "do": [
+      "Find each treasure by clicking links and buttons",
+      "Use the back button when a link takes you the wrong way",
+      "Draw a map of the pages you visited and how they connect"
+     ]
+    },
+    {
+     "name": "Find the way home",
+     "do": [
+      "Type the start page's address into the address bar to get back to the start",
+      "Use your map to show a grown-up the route to one treasure, naming the heading, link or button you used at each step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-hands-2",
+      "web-development-00-head-1"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-000-4",
+   "name": "Ask First Web Pact",
+   "summary": "For a few weeks the learner keeps a family pact: they ask a trusted adult before visiting a new site or putting anything online, and they check anything they make for their name, address or photo. A family sign by the computer marks the pact, and the learner explains it at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Talk together about which sites are fine and which need asking first",
+      "Agree what counts as private: full name, address, school and photos of faces"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the sign",
+     "do": [
+      "Make a sign for the computer that says Ask First and lists the private things to leave out",
+      "Leave space on the sign to write down each new site you asked about and what the family decided"
+     ]
+    },
+    {
+     "name": "Keep it and explain it",
+     "do": [
+      "Ask every time before a new site or before putting anything online, and write the site down",
+      "Look over two things you made on the computer and check they have no private details",
+      "At the end, explain to your family why each private thing stays out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-000-5",
+   "name": "Web Guide for a Grandparent",
+   "summary": "The learner teaches a grandparent or older neighbor who is new to the web how a page works: what headings, links and buttons do, and how to use the back button and get home again. The learner leaves behind a hand-drawn guide card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the guide card",
+     "do": [
+      "Draw a simple web page on a card and label the heading, text, picture, link and button",
+      "Draw the back button and the address bar and write one line on what each does"
+     ]
+    },
+    {
+     "name": "Teach it side by side",
+     "do": [
+      "With a parent beside you, at your home or a library, sit with the grandparent or neighbor at a computer on a site they want to use",
+      "Point to each part of the page and explain what it is for",
+      "Show them how to follow a link, go back and type the start page address again"
+     ]
+    },
+    {
+     "name": "Check they can do it",
+     "do": [
+      "Ask them to find a page and get back to the start on their own while you watch",
+      "Give them the guide card and fix anything on it they found confusing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-head-1",
+      "web-development-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-head-1",
+      "web-page-building-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-010-3",
+   "name": "Alt Text Listening Test",
+   "summary": "The learner builds a picture page of family drawings or photos the family took, and writes alt text for every image so a person who cannot see it knows what it shows and why it is there. A family member tests it with their eyes closed while the learner reads the alt text, and the learner rewrites anything that did not come across.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the pictures",
+     "do": [
+      "Pick five drawings or photos the family made and ask each maker if you may use theirs",
+      "Put them on a simple HTML page with a credit under each one"
+     ]
+    },
+    {
+     "name": "Write the alt text",
+     "do": [
+      "Write alt text for each image that says what it shows and why it is on the page",
+      "Keep each one short, and leave out words like picture of"
+     ]
+    },
+    {
+     "name": "Run the listening test",
+     "do": [
+      "Read only the alt text to a family member whose eyes are closed",
+      "Ask them to describe each picture and say why it is there, then show them the real images",
+      "Rewrite any alt text where their answer did not match the picture, and present the finished page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-heart-1",
+      "web-development-10-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-010-5",
+   "name": "Market Stall Menu Page",
+   "summary": "The learner makes a one-page menu in HTML and CSS for a family or neighbor's bake sale, yard sale or market stall, agrees up front any pay for what the menu is worth to the stall owner, and shows it on a tablet at the stall or prints it. It is never put online, and it uses only photos the stall owner allows.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "With a parent, agree with the stall owner what goes on the menu and any pay, set at what the menu is worth to them",
+      "Ask which photos you may use and who took them"
+     ]
+    },
+    {
+     "name": "Build the menu page",
+     "do": [
+      "Write the page in HTML with a heading, a short welcome paragraph, a list of items and an image",
+      "Add a credit for each photo"
+     ]
+    },
+    {
+     "name": "Style it to be read",
+     "do": [
+      "Add CSS for big, clear fonts and colors that can be read from a few steps away",
+      "Stand back and test it, and undo any change that made it harder to read"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Show the finished page to the stall owner on a tablet or as a printout and make one change they ask for",
+      "Collect any pay you agreed and write down what the job took"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-1",
+      "web-development-10-hands-2",
+      "web-development-10-heart-2"
+     ]
+    },
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-030-7",
+   "name": "Box Model Prediction Duel",
+   "summary": "Predict the size and place of twelve boxes on paper before the browser reveals the answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make boxes with set width, padding and border",
+      "Include both border-box and content-box sizing",
+      "Add a flex row and a grid"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Calculate each outer width",
+      "Draw what wraps at 400 pixels",
+      "Give a confidence from one to three"
+     ]
+    },
+    {
+     "name": "Reveal",
+     "do": [
+      "Read the computed sizes in developer tools",
+      "Mark every miss",
+      "Find the rule behind it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Change two rules without looking at the result",
+      "Explain the new layout to a mentor before you load it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 30,
+     "can_dos": [
+      "web-development-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-030-8",
+   "name": "Library Hours Form That Talks",
+   "summary": "Write an opening-hours checker in JavaScript for a library, shop or club your family knows that answers a form entry with clear words on the page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List days, open times, closed days and a blank entry",
+      "Write the message for each"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Listen for the form's submit event",
+      "Stop the page reload",
+      "Read the value and change one result paragraph with text, not raw HTML"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try the minute before opening, the closing minute, a blank and a closed day",
+      "Send the form with Enter"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Point to the event, the value and the changed element",
+      "Let the person who keeps the hours try it with only the keyboard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 30,
+     "can_dos": [
+      "web-development-30-hands-2",
+      "web-development-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-030-9",
+   "name": "Hand, Builder and AI Face-Off",
+   "summary": "Make the same one-page event notice by hand and with an adult-approved builder or AI tool, then judge both on evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Write one brief with content, colors, phone layout and keyboard needs",
+      "Use made-up event details"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Time each version",
+      "Save every prompt or menu choice",
+      "Do not repair one more than the other yet"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Count kilobytes, requests, heading errors and keyboard traps",
+      "Change the event time in both and time the edit"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Say who should use each way",
+      "Remove any line in the generated page that you cannot explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 30,
+     "can_dos": [
+      "web-development-30-head-2",
+      "web-development-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-030-10",
+   "name": "Tab Key Daily Workout",
+   "summary": "Use one page a day with only the keyboard for two weeks and fix the same kinds of trouble in your own page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Use Tab, Shift and Tab, Enter, Space and arrow keys",
+      "Note where focus vanishes, jumps or gets stuck"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Write the control, expected key and what happened",
+      "Tell a fake button from a real one in developer tools"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Restore a visible focus outline in your page",
+      "Put controls in reading order",
+      "Use button and link elements for their own jobs"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone cover the mouse and time one full task",
+      "Finish with no unseen focus stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 30,
+     "can_dos": [
+      "web-development-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-030-11",
+   "name": "Tutorial Trail and Proof",
+   "summary": "Mark where every part of a finished page came from and pass a live questioning on the parts you did not invent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Label blocks as mine, tutorial, AI or copied",
+      "Name the source and any license"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Change one value in each borrowed block",
+      "Predict what fails",
+      "Write a small test for normal, empty and odd input"
+     ]
+    },
+    {
+     "name": "Remove",
+     "do": [
+      "Delete one part you cannot explain",
+      "Rebuild it more simply or leave it out"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let a mentor choose three blocks",
+      "Explain each and make one live change without the source open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 30,
+     "can_dos": [
+      "web-development-30-heart-1",
+      "web-development-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-6",
+   "name": "Unsaved Work Club Planner",
+   "summary": "Build a three-view event planner for a club you belong to, using made-up entries, whose form survives a mistake, a refresh and a failed save.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "List views, addresses and shared data",
+      "Decide which component owns each value"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Add list, detail and edit views with a component framework",
+      "Validate on submit",
+      "Put error text beside its field and link the two"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Make the test server refuse a save",
+      "Refresh midway",
+      "Press Back",
+      "Keep every typed word"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the club's organizer finish an edit after two errors",
+      "Explain why each draft is stored where it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-7",
+   "name": "Cross-Site Attack Classroom",
+   "summary": "Use a deliberately weak practice app on your own computer to show how two web attacks work and how the defenses stop them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a teaching app with fake data and no outside connection",
+      "Get a mentor's agreement",
+      "Never try this on another site"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw how an unescaped comment becomes script",
+      "Draw how a browser could send a cookie with a forged request"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Add output escaping, a content security policy, anti-forgery tokens and same-site cookies one at a time",
+      "Record what each blocks"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Name an attack each defense does not stop",
+      "Have the mentor check the fixed app and the diagram"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-8",
+   "name": "User Journey Before Every Merge",
+   "summary": "Write a small test suite that catches a broken sign-up form before the change can be merged.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "List one component risk and one journey that would hurt users most if it broke",
+      "Write each as a sentence a user would say"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Find elements by role and label",
+      "Test empty input, an error and success",
+      "Use a fake network reply for the component"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Add one end-to-end test in a real browser",
+      "Make tests run on every change",
+      "Remove waits based on a fixed number of seconds"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Plant three faults, one missing label, one bad state update and one broken route",
+      "Show which test catches each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-9",
+   "name": "Render Count Detective",
+   "summary": "Explain exactly why one component renders again and decide whether that costs the user anything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Draw parent, child, props and state",
+      "Predict which parts render after one key press"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Use the framework's profiler on a long list",
+      "Record count and duration",
+      "Slow the processor in developer tools"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Move state closer to its use or give list items stable keys",
+      "Use memoization only when the profile supports it"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare with plain HTML for the same page",
+      "Say when no framework would be the better answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-10",
+   "name": "AI Feature Review Court",
+   "summary": "Direct an AI tool to draft an accessible file picker, then accept, repair or reject each line with evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write states, keys, labels, limits and tests first",
+      "Use fake files and no secret data"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Mark invented functions, missing focus states, unsafe HTML and swallowed errors",
+      "Run your own cases"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Write a failing test for each fault",
+      "Fix it by hand or a new request",
+      "Ask for smaller changes"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain a random ten lines to a mentor",
+      "Show accessibility and security checks passing and one part you threw away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-heart-1",
+      "web-development-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-050-11",
+   "name": "Component Repair Rota",
+   "summary": "Keep a small open component collection healthy for three weeks by fixing one reported fault at a time with a test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask three classmates for faults in shared practice components",
+      "Write exact steps, browser and expected result"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Take one at a time",
+      "Write the test that fails first",
+      "Change the fewest lines that make it pass"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Swap changes with a partner",
+      "Use the keyboard and one long word in each",
+      "Answer comments by change or reason"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand back the fixed set with five closed faults",
+      "Tell which one was in the instructions, not the code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 50,
+     "can_dos": [
+      "web-development-50-hands-1",
+      "web-development-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-070-6",
+   "name": "Same Feature Three Renderings",
+   "summary": "Build one catalog page rendered on the server, in the browser and at build time, and recommend one with measured reasons.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use the same data, design and hosting region",
+      "Write how fresh the prices and stock must be"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the three versions",
+      "Record server work, script size and what HTML arrives first"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a slow phone, a cold cache, script failure and a content update",
+      "Check headings and search-readable text"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare speed, cost, freshness and accessibility",
+      "Present one choice and the fact that would change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 70,
+     "can_dos": [
+      "web-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-070-7",
+   "name": "Old Tab New Release",
+   "summary": "Release a front-end change so a person with yesterday's tab open can finish the task without a broken page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Use content-hashed file names",
+      "Keep old assets for a set time",
+      "Make the server accept old and new request shapes"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Open the old version in one tab",
+      "Deploy to staging",
+      "Use an uncached route",
+      "Test the refresh message without losing form work"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Begin with a small share of visits",
+      "Watch script errors, INP and task completion beside the old version"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Roll back to the last build in a timed drill",
+      "Keep the release note with thresholds, results and who decided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 70,
+     "can_dos": [
+      "web-development-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-070-9",
+   "name": "Script Failed Task Still Works",
+   "summary": "Prove that people can still send a booking request when JavaScript fails, the network is slow or a browser lacks a feature.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make the form post plain HTML to the server",
+      "Add client help as an extra layer",
+      "Validate again on the server"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Block the script, delay the stylesheet, cut the connection midway and submit twice",
+      "Prevent duplicate bookings"
+     ]
+    },
+    {
+     "name": "Cross-check",
+     "do": [
+      "Test three browser engines, keyboard and screen reader",
+      "Record behavior, not only screenshots"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let a teammate choose a failure",
+      "Finish the request and show the stored result matches one submission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 70,
+     "can_dos": [
+      "web-development-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-070-10",
+   "name": "Review by Doing Not Skimming",
+   "summary": "Review five teammates' changes by using them, and leave comments that help the author catch the next fault.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Try",
+     "do": [
+      "Complete the changed task with the mouse away, a screen reader on and a second browser engine",
+      "Note the first place you got stuck"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Name the exact step, user effect and WCAG criterion or browser rule",
+      "Ask a question where you are unsure"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Sit with one author",
+      "Let them find the cause",
+      "Thank them for something you learned in the code"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track repeat faults for five reviews",
+      "Have the team lead choose two comments and judge if they are right and useful"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 70,
+     "can_dos": [
+      "web-development-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-070-11",
+   "name": "Cache and CORS Case Morning",
+   "summary": "Teach teammates to solve four confusing browser cases using request evidence instead of clearing everything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make safe local cases for a stale file, a wrong Vary header, a failed preflight and a cookie not sent",
+      "Start each case with the user's complaint"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Let pairs read request and response headers",
+      "Have them predict before changing one line"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw who enforces CORS and what it does not protect",
+      "Separate no-cache from no-store"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give each person a fifth case alone",
+      "Add the commonest wrong turn to the team's debugging guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 70,
+     "can_dos": [
+      "web-development-70-hands-1",
+      "web-development-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-6",
+   "name": "Third-Party Script Threat Board",
+   "summary": "Threat-model a web app with its outside scripts and set a policy for each threat you can show.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw users, trust boundaries, session cookies, permissions, build packages and scripts",
+      "Follow one sensitive action from end to end"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Use STRIDE on each crossing",
+      "Ask what a taken-over tag or package could read",
+      "Rank by harm and ease"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Draft CSP, HSTS, frame, referrer and permissions policies",
+      "Begin CSP in report-only mode",
+      "List code fixes that headers cannot replace"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Match every header to a threat with the security owner",
+      "Show one removed script and one risk still accepted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-7",
+   "name": "Slowest Tenth Investigation",
+   "summary": "Use field data to find who gets the slowest experience and what they share that the average hides.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Slice",
+     "do": [
+      "Group visits by device memory, connection, country, page type and login state",
+      "Keep groups large enough for privacy and sense"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read the 75th and 90th percentiles",
+      "Check visit mix before blaming a release"
+     ]
+    },
+    {
+     "name": "Recreate",
+     "do": [
+      "Match a phone, network and page",
+      "Trace the largest group difference to images, server distance, script or data"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the affected group, evidence, cause still in doubt and first repair",
+      "Have someone else rerun the query"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-8",
+   "name": "Conformance Evaluation to Done",
+   "summary": "Lead a WCAG 2.2 AA evaluation using WCAG-EM and stay with it until the worst barriers are gone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Define pages, states, supported technology and full processes",
+      "Take a structured sample and a random one"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Combine expert checks with paid disabled participants doing real tasks",
+      "Include focus not obscured, target size and accessible login"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": [
+      "Assign each failure an owner and release",
+      "Retest the cause across all templates",
+      "Reopen anything that only passed a scanner"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write an honest accessibility statement with known gaps, contact route and date",
+      "Have an independent evaluator sample ten fixes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-9",
+   "name": "Alert That Wakes the Right Person",
+   "summary": "Set up monitoring that spots a broken checkout before users write in and does not cry wolf.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Watch task success, script errors, field speed and uptime from outside",
+      "Write what each alert asks a person to do"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Replay two old incidents",
+      "Set limit, time window and visit minimum",
+      "Group copies of one error"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Break staging in a planned hour",
+      "Time detection, first look and rollback",
+      "Keep private data out of error reports"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run for a month",
+      "Log useful, false and missed alerts",
+      "Delete one alert nobody should act on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-10",
+   "name": "Honest Cancel Button Pitch",
+   "summary": "Challenge one dark pattern with evidence and present a design that meets the goal without tricking anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose a hidden cancel link, a pre-ticked box or a shaming choice in a flow you work on",
+      "Name who is harmed"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Gather complaints, support time, errors and refunds",
+      "Avoid treating forced clicks as consent"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Make yes and no equal, reachable and clear",
+      "Offer a fair pause or plan change after the person's choice"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Act out the talk with a doubtful product lead",
+      "Agree on a test whose success includes understanding and regret"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-080-11",
+   "name": "Weekly Quality Budget Walk",
+   "summary": "Lead a weekly walk through one real user task and connect what the team feels with what its data says.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Rotate",
+     "do": [
+      "Pick a new task, device, language or assistive tool",
+      "Let someone who did not build it drive"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write friction as it happens",
+      "Open speed, error and support data only afterward",
+      "Look for gaps between the two"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose one fault with an owner",
+      "Keep style preferences out of the defect list"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Replay the season's first task",
+      "Show repairs, regressions and one measure you changed because it missed the pain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 80,
+     "can_dos": [
+      "web-development-80-hands-2",
+      "web-development-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-7",
+   "name": "Architecture Record Set",
+   "summary": "Write the front-end architecture for a large app as six decision records and a map that a new team could follow.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw routes, ownership, server data, client state, caches, code chunks and translated text",
+      "Mark where failures stay contained"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write context, options, choice, cost and reversal trigger for each record",
+      "Include why some state is not global"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Trace login expiry, stale data, a long German label and an Arabic page through the design",
+      "Repair the weak link"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hold a review with backend, design and accessibility leads",
+      "Publish dissent and the smallest prototype that could settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-8",
+   "name": "Section by Section Migration",
+   "summary": "Move a large site's front end one section at a time with every old address accounted for and no quality hidden in the total.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List addresses, owners, visits, templates and quirks",
+      "Save accessibility and field baselines for each section"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Choose a real but contained section",
+      "Run old and new side by side",
+      "Share login and navigation without two copies of truth"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Use one permanent redirect per changed address",
+      "Compare tasks, errors, Core Web Vitals and WCAG results before the next section"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Remove the old code and its styles",
+      "Show a redirect test, each section's results and the rollback used in rehearsal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-9",
+   "name": "Budget Gate With a Useful Message",
+   "summary": "Add build checks that block a speed or accessibility regression and tell the author exactly what to do next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Base script, image and lab limits on slow user groups",
+      "Keep a separate field target",
+      "Agree on an exception owner and expiry date"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Test key routes in a fixed setup",
+      "Use repeat runs for noisy numbers",
+      "Block new automated accessibility failures"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Print limit, result, changed file and likely cause",
+      "Link to a repair note",
+      "Leave human checks as a named required step"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Submit a heavy library, a missing label and a harmless change",
+      "Show two blocks, one pass and the false-alarm rate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-10",
+   "name": "Generated Interface House Rules",
+   "summary": "Write and test team rules for AI-made interface code, then tighten them after a fault you planted gets through.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Require purpose, data limits, states, component library, language and browser support in each request",
+      "Ban secrets and live user data"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Name the person who tries keys, focus, two screen readers, zoom and three engines before merge",
+      "Keep tests written from the need, not the output"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run the rules on six generated changes, one with a hidden focus trap",
+      "Compare what each reviewer finds"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Change the rule that missed the trap",
+      "Show its next catch",
+      "Retire one check that never changed a decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-11",
+   "name": "Coach Until You Go Quiet",
+   "summary": "Coach one newer developer through weekly accessibility and speed work until they find and fix a fresh fault without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Watch them test a page",
+      "Learn what they already know",
+      "Choose one shared goal and one speed trace"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Demonstrate once, then let them run the screen reader and the profile",
+      "Ask \"What tells you that?\" before giving a clue"
+     ]
+    },
+    {
+     "name": "Fade",
+     "do": [
+      "Move from pairing to review to questions only",
+      "Let them teach one practice back to the team"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give an unseen page with one accessibility and one speed fault",
+      "Stay silent",
+      "Judge finding, cause, fix and retest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-090-12",
+   "name": "Slow Phone Long Word Season",
+   "summary": "Use the product once a week as people on weak devices, costly data and other languages do, and change plans it shuts out.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use an older phone, throttled data, large text and one language a colleague reads",
+      "List the core tasks"
+     ]
+    },
+    {
+     "name": "Live",
+     "do": [
+      "Finish one task on a small data limit",
+      "Note battery, waiting and clipped words",
+      "Ask local users what the test misses"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Remove or defer weight",
+      "Send text before decoration",
+      "Use logical CSS properties for both reading directions"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat after the change",
+      "Show data used, task success and one planned feature that was cut or redesigned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 90,
+     "can_dos": [
+      "web-development-90-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-7",
+   "name": "Shared Foundation Under Review",
+   "summary": "Design the common web foundation for several teams and defend how its defaults make the right choice the easy one.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study five team codebases",
+      "Count repeated faults and local workarounds",
+      "Ask what teams must be free to change"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set rendering, routes, components, browser support, security headers and measurement",
+      "Write exit paths and version policy"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Build one hard page with two teams, including a strict CSP and streamed content",
+      "Compare setup time and faults with today"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face an open review",
+      "Answer with field data, WCAG results and browser evidence",
+      "Record the options you rejected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-8",
+   "name": "Predict the Ship Decision",
+   "summary": "Predict the effect of ten large changes before release and test your judgment against what really happened.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take a blind set of human and AI-made changes",
+      "Write expected LCP, INP, CLS, WCAG and CSP effects with confidence"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark ship, repair or stop",
+      "Name the people each flaw hurts and the smallest repair"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open test and field results",
+      "Score calibration as well as right answers",
+      "Find the kind of fault you miss"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish a review guide with two of your mistakes",
+      "Have three reviewers use it on new changes and compare their agreement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-9",
+   "name": "Public Quality Scorecard",
+   "summary": "Keep a public record of a busy site's accessibility and speed targets and let its worst gaps steer the roadmap.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Publish task coverage, WCAG criteria, field percentiles, sample limits and dates",
+      "Show important groups, not one blended grade"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check quarterly audits against user reports and real visits",
+      "Explain any change in method before showing the new trend"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Move budget to the largest human barrier",
+      "Name what was delayed",
+      "Retest repaired patterns across the whole site"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an outside expert reproduce a sample",
+      "Show a year of gains, misses and roadmap choices caused by the record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-10",
+   "name": "Public Service Redesign Proof",
+   "summary": "Lead a public site's redesign and show from task success that the people who need it most are better served.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Test ten top tasks with the old site",
+      "Include disabled users, low digital confidence and other languages",
+      "Save success, time and errors"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Put designers, developers and content writers in one research plan",
+      "Rewrite the hard words before restyling them"
+     ]
+    },
+    {
+     "name": "Prelaunch",
+     "do": [
+      "Test the complete new journeys",
+      "Fix blockers",
+      "Keep old addresses working",
+      "Open a trial with a clear feedback route"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat the same tasks and compare field data by group",
+      "Publish any group that lost and what will change next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-11",
+   "name": "Guild That Outlives Its Founder",
+   "summary": "Build a cross-team accessibility and performance guild whose members catch faults in work you never see.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Invite one respected builder, designer or tester per team",
+      "Agree on paid time with their managers"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run short clinics from recent faults",
+      "Pair on tests",
+      "Write guides only after two teams have the same question"
+     ]
+    },
+    {
+     "name": "Pass on",
+     "do": [
+      "Give members review authority, clinic lead roles and a say in the standard",
+      "Step out of one part each quarter"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Trace ten faults caught without you",
+      "Test two guides with new hires",
+      "Let elected leads set the next year's work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-development-100-12",
+   "name": "Known Blocker No Launch Pact",
+   "summary": "Win and keep a launch rule that no known keyboard or screen-reader blocker or consentless tracker goes live.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Show leaders one real task by keyboard",
+      "Bring legal duties, support cost and lost sales with sources and limits"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Define blocker, evidence, decision owner and emergency path",
+      "Require the same rule for bought components and campaign pages"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Test it on a date under pressure",
+      "Offer the smallest accessible release",
+      "Refuse a waiver that hides the harm"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Review each launch for a season",
+      "Publish stops, exceptions and escaped faults",
+      "Have leaders restate why the rule remains"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-development",
+     "rung": 100,
+     "can_dos": [
+      "web-development-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

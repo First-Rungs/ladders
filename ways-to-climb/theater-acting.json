@@ -1,0 +1,499 @@
+{
+ "ladder": "theater-acting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-theater-acting-020-4",
+   "name": "Reach the Back Row",
+   "summary": "The actor learns to be heard clearly without shouting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up and speak",
+     "do": [
+      "Breathe, hum and say slow words",
+      "Face the back row",
+      "Try three lines"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a listener repeat them",
+      "Change speed before volume"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 20,
+     "can_dos": [
+      "theater-acting-20-hands-1",
+      "theater-acting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-030-5",
+   "name": "What Do I Want",
+   "summary": "The actor finds a character's goal, obstacle and tactics in one scene.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and try",
+     "do": [
+      "Mark what the character says they want",
+      "Play it with three different tactics"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the strongest",
+      "Explain the line that proves it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 30,
+     "can_dos": [
+      "theater-acting-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-000-2",
+   "name": "Animal Freeze Parade",
+   "summary": "The family goes outside to watch real animals, such as birds, squirrels, dogs on leads or bugs, and the learner copies how each one moves. At the end the learner leads an animal parade and freezes like a statue each time a grown-up gives the signal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and copy",
+     "do": [
+      "Go to a nearby green space with a grown-up and watch three animals from a distance, never touching or chasing them",
+      "Say how each one moves: fast or slow, high or low, smooth or jerky",
+      "Move like each animal across the grass"
+     ]
+    },
+    {
+     "name": "Lead the freeze parade",
+     "do": [
+      "Pick a freeze signal with your grown-up, like a clap or the word 'freeze'",
+      "Parade as each animal and freeze still the moment you hear the signal",
+      "Add one thing that is not an animal, like a tree in the wind or a rolling ball, and freeze as that too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 0,
+     "can_dos": [
+      "theater-acting-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-000-3",
+   "name": "Who and Where Storytime",
+   "summary": "For two weeks, after every story the family reads or watches, the learner says who was in it and where it happened, and draws them on a story page. At the end the learner can name a character and a place for a brand-new story straight away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Keep the storytime habit",
+     "do": [
+      "Fold a big sheet of paper into a box for each day",
+      "After each story, the learner says one character and one place from it",
+      "The learner draws that character in that place in the day's box"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show who and where",
+     "do": [
+      "Draw your favorite character in the place where their story happens",
+      "Listen to a story you have never heard and tell a grown-up who was in it and where it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 0,
+     "can_dos": [
+      "theater-acting-00-head-1"
+     ]
+    },
+    {
+     "ladder": "literature",
+     "rung": 5,
+     "can_dos": [
+      "literature-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-000-4",
+   "name": "Build a Pretend Box",
+   "summary": "The learner fills a box with hats, scarves, cloth bags and other safe things for playing pretend, then invites a sibling or a friend to play with it. At the end the two have played a pretend game where each took turns and the learner used one of the other child's ideas.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the pretend box",
+     "do": [
+      "Ask a grown-up which old hats, scarves, cloth bags and kitchen things you may have",
+      "With your grown-up, leave out plastic bags, cords, drawstrings and anything small enough to swallow",
+      "Put the rest in a box and decorate the outside"
+     ]
+    },
+    {
+     "name": "Play pretend together",
+     "do": [
+      "Invite a sibling or a friend to open the box with you",
+      "Take turns choosing something from the box",
+      "Ask the other child 'what should we play?' and play their idea",
+      "Afterwards, tell a grown-up which idea was your friend's and what you did with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 0,
+     "can_dos": [
+      "theater-acting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-000-5",
+   "name": "Tiny Show for Someone",
+   "summary": "The learner puts together a two-minute show of feelings and animal moves to cheer up someone in the family, such as a grandparent or a relative far away. At the end the learner has performed it for that person, at home or on a call a grown-up sets up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the tiny show",
+     "do": [
+      "Choose one person in your family who would enjoy a show",
+      "Pick two animals to move like and two feelings to show",
+      "Choose a freeze pose to end on"
+     ]
+    },
+    {
+     "name": "Practice and perform",
+     "do": [
+      "Practice the show twice for your family",
+      "Perform it for them at home or on a call your grown-up sets up, and let them guess the animals and feelings",
+      "Take a bow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 0,
+     "can_dos": [
+      "theater-acting-00-hands-1",
+      "theater-acting-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-010-2",
+   "name": "Act Out a Folk Tale",
+   "summary": "The learner and a few siblings or friends choose a short folk tale, work out its beginning, middle and end, and act it out in their own words for a small audience. At the end there is a five-minute performance the audience could hear and follow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the story",
+     "do": [
+      "Choose a short folk tale from a library book with your group",
+      "Retell the beginning, the middle and the end in three sentences",
+      "Say what your own character wants in the story"
+     ]
+    },
+    {
+     "name": "Rehearse it big",
+     "do": [
+      "Agree with the group who plays whom",
+      "Choose one gesture and one voice for your character",
+      "Practice with someone sitting at the far side of the room and make it bigger until they can hear and see it"
+     ]
+    },
+    {
+     "name": "Perform the tale",
+     "do": [
+      "Set out seats for a small audience of family or neighbors",
+      "Act out the whole tale from start to finish",
+      "Ask someone in the back seat whether they heard and saw your character"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 10,
+     "can_dos": [
+      "theater-acting-10-head-1",
+      "theater-acting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-010-3",
+   "name": "Yes And Supper Scenes",
+   "summary": "Once a week for a few weeks the family plays a make-it-up scene game after supper, where every player must accept the last idea and add one of their own. At the end the learner can keep a scene going by building on a partner's idea instead of saying no to it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Tell a story around the table where each person starts their sentence with 'yes, and'",
+      "Try it once with everyone saying 'no, but' and notice how the story gets stuck"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play it every week",
+     "do": [
+      "Start a two-person scene with a place and a problem, like two cooks who have lost the cake",
+      "Add one new idea each turn that fits what your partner just said",
+      "After each game, name one idea of your partner's that you built on"
+     ]
+    },
+    {
+     "name": "Play a full scene",
+     "do": [
+      "Play a three-minute group scene for a family member who is watching",
+      "Have the watcher count how many times you built on someone else's idea"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 10,
+     "can_dos": [
+      "theater-acting-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "improv",
+     "rung": "yes-and",
+     "can_dos": [
+      "improv-1-head-1",
+      "improv-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-010-4",
+   "name": "Good Audience Outing",
+   "summary": "The family goes to watch a live show, such as a school play, a community performance or a show by older children. The learner watches quietly all the way through, and afterwards says one thing they liked and what one character wanted.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to watch",
+     "do": [
+      "Help choose a live show nearby that is free or costs little",
+      "Talk about what a good audience does: sits still, stays quiet, claps at the end",
+      "Pick one thing to watch for, like a big voice or a funny walk",
+      "Agree with your grown-up an easy-to-find meeting spot inside, and what to do if you get separated"
+     ]
+    },
+    {
+     "name": "Watch and tell",
+     "do": [
+      "Watch the whole show without talking",
+      "On the way home, say one thing you liked about a performer and why",
+      "Retell the beginning, middle and end, and say what one character wanted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 10,
+     "can_dos": [
+      "theater-acting-10-heart-2",
+      "theater-acting-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-020-2",
+   "name": "Three Walks Workshop",
+   "summary": "Over one weekend the learner invents three characters who are nothing like them, and finds each one through the way they walk, stand and move, with no costume and no words. At the end the family watches the three walks and describes each character from the movement alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect ways of moving",
+     "do": [
+      "Notice how you walk and stand yourself, and write three words for it",
+      "With your grown-up, quietly watch how different people move in a public place and note what leads: head, chest, hips or feet",
+      "Invent three characters unlike you in age, mood or energy"
+     ]
+    },
+    {
+     "name": "Build each walk",
+     "do": [
+      "For each character choose a speed, a weight and a part of the body that leads",
+      "Practice walking in, sitting down, standing up and walking out as each one",
+      "Keep the walk kind, so it shows a character and does not mock a real person"
+     ]
+    },
+    {
+     "name": "Show the three walks",
+     "do": [
+      "Perform all three for the family with no words and no costume",
+      "Ask them to describe each character, and see how close they get"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 20,
+     "can_dos": [
+      "theater-acting-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-030-6",
+   "name": "Cross Down Right on Cue",
+   "summary": "Learn stage shorthand and repeat four blocking moves the same way at three rehearsals in a row.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Draw a small stage map with upstage, downstage, left and right as the actor sees them",
+      "Write each move in pencil beside the exact word it starts on, such as \"X DR\" for cross down right"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Mark the set with floor tape",
+      "Speak the lines while you walk each move",
+      "Put a small arrow where you turn"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Wait a day and run it from memory",
+      "Have a helper follow your script",
+      "Fix any move that starts on the wrong word until three runs match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 30,
+     "can_dos": [
+      "theater-acting-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-030-7",
+   "name": "Hum, Hiss and Shake It Out",
+   "summary": "Build a six-minute warm-up for your own voice and body and use it before every rehearsal for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Breathe",
+     "do": [
+      "Lie down with a book on your belly and watch it rise",
+      "Hiss out slowly for a steady count of ten",
+      "Drop your shoulders before the next breath"
+     ]
+    },
+    {
+     "name": "Wake up",
+     "do": [
+      "Hum on an easy note until your lips buzz",
+      "Say \"unique New York\" slowly and then fast",
+      "Roll down your spine and shake out hands and feet"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write what each part is for on one card",
+      "Lead a family member through it",
+      "Answer \"why do we do this one?\" for every step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 30,
+     "can_dos": [
+      "theater-acting-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-theater-acting-030-8",
+   "name": "One Thing That Landed",
+   "summary": "Trade notes with a scene partner so each of you leaves with one moment to keep and one thing to try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "See your partner run a short scene twice",
+      "Write the exact line where you believed them most",
+      "Write what you think their character wants"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Name that line first",
+      "Ask one question about the want, such as \"what do you do when she says no?\"",
+      "Leave out \"you should\" and never show them how to say it"
+     ]
+    },
+    {
+     "name": "Take",
+     "do": [
+      "Hear your own note and say only \"thank you\"",
+      "Try it right away",
+      "Tell your partner what changed in the scene"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "theater-acting",
+     "rung": 30,
+     "can_dos": [
+      "theater-acting-30-heart-1",
+      "theater-acting-30-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

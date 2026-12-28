@@ -1,0 +1,265 @@
+{
+ "ladder": "cyber-hygiene",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cyber-hygiene-guard-the-door-1",
+   "name": "Stop and Show Drill",
+   "summary": "In one weekend the learner sorts a stack of pretend pop-ups, prize messages and stranger requests drawn on paper, and practices the same move every time: hands off, go and show a parent. At the end a Stop and Show card sits beside the family device.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the three tricks",
+     "do": [
+      "With a parent, draw ten pretend screen messages on paper: pop-ups, prize wins, a stranger asking for something, and a few ordinary ones",
+      "Sort the ten into two piles: fine to carry on, and stop and show",
+      "Say out loud what each stop-and-show message is trying to get from you"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the drill",
+     "do": [
+      "Have a parent hold up the messages one at a time in mixed order",
+      "For every tricky one, take your hands off the pretend device and say I am going to show a parent",
+      "Keep going until you get all ten right twice in a row"
+     ]
+    },
+    {
+     "name": "Make the Stop and Show card",
+     "do": [
+      "Make a small card that says in your own words what to do when a pop-up, prize or stranger asks for something",
+      "Put the card beside the device your family shares",
+      "Explain the card to someone in the family who was not at the drill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "guard-the-door",
+     "can_dos": [
+      "cyber-hygiene-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cyber-hygiene-guard-the-door-2",
+   "name": "Lock Before You Leave",
+   "summary": "For two weeks the learner locks the device every time they step away and logs out of every game, app or shared computer when they finish, and keeps a count on the fridge. At the end they show a parent both moves without being reminded.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two moves",
+     "do": [
+      "Check with a parent that every game and app you use is one they have said yes to",
+      "Have a parent show you how to lock each device you use",
+      "Find the log out button in each game, app or shared computer you use and try it",
+      "Make a paper count chart with a row for locked it and a row for logged out"
+     ]
+    },
+    {
+     "name": "Keep the pact",
+     "do": [
+      "Add a count mark each time you lock up or log out without being told",
+      "Ask the family to add a mark of their own when they find a device you left open",
+      "Look at the chart with a parent at the end of week one and pick one moment you keep forgetting"
+     ]
+    },
+    {
+     "name": "Show it sticks",
+     "do": [
+      "Use a device for a few minutes, then step away and lock it while a parent watches",
+      "Finish a game or app and log out all the way while a parent watches",
+      "Tell the parent what could happen if you left it open on a shared computer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "guard-the-door",
+     "can_dos": [
+      "cyber-hygiene-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cyber-hygiene-guard-the-door-3",
+   "name": "Passcode Keeper Poster",
+   "summary": "The learner makes a poster that shows what a passcode is for and who is allowed to know theirs, using the family's front door key as the example. They present it to the family and answer questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Work out what a passcode is for",
+     "do": [
+      "List with a parent who holds a key to your home and why those people and no one else",
+      "Say how a passcode is like that key and what it keeps safe",
+      "Agree with a parent exactly who is allowed to know your passcode"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make and present the poster",
+     "do": [
+      "Draw a poster with three parts: what a passcode is for, who may know mine, and what I say when someone else asks",
+      "Present the poster to the family and answer two what if questions from them",
+      "Hang the poster where the family devices are kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "guard-the-door",
+     "can_dos": [
+      "cyber-hygiene-1-head-1"
+     ]
+    },
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cyber-hygiene-guard-the-door-4",
+   "name": "Locks and Keys Walk",
+   "summary": "The learner takes a walk around home and the neighborhood hunting for every lock they can find, such as doors, bike locks, mailboxes and gates, and works out who holds each key. Back home they match each real lock to a device or account they use and lock those too.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "The lock hunt",
+     "do": [
+      "Walk around your home and street with a parent and draw or list at least eight locks you spot",
+      "Stay on the sidewalk beside your parent, and cross only at a corner or crossing, looking left, right and left again",
+      "For each lock, guess who holds the key and who does not",
+      "Pick the lock that guards the most important thing and say why"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Bring it home to your devices",
+     "do": [
+      "List each device, game and app you use and draw the real lock it is most like",
+      "Walk a parent around the house, lock each device and log out of each shared one as you go",
+      "Tell the parent what a passcode is for and the people allowed to know yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "guard-the-door",
+     "can_dos": [
+      "cyber-hygiene-1-head-1",
+      "cyber-hygiene-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cyber-hygiene-spot-the-trick-3",
+   "name": "The No-Blame Oops Plan",
+   "summary": "The family agrees that telling right away about an online mistake is never what gets a child in trouble, writes down what happens next, and practices with a short weekly check-in for a few weeks. At the end there is an oops card by the device and a child who has rehearsed telling, even after clicking.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the no-blame deal",
+     "do": [
+      "Agree out loud that telling about a click, a download or a mistake is never what gets anyone in trouble",
+      "The learner names two trusted adults they would tell",
+      "Write the deal on a card and have everyone sign it, parents too"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Write the oops card",
+     "do": [
+      "Write the first steps: stop, don't type anything more, leave the message there, tell a trusted adult now",
+      "Ask a parent what they would do next, such as changing a password from another device or running a security scan, and add it in your words",
+      "Put the card beside the device you use most"
+     ]
+    },
+    {
+     "name": "Rehearse and check in",
+     "do": [
+      "Act out three made-up oops moments with a parent, including one where you clicked and feel silly",
+      "Once a week for a few weeks, tell a parent about anything online that looked odd, however small",
+      "If something real goes wrong, tell right away without waiting for the check-in"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Tell the family what made telling easier or harder",
+      "Say the oops card steps from memory",
+      "Change the card together if anything did not work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "spot-the-trick",
+     "can_dos": [
+      "cyber-hygiene-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cyber-hygiene-spot-the-trick-4",
+   "name": "Slow Down Card for Grandparents",
+   "summary": "The learner makes a pocket card about the signs of a trick call, text or email for an older relative, then goes through it with them at a family visit, using made-up examples. At the end the relative keeps the card and can name the signs back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what worries them",
+     "do": [
+      "Ask an older relative, with a parent, what kinds of calls, texts or emails they get that feel odd",
+      "Make a list of the signs: a rush, a scare, a prize, an odd sender, a request for a code or a payment",
+      "Write two made-up examples for each, never a real one with a real link"
+     ]
+    },
+    {
+     "name": "Make the pocket card",
+     "do": [
+      "Fit the signs onto one card in big, clear letters",
+      "Add the golden rule: hang up or stop, then contact the company using a number you already know",
+      "Add who they can call in the family before they do anything"
+     ]
+    },
+    {
+     "name": "Go through it at a visit",
+     "do": [
+      "At a family visit, show the card and read each made-up example together",
+      "Ask the relative to spot the sign in each one",
+      "Leave the card with them and agree where they will keep it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "spot-the-trick",
+     "can_dos": [
+      "cyber-hygiene-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

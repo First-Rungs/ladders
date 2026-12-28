@@ -1,0 +1,344 @@
+{
+ "ladder": "butchery",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-butchery-000-1",
+   "name": "Who Gave Us Dinner",
+   "summary": "The learner makes a picture chart that matches beef, pork, lamb and chicken to the animal each comes from and the farmer who raised it. At the end the chart hangs in the kitchen and the learner can talk a grown-up through it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet the four animals",
+     "do": [
+      "Look through a library book about farm animals with a grown-up and find a cow, a pig, a sheep and a chicken",
+      "Say which animal beef, pork, lamb and chicken each come from",
+      "Say one thing a farmer does to look after each animal, such as feeding it or giving it water"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw or cut out a picture of each of the four animals and stick them on a big sheet",
+      "Draw a farmer beside the animals",
+      "With help, add the word beef, pork, lamb or chicken under the right animal"
+     ]
+    },
+    {
+     "name": "Tell it at dinner",
+     "do": [
+      "Hang the chart where the family eats",
+      "At a meal with meat, point to the animal it came from and say its name",
+      "Tell the family that farmers raise and care for these animals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-000-2",
+   "name": "Every Part Hand Wash",
+   "summary": "The learner learns to wash every part of both hands with soap and warm water, then does it before and after helping with food for a week. At the end the learner shows a grown-up a full wash without being reminded of any step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn every part",
+     "do": [
+      "With a grown-up, name the parts to wash: palms, backs, between the fingers, thumbs, fingertips and wrists",
+      "Rub a little washable paint on both hands, then wash until no paint is left anywhere",
+      "Dry both hands on a clean towel"
+     ]
+    },
+    {
+     "name": "Wash before and after food",
+     "do": [
+      "Wash before helping with food and again afterwards, every day for a week",
+      "Once a day, ask a grown-up to watch one wash and tell you if any part was missed"
+     ]
+    },
+    {
+     "name": "Show a full wash",
+     "do": [
+      "Wash both hands in front of a grown-up, saying each part out loud",
+      "Say when hands need washing: before helping with food and after it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-000-5",
+   "name": "Thank You Table",
+   "summary": "For a few weeks the learner leads the thank-yous at one family meal a week and serves their own plate with only as much meat as they will eat. At the end the family looks at the learner's plate chart together.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know who to thank",
+     "do": [
+      "With a grown-up, name three kinds of people behind a meal with meat: the people who raised the animal, cut the meat and cooked the meal",
+      "Choose your own thank-you words for each of them"
+     ]
+    },
+    {
+     "name": "Lead four meals",
+     "do": [
+      "At one meal a week, say your thank-yous before the family eats",
+      "Serve yourself a small amount of meat first, and ask for more only if you are still hungry",
+      "After the meal, write or draw on a simple chart how much meat you took and whether it was the right amount"
+     ]
+    },
+    {
+     "name": "Look back together",
+     "do": [
+      "Show the family your chart and say what size of serving is right for you",
+      "Thank the cook of tonight's meal yourself, face to face"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-010-3",
+   "name": "Meat Counter Cut Hunt",
+   "summary": "The learner goes to a shop's meat counter with a hunt sheet and finds a steak, a chop, a roast, ground meat, a breast and a drumstick, noting the animal each comes from. Back home the learner turns the sheet into a set of cut cards and quizzes the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the hunt sheet",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Write a list of six cuts to find: steak, chop, roast, ground meat, breast and drumstick",
+      "Leave a space beside each for the animal and for what the label says"
+     ]
+    },
+    {
+     "name": "Hunt the counter",
+     "do": [
+      "At the shop, find each cut by looking at the labels without handling the packages",
+      "Write the animal each one comes from",
+      "Find one cut you have never heard of and ask the person at the counter what it is"
+     ]
+    },
+    {
+     "name": "Cards and quiz",
+     "do": [
+      "Make a card for each cut with a drawing on the front and the animal on the back",
+      "Quiz the family with your cards",
+      "Name the cut and the animal for the next three meat meals the family eats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 10,
+     "can_dos": [
+      "butchery-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-000-6",
+   "name": "Four Animals, Four Foods",
+   "summary": "Match toy or picture animals to the foods that come from them and tell someone at dinner which animal it was.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Set out a cow, a pig, a sheep and a chicken",
+      "Say each name and sound",
+      "Put a picture of beef, pork, lamb or a drumstick beside the right one"
+     ]
+    },
+    {
+     "name": "Mix them up",
+     "do": [
+      "Let a grown-up move one to the wrong place",
+      "Fix it",
+      "Say who feeds and looks after that animal"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Point to the meat at one meal this week",
+      "Name the animal it came from",
+      "Put its picture by your plate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-000-9",
+   "name": "Shoebox Refrigerator",
+   "summary": "You build a small pretend refrigerator and learn why the meat package always gets the lowest shelf.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Tape two card shelves in a shoebox",
+      "Draw and cut out milk, berries, salad, leftovers and a wrapped chicken"
+     ]
+    },
+    {
+     "name": "Test the drip",
+     "do": [
+      "Put a paper drop under the chicken on the top shelf and let it \"fall\"",
+      "See which foods it lands on"
+     ]
+    },
+    {
+     "name": "Move it down",
+     "do": [
+      "Put the chicken on the bottom with a tray under it",
+      "Tell the drip story again"
+     ]
+    },
+    {
+     "name": "Play shopper",
+     "do": [
+      "Have a grown-up hand you a mixed bag of cards",
+      "Put away the cold ones first and say why the meat went low"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-000-10",
+   "name": "One Palm, Then Ask",
+   "summary": "You practice taking just enough, using clay food at play and then your own plate at supper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Play first",
+     "do": [
+      "Make big clay meatballs with a grown-up and share them among your toys",
+      "Give each toy one and ask if it wants more"
+     ]
+    },
+    {
+     "name": "Try it at supper",
+     "do": [
+      "Take or ask for a piece as big as your palm",
+      "Eat it before you ask again"
+     ]
+    },
+    {
+     "name": "Say thanks",
+     "do": [
+      "Thank the person who cooked",
+      "Name one more helper, such as the farmer or the butcher"
+     ]
+    },
+    {
+     "name": "Look at the plate",
+     "do": [
+      "Show a grown-up what is left when you feel full",
+      "Say if you will take less, the same or more next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 0,
+     "can_dos": [
+      "butchery-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-butchery-010-8",
+   "name": "Nudge, Do Not Nag",
+   "summary": "You write and act short kitchen skits that teach your family how to stop a raw-meat slip without starting an argument.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find six slips",
+     "do": [
+      "Use tongs that touched raw chicken, a shared board, a dish towel, a phone, a wiped knife and juice above the salad",
+      "Draw where the germs went"
+     ]
+    },
+    {
+     "name": "Write the nudge",
+     "do": [
+      "Offer the fix with the words, such as \"here is a clean plate for those\"",
+      "Cut any line that begins with \"you always\""
+     ]
+    },
+    {
+     "name": "Act both",
+     "do": [
+      "Play the nagging one and the kind one",
+      "Let the audience choose which cook would listen"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Agree on one family code word",
+      "Tell the family about a time during the week when it worked or was needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "butchery",
+     "rung": 10,
+     "can_dos": [
+      "butchery-10-heart-1",
+      "butchery-10-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

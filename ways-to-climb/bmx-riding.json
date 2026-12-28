@@ -1,0 +1,55 @@
+{
+ "ladder": "bmx-riding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bmx-riding-gear-fit-and-check-1",
+   "name": "Gear Up Head to Toe",
+   "summary": "The learner lays out all their riding gear, learns what each piece protects, and makes a life-size gear poster by tracing around themselves. It ends with the learner gearing up in front of a parent, who checks the helmet fit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Know the gear",
+     "do": [
+      "Lay out your helmet, gloves, long-sleeved top, long pants, knee and shin pads and flat-soled shoes",
+      "Find the label inside the helmet that says it is made for bikes or BMX",
+      "Say what each piece protects and why a helmet is replaced after any crash"
+     ]
+    },
+    {
+     "name": "Make the gear poster",
+     "do": [
+      "Lie on a long sheet of paper while a family member traces around you",
+      "Draw each piece of gear in place and write what it protects beside it",
+      "Add a note that the helmet goes on for every ride and a full-face helmet is for the track"
+     ]
+    },
+    {
+     "name": "Gear-up check",
+     "do": [
+      "Put the helmet on level and low on the forehead, buckle the chin strap snugly and shake your head to check it does not rock",
+      "Put on gloves and pads, then stand still while a parent checks every fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bmx-riding",
+     "rung": "gear-fit-and-check",
+     "can_dos": [
+      "bmx-riding-1-head-1",
+      "bmx-riding-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "skateboarding",
+     "rung": 0,
+     "can_dos": [
+      "skateboarding-00-head-1",
+      "skateboarding-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

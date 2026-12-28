@@ -1,0 +1,1131 @@
+{
+ "ladder": "drawing-and-painting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-drawing-and-painting-015-3",
+   "name": "Tint and Shade Ladder",
+   "summary": "The painter makes one color go from almost white to almost black in small steps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mix and paint",
+     "do": [
+      "Add a little white each time",
+      "Then a little black",
+      "Fill ten boxes in order"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Paint a ball with five of them",
+      "Say where the light is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 15,
+     "can_dos": [
+      "drawing-and-painting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-015-4",
+   "name": "Rescue a Ruined Picture",
+   "summary": "The artist turns a picture that went wrong into something new.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and rework",
+     "do": [
+      "Choose one you dislike",
+      "Name its lines and shapes",
+      "Cut, cover, add or paint over"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Show before and after",
+      "Say what you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 15,
+     "can_dos": [
+      "drawing-and-painting-15-heart-1",
+      "drawing-and-painting-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-000-2",
+   "name": "Fingers, Sponges and Big Brushes",
+   "summary": "The learner tries three ways to spread washable paint on a big sheet of paper, with fingers, a sponge and a thick brush, and finishes one painting made with all three, plus a clean brush.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try three tools",
+     "do": [
+      "Help a parent cover the table and put on an old shirt",
+      "Spread paint with your fingers, then dab it with a sponge, then sweep it with a thick brush",
+      "Rinse the brush in the water pot each time a parent asks"
+     ]
+    },
+    {
+     "name": "Make the three-tool painting",
+     "do": [
+      "Make one painting that uses fingers, sponge and brush",
+      "Show a grown-up which part you made with each tool",
+      "Rinse the brush until the water runs clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 0,
+     "can_dos": [
+      "drawing-and-painting-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-000-3",
+   "name": "Our Fridge Gallery",
+   "summary": "Each week for a season the learner draws or paints on their own for a while, chooses one picture for the family fridge gallery, and tells everyone the colors and what it shows.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the gallery",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose a spot on the fridge or a door for your gallery",
+      "Make a sign for it with your name and a drawing"
+     ]
+    },
+    {
+     "name": "Weekly drawing time",
+     "do": [
+      "Once a week, draw or paint by yourself for as long as you like",
+      "Pick the one picture you like best that week",
+      "Hang it in the gallery and take the old one down to keep in a folder"
+     ]
+    },
+    {
+     "name": "Gallery talk",
+     "do": [
+      "Each week, show the family the new picture",
+      "Name the colors you used and tell them what the picture shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 0,
+     "can_dos": [
+      "drawing-and-painting-00-heart-1",
+      "drawing-and-painting-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-000-4",
+   "name": "Sponge-Painted Cards for Neighbors",
+   "summary": "The learner sponge-paints and brush-paints a small stack of cheerful cards and, with a parent, hands them to neighbors or relatives who could use a smile.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Paint the cards",
+     "do": [
+      "With a parent, list three or four people who would like a card",
+      "Sponge-paint and brush-paint the front of a folded card for each person",
+      "Rinse the brush and sponge in water when you are done"
+     ]
+    },
+    {
+     "name": "Give them away",
+     "do": [
+      "Choose which card goes to which person",
+      "With a parent beside you, give each card and tell the person what you painted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 0,
+     "can_dos": [
+      "drawing-and-painting-00-hands-2",
+      "drawing-and-painting-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-000-5",
+   "name": "Dot, Line, Circle Game",
+   "summary": "A parent calls out marks like dot, zigzag or big circle and the learner makes each one on purpose with crayons and markers, getting steadier over a week or two until they can fill a whole page on request.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the marks",
+     "do": [
+      "Copy a dot, a straight line, a zigzag and a circle that a parent draws",
+      "Try each one with a crayon and then with a marker"
+     ]
+    },
+    {
+     "name": "Play the calling game",
+     "do": [
+      "Make the mark a parent calls out, as fast or slow as you like",
+      "Play a few times over the week and try to make each mark bigger or smaller when asked"
+     ]
+    },
+    {
+     "name": "Show your marks",
+     "do": [
+      "Fill one page with a row of dots, a row of lines and a row of circles",
+      "Point to each row and tell a grown-up what kind of mark it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 0,
+     "can_dos": [
+      "drawing-and-painting-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "illustration",
+     "rung": 0,
+     "can_dos": [
+      "illustration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-005-2",
+   "name": "Paint Station Crew",
+   "summary": "For a season the learner runs the family's paint station, setting it up and cleaning it down every time anyone paints, with a picture checklist they made themselves.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the checklist",
+     "do": [
+      "Draw a picture checklist of the jobs: cover the table, fill the water pot, set out paints, rinse brushes, close lids, wash hands",
+      "Learn from a parent how to rinse a brush and stand it to dry"
+     ]
+    },
+    {
+     "name": "Run the station",
+     "do": [
+      "Every time the family paints, set up from your checklist",
+      "Clean up afterwards and tick each job",
+      "Tell a parent if a paint is running out or a lid is broken"
+     ]
+    },
+    {
+     "name": "Show it off",
+     "do": [
+      "Set up the whole station while a grown-up watches, without being reminded",
+      "Clean it all down afterwards and show the grown-up your ticked checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 5,
+     "can_dos": [
+      "drawing-and-painting-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1",
+      "painting-and-finishing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-005-3",
+   "name": "Edge to Edge Undersea World",
+   "summary": "The learner paints an underwater world that fills the whole page, corners and edges included, using sea colors they mix themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the sea",
+     "do": [
+      "Look at pictures of the sea in a library book",
+      "Decide what goes at the top, in the middle, at the bottom and in each corner",
+      "Mix at least two new sea colors, like a blue-green and a sandy color"
+     ]
+    },
+    {
+     "name": "Paint every edge",
+     "do": [
+      "Paint the water so it reaches every edge of the page",
+      "Add fish, plants and rocks in the corners as well as the middle",
+      "Show a grown-up the four corners and the colors you mixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 5,
+     "can_dos": [
+      "drawing-and-painting-05-hands-2",
+      "drawing-and-painting-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-005-4",
+   "name": "Match the Garden Colors",
+   "summary": "The learner gathers fallen leaves, petals and pebbles on a walk, then mixes paint to match each one and paints a swatch beside it on a color-hunt card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the colors",
+     "do": [
+      "On a walk with a parent, collect five fallen things in different colors, like leaves, petals and pebbles",
+      "Lay them out on a big card at home"
+     ]
+    },
+    {
+     "name": "Mix and match",
+     "do": [
+      "For each one, say which colors you think will make it",
+      "Mix the paint on a plate until it matches, then paint a swatch next to the object",
+      "Show a grown-up your closest match and the colors you used to make it",
+      "Wash your hands after handling the finds and after painting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 5,
+     "can_dos": [
+      "drawing-and-painting-05-hands-1",
+      "drawing-and-painting-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-005-5",
+   "name": "Weekend Family Mural Jam",
+   "summary": "Over one weekend the family paints a long paper mural together, and the learner makes sure every corner and edge of their section is filled and leads the setup and cleanup.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the jam",
+     "do": [
+      "Help cover the floor or table and roll out a long sheet of paper",
+      "Agree a theme with the family, like a jungle or a city at night",
+      "Mark out a section for each painter"
+     ]
+    },
+    {
+     "name": "Paint your section",
+     "do": [
+      "Fill your whole section, right up to its edges and corners",
+      "Join your edges to the sections next to you so the mural flows"
+     ]
+    },
+    {
+     "name": "Finish and hang",
+     "do": [
+      "Lead the cleanup: rinse brushes, close lids and wash hands",
+      "Hang the mural and show a grown-up how your section fills every edge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 5,
+     "can_dos": [
+      "drawing-and-painting-05-hands-2",
+      "drawing-and-painting-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-010-1",
+   "name": "Guess Who Family Portraits",
+   "summary": "The learner draws a full-length portrait of every person in the household plus a pet, a houseplant or the house itself, and the family has to guess who and what each drawing is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the people",
+     "do": [
+      "Ask each person to stand still for a few minutes while you draw them",
+      "Draw each one with a head, body, arms and legs, plus one thing that makes them easy to spot, like glasses or a favorite hat"
+     ]
+    },
+    {
+     "name": "Add one more",
+     "do": [
+      "Draw the family pet, a houseplant or your home so someone could tell what it is",
+      "Add a few details that make it look like the real one"
+     ]
+    },
+    {
+     "name": "Play guess who",
+     "do": [
+      "Lay the drawings out with no names on them",
+      "Let the family guess who and what each one is, and count how many they got right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 10,
+     "can_dos": [
+      "drawing-and-painting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-010-2",
+   "name": "Paint It Where It Happens",
+   "summary": "The learner takes paints to a yard, park or field and paints a scene with real ground and sky showing where something is happening, like the family dog chasing a ball or a brother or sister on a swing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go out and paint",
+     "do": [
+      "Pack paper, a small paint set, a brush, a water pot and a board to lean on",
+      "With a parent, find a spot outdoors where something is going on",
+      "Paint the ground and the sky first, then add what is happening"
+     ]
+    },
+    {
+     "name": "Explain your painting",
+     "do": [
+      "Point to the lightest and darkest parts of the painting",
+      "Tell a grown-up why you chose the colors for the sky and the ground, and what is happening where"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 10,
+     "can_dos": [
+      "drawing-and-painting-10-hands-2",
+      "drawing-and-painting-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-010-3",
+   "name": "Friends Art Jam Afternoon",
+   "summary": "The learner hosts a drawing jam where a few friends or cousins all draw the same surprise prompt against a timer, then each person gets a kind and specific comment from the learner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the jam",
+     "do": [
+      "Write prompts on slips, like 'a person walking a strange animal' or 'a house in a storm'",
+      "Invite a few friends or cousins and set out paper and pencils"
+     ]
+    },
+    {
+     "name": "Run the jam",
+     "do": [
+      "Pull a prompt and give everyone fifteen minutes to draw it, yourself included",
+      "Run two or three rounds and hang the drawings in a row"
+     ]
+    },
+    {
+     "name": "Kind and specific",
+     "do": [
+      "Practice turning 'it's nice' into something specific, like 'the way you drew the dog's ears makes it look surprised'",
+      "Give every artist one kind, specific comment while a grown-up listens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 10,
+     "can_dos": [
+      "drawing-and-painting-10-heart-1",
+      "drawing-and-painting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-010-4",
+   "name": "Picture Book for a Little One",
+   "summary": "The learner draws and paints a short picture book for a younger cousin, neighbor or sibling, with people, animals and places a small child can recognize, and reads it to them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the book",
+     "do": [
+      "Choose a younger child to make the book for and a simple story they would like",
+      "Plan four pages, each with a place, a person or animal, and something happening"
+     ]
+    },
+    {
+     "name": "Make the pages",
+     "do": [
+      "Draw people with heads, bodies, arms and legs, and animals or buildings a small child could name",
+      "Paint a ground and sky on each page so it is clear where things happen",
+      "Staple or tie the pages into a book with a cover"
+     ]
+    },
+    {
+     "name": "Read it to them",
+     "do": [
+      "Read the book to the younger child, with their grown-up there, and ask them to point to the people and animals",
+      "Notice which pictures they recognized and tell a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 10,
+     "can_dos": [
+      "drawing-and-painting-10-hands-1",
+      "drawing-and-painting-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "illustration",
+     "rung": 10,
+     "can_dos": [
+      "illustration-10-hands-1",
+      "illustration-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-010-5",
+   "name": "Day and Night Twin Paintings",
+   "summary": "The learner paints the same view from a window twice, once by day and once at dusk, and explains how the light and dark parts and their color choices changed between the two.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Paint the day view",
+     "do": [
+      "Choose a window with a view that has ground and sky",
+      "Paint it in daylight, with a clear ground, sky and one thing happening"
+     ]
+    },
+    {
+     "name": "Paint the dusk view",
+     "do": [
+      "Paint the same view as the light fades",
+      "Notice which parts go dark first and which stay light"
+     ]
+    },
+    {
+     "name": "Compare the twins",
+     "do": [
+      "Hang the two paintings side by side",
+      "Point to the light and dark parts of each and explain to a grown-up why you changed the sky and ground colors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 10,
+     "can_dos": [
+      "drawing-and-painting-10-head-1",
+      "drawing-and-painting-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-030-6",
+   "name": "Hinged, Matted and Discussed",
+   "summary": "Prepare a finished picture for the wall in a ready-cut mat and take it through a group critique before you hang it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fit it",
+     "do": [
+      "Choose a pre-cut mat whose window hides a little of each edge",
+      "Hang the picture inside from two small paper hinges at the top, never glued all round"
+     ]
+    },
+    {
+     "name": "Label it",
+     "do": [
+      "Write title, medium and first name in pencil on the back and on a small wall card",
+      "Add an arrow for which way is up"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Set it at eye level and let three people talk before you do",
+      "Write what they noticed first and where they lost interest"
+     ]
+    },
+    {
+     "name": "Use one",
+     "do": [
+      "Try one suggestion in a small sketch or your next piece",
+      "Show the group the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 30,
+     "can_dos": [
+      "drawing-and-painting-30-hands-3",
+      "drawing-and-painting-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-080-6",
+   "name": "Consignment Contract, Red Pen",
+   "summary": "Mark up a sample gallery consignment agreement as if your next ten paintings depended on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get a sample",
+     "do": [
+      "Use a model form from an artists' or lawyers' arts group",
+      "List work, retail price, commission and term"
+     ]
+    },
+    {
+     "name": "Test the hard cases",
+     "do": [
+      "Write what happens on damage, theft, discount, late payment, the gallery's closing and unsold work",
+      "Find the clause or write \"missing\""
+     ]
+    },
+    {
+     "name": "Rewrite five",
+     "do": [
+      "Draft plain wording for who insures and at what value, when you are paid and how work comes back",
+      "Keep title with you until the sale is paid"
+     ]
+    },
+    {
+     "name": "Have it checked",
+     "do": [
+      "Take it to a lawyer or experienced gallerist",
+      "Keep the clean version as your own starting form"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 80,
+     "can_dos": [
+      "drawing-and-painting-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-080-8",
+   "name": "Crack, Sink, Mud Clinic",
+   "summary": "Examine three troubled paintings, name the fault and its cause, and write the treatment or prevention for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Use slanting light, a magnifier and the back of the canvas",
+      "Photograph cracks, dull patches and muddy passages with a ruler in view"
+     ]
+    },
+    {
+     "name": "Work out the cause",
+     "do": [
+      "Match crack pattern to lean over fat, thick slow layers or a loose support",
+      "Match sinking to an absorbent ground and mud to overmixed complements or wet layers disturbed"
+     ]
+    },
+    {
+     "name": "Write the record",
+     "do": [
+      "List what you see apart from what you infer",
+      "Say which faults you may repair in your own work and which need a conservator"
+     ]
+    },
+    {
+     "name": "Change the next one",
+     "do": [
+      "Write three rules for your next painting",
+      "Have a senior painter check one diagnosis on the object itself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 80,
+     "can_dos": [
+      "drawing-and-painting-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-080-9",
+   "name": "Price List That Holds",
+   "summary": "Build a price list and sales record that would survive a buyer, a gallery and a tax preparer asking questions on the same day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the method",
+     "do": [
+      "Price by united or square inches for each medium",
+      "Compare ten recent sales by artists at your stage and write your starting figure"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Work out materials, hours, framing and a gallery's share for three sizes",
+      "Keep the studio price equal to the gallery price"
+     ]
+    },
+    {
+     "name": "Write the papers",
+     "do": [
+      "Make an invoice, receipt and certificate with title, medium, size and year",
+      "State that copyright stays with you unless you sign it away"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Enter every work with number, place and status",
+      "Record one real sale and have a bookkeeper match it to the bank"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 80,
+     "can_dos": [
+      "drawing-and-painting-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-080-10",
+   "name": "Critique at the Halfway Mark",
+   "summary": "Give one fellow artist critique twice on the same work, while it can still change and after it is done.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Find out what they are after and what kind of help they want",
+      "Look in silence for five minutes"
+     ]
+    },
+    {
+     "name": "Say it in order",
+     "do": [
+      "Describe, then say what it does, then ask, then judge",
+      "Point to the place on the surface for every claim"
+     ]
+    },
+    {
+     "name": "Leave it open",
+     "do": [
+      "Give one problem without a solution",
+      "Write down what they decided to do"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Look at the finished work and say plainly what you had wrong",
+      "Ask how your words helped or got in the way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 80,
+     "can_dos": [
+      "drawing-and-painting-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-080-11",
+   "name": "Illusion, Flatness and Me",
+   "summary": "Spend a day in a museum tracing how painters handled depth and surface, and place your own work at the end of the line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose six",
+     "do": [
+      "Pick works from before linear perspective to the present",
+      "Include one that denies illusion and one from outside the European tradition"
+     ]
+    },
+    {
+     "name": "Draw to understand",
+     "do": [
+      "Make a small diagram of space, light and mark for each",
+      "Stand close, then at three times the picture's height"
+     ]
+    },
+    {
+     "name": "Argue it",
+     "do": [
+      "Write a page on what each painter gave up to get what they wanted",
+      "Use the works seen, not general history"
+     ]
+    },
+    {
+     "name": "Place yourself",
+     "do": [
+      "Put one of your paintings in the sequence",
+      "Present it to a peer who will say where they think it goes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 80,
+     "can_dos": [
+      "drawing-and-painting-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-6",
+   "name": "Defense Before the Panel",
+   "summary": "Defend your artistic position in a formal thesis review before faculty and visiting critics who have read your text.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the position",
+     "do": [
+      "State it in one sentence, one page and one chapter",
+      "Make sure all three say the same thing"
+     ]
+    },
+    {
+     "name": "Rehearse against it",
+     "do": [
+      "Have peers argue that the work contradicts the text",
+      "Change whichever one is wrong"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Speak for ten minutes from the works in the room",
+      "Answer with a place on a canvas, a source or an honest limit"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the panel's three strongest objections and your later answers",
+      "Add them to the final text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-7",
+   "name": "Position Paper on Machine Images",
+   "summary": "Write and publicly defend a dated studio policy on AI images grounded in the current copyright rules where you work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the law",
+     "do": [
+      "Read the copyright office's guidance and one court ruling",
+      "Write what human authorship requires and what is still unsettled"
+     ]
+    },
+    {
+     "name": "Audit yourself",
+     "do": [
+      "List every place a tool touches your work, from reference to upscaling to promotion",
+      "Keep the files that show who chose what"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State what you use, disclose, refuse and license, with a reason for each",
+      "Include how you treat other artists' work as training or source"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present it to artists who hold opposite views",
+      "Revise the weakest clause and set a date to review it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-8",
+   "name": "Hang the Whole Argument",
+   "summary": "Mount a thesis or solo exhibition of a mature body of work, from accepted proposal to condition reports at the close.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Win the room",
+     "do": [
+      "Submit the proposal to a committee or curated venue",
+      "Agree dates, insurance, budget and who does what in writing"
+     ]
+    },
+    {
+     "name": "Select",
+     "do": [
+      "Choose works that need one another",
+      "Let someone you trust remove the one you are explaining rather than showing"
+     ]
+    },
+    {
+     "name": "Install",
+     "do": [
+      "Plan the order, handle with clean gloves and leave ladders, heavy work and wiring to trained installers",
+      "Check light, labels and sight lines from the door"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Photograph every wall and check each work out against its condition report",
+      "Collect three serious written responses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-9",
+   "name": "Conservator's Questions Answered",
+   "summary": "Write a full technical record of five of your works and defend every material in a conversation with a conservator.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the stack",
+     "do": [
+      "Record support, size, ground, pigments by code, binder, medium, varnish and dates for each layer",
+      "Note where you do not know"
+     ]
+    },
+    {
+     "name": "Give reasons",
+     "do": [
+      "Say what each choice does for looks and what for lasting",
+      "Mark any fugitive pigment or weak layer you accepted on purpose"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Sit with a conservator and have them predict how each will age",
+      "Write how each should be cleaned, lit, packed and stored"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Change one habit in your next work",
+      "Put the record in the hands of whoever owns each piece"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-10",
+   "name": "First Show for Someone Else",
+   "summary": "Guide a newer artist through a first exhibition from choosing work to closing the books, with your own name in the background.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Write what you will and will not do, how often you meet and who decides",
+      "Keep the decisions theirs"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Go through selection, statement, pricing, contract and transport by asking before advising",
+      "Let one harmless mistake happen"
+     ]
+    },
+    {
+     "name": "Stand back",
+     "do": [
+      "Introduce them to people by their work",
+      "Correct anyone who gives you the credit"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Go over sales, returns, thanks and lessons together",
+      "Ask what help was too much and what came too late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drawing-and-painting-100-11",
+   "name": "Ten Years in One Slim Book",
+   "summary": "Edit a monograph-style catalogue of your mature work that shows how one position grew, changed and held.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Gather every work with title, date, size, medium and place",
+      "Cut to thirty that carry the argument"
+     ]
+    },
+    {
+     "name": "Sequence",
+     "do": [
+      "Lay prints on a floor and order them by problem, not only by year",
+      "Put failures that turned the work beside what they led to"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Add an essay of your own and commission or request one from a critic free to disagree",
+      "Have both edited"
+     ]
+    },
+    {
+     "name": "Proof",
+     "do": [
+      "Check color against the originals under neutral light",
+      "Send it to a library, an archive and three people whose judgment you fear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 100,
+     "can_dos": [
+      "drawing-and-painting-100-head-1",
+      "drawing-and-painting-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

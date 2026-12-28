@@ -1,0 +1,638 @@
+{
+ "ladder": "mechanical-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mechanical-engineering-005-4",
+   "name": "Picture Steps, Then a Twist",
+   "summary": "The builder follows a model's steps, then makes it do something new.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and twist",
+     "do": [
+      "Check each step against the picture",
+      "Change one part"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Say what got better or worse",
+      "Rebuild anything that fell apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "mechanical-engineering-05-hands-2",
+      "mechanical-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-005-5",
+   "name": "Fair or Not Fair Ramp",
+   "summary": "The builder finds the mistakes in three unfair ramp tests.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and spot",
+     "do": [
+      "Show tests with more than one thing changed",
+      "Name what made each unfair"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Run one fairly",
+      "Write three distances for each height"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "mechanical-engineering-05-head-1",
+      "mechanical-engineering-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-head-1",
+      "chain-reaction-machines-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-005-1",
+   "name": "Ramp Race Weekend",
+   "summary": "Over one weekend the learner sets a toy-car ramp at several heights, measures how far the car rolls each time with a tape measure, and fills in a results table. They finish by explaining what made it a fair test.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the ramp",
+     "do": [
+      "Prop a board or stiff card on a stack of books to make a ramp",
+      "Mark a start line at the top and use the same car every time"
+     ]
+    },
+    {
+     "name": "Race and measure",
+     "do": [
+      "Run the car three times at each of three heights, letting go without pushing",
+      "Measure how far it rolls from the bottom of the ramp with a tape measure",
+      "Write every result in a table with a column for each height"
+     ]
+    },
+    {
+     "name": "Share the results",
+     "do": [
+      "Tell the family which height sent the car farthest",
+      "Explain the one thing you changed and the things you kept the same"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "mechanical-engineering-05-hands-1",
+      "mechanical-engineering-05-head-1"
+     ]
+    },
+    {
+     "ladder": "physics",
+     "rung": 10,
+     "can_dos": [
+      "physics-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-head-1",
+      "chain-reaction-machines-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-005-3",
+   "name": "Ramp Races for Younger Children",
+   "summary": "The learner runs a toy-car ramp station for younger cousins, siblings or neighbors at a family gathering, helps each one race a car from two heights, and shows them how a fair test works. A shared results table on paper shows every race.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the station",
+     "do": [
+      "Ask a parent which gathering the station can be at and which younger children will come",
+      "Set up a ramp from a board and books, a tape measure and a big paper results table",
+      "Pick one toy car for everyone so only the height changes"
+     ]
+    },
+    {
+     "name": "Practice explaining",
+     "do": [
+      "Practice saying in one sentence what a fair test is, in words a five-year-old knows",
+      "Practice one race at each height and write the distances in the table"
+     ]
+    },
+    {
+     "name": "Run the races",
+     "do": [
+      "Help each younger child set the ramp height, let the car go without pushing it, and measure how far it rolled",
+      "Write each result in the table with them",
+      "Ask them which height went furthest and why they think so"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "mechanical-engineering-05-head-1",
+      "mechanical-engineering-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-head-1",
+      "chain-reaction-machines-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-005-6",
+   "name": "Paper Beam Rematch, Five Rounds",
+   "summary": "Fold five paper beams, changing one thing each round, until one holds three times what the first one did.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the fair rules",
+     "do": [
+      "Use the same kind of sheet every time",
+      "Keep the gap between two book stacks one hand wider than a cup",
+      "Add coins to a cup in the middle until the beam falls"
+     ]
+    },
+    {
+     "name": "Lose and learn",
+     "do": [
+      "Test a flat sheet first",
+      "Look at where it creased or twisted",
+      "Say one thing you will change, such as an accordion fold or a taller wall"
+     ]
+    },
+    {
+     "name": "Keep the notebook",
+     "do": [
+      "Draw each beam and write how many coins it held",
+      "Circle the one change",
+      "Show your grown-up a round that got worse and what it taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "mechanical-engineering-05-heart-1",
+      "mechanical-engineering-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-015-6",
+   "name": "Nodding Cam Creature",
+   "summary": "Build a cardboard box with a crank that makes a creature on top bob up and down once for every turn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Draw the shaft, the cam, the follower and the guide tube",
+      "Mark the shaft hole off the cam's center",
+      "Predict that the bob equals twice that offset"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Glue two cardboard layers for the cam",
+      "Run a skewer with its point cut off through both box walls",
+      "Give the follower a flat foot that rides on the cam"
+     ]
+    },
+    {
+     "name": "Tune it",
+     "do": [
+      "Turn the crank ten times and watch for sticking or sideways slip",
+      "Fix only the part that jams",
+      "Measure the bob and compare it with your drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 15,
+     "can_dos": [
+      "mechanical-engineering-15-hands-1",
+      "mechanical-engineering-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-015-7",
+   "name": "Crossed Belt Spool Board",
+   "summary": "Mount three spools on a board and prove which way each turns with a straight belt, a crossed belt and touching gears.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the board",
+     "do": [
+      "Fix spools on dowels so they turn freely",
+      "Mark each rim with a dot",
+      "Join two with a wide rubber band"
+     ]
+    },
+    {
+     "name": "Predict and turn",
+     "do": [
+      "Write same or opposite before every test",
+      "Cross the band into a figure eight and try again",
+      "Press two cardboard gears together and compare"
+     ]
+    },
+    {
+     "name": "Change the size",
+     "do": [
+      "Drive a small spool from one twice as wide",
+      "Count turns of each dot",
+      "Teach someone how to get a slow turn in the opposite direction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 15,
+     "can_dos": [
+      "mechanical-engineering-15-head-1",
+      "mechanical-engineering-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-015-8",
+   "name": "Three Clean Runs Chain Reaction",
+   "summary": "Build a five-step chain-reaction machine that rings a bell on three runs in a row.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build backward",
+     "do": [
+      "Start with the bell",
+      "Add one trigger at a time in front of it",
+      "Use at least three kinds, such as a ramp, a lever, dominoes and a pulley"
+     ]
+    },
+    {
+     "name": "Find the weak step",
+     "do": [
+      "Run it ten times and mark where each run stopped",
+      "Fix the step with the most marks",
+      "Leave the working steps alone"
+     ]
+    },
+    {
+     "name": "Prove the reset",
+     "do": [
+      "Write a reset list with marks taped where each part starts",
+      "Have someone else reset it from your list",
+      "Film three good runs without a helping finger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 15,
+     "can_dos": [
+      "mechanical-engineering-15-hands-2",
+      "mechanical-engineering-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-015-9",
+   "name": "Where the Marble's Energy Went",
+   "summary": "Draw an energy map of a marble run and use a ruler to show how much height friction stole.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the run",
+     "do": [
+      "Tape a U-shaped track of foam tubing to a wall",
+      "Mark the starting height",
+      "Let the marble go without a push"
+     ]
+    },
+    {
+     "name": "Measure the loss",
+     "do": [
+      "Mark how high it climbs on the far side",
+      "Repeat five times and take the middle result",
+      "Try again with a strip of cloth in the track"
+     ]
+    },
+    {
+     "name": "Map it",
+     "do": [
+      "Draw where energy is stored by height, where it is motion and where it leaves as rubbing and noise",
+      "Add a stretched band and show where that would store energy",
+      "Have a listener find the biggest loss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 15,
+     "can_dos": [
+      "mechanical-engineering-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-6",
+   "name": "Vessel Wall by Code and Theory",
+   "summary": "Size a cylindrical pressure vessel on paper by code formula and by elasticity theory, then explain what the code adds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Set pressure, temperature, material and corrosion allowance",
+      "Find allowable stress from the current code tables",
+      "Use the shell formula with the right joint efficiency"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find hoop stress with thin-wall and Lame solutions",
+      "Show where the thin-wall one drifts",
+      "Check the head and one nozzle opening for reinforcement"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "List what no stress formula covers, such as weld inspection, proof test and relief protection",
+      "Have a pressure equipment engineer review it",
+      "Label the work as study, not for building"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-7",
+   "name": "Three Grids to the Truth",
+   "summary": "Verify and validate a flow simulation of a backward-facing step against published measurements.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Match the experiment's Reynolds number, inlet profile and outlet distance",
+      "Write the quantity you care about, such as reattachment length",
+      "Choose the turbulence model for a stated reason"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Run three systematically refined grids",
+      "Find the observed order and grid convergence index",
+      "Push iteration error well below grid error"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Plot wall pressure and velocity with experimental error bars",
+      "Try a second turbulence model without tuning",
+      "State the range where you would and would not use the model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-hands-1",
+      "mechanical-engineering-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-8",
+   "name": "Five Beautiful Wrong Answers",
+   "summary": "Judge five polished analyses, some made by software or AI, and find which ones break physics.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the set",
+     "do": [
+      "Have a colleague prepare five with hidden faults, such as a missing constraint, wrong units, linear material past yield or a flow that loses mass",
+      "Include one that is right"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check reactions, energy, limits and order of magnitude before opening the model",
+      "Write trust, repair or reject with one deciding reason"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell each author what evidence would change your mind",
+      "Compare with the answer key",
+      "Turn your misses into a one-page review checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-9",
+   "name": "Specialty Seminar From First Principles",
+   "summary": "Teach a three-session seminar in your specialty that takes engineers from governing equations to a current research question.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the spine",
+     "do": [
+      "Take one topic, such as crack growth, robust control or boiling heat transfer",
+      "List the assumptions in its classic derivation",
+      "Choose one paper that relaxes one of them"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Derive on the board without slides",
+      "Give a problem where the classic answer fails",
+      "Have participants reproduce one figure from the paper"
+     ]
+    },
+    {
+     "name": "Be tested",
+     "do": [
+      "Invite an expert to press on the hardest assumption",
+      "Collect solved problems",
+      "Revise the notes where more than two people made the same error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-10",
+   "name": "Blind Prediction Before the Test",
+   "summary": "Seal a nonlinear model's prediction in writing before a lab runs the test, then report how it did.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Model contact, plasticity or large motion for a test already approved and run by the lab",
+      "Take material data from its own source, not the coming result",
+      "Give a range, not one line"
+     ]
+    },
+    {
+     "name": "Seal it",
+     "do": [
+      "File inputs, version and predicted curves with someone neutral",
+      "State the error that would count as failure",
+      "Let the test team finish without seeing the numbers"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Overlay the measured curve and uncertainty",
+      "Trace the largest miss to one assumption",
+      "Publish the original prediction beside any corrected one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-hands-1",
+      "mechanical-engineering-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechanical-engineering-090-11",
+   "name": "Inside a Standards Committee",
+   "summary": "Follow one product safety or drawing standard through its committee and explain why a disputed clause reads as it does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a standard you use",
+      "Read its scope, one clause and the last revision history",
+      "List designs that would change if it changed"
+     ]
+    },
+    {
+     "name": "Attend",
+     "do": [
+      "Ask the standards body to let you observe an open technical meeting",
+      "Note evidence, costs and who carries the risk",
+      "Keep to its rules on drafts"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Write a comment with proposed wording, reason and test evidence",
+      "Have a committee member critique it",
+      "Submit it during the next comment period"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechanical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "mechanical-engineering-90-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

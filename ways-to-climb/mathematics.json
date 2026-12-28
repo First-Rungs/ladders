@@ -1,0 +1,2055 @@
+{
+ "ladder": "mathematics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mathematics-010-4",
+   "name": "Measure the Bedroom Zoo",
+   "summary": "The learner measures toys and puts them in order with real units.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and order",
+     "do": [
+      "Use a ruler from the zero mark on ten toys",
+      "Lay them shortest to longest"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find how much longer one is than another",
+      "Explain how you worked it out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-hands-1",
+      "mathematics-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-010-5",
+   "name": "Not Yet Question Jar",
+   "summary": "The learner collects hard problems and the questions that helped solve them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Stop and ask",
+     "do": [
+      "Say not yet",
+      "Draw the problem",
+      "Choose one useful question"
+     ]
+    },
+    {
+     "name": "Save",
+     "do": [
+      "Put both in a jar",
+      "Try one again next week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-heart-1",
+      "mathematics-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-000-1",
+   "name": "Shape Hunt Around the Block",
+   "summary": "The learner goes on a walk with a grown-up hunting for circles, triangles, squares and rectangles in signs, windows, wheels and doors. At the end there is a homemade shape book with a page for each shape and the places it was found.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Meet the four shapes",
+     "do": [
+      "Trace a paper circle, triangle, square and rectangle with your finger",
+      "Say the name of each shape and count its corners with a grown-up",
+      "Find one of each shape inside your home"
+     ]
+    },
+    {
+     "name": "Hunt on a walk",
+     "do": [
+      "Walk around the block on the sidewalk, holding a grown-up's hand at every crossing, and point to every shape you spot",
+      "Make a mark on your shape card each time you find one",
+      "Pick your favorite find for each shape to remember"
+     ]
+    },
+    {
+     "name": "Make the shape book",
+     "do": [
+      "Draw your favorite find on each of four pages, one page per shape",
+      "Read your book to a family member, naming each shape and where you saw it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 0,
+     "can_dos": [
+      "mathematics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-000-2",
+   "name": "Open a Sorting Museum",
+   "summary": "The learner sorts a big basket of household things, such as jar lids, socks, spoons and blocks, into groups by color, shape or size, counts each group, and sets them out as a little museum with a sign for each rule.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the sorting basket",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Gather about thirty safe household things, all too big to fit wholly in a small mouth, with no coins, marbles, pen caps, balloons or button batteries",
+      "Set out a few trays or bowls for the groups"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort it three ways",
+     "do": [
+      "Sort everything by color and say your rule out loud",
+      "Mix it up and sort again by shape",
+      "Mix it up and sort a third time by big and small"
+     ]
+    },
+    {
+     "name": "Open the museum",
+     "do": [
+      "Pick your favorite way to sort and set the groups out on a table",
+      "Count each group, touching every object once, and make a sign with the number",
+      "Give a family member a tour and tell them the rule you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 0,
+     "can_dos": [
+      "mathematics-00-hands-2",
+      "mathematics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-000-3",
+   "name": "Count It Before You Eat",
+   "summary": "At snack time for a few weeks, the learner counts the crackers, berries or cut-up fruit on the plate, then lines two plates up to see which has more. A counting log on the fridge holds a row of drawn dots for every snack, one dot for each thing counted.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the touch-and-count",
+     "do": [
+      "Count five crackers with a grown-up, touching each one once",
+      "Move each cracker to one side as you count it so none get counted twice",
+      "Make a counting log for the fridge with a row for each day"
+     ]
+    },
+    {
+     "name": "Count every snack",
+     "do": [
+      "Sit at the table and count your snack before you eat it, on as many days as you like",
+      "Draw one dot in the log for each thing you counted, and write the number if you can"
+     ]
+    },
+    {
+     "name": "Which plate has more",
+     "do": [
+      "Put your snack next to a family member's and say which plate has more",
+      "Line the two snacks up side by side to check, and say how you know",
+      "Read your log to a grown-up and point to the day with the most and the day with the fewest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 0,
+     "can_dos": [
+      "mathematics-00-head-1",
+      "mathematics-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-000-4",
+   "name": "Count Every Hop Dice Game",
+   "summary": "The learner learns a simple roll-and-move board game, counting the dots and the spaces, and keeps playing when a count goes wrong. They finish by teaching the game to a grandparent or older friend.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the dots",
+     "do": [
+      "Roll one die and count the dots, touching each one",
+      "Roll ten times and say each number out loud"
+     ]
+    },
+    {
+     "name": "Play and keep going",
+     "do": [
+      "Play a roll-and-move board game, counting each space as you hop your piece",
+      "When a count goes wrong, go back and count again instead of stopping",
+      "Finish three whole games, win or lose"
+     ]
+    },
+    {
+     "name": "Teach the game",
+     "do": [
+      "Show a grandparent or older friend how to play",
+      "Play a full game with them, counting every roll and every space out loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 0,
+     "can_dos": [
+      "mathematics-00-heart-1",
+      "mathematics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-000-5",
+   "name": "Sort the Giving Box",
+   "summary": "The learner helps sort outgrown toys and books into piles for giving away, counts each pile, and tells which pile is bigger. A sorted, counted box goes to a family or donation spot that can use it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose what to give",
+     "do": [
+      "With a grown-up, pick toys and books that are clean, whole and outgrown",
+      "Hand any toy with a button battery or tiny loose parts to the grown-up to check",
+      "Put the rest in one big pile on the floor"
+     ]
+    },
+    {
+     "name": "Sort and count",
+     "do": [
+      "Sort the pile into toys and books, or by size, and say your rule",
+      "Count each pile, touching each thing once",
+      "Say which pile has more and show how you know"
+     ]
+    },
+    {
+     "name": "Give the box",
+     "do": [
+      "Pack the box and write the counts on the lid together",
+      "Drop the box off together where it will be used"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 0,
+     "can_dos": [
+      "mathematics-00-hands-2",
+      "mathematics-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-010-1",
+   "name": "Bundle Bank to a Thousand",
+   "summary": "Every day for a season the learner adds craft sticks or straws to a bank, bundling them into tens and then hundreds, and writes the new total. It ends when the bank reaches a thousand, with a daily log showing how each number was built.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build the bank",
+     "do": [
+      "Label three cups ones, tens and hundreds",
+      "Bundle ten sticks with a rubber band and say why it now goes in the tens cup"
+     ]
+    },
+    {
+     "name": "Add and bundle each day",
+     "do": [
+      "Each day, add a two-digit number of sticks and bundle any new tens",
+      "Work out the new total in your head or on paper before you count to check",
+      "Write the total in your log and say what each digit stands for"
+     ]
+    },
+    {
+     "name": "Reach a thousand",
+     "do": [
+      "Bundle ten hundreds when you get there and show the family a thousand",
+      "Explain to a grown-up the adding strategy you used most, using your sticks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-head-1",
+      "mathematics-10-head-2"
+     ]
+    },
+    {
+     "ladder": "mental-math",
+     "rung": "number-bonds",
+     "can_dos": [
+      "mental-math-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-010-2",
+   "name": "Our Family Story Problem Book",
+   "summary": "The learner writes story problems from real family life, such as eggs used, steps to the mailbox or toys put away, turns each into a number sentence and solves it. The finished book goes on the shelf for the family to try.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect real numbers",
+     "do": [
+      "Spend a day noticing numbers at home, such as eggs in the box or socks in the wash",
+      "Write down at least eight of them and where they came from"
+     ]
+    },
+    {
+     "name": "Write and solve",
+     "do": [
+      "Write six story problems: two joining, two taking away and two comparing",
+      "Turn each one into a number sentence and solve it",
+      "When one is hard, say 'I don't know yet' and write a question that helps you start"
+     ]
+    },
+    {
+     "name": "Share the book",
+     "do": [
+      "Staple the pages into a book with the answers on the back page",
+      "Give a family member one problem and explain the strategy you used for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-hands-2",
+      "mathematics-10-head-2",
+      "mathematics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-020-1",
+   "name": "Lay Out a Garden Bed",
+   "summary": "The learner plans a rectangle-shaped garden bed or play patch on squared paper, works out the perimeter for the edging and the area for soil and seeds, then marks it out in the yard with string and stakes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure the space",
+     "do": [
+      "Measure the spot you can use with a tape measure",
+      "Draw it on squared paper, one square for each foot or each 30 centimeters"
+     ]
+    },
+    {
+     "name": "Plan the bed",
+     "do": [
+      "Draw two or three bed shapes made of rectangles that fit the space",
+      "Find the perimeter and area of each one",
+      "Say which number the edging needs and which number the soil needs"
+     ]
+    },
+    {
+     "name": "Mark it out",
+     "do": [
+      "Estimate the length of string you need, then measure to check",
+      "Push the stakes in by hand and stake out your chosen bed, then show a grown-up it matches your plan",
+      "Wear a wide-brimmed hat and sunscreen when you work outside in the middle of the day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 20,
+     "can_dos": [
+      "mathematics-20-hands-1",
+      "mathematics-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-020-3",
+   "name": "Toothpick Pattern Weekend",
+   "summary": "Over one weekend the family builds growing patterns from toothpicks, blocks or coins, and the learner predicts what step ten will look like and states the rule in words. Everyone compares how they worked it out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the patterns",
+     "do": [
+      "Keep a grown-up nearby",
+      "Build a row of squares from toothpicks: one square, two squares, three squares",
+      "Count the toothpicks in each step and write them in a table",
+      "Invent a growing pattern of your own with blocks or coins"
+     ]
+    },
+    {
+     "name": "Find the rule",
+     "do": [
+      "Say in words how each pattern grows from one step to the next",
+      "Predict how many pieces step ten needs, then build it to check"
+     ]
+    },
+    {
+     "name": "Compare methods",
+     "do": [
+      "Each person explains how they found the step-ten number",
+      "The learner repeats back one method that was different from theirs and says what is clever about it"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 20,
+     "can_dos": [
+      "mathematics-20-hands-3",
+      "mathematics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-020-4",
+   "name": "Fair Shares Every Dinner",
+   "summary": "For a few weeks the learner is the family's fair-shares keeper at dinner, using times tables to divide things up and fractions to say how big each share is. A fraction strip chart on the fridge shows the shares worked out each night.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the strips",
+     "do": [
+      "Fold paper strips into halves, thirds, quarters, sixths and eighths and label each part",
+      "Lay the strips on a number line from 0 to 1 and say which fraction is bigger, a third or a quarter"
+     ]
+    },
+    {
+     "name": "Share it every dinner",
+     "do": [
+      "At dinner, divide already-cut food like bread rolls, slices or berries equally among everyone using a times-table fact",
+      "Say what fraction of the whole each person got and write it on the chart",
+      "When it doesn't divide evenly, say how many are left over and how the family will share them"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Ask a family member how they would share a tricky number and listen to their whole method before you answer",
+      "Show a grown-up your chart and explain why one share was bigger than another, using the fraction strips"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 20,
+     "can_dos": [
+      "mathematics-20-head-1",
+      "mathematics-20-head-2",
+      "mathematics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-030-5",
+   "name": "Unit Price Shelf Audit",
+   "summary": "Check twelve shelf labels at a grocery store with a parent and find out when the bigger package is not the better buy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose six foods sold in two sizes",
+      "Make columns for price, amount, unit and price per unit"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Write the price and net weight",
+      "Copy the store's own unit price",
+      "Notice labels that use different units for the same food"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Divide to the tenth of a cent per ounce",
+      "Convert pounds to ounces where needed",
+      "Work out the percent saved"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Rank the six by savings",
+      "Show a parent one label that misleads and the ratio that proves it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 30,
+     "can_dos": [
+      "mathematics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-030-6",
+   "name": "Why Minus Times Minus Is Plus",
+   "summary": "Build two different explanations of why a negative times a negative is positive and teach them to someone who only knows the rule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Follow a pattern",
+     "do": [
+      "Write 3 times negative 2, 2 times negative 2, 1 times negative 2 and on past zero",
+      "Say what each step adds"
+     ]
+    },
+    {
+     "name": "Use the number line",
+     "do": [
+      "Show subtraction as turning around",
+      "Show a negative times a number as a flip",
+      "Try it with one half times negative 3"
+     ]
+    },
+    {
+     "name": "Break a wrong idea",
+     "do": [
+      "Explain why negative 5 plus negative 3 is not positive",
+      "Draw it"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Explain both ways to a classmate or parent",
+      "Have them predict negative 4 times negative 6 and negative one half divided by negative 2"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 30,
+     "can_dos": [
+      "mathematics-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-030-7",
+   "name": "Mean or Median Showdown",
+   "summary": "Collect one real set of numbers for your family and prove which average tells the truth about it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Record at least twenty values, such as minutes to get to school or the length of songs on a playlist",
+      "Keep the odd ones"
+     ]
+    },
+    {
+     "name": "Summarize",
+     "do": [
+      "Find mean, median, range and the middle half",
+      "Draw a dot plot"
+     ]
+    },
+    {
+     "name": "Stir it",
+     "do": [
+      "Add one very large value",
+      "Work out how far the mean and the median move"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write two sentences saying which one to use for planning and why",
+      "Have a parent check it against next week's numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 30,
+     "can_dos": [
+      "mathematics-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-030-8",
+   "name": "One Problem All Week",
+   "summary": "Stay with a single contest-style problem for a week, keeping every attempt, before you accept any hint.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask a teacher for one that looks just out of reach, such as how many squares are on a checkerboard",
+      "Restate it in your own words"
+     ]
+    },
+    {
+     "name": "Try three ways",
+     "do": [
+      "Solve a smaller case",
+      "Make a table",
+      "Write an equation and check what each part means in the story"
+     ]
+    },
+    {
+     "name": "Keep the trail",
+     "do": [
+      "Date each attempt",
+      "Write why it failed or how far it got",
+      "Sleep on it before starting a new approach"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the trail to a parent or teacher",
+      "Ask for one hint only if you are stuck after five sittings, then finish it yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 30,
+     "can_dos": [
+      "mathematics-30-heart-1",
+      "mathematics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-040-6",
+   "name": "Four Triangles Proof Puzzle",
+   "summary": "Cut four equal right triangles from paper and use them to prove the Pythagorean theorem to someone who doubts it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Cut four copies with legs a and b",
+      "Lay them inside a square with sides a plus b so a tilted square is left in the middle"
+     ]
+    },
+    {
+     "name": "Rearrange",
+     "do": [
+      "Slide the triangles until two smaller squares are left instead",
+      "Write the area left over each way"
+     ]
+    },
+    {
+     "name": "Check the hidden step",
+     "do": [
+      "Prove that the tilted shape has right angles by adding the angles along one side",
+      "Say why it would fail if the triangles were not right"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Find the straight-line distance between two places on a street grid",
+      "Explain the proof with no notes to a parent or teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 40,
+     "can_dos": [
+      "mathematics-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-040-7",
+   "name": "Break-Even Between Two Plans",
+   "summary": "Settle a real family choice between two pricing plans with a system of equations solved three ways.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the plans",
+     "do": [
+      "Choose two with a fixed fee and a rate, such as a pool pass against single visits",
+      "Write each as y = mx + b"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Graph both",
+      "Use substitution",
+      "Use elimination",
+      "Check that the three answers agree in the original words"
+     ]
+    },
+    {
+     "name": "Judge the methods",
+     "do": [
+      "Say which was fastest here",
+      "Write a system for which another would win"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write a one-line rule for the family, such as choose the pass above so many visits",
+      "Explain what the crossing point and each slope mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 40,
+     "can_dos": [
+      "mathematics-40-hands-1",
+      "mathematics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-040-8",
+   "name": "Four Data Sets One Line",
+   "summary": "Show with Anscombe's quartet that four very different scatter plots can share the same best-fit line, then test your own data honestly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the numbers",
+     "do": [
+      "Copy the four published data sets from a statistics book",
+      "Compute the mean of x and y for each"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Find the line for each with a calculator",
+      "Write the equations side by side and see that they nearly match"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Plot all four",
+      "Say which one a line describes and what is wrong with the others"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Collect fifteen pairs of your own, such as arm span and height",
+      "Fit a line, tell what its slope means with units and say whether a line belongs there at all"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 40,
+     "can_dos": [
+      "mathematics-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-040-9",
+   "name": "Why Seven Beats Two",
+   "summary": "Correct the claim that all eleven sums of two dice are equally likely, using a list, a tree and a simulation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the wrong argument fairly",
+     "do": [
+      "Say why a reasonable person believes it",
+      "Mark the exact sentence where it breaks"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "List all 36 outcomes",
+      "Find the chance of 7, of 2 and of at least 10"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Roll two dice 200 times or write a short program for 10,000",
+      "Compare each share with the count"
+     ]
+    },
+    {
+     "name": "Explain it kindly",
+     "do": [
+      "Teach the correction to a classmate who made the mistake, or a teacher playing one",
+      "Answer why 3 and 4 is not the same roll as 4 and 3"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 40,
+     "can_dos": [
+      "mathematics-40-hands-3",
+      "mathematics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-050-5",
+   "name": "Cold Drink Warming Model",
+   "summary": "Model how a cold drink warms on the table, test it against a thermometer and revise it until its error is small.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Simplify",
+     "do": [
+      "Write what matters, such as room temperature, start temperature and time",
+      "Name three things you will ignore"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Take a glass from the refrigerator",
+      "Read it every five minutes for ninety minutes"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Try a line, then an exponential for the gap between drink and room",
+      "Compare the largest miss of each in degrees"
+     ]
+    },
+    {
+     "name": "Revise and predict",
+     "do": [
+      "Change one assumption, such as a covered glass",
+      "Predict its reading at an untested time before you look and report the error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 50,
+     "can_dos": [
+      "mathematics-50-hands-1",
+      "mathematics-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-050-6",
+   "name": "Shuffle Test for a Real Difference",
+   "summary": "Run a small experiment with two groups and use a thousand shuffles to judge whether the difference could be luck.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Ask one yes or no question, such as whether people recall more words with or without music",
+      "Assign volunteers by coin flip"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Test at least ten in each group",
+      "Write the difference in means before you do anything else"
+     ]
+    },
+    {
+     "name": "Shuffle",
+     "do": [
+      "Mix all the scores and deal them into two groups again",
+      "Do it by cards twenty times, then by a program 1,000 times"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Find the share of shuffles at least as large as yours",
+      "Have a teacher check that you did not claim more than that share allows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 50,
+     "can_dos": [
+      "mathematics-50-hands-2",
+      "mathematics-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-050-7",
+   "name": "Inscribed Angle for a Skeptic",
+   "summary": "Write a full proof that an angle inscribed in a circle is half its central angle, and defend it line by line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "Draw five circles and measure",
+      "Notice where the center falls, on a side, inside or outside the angle"
+     ]
+    },
+    {
+     "name": "Prove the first case",
+     "do": [
+      "Put the center on one side",
+      "Use equal radii and the outside angle of a triangle"
+     ]
+    },
+    {
+     "name": "Finish the cases",
+     "do": [
+      "Draw a diameter",
+      "Add or subtract two first cases",
+      "Give a reason for every line"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a teacher or strong classmate say why after each line",
+      "Fix the first line you could not answer and use the result to prove that an angle in a semicircle is right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 50,
+     "can_dos": [
+      "mathematics-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-6",
+   "name": "Weather Matrix in the Long Run",
+   "summary": "Build a matrix that turns today's weather into tomorrow's chances and find its long-run behavior from an eigenvector.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Use a year of daily records",
+      "Count how often dry follows dry, wet follows dry and so on",
+      "Make each column add to 1"
+     ]
+    },
+    {
+     "name": "Apply it",
+     "do": [
+      "Multiply a starting vector by hand five times",
+      "Plot the points and see where they settle"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Find the eigenvector for eigenvalue 1",
+      "Show that the other eigenvalue sets how fast the start is forgotten"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check the long-run share of wet days against another year",
+      "Explain to a classmate what the matrix does to the whole plane and one assumption the weather breaks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-7",
+   "name": "All Horses Are One Color",
+   "summary": "Find the exact broken line in six famous false proofs and repair what can be repaired.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Include the horses induction, a proof that 1 equals 2 and a picture proof that every triangle is isosceles",
+      "Copy each word for word"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Test the smallest case",
+      "Look for division by zero, a wrong picture and a step from n to n plus 1 that fails at n equals 1"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Write the true statement closest to each false one",
+      "Prove two of them"
+     ]
+    },
+    {
+     "name": "Set the trap",
+     "do": [
+      "Write one false proof of your own",
+      "See how long it takes a classmate and a teacher to find the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-8",
+   "name": "Thirty Proofs Three Ways",
+   "summary": "Write thirty short proofs over a season, ten each by contradiction, contrapositive and induction, and have each one marked.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Gather claims about sets, functions and integers, such as if n squared is even then n is even",
+      "Sort them by likely method"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the assumption and the goal first",
+      "Use full sentences",
+      "Name every definition you use"
+     ]
+    },
+    {
+     "name": "Rest and reread",
+     "do": [
+      "Leave each a day",
+      "Cross out clearly and obviously and see whether the step still stands"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Do one claim by two methods",
+      "Have a proof-course teacher mark the last three as they would on an exam"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-9",
+   "name": "Lynx and Hare by Computer",
+   "summary": "Code the Lotka-Volterra predator and prey equations and test them against a published lynx and hare record.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Write the two equations",
+      "Say in words what each of the four constants means",
+      "Find the point where neither population changes"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Program Euler's method",
+      "Halve the step until the picture stops changing, then compare with a fourth-order Runge-Kutta method"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Adjust the constants to the published fur records",
+      "Plot model and data on the same axes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Typeset two pages",
+      "Name one feature the model catches and two it cannot, such as disease or trapping effort"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-hands-2",
+      "mathematics-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-10",
+   "name": "Typeset Notes the Class Can Use",
+   "summary": "Produce ten pages of clean, typeset notes on one topic for classmates, with every borrowed idea credited.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose with the teacher",
+     "do": [
+      "Pick a topic where the class struggles, such as change of basis",
+      "Agree on what the notes must cover"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Number definitions, theorems and examples",
+      "Include one computed plot",
+      "Mark any step you could not prove as a gap"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Cite the book, lecture or person behind each proof that is not yours",
+      "Say what you changed"
+     ]
+    },
+    {
+     "name": "Test in use",
+     "do": [
+      "Have two classmates study only from your notes and try three problems",
+      "Fix the page that failed them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-hands-3",
+      "mathematics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-070-11",
+   "name": "Board Proof Under Questions",
+   "summary": "Prove an unseen statement at a board while a grader interrupts, and tell apart what you know from what you hope.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up",
+     "do": [
+      "Rewrite three known proofs from memory",
+      "List the definitions you had to look up"
+     ]
+    },
+    {
+     "name": "Take the draw",
+     "do": [
+      "Have a teacher hand you a statement at your level",
+      "Spend ten minutes thinking aloud before you write"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Say which method you are using and why",
+      "Answer each why",
+      "Stop and label any gap out loud"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Have the grader name the weakest line",
+      "Write a corrected proof that evening and return it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 70,
+     "can_dos": [
+      "mathematics-70-hands-1",
+      "mathematics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-080-6",
+   "name": "Epsilon and Coset Oral",
+   "summary": "Prove core theorems of real analysis and abstract algebra aloud, chosen at random, with no notes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the list",
+     "do": [
+      "Choose ten from each, such as the intermediate value theorem, uniform continuity on a compact set, Lagrange's theorem and the first isomorphism theorem",
+      "Have a teacher approve the choice"
+     ]
+    },
+    {
+     "name": "Learn the hinge",
+     "do": [
+      "Write each proof's key idea in one sentence",
+      "Find an example showing each hypothesis is needed"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Prove two a day at a board",
+      "Time them",
+      "Rebuild the ones you only memorized"
+     ]
+    },
+    {
+     "name": "Stand it",
+     "do": [
+      "Have a professor or advanced student draw three",
+      "Answer what fails if a hypothesis is dropped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 80,
+     "can_dos": [
+      "mathematics-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-080-7",
+   "name": "Random Walk to Heat Equation",
+   "summary": "Complete a project that follows one idea from coin flips to the heat equation, in a written paper and a twenty-minute talk.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start discrete",
+     "do": [
+      "Code a random walk",
+      "Show that the spread grows like the square root of the number of steps"
+     ]
+    },
+    {
+     "name": "Cross over",
+     "do": [
+      "Scale space and time together",
+      "Derive the heat equation from the step rule",
+      "State where a limit is assumed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Solve a simple case exactly",
+      "Set it beside the finite difference method and 10,000 simulated walks",
+      "Explain why the time step has a limit"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Write fifteen pages with references",
+      "Give the talk to people who know one side only and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 80,
+     "can_dos": [
+      "mathematics-80-head-2",
+      "mathematics-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-080-8",
+   "name": "Four Day Modeling Contest",
+   "summary": "Enter or stage a team modeling contest and turn a messy open problem into a defended report before the clock stops.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Form the team",
+     "do": [
+      "Gather three people",
+      "Divide into modeling, coding and writing, with everyone able to explain all of it",
+      "Pick an old contest problem for practice"
+     ]
+    },
+    {
+     "name": "First day",
+     "do": [
+      "List assumptions",
+      "Choose the simplest model that could answer the question",
+      "Get a result by night"
+     ]
+    },
+    {
+     "name": "Middle",
+     "do": [
+      "Test against data",
+      "Vary each input by a tenth and report which matters most"
+     ]
+    },
+    {
+     "name": "End",
+     "do": [
+      "Write the summary page last and rewrite it three times",
+      "Have a faculty adviser question the team on one assumption each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 80,
+     "can_dos": [
+      "mathematics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-080-9",
+   "name": "Broken Proof Clinic",
+   "summary": "Hold a clinic where you check proofs written by AI tools and classmates and return each with a counterexample or a fix.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect ten proofs in analysis or algebra, with permission",
+      "Hide who or what wrote each one"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test every claim with a small case",
+      "Watch for swapped limits, a missing hypothesis and a theorem that does not exist"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Mark the first false line",
+      "Give the smallest counterexample or a repair, not a rewrite"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Sort the errors by kind",
+      "Have a professor recheck three verdicts, including one you called correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 80,
+     "can_dos": [
+      "mathematics-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-080-10",
+   "name": "Molecule Symmetry for a Chemist",
+   "summary": "Explain groups to a chemistry student using the symmetry of a water molecule, and be corrected on the chemistry.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the group",
+     "do": [
+      "List the four symmetry operations of water",
+      "Fill in the multiplication table",
+      "Check closure, identity and inverses"
+     ]
+    },
+    {
+     "name": "Choose words",
+     "do": [
+      "Explain with a model in your hands",
+      "Leave out terms you never use again",
+      "Keep the one fact that makes it a group"
+     ]
+    },
+    {
+     "name": "Go further together",
+     "do": [
+      "Compare with ammonia, where the order of operations matters",
+      "Let the chemist show why it is useful for spectra"
+     ]
+    },
+    {
+     "name": "Check the truth",
+     "do": [
+      "Have the chemist explain it back to a third person",
+      "Have a mathematician listen for anything false"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 80,
+     "can_dos": [
+      "mathematics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-6",
+   "name": "Qualifying Exam in Four Hours",
+   "summary": "Prepare for and sit an old graduate qualifying exam under real conditions, then face a grader's marks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Collect five years of past exams in one area",
+      "Count how often each theorem and technique appears"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Write two full solutions a day without notes",
+      "Keep an error list with the hypothesis you forgot"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Allow the official time, no notes and no breaks beyond the rules",
+      "Mark which answers you trust before handing it in"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Have a faculty member grade to the pass line",
+      "Rework every lost point and prove the same idea in a new setting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-7",
+   "name": "One Paper in Three Passes",
+   "summary": "Read one recent research paper each week and explain its theorem, its method and what it leaves open.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "First pass",
+     "do": [
+      "Read title, introduction and theorems",
+      "Write the main result in your own words and one example it covers"
+     ]
+    },
+    {
+     "name": "Second pass",
+     "do": [
+      "Work the simplest case by hand",
+      "Find the lemma that carries the weight"
+     ]
+    },
+    {
+     "name": "Third pass",
+     "do": [
+      "Check one hard proof line by line",
+      "Write to a faculty reader about the step that will not close"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give a fifteen-minute summary to a reading group",
+      "End with an open question that the paper itself does not list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-8",
+   "name": "Problem Session With a Fair Key",
+   "summary": "Lead a weekly problem session for a college proof course and grade so that two graders would agree.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Solve each problem two ways",
+      "Predict the three most likely wrong turns"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Let students write at the board",
+      "Ask what do we know before giving a step",
+      "Count who has spoken"
+     ]
+    },
+    {
+     "name": "Grade",
+     "do": [
+      "Write the key before you read",
+      "Mark the first real error and carry it forward",
+      "Regrade five blind copies after a day"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the course instructor grade the same five",
+      "Discuss any that differ by more than one point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-9",
+   "name": "Stiff Equation Solver Duel",
+   "summary": "Solve a stiff system from another field with an explicit and an implicit method and explain why one needs far fewer steps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the system",
+     "do": [
+      "Take a published reaction kinetics model from a chemist",
+      "Write its rates and time scales"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Compute the eigenvalues of the Jacobian",
+      "Predict the largest stable explicit step from the stability region"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Code both",
+      "Plot error against step size on log axes and check that the slope matches each method's order"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Show the chemist cost against accuracy",
+      "State an error bound or an honest estimate for the quantity they need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-10",
+   "name": "One Lemma in Lean",
+   "summary": "Formalize a short lemma from your own work in the Lean proof assistant and learn what your paper proof left unsaid.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose small",
+     "do": [
+      "Pick a lemma of at most ten lines",
+      "Look for its definitions in the existing library"
+     ]
+    },
+    {
+     "name": "State it",
+     "do": [
+      "Write the statement first",
+      "Have an experienced user check that it says what you mean"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Fill the gaps one at a time",
+      "Note each fact you called obvious that took more than five lines"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Finish with no sorry left in the file",
+      "Write which hypothesis turned out to be unneeded or missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-090-11",
+   "name": "Seminar Under Fire",
+   "summary": "Present unfinished work to a seminar that has been asked to attack it, and turn the criticism into a better draft.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Send the draft a week early",
+      "Name the step you trust least and invite blows there"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "State the theorem in the first five minutes",
+      "Answer briefly",
+      "Say I do not know when it is so"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Have a friend write every objection word for word",
+      "Do not defend anything for a day"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Answer each in a table as fixed, disproved or still open",
+      "Send the new draft to the harshest critic"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 90,
+     "can_dos": [
+      "mathematics-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-6",
+   "name": "Spectral Theorem Three Times",
+   "summary": "Write a connected account of the spectral theorem from symmetric matrices to compact operators, showing where algebra ends and analysis begins.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start in finite dimensions",
+     "do": [
+      "Prove it two ways, by an invariant subspace and by maximizing a quadratic form",
+      "Say what each proof shows that the other hides"
+     ]
+    },
+    {
+     "name": "Cross to infinite dimensions",
+     "do": [
+      "Prove it for compact self-adjoint operators",
+      "Mark where compactness replaces a finite basis"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Give a bounded self-adjoint operator with no eigenvalues",
+      "Say what takes their place"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Lecture for fifty minutes to two faculty members, one from each area",
+      "Revise where either was unsatisfied"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-7",
+   "name": "Conjecture From a Table",
+   "summary": "Pose a conjecture in your own area, try hard to break it by computation, and end with a proof, a counterexample or an exact partial result.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "Compute small cases by independent programs",
+      "Look for the pattern and the first place it could fail"
+     ]
+    },
+    {
+     "name": "State it",
+     "do": [
+      "Write it with every hypothesis",
+      "Search the literature and integer sequence records for prior work"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Test the extreme cases, not only the first thousand",
+      "Try to prove a weaker form"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Write what is proved and what is only checked, with the range",
+      "Have a specialist read it before you call it new"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-8",
+   "name": "Survey a Newcomer Can Trust",
+   "summary": "Write an expository paper that carries a first-year graduate student into an advanced topic correctly and without hand-waving.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick the gap",
+     "do": [
+      "Find a topic explained only in scattered papers",
+      "Write the reader's exact starting knowledge"
+     ]
+    },
+    {
+     "name": "Build around one example",
+     "do": [
+      "Choose the smallest that shows the whole idea",
+      "Return to it in each section"
+     ]
+    },
+    {
+     "name": "Prove honestly",
+     "do": [
+      "Prove the central theorem in full",
+      "Cite what you skip with a precise reference"
+     ]
+    },
+    {
+     "name": "Test and place",
+     "do": [
+      "Have two graduate students work the exercises",
+      "Answer a specialist's review and submit it to an expository journal or series"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-9",
+   "name": "Trustworthy Answer for a Client",
+   "summary": "Take a real problem from another field, direct the computation and state how far the answer can be trusted.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Have the client describe the decision, not the math",
+      "Restate it until they agree"
+     ]
+    },
+    {
+     "name": "Model twice",
+     "do": [
+      "Build two different models or methods",
+      "Compare them before trusting either"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Test on a case with a known answer",
+      "Check any machine-written code against a separate program",
+      "Vary uncertain inputs over their real range"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Write two pages with an interval, its assumptions and what would overturn it",
+      "Stay for the decision and record what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-10",
+   "name": "A Course Section Start to Finish",
+   "summary": "Teach one college mathematics section from syllabus to final grades and leave a file the next teacher can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan backward",
+     "do": [
+      "Write six things students must be able to do",
+      "Draft the final exam before the first lecture"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use one question every fifteen minutes that shows who is lost",
+      "Change the next class because of it"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Write keys first",
+      "Return work within a week",
+      "Study each exam item that nearly everyone missed"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare grades with the six goals",
+      "Have a senior teacher observe one class and the exam",
+      "File what to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mathematics-100-11",
+   "name": "Mentor a First Real Proof",
+   "summary": "Guide a newer student from their first proof attempt to one that an outside reader accepts, and submit your own work to the same standard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the pace",
+     "do": [
+      "Pick a statement they can test by hand",
+      "Meet weekly and let them hold the chalk"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Ask which line are you least sure of",
+      "Mark one structural fault at a time",
+      "Never supply the key idea without a day's wait"
+     ]
+    },
+    {
+     "name": "Trade places",
+     "do": [
+      "Give them a page of your own to attack",
+      "Fix what they find"
+     ]
+    },
+    {
+     "name": "Hand off",
+     "do": [
+      "Send the finished proof to a reader who does not know them",
+      "Ask the student what your comments did well and badly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mathematics",
+     "rung": 100,
+     "can_dos": [
+      "mathematics-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

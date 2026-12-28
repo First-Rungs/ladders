@@ -1,0 +1,384 @@
+{
+ "ladder": "manga-drawing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-manga-drawing-faces-and-expressions-1",
+   "name": "Circle, Chin, Guidelines",
+   "summary": "A learner learns the manga way of building a face from a light circle, a chin line and guidelines, first from the front and then in three-quarter view. At the end there are two finished faces, one in each view, with the construction lines still faintly showing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "The front view",
+     "do": [
+      "Find the face-building steps in a library book about drawing manga",
+      "Draw a light circle, add the chin line, then a line down the middle and a line for the eyes",
+      "Place the eyes, nose, mouth and ears using the guidelines",
+      "Fill a page with six front-view faces, pressing lightly"
+     ]
+    },
+    {
+     "name": "The three-quarter view",
+     "do": [
+      "Draw the circle again and curve the middle line toward one side",
+      "Make the far eye narrower than the near one and move the chin toward the turn",
+      "Fill a page with six three-quarter faces, some turned left and some right"
+     ]
+    },
+    {
+     "name": "Finish one of each",
+     "do": [
+      "Pick your best front face and best three-quarter face and darken the final lines",
+      "Leave the circle and guidelines faintly showing",
+      "Show both to a parent or mentor and point out how each guideline placed a feature"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-faces-and-expressions-2",
+   "name": "Six Feelings Character Sheet",
+   "summary": "A learner invents a character and draws the same face six times with six different feelings, including happy and sad, using manga's feeling symbols where they help. At the end a reader who has not been told the answers names each feeling from the sheet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invent and plan",
+     "do": [
+      "Design one original character with a hairstyle and one detail that make them easy to spot",
+      "List six feelings to draw, with happy and sad among them",
+      "Look through a manga and note three symbols it uses for feelings, such as a sweat drop or blush lines"
+     ]
+    },
+    {
+     "name": "Draw the sheet",
+     "do": [
+      "Rule a sheet into six boxes and build the same face lightly in each",
+      "Change the eyebrows, eyes and mouth for each feeling",
+      "Add a feeling symbol only where it makes the feeling clearer"
+     ]
+    },
+    {
+     "name": "The reader test",
+     "do": [
+      "Hand the sheet to someone who has not seen your list and ask them to name each feeling",
+      "Redraw any face they could not name",
+      "Explain to them why manga makes eyes big and noses small, and what your three symbols mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-hands-2",
+      "manga-drawing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-faces-and-expressions-3",
+   "name": "Library Manga Hunt",
+   "summary": "The family visits a library and the learner chooses a manga to read all the way to the end, in the right-to-left order it was made for. At the end the learner shows someone a favorite page and gives an honest review with one thing they liked and one they did not.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "The library trip",
+     "do": [
+      "Ask a librarian where the manga for your age is shelved",
+      "Look inside three different books and compare how the faces are drawn",
+      "Choose one with a parent, checking the age guide on the cover"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read it to the end",
+     "do": [
+      "Find out which way the pages and panels are read and follow that order",
+      "Read the whole book, even the slow parts",
+      "Mark three pages where a face tells you a feeling without any words"
+     ]
+    },
+    {
+     "name": "Show and tell",
+     "do": [
+      "Show your favorite page to someone and say why you chose it",
+      "Tell them one thing you liked about the book and one thing you did not",
+      "Point out three feeling symbols in the book and say what each one means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-heart-2",
+      "manga-drawing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-faces-and-expressions-4",
+   "name": "Mirror Face Diary",
+   "summary": "For three weeks the learner keeps a diary where each entry starts with a drawn manga expression, then a look in the mirror making that face, then a corrected drawing. At the end there are at least twelve before-and-after pairs showing what the mirror taught.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Put a small mirror, a pencil and a notebook in one spot",
+      "Write a list of twelve feelings, including tricky ones like bored, proud and worried",
+      "Pick four days a week and tell a parent which ones"
+     ]
+    },
+    {
+     "name": "Draw, look, correct",
+     "do": [
+      "Draw the day's feeling on a manga face from your head first",
+      "Make the face in the mirror and notice the eyebrows, eyelids, mouth corners and cheeks",
+      "Draw it again beside the first one, changed to match what you saw",
+      "Write one line on what you changed"
+     ]
+    },
+    {
+     "name": "Share the diary",
+     "do": [
+      "Ask a family member to make one of the faces while you draw them from life",
+      "Choose the three pairs where the mirror changed your drawing the most",
+      "Show those pairs to a parent or mentor and explain each change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-faces-and-expressions-5",
+   "name": "Family Manga Portrait Weekend",
+   "summary": "In one weekend the learner draws every member of the household as a manga face, each one wearing the expression the family knows them for. At the end the portraits hang together on a wall and the family guesses who is who and what each one is feeling.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sit for the artist",
+     "do": [
+      "Each person agrees to be drawn and picks the expression they are known for",
+      "Each person holds that face for two minutes while the learner sketches",
+      "The learner notes for each person what the eyebrows and mouth are doing"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Turn sketches into manga faces",
+     "do": [
+      "Build each face from a circle, chin line and guidelines",
+      "Draw at least one face from the front and one in three-quarter view",
+      "Use your life sketch to get each expression right, then ink the final lines"
+     ]
+    },
+    {
+     "name": "Open the gallery",
+     "do": [
+      "Hang the portraits without names",
+      "Ask the family to guess who each one is and what they are feeling",
+      "Tell them one thing you changed in a drawing after looking at the real face"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-hands-1",
+      "manga-drawing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-figures-hair-and-clothes-2",
+   "name": "Sketchbook Day Out",
+   "summary": "The learner takes a sketchbook to a public place with an adult and makes quick sketches from life of people, and of at least one animal, plant or building. At the end one of those sketches has been used to fix a pose or a fold in a manga drawing, and the two sit side by side.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sketch people",
+     "do": [
+      "Go with an adult to a place where people sit, stand and walk, such as a park bench or a cafe table",
+      "Draw ten people in two minutes or less each, catching the whole pose before any detail",
+      "Sketch from a polite distance, and stop and smile if someone seems bothered"
+     ]
+    },
+    {
+     "name": "Sketch something else",
+     "do": [
+      "Make at least one sketch of an animal, a plant or a building",
+      "On three of the people sketches, add where the clothes fold at the elbows, knees or waist",
+      "Write the place and what you noticed on each page"
+     ]
+    },
+    {
+     "name": "Fix a manga drawing",
+     "do": [
+      "At home, choose a manga figure of yours where a pose or fold looks wrong",
+      "Find the life sketch that shows how it really looks and redraw the figure using it",
+      "Show a parent or mentor the sketch, the old drawing and the new one, and say what the sketch taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "figures-hair-and-clothes",
+     "can_dos": [
+      "manga-drawing-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-figures-hair-and-clothes-3",
+   "name": "Wardrobe for My Hero",
+   "summary": "A learner designs a style sheet for one character with three hairstyles drawn as large locks and three outfits with folds, after studying real hair and real cloth at home. At the end there is a finished sheet and the learner can point to where each lock grows from and why each fold is where it is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the real thing",
+     "do": [
+      "Look at a family member's hair from the top and find the crown and the parting",
+      "Hang a towel from one corner and draw the folds that fall from that point",
+      "Bend your arm in a long sleeve and draw the folds at the elbow"
+     ]
+    },
+    {
+     "name": "Three hairstyles",
+     "do": [
+      "Draw your character's head three times and mark the crown on each",
+      "Draw each hairstyle as five to eight large locks growing from the crown or parting",
+      "Make every lock fall the way gravity would pull it"
+     ]
+    },
+    {
+     "name": "Three outfits and the final sheet",
+     "do": [
+      "Draw three outfits on your character, such as a jacket, a long skirt and loose trousers",
+      "Put folds only where cloth bends at a joint or hangs from a point",
+      "Ink the sheet, then show it to a parent or mentor and explain one lock and one fold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "figures-hair-and-clothes",
+     "can_dos": [
+      "manga-drawing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-figures-hair-and-clothes-4",
+   "name": "The Redraw Pact",
+   "summary": "Once a week for six weeks the learner picks a figure drawing that looks wrong, checks it against a life sketch or a photo they took themselves, and reworks it or starts again. At the end there is a folder of six before-and-after pairs, each with a note on what changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the pact",
+     "do": [
+      "Pick a day each week for redraws and tell a parent",
+      "Start a wrong pile where drawings that bother you go, instead of the bin",
+      "Make a folder with six pockets, one for each week"
+     ]
+    },
+    {
+     "name": "The weekly redraw",
+     "do": [
+      "Take one figure from the wrong pile and circle the part that looks off",
+      "Ask a family member to hold the pose, or take your own photo of it with their permission, and sketch it",
+      "Rework the figure or start again on a new sheet",
+      "Write one sentence on what you changed and clip the pair together"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Lay out all six pairs in order",
+      "Find the mistake you made most often at the start",
+      "Show a parent or mentor the fix that took the most tries and tell them what kept you going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "figures-hair-and-clothes",
+     "can_dos": [
+      "manga-drawing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manga-drawing-figures-hair-and-clothes-5",
+   "name": "Chibi Thank You Cards",
+   "summary": "A learner makes thank-you cards for three people who help the family, drawing each person as a full standing figure in an everyday manga style on the front and as a chibi inside. At the end three finished cards have been handed over in person.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and observe",
+     "do": [
+      "With a parent, choose three people to thank, such as a neighbor, a coach or a relative",
+      "Ask each one if you may draw them for a card",
+      "Make a quick sketch or notes of their hairstyle and what they usually wear"
+     ]
+    },
+    {
+     "name": "Draw the cards",
+     "do": [
+      "On the front, draw the person standing in an everyday manga style, counted out in head lengths",
+      "Inside, draw the same person as a chibi that is still easy to recognize",
+      "Draw the hair as a few large locks and add folds where the clothes bend or hang"
+     ]
+    },
+    {
+     "name": "Write and deliver",
+     "do": [
+      "Write one sentence in each card about what you are thanking them for",
+      "Show the cards to a parent and check each person can be recognized in both styles",
+      "Hand over each card yourself, with a parent beside you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manga-drawing",
+     "rung": "figures-hair-and-clothes",
+     "can_dos": [
+      "manga-drawing-2-hands-1",
+      "manga-drawing-2-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

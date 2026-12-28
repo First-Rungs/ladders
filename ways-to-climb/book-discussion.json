@@ -1,0 +1,790 @@
+{
+ "ladder": "book-discussion",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-book-discussion-talking-about-a-book-1",
+   "name": "Act Out Your Favorite Moment",
+   "summary": "The learner picks the moment from a finished book that stayed with them most, acts it out for the family the way the character spoke and moved, then explains how the character felt and what in the book shows it. At the end there is a short live scene and a reason the moment mattered.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the moment",
+     "do": [
+      "Choose a book you finished and flip back to the part you remember best",
+      "Mark the page and read the moment again slowly",
+      "Write one line about how the character felt right then"
+     ]
+    },
+    {
+     "name": "Find the proof",
+     "do": [
+      "Find two things in the book that show the feeling, like words the character said or how they moved",
+      "Write down why this moment stayed with you, using something from the book, not just that you liked it"
+     ]
+    },
+    {
+     "name": "Perform it for the family",
+     "do": [
+      "Practice the scene once, using the character's voice and movements",
+      "Act it out for at least two family members",
+      "Tell them how the character felt, show them the page that proves it, and say why it mattered to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "talking-about-a-book",
+     "can_dos": [
+      "book-discussion-1-hands-1",
+      "book-discussion-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-talking-about-a-book-2",
+   "name": "Library Day Book Talk",
+   "summary": "The family goes to the library, each person picks a short book, and everyone reads it within the week. Then they meet at a picnic table or a quiet corner, each tells what their book was about, and every listener asks the speaker a question before sharing their own view.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose at the library",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Visit the library together and each pick one short book you can finish in a week",
+      "Agree on a day and a place outside the house for the book talk"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Get ready to tell it",
+     "do": [
+      "Finish your book before the talk day",
+      "Jot down who is in it, where it happens, and the main events in order",
+      "Practice telling it in a few sentences without reading from the book"
+     ]
+    },
+    {
+     "name": "Hold the book talk",
+     "do": [
+      "Tell the group what your book was about in a few sentences, keeping events in order",
+      "When someone else finishes, wait, then ask them one question about what they said",
+      "Only after their answer, share what you think of their book idea"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "talking-about-a-book",
+     "can_dos": [
+      "book-discussion-1-heart-1",
+      "book-discussion-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-talking-about-a-book-3",
+   "name": "Book Buddy for a Younger Reader",
+   "summary": "The learner becomes a book buddy for a younger cousin, a family friend's child or an older relative, reading the same picture book or short chapter book and then talking about it together at home or at the library. Over a few visits the learner tells the story back clearly and learns to ask their buddy about their view before giving their own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the buddy visits",
+     "do": [
+      "Find a younger cousin, a family friend's child or an older relative who would like a book buddy, and agree the visits with them or their parent or carer",
+      "Hold each visit at your home or the library, with a parent in the room"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read and retell",
+     "do": [
+      "Read the chosen book before each visit",
+      "At the visit, tell your buddy who is in it, where it happens, and what happened in order",
+      "Let your buddy tell their favorite part without cutting in"
+     ]
+    },
+    {
+     "name": "Make the buddy book list",
+     "do": [
+      "After each talk, ask your buddy one question about what they said before you say your own view",
+      "Write a list of every book you shared with one sentence about each",
+      "Give the list to your buddy and talk through it with them at the last visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "talking-about-a-book",
+     "can_dos": [
+      "book-discussion-1-head-1",
+      "book-discussion-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-preparing-for-a-discussion-1",
+   "name": "Sticky Flag Question Hunter",
+   "summary": "While reading a book the family is discussing, the learner flags passages, writes open questions with page numbers, and practices finding any flagged passage fast. It ends with the learner bringing three good questions to a real discussion and turning to the page for each in seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn open questions",
+     "do": [
+      "Sort ten sample questions into ones with one right answer and ones readers could answer in different ways",
+      "Rewrite three one-answer questions so they become open questions"
+     ]
+    },
+    {
+     "name": "Flag while you read",
+     "do": [
+      "Keep sticky flags or a bookmark with page numbers beside you as you read",
+      "Flag at least six passages and write a word or two on each flag about why",
+      "Turn your best flags into three open questions, each with its page number"
+     ]
+    },
+    {
+     "name": "Bring them to the discussion",
+     "do": [
+      "Have someone call out one of your questions and find its page from your notes as fast as you can",
+      "Ask your three questions at the family or club discussion and turn to the page for each when people want to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "preparing-for-a-discussion",
+     "can_dos": [
+      "book-discussion-2-head-1",
+      "book-discussion-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-preparing-for-a-discussion-2",
+   "name": "Read a Passage to the Family",
+   "summary": "The learner chooses a passage from the family's shared book and rehearses reading it aloud so well the family can see the scene. At the end the learner has read it smoothly and with expression and explained why they chose it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the passage",
+     "do": [
+      "Pick a passage of about one page from the book the family is reading together",
+      "Write one or two sentences about why this passage matters"
+     ]
+    },
+    {
+     "name": "Rehearse it",
+     "do": [
+      "Read it aloud three times on different days, looking up any word you are not sure how to say",
+      "Mark where to pause, where to go faster, and which words to stress",
+      "Practice one character's voice so listeners can tell who is speaking"
+     ]
+    },
+    {
+     "name": "Read it to the family",
+     "do": [
+      "Read the passage aloud to the family smoothly and with expression",
+      "Tell them why you chose it",
+      "Ask the family what they pictured while you read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "preparing-for-a-discussion",
+     "can_dos": [
+      "book-discussion-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-preparing-for-a-discussion-3",
+   "name": "A Season Reading Journal",
+   "summary": "Across a season of a family book club or class, the learner keeps a reading journal of every book discussed, covering at least three different kinds including one true book. At the end the learner has a finished journal and walks a family member through it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the journal",
+     "do": [
+      "Pick a notebook and give each book discussed its own page",
+      "Make a heading on each page for title, kind of book, one question, and one passage with its page number"
+     ]
+    },
+    {
+     "name": "Log every book",
+     "do": [
+      "Fill in a page for each book right after it is discussed",
+      "Make sure the season includes at least three kinds of book, with one of them a true book, like a novel, a true story and a book of poems",
+      "Write what makes each book the kind it is"
+     ]
+    },
+    {
+     "name": "Show the finished journal",
+     "do": [
+      "Check that every book on the list was finished",
+      "Walk a family member through the journal, reading one question and one passage aloud",
+      "Explain how the three kinds of book were different from each other"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "preparing-for-a-discussion",
+     "can_dos": [
+      "book-discussion-2-hands-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-preparing-for-a-discussion-4",
+   "name": "The Wild Card Book",
+   "summary": "The family or a few friends go to the library and let one person choose a kind of book the learner has never read, such as poems, a graphic memoir or a true survival story. Everyone reads it on a shared schedule and meets outdoors to talk, where the learner says honestly what they made of it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw the wild card",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Go to the library together and let someone other than the learner choose a kind of book the learner has never read",
+      "Split the book into weekly chunks and write the schedule on a card"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read on schedule",
+     "do": [
+      "Read each week's chunk on your own before the check-in day",
+      "If a part gets slow, write down where and keep going to the next chunk",
+      "Finish the whole book by the meeting day"
+     ]
+    },
+    {
+     "name": "Give an honest verdict",
+     "do": [
+      "Meet the group at a park bench or picnic spot to talk about the book",
+      "Say honestly what you made of it, including what surprised you about this kind of book",
+      "Name one thing you would look for if you read this kind of book again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "preparing-for-a-discussion",
+     "can_dos": [
+      "book-discussion-2-heart-1",
+      "book-discussion-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-preparing-for-a-discussion-5",
+   "name": "Two Reader Chapter Pact",
+   "summary": "The learner and a parent or older sibling agree to read the same true book, such as a book about animals, space or history, a few chapters a week, and meet briefly each week. The learner comes to each meeting having read the agreed chapters, with marked passages they can find again fast from their notes and the index.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the schedule",
+     "do": [
+      "Pick a true book you both want to read and split it into weekly chunks",
+      "Write the chunks and a short weekly meeting time on a card by the book"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read and mark each week",
+     "do": [
+      "Read the week's chunk on your own before the meeting, even if a part gets slow",
+      "Mark two passages with a sticky flag or a page number and a word on why",
+      "Write one passage's topic so you could find it in the index"
+     ]
+    },
+    {
+     "name": "Find it fast at the meeting",
+     "do": [
+      "At each meeting, let your partner name one of your topics and find the passage using your notes or the index",
+      "Read the passage aloud and say why you marked it",
+      "Finish the book by the last meeting and say how you kept going through the slow parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "preparing-for-a-discussion",
+     "can_dos": [
+      "book-discussion-2-hands-1",
+      "book-discussion-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-building-a-discussion-1",
+   "name": "Literature Circle Role Rotation",
+   "summary": "The learner and a small group of family members or friends read one book over four meetings, and each meeting everyone takes a different job: question asker, passage finder, word finder or connector. By the end the learner has done every job and has practiced building on what others say instead of starting a new point.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the role cards",
+     "do": [
+      "Make four cards: question asker, passage finder, word finder and connector, with what each one brings",
+      "Split the book into four parts and set four meeting times with the group"
+     ]
+    },
+    {
+     "name": "Prepare your role",
+     "do": [
+      "Read the agreed part before each meeting",
+      "Prepare your role's job, such as three open questions or two passages with page numbers",
+      "Swap to a new role card at each meeting"
+     ]
+    },
+    {
+     "name": "Build on each other",
+     "do": [
+      "Each meeting, answer at least two things someone else said, agreeing or disagreeing with a reason from the book",
+      "Use a starter such as I want to add to what you said, or I see it differently because",
+      "After the fourth meeting, tell the group which role was hardest and what you learned from doing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "building-a-discussion",
+     "can_dos": [
+      "book-discussion-3-hands-1",
+      "book-discussion-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-building-a-discussion-2",
+   "name": "Claim Quote Explain Journal",
+   "summary": "After each book discussion for a few weeks, the learner writes a journal entry that states a claim about the book, quotes a line, explains how the line supports the claim and notes one idea taken from another reader. The finished journal shows their thinking growing meeting by meeting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the four parts",
+     "do": [
+      "Write the four parts at the top of your journal: claim, quote, how it supports, idea from another reader",
+      "Practice one entry on a book you finished recently"
+     ]
+    },
+    {
+     "name": "Write after each meeting",
+     "do": [
+      "Write an entry within a day of each of at least four discussions",
+      "Copy the quoted line exactly, with its page number",
+      "Name whose idea you took and say how it changed or sharpened yours"
+     ]
+    },
+    {
+     "name": "Share the best entry",
+     "do": [
+      "Pick your strongest entry and read it to the group at the next meeting",
+      "Point the group to the page and explain how the line supports your claim",
+      "Ask whether anyone reads the line a different way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "building-a-discussion",
+     "can_dos": [
+      "book-discussion-3-hands-2",
+      "book-discussion-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-building-a-discussion-3",
+   "name": "Check the Machine Summary",
+   "summary": "A parent uses an AI tool on their own account to write a summary and discussion questions about a book the learner has just read, and prints them. The learner checks every line against the book, marks what is wrong or missing, and keeps their own view, then shows a parent the marked page.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the printed summary",
+     "do": [
+      "On your own account, ask an AI tool for a summary and five discussion questions about a book the learner has read",
+      "Print it so the learner works on paper"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Check it against the book",
+     "do": [
+      "Read the summary line by line with the book open",
+      "Underline anything the book does not say, and write the page that shows the truth",
+      "List any big event or character the summary leaves out"
+     ]
+    },
+    {
+     "name": "Show your own view",
+     "do": [
+      "Cross out any question that has only one answer and write a better open question",
+      "Write three sentences on what you think the book is saying, with one page to back it",
+      "Show a parent the marked page and explain the biggest mistake you found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "building-a-discussion",
+     "can_dos": [
+      "book-discussion-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-building-a-discussion-4",
+   "name": "Library Discussion Night",
+   "summary": "The family goes together to an open book discussion at a library for families or teens, after reading the chosen book. At the meeting the learner practices saying another reader's view fairly before answering it, and afterwards writes whether the talk changed their own view.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find an open discussion",
+     "do": [
+      "Find an open book discussion for families or teens at a library",
+      "Go with the learner and stay for the whole meeting"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read and prepare",
+     "do": [
+      "Read the chosen book before the meeting",
+      "Mark two passages you might use and one view you hold strongly"
+     ]
+    },
+    {
+     "name": "Join the talk fairly",
+     "do": [
+      "When you disagree with someone, first say their view back in a sentence and check you have it right",
+      "Then answer with a reason from the book",
+      "Build on at least one other reader's point instead of starting a new one"
+     ]
+    },
+    {
+     "name": "Write what changed",
+     "do": [
+      "On the way home or that evening, write whether the talk changed your view and why",
+      "Tell a parent which reader's idea you will remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "building-a-discussion",
+     "can_dos": [
+      "book-discussion-3-heart-2",
+      "book-discussion-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-building-a-discussion-5",
+   "name": "Help Run a Younger Circle",
+   "summary": "Inside a library or school reading program with its own lead adult, the learner helps a group of younger readers run a literature circle, showing them each discussion role and how to build on what someone says. At the end the younger readers have held a circle where each of them did a role.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer to help",
+     "do": [
+      "Ask a library or school reading program's lead adult whether the learner may help with a younger group's circle",
+      "Agree that the program's lead adult is in the room for every session, and stay at the venue"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Model each role",
+     "do": [
+      "Make simple role cards the younger readers can follow",
+      "Show each role once, such as asking a question or finding a passage",
+      "Show how to answer someone by adding to their point with a reason from the book"
+     ]
+    },
+    {
+     "name": "Coach the circle",
+     "do": [
+      "Over at least three sessions, help each younger reader try a role",
+      "Praise readers who build on each other, and gently steer back anyone starting a new point too soon",
+      "At the last session, let the group run the circle while you only watch, and tell the lead adult what went well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "building-a-discussion",
+     "can_dos": [
+      "book-discussion-3-hands-1",
+      "book-discussion-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-leading-a-book-club-6",
+   "name": "Short List of Three",
+   "summary": "Choose a club's next book by testing three candidates against its readers, its calendar and the hard subjects in each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Ask members two questions about what they like and what they would rather not read",
+      "Note reading pace"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Divide each book's pages by the weeks you have",
+      "Read the first chapter and one from the middle",
+      "Look up reviews for difficult content"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Score fit, length, how it treats hard subjects and how much there is to argue about",
+      "Put aside one good book and write why it is wrong for this group"
+     ]
+    },
+    {
+     "name": "Pitch",
+     "do": [
+      "Give each a one-minute introduction with no ending revealed",
+      "Let the group choose",
+      "Have a librarian or mentor question your reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "leading-a-book-club",
+     "can_dos": [
+      "book-discussion-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-leading-a-book-club-7",
+   "name": "Where Do You See That",
+   "summary": "Train yourself over three discussions to answer readers with a question that sends them back to a page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Stock up",
+     "do": [
+      "Write eight stems, such as \"which line made you think so?\" and \"what does the next page do to that idea?\"",
+      "Leave out questions with one right answer"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask an open question",
+      "Wait seven full seconds",
+      "Follow the first answer with a stem"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Have a friend mark each time you gave your own reading and each time someone opened the book",
+      "Aim for more openings each meeting"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Rewrite any question that got a yes or no",
+      "At the third meeting have the helper name the best return to the text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "leading-a-book-club",
+     "can_dos": [
+      "book-discussion-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-leading-a-book-club-8",
+   "name": "Two Translators, One Page",
+   "summary": "Prepare a translated novel for discussion by comparing the same passage in two published English versions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Find the author's country and language, the first publication date and each translator's name",
+      "Read a translator's note if there is one"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Take one paragraph from both versions",
+      "Mark word choice, sentence length and anything left in the original language"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Pick a book from your own tradition with a matching theme",
+      "Write one likeness and one real difference",
+      "List questions and not verdicts about the culture"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Open with the two paragraphs side by side",
+      "Invite a reader who knows the culture to speak first if they wish",
+      "Stop anyone who treats one story as a whole people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "leading-a-book-club",
+     "can_dos": [
+      "book-discussion-4-head-2",
+      "book-discussion-4-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-leading-a-book-club-9",
+   "name": "The Talk Map",
+   "summary": "Lead a forty-five minute meeting while an observer draws who speaks to whom, and use the map to balance the next one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write an opening question, three follow-ups and times for each",
+      "Seat people in a circle",
+      "Tell the group an observer is mapping talk"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Invite quiet readers with an easy way in, such as \"is there a line you marked?\"",
+      "Use \"hold that thought, I want to hear from...\" for someone taking over"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Stop two minutes early",
+      "Agree the next pages and date",
+      "Thank people for a particular point"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Count lines on the map",
+      "Find who had none and what you did about it",
+      "Tell a mentor which redirection worked and which felt sharp"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "leading-a-book-club",
+     "can_dos": [
+      "book-discussion-4-heart-1",
+      "book-discussion-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-discussion-leading-a-book-club-10",
+   "name": "Library Shelf Book Group",
+   "summary": "Found and lead a three-meeting book group for younger readers or neighbors at a library or school with a staff member present.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Meet the librarian or teacher with a parent",
+      "Agree ages, room, dates and who stays in the room",
+      "Borrow enough copies in print, large print and audio"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three short books, one from a culture different from yours",
+      "Send a card with pages to read"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Open each meeting with a question anyone can answer",
+      "Bring one object, map or recording that belongs to the book",
+      "Close on time"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Ask what they would read next",
+      "Coach a member to lead the last twenty minutes",
+      "Leave the plan and questions with the library"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-discussion",
+     "rung": "leading-a-book-club",
+     "can_dos": [
+      "book-discussion-4-hands-1",
+      "book-discussion-4-head-1",
+      "book-discussion-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

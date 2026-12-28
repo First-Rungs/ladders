@@ -1,0 +1,423 @@
+{
+ "ladder": "budgeting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-budgeting-tracks-money-in-and-out-3",
+   "name": "Two Honest Weeks",
+   "summary": "The learner writes down every bit of money in and out, even the parts that sting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start and track",
+     "do": [
+      "Count what you have today",
+      "Write each change the same day",
+      "Include small ones"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add it up",
+      "Find out why if the count doesn't match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "tracks-money-in-and-out",
+     "can_dos": [
+      "budgeting-1-hands-1",
+      "budgeting-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-tracks-money-in-and-out-1",
+   "name": "My Pocket Money Ledger",
+   "summary": "The learner makes a small paper ledger booklet, writes down every coin and note that comes in or goes out for two weeks, honest entries included, and ends by adding it up and counting the real money to check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the ledger",
+     "do": [
+      "Fold and staple paper into a small booklet that fits in a pocket",
+      "Rule columns for day, what it was, money in and money out",
+      "Count all your money on the first day and write it at the top"
+     ]
+    },
+    {
+     "name": "Record for two weeks",
+     "do": [
+      "Write down every time money comes in or goes out, the same day",
+      "Write down spending you wish you had not made too, with no skipping",
+      "Check the booklet with a parent once a week"
+     ]
+    },
+    {
+     "name": "Add it up and check",
+     "do": [
+      "Add up all the money in and all the money out",
+      "Work out what should be left: starting money, plus in, minus out",
+      "Count your real money in front of a parent and explain any difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "tracks-money-in-and-out",
+     "can_dos": [
+      "budgeting-1-hands-1",
+      "budgeting-1-hands-2",
+      "budgeting-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-tracks-money-in-and-out-2",
+   "name": "Needs or Wants Sort-Off",
+   "summary": "In one evening the learner makes cards for things the household spends money on and the ways money reaches them, then runs a family sort-off into needs and wants, defending where each card goes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Walk through the home and write a card for each kind of thing the family spends money on, like heat, shoes, internet or treats",
+      "Make at least twenty cards"
+     ]
+    },
+    {
+     "name": "Run the sort-off",
+     "do": [
+      "Lay out two piles, needs and wants, and sort every card",
+      "For each card, say why it goes in that pile",
+      "Let family members challenge three cards and talk through the tricky ones, like a phone or new shoes"
+     ]
+    },
+    {
+     "name": "Map your own money",
+     "do": [
+      "Draw your own money map: every way money comes to you, like gifts, allowance or small jobs",
+      "Add every way it leaves you",
+      "Explain your map to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "tracks-money-in-and-out",
+     "can_dos": [
+      "budgeting-1-head-1",
+      "budgeting-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-runs-a-monthly-budget-1",
+   "name": "Fixed or Changing Cost Hunt",
+   "summary": "The learner goes back through their own spending records and sorts every cost into fixed costs, which stay the same each month, and changing costs, which go up and down. At the end there is a two-column chart from their own money and a short explanation they can give without notes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort your costs",
+     "do": [
+      "Gather at least two months of your own spending records",
+      "Sort each cost into fixed, like a regular club fee or a set phone share, or changing, like snacks or gifts",
+      "Mark any you are unsure of and ask a parent"
+     ]
+    },
+    {
+     "name": "Make and explain the chart",
+     "do": [
+      "Make a two-column chart with your own examples and their monthly amounts",
+      "Explain to a parent the difference between fixed and changing costs using your chart",
+      "Say which kind is easier to cut in a tight month, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "runs-a-monthly-budget",
+     "can_dos": [
+      "budgeting-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-runs-a-monthly-budget-2",
+   "name": "Build Your Budget Sheet",
+   "summary": "The learner designs their own monthly budget sheet on paper or a simple spreadsheet, with a plan column and an actual column for each category, and fills in the plan before the month starts. At the end of the month they fill in the actual column and show where each category landed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design the sheet",
+     "do": [
+      "Draw or set up a sheet with rows for money in, each spending category, saving and giving",
+      "Add a plan column, an actual column and a difference column"
+     ]
+    },
+    {
+     "name": "Fill in the plan",
+     "do": [
+      "Before the month starts, write the money you expect to come in",
+      "Plan each category, saving and giving so the total does not spend more than comes in",
+      "Have a parent check only your adding"
+     ]
+    },
+    {
+     "name": "Record and compare",
+     "do": [
+      "Through the month, add each spend to the right category's actual total",
+      "At the end, fill in the difference for every category",
+      "Show a parent which categories went over, which came in under, and by how much"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "runs-a-monthly-budget",
+     "can_dos": [
+      "budgeting-3-hands-1",
+      "budgeting-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-runs-a-monthly-budget-3",
+   "name": "Off Plan Month Review",
+   "summary": "After a month that did not go to plan, the learner walks a parent or mentor through the records without hiding anything, chooses one fix, and writes next month's budget with it. When the review is done honestly, the learner runs the next month's money with no mid-month check-ins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Talk it through",
+     "do": [
+      "Bring your plan and your actual totals to a parent or mentor",
+      "Show every category that went over, including the ones you would rather skip",
+      "Say what happened in your own words"
+     ]
+    },
+    {
+     "name": "Choose one fix",
+     "do": [
+      "Pick one change: cut a want, move money from another category, or plan more realistically",
+      "Write next month's budget with that change and say which one you chose"
+     ]
+    },
+    {
+     "name": "Run the next month on your own",
+     "do": [
+      "Run the new month with no check-ins until the end",
+      "At the end, show the mentor whether the fix worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "runs-a-monthly-budget",
+     "can_dos": [
+      "budgeting-3-heart-1",
+      "budgeting-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-runs-a-monthly-budget-4",
+   "name": "Run Your Own Clothes Money",
+   "summary": "For three months a parent hands the learner the money the family would have spent on the learner's clothes and shoes, and the learner budgets it month by month alongside their other money. At the end there are three monthly plans with actual totals, and the clothes that were really needed were bought.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the amount and the rules",
+     "do": [
+      "Agree the monthly amount and which clothes and shoes it must cover",
+      "Agree that school or weather needs come before wants"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plan and buy",
+     "do": [
+      "Before each month, add the clothes money to your budget as its own category",
+      "List what you need first, then wants, with prices",
+      "Shop with a parent beside you and keep every receipt"
+     ]
+    },
+    {
+     "name": "Compare and adjust",
+     "do": [
+      "At the end of each month, compare the clothes category's plan with what you spent",
+      "Carry any leftover into next month or move it, and say which you chose",
+      "After three months, show a parent all three plans and what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "runs-a-monthly-budget",
+     "can_dos": [
+      "budgeting-3-hands-1",
+      "budgeting-3-hands-2",
+      "budgeting-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-tracks-money-in-and-out-4",
+   "name": "Shoebox Ledger for a Lemonade Day",
+   "summary": "Keep the books for a small family sale or odd-job day and close with a count that matches the page.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Count the starting coins with a parent",
+      "Write the amount, day and \"start\" on the first line",
+      "Leave columns for in, out and what for"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "With a parent beside you the whole time, write each sale and each cost as it happens",
+      "List supplies a parent paid for on a separate \"owed\" line"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Take the start, add the ins, subtract the outs and compare with the coins",
+      "Recount before you change a number"
+     ]
+    },
+    {
+     "name": "Tell the truth",
+     "do": [
+      "Write any difference as \"short\" or \"over\"",
+      "Explain to the parent how much is left after you pay what you owe and why that differs from what was taken in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "tracks-money-in-and-out",
+     "can_dos": [
+      "budgeting-1-hands-1",
+      "budgeting-1-hands-2",
+      "budgeting-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-plans-a-shared-budget-4",
+   "name": "Zero Left to Assign",
+   "summary": "Build one club outing's budget as fixed envelopes and again as zero-based, and recommend one to the group with reasons.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get three real quotes for transport, entry and food with an adult",
+      "Ask how much each person can pay without asking why"
+     ]
+    },
+    {
+     "name": "Build both",
+     "do": [
+      "In one, give each category its own closed amount",
+      "In the other, assign every dollar, including a ten percent surprise line, until income less plans is zero"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Raise one cost by a fifth and drop two people",
+      "See which version shows the trouble sooner"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Present both on one page",
+      "Let the group question it",
+      "Write which suits them and what kind of group should choose the other"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "plans-a-shared-budget",
+     "can_dos": [
+      "budgeting-5-head-1",
+      "budgeting-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-budgeting-plans-a-shared-budget-5",
+   "name": "AI Budget, Real Quotes",
+   "summary": "Direct an AI tool to draft a birthday or trip budget, then correct it against real prices before anyone sees it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Ask each person privately for the one thing they care about most",
+      "Give the tool numbers, place type, length and limits, with no names"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check each price against a store, venue or timetable",
+      "Recompute every sum by hand",
+      "List missing costs, such as tax, tips, ice, parking and deposits"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Mark the draft wrong, old, invented or fine",
+      "Replace each with a sourced figure and date"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Bring the clean version to the group",
+      "Resolve one clash by trading and not by the loudest voice",
+      "Keep private what anyone said about money"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "budgeting",
+     "rung": "plans-a-shared-budget",
+     "can_dos": [
+      "budgeting-5-hands-2",
+      "budgeting-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

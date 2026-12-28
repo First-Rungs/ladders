@@ -1,0 +1,232 @@
+{
+ "ladder": "solar-installation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-solar-installation-000-3",
+   "name": "Two Kinds of Panels",
+   "summary": "The learner sorts pictures of panels that make power and collectors that heat water.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find six pictures",
+      "Mix them up"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make two piles",
+      "Say why"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look closely for pipes or wires",
+      "Try three new pictures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 0,
+     "can_dos": [
+      "solar-installation-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-solar-installation-000-4",
+   "name": "Look, Don't Touch",
+   "summary": "The learner learns to leave panels, wires, ladders and roofs alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Say the four stay-away things",
+      "Add never looking at the sun"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Act out finding a loose wire, using a piece of string as the pretend wire",
+      "Step back and tell an adult"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Tell a sibling or friend the rules",
+      "Ask them to say them back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 0,
+     "can_dos": [
+      "solar-installation-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-solar-installation-000-5",
+   "name": "Shadow Clock",
+   "summary": "The learner marks a shadow through the day to see how sunlight moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Stand a stick in the ground",
+      "Mark its shadow three times"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Say when it was short and long",
+      "Keep your eyes off the sun"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Guess where it will be next",
+      "Check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 0,
+     "can_dos": [
+      "solar-installation-00-head-1",
+      "solar-installation-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "astronomy",
+     "rung": 5,
+     "can_dos": [
+      "astronomy-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-solar-installation-010-2",
+   "name": "Black Bottle, White Bottle",
+   "summary": "The learner tests which color bottle warms up more in the sun.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fill both with the same water",
+      "Take each temperature"
+     ]
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Leave them in the sun",
+      "Check every half hour"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Say which warmed more",
+      "Think of a use for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 10,
+     "can_dos": [
+      "solar-installation-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-solar-installation-010-3",
+   "name": "Aim by Shadow",
+   "summary": "The learner learns to point a panel at the sun without looking at the sun.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up and aim",
+     "do": [
+      "With a grown-up beside you, use only a small toy-size panel and never look at the sun",
+      "Stand a pencil straight up on the panel",
+      "Tilt until the shadow almost disappears",
+      "Test the power"
+     ]
+    },
+    {
+     "name": "Pack up",
+     "do": [
+      "Return every part",
+      "Teach someone the trick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 10,
+     "can_dos": [
+      "solar-installation-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-solar-installation-010-4",
+   "name": "No Off Switch",
+   "summary": "The learner shows that a panel makes electricity whenever light falls on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test and cover",
+     "do": [
+      "Use a small cell indoors, in shade and in sun",
+      "Cover it fully",
+      "See what stops"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say why people must treat every lit panel as working",
+      "Draw it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "solar-installation",
+     "rung": 10,
+     "can_dos": [
+      "solar-installation-10-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

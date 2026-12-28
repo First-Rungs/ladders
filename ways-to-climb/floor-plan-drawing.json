@@ -1,0 +1,600 @@
+{
+ "ladder": "floor-plan-drawing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-floor-plan-drawing-room-maps-1",
+   "name": "Map My Own Room",
+   "summary": "The learner draws a bird's-eye map of their own bedroom, with the door, the windows and the big furniture where they really are. The finished map goes up on the bedroom door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See it from above",
+     "do": [
+      "Put a few toys on the floor and look straight down at them, then draw only what you see from above",
+      "Stand in your doorway and imagine the ceiling is gone and you are a bird looking down",
+      "Tell a grown-up what a floor plan is in your own words"
+     ]
+    },
+    {
+     "name": "Draw the room",
+     "do": [
+      "Draw the shape of your room's walls on a big sheet of paper",
+      "Mark the door and every window on the wall where it really is",
+      "Draw the bed and the other big furniture as shapes seen from above"
+     ]
+    },
+    {
+     "name": "Test it and hang it",
+     "do": [
+      "Stand in the room with your map and check each thing is on the right side",
+      "Ask a family member to point on the map to where the window is, then fix anything that confused them",
+      "Write your name and the room's name on it and hang it on the door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-head-1",
+      "floor-plan-drawing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-room-maps-2",
+   "name": "Pace Out the House",
+   "summary": "The learner learns to pace a room and to measure it with a tape, then does both for four rooms and writes the length and width on a simple map of each. They finish by finding the biggest and smallest room and proving it with their numbers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to pace and measure",
+     "do": [
+      "Walk heel to toe along one wall of a room and count your steps, then do it again to see if you get the same number",
+      "Ask a grown-up to hold one end of a tape measure and read the length of the same wall",
+      "Write both numbers down and say which one a builder would use and why"
+     ]
+    },
+    {
+     "name": "Measure four rooms",
+     "do": [
+      "Draw a quick box map of four rooms, one on each page",
+      "Pace or measure the length and the width of each room",
+      "Write each number along the wall it belongs to on the map"
+     ]
+    },
+    {
+     "name": "Prove the biggest",
+     "do": [
+      "Lay your four maps side by side and find the longest wall in the house",
+      "Show a family member which room is biggest and which is smallest, using your numbers",
+      "Let them pick one wall for you to measure again in front of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-room-maps-4",
+   "name": "Treasure Map Room Hunt",
+   "summary": "In one weekend the learner draws bird's-eye maps of three rooms and hides a small household object, such as a spoon or a toy, in each, marked with an X on the map. The family has to find every object using only the maps, so the maps have to be right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw three maps",
+     "do": [
+      "Pick three rooms and draw each one from straight above on its own sheet",
+      "Put the door, the windows and the big furniture in the right places on every map",
+      "Explain to the hunters before they start that each map is the view a bird would have with the roof off"
+     ]
+    },
+    {
+     "name": "Hide and hunt",
+     "do": [
+      "Hide a small object from home in each room, somewhere low and easy to reach, and mark its spot with an X on the map",
+      "Hand out the maps and let the family hunt, giving no clues other than the map",
+      "Time how long each room takes"
+     ]
+    },
+    {
+     "name": "Fix the slowest map",
+     "do": [
+      "Ask the hunters which map was hardest to read and what was wrong or missing",
+      "Redraw that map so the furniture and the X are in the right places",
+      "Hide a new object and test the new map on one hunter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-head-1",
+      "floor-plan-drawing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-room-maps-5",
+   "name": "Map a Room Out There",
+   "summary": "The family visits a public room the learner has never mapped, such as the children's corner of a library or a community hall, and the learner draws its bird's-eye map on a clipboard. They pace its length and width, write the numbers on the map and compare it with their own room at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sketch it on the spot",
+     "do": [
+      "With a grown-up, pick a public room you are welcome to spend time in and ask the staff if it is fine to sketch it",
+      "Walk all the way round the room once before you draw anything",
+      "Draw the walls, the doors, the windows and the biggest furniture from above"
+     ]
+    },
+    {
+     "name": "Pace it out",
+     "do": [
+      "Pace the length and the width of the room, keeping out of other people's way",
+      "Write both numbers along the right walls on your map",
+      "Mark where people walk the most with a dotted line"
+     ]
+    },
+    {
+     "name": "Compare it with home",
+     "do": [
+      "At home, pace your own room the same way and write the numbers down",
+      "Show both maps to your family and say how many of your rooms would fit along the long wall of the public room",
+      "Point out one thing the public room has that a room at home does not need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-1",
+      "floor-plan-drawing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-measured-plans-4",
+   "name": "Plan Symbol Safari",
+   "summary": "The learner hunts for real floor plans posted in public buildings, such as the you-are-here maps in a library or a museum, and collects the ways each one shows walls, doors and windows. They come home with a symbol notebook and can explain what the plans leave out when they are not drawn to scale.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the symbols",
+     "do": [
+      "With a grown-up, visit two public buildings and find a floor plan posted on the wall in each",
+      "Copy into a notebook how each plan shows a wall, a door and a window",
+      "Note whether the plan gives a scale and whether the doors show which way they swing"
+     ]
+    },
+    {
+     "name": "Test a plan against the building",
+     "do": [
+      "Pick one room on a posted plan and go and stand in it",
+      "Check the doors and windows are where the plan says, and see whether the walls look thicker or thinner than drawn",
+      "Pace the room and decide whether the plan looks to be drawn to scale"
+     ]
+    },
+    {
+     "name": "Explain what you found",
+     "do": [
+      "Draw a one-page key of the wall, door-swing and window symbols you would use on your own plans",
+      "Explain to a family member how wall thickness, door swings and windows are shown",
+      "Explain why a plan you can build or furnish from has to be drawn to scale"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "measured-plans",
+     "can_dos": [
+      "floor-plan-drawing-2-head-1"
+     ]
+    },
+    {
+     "ladder": "architecture",
+     "rung": 15,
+     "can_dos": [
+      "architecture-15-head-1"
+     ]
+    },
+    {
+     "ladder": "room-design",
+     "rung": "plan-before-moving",
+     "can_dos": [
+      "room-design-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-2",
+   "name": "Markup and Redraw Round",
+   "summary": "The learner drafts a room plan to scale with standard wall, door and window symbols and dimensioned walls, hands it to a teacher or mentor for red-pen markups, and redraws it until every markup is fixed. The signed second sheet means they can be trusted to draft room plans on their own from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draft the room",
+     "do": [
+      "Draw one measured room to a stated scale with wall thickness, door swings and window symbols",
+      "Dimension every wall with dimension lines and numbers you can read from the bottom or right of the sheet"
+     ]
+    },
+    {
+     "name": "Get the markups",
+     "do": [
+      "Ask a teacher, mentor or drafting-minded adult to mark every mistake in a different color",
+      "Ask a question about any markup you do not understand before you start again"
+     ]
+    },
+    {
+     "name": "Redraw and sign off",
+     "do": [
+      "Redraw the plan on a clean sheet, fixing every markup, and tick each one off the old sheet",
+      "Hand both sheets back and let the mentor check three dimensions against the scale",
+      "Ask the mentor to sign the second sheet if every markup is fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-hands-3",
+      "floor-plan-drawing-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-hands-3",
+      "cad-and-drafting-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-3",
+   "name": "Historic House Plan Walk",
+   "summary": "The family visits a historic house museum or other public building that shows its own floor plan, and the learner walks the rooms with the plan in hand, noting its line types and symbols. Back home they draft one of its rooms to scale with standard symbols, from paces and the published plan.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Find a historic house, museum or public building nearby that shows visitors a floor plan",
+      "Check its opening hours and whether sketching is allowed"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk it with the plan",
+     "do": [
+      "Walk each room with the plan, matching doors and windows to the symbols",
+      "Find a hidden or dashed line on the plan, or note that there is none, and say what it might show",
+      "Pace one room and note its length and width, staying with your grown-up"
+     ]
+    },
+    {
+     "name": "Draft one room",
+     "do": [
+      "At home, draft that room to scale with standard wall, door and window symbols",
+      "Dimension its walls from your paces and show a parent how your plan differs from the published one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-head-1",
+      "floor-plan-drawing-3-hands-3"
+     ]
+    },
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-hands-3"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "measured-plans",
+     "can_dos": [
+      "floor-plan-drawing-2-head-1",
+      "floor-plan-drawing-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "room-design",
+     "rung": "plan-before-moving",
+     "can_dos": [
+      "room-design-3-head-1",
+      "room-design-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-6",
+   "name": "Two Weeks of Lettering",
+   "summary": "For two weeks the learner spends ten minutes a day lettering drafting capitals between light guidelines, then letters a full title block and a page of plan notes. A family member who has not seen the plan reads every word aloud without a stumble.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Rule light guidelines on a few sheets so every letter is the same height",
+      "Copy an alphabet of upright drafting capitals and numbers from a library book about drafting"
+     ]
+    },
+    {
+     "name": "Letter every day",
+     "do": [
+      "Letter one line of the alphabet and one line of plan words, such as BEDROOM or SCALE, each day for two weeks",
+      "Circle your three worst letters each day and do those again"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Letter a title block and five plan notes on a clean sheet",
+      "Ask a family member to read every word aloud, and redo any word they could not read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-measured-plans-5",
+   "name": "Measure Twice Room a Week",
+   "summary": "For four weeks the learner measures and draws one room of home each week at the same scale, measuring every length a second time on a different day and logging each difference and its cause. At the end there are four scale plans and a mistakes log the learner can talk through.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose one scale for every plan, such as one square for each foot or each 30 centimeters, and write it on each sheet",
+      "Make a log with columns for what you measured, the first number, the second number and what caused any difference"
+     ]
+    },
+    {
+     "name": "Weeks one and two",
+     "do": [
+      "Measure a room and draw it to scale with thick walls, door swings and window symbols",
+      "On a different day, measure every length again without looking at the first numbers",
+      "Write each difference in the log and fix the plan"
+     ]
+    },
+    {
+     "name": "Weeks three and four",
+     "do": [
+      "Pick a harder room each week, such as one with an odd corner, a closet or two doors",
+      "Measure it, draw it and check it again on a second day",
+      "Look back at the log and notice which mistakes you have stopped making"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Lay the four plans side by side for a grown-up and explain each symbol and the scale",
+      "Tell them about your biggest mistake, how you found it and what you do differently now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "measured-plans",
+     "can_dos": [
+      "floor-plan-drawing-2-heart-1",
+      "floor-plan-drawing-2-hands-1",
+      "floor-plan-drawing-2-head-1"
+     ]
+    },
+    {
+     "ladder": "architecture",
+     "rung": 15,
+     "can_dos": [
+      "architecture-15-hands-1",
+      "architecture-15-heart-1"
+     ]
+    },
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 5,
+     "can_dos": [
+      "cad-and-drafting-05-hands-1",
+      "cad-and-drafting-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "room-design",
+     "rung": "plan-before-moving",
+     "can_dos": [
+      "room-design-3-hands-1",
+      "room-design-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-7",
+   "name": "The Beam You Cannot Step On",
+   "summary": "Draw a room that has something overhead with drafting instruments, so the dashed and center lines tell the story without words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Choose a room with a beam, upper cabinet, skylight or stair above",
+      "Stay standing on the floor and measure where its edges fall"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Work light with a T-square or straightedge and triangles",
+      "Draw walls heaviest",
+      "Swing door arcs with the compass"
+     ]
+    },
+    {
+     "name": "Add line types",
+     "do": [
+      "Use evenly dashed hidden lines for the overhead edge",
+      "Use long-short-long center lines through a window or round column",
+      "Keep dimension lines thinnest"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask someone what the dashes mean",
+      "Have a mentor lay a scale on three lines",
+      "Redraw any corner that does not meet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-head-1",
+      "floor-plan-drawing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-8",
+   "name": "Classroom at Quarter Inch",
+   "summary": "Measure your classroom or club room and draw it at one-quarter inch to the foot with doors, windows and walls dimensioned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Ask the teacher for a quiet time",
+      "Take overall length and width twice",
+      "Measure each opening from one corner",
+      "Sketch it rough with numbers"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Turn feet into quarter inches with an architect's scale",
+      "Set out the walls",
+      "Show wall thickness as two lines"
+     ]
+    },
+    {
+     "name": "Symbol and size",
+     "do": [
+      "Draw each door with its swing and each window in its wall",
+      "Put dimensions outside the room in feet and inches"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add the small dimensions and compare them with the overall one",
+      "Lay the scale on a wall nobody told you about",
+      "Remeasure anything more than two inches out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-floor-plan-drawing-drafted-plans-9",
+   "name": "Title Block for a Real Client",
+   "summary": "Draw a one-room plan somebody needs, such as for ordering a rug, with notes and a title block they can read without you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask what the plan is for and what must be on it",
+      "Measure the room with the client",
+      "Write the date"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Choose a scale that fills the sheet",
+      "Dimension the parts the client will use",
+      "Add a north arrow"
+     ]
+    },
+    {
+     "name": "Letter it",
+     "do": [
+      "Rule light guidelines an eighth of an inch apart",
+      "Print capitals for room name, scale, date and drafter",
+      "Leave the street address off"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let the client mark questions in red",
+      "Redraw the sheet",
+      "Have them read every note aloud and find one size with no help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "drafted-plans",
+     "can_dos": [
+      "floor-plan-drawing-3-hands-2",
+      "floor-plan-drawing-3-hands-3",
+      "floor-plan-drawing-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

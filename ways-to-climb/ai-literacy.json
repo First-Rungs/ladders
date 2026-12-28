@@ -1,0 +1,451 @@
+{
+ "ladder": "ai-literacy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-5",
+   "name": "Do It First, Compare Later",
+   "summary": "The learner does a small task alone, then compares it with an AI version.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Do and compare",
+     "do": [
+      "Write, plan or solve it yourself",
+      "Ask the tool with a clear request",
+      "Mark what each did better"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say when using it would have cost you learning",
+      "Write one rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-heart-1",
+      "ai-literacy-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-teach-by-example-2",
+   "name": "Pictures Into Numbers Lab",
+   "summary": "In one weekend the learner turns a simple picture into a grid of numbers that a family member redraws without seeing it, then shows what happens to the numbers in poor light. They also make sounds next to rice on a stretched drum to see vibration, and explain why a computer's sensing fails in the dark or in noise.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Picture into numbers",
+     "do": [
+      "Draw a simple shape on squared paper, like a smiley face, using dark and light squares",
+      "Write a number for each square: 0 for light, 9 for dark and numbers in between for gray",
+      "Give only the numbers to a family member and watch them redraw the picture"
+     ]
+    },
+    {
+     "name": "Dim the lights",
+     "do": [
+      "Redo the numbers as if the room were nearly dark, where every square looks dark",
+      "Show that the shape disappears in the numbers and say why a camera struggles in poor light"
+     ]
+    },
+    {
+     "name": "See the sound",
+     "do": [
+      "Stretch plastic wrap over a bowl, sprinkle rice on it and make sounds nearby to watch it jump",
+      "Try a quiet sound with loud background noise and notice the rice can no longer show which sound was yours",
+      "Explain to your family how a computer turns pictures into numbers and sound into a wave it measures, and why dark or noise makes it fail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "teach-by-example",
+     "can_dos": [
+      "ai-literacy-2-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-teach-by-example-3",
+   "name": "Rule Follower or Learner",
+   "summary": "The learner climbs three levels: sorting cards of everyday tools into ones that follow fixed rules a person wrote and ones that learn from data, then acting out each kind with family members, then explaining the difference to a mentor using their own examples.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the tool cards",
+     "do": [
+      "Make twelve cards of everyday tools, like a kitchen timer, a calculator, a video app that suggests what to watch and a phone keyboard that guesses the next word",
+      "Sort them into two piles: follows fixed rules or learns from data",
+      "Write one clue on each card that made you choose its pile"
+     ]
+    },
+    {
+     "name": "Act out both kinds",
+     "do": [
+      "The learner writes three fixed rules on paper and a family member follows them exactly as a rule follower",
+      "The learner shows a younger family member examples of a made-up category, like zorbs and not-zorbs, until they can guess new ones as a learner"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain the difference",
+     "do": [
+      "Show a parent or mentor your sorted cards and act-out results",
+      "Explain why a rule follower does the same thing every time and a learner can change with new examples, and name one card you are still unsure about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "teach-by-example",
+     "can_dos": [
+      "ai-literacy-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-check-what-ai-says-6",
+   "name": "The Quote Nobody Said",
+   "summary": "Ask a chatbot for famous quotations from a book you own, then search the real pages and make a true-or-invented chart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Have a parent open the tool and sit beside you, then request five exact quotations with chapter numbers from a book on your shelf",
+      "Save the answer"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Look in each named chapter",
+      "Try a key word in the library's or publisher's text search",
+      "Copy the real sentence if you find one"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark each exact, changed, wrong place or not found",
+      "Note how sure the answer sounded each time"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw how likely next words can make a line that sounds like the author",
+      "Have someone pick the fake before you reveal it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "check-what-ai-says",
+     "can_dos": [
+      "ai-literacy-3-hands-1",
+      "ai-literacy-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-check-what-ai-says-7",
+   "name": "Wow Picture Desk for the Family",
+   "summary": "Be the person your relatives send striking pictures and clips to, and trace each one before anybody passes it on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Open the desk",
+     "do": [
+      "Ask family members to forward \"is this real?\" items to you and a parent for three weeks",
+      "Promise no teasing"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Run a reverse image search",
+      "Find the earliest posting",
+      "Look for the event in two news outlets",
+      "Read the whole caption, not the crop"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write real, old, staged, AI-made or cannot tell with your proof",
+      "Treat odd hands or lighting only as hints, never as proof"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Share one worked case at dinner",
+      "Explain how a faked face or voice hurts the person shown",
+      "Tell a trusted adult and do not forward one of someone you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "check-what-ai-says",
+     "can_dos": [
+      "ai-literacy-3-hands-2",
+      "ai-literacy-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-6",
+   "name": "Where My Words Go",
+   "summary": "Read an AI app's settings and privacy policy and draw a one-page map of where your typing, photos and voice end up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "With a parent, search the policy for \"train,\" \"retain,\" \"share,\" \"delete\" and \"age\"",
+      "Copy the exact sentence for each"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw arrows from what you type to storage, people who may read it, training and other companies",
+      "Write \"not stated\" where it is silent"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Open the data controls",
+      "Turn off or on what your family chooses",
+      "Delete an old chat and look for what the policy says remains"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a parent ask what happens to an uploaded photo",
+      "Answer from the quoted line",
+      "Date the map so you can recheck it later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-7",
+   "name": "Four Drafts of One Request",
+   "summary": "Help someone at home get a useful draft from an AI tool, such as an event notice, by improving one request four times.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask the person who will read it, what it must do and how long it should be",
+      "Leave out private details"
+     ]
+    },
+    {
+     "name": "First try",
+     "do": [
+      "Send a one-line request",
+      "Mark what is vague, wrong or not in their voice"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Add the goal, then the background, then the format and an example, one at a time",
+      "Save each request beside its answer"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Check every fact and date yourself",
+      "Rewrite two sentences by hand",
+      "Have the person choose the best version and say what made it better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-8",
+   "name": "My Rules, Tested on Homework",
+   "summary": "Write five personal rules for using AI and try them on three real assignments before you call them finished.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Read your school's rule and each teacher's",
+      "Ask your parents for theirs",
+      "Write down where they disagree"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make rules someone could check, such as \"I outline before I open it\"",
+      "Include what you never paste in"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Use them on math, writing and research work",
+      "Note each spot where a rule was too loose or impossible to follow"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Rewrite the weak ones",
+      "Show a teacher one assignment with the rule beside it",
+      "Sign and date the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-hands-2",
+      "ai-literacy-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-9",
+   "name": "The One-Line Disclosure Habit",
+   "summary": "Add an honest note about AI help to every piece of schoolwork for three weeks, including the ones that say \"none.\"",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the form",
+     "do": [
+      "Write one line for tool, what it did, and what you did with the answer",
+      "Keep it under forty words"
+     ]
+    },
+    {
+     "name": "Use it daily",
+     "do": [
+      "Write the note before you turn the work in",
+      "Save the chat or a screenshot",
+      "Never list help you did not check"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count which subjects lean on it most",
+      "Try one of those assignments with no tool",
+      "Compare how well you can explain each"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Open three notes with a teacher or parent",
+      "Explain any answer aloud without the screen",
+      "Change your habits where you cannot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ai-literacy-use-ai-with-judgment-10",
+   "name": "Coach or Cheat Case Night",
+   "summary": "Run a table of ten short cases for classmates or family and argue where AI help turns into cheating yourself out of learning.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Include a grammar fix, a full essay, a hint on a proof, translated homework, a quiz bank and a summary of an unread book",
+      "Put each on its own card"
+     ]
+    },
+    {
+     "name": "Set the test",
+     "do": [
+      "Put three questions on a card",
+      "Ask whether it is allowed, what skill the work was meant to build, and whether you still built it"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have people vote before talking",
+      "Ask the lone voter first",
+      "Let someone with the school's written rule settle what is allowed"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write the two hardest cases and the group's reasons",
+      "Check them with a teacher",
+      "Own up to one time you would choose differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ai-literacy",
+     "rung": "use-ai-with-judgment",
+     "can_dos": [
+      "ai-literacy-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

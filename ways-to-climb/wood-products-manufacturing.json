@@ -1,0 +1,1236 @@
+{
+ "ladder": "wood-products-manufacturing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-wood-products-manufacturing-000-1",
+   "name": "My Five Wooden Things Book",
+   "summary": "The learner hunts through the home for things made from wood or wood panels and makes a little picture book with one thing on each page. It ends with a five-page book that the learner reads aloud, saying on every page that it began as a tree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for wood",
+     "do": [
+      "Walk through your home with a grown-up and touch things you think are made of wood",
+      "Find at least one surprise, such as a pencil, a cardboard box or a floor",
+      "Choose your five favorites"
+     ]
+    },
+    {
+     "name": "Make and read the book",
+     "do": [
+      "Fold paper into a small book and draw one wooden thing on each page",
+      "Draw a tree on the cover",
+      "Read your book to someone at home, name each thing and say that it began as a tree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-000-2",
+   "name": "Stump to Spoon Walk",
+   "summary": "The learner and a grown-up visit trees nearby, look closely at bark, a fallen log or a stump, then come home and find the same kind of lines in a wooden spoon, a chair and a door. It ends with a bark rubbing and a spoon drawing side by side.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Visit the trees",
+     "do": [
+      "Walk with your grown-up to some trees near your home and put your hands on the bark",
+      "Make a crayon rubbing of the bark on a sheet of paper",
+      "Look for a stump or the cut end of a fallen log and trace the rings with your finger"
+     ]
+    },
+    {
+     "name": "Find the tree at home",
+     "do": [
+      "At home, look for lines like the ones in the log on a wooden spoon, a chair and a door",
+      "Draw the wooden spoon with its lines and put the drawing next to your bark rubbing",
+      "Tell someone how a tree turns into the things on your list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-000-3",
+   "name": "Solid or Layers Sorter",
+   "summary": "With an adult beside them, the learner learns the clues that tell solid wood from panels made of layers or chips, and sorts a handful of sanded offcuts into two trays. It ends with the learner sorting a fresh handful correctly and showing the clue on each piece.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the offcuts ready",
+     "do": [
+      "Gather about ten small offcuts of solid wood, plywood and chipboard from your own scraps or a neighbor who builds things",
+      "Sand every edge and corner yourself until nothing can give a splinter"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn the clues and sort",
+     "do": [
+      "With your adult beside you, look at the edge of each piece for stripes of layers, tiny chips, or one piece all the way through",
+      "Put each piece in the solid wood tray or the layers and chips tray",
+      "Make a label for each tray with a drawing of what its edge looks like"
+     ]
+    },
+    {
+     "name": "Show you can do it",
+     "do": [
+      "Mix all the pieces up and sort them again with your adult watching",
+      "Pick up three pieces and show someone the clue on the edge of each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-000-5",
+   "name": "Furniture Edge Rubbing Gallery",
+   "summary": "In one afternoon the learner and an adult go round the home looking at the hidden edges of furniture, such as the back of a shelf or the side of a drawer, and make a crayon rubbing or drawing of each. It ends with a wall gallery sorted into solid wood on one side and layers or chips on the other.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the hidden edges",
+     "do": [
+      "With your adult, who moves or tips anything that needs moving, look at the back, underside or drawer side of six pieces of furniture",
+      "Run a finger along each smooth edge and say whether you see layers, chips or one solid piece",
+      "Make a crayon rubbing or a quick drawing of each edge and write what it came from"
+     ]
+    },
+    {
+     "name": "Sort and show the gallery",
+     "do": [
+      "Tape your pictures to a wall in two groups: solid wood, and panels made of layers or chips",
+      "Give someone a tour of your gallery and tell them which group surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-hands-1",
+      "wood-products-manufacturing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-005-1",
+   "name": "Tree to Board Comic",
+   "summary": "The learner finds out how a tree becomes a board and draws it as a five-panel comic: felled, hauled to the mill, sawn, dried and planed. It ends with the comic on the wall and the learner telling the story in order without looking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out the five steps",
+     "do": [
+      "Read a library book about forests and sawmills, or ask a neighbor who works with wood",
+      "Write the five steps on five cards: felled, hauled to a mill, sawn, dried and planed",
+      "Shuffle the cards and put them back in order three times"
+     ]
+    },
+    {
+     "name": "Draw and tell the comic",
+     "do": [
+      "Draw one panel for each step and write a short caption under it",
+      "Add one sentence on why boards are dried before they are planed smooth",
+      "Tell the whole story to someone at home with the comic turned over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 5,
+     "can_dos": [
+      "wood-products-manufacturing-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-005-3",
+   "name": "Wood Sample Mystery Match",
+   "summary": "In one sitting the learner makes a picture key for three common woods, such as pine, oak and maple, and then uses it to name unmarked samples a parent hands over. It ends with every mystery sample matched and the key kept for the workshop wall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the samples",
+     "do": [
+      "Get two small sanded pieces each of three common woods from an offcut bin or a neighbor who builds things",
+      "Write the name on the back of one piece of each wood and leave the other three blank"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make the picture key",
+     "do": [
+      "Look at each named piece for its color, the lines in the grain and how heavy it feels",
+      "Draw or photograph each one and write two clues beside its name",
+      "Compare your key with a picture key in a library book about wood and add anything you missed"
+     ]
+    },
+    {
+     "name": "Match the mystery pieces",
+     "do": [
+      "Use only your key to name the three blank pieces",
+      "Tell a parent which clue decided each one, then check your answers together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 5,
+     "can_dos": [
+      "wood-products-manufacturing-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-005-5",
+   "name": "Glasses On Without a Reminder",
+   "summary": "The learner gets a pair of safety glasses that fit them and wears them for the whole of four small project sessions without one reminder. It ends with the named glasses on their own hook and the habit of putting them on before anything else.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fit your own pair",
+     "do": [
+      "With a parent, try on safety glasses until a pair sits snugly without slipping when you look down",
+      "Write your name on them and choose a hook or shelf where they live",
+      "Agree that a session counts when the glasses go on before you start and no one has to remind you, and make a card with four boxes for a parent to sign"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Four sessions",
+     "do": [
+      "Put the glasses on before each session starts and take them off only when the bench is cleared",
+      "Spend the sessions on quiet jobs: measuring boards, sanding a block by hand and gluing scraps into a small sculpture",
+      "Ask a parent to sign a box after each session they did not have to remind you, and if they did, try again next time"
+     ]
+    },
+    {
+     "name": "Show the habit",
+     "do": [
+      "Hang the glasses back on their hook after every session",
+      "Show someone how you check they are clean and not scratched before you start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 5,
+     "can_dos": [
+      "wood-products-manufacturing-05-heart-1",
+      "wood-products-manufacturing-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-000-6",
+   "name": "Knock and Listen for Wood",
+   "summary": "Knock softly on things around the house and find five that are made from wood.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Knock",
+     "do": [
+      "Tap a table, a pan, a pillow and a door with your knuckles",
+      "Listen",
+      "Say \"wood\" or \"not wood\""
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Hunt for three more wooden things with your grown-up",
+      "Feel for lines of grain",
+      "Look at a cardboard box and hear that it came from a tree too"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Take someone back to your five things",
+      "Knock on each one",
+      "Say \"this was a tree\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-000-7",
+   "name": "Buzzing Saw, Big Steps Back",
+   "summary": "Play a stepping-back game until moving away from a tool sound and calling a grown-up comes by itself.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a toy or a drawing of a saw on a table",
+      "Keep every real tool unplugged and locked away",
+      "Lay a scarf on the floor five big steps from it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "When your grown-up buzzes, walk behind the scarf with your hands down",
+      "When the buzzing stops, stay there until you hear \"come now\""
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Spot the picture of a tool left plugged in",
+      "Do not touch it",
+      "Go and say \"tool plugged in\" to the grown-up"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play it on four different days",
+      "Do it once in the yard or garage with only the drawing",
+      "Tell a friend why a quiet saw is still not for touching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 0,
+     "can_dos": [
+      "wood-products-manufacturing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-005-6",
+   "name": "The Two-by-Four That Isn't",
+   "summary": "Measure boards at a lumberyard or in the garage and find out how the name of a board differs from its real size.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go along",
+     "do": [
+      "Choose a quiet aisle",
+      "Hold up any long or heavy board yourself",
+      "Keep clear of carts and forklifts"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Hook the tape on the end for length and check thickness and width with it held square",
+      "Write inches and fractions",
+      "Do it for a two-by-four, a one-by-six and a sheet of plywood"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put the label size beside your size",
+      "Find how much is missing",
+      "Ask or read why drying and planing make a board smaller"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Guess the real size of a two-by-six before you measure",
+      "Explain the difference between the name and the size to a parent",
+      "Show both on a drawing with an arrow for each direction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 5,
+     "can_dos": [
+      "wood-products-manufacturing-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-005-7",
+   "name": "Slice a Clay Log",
+   "summary": "Roll a log from colored clay and saw it with string to see how boards and their grain come out of a round tree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Roll thin sheets of two clay colors around each other to make rings",
+      "Wrap a brown sheet outside for bark",
+      "Press the ends flat"
+     ]
+    },
+    {
+     "name": "Saw",
+     "do": [
+      "Pull a string through from end to end, the long way, to cut slabs like boards",
+      "Lay them in order",
+      "Look at their ends for curved arches near the outside and straight stripes near the middle"
+     ]
+    },
+    {
+     "name": "Dry",
+     "do": [
+      "Leave two thin slices in the air for three days",
+      "Look at what bent or cracked",
+      "Tell why a mill stacks boards with gaps for air"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Act out fell, haul, saw, dry and plane in order with your log",
+      "Let someone mix up the steps and put them right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 5,
+     "can_dos": [
+      "wood-products-manufacturing-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-020-6",
+   "name": "A Board That Breathes",
+   "summary": "Measure one piece of flat-sawn wood each week for a season and link its width to how damp the air is.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a wide unfinished offcut",
+      "Pencil a line across the grain and one along it",
+      "Put a humidity gauge beside it"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Read both lines at the same marks each week, with a caliper if you can",
+      "Weigh the board on a kitchen scale",
+      "Write the humidity"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Draw width, length and weight on one time line",
+      "Find which hardly moved",
+      "Carry it to the bathroom for a day and measure again"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain why a tabletop is fixed so that it can slide across its width",
+      "Predict what the board does in a heated winter house",
+      "Show the week that did not fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 20,
+     "can_dos": [
+      "wood-products-manufacturing-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-020-8",
+   "name": "Knot, Check, Split or Wane",
+   "summary": "Map every defect on eight boards with chalk so that a builder can see at once what is usable.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Borrow eight boards from the shop",
+      "Look for nails and loose splinters",
+      "Turn the heavy ones yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look at both faces, both edges and the ends",
+      "Tell a check from a split by whether it goes through",
+      "Mark wane where bark or a missing corner shows"
+     ]
+    },
+    {
+     "name": "Sight",
+     "do": [
+      "Look down the edge for crook and bow",
+      "Lay the board on a flat floor for cup and twist",
+      "Write the size of each gap"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an adult who builds check three boards",
+      "Name the cause of one defect from drying and one from the tree",
+      "Chalk the longest clear piece on every board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 20,
+     "can_dos": [
+      "wood-products-manufacturing-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-020-10",
+   "name": "Paper Boards, Least Waste",
+   "summary": "Fit all the parts of a small bookcase onto drawings of flawed boards and beat your own first plan for waste.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Cut paper strips to scale for four boards",
+      "Color in knots, splits and wane",
+      "Cut scale parts with arrows for the grain"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Place the longest and best-looking parts first",
+      "Leave an eighth of an inch for each saw cut",
+      "Turn no part across the grain to save space"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Work out waste as a percent of the area",
+      "Try again starting from the worst board",
+      "List offcuts longer than a foot and a use for each"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show that every part fits with saw cuts counted",
+      "Explain the one place where you chose strength over saving wood",
+      "Have an adult check two sizes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 20,
+     "can_dos": [
+      "wood-products-manufacturing-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-025-6",
+   "name": "Phone Stand, Simulated to the Last Pass",
+   "summary": "Draw a plywood phone stand in CAD, plan its CNC cuts and prove in a viewer that it comes out whole.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Measure the phone and the plywood with a caliper",
+      "Make the slot a named dimension so one change updates it",
+      "Add full dimensions"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a quarter-inch end mill",
+      "Cut inside features before the outline",
+      "Set several depths of pass and leave holding tabs"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Run the viewer and look for the bit entering a clamp, a tab in a slot and an inside corner left round",
+      "Add a dogbone where a square part must seat"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the finished model beside the drawing",
+      "Tell a teacher where zero is and what happens if it is set on the wrong corner",
+      "Change the file after their review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 25,
+     "can_dos": [
+      "wood-products-manufacturing-25-hands-1",
+      "wood-products-manufacturing-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-025-7",
+   "name": "Chip Load, Not Guesswork",
+   "summary": "Learn to choose router feeds from chip load by solving three cutting cases a week and explaining what each would sound and look like.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Multiply spindle speed by the number of flutes and by chip load to get feed rate",
+      "Find chip load in a bit maker's chart for the material",
+      "Keep units beside every number"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Work out softwood, hardwood and MDF cases",
+      "Change from two flutes to one",
+      "Find the new speed that keeps the same chip"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Say which cases make dust and burn marks and which could break the bit",
+      "Put plunge rate and depth of pass beside them",
+      "Note when a hobby machine could not go that fast"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Solve four fresh cases with a mentor watching",
+      "Correct one bad recipe from its photo of a burned edge",
+      "Keep your sheet with the source of every chip load"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 25,
+     "can_dos": [
+      "wood-products-manufacturing-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-025-9",
+   "name": "Five Toolpaths, Five Crashes",
+   "summary": "Find what is wrong in five faulty CNC jobs on screen before any of them could reach a machine.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Have a teacher or experienced maker save five simulation files with one fault in each",
+      "Use a wrong zero, a wrong bit length, missing tabs, a clamp in the path and a depth in the wrong units",
+      "Keep the answers"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Read the setup sheet before you run the viewer",
+      "Step through the first plunge slowly",
+      "Write the time and place where each goes wrong"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fix the cause, not just the picture",
+      "Run it again from the start",
+      "Write the check that would catch it next time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain all five to the person who planted them",
+      "Put your checks into one short list",
+      "Use it on a file of your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 25,
+     "can_dos": [
+      "wood-products-manufacturing-25-head-1",
+      "wood-products-manufacturing-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-025-10",
+   "name": "Up-Cut, Down-Cut, Clean Cut",
+   "summary": "Visit a makerspace or shop to compare edges left by different router bits and match each bit to a job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask the shop for a time when no machine is running",
+      "Request sample cuts in plywood",
+      "Confirm that a staff member will be there"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Use a magnifier on top edge, bottom edge and slot floor",
+      "Find fuzz, chips, burning and ridges",
+      "Match each to an up-cut, down-cut or compression bit"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out where the chips go with each",
+      "Ask what changes for a pocket and a through cut",
+      "Look at a dull bit beside a sharp one without touching the edges"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Choose the bit for a veneered shelf, a deep slot and a sign",
+      "Explain what you give up each time",
+      "Have the shop mentor correct the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 25,
+     "can_dos": [
+      "wood-products-manufacturing-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-025-11",
+   "name": "House Sign for a Neighbor",
+   "summary": "Take a neighbor's request for a sign from first sketch to a machine-ready file they have approved.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Go with a parent",
+      "Write the words, size, place and viewing distance",
+      "Repeat their request back"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show two layouts at full size on paper",
+      "Ask what they dislike",
+      "Choose letter strokes wide enough for the bit you plan"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Make the V-carve or pocket toolpath",
+      "Run the viewer",
+      "Add material, zero and bit to a setup sheet"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the neighbor sign the final drawing and a mentor sign the simulation",
+      "List each change that came from feedback",
+      "Hand the file to a qualified operator if they want it cut"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 25,
+     "can_dos": [
+      "wood-products-manufacturing-25-hands-1",
+      "wood-products-manufacturing-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-090-6",
+   "name": "Schedule Through the Kiln Gap",
+   "summary": "Build a production plan that meets mixed wood orders without hiding the days when dry lumber or the slowest machine is unavailable.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Load",
+     "do": [
+      "List order dates, board footage, species, kiln loads, moisture targets, machine rates and crews",
+      "Add maintenance and changeovers",
+      "Use past yield, not a hoped-for number"
+     ]
+    },
+    {
+     "name": "Sequence",
+     "do": [
+      "Protect drying and conditioning time",
+      "Group products only when lateness and stock justify it",
+      "Mark which outside purchase would break the drying plan"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Lose one kiln load and one crew for a day",
+      "Show which customer moves and who approves it",
+      "Compare overtime with a changed promise date"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have mill, finishing and sales leads test the plan",
+      "Follow it for two weeks",
+      "Explain the difference between planned, dried, cut and shipped volume"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 90,
+     "can_dos": [
+      "wood-products-manufacturing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-090-9",
+   "name": "The Machine That Must Earn Its Space",
+   "summary": "Write a decision case for a new wood machine that admits lost flexibility, training and safety work as well as added output.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Collect current capacity, scrap, downtime, demand and labor",
+      "Check whether the present bottleneck can be repaired",
+      "Get real delivery and power requirements from makers"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Price repair, used, new and outsourced options",
+      "Include dust collection, floor load, tooling, training and exit value",
+      "Test low, normal and high demand"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Calculate payback and net present value",
+      "Show quality and injury effects separately",
+      "Make the point where you would cancel the choice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend the case to finance, maintenance and operators",
+      "Answer the best argument for buying nothing",
+      "Revise the weakest estimate and put a trial gate before final purchase"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 90,
+     "can_dos": [
+      "wood-products-manufacturing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-090-10",
+   "name": "Stop the Good-Looking Line",
+   "summary": "Rehearse a shutdown for a machine that still meets quality and rate targets while its guarding or fire controls are failing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use an invented shift with rush orders and a guard switch bypassed by tape",
+      "Give the lead contradictory reports",
+      "Include a manager offering to restart"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Stop the machine and move people away",
+      "Name what must be repaired and verified",
+      "Tell the customer team only facts about delivery"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Find why the shortcut was tolerated",
+      "Make the next occurrence easier to report",
+      "Protect the worker who called it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer the restart demand with an exact condition",
+      "Have maintenance and safety judge the case",
+      "Repeat it as a stand-in lead without a script"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 90,
+     "can_dos": [
+      "wood-products-manufacturing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-100-6",
+   "name": "From Log to Finished Line",
+   "summary": "Design a complete wood production line whose flow, wood science and quality limits still work with a poor raw-material day.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose sawmill, panel, millwork or cabinet output",
+      "Set species, moisture, order mix, waste streams, space and staffing",
+      "Name the slowest process and its natural limit"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Draw material and information flow",
+      "Size each buffer and transfer from real rates",
+      "Add drying, machine downtime, dust, inspection and rework"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Test two layouts under low-grade logs, a key failure and high demand",
+      "Justify automation or hand work with yield and maintenance costs"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a wood scientist, production leader and safety engineer challenge the calculations",
+      "Correct the fatal weak point",
+      "Defend the final design with one trade you accepted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 100,
+     "can_dos": [
+      "wood-products-manufacturing-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-100-7",
+   "name": "The Camera Can Be Wrong",
+   "summary": "Set a trust rule for an AI wood-defect camera from blind samples across species, lighting, defects and production speed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Have two expert graders label a balanced sample independently",
+      "Include rare defects and difficult edges",
+      "Keep training and test boards separate"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare missed defects and false calls by group",
+      "Find when stain, bark or shadow misleads it",
+      "Weigh the real customer cost of each error"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Name where human review is required and when the machine must stop itself",
+      "Make an audit sample",
+      "Write how a new supplier is tested first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run new boards with one planned camera fault",
+      "Have production and quality leaders defend or reject the rule",
+      "Publish the error table with the release decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 100,
+     "can_dos": [
+      "wood-products-manufacturing-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-100-9",
+   "name": "Wood Research That Survives Questions",
+   "summary": "Complete original wood research and defend it before experts who can change your method or conclusion.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find a gap in reports on drying, bonding, waste, performance or species",
+      "Write one answerable question and a rival explanation",
+      "Get a statistics review before collecting data"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Calculate samples needed for a useful effect",
+      "Control growth, moisture and machine variation",
+      "Keep failed measurements and missing samples visible"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Compare the result with uncertainty and practical size",
+      "Test whether a single lot drives it",
+      "Show data and a fair limit on what the study proves"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend a paper or thesis in person",
+      "Revise the claim after the hardest objection",
+      "Put the method, permitted data and correction where another team could repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 100,
+     "can_dos": [
+      "wood-products-manufacturing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-100-10",
+   "name": "A Fair Use for Every Log",
+   "summary": "Lead a mill, forester and customer group in choosing how one forest resource should become products without spending its future.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Use certified harvest data, species, grade, sawmill yield and current products",
+      "Include haul distance, repair, long life and local jobs",
+      "Check whose land rights and views count"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate finished volume, residue and energy for two uses",
+      "Find when more yield means less useful life",
+      "Invite the forester to correct the resource limit"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Agree on a trial product and a point where supply or quality would change the plan",
+      "Let affected workers and land stewards name an unfair burden"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish the decision and disputed figures",
+      "Measure the trial against the agreed uses",
+      "Lead a second review that can end the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 100,
+     "can_dos": [
+      "wood-products-manufacturing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-wood-products-manufacturing-100-11",
+   "name": "The Mentor Who Changes the Rule",
+   "summary": "Teach two emerging wood-products leaders to weigh worker safety, forest use, quality and output, then act on their evidence even when it changes your own standard.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Give one a kiln schedule that could be shortened at the risk of casehardening and the other a switch to lower-grade logs",
+      "Ask what each would measure before deciding",
+      "Write your own answer and seal it"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Have them bring drying defects, press or saw yield, injury exposure and forest supply data",
+      "Let them invite the hardest critic",
+      "Open your sealed answer only after theirs is defended"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "When their evidence is stronger, revise the written rule in public",
+      "Give them credit and responsibility for the trial",
+      "Ask who the new rule could fail"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an outside leader judge a fresh decision from each",
+      "Compare it with the first",
+      "Show one lasting plant improvement and one belief you had to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wood-products-manufacturing",
+     "rung": 100,
+     "can_dos": [
+      "wood-products-manufacturing-100-heart-1",
+      "wood-products-manufacturing-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

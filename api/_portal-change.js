@@ -138,7 +138,7 @@ function applyOne(id, files, given, ctx) {
     insert(to, { ...c, id: fresh }, own); renamed.set(first, fresh);
     return { line: `Moved \`${p.id}\` from ${name(r)} to ${name(to)}, where it is \`${fresh}\`${own.length ? ', with its safety lines' : ''}.` };
   }
-  if (kind !== 'credential') throw new Error('Ways to climb and routines are private drafts, so their changes go to the private repository.');
+  if (kind !== 'credential') throw new Error('Changes to ways to climb and routines are not prepared here yet. A person makes them by hand.');
   let src = files.get(head);
   if (p.verdict === 'add') {
     const r = at(p.add.rung);

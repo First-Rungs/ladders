@@ -1,0 +1,152 @@
+{
+ "ladder": "dentistry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-dentistry-015-2",
+   "name": "What Happens at the Dentist Book",
+   "summary": "The learner writes and draws a short picture book that walks a younger child through a routine checkup, step by step, with the people they will meet. The finished book is read to a younger child before their visit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the book",
+     "do": [
+      "List what happens at a checkup in order, from the health questions to the advice at the end",
+      "Write who does each part: the dentist, the hygienist, the dental assistant and the person at the front desk",
+      "Plan one page for each step, with honest words about noises, tastes and bright lights"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Write one or two short sentences for each page",
+      "Draw the pictures and add a page about raising a hand to ask for a pause",
+      "Ask a parent to check that nothing in it is scary or untrue"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "Read the book to a younger child in your family or a friend's family",
+      "Answer their questions calmly, and say I do not know, let us ask when you are not sure",
+      "Give them the book to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-head-1",
+      "dentistry-15-heart-1"
+     ]
+    },
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dentistry-015-3",
+   "name": "Brave Visit Buddy",
+   "summary": "The learner helps a younger child get ready for a dental visit by running a friendly pretend visit at home and teaching the hand-up signal for a pause. Afterwards the learner checks in to hear how the real visit went.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "With their parent's okay, ask the younger child what they think will happen at the dentist",
+      "Listen without laughing and tell them one thing you used to wonder about too",
+      "Tell them true things only, and never promise that nothing will feel strange"
+     ]
+    },
+    {
+     "name": "Run the pretend visit",
+     "do": [
+      "Set up a chair and a lamp and take turns being the patient, with an adult nearby",
+      "Count teeth by looking only, with nothing put in anyone's mouth",
+      "Practice lying still, opening wide and breathing slowly through the nose",
+      "Teach the signal: raise a hand to say I need a pause"
+     ]
+    },
+    {
+     "name": "Check in afterwards",
+     "do": [
+      "Ask how the real visit went and what was different from the pretend one",
+      "Tell them one thing they did that was brave",
+      "Tell your own parent what seemed to help most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-heart-1"
+     ]
+    },
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dentistry-015-4",
+   "name": "Tooth X-Ray Explainer",
+   "summary": "The learner finds out why dentists sometimes take X-ray pictures of teeth and how the dental team keeps the radiation low, using a library book and questions for their own dental team. They finish by explaining it to the family with a drawing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out why",
+     "do": [
+      "Read about dental X-rays in a library book about teeth or on a dental association's public pages, with a parent",
+      "List three things an X-ray can show that eyes cannot, such as decay between teeth or a tooth still under the gum",
+      "Write two questions about safety to ask your own dental team"
+     ]
+    },
+    {
+     "name": "Find out how it is kept low",
+     "do": [
+      "At your next visit, or by a call a parent makes with you, ask the dental team how they limit radiation",
+      "Write down their answers, such as taking pictures only when needed and aiming at a small area",
+      "Ask how often someone your age usually needs them and who decides"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw a tooth X-ray and mark what a dentist looks for",
+      "Explain to the family in two minutes why X-rays are taken and how the team limits the radiation",
+      "Say where each fact came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-head-2"
+     ]
+    },
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "ladder": "choir-singing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-choir-singing-finding-the-voice-1",
+   "name": "How My Voice Works",
+   "summary": "The learner finds out how breath and the vocal folds make a singing voice, then draws a poster that shows it and lists three ways to look after a voice. At the end the poster is on the wall and the learner can explain it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel your voice",
+     "do": [
+      "Put two fingers gently on the front of your throat and hum, then stop, and say what you felt",
+      "Whisper, talk and sing the same word and notice when the buzz is there",
+      "Hold two strips of paper close together and blow between them to see how moving air makes things flutter and buzz"
+     ]
+    },
+    {
+     "name": "Find out how it works",
+     "do": [
+      "With a grown-up, read a library book or a children's science page about how the voice works",
+      "Say in your own words where the breath comes from and what the vocal folds do",
+      "Ask a singer or music teacher you know for their best tip for looking after a voice"
+     ]
+    },
+    {
+     "name": "Make and explain the poster",
+     "do": [
+      "Draw the path of the breath from the lungs, past the vocal folds and out of the mouth",
+      "Add three voice-care rules, such as drink water, rest a tired voice and do not shout",
+      "Explain the poster to someone at home and answer one question about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "finding-the-voice",
+     "can_dos": [
+      "choir-singing-1-head-1"
+     ]
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "posture-breath-and-pitch",
+     "can_dos": [
+      "singing-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-finding-the-voice-2",
+   "name": "Ten Day Echo Game",
+   "summary": "For ten days the learner plays a five-minute echo game with a grown-up or older singer: the leader sings or plays one note or a short pattern and the learner sings it back. It ends with a tick chart of ten sessions and five patterns echoed in tune for a new listener.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "Pick a leader who can sing in tune or play single notes on any instrument",
+      "Choose a quiet five minutes that works every day and make a ten-box tick chart",
+      "Agree a kind rule: a missed note just means try it again"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Match one note",
+     "do": [
+      "Listen to one note all the way through before you sing",
+      "Sing it back on la and slide up or down until it sounds the same as the leader's note",
+      "Match five different notes on each of the first five days"
+     ]
+    },
+    {
+     "name": "Echo short patterns",
+     "do": [
+      "Echo patterns of two or three notes that the leader sings",
+      "When one goes wrong, ask to hear it again and try once more",
+      "Tick the chart after each session"
+     ]
+    },
+    {
+     "name": "Show your echoes",
+     "do": [
+      "Echo five new patterns in tune in front of someone who was not the leader",
+      "Say which pattern was hardest and how you fixed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "finding-the-voice",
+     "can_dos": [
+      "choir-singing-1-hands-2",
+      "choir-singing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-finding-the-voice-3",
+   "name": "Singer's Stance Challenge",
+   "summary": "The learner learns a singer's posture and a low, quiet breath, practices them with a mirror for a week, and then shows them standing and sitting before singing one line of a song.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the checklist",
+     "do": [
+      "Keep a grown-up nearby",
+      "Stand in front of a mirror with your feet steady, about as wide as your hips",
+      "Let your shoulders drop and keep your head level, not tipped up or down",
+      "Draw a four-step picture checklist: feet, soft knees, shoulders, head"
+     ]
+    },
+    {
+     "name": "Breathe low and quiet",
+     "do": [
+      "Put a hand on your tummy and breathe in so the hand moves out and your shoulders stay still",
+      "Breathe in so quietly that someone next to you can hardly hear it",
+      "Practice three low breaths each day for a week, standing and then sitting on the front of a chair"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Show your standing and sitting posture to a listener who checks it against your picture checklist",
+      "Take one low, quiet breath and sing one line of a song you know",
+      "Slump on purpose, sing the line again and say what changed in the sound"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "finding-the-voice",
+     "can_dos": [
+      "choir-singing-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "posture-breath-and-pitch",
+     "can_dos": [
+      "singing-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-finding-the-voice-4",
+   "name": "Join a Real Warm-Up",
+   "summary": "The learner goes with a grown-up to a beginners' choir session, a school choir taster or a community singalong and joins the warm-up, copying the leader's sounds and movements. Afterwards the learner leads the family through three of the warm-ups.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a session",
+     "do": [
+      "Ask at school, the library or a community center about a beginners' choir session or singalong that welcomes visitors",
+      "Pick a day and plan how you will get there together, with your grown-up staying with you for the whole session"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Join the warm-up",
+     "do": [
+      "Stand in your singing posture where you can see the leader",
+      "Copy every sound and movement the leader makes, even the silly ones",
+      "If a note comes out wrong, keep going and try the next one"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "On the way home, tell your grown-up three warm-ups you remember",
+      "Lead your family through those three warm-ups",
+      "Say one thing that was hard and what you did to keep going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "finding-the-voice",
+     "can_dos": [
+      "choir-singing-1-heart-1",
+      "choir-singing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-singing-together-1",
+   "name": "Conductor Says",
+   "summary": "The learner makes a set of picture cards for a director's basic gestures and then runs a game of Conductor Says, leading the family through a song with the breath, start, cut-off, louder and softer signs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch a director",
+     "do": [
+      "Watch a choir director at a rehearsal or concert you go to with a grown-up, or in a video chosen with a grown-up",
+      "Spot the breath before the start, the start, the cut-off and the signs for louder and softer",
+      "Copy each gesture with your own hands"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw one card for each of the five gestures",
+      "Write on the back what singers should do when they see it"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Pick a song your whole family knows",
+      "Conduct it using all five gestures while the family follows your hands",
+      "Hold up each card and show a listener the gesture and what it means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-head-1"
+     ]
+    },
+    {
+     "ladder": "conducting",
+     "rung": 20,
+     "can_dos": [
+      "conducting-20-head-2"
+     ]
+    },
+    {
+     "ladder": "string-orchestra",
+     "rung": "in-the-section",
+     "can_dos": [
+      "string-orchestra-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-singing-together-2",
+   "name": "Finger on the Music",
+   "summary": "Using printed music for a song the learner already knows, the learner learns to follow the words and the up-and-down shape of the tune and to keep a finger on the right spot while others sing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get to know the page",
+     "do": [
+      "Get printed music for a song you know from your choir folder or a library songbook",
+      "Find the words under the notes and see how each line of music carries on to the next",
+      "Trace the melody with a finger and say when the notes go up, go down or stay the same"
+     ]
+    },
+    {
+     "name": "Follow along",
+     "do": [
+      "Follow with your finger while your family or a recording sings the song slowly",
+      "Do it again at full speed three times this week",
+      "Mark with a pencil any spot where you got lost"
+     ]
+    },
+    {
+     "name": "Pass the stop test",
+     "do": [
+      "Ask the singers to stop without warning five times",
+      "Each time, point to the exact word they stopped on",
+      "Show a mentor one place where the tune leaps and one where it moves by step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "music-composition",
+     "rung": 15,
+     "can_dos": [
+      "music-composition-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-singing-together-4",
+   "name": "Call and Answer Jam",
+   "summary": "The family holds a call-and-response singing session over a steady clapped beat. A leader sings a short phrase and the learner makes up a sung answer in time, ending with eight different answers of the learner's own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up by copying",
+     "do": [
+      "Clap or tap a slow, steady beat together",
+      "Echo four short phrases the leader sings, exactly as they were"
+     ]
+    },
+    {
+     "name": "Make up answers",
+     "do": [
+      "When the leader sings a question phrase, sing back something different that lasts the same number of beats",
+      "Try one answer that goes up, one that goes down and one with a new word or sound",
+      "Keep going when an answer comes out odd, and try another"
+     ]
+    },
+    {
+     "name": "Show the jam",
+     "do": [
+      "Sing eight made-up answers in a row without losing the beat while someone listens",
+      "Swap places and be the leader for four phrases"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-holding-a-part-4",
+   "name": "Vowel Blend Lab",
+   "summary": "The learner runs a blend lab with three or more family singers: everyone sings the same short phrase, the group records it, then matches vowel shapes and volume until no single voice sticks out. It ends with a before-and-after recording and a one-page blend guide.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the lab",
+     "do": [
+      "Keep a grown-up nearby",
+      "Gather three or more singers and choose a short phrase from a song you all know",
+      "Pick five vowels to work on: ee, eh, ah, oh and oo",
+      "Record the group singing the phrase once, with no changes"
+     ]
+    },
+    {
+     "name": "Shape and match",
+     "do": [
+      "Sing each vowel while looking at each other's mouths and copy one shape",
+      "Ask everyone to sing a little softer until each singer can hear the person next to them",
+      "Listen one at a time and name any voice that sticks out, kindly and without blame"
+     ]
+    },
+    {
+     "name": "Before and after",
+     "do": [
+      "Record the phrase again after matching",
+      "Play both recordings for a listener and ask which sounds more like one voice",
+      "Write a one-page blend guide with your three best tips, and keep the recordings within the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "holding-a-part",
+     "can_dos": [
+      "choir-singing-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-concert-ready-6",
+   "name": "Latin Text, Word by Word",
+   "summary": "Build a singer's crib sheet for one foreign-language piece with a literal translation under every word and a singing choice for each line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Translate",
+     "do": [
+      "Copy the text with room beneath",
+      "Put a word-for-word meaning under each word, then a smooth line in English",
+      "Check it against the score's preface or a published translation"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Mark syllable stress and pure vowels",
+      "Ask the director which pronunciation the choir uses, such as Italian-style church Latin"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Circle the most important word in each phrase",
+      "Write what the choir should do there, such as lean, thin out or darken"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Speak the text in rhythm at rehearsal",
+      "Have the director ask what any word means while you sing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-concert-ready-7",
+   "name": "Two Fixes From the Tape",
+   "summary": "Review three rehearsal recordings as a section detective and bring the director exactly two fixable things each time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Get the director's permission",
+      "Place the recorder at the back of the room",
+      "Label the file by piece and date",
+      "Keep it off the internet"
+     ]
+    },
+    {
+     "name": "Listen twice",
+     "do": [
+      "Once with no score, once with it",
+      "Write the bar number and fault, such as sopranos early on bar 14 or \"ah\" vowels that differ"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Choose the two that most change the piece",
+      "Suggest one drill for each, such as whispering the rhythm or holding the vowel on one pitch"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Listen for both in the next recording",
+      "Mark fixed, better or same",
+      "Show the director the three-week sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-concert-ready-8",
+   "name": "Look Up on Every Entrance",
+   "summary": "Learn your part well enough to have your eyes on the director at every entrance, tempo change and cut-off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Put eyeglasses over each entrance, ritardando, fermata and final consonant",
+      "Memorize the bar before and the bar after"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have a parent or friend beat time at changing speeds",
+      "Stop your sound exactly when their hand closes"
+     ]
+    },
+    {
+     "name": "Lose and find",
+     "do": [
+      "Skip four bars on purpose",
+      "Come back in on the next phrase without looking alarmed"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the director or section leader watch a full run",
+      "Reach nine of every ten marked moments with your eyes up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-concert-ready-9",
+   "name": "Knees Soft, Folder Low",
+   "summary": "Stage-manage your choir's entrance, standing, folder handling and exit so the audience sees one body.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan with the director",
+     "do": [
+      "Use a flat floor and no risers, and draw the rows and walking order",
+      "Decide which foot steps first, when to sit and who holds a tired singer's folder"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show soft knees, weight on both feet and folder below the chin",
+      "Tell singers to sit down at once if dizzy, hot or sick"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Walk on in silence, turn together and open folders on one sign",
+      "Time it",
+      "Repeat until it drops below a target you set"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Film from the back row",
+      "Hold still for the longest piece",
+      "Fix the three biggest distractions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-choir-singing-concert-ready-10",
+   "name": "New Alto's First Concert Buddy",
+   "summary": "Coach one newer singer from lost in the score to steady on their part before a school or community concert.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With the director's agreement, find out where they lose their place",
+      "Do not guess",
+      "Choose the two hardest passages"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Count rests aloud together",
+      "Sing the pitch before their entrance",
+      "Loop from the end of the phrase backward"
+     ]
+    },
+    {
+     "name": "Stand by",
+     "do": [
+      "Sing beside them, then more softly, then not at all for four bars",
+      "Share your concert-week plan of water, sleep and no shouting"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have them sing both passages alone beside a different voice part",
+      "Ask the director if they still need a buddy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-heart-1",
+      "choir-singing-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

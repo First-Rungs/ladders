@@ -1,0 +1,309 @@
+{
+ "ladder": "inventing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-inventing-spot-a-problem-1",
+   "name": "The Bother Hunt",
+   "summary": "The learner goes on three short hunts, at home, along the street and in one busy community place, looking for things that bother people. They come back with a new inventor's notebook holding at least nine sketched problems, each with a guess at its cause, and one of them checked with a person who has it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the notebook and hunt at home",
+     "do": [
+      "Choose a notebook, write your name and the day on the first page, and number the pages",
+      "Walk through your home and watch for things people struggle with, drop, lose or grumble about",
+      "Draw three problems you saw, one to a page, with a few words saying what goes wrong"
+     ]
+    },
+    {
+     "name": "Hunt outside",
+     "do": [
+      "Walk a nearby street with a grown-up and draw three more problems you notice",
+      "Visit one busy place, such as a playground, a shop or a bus stop, and draw three more",
+      "Under each drawing, write what you think causes the problem"
+     ]
+    },
+    {
+     "name": "Ask and choose",
+     "do": [
+      "Pick the problem you care about most and, with a parent beside you, find someone you know who really has it",
+      "Ask them what bothers them about it and listen all the way through, even if you see it differently",
+      "Write what they said in your notebook, then tell a parent the problem and its cause in two sentences"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "spot-a-problem",
+     "can_dos": [
+      "inventing-1-head-1",
+      "inventing-1-hands-1",
+      "inventing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-spot-a-problem-2",
+   "name": "A Problem a Day",
+   "summary": "For three weeks the learner adds one problem or one idea to an inventor's notebook every day, and each week the family holds a short truth check where the learner says what is not good yet about their favorite idea. At the end the notebook has about twenty dated entries and three honest reviews.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Pick a notebook and a daily time, such as after supper, for writing in it",
+      "Agree the page rule: the day, a quick sketch, and a few words about the problem or idea",
+      "Do the first page together so the learner has an example to copy"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Fill the pages",
+     "do": [
+      "Add one problem or one idea every day for three weeks",
+      "Draw each one simply and label the parts of the drawing",
+      "Put a star on any page you want to come back to"
+     ]
+    },
+    {
+     "name": "Weekly truth check",
+     "do": [
+      "Each week, show the family your favorite starred idea",
+      "Say one thing that is good about it and two things that are not good about it yet",
+      "Write those not-good-yet things on the idea's page, without crossing the idea out"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count your pages and pick the one problem most worth solving",
+      "Show the notebook to someone outside your home and tell them the truth about your best idea, good and bad"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "spot-a-problem",
+     "can_dos": [
+      "inventing-1-hands-1",
+      "inventing-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-sketch-and-model-1",
+   "name": "Cardboard Model Sprint",
+   "summary": "In one weekend the learner takes one problem from sketch to rough model: four different ideas on paper, one chosen for a reason, and a cardboard-and-tape model built at a cleared table. At the end there is a model to show, the sketches behind it, and a workspace put back the way it was found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Four ideas on paper",
+     "do": [
+      "Write the problem at the top of a page in one sentence",
+      "Sketch four ideas that are really different from each other, not one idea in four colors",
+      "Label each sketch with what it changes about the problem",
+      "Circle the one you will build and write your reason beside it"
+     ]
+    },
+    {
+     "name": "Build the model",
+     "do": [
+      "Gather cardboard, paper, tape, glue and scissors and set up on a cleared table",
+      "Cut with scissors pointing away from your other hand, and close them whenever you put them down",
+      "Build a rough model that shows the shape and how the idea would work, even if it cannot really work yet"
+     ]
+    },
+    {
+     "name": "Show it and clean up",
+     "do": [
+      "Show the family the model and your four sketches, and say why you chose this one",
+      "Put every tool and leftover back where it lives and wipe the table",
+      "Ask a parent to check the workspace before you call the sprint finished"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "sketch-and-model",
+     "can_dos": [
+      "inventing-2-head-1",
+      "inventing-2-hands-1",
+      "inventing-2-heart-2"
+     ]
+    },
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-sketch-and-model-2",
+   "name": "A Helper for Someone's Hands",
+   "summary": "The learner picks a relative or neighbor who finds one small thing fiddly, such as holding a book open, carrying cups or finding their glasses, and builds a rough model of a helper for them. The person tries each version in their own hands, and the learner changes it until the third version, keeping the failed ones as a record of what was learned.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch and build version one",
+     "do": [
+      "With a parent, ask the person to show you the fiddly thing and watch closely where it goes wrong",
+      "Sketch a helper and build a rough model from cardboard, paper, clay or building bricks",
+      "Use scissors, tape and glue with care, and tidy everything away when you stop"
+     ]
+    },
+    {
+     "name": "Try it in their hands",
+     "do": [
+      "With a parent there, give the model to the person and watch them use it where the problem really happens, without helping",
+      "Write down what worked, what failed and anything that surprised you",
+      "Say out loud one thing the failure taught you, and keep version one instead of throwing it out"
+     ]
+    },
+    {
+     "name": "Change it and hand it over",
+     "do": [
+      "Build version two with one change that comes from what you saw, and try it with the person again",
+      "Build version three the same way",
+      "Line up all three versions and tell the person and a parent what changed each time and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "sketch-and-model",
+     "can_dos": [
+      "inventing-2-hands-1",
+      "inventing-2-hands-2",
+      "inventing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-sketch-and-model-3",
+   "name": "One Problem a Week",
+   "summary": "For four weeks, the learner takes one small problem each week, sketches several ideas for it, builds a quick model of one from clay or building bricks, tries it, and puts everything away. At the end there is a notebook of four problems with every idea, failure and change written down.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Choose one day each week for four weeks and start an idea notebook",
+      "Keep a box of clay and building bricks to build with, with no cutting tools needed"
+     ]
+    },
+    {
+     "name": "Each week",
+     "do": [
+      "Write one small problem you noticed at home this week in one sentence",
+      "Sketch at least three different ideas and label what each changes",
+      "Build a quick model of the one you choose and try it where the problem happens",
+      "Write what failed and what it taught you, then put every brick and lump of clay back in its box"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After four weeks, show a parent the notebook and the idea you would build properly next",
+      "Say which failure taught you the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "sketch-and-model",
+     "can_dos": [
+      "inventing-2-head-1",
+      "inventing-2-heart-1",
+      "inventing-2-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-spot-a-problem-3",
+   "name": "The Honest Idea Review",
+   "summary": "The learner brings their inventor's notebook to a mentor, such as a teacher, a club leader or a relative who makes things, and walks them through three problems and their best idea for one. The sign-off is the learner naming, without being asked, what is not good about the idea yet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose the three clearest problems in your notebook and write the cause under each",
+      "Pick your best idea for one of them",
+      "Write two things that are good about it and two things that are not good about it yet"
+     ]
+    },
+    {
+     "name": "The review",
+     "do": [
+      "Show the mentor the three problems and say who has each one and what causes it",
+      "Explain your best idea and say its weak points before the mentor does",
+      "Write down anything the mentor adds, even if you disagree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "spot-a-problem",
+     "can_dos": [
+      "inventing-1-heart-2",
+      "inventing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-inventing-spot-a-problem-4",
+   "name": "Hassle List for the Grandparents",
+   "summary": "On a family visit or call, the learner asks grandparents or other older relatives what small everyday things bother them, listens without arguing, and writes a neat hassle list with a sketch of each problem. The relatives keep the list, and the learner keeps a copy in the notebook to work from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write three questions, such as 'What is fiddly in your kitchen?' and 'What do you keep losing?'",
+      "With a parent, arrange a visit or a call with one or two older relatives"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask your questions and let them talk all the way through without telling them how to fix it",
+      "Write down their words, and ask what they think causes each problem"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Make a neat list with a small sketch of each problem and its cause",
+      "Give the list to your relatives, read it back to check you got it right, and copy it into your notebook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "inventing",
+     "rung": "spot-a-problem",
+     "can_dos": [
+      "inventing-1-heart-1",
+      "inventing-1-head-1",
+      "inventing-1-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

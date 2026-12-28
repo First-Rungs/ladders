@@ -1,0 +1,1599 @@
+{
+ "ladder": "flooring-and-insulation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-flooring-and-insulation-030-5",
+   "name": "Floor Math With Waste",
+   "summary": "The learner works out exactly how much flooring three rooms would need.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Sketch each room",
+      "Split odd shapes"
+     ]
+    },
+    {
+     "name": "Work out",
+     "do": [
+      "Add extra for cuts",
+      "Round up to full boxes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone redo one room",
+      "Explain any difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 30,
+     "can_dos": [
+      "flooring-and-insulation-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-000-1",
+   "name": "Hunt the Warmest Spot",
+   "summary": "The learner explores the home room by room, feeling the air with their hands and reading a simple thermometer with a grown-up. They color a home map from red for warm to blue for cold and point out the warmest and coldest spots.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the home map",
+     "do": [
+      "With a grown-up, draw a simple map of the rooms in your home",
+      "Get red, orange and blue crayons for warm, in-between and cold"
+     ]
+    },
+    {
+     "name": "Explore room by room",
+     "do": [
+      "In each room, stand still and feel the air on your face and hands, keeping your hands off heaters, radiators and stoves",
+      "Read a simple room thermometer with a grown-up in each room",
+      "Color each room on your map"
+     ]
+    },
+    {
+     "name": "Show the warmest and coldest",
+     "do": [
+      "Show your family the warmest room and the coldest room on your map",
+      "Say one reason you think that room is warm or cold, like the sun or a door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 0,
+     "can_dos": [
+      "flooring-and-insulation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-000-2",
+   "name": "My Floor Feely Book",
+   "summary": "The learner makes a feely book with one page for each floor in the home, using crayon rubbings and words for how each floor feels. At the end they read it to the family and sort the floors into soft, hard, smooth and rough.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel every floor",
+     "do": [
+      "Walk around your home with a grown-up and touch each kind of floor with your hands",
+      "Say if each floor feels soft, hard, smooth or rough"
+     ]
+    },
+    {
+     "name": "Make the pages",
+     "do": [
+      "Lay paper on each floor and rub over it with the side of a crayon",
+      "Write or say a feeling word for each page for a grown-up to write",
+      "Staple the pages into a book"
+     ]
+    },
+    {
+     "name": "Read it to the family",
+     "do": [
+      "Read your feely book to your family",
+      "Sort the floors into soft, hard, smooth and rough piles of pages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 0,
+     "can_dos": [
+      "flooring-and-insulation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-000-3",
+   "name": "Family Warmth Keeper",
+   "summary": "For a few cold weeks, the learner helps keep the family warm: shutting doors when asked and noticing when someone looks cold. They finish by showing a grown-up how they keep the warm in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the warm-keeping doors",
+     "do": [
+      "Walk round with a grown-up and learn which doors keep the warm in when they are shut",
+      "Agree that grown-ups open and shut the windows, and you tell them if one is open on a cold day"
+     ]
+    },
+    {
+     "name": "Keep the warm in",
+     "do": [
+      "Shut the door when a grown-up asks, keeping fingers clear of the hinge side",
+      "Tell a grown-up when you spot an open window on a cold day",
+      "Keep going for at least three weeks"
+     ]
+    },
+    {
+     "name": "Notice who is cold",
+     "do": [
+      "Spot when someone is shivering or rubbing their hands and ask if they are cold",
+      "Bring them a blanket or shut the door near them, and show a grown-up you did it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 0,
+     "can_dos": [
+      "flooring-and-insulation-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-000-4",
+   "name": "Warm Welcome Basket",
+   "summary": "The learner makes a basket of spare socks, slippers and a blanket by the front door for visitors on cold days. When a visitor comes, the learner shuts the door behind them to keep the warm in and offers something from the basket.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the basket",
+     "do": [
+      "Only a grown-up opens the door, and they stay beside you while you welcome the visitor.",
+      "With a grown-up, gather spare socks, slippers and a blanket",
+      "Put them in a basket by the door and draw a 'Cold? Take one' sign"
+     ]
+    },
+    {
+     "name": "Welcome a visitor",
+     "do": [
+      "When a visitor comes on a cold day, shut the door behind them to keep the warm in",
+      "Notice if they look cold and offer something from the basket",
+      "Tell a grown-up who you helped and what they chose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 0,
+     "can_dos": [
+      "flooring-and-insulation-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-000-5",
+   "name": "Floor Guessing Game",
+   "summary": "In one weekend, the learner collects small samples of floor-like things, such as a doormat, a rug corner, a tile and a smooth board, and makes a guessing game. Family members close their eyes, feel each one and guess, and the learner says if each is soft, hard, smooth or rough.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "With a grown-up, find four or five small, clean samples like a doormat, a rug corner and a new tile offcut, never a piece broken off an old floor",
+      "Put each one in a box or under a cloth so players cannot see it"
+     ]
+    },
+    {
+     "name": "Play and name",
+     "do": [
+      "Ask each player to close their eyes, feel a sample and guess what it is",
+      "Feel each one yourself and say if it is soft, hard, smooth or rough",
+      "Show which floor in your home matches each sample"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 0,
+     "can_dos": [
+      "flooring-and-insulation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-1",
+   "name": "Floor Spotter Field Guide",
+   "summary": "The learner spots floors at home, at the library, in a shop and at a friend's or relative's home, sketching each one and noting where it is. They make a small field guide to carpet, wood, tile and vinyl that says where each works well and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four floors",
+     "do": [
+      "With a grown-up, find an example of carpet, wood, tile and vinyl",
+      "Notice how each looks, feels and sounds when you walk on it"
+     ]
+    },
+    {
+     "name": "Go spotting",
+     "do": [
+      "On outings, spot at least eight floors in at least three different buildings",
+      "Sketch each one and write which room or place it was in"
+     ]
+    },
+    {
+     "name": "Make and explain the guide",
+     "do": [
+      "Make a page for each floor type with your sketches",
+      "Write where each works well, like tile in a wet bathroom or carpet in a quiet bedroom",
+      "Explain your guide to a grown-up and answer one 'why' question about each floor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-3",
+   "name": "Lift Not Drag Pads",
+   "summary": "The learner makes felt pads for the legs of chairs and stools that scrape the floor, and a 'lift, don't drag' sign. They finish by showing the family how to lift a chair to move it and where the pads have stopped scratches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the scratch makers",
+     "do": [
+      "Look for scratches or marks on floors near chairs, stools and tables",
+      "List the furniture that gets dragged most"
+     ]
+    },
+    {
+     "name": "Make and fit the pads",
+     "do": [
+      "Trace each chair leg onto felt and cut out the circles with scissors",
+      "Stick them on with a grown-up's help",
+      "Draw a 'lift, don't drag' sign and put it up"
+     ]
+    },
+    {
+     "name": "Show the right way",
+     "do": [
+      "Show your family how to lift a chair to move it instead of pushing it",
+      "Ask a grown-up to help you lift something a little bigger, but still light, together, keeping it close and not twisting, and explain why dragging harms the floor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-4",
+   "name": "Spill Rescue Kit",
+   "summary": "Over one weekend, the learner puts together a spill kit with cloths and a small brush and pan, then runs spill drills with plain water on a hard floor and on carpet. At the end they show the right way to rescue each floor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack the kit",
+     "do": [
+      "Learn from a grown-up why you blot a carpet spill but wipe a hard-floor spill",
+      "Pack a box with dry cloths, a small brush and pan, and a card of the rules"
+     ]
+    },
+    {
+     "name": "Run the drills",
+     "do": [
+      "With a grown-up, pour a little plain water on a hard floor and wipe it up fully dry",
+      "Pour a little plain water on a carpet corner and blot it from the outside in",
+      "Sweep up a pretend crumb spill with the brush and pan"
+     ]
+    },
+    {
+     "name": "Show each rescue",
+     "do": [
+      "Show a grown-up a hard-floor rescue and a carpet rescue without looking at the card",
+      "Tell them where the kit lives so the family can find it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-2",
+   "name": "Tissue Strip Draft Hunt",
+   "summary": "On a windy day, the learner and a grown-up go round every window and outside door holding a thin strip of tissue paper to find where air leaks in. The learner marks each draft on a sketch plan of the home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Draw a sketch plan of your home showing every window and outside door",
+      "Tape a thin strip of tissue paper to a pencil to make a draft wand"
+     ]
+    },
+    {
+     "name": "Hunt the drafts",
+     "do": [
+      "On a windy day, with a grown-up, hold the wand still along the edges of each closed window and door",
+      "Watch for the tissue to flutter and note how strongly it moves",
+      "Check the letterbox, keyhole and any gaps by pipes too, looking without touching any pipe wrapping"
+     ]
+    },
+    {
+     "name": "Mark the drafts",
+     "do": [
+      "Mark each draft on your sketch with an arrow, bigger for stronger drafts",
+      "Show a grown-up your marked plan and point out the three worst drafts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-4",
+   "name": "Ice Cube in a Coat",
+   "summary": "The learner tests a surprising idea: does wrapping an ice cube in a coat make it melt faster or slower? After seeing the result, they use it, plus a flask, to give a short explanation that insulation slows heat moving in either direction.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Run the ice test",
+     "do": [
+      "Write your guess: will a wrapped ice cube melt faster or slower than a bare one?",
+      "Put two ice cubes on two saucers and wrap one in a thick coat or wool hat",
+      "Check both every ten minutes and write down what you see"
+     ]
+    },
+    {
+     "name": "Compare with a flask",
+     "do": [
+      "Put cold water in a flask and in a plain cup and check both an hour later",
+      "Write one sentence on what the coat and the flask have in common"
+     ]
+    },
+    {
+     "name": "Explain insulation",
+     "do": [
+      "Give a short talk to your family showing your results",
+      "Explain that insulation slows heat moving, so it keeps warm things warm and cold things cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-6",
+   "name": "Wood Likes It Nearly Dry",
+   "summary": "Clean one wood or laminate floor and one tile or vinyl floor the right way each week, and find out by looking why they do not get the same mop.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Show which floor is which",
+      "Check the maker's care sheet for what each floor can take",
+      "Mix any cleaner yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Clean the wood",
+     "do": [
+      "Sweep or vacuum with the brush head along the boards",
+      "Wring the mop until no drop falls in ten seconds",
+      "Wipe one small part and see that it dries within about a minute"
+     ]
+    },
+    {
+     "name": "Clean the tile",
+     "do": [
+      "Sweep the corners first",
+      "Use a wetter mop on the tile and look at how water sits in the grout lines",
+      "Dry the last puddle with a towel"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Put a dry sock on and walk both floors",
+      "Point to any streak or grit you feel",
+      "Tell a grown-up why the wood got less water"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-7",
+   "name": "Grit Trap at the Front Door",
+   "summary": "Build a two-mat landing at the door and prove how much floor-scratching sand it catches in a week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See the enemy",
+     "do": [
+      "Tap a shoe over white paper",
+      "Look at the grit with a magnifier",
+      "Rub a pinch of it on a scrap of wood and look for scratches"
+     ]
+    },
+    {
+     "name": "Lay the trap",
+     "do": [
+      "Put a rough mat outside and a soft mat inside",
+      "Check with a grown-up that the door clears and no corner curls up",
+      "Make a place for shoes"
+     ]
+    },
+    {
+     "name": "Weigh the catch",
+     "do": [
+      "After a week shake the mats over a sheet",
+      "Pour the grit into a clear jar",
+      "Draw a line at the top and compare next week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-heart-1",
+      "flooring-and-insulation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-010-8",
+   "name": "Floors at the Library and Market",
+   "summary": "Visit three busy buildings with a grown-up and work out why each picked the floor it has.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look down",
+     "do": [
+      "In each place name the floor as carpet, wood, tile or vinyl",
+      "Feel whether it is hard, soft, warm or cool",
+      "Listen to your own footsteps"
+     ]
+    },
+    {
+     "name": "Ask why",
+     "do": [
+      "Look for wheels, wet shoes, spills or people who need quiet",
+      "Choose the one that matters most in that room",
+      "Draw the floor and that reason"
+     ]
+    },
+    {
+     "name": "Swap game",
+     "do": [
+      "Imagine carpet in the market and tile in the story corner",
+      "Say what would go wrong",
+      "Tell your best swap to someone at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 10,
+     "can_dos": [
+      "flooring-and-insulation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-6",
+   "name": "Three Wraps, One Fair Test",
+   "summary": "Race wool, bubble wrap and foil around matching jars of warm water and graph which one loses heat slowest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it fair",
+     "do": [
+      "Find four matching jars with lids",
+      "Cut wraps to the same number of layers",
+      "Leave one jar bare as the control"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have an adult fill every jar with the same amount of warm tap water",
+      "Write each starting temperature",
+      "Read a kitchen thermometer every ten minutes for an hour"
+     ]
+    },
+    {
+     "name": "Graph it",
+     "do": [
+      "Draw four lines on one grid",
+      "Subtract to find each jar's total drop",
+      "Say why the trapped air matters more than the material"
+     ]
+    },
+    {
+     "name": "Test again",
+     "do": [
+      "Repeat the best and worst wraps on another day",
+      "Say whether the order held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-hands-1",
+      "flooring-and-insulation-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-7",
+   "name": "Squash the Fluff Test",
+   "summary": "Find out what happens to a winter jacket's warmth when its filling is flattened, the same fault installers call compression.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Wrap one jar loosely in thick fleece or quilt batting",
+      "Wrap a matching jar in the same amount pulled tight with rubber bands",
+      "Measure the thickness of each with a ruler"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have an adult pour equal warm tap water into both",
+      "Read both temperatures every ten minutes for forty minutes",
+      "Keep them out of sun and drafts"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Work out each jar's drop",
+      "Draw the air pockets in both wraps",
+      "Explain why stuffing a thick batt into a thin wall is a mistake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-head-1",
+      "flooring-and-insulation-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-8",
+   "name": "Draft Report to the Family",
+   "summary": "Turn a tissue-strip survey into a one-page report that names the three leaks most worth fixing and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "On a cold or windy day hold the strip at the sides, top and bottom of each door and window with an adult",
+      "Score still, flutter or stream",
+      "Mark the score on a sketch"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Put streams in rooms you heat most at the top",
+      "Feel for the cause, such as flat weatherstrip or a gap under the door",
+      "Name a likely fix for each"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the family a tissue moving at the worst leak",
+      "Explain that the heater must warm the air that comes in",
+      "Ask them to choose one fix and a date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-heart-1",
+      "flooring-and-insulation-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-020-9",
+   "name": "Weatherstrip Aisle Detective",
+   "summary": "Go to a hardware store with an adult and match four sealing products to the four kinds of gap in your own home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bring gaps",
+     "do": [
+      "Measure four gaps at home by sliding in stacked cards",
+      "Write whether each one moves, like a door, or stays still, like trim",
+      "Sketch where it is"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Find foam tape, a V-strip, a door sweep and a tube of caulk",
+      "Read the gap size each package says it fills",
+      "Ask a clerk with your adult which lasts longest on a door"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Fill in a chart of gap, product and reason",
+      "Circle any product that would block the door from closing",
+      "Tell the family how each product would keep heat in and save money, without buying anything yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 20,
+     "can_dos": [
+      "flooring-and-insulation-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-030-6",
+   "name": "Quarter-Inch Room Plan",
+   "summary": "Draw one room at a quarter inch to the foot and have someone else furnish it from your drawing alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Take every wall at floor level",
+      "Take both diagonals to learn whether the room is square",
+      "Locate doors, vents, closets and the hearth from the nearest corner"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use quarter-inch graph paper so one square is a foot",
+      "Show the door swings",
+      "Add a key and the area of each rectangle"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a parent predict from the plan whether a bed or sofa fits a wall",
+      "Measure the real wall",
+      "Fix any line that is off by more than two inches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 30,
+     "can_dos": [
+      "flooring-and-insulation-30-hands-1",
+      "flooring-and-insulation-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-030-9",
+   "name": "Plank Layout on Paper First",
+   "summary": "Plan every row of a real room's plank floor on paper so the last row is wide enough and the joints never line up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the numbers",
+     "do": [
+      "Draw the room to scale",
+      "Copy the plank width, length, box coverage and expansion gap from a real product's instructions",
+      "Find the least allowed end-joint stagger"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Divide the room width less the gaps by the plank width",
+      "If the last row is under a third of a plank, trim the first row to balance both",
+      "Shade the offcuts that can start another row"
+     ]
+    },
+    {
+     "name": "Order it",
+     "do": [
+      "Count planks used and add the maker's cutting allowance",
+      "Round up to full boxes",
+      "Have a parent check one row by adding its lengths"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 30,
+     "can_dos": [
+      "flooring-and-insulation-30-head-1",
+      "flooring-and-insulation-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-030-10",
+   "name": "Shoebox Floor Sample Library",
+   "summary": "Make labeled, measured flooring sample cards that a relative can use to choose a floor for a real room.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask a flooring store with a parent for five free samples of different types",
+      "Glue each to a card",
+      "Write thickness, wear rating and water rating from its label"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Drip a teaspoon of water on each and wipe after an hour",
+      "Drag a key once under the same press",
+      "Write what you see and not what you hoped"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Measure the relative's room and find its area",
+      "Lay the cards on the floor there in daylight",
+      "Explain which two suit it and how many square feet to buy with extra for cuts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 30,
+     "can_dos": [
+      "flooring-and-insulation-30-head-1",
+      "flooring-and-insulation-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-070-8",
+   "name": "Vapor Control by Climate Zone",
+   "summary": "Write the vapor control choice for the same wall in a cold, a mixed and a hot-humid climate and defend each one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Find the residential code's vapor retarder table for each climate zone",
+      "List the class of kraft facing, polyethylene, smart membrane and latex paint",
+      "Note where continuous insulation changes the rule"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Draw the same stud wall three times",
+      "Place the retarder or leave it out",
+      "Mark which way the wall can dry in summer and winter"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain why polyethylene behind the drywall is a risk in the hot-humid case",
+      "Have a building science mentor challenge one drawing",
+      "Revise it and note the code section"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 70,
+     "can_dos": [
+      "flooring-and-insulation-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-070-9",
+   "name": "Fire Rules for Foam and Floors",
+   "summary": "Build a job-file sheet that shows where foam needs a thermal barrier and which floors need a fire test for the space.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the rules",
+     "do": [
+      "Look up foam plastic insulation in the adopted code",
+      "Copy the thermal barrier and ignition barrier rules",
+      "Find the critical radiant flux classes for exit corridor floors"
+     ]
+    },
+    {
+     "name": "Read the reports",
+     "do": [
+      "Open an evaluation report for one spray foam and one insulation facing",
+      "Find flame spread, smoke developed and any allowed exposed use",
+      "Mark limits on thickness"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Choose material for a garage ceiling, a crawlspace and a school corridor",
+      "Write the code section beside each",
+      "Ask the local building official about the one you are least sure of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 70,
+     "can_dos": [
+      "flooring-and-insulation-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-070-11",
+   "name": "One Fault, One Apprentice, One Month",
+   "summary": "Coach an apprentice on one measured fault until their own straightedge or gauge finds it before you do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Review four recent jobs together",
+      "Pick one fault with a number, such as lippage or seam gap",
+      "Agree on the limit from the instructions"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Show the fix once at full speed and once slowly",
+      "Have them do it while telling you why",
+      "Check with the gauge in their hand and not yours"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write their reading and yours for each job",
+      "Praise the exact thing that improved",
+      "Stop checking that fault when five jobs in a row agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 70,
+     "can_dos": [
+      "flooring-and-insulation-70-heart-1",
+      "flooring-and-insulation-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-6",
+   "name": "Takeoff to Signed Proposal",
+   "summary": "Price a three-room floor or a whole attic from drawings and later compare every line with what it really cost.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take off",
+     "do": [
+      "Measure net areas from the plan and check two on site",
+      "Add waste by pattern and material",
+      "List adhesive, underlayment, trim, disposal and moisture testing separately"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "Use your crew's recorded production rate for labor hours",
+      "Add payroll burden, overhead and profit as separate lines",
+      "Write what is excluded and what hidden conditions would change"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "After the job set actual hours and material beside the estimate",
+      "Explain any line off by more than a tenth",
+      "Change the rate in your estimating sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-head-1",
+      "flooring-and-insulation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-7",
+   "name": "Six-Day Sequence Around Wet Trades",
+   "summary": "Plan and run an occupied-house job so no floor goes down before the paint, plaster and moisture are ready.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List each task with its cure or drying time",
+      "Put moisture and temperature readings in as hold points",
+      "Show who needs power, access and the bathroom each day"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Open each day with the task, the one hazard most likely to hurt someone and who can stop work",
+      "Have a crew member repeat the plan",
+      "Set the check for midday"
+     ]
+    },
+    {
+     "name": "Run and review",
+     "do": [
+      "Log starts, finishes and delays",
+      "Move people instead of skipping a hold point",
+      "At the end mark the delay you could have seen coming"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-8",
+   "name": "Punch List With Numbers Only",
+   "summary": "Inspect a finished job and write a correction list so exact that a crew who never met you can finish it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Bring the specification, approved samples and installation instructions",
+      "Copy the limit for flatness, lippage, seam gap or insulation depth",
+      "Choose the lighting and viewing height the standard uses"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Work around each room clockwise",
+      "Measure each fault and photograph it with a gauge",
+      "Write place, reading, limit and fix"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Have another lead find three faults from your notes alone",
+      "Strike any item that is taste and not specification",
+      "Reinspect and sign each one closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-9",
+   "name": "Five-Minute Silica Talk",
+   "summary": "Prepare and lead a jobsite talk that gets a crew grinding and cutting with the controls they have been skipping.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find your task in Table 1 of the federal construction silica standard",
+      "Note the tool, water or vacuum and the respirator it requires",
+      "Check what is really on the truck"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hold up the shroud and hose",
+      "Show where dust escapes when it is worn",
+      "Ask the crew what makes it hard to use"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Remove one barrier they named by the next day",
+      "Watch the task without announcing it",
+      "Record what changed and share it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-10",
+   "name": "Hand-Over Binder for One Floor",
+   "summary": "Assemble the care, warranty and readings binder a customer will still understand when something goes wrong in five years.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Put in product names, lot numbers, moisture readings and room humidity on install day",
+      "Add photos of vents, radiant tubing or patches now covered",
+      "Save the maker's care sheet"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write one page on cleaning, humidity range and felt pads",
+      "State what the warranty excludes in plain words",
+      "Say what small seasonal gaps look like"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Walk the floor with the customer",
+      "Have them show you how they would clean a spill",
+      "Note what they asked and add the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-hands-1",
+      "flooring-and-insulation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-080-11",
+   "name": "The Bad News Call Rehearsal",
+   "summary": "Practice telling customers about hidden rot, cost overruns and your own mistakes until each version is short, true and complete.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write three",
+     "do": [
+      "Choose a rotten subfloor, a late delivery and a measuring error of yours",
+      "Write the fact, the evidence, the choices with costs and your advice"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Say each aloud in under two minutes to a partner who plays upset",
+      "Cut every word that hides who was at fault",
+      "Answer how much and how long directly"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Call about the next real problem on the day you find it",
+      "Send the written change before extra work begins",
+      "Note how it went and adjust your script"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 80,
+     "can_dos": [
+      "flooring-and-insulation-80-heart-1",
+      "flooring-and-insulation-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-090-7",
+   "name": "Cupped Floor Moisture Map",
+   "summary": "Find the water source behind a cupped wood floor by mapping moisture above, in and below it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Read board faces and bottoms on a grid",
+      "Read the subfloor at the same points",
+      "Log the room's humidity for at least a week"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Tell cupping from crowning by the edges",
+      "Compare the wettest area with plumbing, crawlspace and exterior grade",
+      "Sketch the direction the moisture is moving"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Correct the source first",
+      "Set the moisture number at which sanding may start, since sanding too soon leaves a crowned floor",
+      "Have a second inspector challenge the finding"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 90,
+     "can_dos": [
+      "flooring-and-insulation-90-hands-1",
+      "flooring-and-insulation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-090-8",
+   "name": "Infrared Without Wishful Thinking",
+   "summary": "Confirm every infrared finding with a second instrument for a season and learn your own false alarm rate.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Write the least indoor to outdoor temperature difference from the inspection standard you use",
+      "Note sun, wind and wet cladding limits",
+      "Set emissivity for each surface"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "For each anomaly write missing insulation, air leak or moisture before you check",
+      "Confirm with a moisture meter, smoke or a small opening the owner allows"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Chart right and wrong by type",
+      "Collect the three most misleading images",
+      "Teach another diagnostician what gave each away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 90,
+     "can_dos": [
+      "flooring-and-insulation-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-090-9",
+   "name": "Wall Dry-Out Model Challenge",
+   "summary": "Model a proposed wall through several years of weather and find the change that makes its sheathing dry out in time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Enter the layers, climate and indoor humidity in a hygrothermal model",
+      "Check each material's perm and storage data against its sheet",
+      "Write your assumptions"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Add a small rain leak behind the cladding",
+      "Run cold and warm orientations",
+      "Watch sheathing moisture content and not just the dew point"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Compare exterior insulation, a vented cladding gap and a smart membrane",
+      "Choose the least costly one that recovers",
+      "Have a building scientist review the inputs before the design is used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 90,
+     "can_dos": [
+      "flooring-and-insulation-90-head-1",
+      "flooring-and-insulation-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-090-10",
+   "name": "Window Corner Mock-Up Review",
+   "summary": "Meet the designer and builder around a full-size window corner and fix the detail before eighty of them are built.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "Redraw the sill, jamb and head as an exploded sequence",
+      "Number who installs each layer",
+      "Circle where trades overlap"
+     ]
+    },
+    {
+     "name": "At the mock-up",
+     "do": [
+      "Build it in that order",
+      "Spray the sill and look for water that runs inward",
+      "Check that the air barrier meets the window frame without a gap"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Record what each trade changed",
+      "Issue a revised sketch with dimensions",
+      "Keep the mock-up on site as the standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 90,
+     "can_dos": [
+      "flooring-and-insulation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-090-11",
+   "name": "Beyond My Trade Referral Sheet",
+   "summary": "Write a guide that tells your company when a building needs an engineer, a hygienist, an electrician or a doctor and not another product.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List triggers",
+     "do": [
+      "Use real files to find sagging framing, active wiring in insulation, widespread mold, failed flues and ill occupants",
+      "Write the sign you can see for each"
+     ]
+    },
+    {
+     "name": "Set the line",
+     "do": [
+      "State what your trade may do meanwhile",
+      "Name the license that takes over",
+      "Write the exact words for telling the owner"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Give three staff five short cases",
+      "Compare who they would call",
+      "Tighten any trigger where they split"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 90,
+     "can_dos": [
+      "flooring-and-insulation-90-heart-1",
+      "flooring-and-insulation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-100-8",
+   "name": "Product Claim on Trial",
+   "summary": "Take one new insulation or flooring product and rule on whether its claims stand up to its test reports.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull the evidence",
+     "do": [
+      "List each claim word for word",
+      "Get the full test reports and environmental product declaration",
+      "Note the sample thickness, temperature and who paid for the test"
+     ]
+    },
+    {
+     "name": "Cross-check",
+     "do": [
+      "Compare R-value, perm, emissions and wear with the named test method",
+      "Look for a claim that uses a test it does not fit",
+      "Ask the maker about one missing number"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write use, trial or decline with conditions",
+      "Design a small field trial that could prove you wrong",
+      "Share the ruling with your trade group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 100,
+     "can_dos": [
+      "flooring-and-insulation-100-head-1",
+      "flooring-and-insulation-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-100-9",
+   "name": "Build a Trainee Fault Wall",
+   "summary": "Design and build a teaching wall and floor with twelve hidden faults and use it to certify what apprentices can find.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose faults",
+     "do": [
+      "Take them from your own callbacks",
+      "Include compression, a missed top plate, reversed laps, lippage and a skipped moisture test tag",
+      "Write the standard each one breaks"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Make faults removable so they can move",
+      "Add a window for viewing after the guess",
+      "Test it on two journeyworkers and drop any fault nobody can agree on"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Run each apprentice through with gauges and a time limit",
+      "Score finding, naming and fixing separately",
+      "Rebuild the lesson for the fault most often missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 100,
+     "can_dos": [
+      "flooring-and-insulation-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-100-10",
+   "name": "Low-Exposure Method Switch",
+   "summary": "Replace one hazardous product or method across a company and prove that exposure fell without the work getting worse.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick the target",
+     "do": [
+      "Rank adhesives, foams, finishes and dry cutting by hazard in their data sheets",
+      "Ask crews about headaches, rashes and coughs",
+      "Have an industrial hygienist take a baseline"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run the substitute on three jobs with the maker's coverage and cure rules",
+      "Compare air readings, hours and callbacks",
+      "Let crews veto what cannot be done"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show the owner the added cost beside the exposure cut",
+      "Write the new standard",
+      "Recheck air readings after a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 100,
+     "can_dos": [
+      "flooring-and-insulation-100-heart-1",
+      "flooring-and-insulation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flooring-and-insulation-100-11",
+   "name": "Teach the Building Code Change",
+   "summary": "Teach a class to working installers on a new code edition's envelope rules and have a senior peer judge it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Compare the old and new insulation, air leakage and vapor tables line by line",
+      "Confirm what your state changed when it adopted them",
+      "Choose the three changes that alter daily work"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Open with a detail that used to pass and now fails",
+      "Have pairs redraw it to comply",
+      "Give each person a code table to use and not your slide"
+     ]
+    },
+    {
+     "name": "Be judged",
+     "do": [
+      "Collect the redrawn details",
+      "Have the peer score accuracy and clarity",
+      "Correct any mistake you made in writing to everyone who came"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flooring-and-insulation",
+     "rung": 100,
+     "can_dos": [
+      "flooring-and-insulation-100-head-1",
+      "flooring-and-insulation-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

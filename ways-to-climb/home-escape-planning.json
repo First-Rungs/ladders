@@ -1,0 +1,341 @@
+{
+ "ladder": "home-escape-planning",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-home-escape-planning-alarms-and-the-fire-triangle-4",
+   "name": "Speak Up, Follow Up",
+   "summary": "The learner reports a fire danger and checks that it was really fixed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk and tell",
+     "do": [
+      "Look with an adult for heat, cords and blocked ways out",
+      "Say exactly what and where"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Check in two weeks",
+      "Thank whoever fixed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "alarms-and-the-fire-triangle",
+     "can_dos": [
+      "home-escape-planning-2-heart-1",
+      "home-escape-planning-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-get-low-and-get-out-1",
+   "name": "Smoke Crawl Saturday",
+   "summary": "In one family push, a bedsheet held or strung at table height becomes pretend smoke, and everyone crawls under it from their bed to the bedroom door. The learner also learns stop, drop and roll, and ends by showing both to the family from start to finish.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the pretend smoke",
+     "do": [
+      "Clear the floor between the bed and the bedroom door",
+      "Have two helpers hold a bedsheet flat at about table height to be the smoke",
+      "Talk about why the air near the floor is the air to breathe"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Crawl low",
+     "do": [
+      "Start lying in bed, roll out, and crawl on hands and knees to the door with your head under the sheet",
+      "Do it again with the lights dimmed, with a parent beside you",
+      "Do it from one more bedroom in the home"
+     ]
+    },
+    {
+     "name": "Stop, drop and roll show",
+     "do": [
+      "Learn the three steps: stop where you are, drop to the floor, cover your face and roll over and over",
+      "Practice on a carpet or a blanket until you do not need reminding to cover your face",
+      "Show the family the crawl and then stop, drop and roll, and say when you would use each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "get-low-and-get-out",
+     "can_dos": [
+      "home-escape-planning-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-get-low-and-get-out-2",
+   "name": "Shoebox Smoke Room",
+   "summary": "The learner turns a shoebox into a cutaway bedroom with cotton-wool smoke filling it from the ceiling down and a little figure crawling underneath. At the end the learner uses the model to explain why smoke and heat are the first danger and where the cleaner air is.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out about smoke",
+     "do": [
+      "Read a library book about fire safety with a parent, or ask a parent to explain how smoke moves",
+      "Find out three facts: smoke and heat hurt people more than flames, smoke can fill a home in a few minutes, and cleaner air is near the floor",
+      "Draw a quick picture of each fact"
+     ]
+    },
+    {
+     "name": "Build the room",
+     "do": [
+      "Turn a shoebox on its side and make a bed, a door and a window from paper and card",
+      "Glue cotton wool or gray paper along the ceiling and down to halfway to be the smoke",
+      "Make a small figure crawling on hands and knees under the smoke toward the door"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the model to a family member and tell them your three facts",
+      "Use the figure to show why crawling beats standing up",
+      "Answer the question: why do we go straight out instead of stopping to get toys?"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "get-low-and-get-out",
+     "can_dos": [
+      "home-escape-planning-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-get-low-and-get-out-3",
+   "name": "Meet a Firefighter",
+   "summary": "The family visits a nearby fire station on a day it welcomes visitors so the learner can watch a firefighter put on full gear and a breathing mask and hear how the mask sounds. At the end the learner draws the firefighter in gear and explains why nobody hides in a fire.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "A parent finds out when the nearest fire station welcomes family visitors",
+      "Look at pictures of firefighters in full gear in a library book and talk about what is under the mask: a helper",
+      "Think of two questions to ask a firefighter"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Visit the station",
+     "do": [
+      "Stay with your parent and follow what the firefighters ask you to do",
+      "Watch a firefighter put on the coat, helmet and breathing mask, and listen to the sound the mask makes",
+      "Ask your two questions, and ask what a child should do if a firefighter comes into a smoky room"
+     ]
+    },
+    {
+     "name": "Draw it and explain",
+     "do": [
+      "Draw the firefighter in full gear and label the mask",
+      "Tell a family member why the firefighter looks and sounds strange, and why you would go to them",
+      "Explain why nobody hides under a bed or in a closet in a fire"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "get-low-and-get-out",
+     "can_dos": [
+      "home-escape-planning-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-get-low-and-get-out-5",
+   "name": "Fire Safety Puppet Show",
+   "summary": "The learner makes simple puppets and puts on a short show for younger children, cousins or neighbors about three rules: matches and lighters are adult tools, tell an adult if you find one, and never hide in a fire. At the end an audience has seen the show and the learner has answered their questions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Talk with a parent about why matches, lighters and candles are tools for adults",
+      "Play the find-and-tell game: a parent hides picture cards of matches and lighters, and you fetch an adult each time instead of picking one up",
+      "Say in your own words why hiding under a bed or in a closet is dangerous in a fire"
+     ]
+    },
+    {
+     "name": "Make the show",
+     "do": [
+      "Make three puppets from socks or paper bags: a child, an adult and a firefighter in a mask",
+      "Plan a short story where the learner puppet finds a lighter and tells the adult, and another where the learner goes to the firefighter instead of hiding",
+      "Rehearse the show twice for a parent"
+     ]
+    },
+    {
+     "name": "Perform it",
+     "do": [
+      "Invite younger children, cousins or neighbors to watch, with their parents there",
+      "Perform the show and ask the audience to shout out what the puppet should do",
+      "Answer their questions, and tell a parent afterwards what the audience learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "get-low-and-get-out",
+     "can_dos": [
+      "home-escape-planning-1-head-2",
+      "home-escape-planning-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-two-ways-out-4",
+   "name": "Get Out and Stay Out",
+   "summary": "For a few weeks, the learner leads a two-minute talk at a family meal each week on one part of the stay-out rule: nobody goes back in for a pet, a phone or a toy, and the household tells the firefighters at once who or what is still inside. At the end the family can say the rule together and the learner has made a stay-out sign for the meeting place card.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Read the stay-out rule with a parent from a fire safety guide",
+      "Find out why going back in is so dangerous",
+      "Practice saying what you would tell a firefighter about who or what is still inside"
+     ]
+    },
+    {
+     "name": "Lead the weekly talk",
+     "do": [
+      "Each week, ask the family one question, such as what would you do if the cat is still inside",
+      "Let everyone answer, then give the stay-out answer",
+      "Keep a list of the questions you used"
+     ]
+    },
+    {
+     "name": "Make the sign",
+     "do": [
+      "Make a small card for the escape map: get out, stay out, tell the firefighters",
+      "Say the rule together as a family at the next drill",
+      "Ask a parent to check that everyone knows it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "two-ways-out",
+     "can_dos": [
+      "home-escape-planning-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-two-ways-out-5",
+   "name": "Mailbox in the Dark Test",
+   "summary": "You and your family choose a meeting place outside and practice finding it by day and again at dusk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Look for something in front that never moves, such as a tree or mailbox",
+      "Stand there and check that you are well back from the house and out of the street"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk by day",
+     "do": [
+      "Start on your own bed and walk to it two different ways, using only ways a parent says are for walking",
+      "Touch it and say \"I am here\""
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk at dusk",
+     "do": [
+      "Hold hands or carry a flashlight",
+      "Stop if you cannot see the ground and tell your parent what made it hard"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Say the next part",
+     "do": [
+      "Tell who counts everybody",
+      "Practice saying your address and \"everyone is out\" or who is missing"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "two-ways-out",
+     "can_dos": [
+      "home-escape-planning-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-escape-planning-two-ways-out-6",
+   "name": "Window Exit Inspection Sheet",
+   "summary": "You help an adult inspect each bedroom window and write down which ones could truly serve as a second way out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the sheet",
+     "do": [
+      "List each sleeping room and its window",
+      "Add boxes for opens fully, stays up, screen comes off, bar releases from inside and floor level"
+     ]
+    },
+    {
+     "name": "Watch the test",
+     "do": [
+      "Have the adult open each one while you stand back and time it",
+      "Mark stuck, painted shut or blocked by furniture"
+     ]
+    },
+    {
+     "name": "Think it through",
+     "do": [
+      "For an upper floor, write \"adults decide about an escape ladder\"",
+      "Name another way out for any room whose window fails"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put the results on your floor plan",
+      "Give the adults a repair list in order and check again when it is done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-escape-planning",
+     "rung": "two-ways-out",
+     "can_dos": [
+      "home-escape-planning-3-head-1",
+      "home-escape-planning-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

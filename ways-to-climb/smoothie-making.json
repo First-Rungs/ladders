@@ -1,0 +1,262 @@
+{
+ "ladder": "smoothie-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-smoothie-making-first-blend-6",
+   "name": "Fruit, Liquid, Creamy Trays",
+   "summary": "Sort real kitchen foods onto three trays and point to the three parts every smoothie needs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Put a banana, a bag of frozen berries, a milk carton and a yogurt tub within reach",
+      "Lay down a red, a blue and a white tray"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put the fruit on the red tray",
+      "Stand the liquid on the blue tray",
+      "Set the creamy food on the white tray"
+     ]
+    },
+    {
+     "name": "Point and say",
+     "do": [
+      "Touch each tray when your grown-up names it",
+      "Pick one food from every tray for today's blend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-smoothie-making-first-blend-8",
+   "name": "Morning Fruit Washer",
+   "summary": "Take over the fruit-washing station for three weeks of smoothies, with clean hands first every time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hands first",
+     "do": [
+      "Wet, soap and rub your hands while someone sings a 20-second song",
+      "Rinse and dry on a clean towel"
+     ]
+    },
+    {
+     "name": "Wash the fruit",
+     "do": [
+      "Hold each piece under cool running water",
+      "Rub firm fruit like apples with your palms and use no soap",
+      "Let berries drip in a colander"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Put a sticker on the chart each smoothie morning",
+      "Show your grown-up the clean fruit before it goes in the jar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-smoothie-making-first-blend-10",
+   "name": "Produce Aisle Smoothie Hunt",
+   "summary": "Go to a market with three picture cards and bring home one fruit, one liquid and one creamy food for the same smoothie.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw a fruit, a milk carton and a yogurt cup on three cards",
+      "Let your child carry them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Match each card to a real food on the shelf",
+      "Choose a fruit that is ripe or a bag that is frozen solid",
+      "Put each find in the basket"
+     ]
+    },
+    {
+     "name": "Name them at home",
+     "do": [
+      "Line up your three foods on the counter",
+      "Tell someone who stayed home which part of the smoothie each one is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-smoothie-making-first-blend-12",
+   "name": "Fill It to the Line",
+   "summary": "You scoop and pour with real measuring cups at a tray of water and oats until the cup is just full.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the tray",
+     "do": [
+      "Put a bowl of water, a bowl of oats, a one-cup measure and a big spoon on a towel",
+      "Stay beside the learner and wipe spills together"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Pour",
+     "do": [
+      "Fill the cup slowly and stop at the top",
+      "Tip it into a jar and do it again"
+     ]
+    },
+    {
+     "name": "Level",
+     "do": [
+      "Scoop oats and slide a craft stick across the top",
+      "Look for a hill or a hole"
+     ]
+    },
+    {
+     "name": "Follow a picture recipe",
+     "do": [
+      "Put in one cup of water first and then two spoons of oats",
+      "Show the empty tray and say which went first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-smoothie-making-first-blend-13",
+   "name": "What Color Will It Be",
+   "summary": "You guess the color of six pretend smoothies by mixing paint and make a picture menu.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Draw a banana, berry, spinach, mango, milk and yogurt",
+      "Pick one fruit or vegetable, one liquid and one creamy food for each glass"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Color a circle for what you think the mix will be",
+      "Say which part is strongest"
+     ]
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Use a dab of paint for each food",
+      "Paint the glass and compare it with your guess"
+     ]
+    },
+    {
+     "name": "Make the menu",
+     "do": [
+      "Name your favorite and draw its three parts beside it",
+      "Point to each part and say fruit, liquid or creamy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-smoothie-making-first-blend-14",
+   "name": "Try It, Then Decide",
+   "summary": "You taste small bites of fruit with a grown-up, look at your own face in a mirror and decide only after tasting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose four soft fruits your family can eat and check for allergies",
+      "Wash them, take out pits and cut round fruits such as grapes lengthwise into quarters, keeping every piece small and soft"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look and smell",
+     "do": [
+      "Sit down and say what you notice",
+      "Take one small bite and chew it all"
+     ]
+    },
+    {
+     "name": "Show the face",
+     "do": [
+      "Make yes, maybe or not today at the mirror",
+      "Try the maybe one again on another day"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one yes and one maybe for a someday smoothie",
+      "Say one true word about each, such as sour, sweet or squishy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "smoothie-making",
+     "rung": "first-blend",
+     "can_dos": [
+      "smoothie-making-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

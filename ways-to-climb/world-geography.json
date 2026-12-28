@@ -1,0 +1,642 @@
+{
+ "ladder": "world-geography",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-world-geography-the-world-map-1",
+   "name": "Build a Paper Globe",
+   "summary": "The learner covers a ball in paper strips and paste, paints on the seven continents and five oceans, and adds the equator, prime meridian, tropics and polar circles with yarn. At the end a homemade globe sits on a shelf and the learner can point to and name every part.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study and build the ball",
+     "do": [
+      "Keep a grown-up nearby",
+      "On a globe or world map, find and name the seven continents and the five oceans",
+      "Cover an old ball with strips of paper dipped in flour-and-water paste and leave it to dry",
+      "Lightly pencil the outline of each continent, checking its place against the real globe"
+     ]
+    },
+    {
+     "name": "Paint land and sea",
+     "do": [
+      "Paint the oceans one color and the continents another",
+      "Label each continent and each ocean",
+      "Check your globe against the real one and fix anything in the wrong half of the world"
+     ]
+    },
+    {
+     "name": "Add the lines and present",
+     "do": [
+      "Glue on yarn for the equator, the two tropics, the two polar circles and the prime meridian",
+      "Explain which lines measure how far north or south a place is and which measure how far east or west",
+      "Present the globe to the family, pointing to every continent, ocean and line as you name it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-head-1",
+      "world-geography-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-the-world-map-2",
+   "name": "World Map from Memory",
+   "summary": "The learner draws the world from memory every few days, checks each sketch against an atlas and fixes one thing at a time. At the end they can sketch the continents and oceans in roughly the right shapes and places, with the equator across, while someone watches.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "First try and first fixes",
+     "do": [
+      "Without looking at a map, draw the world as well as you can and write the date on it",
+      "Lay it beside an atlas map and circle what is missing, the wrong size or in the wrong place",
+      "Notice which continents the equator crosses and draw it onto your sketch"
+     ]
+    },
+    {
+     "name": "Sketch, check, fix",
+     "do": [
+      "Draw a new map from memory every two or three days for two weeks",
+      "After each one, check the atlas and pick just one thing to get right next time",
+      "Find a simple shape trick for each continent, such as a triangle or a boot, that helps you remember it",
+      "Keep every sketch in order in a folder"
+     ]
+    },
+    {
+     "name": "The final sketch",
+     "do": [
+      "With the atlas shut, draw the world while a family member watches",
+      "Label the seven continents and five oceans and draw the equator across",
+      "Lay your first sketch beside your last and point out what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "geography",
+     "rung": 15,
+     "can_dos": [
+      "geography-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-the-world-map-3",
+   "name": "Globe Treasure Hunt",
+   "summary": "In one weekend the learner writes a set of clue cards that lead players to places on a globe using hemispheres and distance from the equator, then runs the hunt for the family. At the end there is a deck of clue cards with an answer key the learner has checked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the clues",
+     "do": [
+      "Find five named places on a globe or digital globe and say which hemispheres each one is in",
+      "Use the latitude lines to say roughly how far north or south of the equator each place is",
+      "Write twelve clue cards, such as northern and eastern hemispheres, about a third of the way from the equator to the pole, on a big island",
+      "Make an answer key and check every answer on the globe"
+     ]
+    },
+    {
+     "name": "Run the hunt",
+     "do": [
+      "Explain to the players what latitude and longitude lines measure before you start",
+      "Read each clue and let the players search the globe, giving a hint about the hemisphere if they are stuck",
+      "Finish by finding a place a player names and telling them its hemispheres and how far it is from the equator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-hands-1",
+      "world-geography-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-the-world-map-5",
+   "name": "Faraway Question Jar",
+   "summary": "For a season the family drops questions about faraway places into a jar, and once a week the learner draws one, looks up the answer in an atlas, a reference book or a trusted website and reports back at dinner. At the end there is a logbook of questions, answers and where each answer was found.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the jar",
+     "do": [
+      "Put a jar and paper slips where everyone can reach them and write the first three questions yourself",
+      "Visit the library and find the atlases and reference books about countries",
+      "With a parent, choose one or two trusted reference websites to use when the books run out"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "One question a week",
+     "do": [
+      "Draw a question and find the place on a globe before anything else",
+      "Write your guess, then look up the real answer",
+      "Write the answer and where you found it in the logbook",
+      "Tell the family at dinner and show them the place on the globe"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count how many of your guesses were right and how many were wrong",
+      "Pick the answer that surprised you most and explain how you found it",
+      "Answer a new question from a family member by looking it up while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-features-climates-and-biomes-1",
+   "name": "Salt Dough Relief World",
+   "summary": "The learner builds a raised world map from salt dough on a board, shaping the major mountain ranges, painting the longest rivers, the largest deserts and the largest lakes, and labeling one of each on every inhabited continent where they can. At the end a relief map hangs on the wall and the learner can point to and name each feature.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the atlas",
+     "do": [
+      "Keep a grown-up nearby",
+      "In an atlas, find the world's major mountain ranges, longest rivers, largest deserts and largest lakes",
+      "List at least one of each, with the continent it is on",
+      "Trace the continents onto a sturdy board"
+     ]
+    },
+    {
+     "name": "Shape and paint",
+     "do": [
+      "Mix salt dough from flour, salt and water and press it onto the continents, building up the mountain ranges",
+      "Let it air-dry for several days",
+      "Paint deserts, forests and ice in different colors, and the rivers and lakes in blue, with water-based paint"
+     ]
+    },
+    {
+     "name": "Label and present",
+     "do": [
+      "Add small flag labels for every feature on your list",
+      "Present the map to the family, naming each feature and the continent it is on",
+      "Have a family member point to five features while you name them without looking at the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "features-climates-and-biomes",
+     "can_dos": [
+      "world-geography-3-head-1"
+     ]
+    },
+    {
+     "ladder": "geography",
+     "rung": 15,
+     "can_dos": [
+      "geography-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-features-climates-and-biomes-2",
+   "name": "Four Cities Weather Watch",
+   "summary": "For a few weeks the learner records the daily high temperature and rain in four cities chosen to show the climate rules: one near the equator, one far from it, one high in the mountains and one deep inland, all from a national weather service or a current almanac. At the end a weather chart shows how latitude, height and distance from the ocean change climate.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the cities",
+     "do": [
+      "With a parent, choose a reliable weather source that needs no account",
+      "Pick four cities: one near the equator, one far from it, one high in the mountains and one far from any ocean",
+      "Mark them on a world map and write down which biome each sits in"
+     ]
+    },
+    {
+     "name": "Record the weather",
+     "do": [
+      "Write each city's high temperature and rain every day, or three times a week",
+      "Keep going for at least three weeks",
+      "Note any day that surprises you and what might explain it"
+     ]
+    },
+    {
+     "name": "Chart and explain",
+     "do": [
+      "Draw a chart with a line for each city",
+      "Explain to the family how latitude, height and distance from the ocean show up in your chart",
+      "Point to the biome of each city on a world biome map you color in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "features-climates-and-biomes",
+     "can_dos": [
+      "world-geography-3-head-3",
+      "world-geography-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-features-climates-and-biomes-4",
+   "name": "Homes for Hard Climates",
+   "summary": "The learner learns how people in one desert and one Arctic region have shaped their homes, food or travel to fit the land, using books and sources written by or with people from those places, and builds a small model or poster of each. At the end the learner presents both as skilled answers to the land, never as signs of being behind.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read first",
+     "do": [
+      "Choose one desert people and one Arctic people, and find library books or museum pages written by or with people from those places",
+      "Note how each has shaped homes, food or travel to fit heat, cold, wind or scarce water",
+      "Write down the name each people uses for itself"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make a small model or poster for each, showing the home, food or travel and the problem it solves",
+      "Add a card saying what makes each a clever answer to the land",
+      "Check every fact against your source and write the source on the back"
+     ]
+    },
+    {
+     "name": "Present with respect",
+     "do": [
+      "Present both to the family, using each people's own name",
+      "Explain why calling a way of life strange or behind is wrong",
+      "Answer one question from the family by going back to your source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "features-climates-and-biomes",
+     "can_dos": [
+      "world-geography-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-features-climates-and-biomes-5",
+   "name": "Climate Zones Map Sign-off",
+   "summary": "The learner draws and colors a world map of the main climate zones and biomes, marks the big mountain ranges, rivers, deserts and lakes, and then explains it to a teacher, librarian or other adult who knows geography. At the end that adult agrees the learner can read the world's climates from a map.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Copy a climate and biome map from an atlas twice, naming a place in each biome",
+      "Practice explaining how latitude, height above the sea and distance from the ocean change climate"
+     ]
+    },
+    {
+     "name": "Final map",
+     "do": [
+      "Draw a fresh world map from the atlas outline and color in the main climate zones and biomes",
+      "Mark at least one major mountain range, long river, large desert and large lake",
+      "Write a real place in each biome"
+     ]
+    },
+    {
+     "name": "Have it checked",
+     "do": [
+      "Explain the map to a teacher, librarian or other adult who knows geography",
+      "Answer their questions about why two places have different climates",
+      "Fix anything they find and show them the fixed map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "features-climates-and-biomes",
+     "can_dos": [
+      "world-geography-3-hands-1",
+      "world-geography-3-head-3",
+      "world-geography-3-head-1"
+     ]
+    },
+    {
+     "ladder": "geography",
+     "rung": 15,
+     "can_dos": [
+      "geography-15-head-2",
+      "geography-15-head-3"
+     ]
+    },
+    {
+     "ladder": "world-geography",
+     "rung": "knows-the-world",
+     "can_dos": [
+      "world-geography-4-head-2",
+      "world-geography-4-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-the-world-map-6",
+   "name": "Longitude Orange Peel",
+   "summary": "Draw the equator, the prime meridian and a grid on an orange, then peel it to see why flat maps stretch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the lines",
+     "do": [
+      "Mark the poles at the stem and the base",
+      "Circle the middle for the equator and draw one line pole to pole for the prime meridian"
+     ]
+    },
+    {
+     "name": "Add more",
+     "do": [
+      "Draw two rings above and below the equator and six more pole-to-pole lines",
+      "Feel which lines meet and which never do"
+     ]
+    },
+    {
+     "name": "Place yourself",
+     "do": [
+      "Put a dot where home is by looking at a globe",
+      "Say north or south, east or west"
+     ]
+    },
+    {
+     "name": "Peel it",
+     "do": [
+      "Have a grown-up peel it in one piece and press it flat",
+      "Point to where it tears and find the same stretched place on a wall map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-head-2",
+      "world-geography-1-head-1",
+      "world-geography-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-features-climates-and-biomes-7",
+   "name": "Night Lights Along the Nile",
+   "summary": "Use a night-lights picture and a relief map to explain where people crowd together and where they do not.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compare maps",
+     "do": [
+      "Lay a satellite night picture of Earth beside a relief map",
+      "Find the bright line of the Nile and the dark Sahara beside it"
+     ]
+    },
+    {
+     "name": "Find four more",
+     "do": [
+      "Locate one bright coast, one bright river plain, one dark mountain range and one dark cold land",
+      "Name each feature"
+     ]
+    },
+    {
+     "name": "Give reasons",
+     "do": [
+      "Write water, soil, steepness, cold or trade beside each",
+      "Look for one bright spot that breaks your rule"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the five places to someone and say why each is lit or dark",
+      "Tell why a dark place may still have people living there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "features-climates-and-biomes",
+     "can_dos": [
+      "world-geography-3-head-2",
+      "world-geography-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-knows-the-world-6",
+   "name": "Rain Shadow Across the Andes",
+   "summary": "Draw a west to east cross section of a mountain range and explain the rain, the rivers and the people on each side.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the line",
+     "do": [
+      "Choose a latitude that crosses the Andes, the Cascades or the Sierra Nevada",
+      "Read heights off a relief map at even steps"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Plot the profile and write how much taller than true you made it",
+      "Add yearly rainfall for four places along it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Mark which side the wet wind reaches first",
+      "Name the biome, the main crop or work and one large town on each side"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Predict wet and dry sides for a second range",
+      "Check with a climate map and explain any surprise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "knows-the-world",
+     "can_dos": [
+      "world-geography-4-head-2",
+      "world-geography-4-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-knows-the-world-7",
+   "name": "Five a Continent, Blank Map",
+   "summary": "Pass a cold test on a blank world map covering countries, capitals and physical features on every inhabited continent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the paper",
+     "do": [
+      "Have a mentor print a blank map with borders and no names",
+      "Agree that each continent needs five countries with capitals and two features"
+     ]
+    },
+    {
+     "name": "Take it cold",
+     "do": [
+      "Work from memory with no time limit",
+      "Include each continent's largest country by area and by population"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Check against a current atlas with the mentor",
+      "Count misplaced, misspelled and missing separately"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "For three features the mentor points to, say how each affects where people live",
+      "Retake only the continents you missed a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "knows-the-world",
+     "can_dos": [
+      "world-geography-4-head-1",
+      "world-geography-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-knows-the-world-9",
+   "name": "Disputed Borders Fair Hearing",
+   "summary": "Prepare a one-page fact sheet on one disputed border or place name that people on both sides would call fair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose one",
+     "do": [
+      "Pick a case such as Western Sahara, Kashmir or the name of the sea between Japan and Korea",
+      "Write what exactly is disputed"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Read what each side's official source says and how a current atlas and an international body show it",
+      "Note the date of each"
+     ]
+    },
+    {
+     "name": "Catch the easy answer",
+     "do": [
+      "Ask a chatbot or quick search the same question",
+      "Mark what it flattened, dated or got wrong"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Use only words both sides would accept as describing them",
+      "Have two readers look for a hint of which side you favor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "knows-the-world",
+     "can_dos": [
+      "world-geography-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-world-geography-knows-the-world-10",
+   "name": "World Map From Memory Class",
+   "summary": "Learn to sketch the world from memory in ten minutes, then teach the method to a small group.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build your own",
+     "do": [
+      "Start with the equator and a few anchor points, such as the Gulf of Guinea and Ecuador",
+      "Sketch six times and compare each with an atlas"
+     ]
+    },
+    {
+     "name": "Fix the usual faults",
+     "do": [
+      "Check that South America sits well east of North America and that most of Africa's bulk is north of the equator",
+      "Correct the size of Greenland"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "With a parent, teacher or librarian present, lead three to six learners stroke by stroke",
+      "Have them add ten countries or features"
+     ]
+    },
+    {
+     "name": "Measure it",
+     "do": [
+      "Compare their first and last sketches",
+      "Ask which anchor point helped most and write it into your lesson"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "world-geography",
+     "rung": "knows-the-world",
+     "can_dos": [
+      "world-geography-4-hands-2",
+      "world-geography-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

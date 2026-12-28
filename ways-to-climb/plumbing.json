@@ -1,0 +1,207 @@
+{
+ "ladder": "plumbing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-plumbing-100-6",
+   "name": "Plan Review Ready Set",
+   "summary": "Design the plumbing for a small commercial or multifamily building, within your license, and get it through plan review with a clean comment sheet.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Confirm the law lets you design this building",
+      "Set fixture counts, water demand, drainage, venting, storm and hot water return",
+      "Keep calculations with each sheet"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Exchange sets with an engineer",
+      "Check any software or AI layout for clearances, venting and invented fittings",
+      "Write findings by sheet and section"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Coordinate structure, fire ratings and access",
+      "Answer each reviewer comment with a cloud and revision",
+      "Log which of your own checks should have caught it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plumbing",
+     "rung": 100,
+     "can_dos": [
+      "plumbing-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plumbing-100-7",
+   "name": "Responsible Master's Binder",
+   "summary": "Assemble the file that proves every job under your license has the permit, insurance, supervision and qualified people the law expects.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List duties",
+     "do": [
+      "Read state license law, local permit rules and insurance terms",
+      "Write what you must do personally and what you may delegate"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Add permits, inspection status, worker licenses, apprentice ratios, certificates, renewals and continuing education with dates",
+      "Link each to its proof"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Pick three jobs at random",
+      "Trace each worker and each inspection",
+      "Correct any gap at once and have the insurer, attorney or another master review the system"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plumbing",
+     "rung": 100,
+     "can_dos": [
+      "plumbing-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plumbing-100-8",
+   "name": "Old Building Puzzle Clinic",
+   "summary": "Hold a monthly clinic where crews bring the plumbing failure nobody could solve and leave with a test plan, not a guess.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Present",
+     "do": [
+      "Require a riser sketch, building history, readings and what has already been tried",
+      "Separate seen facts from beliefs"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "List at least three causes, such as a hidden cross-connection, blocked vent or trapped air in a test",
+      "Choose the cheapest test that rules one out, such as isolation, dye or smoke"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Record the true cause when the crew finds it",
+      "Compare it with the first theories",
+      "Build an indexed case file and let a different journeyperson lead each month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plumbing",
+     "rung": 100,
+     "can_dos": [
+      "plumbing-100-hands-2",
+      "plumbing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plumbing-100-9",
+   "name": "A Code Change of My Own",
+   "summary": "Write a code change proposal from a problem you have met in the field and take it to a public code meeting.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Collect field cases, test data and failed inspections",
+      "Read the current text, commentary and earlier proposals",
+      "Confirm that the code, not the work, is at fault"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write the change in the code body's required format with struck and added words, reason and cost effect",
+      "Ask an inspector, engineer and maker to attack it"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Attend the hearing or state adoption meeting",
+      "Speak within the time limit",
+      "Publish the decision and what you will revise to your trade association or crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plumbing",
+     "rung": 100,
+     "can_dos": [
+      "plumbing-100-head-1",
+      "plumbing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plumbing-100-11",
+   "name": "Masters From My Crew",
+   "summary": "Develop a journeyperson into a license holder who can run a shop where anyone may stop a job.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Compare the state master's requirements with their hours, estimating, design and leadership",
+      "Ask what they want",
+      "Agree on two gaps for the season"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let them lead a plan review, customer dispute and stop-work debrief while you observe",
+      "Ask what they saw before you give your view"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Ask apprentices privately whether stopping is welcomed",
+      "Publish what changed after each stop",
+      "Have the new leader choose and develop the next person, with their name on the credit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plumbing",
+     "rung": 100,
+     "can_dos": [
+      "plumbing-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

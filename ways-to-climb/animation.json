@@ -1,0 +1,823 @@
+{
+ "ladder": "animation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-animation-080-6",
+   "name": "Capstone Greenlight Package",
+   "summary": "Prepare the package that a faculty committee or producer must approve before your capstone short begins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "State the film",
+     "do": [
+      "Write logline, treatment and running time",
+      "Show an animatic that works with rough sound"
+     ]
+    },
+    {
+     "name": "Prove the look",
+     "do": [
+      "Finish one three-second test shot to final quality",
+      "Log the true hours for every craft"
+     ]
+    },
+    {
+     "name": "Cost the time",
+     "do": [
+      "Multiply test hours by shot difficulty",
+      "Cut story beats until the plan leaves about one-fifth in reserve"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the film and its biggest risk",
+      "Record conditions, revise and get a dated approval"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-hands-1",
+      "animation-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-080-7",
+   "name": "Crew Charter and Credit List",
+   "summary": "Lead a capstone crew under a written charter that covers tasks, notes, time, disagreements and credit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Meet each person",
+      "Write their task, weekly limit, what they hope to learn and exact credit wording"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold one review and one schedule check each week",
+      "Praise and correct with frame evidence"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Bring disagreements back to the story brief",
+      "Hear both people before deciding and write down the reason"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have every crew member check the credits before final render",
+      "Ask privately what you should lead differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-080-8",
+   "name": "Direction Analysis Essay in Shots",
+   "summary": "Take apart a two-minute film sequence and defend a different way to direct it, using drawn proof.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "List shot length, camera and staging for every cut",
+      "Add eye line, acting beat and color"
+     ]
+    },
+    {
+     "name": "Find the idea",
+     "do": [
+      "Say what the director lets us know and when",
+      "Support it with three exact moments"
+     ]
+    },
+    {
+     "name": "Redirect",
+     "do": [
+      "Board the sequence with one clear change, such as hiding a reaction",
+      "Keep the story facts the same"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present both to a mentor",
+      "Say what your version gains and what it loses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-080-9",
+   "name": "AI Disclosure and Authorship File",
+   "summary": "Keep an authorship log for your film so you can explain honestly what people made and what any generative tool made.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Study the US Copyright Office's current guidance on human authorship",
+      "Compare a festival's disclosure rule"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record tool, version, input, output, human changes and shot number at the time of use",
+      "Include a clear entry when none was used"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Separate material you drew, selected or changed from raw output",
+      "Take unclear cases to a media lawyer or rights adviser"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Put a plain disclosure in the credits and press notes",
+      "Make sure it matches the registration or entry form"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-080-10",
+   "name": "Specialist Test Shot Under Review",
+   "summary": "Make one shot in your specialty to studio standard, and a second in another craft to working standard, for blind review.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Collect three professional shots in each craft",
+      "Write what an approver would reject at normal speed and by frame"
+     ]
+    },
+    {
+     "name": "Make both",
+     "do": [
+      "Take each through brief, first pass, notes and final",
+      "Keep the same deadline a production would"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask two experienced people from those crafts to judge without your name",
+      "Have them mark approve, revise or reject"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Answer every fault and resubmit once",
+      "Keep the approval or the honest gap in your record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-080-11",
+   "name": "Animation Shorts Night for a Hospital School",
+   "summary": "Curate and present a gentle program of short animation for a hospital school or care home with its staff in charge.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Learn from staff about ages, running time, sound, flashing light and subjects to avoid",
+      "Follow their visitor rules"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Get written screening permission for every film",
+      "Add captions and check for fast flashes"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Introduce each film in two sentences",
+      "Bring a flipbook activity that can be done in bed or a chair"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Gather comments through staff without private details",
+      "Send each filmmaker a thank-you and the audience response"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 80,
+     "can_dos": [
+      "animation-80-hands-1",
+      "animation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-6",
+   "name": "Visual Development Guide and Pitch",
+   "summary": "Write a director's statement and a 20-page visual guide, then defend them in a ten-minute pitch.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "State it",
+     "do": [
+      "Say why this film, why animation and why you in one page",
+      "Remove every sentence that could introduce another film"
+     ]
+    },
+    {
+     "name": "Show the world",
+     "do": [
+      "Include character line-up, shape language, color script and lighting keys",
+      "Add a page of what the film will never look like"
+     ]
+    },
+    {
+     "name": "Link to story",
+     "do": [
+      "Mark where the character changes",
+      "Show how color, shape or camera changes at the same moment"
+     ]
+    },
+    {
+     "name": "Pitch",
+     "do": [
+      "Present to producers or faculty",
+      "Answer the hardest question from the guide and revise the page that failed you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-7",
+   "name": "Dailies Room Leader",
+   "summary": "Run daily or weekly shot reviews for a season and leave each animator with notes that improve the next version.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Watch each shot in the cut",
+      "Choose the one problem that matters most at its stage"
+     ]
+    },
+    {
+     "name": "Give the note",
+     "do": [
+      "Say what the audience reads, where by frame and what they should read instead",
+      "Leave the solution to the animator when you can"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Enter approved, revise or hold with an owner and due date",
+      "Repeat the list before people leave"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare versions before and after",
+      "Look for shots that took more than three rounds and find where your brief was unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-8",
+   "name": "Budget by Shot Complexity",
+   "summary": "Build a budget and schedule for a short from its animatic, then hold the production to them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Grade",
+     "do": [
+      "Score every shot for characters, contact, effects, camera and simulation",
+      "Test the scale on three finished shots"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Turn frames per day into weeks and wages",
+      "Add sound, music, software, insurance, festival delivery and contingency"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Compare planned and actual cost every week",
+      "Decide on cuts while half the money remains"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Explain every change over a tenth to your producer or adviser",
+      "Show what story value it bought or cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-9",
+   "name": "First Shots Mentor",
+   "summary": "Guide a newer animator through their first three production shots, and make sure the screen and the room both credit them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Choose shots that rise from simple body movement to a small acting beat",
+      "Explain the notes process before work starts"
+     ]
+    },
+    {
+     "name": "Sit in",
+     "do": [
+      "Review planning and reference before frames are made",
+      "Let them choose between two solutions"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Give full notes on the first shot and only questions on the second",
+      "Hold a single review on the third"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Have them present the work themselves",
+      "Record the screen credit and ask what help came too soon or too late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-10",
+   "name": "Commissioned Short to Delivery",
+   "summary": "Direct a short piece for a museum, charity or music group from signed brief to accepted master.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Contract",
+     "do": [
+      "Settle audience, length and ownership in writing",
+      "Fix revision rounds, approvals and payment dates"
+     ]
+    },
+    {
+     "name": "Lock in order",
+     "do": [
+      "Get sign-off on script, boards, animatic, designs and color",
+      "Explain what each late change would cost"
+     ]
+    },
+    {
+     "name": "Direct",
+     "do": [
+      "Run reviews and protect the central idea",
+      "Answer the client's notes with one combined response"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Check picture, sound, captions and file specification on the venue's own equipment",
+      "Hold a review with client and crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-hands-1",
+      "animation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-090-11",
+   "name": "Performance Workshop for Animators",
+   "summary": "Lead a team through a scene as actors before they animate it, and turn the discoveries into shot briefs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Give each character an objective, obstacle and change of tactic for every beat",
+      "Cut any emotion word that cannot be played"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have the team try the scene three ways",
+      "Film only with everyone's agreement and keep it private"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the gestures and pauses that serve the film",
+      "Note what belongs in the face, body or empty space"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Write one page for each shot",
+      "Compare first blocking with the brief and record what the workshop saved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 90,
+     "can_dos": [
+      "animation-90-hands-2",
+      "animation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-6",
+   "name": "Thesis Film Defense",
+   "summary": "Complete an original thesis-scale film and defend its choices before a committee or a competitive festival's selectors.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame the question",
+     "do": [
+      "Write what the film tries that you cannot find in earlier work",
+      "Place it beside five films and two theories of animation"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Hold committee reviews at animatic, first cut and picture lock",
+      "Preserve tests that changed the film"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain movement, material, sound and time as ideas, not decoration",
+      "Admit one choice that did not work"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Deliver the accepted master and written defense",
+      "Keep the committee's decision or festival selection as evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-hands-1",
+      "animation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-7",
+   "name": "Retrospective of One Voice",
+   "summary": "Curate your own work with the films that shaped it, and write the critical essay that shows what is truly yours.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Lay it out",
+     "do": [
+      "Put every film, test and abandoned idea in date order",
+      "Find three habits that return"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your scenes beside influences in timing, line, subject and sound",
+      "Name debts plainly"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Argue for one voice in 2,000 words",
+      "Include a serious case against your own reading"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Program the screening with the influences beside your films",
+      "Invite a historian or experienced director to challenge the essay in public"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-8",
+   "name": "Generative Tool Rules for a Crew",
+   "summary": "Write and adopt the rules for generative tools on your production before any tool touches a shot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List uses",
+     "do": [
+      "Separate reference, cleanup, in-betweens, voice, design and final picture",
+      "Mark any that replace someone's paid task"
+     ]
+    },
+    {
+     "name": "Set conditions",
+     "do": [
+      "Cover consent, training data, private artwork, security, credit and disclosure",
+      "Check the union agreement and a lawyer's advice"
+     ]
+    },
+    {
+     "name": "Meet the crew",
+     "do": [
+      "Explain what is banned, allowed and needs approval",
+      "Give people a way to refuse or complain without harm"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check the log at picture lock",
+      "Publish the true disclosure and change any rule that people worked around"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-head-2",
+      "animation-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-9",
+   "name": "Fair Crew Audit",
+   "summary": "Review hours, pay, credit and working conditions through the whole life of a film and correct problems while people are still there.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the floor",
+     "do": [
+      "Write legal and contract limits on hours, breaks, pay and overtime",
+      "Add a named person outside your chain for complaints"
+     ]
+    },
+    {
+     "name": "Look monthly",
+     "do": [
+      "Compare real hours with the schedule",
+      "Look for the same people always rescuing late shots"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Move the date, cut the shot or add paid help before asking for overtime",
+      "Tell the crew what changed"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have each person confirm pay and credit",
+      "Share an anonymous summary and the rule you will carry to the next film"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-10",
+   "name": "Newcomer's Finished Short",
+   "summary": "Mentor a newer animator from first idea to finished short while keeping the film firmly theirs.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin with their film",
+     "do": [
+      "Ask for the image they cannot forget",
+      "Agree on scope, meeting rhythm and who has the final word"
+     ]
+    },
+    {
+     "name": "Guide by stage",
+     "do": [
+      "Question story at the animatic, movement at rough and clarity at first cut",
+      "Bring in another expert where you are weak"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Decline to fix shots yourself",
+      "Help them cut scope before health or schooling suffers"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Attend the first screening",
+      "Help with rights and festival choices, then ask for a written review of your mentoring"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animation-100-11",
+   "name": "Whole Pipeline Direction Book",
+   "summary": "Direct a film across every department and keep the book of decisions that lets its crew work toward one picture.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open the book",
+     "do": [
+      "Hold the script, color script, sound plan and model rules in one approved place",
+      "Write a one-line goal for every sequence"
+     ]
+    },
+    {
+     "name": "Direct each craft",
+     "do": [
+      "Brief story, animation, lighting, compositing and sound in their own terms",
+      "Name the feeling and the evidence you will look for"
+     ]
+    },
+    {
+     "name": "Hold the line",
+     "do": [
+      "Review the full cut every two weeks",
+      "Log every change with its effect on other departments"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Sign off picture, mix, captions, archive and credits",
+      "Give the book to a film school or new director with failures left in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animation",
+     "rung": 100,
+     "can_dos": [
+      "animation-100-hands-2",
+      "animation-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

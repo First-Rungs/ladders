@@ -1,0 +1,222 @@
+{
+ "ladder": "landscape-design-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-landscape-design-basics-right-plant-right-place-2",
+   "name": "Plant Tag Reading Trip",
+   "summary": "A learner finds their hardiness zone, then visits a garden center or nursery with a parent and reads plant tags for zone, sun, water, soil, mature height and spread. At home they draw three plants twice: at pot size and at mature size.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find your zone",
+     "do": [
+      "With a parent, look up your hardiness zone on an official zone map",
+      "Write it at the top of a notebook page",
+      "Explain what the zone number tells a gardener"
+     ]
+    },
+    {
+     "name": "Read the tags",
+     "do": [
+      "At a garden center or nursery, read ten plant tags and copy zone, sun, water, soil, mature height and spread",
+      "Cross off any plant that is not right for your zone",
+      "Check one plant's details in an extension fact sheet"
+     ]
+    },
+    {
+     "name": "Draw the difference",
+     "do": [
+      "Draw three plants on graph paper at their pot size and at their mature spread",
+      "Explain why a designer places plants by mature size",
+      "Show the drawings to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscape-design-basics",
+     "rung": "right-plant-right-place",
+     "can_dos": [
+      "landscape-design-basics-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscape-design-basics-right-plant-right-place-3",
+   "name": "Native Short List Check",
+   "summary": "For one spot on their base plan, a child builds a short list of native plants from a native-plant database, then checks every plant an app or AI tool suggests against zone, sun, soil, mature size, invasive lists and toxicity to pets and children, crossing out any that fail and saying why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the native list",
+     "do": [
+      "Pick one spot on your base plan and write its sun, soil and space",
+      "With a parent, find five native plants for your area in a native-plant database",
+      "Note how each helps birds, insects or water use"
+     ]
+    },
+    {
+     "name": "Check the app's picks",
+     "do": [
+      "With a parent, ask a plant app or AI tool for plants for that spot",
+      "Check each suggestion against zone, sun, soil, mature size and your state's invasive list",
+      "Check each one for toxicity to pets and children in a trusted source"
+     ]
+    },
+    {
+     "name": "Explain the cross-outs",
+     "do": [
+      "Make a table of every plant with a tick or a cross for each check",
+      "Say why each crossed-out plant failed",
+      "Present your final short list to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscape-design-basics",
+     "rung": "right-plant-right-place",
+     "can_dos": [
+      "landscape-design-basics-3-head-3",
+      "landscape-design-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscape-design-basics-right-plant-right-place-5",
+   "name": "Honest Plant Picks for a Relative",
+   "summary": "A learner helps a relative choose plants for one spot in their yard, matching the site and the time the relative has for care, even when a showier plant is tempting, and says honestly if the spot needs a different plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the spot",
+     "do": [
+      "With a parent, visit the relative's yard and note the spot's sun, soil and space",
+      "Ask how much time they have for watering, pruning and weeding",
+      "Ask what they love and what they don't want"
+     ]
+    },
+    {
+     "name": "Check the candidates",
+     "do": [
+      "List five plants that fit the zone, sun, soil and mature size",
+      "Cross off any that need more care than the relative can give",
+      "Cross off any that are invasive or toxic to their pets or visiting children"
+     ]
+    },
+    {
+     "name": "Recommend honestly",
+     "do": [
+      "Give the relative a one-page list of your top three with why each fits",
+      "If a plant they want won't suit the spot, say so kindly and give a better choice",
+      "Say honestly if the spot needs a different plan, such as a path instead of plants"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscape-design-basics",
+     "rung": "right-plant-right-place",
+     "can_dos": [
+      "landscape-design-basics-3-heart-1",
+      "landscape-design-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscape-design-basics-right-plant-right-place-6",
+   "name": "Fifteen Leaves Walk",
+   "summary": "Learn fifteen common plants near home by leaf, twig and shape until you can name them without an app.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick five trees, four shrubs, three ground covers and three lawn weeds from your extension service's local lists",
+      "Draw what sets each apart"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check if leaves sit opposite or alternate, simple or compound, toothed or smooth",
+      "Go with an adult to your own yard or a park, stay on the path and do not touch"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Learn three a week on the same short walk with an adult",
+      "Go back and name the earlier ones first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Name all fifteen from fresh photos in mixed order",
+      "Say which one you still confuse and the clue that settles it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscape-design-basics",
+     "rung": "right-plant-right-place",
+     "can_dos": [
+      "landscape-design-basics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscape-design-basics-right-plant-right-place-7",
+   "name": "Twenty Years on Tracing Paper",
+   "summary": "Show a homeowner what three shrubs will do to a front window by drawing them at planting, five years and full size.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get zone, sun, water, soil, height and spread for each from an extension fact sheet",
+      "Compare it with the store tag"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put circles on three layers at the plan's scale",
+      "Add a front view with the window, path and roof edge"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark where branches will block light, touch the wall or need cutting every year",
+      "Replace the plant that looks best only in its pot"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell the owner the trade in two sentences",
+      "Include the honest answer if nothing they want fits the place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscape-design-basics",
+     "rung": "right-plant-right-place",
+     "can_dos": [
+      "landscape-design-basics-3-head-2",
+      "landscape-design-basics-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}
