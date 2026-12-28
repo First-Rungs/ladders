@@ -8,7 +8,7 @@ Status: **Draft, built and switched off.** The code is in the repository and doe
 - Contributions are tied to the sender's email address, confirmed by a link. There are no accounts and no passwords.
 - The records are kept in the private intake repository, not a hosted database.
 
-> **Ruled on 28 Dec 2026, replacing the second ruling in part:** contributors, mentors, Ladder Maintainers and the Lead Maintainer have accounts. Sign-in stays what this page describes, a link sent by email, with no password. Sending a form still needs no account. Mentors need one to sign a check ([MENTOR-CHECKS.md section 19](MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts)). Where the records are kept has not changed.
+> **Ruled on 28 Dec 2026, replacing the second ruling in part:** contributors, mentors, Ladder Maintainers and the Lead Maintainer have accounts. Sign-in stays what this page describes, a link sent by email, with no password. Sending a form still needs no account. Mentors need one to sign a check ([MENTOR-CHECKS.md section 19](MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts)). The records move to a small private database (see [Where the data lives](#where-the-data-lives)).
 
 ## Why email, not accounts
 
@@ -70,41 +70,19 @@ Planned next: a bot check on the form pages (Vercel BotID, included with the Ver
 
 ## Where the data lives
 
-One JSON file, `people/store.json`, in the private repository `First-Rungs/intake`, written through GitHub's contents API with a retry when two writes collide (`api/_people-store.js`). Past 1 MB (roughly 1,500 contributions) it is read through GitHub's blob API, which allows up to 100 MB. If it outgrows that, a database can take its place by providing the same `read()` and `update(fn)`. The equivalent tables:
+**Ruled on 28 Dec 2026: a small private database**, which replaces the 6 Dec ruling for the private intake repository. A repository keeps every old version of a file, so a person who closed their account would not really be deleted, and it takes one write at a time.
 
-```sql
-create table people (
-  id text primary key,                -- p_xxxxxxxx, random, public
-  email text not null unique,         -- lower-cased; private
-  name text not null default '',
-  credit boolean not null default false,
-  revoked boolean not null default false,
-  adult_confirmed_at timestamptz,
-  created_at timestamptz not null,
-  verified_at timestamptz not null
-);
-create table contributions (
-  id text primary key,                -- c_xxxxxxxx
-  email text not null,
-  person text references people(id) on delete cascade,
-  kind text not null check (kind in ('review','change','nominate','new-ladder','credential')),
-  ladder text,
-  issue integer,
-  units integer not null default 1,
-  name text not null default '',
-  credit boolean not null default false,
-  fp text,                            -- fingerprint for the copy check
-  flagged boolean not null default false,
-  status text not null check (status in ('pending','confirmed')),
-  created_at timestamptz not null,
-  recorded_at timestamptz not null,
-  confirmed_at timestamptz
-);
-```
+- The tables are drafted in [`db/accounts.sql`](../db/accounts.sql), for Postgres, as Supabase runs it. Nothing has been created.
+- Only First Rungs' own server reads or writes it. Every table has row security on and no policy, so a public key opens nothing. The server's key is a setting on the host and is never in this repository.
+- It is kept in First Rungs' own project, apart from the data of any other app.
+- Closing an account deletes the person, their keys and their verifications. Receipts and suggestions stay without a name. Backups hold the old copy until they expire.
+- `tests/accounts-db.test.mjs` fails if the receipts table gains a column.
+
+**Until it exists**, the switched-off code still reads and writes one JSON file, `people/store.json`, in the private repository `First-Rungs/intake` (`api/_people-store.js`). No real person's record should be put there now. The database takes its place by providing the same `read()` and `update(fn)`, or by replacing them.
 
 ## Cost
 
-$0. GitHub private repositories, Vercel functions on the existing plan, and Resend's free plan (3,000 emails a month, 100 a day) cover it. Past 100 emails a day, Resend Pro is $20 a month.
+**The database** costs from $25 a month on Supabase's Pro plan (checked 28 Dec 2026). The free plan pauses after a week without use and has no backups, so it suits only a trial. Everything else is $0: GitHub private repositories, Vercel functions on the existing plan, and Resend's free plan (3,000 emails a month, 100 a day) cover it. Past 100 emails a day, Resend Pro is $20 a month.
 
 ## Moving over what exists
 

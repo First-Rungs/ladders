@@ -290,6 +290,7 @@ Ruled by the maintainer on 28 Dec 2026, for v0.2 (section 19). Each replaces an 
 7. **Families use an app that has built in First Rungs.** Parent is not a First Rungs role and has no First Rungs account. Everything about a child is kept by the family's app. This replaces the plan for one First Rungs app with a parent side and a mentor side (5 and 6 Dec 2026, section 14).
 8. **Mentors sign with an account.** The First Rungs mentor app requires one. This replaces "It MUST NOT require an account" (section 10) and, for mentors, contributors and maintainers, the 6 Dec 2026 ruling that there are no accounts ([PEOPLE.md](PEOPLE.md)).
 9. **First Rungs keeps a receipt for each signed check:** the mentor's account, the day and a fingerprint. This replaces decision 2 only in part: requests and records still never touch a First Rungs server, and the receipt does.
+10. **Accounts and receipts are kept in a small private database,** not in the private intake repository (ruled 6 Dec 2026). See [PEOPLE.md](PEOPLE.md#where-the-data-lives).
 
 ## 16. Open questions
 

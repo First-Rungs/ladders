@@ -23,7 +23,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 
 ## What is left, in build order
 
-1. **One private store for accounts, receipts, suggestions and decisions** (C, 4, 8): today they live in one browser. Until it exists, no receipt is real and a maintainer cannot see what another person suggested.
+1. **One private store for accounts, receipts, suggestions and decisions** (C, 4, 8): today they live in one browser. Ruled on 28 Dec 2026: a small private database, with its tables drafted in `db/accounts.sql`. Until it exists, no receipt is real and a maintainer cannot see what another person suggested.
 2. **Open the pull request** (8): the text and files are ready; a person presses the button that opens it, and a person merges it.
 3. **A hazard level and safety lines for the public ways to climb** (3), so that a verified Reviewer can sign them off and rungs with a safety line can have some.
 4. **The live screen for verifying** (9). The server side and the tool exist.
