@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4 (28 Dec 2026)
+- Credential mapping: Certified Professional in Rangeland Management moves from rung 100 to 90. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.3 (28 Dec 2026)
 
 - Scope and the FFT2 crosswalk note: wildland fire as a career now belongs to the new Wildland Fire field ladder (`wildland-fire`), not Forestry. No can-do changed.

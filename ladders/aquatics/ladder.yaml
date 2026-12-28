@@ -3,7 +3,7 @@ name: Swimming and Aquatics
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: swimming
 summary: >
   Keeping people safe in and around water, from first comfort in a pool and the
@@ -129,6 +129,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.redcross.org/take-a-class/safety-training-for-swim-coaches
     note: A coach's water safety course, required with current CPR for USA Swimming coach members; coaching itself belongs to the Coaching ladder. Its in-water assists go a little past rung 30, like the Lifesaving merit badge. A proposal until a maintainer confirms it.
+  - credential: Mile Swim BSA award
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/awards/awards-central/mile-swim
+    note: A swim of a mile or more, trained for and supervised by a qualified Scouting aquatics instructor. It goes past the swim test at rung 20 and shows endurance only, so rung 30's rescue and CPR can-dos need their own evidence. A proposal until a maintainer confirms it.
   - credential: Lifeguarding (with First Aid, CPR and AED)
     issuer: American Red Cross
     rung: 40
@@ -149,11 +154,6 @@ credential_crosswalk:
     rung: 40
     url: https://www.scouting.org/merit-badges/canoeing/
     note: Opened in review. Needs the swimmer test first and covers Safety Afloat, capsize and re-entry and paddling strokes, plus canoe rescues of other paddlers that go past the light paddling can-do at this rung. A proposal until a maintainer confirms it.
-  - credential: Mile Swim BSA award
-    issuer: Scouting America
-    rung: 40
-    url: https://www.scouting.org/awards/awards-central/mile-swim
-    note: Opened in review. A swim of a mile or more, trained for and supervised by a qualified Scouting aquatics instructor; fits the endurance a working lifeguard keeps. A proposal until a maintainer confirms it.
   - credential: Water Safety Instructor (WSI)
     issuer: American Red Cross
     rung: 50
@@ -174,11 +174,6 @@ credential_crosswalk:
     rung: 80
     url: https://www.redcross.org/content/dam/redcross/training-services/course-fact-sheets/Lifeguarding-Instructor-Course-Fact-Sheet.pdf
     note: Requires current Lifeguarding certification; valid for two years; has its own minimum age. A proposal until the Red Cross or a maintainer confirms it.
-  - credential: First Aid, CPR and AED Instructor
-    issuer: American Red Cross
-    rung: 80
-    url: https://www.redcross.org/take-a-class/instructor-training
-    note: A YMCA association lists it with Lifeguard Instructor among its aquatic certification classes. A proposal until a maintainer confirms it.
   - credential: Instructor Trainer (Lifeguarding or Water Safety)
     issuer: American Red Cross
     rung: 100

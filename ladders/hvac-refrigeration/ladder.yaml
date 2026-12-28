@@ -3,7 +3,7 @@ name: HVAC and Refrigeration
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Installing, servicing and designing the systems that heat, cool, ventilate
   and refrigerate buildings and food: from reading a thermostat and tracing
@@ -184,6 +184,11 @@ credential_crosswalk:
     rung: 50
     url: https://www.skillsusa.org/
     note: About this rung for a competitor. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: HVACR Levels 1 and 2
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/craft-catalog/hvacr/
+    note: About this rung; classroom levels, and fault finding starts in Level 3. Proposal until the issuer or a maintainer confirms.
   - credential: EPA Section 608 Technician Certification, Universal (Types I, II and III)
     issuer: U.S. Environmental Protection Agency (through EPA-approved certifying organizations)
     rung: 60
@@ -194,11 +199,11 @@ credential_crosswalk:
     rung: 60
     url: https://natex.org/technician/take-an-exam/nate-certificates-and-certification-exams
     note: About this rung; designed for technicians with six to twelve months in the field. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: HVACR Levels 1 and 2
-    issuer: NCCER
+  - credential: Certified Assistant Refrigeration Operator (CARO), industrial path
+    issuer: Refrigerating Engineers and Technicians Association (RETA)
     rung: 60
-    url: https://www.nccer.org/craft-catalog/hvacr/
-    note: About this rung. Proposal until the issuer or a maintainer confirms.
+    url: https://www.onetonline.org/link/certinfo/7305-A
+    note: About this rung on the industrial refrigeration path; the assistant level, before the work done alone at rung 70. RETA's own site refuses scripted checks, so the O*NET certification record is linked. Proposal until the issuer or a maintainer confirms.
   - credential: Heating and Air-Conditioner Installer-Servicer (RAPIDS 0637) registered apprenticeship, completion
     issuer: U.S. Department of Labor (Registered Apprenticeship)
     rung: 70
@@ -229,11 +234,11 @@ credential_crosswalk:
     rung: 70
     url: https://www.nccer.org/craft-catalog/hvacr/
     note: About this rung; a training record (with a journey-level assessment available), not a license on its own. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Assistant Refrigeration Operator (CARO), industrial path
+  - credential: Certified Industrial Refrigeration Operator (CIRO), industrial path
     issuer: Refrigerating Engineers and Technicians Association (RETA)
     rung: 70
-    url: https://www.onetonline.org/link/certinfo/7305-A
-    note: About this rung on the industrial refrigeration path. RETA's own site refuses scripted checks, so the O*NET certification record is linked. Proposal until the issuer or a maintainer confirms.
+    url: https://www.onetonline.org/link/certinfo/7306-A
+    note: About this rung on the industrial refrigeration path, where a can-do covers running a plant by its written procedures. The O*NET certification record is linked, because RETA's own rules were not found. Proposal until the issuer or a maintainer confirms.
   - credential: HVACR journeyman license (Maryland, an example of a state journey license)
     issuer: Maryland Department of Labor, State Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors
     rung: 80
@@ -259,11 +264,6 @@ credential_crosswalk:
     rung: 90
     url: https://escogroup.org/Certifications/MasterSpecialist.aspx
     note: About this rung; needs at least three years in the field, a related professional-level written certification and a hands-on performance examination. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Industrial Refrigeration Operator (CIRO), industrial path
-    issuer: Refrigerating Engineers and Technicians Association (RETA)
-    rung: 90
-    url: https://www.onetonline.org/link/certinfo/7306-A
-    note: About this rung on the industrial refrigeration path. Proposal until the issuer or a maintainer confirms.
   - credential: Kälteanlagenbauermeister/Kälteanlagenbauermeisterin (master refrigeration system installer)
     issuer: German chambers of crafts (Handwerkskammern)
     rung: 100
