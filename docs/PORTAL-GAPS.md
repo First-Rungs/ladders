@@ -12,7 +12,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 | 4 | Needs a change, and something is missing | **Part** | `site/portal/improve.js`, `api/_portal.js` | AI wording is tested with a stand-in; no real model call has been made. A missing item is kept only in the preview |
 | 5 | The queue | **Yes** | `site/portal/rules.js` | Progress stays on one phone |
 | 6 | Sign-off records | **Part** | `site/portal/rules.js` | Live records are lines in issues, not yet read back |
-| 7 | Where it goes | **Part** | `api/_portal.js` | Reviews of credentials and ways to climb go to the private intake, because the public review form knows only can-dos |
+| 7 | Where it goes | **Part** | `api/_portal.js` | Reviews of credentials and ways to climb go to the private intake. The public review form now takes ways to climb, but the app does not send them there yet, and it has no place for credentials |
 | 8 | Ladder Maintainer's view | **Preview only** | `site/portal/decide.js`, pull request text `api/_portal-change.js` | A shared store for suggestions and decisions, and opening the pull request on GitHub |
 | 9 | Lead Maintainer's view | **Part** | Screens `site/portal/decide.js`, preview only. Verifying `api/_portal-people.js` and the tool `tools/people.mjs`, live and switched off | The live screen for verifying |
 | 10 | Invitations to Improve | **No** | | A link per field that credits the inviter |
@@ -36,5 +36,6 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 - "The rungs learners climb most" has no data behind it; the lowest rungs come first instead.
 - In live mode the page shows a verified Reviewer the Contributor's wording until the server answers. The server's answer is the one kept.
 - The review form accepts five sends in ten minutes from one visitor and forty an hour site-wide. A live app needs its own allowance, or answers will wait on the phone.
+- A suggested way to climb gets its ID from its name. If one with the same name was removed before, a person has to choose another name, because an ID is never reused and the app cannot see removed ones.
 - A change too long for the public review form (2,000 characters) goes whole to the private intake, for a person to file.
 - The demo store is the function's memory and empties when the deployment restarts. The phone keeps its own copy.
