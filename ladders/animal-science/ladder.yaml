@@ -3,7 +3,7 @@ name: Animal Science
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: animal-science
 summary: >
   The science of the animals people keep: how their bodies are built and work,
@@ -102,6 +102,11 @@ credential_crosswalk:
     rung: 30
     url: https://www.ffa.org/sae/
     note: About rung 30 for a first-year animal project with complete records; a research-type SAE in animal systems with an approved study shows rung 40. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Livestock Evaluation CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 30
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    note: About the evaluation knowledge that starts at rung 25 (evaluating and selecting market and breeding animals and defending the decisions). It sits lower here than on Livestock and Ranching, because rung 50 here is a season on a research team. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: FFA Agriscience Fair, Animal Systems category
     issuer: National FFA Organization
     rung: 40
@@ -112,11 +117,6 @@ credential_crosswalk:
     rung: 50
     url: https://www.ffa.org/participate/cdes/veterinary-science/
     note: About this rung's anatomy and physiology knowledge (the event tests small and large animal anatomy and physiology, animal identification, health and safety, terminology and veterinary math, with a team scenario). Clinical procedures in the event belong to Veterinary Medicine; the research can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
-  - credential: FFA Livestock Evaluation CDE (state-level placing)
-    issuer: National FFA Organization
-    rung: 50
-    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
-    note: About the evaluation knowledge behind rungs 25 to 50 (evaluating and selecting market and breeding animals and defending the decisions), as on Livestock and Ranching 50. The research can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Regeneron International Science and Engineering Fair, Animal Sciences category (finalist)
     issuer: Society for Science
     rung: 60
@@ -172,7 +172,7 @@ sources:
   - title: Livestock Evaluation Career Development Event
     publisher: National FFA Organization
     url: https://www.ffa.org/participate/cdes/livestock-evaluation/
-    used_for: rungs 25 and 50 (evaluating animals for a purpose and defending decisions)
+    used_for: rungs 25 and 30 (evaluating animals for a purpose and defending decisions)
   - title: Supervised Agricultural Experience resources
     publisher: National FFA Organization
     url: https://www.ffa.org/sae/

@@ -1,5 +1,9 @@
 # Changelog — Animal Science
 
+## 1.0.1 — 28 Dec 2026
+
+- Credential mapping: the FFA Livestock Evaluation CDE (state-level placing) moves from rung 50 to 30, because rung 50 is a season on a research team. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Animal Science field ladder, rungs 0 to 100 with finer rungs 5, 15, 25 and 35 (rung 35 is a Safety Gate for collecting data from animals and working at an animal science lab bench, following the Livestock and Ranching and Animal Training and Care rung 35 patterns for animals and the Biology rung 35 pattern for labs), 66 can-dos. 100 is a highly capable animal scientist at the start of a career, at thesis master's depth, who practises at the standard of a Professional Animal Scientist, adds original research and leads its use. Status draft until an animal science faculty member and an Extension specialist review it.

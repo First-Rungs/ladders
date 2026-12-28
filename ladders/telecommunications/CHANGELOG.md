@@ -1,5 +1,9 @@
 # Changelog — Telecommunications and Low-Voltage Systems
 
+## 1.0.3 — 28 Dec 2026
+
+- Credential mapping: the Digital Technology merit badge moves from rung 30 to 5, because it does not cover the fiber and building systems at rung 30. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 — 27 Dec 2026
 
 - Scope: locks, keys, safes, electrified door locks and stand-alone access control at the door now point to the new Locksmithing field ladder. No can-do changed.

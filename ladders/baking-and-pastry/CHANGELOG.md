@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (28 Dec 2026)
+
+- Credential mapping: the Cooking merit badge moves from rung 40 to 20, because it is a general cooking badge and rung 40 is baking in quantity by weight. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 
 - Text fix: the source title "Fact Sheet #58, child labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.

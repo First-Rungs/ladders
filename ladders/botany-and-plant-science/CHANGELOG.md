@@ -1,5 +1,9 @@
 # Changelog — Botany and Plant Science
 
+## 1.0.2 — 28 Dec 2026
+
+- Credential mapping: the Regeneron ISEF finalist award in Plant Sciences moves from rung 70 to 60, because rung 70 is a trusted field or lab technician. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
