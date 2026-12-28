@@ -6,7 +6,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { runChecks } from '../tools/check.mjs';
+import { runChecks, voiceProblems } from '../tools/check.mjs';
+import { checkWays } from '../tools/ways-to-climb.mjs';
 import { prepareChange, linesChanged } from '../api/_portal-change.js';
 import { loadLadder } from '../api/_portal.js';
 import { credentialCards, rungKey } from '../site/portal/rules.js';
@@ -34,10 +35,11 @@ sets['building-inspection'] = [{ pid: 'g1', verdict: 'change', kind: 'can-do', i
 const out = Object.fromEntries(Object.entries(sets).map(([id, ps]) => [id, prepareChange(id, ps, { now })]));
 
 test('every kind of accepted change makes files that pass the repository\'s own checks', () => {
-  const dir = mkTmp('fr-change-'); fs.cpSync(path.join(ROOT, 'ladders'), path.join(dir, 'ladders'), { recursive: true });
+  const dir = mkTmp('fr-change-'); for (const d of ['ladders', 'ways-to-climb']) fs.cpSync(path.join(ROOT, d), path.join(dir, d), { recursive: true });
   const before = new Set(runChecks(path.join(dir, 'ladders')).errors.map((e) => JSON.stringify(e)));
   for (const [id, r] of Object.entries(out)) { assert.ok(!r.error, `${id}: ${r.error}`); assert.deepEqual([id, r.left_out, r.problems], [id, [], []]); for (const f of r.files) fs.writeFileSync(path.join(dir, f.path), f.after); }
   assert.deepEqual(runChecks(path.join(dir, 'ladders')).errors.filter((e) => !before.has(JSON.stringify(e))), []);
+  assert.deepEqual(checkWays(dir, (t) => voiceProblems(t, { kind: 'code' })), []);
 });
 test('only the lines that change differ, and the change says what it holds', () => {
   const r = out['skiing-field'], rung = r.files.find((f) => f.path.includes('/rungs/'));
@@ -87,4 +89,43 @@ test('a mentor\'s words cannot call a person, open a tag, close an issue or name
 test('a second pull request builds on the first one the preview pretended to merge', () => {
   const one = prepareChange('skiing', [add(L2)], { now }), two = prepareChange('skiing', [{ pid: 't', verdict: 'change', kind: 'can-do', id: cds(L2)[0].id, edit: { part: 'text', after: 'Can t.' } }], { now, base: [add(L2)] });
   assert.equal(two.version, one.version.replace(/\d+$/, (n) => Number(n) + 1));
+});
+
+// ---------- the published ways to climb ----------
+const wayFileOf = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'ways-to-climb', `${id}.json`), 'utf8')).ways;
+const inCopy = (r) => {
+  const dir = mkTmp('fr-ways-'); for (const d of ['ladders', 'ways-to-climb']) fs.cpSync(path.join(ROOT, d), path.join(dir, d), { recursive: true });
+  for (const f of r.files) fs.writeFileSync(path.join(dir, f.path), f.after);
+  return checkWays(dir, (t) => voiceProblems(t, { kind: 'code' }));
+};
+const newWay = (rung) => ({ kind: 'way', rung, risk: 'no', name: 'Snow Words: a "Card" Game', what: 'The learner makes a set of cards.', time: 'a weekend', steps: ['Write ten words', 'Play it with the family'] });
+test('ways to climb: every kind of change passes the checks, touches one file and leaves the ladder\'s version alone', () => {
+  const ws = wayFileOf('skiing-field'), open = L1.rungs.filter((r) => !(r.safety || []).length), to = open.find((r) => r.rung !== ws[2].helps[0].rung);
+  const r = prepareChange('skiing-field', [{ pid: 'a', verdict: 'change', kind: 'way', id: ws[0].id, edit: { part: 'steps.0.do.1', before: ws[0].steps[0].do[1], after: 'Say it aloud' }, note: 'Shorter, unlike fr-secret-draft-9.' },
+    { pid: 'b', verdict: 'remove', kind: 'way', id: ws[1].id }, { pid: 'c', verdict: 'move', kind: 'way', id: ws[2].id, to_rung: String(to.rung) }, { pid: 'd', verdict: 'add', add: newWay(String(open[0].rung)) }], { now });
+  assert.deepEqual([r.done, r.left_out, r.problems], [['a', 'b', 'c', 'd'], [], []]); assert.deepEqual(r.files.map((f) => f.path), ['ways-to-climb/skiing-field.json']); assert.deepEqual(inCopy(r), []);
+  assert.equal(r.version, L1.ladder.version); assert.match(r.body, /None\. Ways to climb are guidance/); assert.ok(!r.body.includes('fr-secret')); assert.doesNotMatch(r.title, /\d\.\d/);
+  const now2 = JSON.parse(r.files[0].after); assert.equal(now2.status, 'draft'); assert.equal(now2.ways.length, ws.length); assert.equal(now2.ways.at(-1).id, 'fr-skiing-field-snow-words-a-card-game');
+});
+test('ways to climb: a ladder without a file gets one; a rung with a safety line, a risk, a stale edit or a used name is refused', () => {
+  const none = [L4, L5].flatMap((L) => L.rungs.filter((r) => !(r.safety || []).length).map((r) => [L.ladder.id, String(r.rung)]))[0];
+  if (none) { const r = prepareChange(none[0], [{ pid: 'a', verdict: 'add', add: newWay(none[1]) }], { now }); assert.equal(r.files[0].isNew, true); assert.deepEqual(inCopy(r), []); }
+  const w = wayFileOf('skiing-field')[0], gated = String(L1.rungs.find((r) => (r.safety || []).length).rung), open = String(L1.rungs.find((r) => !(r.safety || []).length).rung), say = (p) => prepareChange('skiing-field', [{ pid: 'x', kind: 'way', id: w.id, ...p }], { now }).error;
+  assert.match(say({ verdict: 'move', to_rung: gated }), /safety line/); assert.match(say({ verdict: 'add', add: newWay(gated) }), /safety line/); assert.match(say({ verdict: 'add', add: { ...newWay(open), risk: 'yes' } }), /review first/);
+  assert.match(say({ verdict: 'change', edit: { part: 'name', before: 'Old', after: 'New' } }), /reworded/); assert.match(say({ verdict: 'change', edit: { part: 'helps', after: 'x' } }), /does not exist/);
+  assert.match(say({ verdict: 'change', edit: { part: 'steps.99.name', after: 'x' } }), /does not exist/); assert.match(say({ verdict: 'add', add: { ...newWay(open), steps: undefined } }), /needs its steps/);
+  const two = prepareChange('skiing-field', [{ pid: '1', verdict: 'add', add: newWay(open) }, { pid: '2', verdict: 'add', add: newWay(open) }], { now }); assert.deepEqual(two.left_out.map((x) => x.pid), ['2']);
+});
+test('a can-do that leaves its rung is taken off the ways to climb that name it, on every ladder; a rung that gains a safety line loses its activities', () => {
+  const named = (id, rung) => new Set(fs.readdirSync(path.join(ROOT, 'ways-to-climb')).flatMap((f) => wayFileOf(f.slice(0, -5))).flatMap((w) => w.helps.filter((h) => h.ladder === id && String(h.rung) === String(rung)).flatMap((h) => h.can_dos)));
+  const L = L3, c = cds(L).find((x) => !(x.r.safety || []).length && named('baking-and-pastry', x.r.rung).has(x.id));
+  const r = prepareChange('baking-and-pastry', [{ pid: 'r', verdict: 'remove', kind: 'can-do', id: c.id }], { now }); assert.deepEqual(inCopy(r), []);
+  assert.match(r.body, /no longer names? a can-do that left its rung/); assert.ok(r.files.filter((f) => f.path.startsWith('ways-to-climb/')).every((f) => !f.after.includes(`"${c.id}"`)));
+  const g = prepareChange('baking-and-pastry', [{ pid: 'g', verdict: 'add', hazard: true, add: { ...add(L).add, rung: String(c.r.rung), risk: 'yes', gate: 'An adult is beside them.' } }], { now });
+  assert.deepEqual([g.problems, inCopy(g)], [[], []]); assert.match(g.body, /Taken off a rung that now has a safety line/);
+  const on = (f) => JSON.parse(f).ways.filter((w) => w.helps.some((h) => h.ladder === 'baking-and-pastry' && String(h.rung) === String(c.r.rung))), file = g.files.find((f) => f.path === 'ways-to-climb/baking-and-pastry.json');
+  assert.ok(on(file.before).length > 0); assert.equal(on(file.after).length, 0);
+  // One that also helps with another ladder is kept, in that ladder's file.
+  const both = wayFileOf('baking-and-pastry').find((w) => w.helps.length > 1 && w.helps[0].rung === c.r.rung && w.helps.every((h, i) => !i || h.ladder !== 'baking-and-pastry'));
+  if (both) assert.ok(g.files.some((f) => f.path === `ways-to-climb/${both.helps[1].ladder}.json` && !f.isNew && f.after.includes(both.id)));
 });

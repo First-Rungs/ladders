@@ -8,11 +8,11 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 | B | Check | **Yes** | `site/portal/check.js`, protocol in `site/app/protocol.js` | Real checks wait for a separate decision. The family's app in the preview is a stand-in, `site/portal/family.js` |
 | 1 | Who | **Yes** | Rules `site/portal/rules.js`, levels `api/_portal.js` | Nobody is verified yet |
 | 2 | Getting in | **Part** | `api/_portal-people.js` | No email has been sent. A signed-in person cannot change their profile yet |
-| 3 | The four cards | **Yes** for can-dos and credentials. **Preview only** for ways to climb and routines | `site/portal/core.js`, 28 marked samples in `site/portal/samples.json` | The published drafts in `ways-to-climb/` ([WAYS-TO-CLIMB.md](WAYS-TO-CLIMB.md)) are not cards yet, and private drafts are not shown anywhere |
+| 3 | The four cards | **Yes** for can-dos, credentials and ways to climb. **Preview only** for routines | `site/portal/core.js`, the public drafts in `ways-to-climb/`, 8 marked sample routines in `site/portal/samples.json` | A hazard level and safety lines in the public files, without which no way to climb can be signed off. First Rungs has no routines yet |
 | 4 | Needs a change, and something is missing | **Part** | `site/portal/improve.js`, `api/_portal.js` | AI wording is tested with a stand-in; no real model call has been made. A missing item is kept only in the preview |
 | 5 | The queue | **Yes** | `site/portal/rules.js` | Progress stays on one phone |
 | 6 | Sign-off records | **Part** | `site/portal/rules.js` | Live records are lines in issues, not yet read back |
-| 7 | Where it goes | **Part** | `api/_portal.js` | Live mode cannot read private drafts yet. Credential reviews go to the private intake, because the public review form knows only can-dos |
+| 7 | Where it goes | **Part** | `api/_portal.js` | Reviews of credentials and ways to climb go to the private intake, because the public review form knows only can-dos |
 | 8 | Ladder Maintainer's view | **Preview only** | `site/portal/decide.js`, pull request text `api/_portal-change.js` | A shared store for suggestions and decisions, and opening the pull request on GitHub |
 | 9 | Lead Maintainer's view | **Part** | Screens `site/portal/decide.js`, preview only. Verifying `api/_portal-people.js` and the tool `tools/people.mjs`, live and switched off | The live screen for verifying |
 | 10 | Invitations to Improve | **No** | | A link per field that credits the inviter |
@@ -24,13 +24,12 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 
 1. **One private store for suggestions and decisions** (4, 8): today they live in one browser. Until it exists, a maintainer cannot see what another person suggested.
 2. **Open the pull request** (8): the text and files are ready; a person presses the button that opens it, and a person merges it.
-3. **Read private drafts after sign-in** (3, 7), so that ways to climb and routines can be real.
+3. **A hazard level and safety lines for the public ways to climb** (3), so that a verified Reviewer can sign them off and rungs with a safety line can have some.
 4. **The live screen for verifying** (9). The server side and the tool exist.
 5. **Invitations** (10), then **the badge** (11).
 
 ## Known limits
 
-- A prepared pull request does not look at `ways-to-climb/`. Moving a can-do that an activity names, or adding a Safety Gate to a rung that lists one, fails `npm run check` until a person updates the activity.
 - Signing needs a browser from about 2025 or later (Ed25519). An older phone is told to update.
 - The mentor's key lives in one browser. A mentor who changes phones signs with a new key, and the family's app asks the parent to accept them again.
 - A mentor's name on a check is what they typed. The parent knows who they asked; the app does not prove it.

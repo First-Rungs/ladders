@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { isKnownLadder } from './_guard.js';
-import { credentialCards, isHazardous, nextId, rungKey, rungNumber, rungProblems } from '../site/portal/rules.js';
+import { credentialCards, holdsWays, isHazardous, movedHelps, newWay, nextId, openHelps, riskyWay, rungKey, rungNumber, rungProblems, setStep, wayId } from '../site/portal/rules.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const one = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
@@ -73,6 +73,65 @@ function addMention(body, heading, id, text, label = '') {
   return body.slice(0, from) + before + (last ? (before.endsWith('\n') ? '' : '\n') : before ? '\n\n' : '\n') + line + section.slice(at).replace(last ? /^$/ : /^\n?/, '') + body.slice(end);
 }
 
+// ---------- the ways to climb (docs/WAYS-TO-CLIMB.md) ----------
+const wayFile = (id) => `ways-to-climb/${id}.json`;
+const asJson = (x) => `${JSON.stringify(x, null, 1)}\n`;
+const waysIn = (text) => JSON.parse(text).ways;
+// Every file with an activity that helps with a rung of this ladder. One activity may help with several ladders.
+const helpers = new Map(); // root → ladder → [path, text]
+function waysNaming(id, root) {
+  if (!helpers.has(root)) {
+    const by = new Map(), dir = path.join(root, 'ways-to-climb');
+    for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort() : []) {
+      const text = fs.readFileSync(path.join(dir, f), 'utf8');
+      for (const l of new Set(waysIn(text).flatMap((w) => w.helps.map((h) => h.ladder)))) by.set(l, [...(by.get(l) || []), [`ways-to-climb/${f}`, text]]);
+    }
+    helpers.set(root, by);
+  }
+  return helpers.get(root).get(id) || [];
+}
+// A can-do that moved or was retired is no longer on the rung an activity helps with, so the activity stops naming it.
+// Returns how many activities changed.
+function dropGoneCanDos(id, files, rungs, ladder) {
+  let n = 0;
+  for (const [file, text] of [...files].filter(([f]) => f.startsWith('ways-to-climb/'))) {
+    const data = JSON.parse(text); let hit = false;
+    for (const w of data.ways) {
+      let gone = false;
+      for (const h of w.helps.filter((x) => x.ladder === id)) {
+        const r = rungs.find((x) => rungKey(ladder, x) === String(h.rung)), keep = h.can_dos.filter((c) => (r?.can_dos || []).some((x) => x.id === c));
+        if (keep.length < h.can_dos.length) { h.can_dos = keep; gone = true; }
+      }
+      if (gone) { n += 1; hit = true; }
+    }
+    if (hit) files.set(file, asJson(data));
+  }
+  return n;
+}
+// Nothing is listed on a rung with a safety line before a review, so a rung that gains one loses its activities
+// (docs/WAYS-TO-CLIMB.md). One that also helps with another rung stays there, in the file of its first rung.
+// Returns the names of those that changed.
+function clearGatedRungs(files, root, { ladder, rungs }) {
+  const names = [], homeless = [];
+  for (const [file, text] of [...files].filter(([f]) => f.startsWith('ways-to-climb/'))) {
+    const data = JSON.parse(text), had = names.length;
+    data.ways = data.ways.filter((w) => {
+      const helps = openHelps(w.helps, ladder, rungs); if (helps.length === w.helps.length) return true;
+      names.push(w.name); if (!helps.length) return false;
+      w.helps = helps.sort((x, y) => (y.ladder === data.ladder) - (x.ladder === data.ladder));
+      if (helps[0].ladder === data.ladder) return true;
+      homeless.push(w); return false;
+    });
+    if (names.length > had) files.set(file, asJson(data));
+  }
+  for (const w of homeless) {
+    const id = w.helps[0].ladder, file = wayFile(id), disk = path.join(root, file);
+    const data = files.has(file) ? JSON.parse(files.get(file)) : fs.existsSync(disk) ? JSON.parse(fs.readFileSync(disk, 'utf8')) : { ladder: id, status: 'draft', ways: [] };
+    data.ways.push(w); files.set(file, asJson(data));
+  }
+  return names;
+}
+
 // ---------- a ladder's files ----------
 export function readFiles(id, root = ROOT) {
   if (!isKnownLadder(id)) return null;
@@ -81,6 +140,7 @@ export function readFiles(id, root = ROOT) {
   ['ladder.yaml', 'CHANGELOG.md', 'rescale-map.csv'].forEach(add);
   if (!files.size) return null;
   if (fs.existsSync(path.join(dir, 'rungs'))) for (const f of fs.readdirSync(path.join(dir, 'rungs')).sort()) if (f.endsWith('.md')) add(`rungs/${f}`);
+  for (const [f, text] of waysNaming(id, root)) files.set(f, text);
   return files;
 }
 const docOf = (id, files) => ({
@@ -94,7 +154,7 @@ const csv = (s) => (/[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
 const day = (now) => new Date(now).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).replace('Sept', 'Sep');
 // Text from the app ends up in a public pull request: it cannot call a person, open a tag or close an issue.
 const PRIVATE_ID = /\bfr-[a-z0-9-]+-\d+\b/gi;
-const safe = (s) => one(s).replace(PRIVATE_ID, '(a private draft)').replace(/@/g, '@\u200b').replace(/</g, '&lt;').replace(/#(?=\d)/g, '#\u200b');
+const scrub = (s, published) => one(s).replace(PRIVATE_ID, (id) => (published.has(id) ? id : '(a private draft)')).replace(/@/g, '@\u200b').replace(/</g, '&lt;').replace(/#(?=\d)/g, '#\u200b');
 const LEVEL = { contributor: 'a Contributor', reviewer: 'a verified Reviewer', maintainer: 'a Ladder Maintainer' };
 
 // Applies one proposal to `files`. Returns { line } for the changelog, or throws with a reason a person can read.
@@ -138,7 +198,28 @@ function applyOne(id, files, given, ctx) {
     insert(to, { ...c, id: fresh }, own); renamed.set(first, fresh);
     return { line: `Moved \`${p.id}\` from ${name(r)} to ${name(to)}, where it is \`${fresh}\`${own.length ? ', with its safety lines' : ''}.` };
   }
-  if (kind !== 'credential') throw new Error('Changes to ways to climb and routines are not prepared here yet. A person makes them by hand.');
+  if (kind === 'way') {
+    const file = wayFile(id), data = files.has(file) ? JSON.parse(files.get(file)) : { ladder: id, status: 'draft', ways: [] }, put = (line) => { files.set(file, asJson(data)); return { line }; };
+    const open = (r) => { if (!holdsWays(r)) throw new Error('That rung has a safety line, so no way to climb is listed there before a review.'); return r; };
+    if (p.verdict === 'add') {
+      const r = open(at(p.add.rung));
+      if (riskyWay(p)) throw new Error('A way to climb that may carry a real risk needs a review first.');
+      if (!p.add.time || !p.add.steps?.length) throw new Error('It needs its steps and how long it takes.');
+      const fresh = wayId(id, p.add.name);
+      if (data.ways.some((w) => w.id === fresh)) throw new Error('This ladder already has a way to climb with that name.');
+      data.ways.push(newWay(fresh, ladder, p.add)); return put(`Added the way to climb "${one(p.add.name)}" at ${name(r)}.`);
+    }
+    const i = data.ways.findIndex((w) => w.id === p.id), w = data.ways[i]; if (!w) throw new Error('That way to climb is no longer on this ladder.');
+    if (p.verdict === 'remove') { data.ways.splice(i, 1); return put(`Removed the way to climb "${w.name}".`); }
+    if (p.verdict === 'move') { const to = open(at(p.to_rung)), from = at(w.helps[0].rung); if (to === from) throw new Error('It is already on that rung.'); w.helps = movedHelps(w.helps, ladder.size === 'skill' ? to.slug : to.rung); return put(`Moved the way to climb "${w.name}" from ${name(from)} to ${name(to)}.`); }
+    if (!p.edit) throw new Error('This suggestion has no new wording yet. Write it first.');
+    const { part } = p.edit, m = /^steps\.(\d+)\.(?:name|do\.(\d+))$/.exec(part), key = { name: 'name', what: 'summary', time: 'time' }[part], step = m && w.steps[m[1]], old = w.name;
+    const was = m ? (m[2] === undefined ? step?.name : step?.do[m[2]]) : key && w[key]; if (was === undefined || was === null) throw new Error('That part of the way to climb does not exist.');
+    stale(was);
+    if (m) setStep(w.steps, part, one(p.edit.after)); else w[key] = one(p.edit.after);
+    return put(`Reworded ${m ? `step ${Number(m[1]) + 1}` : { name: 'the name', what: 'the summary', time: 'the time' }[part]} of the way to climb "${old}".`);
+  }
+  if (kind !== 'credential') throw new Error('First Rungs has no file for routines yet. A person makes this change by hand.');
   let src = files.get(head);
   if (p.verdict === 'add') {
     const r = at(p.add.rung);
@@ -185,43 +266,47 @@ export function prepareChange(ladderId, proposals, { now = Date.now(), root = RO
   if (base.length) for (const f of prepareChange(ladderId, base, { now, root }).files || []) original.set(f.path, f.after);
   const start = docOf(ladderId, original);
   let files = new Map(original), ctx = { renamed: new Map(), reworded: new Set(), creds: credentialCards(start.ladder, start.rungs).map((c) => c.id) };
-  const lines = [], done = [], left_out = []; let level = -1;
+  const kindOf = (p) => (p.verdict === 'add' ? p.add?.kind : p.kind);
+  const lines = [], done = [], left_out = []; let level = -1; // stays -1 when only ways to climb change: they are not part of the standard
   for (const p of proposals) {
     const attempt = new Map(files), next = { renamed: new Map(ctx.renamed), reworded: new Set(ctx.reworded), creds: [...ctx.creds] };
     try {
       const { line } = applyOne(ladderId, attempt, p, next);
       files = attempt; ctx = next; lines.push(line); done.push(p);
-      level = Math.max(level, (p.verdict === 'add' ? p.add.kind : p.kind) === 'can-do' ? BUMP[p.verdict] : 0);
+      if (kindOf(p) !== 'way') level = Math.max(level, kindOf(p) === 'can-do' ? BUMP[p.verdict] : 0);
     } catch (e) { left_out.push({ pid: p.pid, why: e.message }); }
   }
   const { renamed, reworded } = ctx;
   if (!done.length) return { error: left_out[0]?.why || 'There is nothing to prepare.', left_out };
   const head = `ladders/${ladderId}/ladder.yaml`, log = `ladders/${ladderId}/CHANGELOG.md`, map = `ladders/${ladderId}/rescale-map.csv`;
-  const old = YAML.parse(original.get(head)), version = bumped(old.version, level);
-  files.set(head, setScalar(files.get(head), ['version'], version));
+  const old = YAML.parse(original.get(head)), version = level < 0 ? old.version : bumped(old.version, level);
+  if (level >= 0) files.set(head, setScalar(files.get(head), ['version'], version));
   // A new major version says where every earlier can-do went, so that nobody's record is lost (docs/FEED.md).
   if (level === 2) {
     const ids = docOf(ladderId, original).rungs.flatMap((r) => (r.can_dos || []).map((c) => c.id));
     files.set(map, `old_id,new_id,wording\n${ids.map((x) => [x, renamed.get(x) || x, renamed.get(x) === 'retired' ? 'retired' : `${reworded.has(x) ? 'reworded' : 'unchanged'}${renamed.has(x) ? ' (moved to another rung)' : ''}`].map(csv).join(',')).join('\n')}\n`);
   }
-  const entry = `## ${version} (${day(now)})\n${lines.map((l) => `- ${l}`).join('\n')}\n- Suggested in the review portal and accepted by a person.\n\n`;
+  const inLadder = lines.filter((l, i) => kindOf(done[i]) !== 'way');
+  const entry = `## ${version} (${day(now)})\n${inLadder.map((l) => `- ${l}`).join('\n')}\n- Suggested in the review portal and accepted by a person.\n\n`;
   const was = files.get(log) || '# Changelog\n\n';
-  files.set(log, /^## /m.test(was) ? was.replace(/^## /m, () => `${entry}## `) : `${was.trimEnd()}\n\n${entry}`);
-  const bump = ['Patch: wording and notes only. If the meaning changes, say so here before merging.', 'Minor: a new can-do.', 'Major: a can-do ID is retired or moved. `rescale-map.csv` says where each one went.'][level];
+  if (level >= 0) files.set(log, /^## /m.test(was) ? was.replace(/^## /m, () => `${entry}## `) : `${was.trimEnd()}\n\n${entry}`);
+  const bump = ['Patch: wording and notes only. If the meaning changes, say so here before merging.', 'Minor: a new can-do.', 'Major: a can-do ID is retired or moved. `rescale-map.csv` says where each one went.'][level] || '';
+  const after = docOf(ladderId, files), dropped = dropGoneCanDos(ladderId, files, after.rungs, after.ladder), cleared = clearGatedRungs(files, root, after), ownIds = new Set([original, files].flatMap((m) => [...m]).filter(([f]) => f.startsWith('ways-to-climb/')).flatMap(([, t]) => waysIn(t).map((w) => w.id)));
+  const safe = (s) => scrub(s, ownIds);
   const reason = (p) => (p.note ? ` Reason: ${safe(p.note)}` : '');
   const who = (p) => `Suggested by ${p.credit && p.by ? `${safe(p.by)}, ` : ''}${LEVEL[p.level] || LEVEL.contributor}.`;
-  const doc = docOf(ladderId, files), wasDoc = new Set(rungProblems(start)), prose = [...files].filter(([f]) => f.includes('/rungs/')).map(([, t]) => split(t).body).join('\n');
+  const doc = after, wasDoc = new Set(rungProblems(start)), prose = [...files].filter(([f]) => f.includes('/rungs/')).map(([, t]) => split(t).body).join('\n');
   const safeLines = lines.map(safe), risky = done.filter((p) => p.verdict === 'add' && p.add.kind === 'can-do' && isHazardous(p) && !p.add.gate);
   const problems = [...rungProblems(doc).filter((x) => !wasDoc.has(x)), ...risky.map((p) => `"${one(p.add.text)}" may carry a real risk and has no Safety Gate.`),
     ...[...renamed.keys()].filter((x) => prose.includes(`\`${x}\``)).map((x) => `A rung page still names ${x}, which has moved or been retired.`)];
   // A gate's old words left on a page would contradict the new ones.
   for (const p of done) if (p.edit?.before && /^safety\./.test(p.edit.part) && prose.includes(one(p.edit.before))) problems.push(`A rung page still holds the old wording of a safety line on ${p.id}.`);
   return {
-    branch: `portal/${ladderId}-${version}`, title: `${old.name} ${version}: ${done.length === 1 ? safeLines[0].replace(/\.$/, '') : `${done.length} changes from its reviewers`}`,
-    body: [`## Which ladder and rungs\n${old.name} (\`${ladderId}\`). Status stays ${String(old.status).replace(/^./, (c) => c.toUpperCase())}.`, `## What changed\n${safeLines.map((l) => `- ${l}`).join('\n')}`,
-      `## Why\n${done.map((p, i) => `- ${safeLines[i]}${reason(p)} ${who(p)}`).join('\n')}`, `## Version bump\n${old.version} to ${version}. ${bump}`,
-      `## Checklist\n- [ ] \`npm run check\` passes${done.some((p) => (p.add?.kind || p.kind) === 'credential') ? '\n- [ ] The Credentials paragraph on the rung page still reads right' : ''}${done.some(isHazardous) ? '\n- [ ] A person has read every safety line that changed' : ''}\n- [ ] A person has read every line and merges this`].join('\n\n'),
+    branch: level < 0 ? `portal/${ladderId}-ways-to-climb` : `portal/${ladderId}-${version}`, title: `${old.name}${level < 0 ? '' : ` ${version}`}: ${done.length === 1 ? safeLines[0].replace(/\.$/, '') : `${done.length} changes from its reviewers`}`,
+    body: [`## Which ladder and rungs\n${old.name} (\`${ladderId}\`). Status stays ${String(old.status).replace(/^./, (c) => c.toUpperCase())}.`, `## What changed\n${[...safeLines, ...(dropped ? [`${dropped === 1 ? 'One way to climb no longer names' : `${dropped} ways to climb no longer name`} a can-do that left its rung.`] : []), ...(cleared.length ? [`Taken off a rung that now has a safety line, until a qualified person has reviewed ${cleared.length === 1 ? 'it' : 'them'}: ${cleared.map((x) => `"${safe(x)}"`).join(', ')}.`] : [])].map((l) => `- ${l}`).join('\n')}`,
+      `## Why\n${done.map((p, i) => `- ${safeLines[i]}${reason(p)} ${who(p)}`).join('\n')}`, `## Version bump\n${level < 0 ? 'None. Ways to climb are guidance beside the standard, and stay drafts.' : `${old.version} to ${version}. ${bump}`}`,
+      `## Checklist\n- [ ] \`npm run check\` passes${done.some((p) => (p.add?.kind || p.kind) === 'credential') ? '\n- [ ] The Credentials paragraph on the rung page still reads right' : ''}${done.some((p) => isHazardous(p) && kindOf(p) !== 'way') ? '\n- [ ] A person has read every safety line that changed' : ''}${done.some((p) => kindOf(p) === 'way') ? '\n- [ ] A person has read every way to climb that changed for anything that could hurt a learner' : ''}\n- [ ] A person has read every line and merges this`].join('\n\n'),
     version, left_out, problems, done: done.map((p) => p.pid),
-    files: [...files].filter(([f, t]) => original.get(f) !== t).map(([f, t]) => ({ path: f, isNew: !original.has(f), before: original.get(f) || '', after: t, lines: linesChanged(original.get(f) || '', t) })),
+    files: [...files].filter(([f, t]) => original.get(f) !== t).map(([f, t]) => { const was = original.get(f) ?? (f.startsWith('ways-to-climb/') && fs.existsSync(path.join(root, f)) ? fs.readFileSync(path.join(root, f), 'utf8') : ''); return { path: f, isNew: !was, before: was, after: t, lines: linesChanged(was, t) }; }),
   };
 }

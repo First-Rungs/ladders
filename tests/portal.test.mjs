@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import * as R from '../site/portal/rules.js';
 import { loadLadder, levelFor } from '../api/_portal.js';
 
-const samples = JSON.parse(fs.readFileSync(new URL('../site/portal/samples.json', import.meta.url), 'utf8')), sampleCards = [...samples.ways, ...samples.routines];
+const samples = JSON.parse(fs.readFileSync(new URL('../site/portal/samples.json', import.meta.url), 'utf8')), sampleCards = samples.routines;
 const skiing = loadLadder('skiing-field');
 const way = (over = {}, safety = {}) => R.wayCard({ id: 'w-1', ladder: 'skiing-field', rung: 20, can_do_ids: [], name: 'N', shape: 'Project', whatItIs: 'W', targets: [{ tasks: [{ name: 'Step' }] }], safety_review: false, safety: { hazard: 'none', ...safety }, ...over }, skiing.ladder, skiing.rungs);
 const full = { min_age: 10, adult: 'present', prerequisites: [], gear: [], conditions: { ok: 'Dry', stop_if: ['Rain'] }, emergency: { call: 'An adult' }, legal: 'None known', sources: [{ name: 'S' }] };
@@ -94,9 +94,9 @@ test('levels come from the verified record, field by field', () => {
   assert.equal(levelFor({ level: 'reviewer', portal: { fields: ['cycling'] } }, { id: 'cycling' }), 'contributor', 'choosing a field is not being verified in it');
 });
 
-test('samples: twenty ways to climb and eight routines, each marked sample, on real can-dos, with a complete safety block and no private draft id', () => {
-  assert.deepEqual([samples.ways.length, samples.routines.length], [20, 8]);
-  assert.equal(new Set(sampleCards.map((w) => w.id)).size, 28);
+test('samples: eight routines and no way to climb, each marked sample, on real can-dos, with a complete safety block and no private draft id', () => {
+  assert.deepEqual([samples.ways, samples.routines.length], [undefined, 8]);
+  assert.equal(new Set(sampleCards.map((w) => w.id)).size, 8);
   for (const w of samples.routines) assert.ok(w.shape === 'Practice' && w.repeat.often && w.repeat.length && w.repeat.until, w.id);
   for (const w of sampleCards) {
     const L = loadLadder(w.ladder), c = R.wayCard(w, L.ladder, L.rungs);
@@ -132,7 +132,7 @@ test('a routine is a Practice with a repeat: its own kind, and changing how ofte
 });
 test('a missing item: each kind needs its own parts, and a risk that is not a plain "no" counts as one', () => {
   const rungs = ['0', '10'], ok = { rung: '10', risk: 'no' };
-  const good = { 'can-do': { facet: 'head', text: 'Can say it', mentor_check: 'Ask.' }, credential: { name: 'N', issuer: 'I', url: 'https://example.org' }, way: { name: 'N', what: 'W' }, routine: { name: 'N', what: 'W', often: 'Daily' } };
+  const good = { 'can-do': { facet: 'head', text: 'Can say it', mentor_check: 'Ask.' }, credential: { name: 'N', issuer: 'I', url: 'https://example.org' }, way: { name: 'N', what: 'W', time: 'a weekend', steps: 'One\nTwo' }, routine: { name: 'N', what: 'W', often: 'Daily' } };
   for (const [kind, parts] of Object.entries(good)) {
     assert.ok(R.checkAddition({ ...ok, ...parts, kind }, rungs).add, kind);
     for (const k of Object.keys(parts)) assert.ok(R.checkAddition({ ...ok, ...parts, kind, [k]: '' }, rungs).error, `${kind} without ${k}`);
@@ -141,6 +141,31 @@ test('a missing item: each kind needs its own parts, and a risk that is not a pl
   assert.ok(R.checkAddition({ ...ok, ...good['can-do'], kind: 'can-do', text: 'Says it' }, rungs).error);
   assert.equal(R.checkAddition({ ...ok, ...good.way, kind: 'way', risk: undefined }, rungs).add.risk, 'unsure');
   assert.ok(R.isHazardous({ verdict: 'add', add: { risk: 'unsure' } })); assert.ok(!R.isHazardous({ verdict: 'add', add: { risk: 'no' } }));
+});
+
+// ---------- the published ways to climb ----------
+const published = (over = {}, d = withCred()) => R.publishedCard({ id: 'fr-x-010-1', name: 'Make a map', summary: 'The learner draws a map.', time: 'a weekend', steps: [{ name: 'Draw', do: ['Draw the room', 'Mark the door'] }, { name: 'Show', do: ['Show it'], who: 'family' }], helps: [{ ladder: 'x', rung: 10, can_dos: ['x-10-head-1'] }, { ladder: 'x', rung: 20, can_dos: [] }, { ladder: 'y', rung: 'first', can_dos: ['y-1-head-1'] }], ...over }, d.ladder, d.rungs, { 'y@first': 'Y, rung 1' });
+test('a published way to climb: no hazard level, so nobody signs it off, and it waits its turn behind the can-dos of its rung', async () => {
+  const c = published();
+  assert.deepEqual([c.rung_label, c.builds, c.also], ['Rung 10: R10', ['Can head 10'], ['Rung 20: R20', 'Y, rung 1']]);
+  assert.ok(R.needsVerified(c)); for (const level of R.LEVELS) assert.equal(R.outcomeOf(c, level, 'right').outcome, 'advice');
+  const cards = await withVersion([c, cd({ id: 'x-20-head-1', depth: 20 }), cd()]);
+  assert.deepEqual(R.queueOf(cards, new Set()).map((x) => x.id), ['x-10-head-1', 'fr-x-010-1', 'x-20-head-1']);
+  const v = await R.versionOf(c); assert.equal(await R.versionOf({ ...c, also: [] }), v, 'other ladders\' names');
+  for (const over of [{ time: 'a season' }, { steps: [{ name: 'Draw', do: ['Draw the room'] }] }, { helps: [{ ladder: 'x', rung: 10, can_dos: [] }] }]) assert.notEqual(await R.versionOf(published(over)), v);
+});
+test('a published way to climb is edited part by part, and a move leaves its old can-dos behind', () => {
+  const c = published(), d = withCred(), apply = (p) => R.applyToWay(c, p, d.rungs, d.ladder), edit = (part, after) => R.checkEdit(c, { part, after });
+  assert.equal(apply({ verdict: 'change', edit: edit('steps.0.do.1', 'Mark the exits').edit }).steps[0].do[1], 'Mark the exits');
+  assert.equal(apply({ verdict: 'change', edit: edit('steps.1.name', 'Tell').edit }).steps[1].name, 'Tell'); assert.equal(c.steps[1].name, 'Show');
+  assert.ok(edit('time', 'an hour').error); assert.ok(edit('time', 'a season').edit); assert.ok(edit('what', 'See www.example.org').error); assert.ok(edit('what', 'It costs $5').error);
+  const m = apply({ verdict: 'move', to_rung: '20' }); assert.deepEqual([m.rung, m.builds, m.helps.length, m.helps[0]], ['20', [], 2, { ladder: 'x', rung: 20, can_dos: [] }]);
+});
+test('no way to climb goes on a rung with a safety line, or in at all when it may carry a risk', () => {
+  const d = withCred(); d.rungs[1].safety = [{ can_do: 'x-10-hands-1', tier: 'note', why: 'Adult.' }];
+  assert.deepEqual(R.rungsFor('way', d.ladder, d.rungs), ['0', '20']); assert.deepEqual(R.rungsFor('can-do', d.ladder, d.rungs), ['0', '10', '20']);
+  const p = { state: 'open', ladder: 'x', by_id: 'dana', verdict: 'add', add: { kind: 'way', risk: 'unsure' } };
+  for (const who of [{ role: 'maintainer', id: 'robin' }, { role: 'lead', id: 'lead' }]) assert.equal(R.canAccept(p, who, { maintainers: who.role === 'lead' ? {} : { x: 'robin' }, proposerLevel: 'reviewer' }).why, 'risky-way');
 });
 
 // ---------- who decides ----------

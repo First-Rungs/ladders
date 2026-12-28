@@ -69,30 +69,39 @@ export const fieldsOf = (ladder) => [ladder, ...fieldList.filter((f) => f.ladder
 export const levelOf = (id, ladder) => (fieldsOf(ladder).some((f) => MAINTAINERS[f] === id) ? 'maintainer' : fieldsOf(ladder).some((f) => verifiedIn(id).includes(f)) ? 'reviewer' : 'contributor');
 export const maintainersFor = (ladder) => { const f = fieldsOf(ladder).find((x) => MAINTAINERS[x]); return f ? { [ladder]: MAINTAINERS[f] } : {}; };
 
-// ---------- loading: the public feed, the field list, and the marked samples on a preview ----------
+// ---------- loading: the public feed, the field list, the public ways to climb, and the marked sample routines on a preview ----------
 const cache = new Map();
 export const getJson = (url) => { if (!cache.has(url)) cache.set(url, fetch(url, { credentials: 'same-origin' }).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).catch((e) => { cache.delete(url); throw e; })); return cache.get(url); };
 export const reload = () => cache.clear();
 export const fields = async () => (fieldList = await getJson('/portal/fields.json'));
-export const samples = () => (DEMO ? getJson('/portal/samples.json').then((x) => [...x.ways, ...x.routines]) : Promise.resolve([]));
+export const samples = () => (DEMO ? getJson('/portal/samples.json').then((x) => x.routines) : Promise.resolve([]));
+// How many published ways to climb each ladder's file holds, and one ladder's own.
+export const wayCounts = () => getJson('/portal/ways/index.json');
+const publishedWays = async (id) => ((await wayCounts())[id] ? getJson(`/portal/ways/${encodeURIComponent(id)}.json`) : { ways: [], names: {} });
 export const entryOf = async (id) => (await getJson('/feed/v1/index.json')).ladders.find((l) => l.id === id);
 const merged = (id) => st.proposals.filter((p) => p.state === 'merged' && p.ladder === id);
-const isPublicKind = (p) => ['can-do', 'credential'].includes(p.verdict === 'add' ? p.add.kind : p.kind);
+const inFeed = (p) => ['can-do', 'credential'].includes(p.verdict === 'add' ? p.add.kind : p.kind);
+// What a pull request can carry: everything but a routine, which has no public file yet.
+export const isPublicKind = (p) => p.kind !== 'routine' && !p.sample;
 // One ladder from the public feed. On a preview, changes that were merged in the demo show in it, in this browser only.
 export async function ladderDoc(id) {
   const doc = await getJson(`/feed/v1/ladders/${encodeURIComponent(id)}.json`);
-  return merged(id).filter(isPublicKind).reduce((d, p) => R.applyChange(d, p), doc);
+  return merged(id).filter(inFeed).reduce((d, p) => R.applyChange(d, p), doc);
 }
 export const publicDoc = (id) => getJson(`/feed/v1/ladders/${encodeURIComponent(id)}.json`);
-export const rungOptions = (doc) => doc.rungs.map((r) => [R.rungKey(doc.ladder, r), R.rungLabel(doc.ladder.size, r)]);
+// The rungs to choose from. Nothing is listed on a rung with a safety line, so a way to climb has fewer.
+export const rungOptions = (doc, kind = '') => { const may = new Set(R.rungsFor(kind, doc.ladder, doc.rungs)); return doc.rungs.map((r) => [R.rungKey(doc.ladder, r), R.rungLabel(doc.ladder.size, r)]).filter(([k]) => may.has(k)); };
 // Every card of one ladder, each with its version.
 export async function ladderCards(id) {
-  const [doc, ways] = await Promise.all([ladderDoc(id), samples()]);
-  let wayCards = ways.filter((w) => w.ladder === id).map((w) => R.wayCard(w, doc.ladder, doc.rungs));
-  for (const p of merged(id).filter((x) => !isPublicKind(x))) {
-    if (p.verdict === 'add') wayCards.push(R.wayCard({ id: `sample-added-${p.pid}`, sample: true, ladder: id, rung: p.add.rung, name: p.add.name, shape: 'Practice', whatItIs: p.add.what, ...(p.add.kind === 'routine' ? { repeat: { often: p.add.often } } : {}) }, doc.ladder, doc.rungs));
+  const [doc, { ways, names }, routines] = await Promise.all([ladderDoc(id), publishedWays(id), samples()]);
+  let wayCards = [...ways.map((w) => R.publishedCard(w, doc.ladder, doc.rungs, names)), ...routines.filter((w) => w.ladder === id).map((w) => R.wayCard(w, doc.ladder, doc.rungs))];
+  for (const p of merged(id).filter((x) => !inFeed(x))) {
+    if (p.verdict === 'add' && p.add.kind === 'way') { if (p.add.steps) wayCards.push(R.publishedCard(R.newWay(R.wayId(id, p.add.name), doc.ladder, p.add), doc.ladder, doc.rungs)); continue; }
+    if (p.verdict === 'add') wayCards.push(R.wayCard({ id: `sample-added-${p.pid}`, sample: true, ladder: id, rung: p.add.rung, name: p.add.name, shape: 'Practice', whatItIs: p.add.what, repeat: { often: p.add.often } }, doc.ladder, doc.rungs));
     else wayCards = wayCards.map((c) => (c.id === p.id ? R.applyToWay(c, p, doc.rungs, doc.ladder) : c)).filter(Boolean);
   }
+  // A rung that gained a safety line in the demo's pretend merge loses its activities, as the pull request says.
+  wayCards = wayCards.flatMap((c) => { if (!c.published) return [c]; const helps = R.openHelps(c.helps, doc.ladder, doc.rungs); return helps.length === c.helps.length ? [c] : helps[0]?.ladder === id ? [R.publishedCard({ ...c, summary: c.what, helps }, doc.ladder, doc.rungs, names)] : []; });
   const cards = [...R.canDoCards(doc.ladder, doc.rungs), ...R.credentialCards(doc.ladder, doc.rungs), ...wayCards];
   return Promise.all(cards.map(async (c) => ({ ...c, version: await R.versionOf(c) })));
 }
@@ -115,6 +124,7 @@ export const gateBox = (why, tier, extra = '') => `<div class="psafe"><b>${icon(
 export function safetyBlock(card) {
   if (card.kind === 'can-do') return card.safety.map((s) => gateBox(s.why, s.tier)).join('');
   if (card.kind === 'credential') return card.gate ? '<div class="psafe"><b>Part of a Safety Gate</b><p>A Safety Gate on this rung asks for this credential. Only a verified Reviewer or the Ladder Maintainer can approve it.</p></div>' : '';
+  if (card.published) return `<div class="psafe"><b>${icon('safety')}Draft, and not reviewed</b><p>Written and checked with AI. No expert has reviewed it. A parent or caregiver decides what suits the learner and supervises.</p><p>It has no hazard level yet, so nobody can sign it off. "Looks right" is kept as advice. If any step could hurt a learner, tap "Needs a change" and say so.</p></div>`;
   const s = card.safety || {}, hz = R.hazardOf(card);
   if (hz === 'none' && !card.safety_review) return '<p class="hint">No hazard named.</p>';
   const rows = [
@@ -135,8 +145,11 @@ export function cardBody(card, { heading = 'h1' } = {}) {
   if (card.kind === 'credential') return `${chips(['<span class="kchip">Credential</span>'])}<${H}>${h(card.name)}</${H}><p>Issued by ${h(card.issuer)}.</p>
 <h2>Three things to check</h2><ol><li>Is this the right credential for the field?</li><li>Does it belong at ${h(card.rung_label.split(':')[0].toLowerCase())}?</li><li>Does its link open the right page?</li></ol>
 ${card.url ? `<p><a class="btn secondary" href="${h(card.url)}" target="_blank" rel="noopener noreferrer">Open the link${icon('external-link')}<span class="vh"> (new tab)</span></a></p>` : '<p><b>No link yet.</b></p>'}${card.note ? `<details><summary>The ladder's note</summary><p>${h(card.note)}</p></details>` : ''}`;
+  if (card.published) return `${chips(['<span class="kchip draft">Draft</span>', '<span class="kchip">Way to climb</span>', `<span class="kchip">${h(card.time.replace(/^./, (c) => c.toUpperCase()))}</span>`])}<${H}>${h(card.name)}</${H}><p>${h(card.what)}</p>
+<h2>Steps</h2><ol class="steps">${card.steps.map((s) => `<li><b>${h(s.name)}</b>${s.who ? ` <span class="hint">${{ family: 'With the family', parent: 'For the parent' }[s.who]}</span>` : ''}${list(s.do.map(h))}</li>`).join('')}</ol>
+<h2>Practices</h2>${card.builds.length ? list(card.builds.map(h)) : '<p>The rung as a whole.</p>'}${card.also.length ? `<p class="hint">Also listed on ${h(card.also.join('; '))}.</p>` : ''}`;
   const rep = card.repeat;
-  return `${chips([sample, `<span class="kchip">${rep ? 'Routine' : `Way to climb: ${h(card.type)}`}</span>`])}<${H}>${h(card.name)}</${H}><p>${h(card.what)}</p>
+  return `${chips([sample, '<span class="kchip">Routine</span>'])}<${H}>${h(card.name)}</${H}><p>${h(card.what)}</p>
 ${rep ? `<dl class="repeat"><dt>How often</dt><dd>${h(rep.often)}</dd>${rep.length ? `<dt>How long</dt><dd>${h(rep.length)}</dd>` : ''}${rep.until ? `<dt>Until</dt><dd>${h(rep.until)}</dd>` : ''}</dl>` : ''}
 ${card.steps.length ? `<h2>Steps</h2><ol>${card.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol>` : ''}${card.builds.length ? `<h2>Builds</h2>${list(card.builds.map(h))}` : ''}`;
 }

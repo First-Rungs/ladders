@@ -27,7 +27,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 ## Words
 
-- **Ways to climb** are the activities that build a rung's can-dos. The unratified ones are private drafts.
+- **Ways to climb** are the activities that practice a rung's can-dos. The app shows the public drafts in `ways-to-climb/` ([WAYS-TO-CLIMB.md](WAYS-TO-CLIMB.md)). Drafts that are not public yet are never shown.
 - **A routine** is something the learner repeats. First Rungs has none yet. **Proposed (to rule):** a routine is not a new type. It is a way to climb of the type Practice with three more lines: how often, how long each time, and until when. It keeps the same safety block, and the last line says what the learner can do when the routine has done its work, so that it ends. There are no streaks, points or reminders.
 - **A credential** is one line of a ladder's `credential_crosswalk`: an outside credential, who issues it, the rung it fits and its link.
 - **Learner** or **young person** in the portal's own text ([brand/VOICE.md](../brand/VOICE.md)).
@@ -60,9 +60,9 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 - One at a time, phone first, about 30 seconds each.
 - **A can-do** shows Head, Hands or Heart, its wording, "How a mentor checks it", its rung, and its Safety Gate or note.
-- **A way to climb** shows its rung, type, steps, the can-dos it builds, and its full safety block.
+- **A way to climb** shows that it is a draft nobody has reviewed, how long it takes, its steps, and the can-dos it practices. It appears once, on the ladder whose file holds it. The public files have no hazard level, so it counts as unclear: nobody can sign it off yet, and "Looks right" is advice.
 - **A credential** asks three things: is it the right one, is it at the right rung, and does its link work?
-- **A routine** shows what a way to climb shows, and its three lines.
+- **A routine** shows its steps, its three lines and its full safety block. The ones in the preview are marked samples.
 - Three answers: **Looks right · Needs a change · Not my area**.
 - "Needs a change" asks which: change the wording, fix the link (credentials), move it to another rung, or remove it.
 - "Something is missing" adds a can-do, a way to climb, a credential or a routine, and asks whether a learner could be badly hurt doing it. Anything but a plain "no" counts as a hazard.
@@ -77,7 +77,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 ### 5. The queue
 
 1. Only the reviewer's own fields.
-2. Safety-flagged ways to climb first: high hazard, then hazard not set, then moderate.
+2. Cards with a flagged safety block first: high hazard, then hazard not set, then moderate. The public ways to climb hold no safety block and sit on rungs with no safety line, so they follow the can-dos of their rung.
 3. Then the rungs learners climb most, then the rest. First Rungs collects no usage data, so the lowest rungs stand in for the most climbed.
 4. The same version of a card never appears twice. A changed card comes back.
 5. Progress is shown per field and saved between visits.
@@ -91,7 +91,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 ### 7. Where it goes
 
 - Answers about published can-dos go through the existing review form's pipeline (`api/review.js`) to a public issue, with the reviewer and their experience named only if they agreed.
-- Anything about unratified ways to climb, and all contact details, go only to the private intake.
+- Anything about a way to climb, a credential or a routine, and all contact details, go only to the private intake.
 - Nothing private is ever made public. An answer that names a private draft is treated as private.
 
 ### 8. The Ladder Maintainer's view
@@ -104,6 +104,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 - If a verification is taken back, the changes that rested on it and are not merged yet are decided again.
 - The Lead Maintainer cannot accept a change that carries a hazard on the word of someone who is not verified. They verify the person first. The one exception is a Safety Gate change that the field's Ladder Maintainer supports.
 - Accepted changes become one pull request per ladder: the new text of each file with only the changed lines different, the version, the changelog entry and the reasons. Wording is a patch, a new can-do is a minor version, and a retired or moved can-do is a major version with a `rescale-map.csv`, so that no family's record is lost. People merge; the app never does.
+- A change to a way to climb edits its file in `ways-to-climb/` and leaves the ladder's version alone, because it is not part of the standard. None can be added or moved to a rung with a safety line, and a new one that may carry a risk cannot be accepted. A can-do that moves or is retired is taken off the activities that name it. A rung that gains a safety line loses its activities until they are reviewed, and the pull request names them.
 - Two changes to the same words cannot both go in. The second is left out and goes back to be decided.
 - If a change would leave a rung with too few or too many can-dos, or without Head, Hands or Heart, the app says so before it is accepted.
 - The mentor sees what happened to each suggestion: waiting, accepted, in the ladder, or not accepted, with the reply.
@@ -141,6 +142,7 @@ Every rule that can be checked is a test, not a sentence.
 | No sign-off on a moderate, high or unclear hazard without verification; none on an incomplete safety block | `tests/portal.test.mjs`, and through the server in `tests/portal-api.test.mjs` |
 | The version changes with anything a reviewer judges, and an edit ends the sign-off | `tests/portal.test.mjs` |
 | Who may accept what; hazards and Safety Gates | `tests/portal.test.mjs` |
+| The page and the server show the same published ways to climb, all of them | `tests/portal-build.test.mjs` |
 | Every kind of accepted change makes files that pass `npm run check`, and only the changed lines differ | `tests/portal-change.test.mjs` |
 | A check goes out and comes back, and a changed, repeated or unconfirmed one is refused | `tests/portal-check.test.mjs` |
 | Only the Lead Maintainer verifies a person, after looking, and never themselves | `tests/portal-api.test.mjs` |

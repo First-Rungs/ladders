@@ -2,7 +2,7 @@
 // and suggests changes. Every answer is saved in this browser first, then sent. On a preview (DEMO) answers go to a demo
 // store in the deployment and never to GitHub. The rules are in ./rules.js, shared with the server. Apache-2.0.
 import * as R from './rules.js';
-import { DEMO, st, save, app, h, icon, plural, view, go, swap, mark, rewind, fail, flash, api, reload, fields, samples, ladderDoc, ladderCards, rungOptions, select, radios, safetyBlock, cardBody, KIND, levelOf, nameOf, maintainersFor, forget, day } from './core.js';
+import { DEMO, st, save, app, h, icon, plural, view, go, swap, mark, rewind, fail, flash, api, reload, fields, samples, wayCounts, ladderDoc, ladderCards, rungOptions, select, radios, safetyBlock, cardBody, KIND, levelOf, nameOf, maintainersFor, forget, day } from './core.js';
 
 export const ME = DEMO ? 'dana' : 'me';
 const seen = () => new Set(st.records.map((r) => R.recordKey(r.id, r.version)));
@@ -70,12 +70,12 @@ ${text('interests', 'Interests to declare', 'For example, you sell a course or p
 <p><button class="btn primary wide" type="submit">Continue</button></p></form>`);
 }
 export async function fieldsView() {
-  const all = await fields(), withSamples = new Set((await samples()).map((w) => w.ladder)), chosen = new Set(st.profile.fields || []);
+  const all = await fields(), counts = await wayCounts(), ways = (f) => f.ladders.reduce((n, l) => n + (counts[l] || 0), 0), withSamples = new Set((await samples()).map((w) => w.ladder)), chosen = new Set(st.profile.fields || []);
   const sorted = [...all].sort((a, b) => chosen.has(b.id) - chosen.has(a.id) || withSamples.has(b.id) - withSamples.has(a.id) || a.name.localeCompare(b.name));
   view(`<p class="eyebrow">Improve</p><h1>Choose one to three fields</h1><p>You see cards only from the fields you choose.</p>
-${DEMO ? '<p class="hint">The first four fields also carry sample ways to climb and routines.</p>' : ''}
+${DEMO ? '<p class="hint">The first four fields also carry sample routines.</p>' : ''}
 <form class="pform" data-form="fields"><label for="q">Find a field</label><input id="q" type="search" data-act="filter" autocomplete="off">
-<fieldset class="picks"><legend class="vh">Fields</legend>${sorted.map((f) => `<label class="tick pick" data-name="${h(`${f.name} ${f.family}`.toLowerCase())}"><input type="checkbox" name="field" value="${h(f.id)}"${chosen.has(f.id) ? ' checked' : ''}><span><b>${h(f.name)}</b><small>${h(f.family)}${withSamples.has(f.id) ? ' · with samples' : ''}</small></span></label>`).join('')}</fieldset>
+<fieldset class="picks"><legend class="vh">Fields</legend>${sorted.map((f) => `<label class="tick pick" data-name="${h(`${f.name} ${f.family}`.toLowerCase())}"><input type="checkbox" name="field" value="${h(f.id)}"${chosen.has(f.id) ? ' checked' : ''}><span><b>${h(f.name)}</b><small>${h(f.family)}${ways(f) ? ` · ${plural(ways(f), 'draft way to climb', 'draft ways to climb')}` : ''}${withSamples.has(f.id) ? ' · sample routines' : ''}</small></span></label>`).join('')}</fieldset>
 <p class="stickygo"><button class="btn primary wide" type="submit">Start</button></p></form>`);
   limitPicks();
 }
@@ -98,8 +98,8 @@ export async function queue() {
   const top = `<nav class="kinds" aria-label="Kind of card">${KINDS.map(([k, label]) => `<button type="button" data-act="kind" data-kind="${k}" aria-pressed="${k === kind}">${label}</button>`).join('')}</nav>
 <div class="pprog"><span id="g-improve">${n} of ${own.length} reviewed</span><progress max="${own.length || 1}" value="${n}" aria-labelledby="g-improve"></progress></div>`;
   const missing = `<p class="missing"><a href="#/improve/add">${icon('contribute')}Something is missing. Add it</a></p>`;
-  if (!current) return view(`${top}<h1>${own.length ? 'You have reviewed every card here' : 'Nothing of this kind in your fields yet'}</h1><p>${own.length ? 'Thank you.' : ''} <a href="#/fields">Choose another field</a>.</p>${missing}`);
-  const advice = R.needsVerified(current) && level(current.ladder) === 'contributor' ? '<p class="hint">Only a verified Reviewer or the Ladder Maintainer can approve this card. Your answer is kept as advice.</p>' : '';
+  if (!current) return view(`${top}<h1>${own.length ? 'You have reviewed every card here' : 'Nothing of this kind in your fields yet'}</h1><p>${own.length ? 'Thank you.' : kind === 'way' ? 'Nothing is listed on a rung with a Safety Gate or a parent note until a qualified person has reviewed it.' : ''} <a href="#/fields">Choose another field</a>.</p>${missing}`);
+  const advice = !current.published && R.needsVerified(current) && level(current.ladder) === 'contributor' ? '<p class="hint">Only a verified Reviewer or the Ladder Maintainer can approve this card. Your answer is kept as advice.</p>' : '';
   // A credential's link and a safety block are read before anyone answers, so the buttons come after them.
   view(`${top}<article class="revcard"><p class="pmeta">${h(current.ladder_name)} · ${h(current.rung_label)}</p>${cardBody(current)}${safetyBlock(current)}${advice}</article>
 <div class="pacts ${current.kind === 'credential' || R.needsVerified(current) || current.safety?.length ? 'still' : ''}"><button class="btn primary" type="button" data-act="right">Looks right</button><button class="btn secondary" type="button" data-act="change">Needs a change</button><button class="btn plainbtn" type="button" data-act="not-mine">Not my area</button></div>${missing}`);
@@ -108,13 +108,14 @@ const title = (c) => c.text || c.name;
 
 // ---------- Needs a change ----------
 const FIXES = (c) => [['change', 'Change the wording', c.kind === 'credential' ? 'The name, the issuer or the note' : ''], ...(c.kind === 'credential' ? [['link', 'Fix the link', 'It is broken or opens the wrong page']] : []), ['move', 'Move it to another rung', 'It is too easy or too hard for this one'], ['remove', 'Remove it', c.kind === 'credential' ? 'It is the wrong credential for this field' : 'It does not belong on this ladder']];
+const NO_GATED = '<p class="hint">Rungs with a Safety Gate or a parent note are left out. Nothing is listed there before a review.</p>';
 export async function changeView() {
   if (!current) return swap('#/improve');
   draft ||= { fix: '', pitch: '', to_rung: '', note: '', edit: null, why: '' };
   const doc = await ladderDoc(current.ladder);
   view(`<p class="pmeta">${h(current.ladder_name)} · ${h(current.rung_label)}</p><h1>What should change?</h1><blockquote>${h(title(current))}</blockquote>
 <form class="pform" data-form="change"><fieldset class="big"><legend class="vh">What should change</legend>${radios('fix', FIXES(current), draft.fix, 'opt')}</fieldset>
-<div id="to-rung"${draft.fix === 'move' ? '' : ' hidden'}><label for="tr">Which rung?</label>${select('tr', 'to_rung', rungOptions(doc).filter(([v]) => v !== current.rung), draft.to_rung, 'Choose a rung')}</div>
+<div id="to-rung"${draft.fix === 'move' ? '' : ' hidden'}><label for="tr">Which rung?</label>${select('tr', 'to_rung', rungOptions(doc, current.kind).filter(([v]) => v !== current.rung), draft.to_rung, 'Choose a rung')}${current.kind === 'way' ? NO_GATED : ''}</div>
 <label for="note">Why? One sentence is enough</label><p class="hint" id="h-note">Type it, or tap the microphone on your keyboard and speak. Leave out anything about a real child.</p>
 <textarea id="note" name="note" rows="3" maxlength="${R.MAX_NOTE}" aria-describedby="h-note" required>${h(draft.note)}</textarea>
 <p class="perr" id="err" role="alert"></p><p class="pacts2"><button class="btn primary wide" type="submit">Continue</button><a class="btn secondary wide" href="#/improve">Back to the card</a></p></form>`);
@@ -144,18 +145,18 @@ export async function addView() {
   const input = (k, label, extra = '') => `<label for="a-${k}">${label}</label><input id="a-${k}" name="${k}" value="${val(k)}" ${extra}>`, area = (k, label, hint = '') => `<label for="a-${k}">${label}</label>${hint ? `<p class="hint" id="h-${k}">${hint}</p>` : ''}<textarea id="a-${k}" name="${k}" rows="3" required${hint ? ` aria-describedby="h-${k}"` : ''}>${val(k)}</textarea>`;
   const body = { 'can-do': `<fieldset><legend>It is about</legend>${radios('facet', [['head', 'Head: what they know'], ['hands', 'Hands: what they can do'], ['heart', 'Heart: how they carry it']], m.facet || '')}</fieldset>${area('text', 'The can-do', 'Start with "Can". Say something a mentor can see.')}${area('mentor_check', 'How a mentor checks it')}`,
     credential: `${input('name', 'The credential', 'required maxlength="200"')}${input('issuer', 'Who issues it', 'required maxlength="200"')}${input('url', "The issuer's page", 'type="url" required placeholder="https://"')}`,
-    way: `${input('name', 'A short name', 'required maxlength="200"')}${area('what', 'What the learner does')}`, routine: `${input('name', 'A short name', 'required maxlength="200"')}${area('what', 'What the learner does each time')}${input('often', 'How often', 'required maxlength="200" placeholder="For example, before every ride"')}` }[m.kind];
+    way: `${input('name', 'A short name', 'required maxlength="200"')}${area('what', 'What the learner does')}<label for="a-time">How long it takes</label>${select('a-time', 'time', R.WAY_TIMES.map((t) => [t, t.replace(/^./, (c) => c.toUpperCase())]), m.time, 'Choose')}${area('steps', 'The steps', 'One on each line. Leave out places, dates, products and prices.')}`, routine: `${input('name', 'A short name', 'required maxlength="200"')}${area('what', 'What the learner does each time')}${input('often', 'How often', 'required maxlength="200" placeholder="For example, before every ride"')}` }[m.kind];
   view(`<p class="eyebrow">Improve</p><h1>Add what is missing</h1><form class="pform" data-form="add">
 <label for="a-kind">What is missing?</label>${select('a-kind', 'kind', Object.entries(KIND), m.kind)}
 ${names.size > 1 ? `<label for="a-ladder">On which ladder?</label>${select('a-ladder', 'ladder', [...names], m.ladder)}` : `<input type="hidden" name="ladder" value="${h(m.ladder)}">`}
-<label for="a-rung">At which rung?</label>${select('a-rung', 'rung', rungOptions(doc), m.rung, 'Choose a rung')}${body}
+<label for="a-rung">At which rung?</label>${select('a-rung', 'rung', rungOptions(doc, m.kind), m.rung, 'Choose a rung')}${m.kind === 'way' ? NO_GATED : ''}${body}
 <fieldset><legend>Could a learner be badly hurt doing it?</legend>${radios('risk', [['no', 'No'], ['yes', 'Yes'], ['unsure', 'I am not sure']], m.risk || '', 'seg')}</fieldset>
 ${area('note', 'Why is it needed? One sentence is enough')}
 <p class="perr" id="err" role="alert"></p><p class="pacts2"><button class="btn primary wide" type="submit">Send the suggestion</button><a class="btn secondary wide" href="#/improve">Cancel</a></p></form>`);
 }
 
 // ---------- recording an answer ----------
-const facts = (c) => ({ kind: c.kind, id: c.id, ladder: c.ladder, ladder_name: c.ladder_name, rung: c.rung, rung_label: c.rung_label, title: title(c), version: c.version, sample: c.sample || undefined, hazard: R.needsVerified(c), gated: c.kind === 'can-do' && c.safety.some((s) => s.tier !== 'note') });
+const facts = (c) => ({ kind: c.kind, id: c.id, ladder: c.ladder, ladder_name: c.ladder_name, rung: c.rung, rung_label: c.rung_label, title: title(c), version: c.version, sample: c.sample || undefined, unset: c.published || undefined, hazard: R.needsVerified(c), gated: c.kind === 'can-do' && c.safety.some((s) => s.tier !== 'note') });
 export const newProposal = (o) => ({ pid: uid(), state: 'open', by_id: ME, at: new Date().toISOString(), credit: st.profile?.credit === true, ...o });
 async function answer(verdict, extra = {}) {
   const c = current; if (!c) return;
@@ -176,7 +177,7 @@ export const describe = (p) => (p.verdict === 'move' ? `Move to ${h((p.to_label 
 export const beforeAfter = (p) => (p.edit ? `<div class="pdiff"><p class="lab">Before</p><p class="was">${h(p.edit.before) || 'Nothing yet'}</p><p class="lab">After</p><p>${h(p.edit.after)}</p></div>`
   : p.verdict === 'move' ? `<div class="pdiff"><p class="lab">Before</p><p class="was">${h(p.rung_label)}</p><p class="lab">After</p><p>${h(p.to_label || `Rung ${p.to_rung}`)}</p></div>`
     : p.verdict === 'remove' ? `<div class="pdiff"><p class="lab">Before</p><p class="was">${h(p.title)}</p><p class="lab">After</p><p>Not on the ladder</p></div>`
-      : p.verdict === 'add' ? `<div class="pdiff"><p class="lab">Before</p><p class="was">Not on the ladder</p><p class="lab">After</p><p>${h(p.add.text || p.add.name)}</p>${p.add.mentor_check ? `<p class="hint">How a mentor checks it: ${h(p.add.mentor_check)}</p>` : ''}${p.add.issuer ? `<p class="hint">${h(p.add.issuer)} · ${h(p.add.url)}</p>` : ''}${p.add.what ? `<p class="hint">${h(p.add.what)}${p.add.often ? ` ${h(p.add.often)}.` : ''}</p>` : ''}</div>` : '');
+      : p.verdict === 'add' ? `<div class="pdiff"><p class="lab">Before</p><p class="was">Not on the ladder</p><p class="lab">After</p><p>${h(p.add.text || p.add.name)}</p>${p.add.mentor_check ? `<p class="hint">How a mentor checks it: ${h(p.add.mentor_check)}</p>` : ''}${p.add.issuer ? `<p class="hint">${h(p.add.issuer)} · ${h(p.add.url)}</p>` : ''}${p.add.what ? `<p class="hint">${h(p.add.what)}${p.add.often ? ` ${h(p.add.often)}.` : ''}${p.add.time ? ` It takes ${h(p.add.time)}.` : ''}</p>` : ''}${p.add.steps ? `<ol class="hint">${p.add.steps.map((x) => `<li>${h(x)}</li>`).join('')}</ol>` : ''}</div>` : '');
 const STATE = { open: ['Waiting', 'wait'], passed: ['Waiting', 'wait'], accepted: ['Accepted', 'yes'], merged: ['In the ladder', 'yes'], declined: ['Not accepted', 'no'] };
 export function stateLine(p) {
   const d = p.decision;
@@ -260,7 +261,7 @@ export const forms = {
   },
   async add(f, v) {
     keep(f); if (!v('risk')) return fail('Say whether a learner could be badly hurt doing it.');
-    const doc = await ladderDoc(missing.ladder), r = R.checkAddition(missing, rungOptions(doc).map(([k]) => k)); if (r.error) return fail(r.error);
+    const doc = await ladderDoc(missing.ladder), r = R.checkAddition(missing, rungOptions(doc, missing.kind).map(([k]) => k)); if (r.error) return fail(r.error);
     try { await api({ action: 'missing', ladder: missing.ladder, add: r.add, note: v('note') }, level(missing.ladder)); } catch (e) { return fail(e.message); }
     st.proposals.push(newProposal({ verdict: 'add', kind: r.add.kind, ladder: missing.ladder, ladder_name: doc.ladder.name, rung: r.add.rung, rung_label: rungOptions(doc).find(([k]) => k === r.add.rung)[1], title: r.add.text || r.add.name, add: r.add, note: v('note'), hazard: r.add.risk !== 'no', gated: false }));
     missing = null; save(); flash(`Sent to ${whoDecides(doc.ladder.id)}.`); return go('#/suggestions');

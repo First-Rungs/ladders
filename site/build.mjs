@@ -1019,7 +1019,7 @@ ${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
 <div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
 ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
 };
-const climbWays = waysByRung(loadWays(root));
+const allWays = loadWays(root), climbWays = waysByRung(allWays);
 const canDosSection = (r, l) => {
   const cds = r.can_dos || [];
   const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
@@ -2298,7 +2298,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /portal/: the mentor app (docs/PORTAL.md) ----------
 // Two jobs: check a learner's can-dos when a parent asks, and improve the ladder of one's own field. Unlisted, noindex, no analytics, no third-party requests.
 // site/portal.json gates production: until the maintainer's go-ahead it is built only locally and into previews,
-// where it is a demo: sample ways to climb, a demo sign-in, and answers that never reach GitHub (api/portal.js).
+// where it is a demo: sample routines, a demo sign-in, and answers that never reach GitHub (api/portal.js).
 const PORTAL_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'portal.json'), 'utf8')).publish === true;
 if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const demo = process.env.VERCEL_ENV !== 'production';
@@ -2314,6 +2314,12 @@ if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   for (const f of ['portal.js', 'rules.js', 'check.js', 'improve.js', ...(demo ? ['family.js', 'decide.js'] : [])]) fs.copyFileSync(path.join(here, 'portal', f), path.join(dir, f));
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(dir, f));
   if (demo) fs.copyFileSync(path.join(here, 'portal', 'samples.json'), path.join(dir, 'samples.json'));
+  // The published ways to climb, one file per ladder, with the names of any other rungs each one helps with.
+  fs.mkdirSync(path.join(dir, 'ways'));
+  const byLadder = new Map(), rungName = (h) => { const l = ladders.find((x) => x.id === h.ladder), r = l.rungsData.find((x) => x.key === String(h.rung)); return `${l.name}, rung ${l.size === 'skill' ? r.order : r.rung}`; };
+  for (const w of allWays) { const id = w.helps[0].ladder; if (!byLadder.has(id)) byLadder.set(id, []); byLadder.get(id).push(w); }
+  for (const [id, ways] of byLadder) fs.writeFileSync(path.join(dir, 'ways', `${id}.json`), JSON.stringify({ ways, names: Object.fromEntries(ways.flatMap((w) => w.helps.filter((h) => h.ladder !== id).map((h) => [`${h.ladder}@${h.rung}`, rungName(h)]))) }));
+  fs.writeFileSync(path.join(dir, 'ways', 'index.json'), JSON.stringify(Object.fromEntries([...byLadder].map(([id, ways]) => [id, ways.length]))));
   // Each authored field with the ladders a reviewer of it sees: the field ladder and the skill ladders that count toward it.
   const reviewable = ladders.filter((l) => l.kind !== 'reference');
   fs.writeFileSync(path.join(dir, 'fields.json'), JSON.stringify(reviewable.filter((l) => l.size === 'field').map((f) => ({

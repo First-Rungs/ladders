@@ -54,7 +54,34 @@ export function credentialCards(ladder, rungs) {
   });
 }
 
-// One way to climb, from the private drafts' format (or the marked samples in site/portal/samples.json).
+// ---------- the published ways to climb (ways-to-climb/<ladder>.json, docs/WAYS-TO-CLIMB.md) ----------
+export const WAY_TIMES = ['a weekend', 'a week or two', 'a few weeks', 'a season', 'ongoing'];
+const NOT_IN_WAYS = /https?:|www\.|\$\d/i; // tools/ways-to-climb.mjs refuses these
+// Nothing is listed on a rung that carries a Safety Gate or a parent note until a qualified person has reviewed it.
+export const holdsWays = (r) => !(r.safety || []).length;
+// What an activity still helps with once the rungs of `ladder` that carry a safety line are taken off it, this ladder's own rungs first.
+export const openHelps = (helps, ladder, rungs) => helps.filter((h) => h.ladder !== ladder.id || !rungs.some((r) => rungKey(ladder, r) === String(h.rung) && !holdsWays(r))).sort((a, b) => (b.ladder === ladder.id) - (a.ladder === ladder.id));
+// The rungs an item of this kind may sit on, as rung keys.
+export const rungsFor = (kind, ladder, rungs) => rungs.filter((r) => kind !== 'way' || holdsWays(r)).map((r) => rungKey(ladder, r));
+// One activity as a card, on the ladder whose file holds it and at its first rung, so nobody is asked about it twice.
+// `names` gives the other ladders' rungs it also helps with, for the page only. The files hold no hazard level yet, so it is unset.
+export function publishedCard(way, ladder, rungs, names = {}) {
+  const at = (h) => (h.ladder === ladder.id ? rungs.find((r) => rungKey(ladder, r) === String(h.rung)) : null), r = at(way.helps[0]);
+  const built = way.helps.flatMap((h) => (at(h)?.can_dos || []).filter((c) => h.can_dos.includes(c.id)));
+  return {
+    kind: 'way', published: true, id: way.id, ladder: ladder.id, ladder_name: ladder.name,
+    rung: String(way.helps[0].rung), rung_label: r ? rungLabel(ladder.size, r) : `Rung ${way.helps[0].rung}`, depth: r ? depthOf(ladder, r, rungs.length) : 0,
+    helps: way.helps, builds: built.map((c) => c.text), also: way.helps.slice(1).map((h) => (at(h) ? rungLabel(ladder.size, at(h)) : names[`${h.ladder}@${h.rung}`])).filter(Boolean),
+    name: way.name, what: way.summary, time: way.time, steps: way.steps, safety_review: false, safety: null, sample: false,
+  };
+}
+
+// Named, not numbered: the numbers belong to the drafts, and an ID is never used twice.
+export const wayId = (ladderId, name) => `fr-${ladderId}-${String(name).normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'new'}`;
+// A suggested activity in the public files' own format.
+export const newWay = (id, ladder, add) => ({ id, name: add.name, summary: add.what, time: add.time, steps: [{ name: 'What to do', do: add.steps }], helps: [{ ladder: ladder.id, rung: ladder.size === 'skill' ? add.rung : Number(add.rung), can_dos: [] }] });
+
+// One way to climb in the private drafts' format, which the marked sample routines in site/portal/samples.json use too.
 // A routine is a Practice with a `repeat`: how often, for how long, and what the learner should see change (docs/PORTAL.md).
 export function wayCard(way, ladder, rungs) {
   const r = rungs.find((x) => String(ladder.size === 'skill' ? x.slug : x.rung) === String(way.rung));
@@ -71,7 +98,7 @@ export function wayCard(way, ladder, rungs) {
 
 // ---------- the version a reviewer saw ----------
 // Only what a reviewer judges is hashed: a change to any of it makes a new version, and a new version needs a new sign-off.
-const VERSIONED = { 'can-do': ['kind', 'id', 'rung', 'facet', 'text', 'mentor_check', 'safety'], way: ['kind', 'id', 'rung', 'can_do_ids', 'builds', 'name', 'type', 'what', 'steps', 'safety_review', 'safety'] };
+const VERSIONED = { 'can-do': ['kind', 'id', 'rung', 'facet', 'text', 'mentor_check', 'safety'], way: ['kind', 'id', 'rung', 'can_do_ids', 'builds', 'name', 'type', 'what', 'steps', 'safety_review', 'safety', 'time', 'helps'] };
 VERSIONED.routine = [...VERSIONED.way, 'repeat'];
 VERSIONED.credential = ['kind', 'id', 'rung', 'name', 'issuer', 'url', 'note'];
 const stable = (v) => (Array.isArray(v) ? `[${v.map(stable).join(',')}]`
@@ -132,11 +159,11 @@ export function statusOf(version, records) {
 // ---------- the queue ----------
 const HAZARD_ORDER = { high: 0, unknown: 1, moderate: 2 };
 export const recordKey = (id, version) => `${id}@${version}`;
-// Cards still to review, best first: ways to climb with a safety flag (high hazard first), then the rest by rung,
+// Cards still to review, best first: a flagged safety block (high hazard first), then the rest by rung,
 // lowest first. The lowest rungs stand in for "the rungs families climb most": First Rungs holds no record of who
 // climbs what. `cards` carry their `version`; `seen` holds the recordKey of every answer, so no version is asked twice.
 export function queueOf(cards, seen, fieldLadders = null) {
-  const rank = (c) => (isWay(c) && needsVerified(c) ? 0 : 1);
+  const rank = (c) => (isWay(c) && !c.published && needsVerified(c) ? 0 : 1);
   return cards
     .filter((c) => (!fieldLadders || fieldLadders.has(c.ladder)) && !seen.has(recordKey(c.id, c.version)))
     .sort((a, b) => rank(a) - rank(b)
@@ -161,7 +188,8 @@ export function partsOf(card) {
   return [
     { part: 'name', label: 'Name', value: card.name }, { part: 'what', label: 'What it is', value: card.what },
     ...(card.repeat ? [{ part: 'repeat.often', label: 'How often', value: card.repeat.often }, { part: 'repeat.length', label: 'How long each time', value: card.repeat.length }, { part: 'repeat.until', label: 'Until', value: card.repeat.until }] : []),
-    ...card.steps.map((x, i) => ({ part: `steps.${i}`, label: `Step ${i + 1}`, value: x })),
+    ...(card.published ? [{ part: 'time', label: 'How long it takes', value: card.time }] : []),
+    ...card.steps.flatMap((x, i) => (card.published ? [{ part: `steps.${i}.name`, label: `Step ${i + 1}`, value: x.name }, ...x.do.map((t, j) => ({ part: `steps.${i}.do.${j}`, label: `Step ${i + 1}, task ${j + 1}`, value: t }))] : [{ part: `steps.${i}`, label: `Step ${i + 1}`, value: x }])),
     ...(s.conditions?.ok ? [{ part: 'safety.ok', label: 'Conditions', value: s.conditions.ok, safety: true }] : []),
     ...(s.conditions?.stop_if || []).map((x, i) => ({ part: `safety.stop_if.${i}`, label: 'Stop if', value: x, safety: true })),
     ...(s.gear || []).map((g, i) => ({ part: `safety.gear.${i}`, label: `Gear: ${g.item}`, value: g.fit, safety: true })),
@@ -179,6 +207,8 @@ export function checkEdit(card, raw) {
   if (after === p.value) return { error: 'The new wording is the same as the old.' };
   if (card.kind === 'can-do' && p.part === 'text' && !after.startsWith('Can ')) return { error: 'A can-do starts with "Can".' };
   if (p.part === 'url' && !isHttps(after)) return { error: 'The link starts with https://' };
+  if (card.published && p.part === 'time' && !WAY_TIMES.includes(after)) return { error: `Use one of these: ${WAY_TIMES.join(', ')}.` };
+  if (card.published && NOT_IN_WAYS.test(after)) return { error: 'A way to climb holds no links or prices.' };
   return { edit: { part: p.part, label: p.label, before: p.value, after, ...(p.safety ? { touches_safety: true } : {}) } };
 }
 
@@ -187,12 +217,12 @@ export const isWayType = (t) => Object.hasOwn(WAY_TYPES, t);
 // ---------- a missing item ----------
 export const FACETS = ['head', 'hands', 'heart'];
 const oneLine = (v, max) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
-// Checks a suggested addition and returns { add } or { error }. `rungs` are the ladder's rung keys. Whether it carries
+// Checks a suggested addition and returns { add } or { error }. `rungs` are the rung keys it may use (rungsFor). Whether it carries
 // real risk is asked, never guessed: anything but a plain "no" counts as a hazard.
 export function checkAddition(raw, rungs) {
   const a = { kind: raw?.kind, rung: String(raw?.rung ?? ''), risk: raw?.risk === 'no' ? 'no' : raw?.risk === 'yes' ? 'yes' : 'unsure' };
   if (!KINDS.includes(a.kind)) return { error: 'Choose what is missing.' };
-  if (!rungs.map(String).includes(a.rung)) return { error: 'Choose a rung.' };
+  if (!rungs.map(String).includes(a.rung)) return { error: a.kind === 'way' && a.rung ? 'Choose another rung. This one has a safety line, so nothing is listed there before a review.' : 'Choose a rung.' };
   if (a.kind === 'can-do') {
     Object.assign(a, { facet: raw.facet, text: oneLine(raw.text, 600), mentor_check: oneLine(raw.mentor_check, 600) });
     if (!FACETS.includes(a.facet)) return { error: 'Choose Head, Hands or Heart.' };
@@ -207,6 +237,12 @@ export function checkAddition(raw, rungs) {
     Object.assign(a, { name: oneLine(raw.name, 200), what: oneLine(raw.what, 1000) }, a.kind === 'routine' ? { often: oneLine(raw.often, 200) } : {});
     if (!a.name || !a.what) return { error: 'Give it a name and say what the learner does.' };
     if (a.kind === 'routine' && !a.often) return { error: 'Say how often.' };
+    if (a.kind === 'way') {
+      a.time = raw.time; a.steps = (Array.isArray(raw.steps) ? raw.steps : String(raw.steps ?? '').split('\n')).map((x) => oneLine(x, 300)).filter(Boolean).slice(0, 12);
+      if (!WAY_TIMES.includes(a.time)) return { error: 'Choose how long it takes.' };
+      if (!a.steps.length) return { error: 'Say what to do, one step on each line.' };
+      if (NOT_IN_WAYS.test([a.name, a.what, ...a.steps].join('\n'))) return { error: 'A way to climb holds no links or prices.' };
+    }
   }
   return { add: a };
 }
@@ -220,16 +256,19 @@ export const deciderOf = (ladderId, maintainers) => (maintainers[ladderId] ? 'ma
 export const isHazardous = (p) => Boolean(p.hazard || p.edit?.touches_safety || (p.verdict === 'add' && p.add?.risk !== 'no'));
 // A Safety Gate would be reworded or removed. A move keeps its gate with it. A Ladder Maintainer cannot decide this alone.
 export const touchesGate = (p) => Boolean(p.edit?.touches_safety || (p.verdict === 'remove' && p.gated));
+// The public files have no place for an activity's own safety lines, so a new one that may carry a risk cannot go in yet.
+export const riskyWay = (p) => p.verdict === 'add' && p.add?.kind === 'way' && p.add.risk !== 'no';
 // `who` is { role: 'maintainer' | 'lead', id }.
-// Returns { ok: true } or { ok: false, why: 'closed' | 'own' | 'not-yours' | 'gate' | 'needs-verified' }.
+// Returns { ok: true } or { ok: false, why: 'closed' | 'own' | 'not-yours' | 'gate' | 'needs-verified' | 'risky-way' }.
 export function canAccept(p, who, { maintainers = {}, proposerLevel = 'contributor' } = {}) {
   if (p.state !== 'open' && p.state !== 'passed') return { ok: false, why: 'closed' };
   if (p.by_id && p.by_id === who.id) return { ok: false, why: 'own' };
   if (who.role === 'maintainer') {
     if (maintainers[p.ladder] !== who.id || p.state === 'passed') return { ok: false, why: 'not-yours' };
-    return touchesGate(p) ? { ok: false, why: 'gate' } : { ok: true };
+    return riskyWay(p) ? { ok: false, why: 'risky-way' } : touchesGate(p) ? { ok: false, why: 'gate' } : { ok: true };
   }
   if (who.role !== 'lead' || (deciderOf(p.ladder, maintainers) === 'maintainer' && p.state !== 'passed')) return { ok: false, why: 'not-yours' };
+  if (riskyWay(p)) return { ok: false, why: 'risky-way' };
   // The Lead Maintainer is not an expert in every field: a hazard needs someone verified in it, or the field's own maintainer, who supports it.
   // Passing on a Safety Gate says that the maintainer supports it; passing on for a declared interest says nothing about the change.
   const verified = ['reviewer', 'maintainer'].includes(proposerLevel) || (p.state === 'passed' && p.passed_for === 'gate');
@@ -285,14 +324,19 @@ export function rungProblems(doc) {
   });
 }
 
+// The first rung of an activity becomes `rung`. Its can-dos were on the old rung, so it helps with the new one as a whole.
+export const movedHelps = (helps, rung) => [{ ladder: helps[0].ladder, rung, can_dos: [] }, ...helps.slice(1).filter((h) => h.ladder !== helps[0].ladder || String(h.rung) !== String(rung))];
+// `part` is steps.<n>.name or steps.<n>.do.<m>.
+export function setStep(steps, part, value) { const [, i, key, j] = part.split('.'); if (key === 'name') steps[i].name = value; else steps[i].do[j] = value; }
 // The same for a way to climb or a routine, as a card. Returns the changed card, or null when it is gone.
 export function applyToWay(card, p, rungs, ladder) {
   if (p.verdict === 'remove') return null;
   const c = structuredClone(card);
-  if (p.verdict === 'move') { const r = rungs.find((x) => rungKey(ladder, x) === String(p.to_rung)); return r ? { ...c, rung: rungKey(ladder, r), rung_label: rungLabel(ladder.size, r), depth: depthOf(ladder, r, rungs.length) } : c; }
+  if (p.verdict === 'move') { const r = rungs.find((x) => rungKey(ladder, x) === String(p.to_rung)); return r ? { ...c, ...(c.published ? { helps: movedHelps(c.helps, ladder.size === 'skill' ? r.slug : r.rung), builds: [] } : {}), rung: rungKey(ladder, r), rung_label: rungLabel(ladder.size, r), depth: depthOf(ladder, r, rungs.length) } : c; }
   if (!p.edit) return c;
   const [a, b, n] = p.edit.part.split('.'), v = p.edit.after, s = c.safety;
-  if (a === 'name' || a === 'what') c[a] = v;
+  if (a === 'name' || a === 'what' || a === 'time') c[a] = v;
+  else if (a === 'steps' && c.published) setStep(c.steps, p.edit.part, v);
   else if (a === 'steps') c.steps[b] = v;
   else if (a === 'repeat') c.repeat[b] = v;
   else if (b === 'ok') s.conditions.ok = v; else if (b === 'stop_if') s.conditions.stop_if[n] = v; else if (b === 'gear') s.gear[n].fit = v; else if (b === 'legal') s.legal = v;

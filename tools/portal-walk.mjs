@@ -77,10 +77,11 @@ export async function walkPortal(pg, base, onScreen) {
   await pg.locator('.pacts').waitFor(); await press('Credentials'); await pg.getByText('Three things to check').waitFor(); await onScreen('improve-credential');
   await press('Needs a change'); await pg.getByLabel('Fix the link').check(); await pg.getByLabel(/Why\?/).fill('The page moved.');
   await press('Continue'); await pg.getByLabel('New wording').fill('https://example.org/the-new-page'); await press('Send the suggestion');
-  await pg.locator('.pacts').waitFor(); await press('Ways to climb'); await pg.getByText(/^Way to climb:/).waitFor(); await onScreen('improve-way');
+  await pg.locator('.pacts').waitFor(); await press('Ways to climb'); await pg.getByText('Way to climb', { exact: true }).waitFor(); await pg.getByText('Draft, and not reviewed').waitFor(); await onScreen('improve-way');
   await press('Needs a change'); await pg.getByLabel('Remove it').check(); await pg.getByLabel(/Why\?/).fill('Another one covers it.'); await press('Continue');
   await pg.locator('.pacts').waitFor(); await press('Routines'); await pg.getByText('How often').first().waitFor(); await onScreen('improve-routine');
   await follow('Something is missing'); await heading(/Add what is missing/); await onScreen('improve-add-routine');
+  await pg.getByLabel('What is missing?').selectOption('way'); await pg.getByLabel('How long it takes').waitFor(); await onScreen('improve-add-way');
   await pg.getByLabel('What is missing?').selectOption('can-do'); await pg.getByLabel('The can-do').waitFor(); await onScreen('improve-add');
   await pg.getByLabel('At which rung?').selectOption('0'); await pg.getByLabel(/^Heart/).check();
   await pg.getByLabel('The can-do').fill('Can say thank you to the person who helped them on the snow.'); await pg.getByLabel('How a mentor checks it').fill('Notice whether they do it before leaving.');
