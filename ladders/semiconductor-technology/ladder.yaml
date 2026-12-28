@@ -3,7 +3,7 @@ name: Semiconductor Technology
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: semiconductor-technology
 summary: >
   Making computer chips and other microdevices: from finding the chips in a
@@ -83,7 +83,7 @@ scope: >
   Neighbours, linked and not repeated: circuit design in depth, signals and
   power systems belong to Electrical Engineering; circuit boards, soldering
   and electronic products to Electronics; computers as whole machines to
-  Computer Hardware Engineering (catalogued) and Computer Science; the
+  Computer Hardware Engineering and Computer Science; the
   science and design of materials, crystals and coatings in general to
   Materials Engineering; chemistry and physics as sciences to Chemistry and
   Physics; the programming of factory robots and controllers to Mechatronics

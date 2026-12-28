@@ -24,7 +24,7 @@ export async function main({ fetch: f, base, log = console.log, write, outFile }
   const sync = await syncLadders(store, { ids: ['public-speaking', 'chess'], ...feed });
   log(`Synced: ${sync.added.length} added, ${sync.changed.length} changed, ${sync.withdrawn.length} withdrawn`);
 
-  // 2. Show a ladder with its status. Draft must be shown.
+  // 2. Show the ladder with its status, or link to its page.
   const ladder = await storedLadder(store, 'public-speaking');
   log(`${ladder.ladder.name} (${STATUS_LABEL[ladder.ladder.status]}, v${ladder.ladder.version}). ${CREDIT}`);
 

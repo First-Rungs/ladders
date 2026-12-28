@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (24 Dec 2026)
+- The scope now names Makeup and Costume (`makeup-and-costume`) as the ladder for stage, film and character makeup, wigs and prosthetics; it said that ladder was not yet drafted. No can-do changed.
+
 ## 1.0.1 (21 Dec 2026)
 - The scope now names Esthetics and Nail Technology (`esthetics-and-nail-technology`) as the ladder for skin care, hair removal and nail technology in depth; it said that ladder was not yet drafted. No can-do changed.
 

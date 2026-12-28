@@ -3,7 +3,7 @@ name: Aviation Maintenance
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: aviation-maintenance
 summary: >
   Keeping aircraft safe to fly: from naming an airplane's parts and keeping
@@ -60,7 +60,8 @@ scope: >
   aircraft is Aviation Piloting; designing them is Aerospace Engineering;
   model aircraft are RC Aviation; cars and light trucks are Automotive
   Technology; circuits as a discipline are Electronics; layup as a craft is
-  Composite Layup. EASA Part-66 licences are shown side by side for learners
+  Composite Layup, and making and repairing composite parts as a trade is
+  Composites Fabrication. EASA Part-66 licences are shown side by side for learners
   outside the United States.
   Rungs 0 to 20 are hand work and models. Two finer rungs are Safety Gates:
   power and air tools on practice panels (25) and first work on and around a

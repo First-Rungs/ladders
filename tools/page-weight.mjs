@@ -15,7 +15,7 @@ export const DEFAULT_KB = 40;
 export const MAX_INLINE_KB = 8;
 // Gzipped KB by page. These list every ladder or career, so they grow with the standard.
 export const LIMITS = {
-  'index.html': 140,
+  'index.html': 40, // was 140 before the home search rows moved to /search/ladders.json (site/ladder-search.mjs)
   'ladders/index.html': 230,
   'careers/index.html': 110,
   'safety/index.html': 110,

@@ -1,0 +1,5 @@
+[
+  {"id": "mentored", "data": "mentored.csv", "title": "Had a mentor through a program while growing up, by generation", "format": "share", "note": "Share of U.S. adults in each generation who said they had a mentor provided through a program or service between ages 6 and 18. Source: MENTOR, Who Mentored You? (2023), Figure 1; survey of 2,639 adults by Pacific Market Research, March to October 2022."},
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Sources: BLS Occupational Outlook Handbook (May 2025 wages) and BLS Employment Projections Table 1.2 (all jobs)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."}
+]

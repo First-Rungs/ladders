@@ -1,0 +1,316 @@
+id: blacksmithing-and-metalsmithing
+name: Blacksmithing and Metalsmithing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: blacksmithing-and-metalsmithing
+summary: >
+  Shaping metal by hand with heat and hammer: forging iron and steel at the
+  anvil and the power hammer, making tools and blades, designing and making
+  architectural and decorative ironwork, raising, chasing and engraving
+  copper, silver and pewter, and forging and fitting horseshoes as a farrier.
+  The climb runs from sorting metals with a magnet to a master who designs,
+  makes and answers for master work on their path, and trains the people who
+  come next.
+why_it_matters: >
+  Smiths and metalsmiths make the gates, railings, tools, blades, vessels and
+  horseshoes that machines cannot make one at a time, and they repair and
+  conserve the metalwork of historic buildings. Presses and robots now forge
+  and cut most everyday metal parts, so the people who climb are the ones
+  who design, judge and make what machines cannot, and who keep horses sound.
+who_masters:
+  summary: >
+    People who master blacksmithing and metalsmithing tend to watch the work
+    closely, because the colour of a heat or the line of a hammer blow
+    decides whether a piece is right. They usually take care before they act
+    around fire, hot metal and horses, keep their promises to clients, and
+    come back to a failed piece with one change. The work is hands-on and
+    rewards steady support from the people they work with, a finished piece
+    to be proud of and good relations with clients. These habits are built
+    on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner matches a bent hook to a drawing, at rung 50 forges four pieces to one sample, and at rung 60 checks machine-cut parts against the drawing before they are used."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 40 the learner leaves the forge as they found it, at rung 50 reports a broken tool at once, and at rung 80 delivers a commission on the day and price agreed."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 0 the learner stays behind the line at a demonstration, at rung 30 stops work when a guard is missing, and at rung 90 writes the shop's safety plan."
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: "At rung 20 the learner keeps a heat-treatment notebook, at rung 45 makes a piece again after a critique, and at rung 60 traces a crack or a warp to its cause."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 40 the learner tests an unknown steel before trusting it, at rung 70 makes the tooling a job needs, and at rung 90 develops a new technique or tool and shows it to others."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4022.00, 27-1012.00, 51-9071.00, 51-2041.00, 51-9194.00, 39-2021.00]
+workforce_entry:
+  rung: 50
+  roles: [apprentice blacksmith, apprentice farrier, assistant in a metalsmithing studio]
+  basis:
+    method: job-data
+    note: >-
+      O*NET puts forging workers, structural metal fabricators, etchers and
+      engravers, and animal caretakers (the code that holds farriers) in job
+      zone 2, where people usually start with a high school diploma and
+      learn on the job, and the English blacksmith and farrier
+      apprenticeships both begin with first-year work under a skilled
+      smith or an approved farrier. A new apprentice is expected to know how
+      work moves through the forge, read a drawing, assist on paid work and
+      forge simple pieces to a sample, which is what rung 50 completes.
+      Production work on a path, including shoeing, is rung 60.
+    sources:
+      - title: Forging Machine Setters, Operators, and Tenders, Metal and Plastic (51-4022.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/51-4022.00
+      - title: Blacksmith, Level 3 apprenticeship standard (ST0378)
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0378-v1-0
+      - title: Farrier, Level 3 apprenticeship standard (ST0172)
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0172-v1-6
+scope: >
+  Metal shaped by hand with heat and hammer: forging iron and steel at the
+  coal, coke and gas forge, by hand, with a striker and at the power hammer
+  and press; forge welding; making and heat-treating tools; bladesmithing
+  (forged knives, pattern-welded steel, grinding, heat treatment and
+  handles); architectural and decorative ironwork (railings, gates, grilles,
+  hardware, joinery, finishes, installation and the repair and conservation
+  of historic ironwork); silversmithing and art metal in copper, brass,
+  silver and pewter (sinking, raising, planishing, seaming, chasing and
+  repoussé, and hand engraving); and farriery (hoof care, forging and
+  fitting shoes, and working with veterinarians). Metallurgy, design,
+  drawing, costing and the history of the trades are learned along the way.
+  From rung 60 one hands can-do names four paths: forge and architectural
+  ironwork, bladesmithing, silversmithing and art metal, and farriery; the
+  mentor checks the path practised, and the paths meet again at rung 100 in
+  a master's piece on the learner's path.
+  Boundaries. Welding owns arc and gas welding and cutting as a trade, and
+  its gates apply wherever a smith welds; Jewelry Making owns jewelry and
+  small wearable metal, and its torch and pickle rules are reused here;
+  Structural Ironworking owns erecting structural steel and installing metal
+  on buildings at height; Sheet Metal owns sheet metal fabrication and
+  architectural sheet metal roofing; Machining owns machine tools and CNC;
+  Metal Production owns industrial forging presses, foundry casting and heat
+  treating plants; Gunsmithing owns firearms work, including engraving on
+  firearms; Sculpture owns sculpture in other materials and fabrication as
+  art beyond forged work; Heritage Crafts points here for blacksmithing; the
+  Equestrian ladder owns riding and horse care and names farriery as a trade
+  outside it, and its ground-handling gate is reused here; Veterinary
+  Medicine owns diagnosis, drugs, sedation and nerve blocks for horses, and
+  no rung here teaches them.
+  Safety. Rungs 0 and 10 use no heat. Rung 20 adds the torch with a
+  qualified adult in the room, quenching only in water; rung 30 adds shop
+  power tools under a qualified adult; rung 35 is the first forging, in a
+  class with a qualified smith; rung 40 is tool forging and heat treatment
+  in a program or at a home forge with an adult who forges present; rung 45
+  adds striking, forge welding, a first knife in a class and holding horses
+  for a farrier; rung 50 is first paid work. Power hammers and presses, oil
+  quenching by the learner, metalsmithing chemicals and the trimming and
+  shoeing of horses start at rung 60 and, by First Rungs' choice, for adult
+  workers, registered apprentices and farrier-school students only. Federal
+  and state youth-labor rules apply to paid work, and the stricter always
+  applies. Galvanized, plated and painted metal is never heated at any rung.
+  Placement. The United States has no license for blacksmiths or farriers.
+  The top is anchored on the German master examination in metal
+  construction with its metal design specialism (MetallbMstrV 2025), the
+  American Bladesmith Society's Master Smith rating, the Worshipful Company
+  of Blacksmiths' Diploma of Merit, the Worshipful Company of Farriers'
+  Associateship (AWCF) and an MFA in metal. Rung 50 is a first job, 60 work
+  on a path with a first farrier certification, 70 a bachelor's degree in
+  artist blacksmithing or metal and the American Farrier's Association
+  Certified Tradesman Farrier, 80 journey level (England's blacksmith and
+  farrier apprenticeships, the farriery diploma and registration, completed
+  U.S. apprenticeships, the American Bladesmith Society's Journeyman Smith),
+  90 leads a forge, studio or practice (the AFA Certified Journeyman
+  Farrier), and 100 is master work with a business run well.
+  Beyond 100 (a note, not a rung): the Fellowship of the Worshipful Company
+  of Farriers, the Worshipful Company of Blacksmiths' medals (FWCB) and its
+  Tonypandy Cup for an outstanding piece, decades of commissions for public
+  buildings and museums, leading a college forge or metals program, and
+  training the trade's instructors.
+rungs: [0, 10, 20, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [hand-tool-basics, welding-basics, jewelry-making, equestrian, drawing-and-painting]
+  feeds: [welding, sculpture, ironworking, metal-production, gunsmithing, heritage-crafts]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Metalwork merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/metalwork/
+    note: Metal terms, work-hardening and annealing copper or brass, a temper colour strip and a hand-made centre punch, then one of several metalwork options. Its requirements page was read; its pamphlet is Scouting America's copyright and was not used. Proposal until a maintainer confirms.
+  - credential: ABANA National Curriculum, Level I
+    issuer: Artist-Blacksmith's Association of North America (taught by ABANA-listed instructors)
+    rung: 40
+    url: https://abana.org/abana-national-curriculum-in-person-classes/
+    note: ABANA's national curriculum teaches three levels of blacksmithing through traditional projects. The class list page was read; the project lists for each level were not. Proposal until ABANA or a maintainer confirms.
+  - credential: ABANA National Curriculum, Level II
+    issuer: Artist-Blacksmith's Association of North America (taught by ABANA-listed instructors)
+    rung: 50
+    url: https://abana.org/abana-national-curriculum-in-person-classes/
+    note: Placed one step above Level I; project list not read. Proposal until ABANA or a maintainer confirms.
+  - credential: ABANA National Curriculum, Level III
+    issuer: Artist-Blacksmith's Association of North America (taught by ABANA-listed instructors)
+    rung: 60
+    url: https://abana.org/abana-national-curriculum-in-person-classes/
+    note: The top level of the curriculum; project list not read. Proposal until ABANA or a maintainer confirms.
+  - credential: Certificate of Competence (a foundation award)
+    issuer: Worshipful Company of Blacksmiths
+    rung: 50
+    url: https://blacksmithscompany.co.uk/craft/awards
+    note: The first of the Company's four foundation awards. The awards page names the foundation awards in this order but their rules were not read, so the placement follows their names and order. Proposal until the Company or a UK reviewer confirms.
+  - credential: Apprentice Certificate (a foundation award)
+    issuer: Worshipful Company of Blacksmiths
+    rung: 60
+    url: https://blacksmithscompany.co.uk/craft/awards
+    note: The second foundation award. The awards page names the foundation awards in this order but their rules were not read, so the placement follows their names and order. Proposal until the Company or a UK reviewer confirms.
+  - credential: Journeyman's Certificate (a foundation award)
+    issuer: Worshipful Company of Blacksmiths
+    rung: 80
+    url: https://blacksmithscompany.co.uk/craft/awards
+    note: The third foundation award. The awards page names the foundation awards in this order but their rules were not read, so the placement follows their names and order. Proposal until the Company or a UK reviewer confirms.
+  - credential: Certificate of Merit (a foundation award)
+    issuer: Worshipful Company of Blacksmiths
+    rung: 90
+    url: https://blacksmithscompany.co.uk/craft/awards
+    note: The fourth foundation award. The awards page names the foundation awards in this order but their rules were not read, so the placement follows their names and order. Proposal until the Company or a UK reviewer confirms.
+  - credential: Certified Farrier (CF)
+    issuer: American Farrier's Association
+    rung: 60
+    url: https://www.onetonline.org/link/certinfo/9716-A
+    note: The AFA's first level; open after at least a year of shoeing, with written and practical tests and a shoe display (O*NET's certification record, read). The AFA's own site refuses automated requests. Farriery path. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Tradesman Farrier (CTF)
+    issuer: American Farrier's Association
+    rung: 70
+    url: https://www.onetonline.org/link/certinfo/9717-B
+    note: The AFA's middle level; record not read in detail, placed between CF and CJF. Proposal until the issuer or a maintainer confirms.
+  - credential: BA (Hons) Artist Blacksmithing
+    issuer: Hereford College of Arts (National School of Blacksmithing)
+    rung: 70
+    url: https://www.hca.ac.uk/courses/bahons-artist-blacksmithing
+    note: A three-year degree at the UK's national blacksmithing school; the course page loaded but its detail is drawn by script and was not read. Proposal until a maintainer confirms.
+  - credential: Bachelor of Fine Arts in metal (for example SUNY New Paltz)
+    issuer: A college or art school
+    rung: 70
+    url: https://www.newpaltz.edu/art/metal/
+    note: Silversmithing and art metal path; page checked for loading only. Proposal until a maintainer confirms.
+  - credential: Blacksmith, Level 3 apprenticeship (ST0378), completed
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0378-v1-0
+    note: Typically 48 months; designing, forging and joining metal for bespoke work and heritage conservation, often fitted on site, in a business of one or two people (page read). A revised assessment plan was published in November 2025. Proposal until a UK reviewer confirms.
+  - credential: Farrier, Level 3 apprenticeship (ST0172) with the Diploma of the Worshipful Company of Farriers (DipWCF) and registration
+    issuer: Skills England, the Worshipful Company of Farriers and the Farriers Registration Council (Great Britain)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0172-v1-6
+    note: Typically 42 months; hoof care, foot care plans, gait assessment and work with veterinarians; farriery is regulated by statute and only registered farriers may practise (page read). Proposal until a UK reviewer confirms.
+  - credential: Completed registered apprenticeship, Blacksmith (RAPIDS 0035) or Horseshoer (RAPIDS 0235)
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: Both are on the older list of apprenticeable occupations; their terms and work processes were not read, and few programs may be registered. Placed at journey level like other completed apprenticeships. Proposal until a maintainer confirms.
+  - credential: Journeyman Smith (JS)
+    issuer: American Bladesmith Society
+    rung: 80
+    url: https://www.americanbladesmith.org/community/abs-master-smith-and-journeyman-smith-testing/journeyman-smith-testing/
+    note: After three years of membership (two after the society's basic bladesmithing course), a performance test of a forged blade cutting rope and wood and bending without breaking, then finished knives judged by master smiths (the society's testing page, read). Bladesmithing path. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Journeyman Farrier (CJF)
+    issuer: American Farrier's Association
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/9718-B
+    note: The AFA's highest level; at least two years of shoeing after CF, written and practical tests and a set bar shoe forged to a foot pattern within a time limit (O*NET's certification record, read). Placed at 90 because it asks for professional artistry beyond journey work. Proposal until the issuer or a maintainer confirms.
+  - credential: Metallbauermeister, Schwerpunkt Metallgestaltung (master craftsperson in metal construction, metal design specialism)
+    issuer: German chambers of crafts, under the master examination regulation (MetallbMstrV 2025)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/metallbmstrv_2025/__4.html
+    note: The model for rung 100 on the ironwork path. The regulation names three specialisms, one of them metal design (planning, making, restoring and conserving metalwork with customer-specific design, surface treatment and joining, including traditional techniques). The master's project is a customer order planned, costed, made and documented over eight working days. Sections 1 and 4 read in German. Proposal until a German reviewer confirms.
+  - credential: Master Smith (MS)
+    issuer: American Bladesmith Society
+    rung: 100
+    url: https://www.americanbladesmith.org/community/abs-master-smith-and-journeyman-smith-testing/master-smith-testing/
+    note: After at least two years as a Journeyman Smith, a performance test under a master smith with a pattern-welded blade of at least 300 layers, then judged knives (the society's testing page, read). Bladesmithing path. Proposal until the issuer or a maintainer confirms.
+  - credential: Diploma of Merit (Associate, AWCB)
+    issuer: Worshipful Company of Blacksmiths
+    rung: 100
+    url: https://blacksmithscompany.co.uk/craft/awards
+    note: Awarded on a portfolio of work and carrying the letters AWCB; the Company's bronze, silver and gold medals (FWCB) sit beyond 100. Proposal until the Company or a UK reviewer confirms.
+  - credential: Associate of the Worshipful Company of Farriers (AWCF), Level 5
+    issuer: Worshipful Company of Farriers
+    rung: 100
+    url: https://www.wcf.org.uk/farriery-examinations/higher-qualifications-levels-4-6
+    note: The higher examination after the diploma; the Fellowship (FWCF, Level 6) sits beyond 100 (page read). Farriery path. Proposal until the Company or a UK reviewer confirms.
+  - credential: Master of Fine Arts in metal (for example SUNY New Paltz), or a master's in forged metal arts (Hereford College of Arts)
+    issuer: A university or art school
+    rung: 100
+    url: https://www.newpaltz.edu/art/metal/
+    note: The silversmithing and art metal path, and the studio side of the ironwork path; Hereford's program https://www.hca.ac.uk/courses/forged-metal-arts. Pages checked for loading only. Proposal until a maintainer confirms.
+sources:
+  - title: MetallbMstrV, master examination regulation for the Metallbauer trade (2025), sections 1 and 4
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/metallbmstrv_2025/__4.html
+    used_for: defining rung 100 on the ironwork path (specialisms and the eight-day master's project); read in German, no wording reused
+  - title: Journeyman Smith testing and Master Smith testing
+    publisher: American Bladesmith Society
+    url: https://www.americanbladesmith.org/community/abs-master-smith-and-journeyman-smith-testing/master-smith-testing/
+    used_for: rungs 80 and 100 on the bladesmithing path (waiting periods, performance tests, judging)
+  - title: Awards
+    publisher: Worshipful Company of Blacksmiths
+    url: https://blacksmithscompany.co.uk/craft/awards
+    used_for: rungs 50 to 100 and beyond 100 (foundation awards, Diploma of Merit, medals, the Tonypandy Cup)
+  - title: Blacksmith (ST0378), Level 3
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0378-v1-0
+    used_for: rungs 50 to 80, workforce_entry and the scope (occupational profile, 48 months)
+  - title: Farrier (ST0172), Level 3
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0172-v1-6
+    used_for: the farriery path, rungs 50 to 80, and workforce_entry (42 months, statutory register)
+  - title: Higher qualifications, levels 4 to 6
+    publisher: Worshipful Company of Farriers
+    url: https://www.wcf.org.uk/farriery-examinations/higher-qualifications-levels-4-6
+    used_for: rung 100 and beyond 100 on the farriery path (AWCF Level 5, FWCF Level 6)
+  - title: Certified Farrier and Certified Journeyman Farrier (certification records for the American Farrier's Association)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/certinfo/9718-B
+    used_for: rungs 60 and 90 on the farriery path; no wording reused
+  - title: National Curriculum in-person classes
+    publisher: Artist-Blacksmith's Association of North America
+    url: https://abana.org/abana-national-curriculum-in-person-classes/
+    used_for: rungs 40 to 60 (three curriculum levels)
+  - title: Metalwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/metalwork/
+    used_for: rung 20 (cited, not copied; the pamphlet was not used)
+  - title: BA (Hons) Artist Blacksmithing
+    publisher: Hereford College of Arts
+    url: https://www.hca.ac.uk/courses/bahons-artist-blacksmithing
+    used_for: rung 70 on the ironwork path
+  - title: Career profile, silversmith
+    publisher: The Goldsmiths' Centre
+    url: https://www.goldsmiths-centre.org/career-profiles/profiles-silversmith/
+    used_for: the silversmithing path (trade apprenticeships and designer-silversmith degrees)
+  - title: Forging Machine Setters, Operators, and Tenders, Metal and Plastic (51-4022.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/51-4022.00
+    used_for: workforce_entry (job zone, from the O*NET 31.0 database files in the repository); no wording reused
+  - title: Power-driven metal forming, punching and shearing machines, 29 CFR 570.59
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.59
+    used_for: youth-labor limits in the rung 45 and 50 Safety Gates (definitions and apprentice exemption read)
+  - title: Youth blacksmithing course
+    publisher: North House Folk School
+    url: https://northhouse.org/course-archive/youth-blacksmithing
+    used_for: rung 35 (youth forging classes exist); checked for loading only
+license: CC-BY-4.0

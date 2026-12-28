@@ -1,5 +1,9 @@
 # Changelog — Esthetics and Nail Technology
 
+## 1.0.1 (24 Dec 2026)
+
+- The scope no longer calls Makeup and Costume (`makeup-and-costume`) a ladder not yet drafted. No can-do changed.
+
 ## 1.0.0 (21 Dec 2026)
 
 - First draft of the Esthetics and Nail Technology field ladder (queue C29, coverage gap rank 2), Trades & making, twelve rungs (0 to 100 by tens, plus 25 for the first Safety Gate), 65 can-dos. Skin care, hair removal, brow, lash and makeup services, manicures and pedicures, nail enhancements, and running a studio or spa. Both skin and nails up to rung 50; a skin path and a nail path from 60. The base state license sits at 70, a second license or an international diploma at 80, and 100 is a highly capable master craftsperson, on the model of Germany's Kosmetikermeister. Status draft until a licensed esthetician, a licensed nail technician and a dermatologist review it.

@@ -3,7 +3,7 @@ name: Debate and Rhetoric
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Arguing well and judging arguments fairly: from giving a reason with
   "because", to building researched cases and competing in tournament formats,
@@ -55,8 +55,10 @@ scope: >
   structured-debate can-do, public debate before an audience (80) and moderating
   public events; this ladder does not repeat those can-dos. Writing owns writing
   for readers (op-eds and essays as writing); Leadership owns running meetings
-  and organizations. Formal logic and philosophy as academic fields belong to
-  their own ladders.
+  and organizations. Philosophy as an academic field, logic and ethics among
+  it, belongs to Philosophy and Religious Studies, which also holds Ethics Bowl
+  (case discussion judged on reasoning, not debate); formal logic as
+  mathematics belongs to Mathematics.
   Beyond 100 (a note, not a rung): winning a national or world championship,
   coaching teams to national titles over many years, and doctoral research and
   teaching in rhetoric.
@@ -68,7 +70,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [public-speaking]
-  feeds: [leadership, writing]
+  feeds: [leadership, writing, philosophy-and-religious-studies]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

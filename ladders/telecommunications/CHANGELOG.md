@@ -1,5 +1,9 @@
 # Changelog — Telecommunications and Low-Voltage Systems
 
+## 1.0.2 — 27 Dec 2026
+
+- Scope: locks, keys, safes, electrified door locks and stand-alone access control at the door now point to the new Locksmithing field ladder. No can-do changed.
+
 ## 1.0.1 — 19 Dec 2026
 
 - Dead link replaced: AVIXA's CTS certification page, which is gone, is replaced by its Certification Overview. It describes CTS, CTS-I and CTS-D and says the CTS comes before the other two. No can-do changed.

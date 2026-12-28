@@ -1,0 +1,238 @@
+id: photonics-and-optics
+name: Photonics and Optics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: photonics-and-optics
+summary: >
+  Working with light: lenses, mirrors, lasers, optical fibers and imaging
+  systems, and the work of designing, making, aligning and testing them. The
+  climb runs from a rainbow made on purpose and a cardboard telescope,
+  through a school optics bench and a photonics lab, to the work of a
+  qualified photonics technician and, at the top, an optical engineer who
+  designs, builds and proves a complete system and trains the people who
+  come next.
+why_it_matters: >
+  Light carries the internet through fibers, lets cameras, telescopes and
+  medical scanners see, cuts and welds in factories and makes chips. Machines
+  now polish lenses, align fibers and inspect parts, and software suggests
+  designs, so the people who climb are the ones who can set the
+  specification, judge what the machines and software produce, find the
+  cause of a fault and keep laser work safe.
+who_masters:
+  summary: >
+    People who master photonics and optics tend to check every detail of a
+    part or a measurement, finish what they promised, dig into why a beam or
+    an image does not behave, try new ways to make a system work better and
+    think through the hazards before they switch a laser on. The work is
+    hands-on and investigative with a strongly orderly side, and it rewards
+    good working conditions, achievement and freedom to decide how the work
+    is done. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 20 the learner measures a focal length three times and averages it, at rung 50 inspects parts against every line of the drawing, and at rung 60 reads an interferogram to decide whether a part passes."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 30 the learner writes up an experiment so a friend could repeat it, at rung 60 hands over a shift with every open problem named, and at rung 80 takes a system from specification to delivery."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner asks why the fluorescent lamp shows bright lines, at rung 70 explains where a model and a measurement differ, and at rung 90 reproduces a research result before trusting it."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner changes one thing at a time until a telescope focuses, at rung 70 changes a design when the evidence says so, and at rung 90 develops a new method, component or process."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 0 the learner keeps the two eye rules, at rung 45 reads the eyewear label before the laser goes on, and at rung 80 stops work when a laser control is missing."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2199.07, 17-3029.08, 19-2012.00, 17-2072.00, 17-3027.00, 17-3023.00]
+workforce_entry:
+  rung: 50
+  roles: ["optics fabrication trainee", "optical assembler", "apprentice optics manufacturing technician", "fiber optic technician trainee"]
+  basis:
+    method: job-data
+    note: >-
+      O*NET places photonics technicians in job zone 3, where most workers
+      have vocational training, an apprenticeship or an associate degree,
+      and the federal Optics Manufacturing Technician apprenticeship starts
+      new hires on reading drawings, handling materials, simple fabrication
+      and inspection under a skilled technician. Rung 50 holds what such a
+      trainee needs; the qualified technician with a two-year degree is
+      rung 60, and a bachelor's degree or a completed three-year
+      apprenticeship is rung 70.
+    sources:
+      - title: "Photonics Technicians (17-3029.08)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/details/17-3029.08
+      - title: "Bulletin 2024-26, Revised Apprenticeable Occupation: Optics Manufacturing Technician (RAPIDS 2045)"
+        publisher: "U.S. Department of Labor, Office of Apprenticeship"
+        url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-26%20Rev%20Appren%20Occ%20Optics%20Manufacturing%20Technician.docx
+scope: >
+  Optics and photonics as a working field: how light travels, reflects,
+  bends, spreads and interferes; lenses, mirrors, prisms, gratings,
+  polarizers and coatings; lasers and other light sources; optical fibers
+  and optoelectronic parts such as laser diodes and photodiodes; imaging and
+  sensing systems; making precision optics (grinding, polishing, centering,
+  coating), assembling and aligning them, and measuring and testing them
+  (interferometers, autocollimators, power meters, beam profilers,
+  spectrometers); optical design and tolerancing; and laser safety. It counts
+  O*NET 17-2199.07 (Photonics Engineers) and 17-3029.08 (Photonics
+  Technicians) directly. From rung 60 one hands can-do names three paths:
+  optical fabrication and testing, laser systems, and fiber and
+  optoelectronics; the mentor checks the path practised, and the paths meet
+  again at rung 100 in a complete system.
+
+  Neighbours, linked and not repeated: light as a part of physics in general,
+  and the physics lab, belong to Physics; circuits, detector electronics and
+  signals to Electronics and Electrical Engineering; making photonic chips,
+  LEDs and laser diodes in a fab to Semiconductor Technology; installing
+  fiber and copper cabling in buildings and networks to Telecommunications;
+  making and fitting eyeglass and contact lenses to Dental, Optical and
+  Prosthetic Technology, and eye care to Optometry and Vision Care; using
+  telescopes and studying the sky to Telescope Observing and Astronomy; using
+  microscopes and cameras to Microscopy and Photography; medical scanners to
+  Medical Imaging; making glass by hand to Glassworking; machining metal
+  parts to Machining; and inspection as a career to Quality Assurance,
+  Inspection and Testing.
+
+  Safety: eyes are the main concern, and lasers stay out of the lower rungs.
+  Rungs 0 to 30 use sunlight (never looked at), flashlights, lamps, mirrors,
+  lenses, prisms and polarizers, with parent notes. Rung 40 is the first
+  laser work, on a school optics bench, Class 2 or lower, under the Physics
+  rung 35 lab gate. Rung 45 is a photonics program lab, where a minor aligns
+  lasers up to Class 3R and handles fiber and solvents, and Class 3B and
+  Class 4 beams stay with the instructor. Rung 50 is first paid work under
+  the employer's laser safety program. From rung 60, work with Class 3B and
+  Class 4 lasers, coating chambers and high-voltage laser supplies is, by
+  First Rungs' choice, for adult workers and registered apprentices
+  authorized by a laser safety officer. No laser above Class 2 is used at
+  home while a minor.
+
+  Placement: the field has no license. The first job sits at 50; a
+  qualified photonics technician (a two-year degree in optical systems or
+  photonics technology, built on OP-TEC's national skill standards) at 60;
+  a bachelor's degree in optics or optical engineering, a completed
+  three-year Optics Manufacturing Technician apprenticeship or the German
+  Feinoptiker final examination at 70; a practising engineer or senior
+  technician who owns systems at 80; a master's student's work and laser
+  safety officer duties at 90; and 100 is a highly capable optical engineer
+  with master's depth (MS programs such as those at the University of
+  Rochester, the University of Arizona and the University of Central
+  Florida). A technician can climb past 60 without a degree by showing the
+  same can-dos.
+
+  Automation: CNC generators and polishers, automated alignment and fiber
+  test stations, machine-vision inspection and AI-assisted lens design now
+  do much of the routine making and checking. From rung 60 up the can-dos
+  ask the learner to set up, check and release automated steps, judge
+  software designs against physics and test data, and do the diagnosis and
+  design the machines cannot.
+
+  Beyond 100 (a note, not a rung): a doctorate in optics, leading the optics
+  of a space telescope, a new laser or a communications system, directing a
+  national lab's optics group, and writing the field's standards.
+rungs: [0, 10, 20, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics, telescope-observing, microscopy, lab-safety-and-technique, basic-circuits, electronics]
+  feeds: [semiconductor-technology, telecommunications, electrical-engineering, astronomy, medical-imaging, quality-and-inspection, aerospace-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Fiber Optic Technician (CFOT)
+    issuer: The Fiber Optic Association
+    rung: 50
+    url: https://thefoa.org/cfot.htm
+    note: Through an FOA-approved course with hands-on labs, or directly with two years of documented field work; a written test. The fiber and optoelectronics path. No prerequisites are stated. Proposal until the issuer or a maintainer confirms.
+  - credential: Optical Systems Technology, AAS
+    issuer: Monroe Community College
+    rung: 60
+    url: https://www.monroecc.edu/academics/majors-programs/stem/optical-systems-technology-associate-degree
+    note: Two years; precision optical fabrication, measurement and testing, lasers, CNC manufacturing and assembling complete optical systems. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate degree in photonics or laser and optical technology built on the National Skill Standards for Photonics Systems Technicians
+    issuer: A community or technical college (standards by OP-TEC)
+    rung: 60
+    url: https://ate.community/downloads/8645/The_National_Skill_Standards_for_Photonics_Systems_Technicans_2018.pdf
+    note: OP-TEC's 2018 standards name seven critical work functions, from measuring passive optics and lasers to integrating optics into larger systems and keeping a safe lab. Proposal until a maintainer confirms.
+  - credential: Completed registered apprenticeship, Optics Manufacturing Technician (RAPIDS 2045)
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 70
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-26%20Rev%20Appren%20Occ%20Optics%20Manufacturing%20Technician.docx
+    note: Revised in 2024 to a 6,000-hour time-based term (or three years competency-based), covering materials, fabrication, metrology, assembly and coating. Placed beside the bachelor's degree because of its length. The Optomechanical Technician apprenticeship (RAPIDS 0368) was not read. Proposal until a maintainer confirms.
+  - credential: Feinoptiker (precision optician) final examination
+    issuer: German chambers, under the 2024 training regulation (FeinOAusbV)
+    rung: 70
+    url: https://www.gesetze-im-internet.de/feinoausbv_2024/BJNR05F0A0024.html
+    note: Three and a half years; making plane and round optics by hand and machine, coating, assembling, aligning, measuring and testing optical systems; the final work task is a fourteen-hour optical assembly. Read in German. Proposal until a German reviewer confirms.
+  - credential: Bachelor's degree in optics, optical engineering or photonic science and engineering
+    issuer: A college or university (for example the University of Rochester or the University of Central Florida)
+    rung: 70
+    url: https://hajim.rochester.edu/optics/undergraduate/index.html
+    note: UCF's BS in Photonic Science and Engineering https://www.ucf.edu/degree/photonic-science-and-engineering-bs/. Program pages were checked for loading only. Proposal until a maintainer confirms.
+  - credential: Certified Laser Safety Officer (CLSO)
+    issuer: Board of Laser Safety
+    rung: 90
+    url: https://www.lasersafety.org/
+    note: The laser safety officer role (ANSI Z136.1) is expected wherever Class 3B or Class 4 lasers are used; the certification's requirements were not read for this draft. Proposal until the issuer or a maintainer confirms.
+  - credential: MS in Optics, MS in Optical Sciences, or MS in Optics and Photonics
+    issuer: A university (for example the University of Rochester, the University of Arizona or the University of Central Florida)
+    rung: 100
+    url: https://hajim.rochester.edu/optics/graduate/msoutline.html
+    note: Rochester's MS has four core courses (optical systems, wave optics and imaging, detection of optical radiation, and an optics laboratory) and coursework, co-op and thesis options; Arizona's https://www.optics.arizona.edu/prospective-students/graduate-programs/ms-optical-sciences requires two lab courses and a thesis or a master's report; UCF's https://www.ucf.edu/degree/optics-and-photonics-ms/ was checked for loading only. Proposal until a maintainer confirms.
+sources:
+  - title: MS Program Outline
+    publisher: Institute of Optics, University of Rochester
+    url: https://hajim.rochester.edu/optics/graduate/msoutline.html
+    used_for: defining rung 100 (core courses, laboratory, essay and thesis options)
+  - title: M.S. in Optical Sciences
+    publisher: Wyant College of Optical Sciences, University of Arizona
+    url: https://www.optics.arizona.edu/prospective-students/graduate-programs/ms-optical-sciences
+    used_for: defining rung 100 (lab courses, thesis or master's report, oral examination)
+  - title: Bulletin 2024-26, Optics Manufacturing Technician (RAPIDS 2045), with its work process schedule and related instruction outline
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-26%20Rev%20Appren%20Occ%20Optics%20Manufacturing%20Technician.docx
+    used_for: rungs 50 to 70 and workforce_entry (term, core work processes from materials to coating); no wording reused
+  - title: The National Skill Standards for Photonics Systems Technicians (2018)
+    publisher: OP-TEC, University of Central Florida
+    url: https://ate.community/downloads/8645/The_National_Skill_Standards_for_Photonics_Systems_Technicans_2018.pdf
+    used_for: rungs 45 to 60 (critical work functions); no wording reused
+  - title: Optical Systems Technology, AAS
+    publisher: Monroe Community College
+    url: https://www.monroecc.edu/academics/majors-programs/stem/optical-systems-technology-associate-degree
+    used_for: rung 60 (two years; fabrication, testing, lasers, CNC, assembly)
+  - title: FeinOAusbV, training regulation for Feinoptiker (2024)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/feinoausbv_2024/BJNR05F0A0024.html
+    used_for: rungs 60 and 70 (duration, skills, examination parts; read in German from a stored copy)
+  - title: Certified Fiber Optic Technician
+    publisher: The Fiber Optic Association
+    url: https://thefoa.org/cfot.htm
+    used_for: rung 50 credential (routes and test)
+  - title: Role, responsibilities, and when an LSO is required
+    publisher: The Laser Institute (LIA)
+    url: https://lia.org/laser-safety-officer
+    used_for: rungs 60 to 100 and the rung 60 Safety Gate (laser safety officer under ANSI Z136.1 for Class 3B and Class 4 lasers)
+  - title: Laser products and instruments
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments
+    used_for: rungs 0 to 45 (laser classes and laser pointers); linked after a status check, as on the Physics ladder
+  - title: CREOL Summer Camp
+    publisher: University of Central Florida
+    url: https://creol.ucf.edu/summercamp/
+    used_for: rung 45 (what high school students do in photonics programs)
+  - title: Education Outreach (Optics for Kids, Optics at Home, Optics Suitcase)
+    publisher: Optica
+    url: https://www.optica.org/get_involved/education_outreach/
+    used_for: rungs 0 to 30 (youth resources)
+  - title: Photonics Technicians (17-3029.08) and Photonics Engineers (17-2199.07)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-3029.08
+    used_for: scope and workforce_entry (job zones 3 and 4, from the O*NET 31.0 database files); no wording reused
+license: CC-BY-4.0

@@ -3,10 +3,10 @@ name: Computer Building
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Knowing what is inside a computer and building one, from naming the parts and opening an old desktop safely to planning a compatible build on a budget, assembling it, installing an operating system and setting it up to last.
 why_it_matters: A young person who has built a computer understands the machines everyone depends on, can repair and upgrade instead of replacing, and has taken the first hands-on step into IT support, networking and hardware engineering.
-scope: Desktop computer parts, safe handling and static, compatibility and budgets, assembly, first start and fixing start-up problems, operating system and driver installation, accounts, updates and backups, and responsible recycling. Supporting other users, networks and administering systems belong to the IT Support and Networking field ladder above it; circuit design and soldering to Electronics.
+scope: Desktop computer parts, safe handling and static, compatibility and budgets, assembly, first start and fixing start-up problems, operating system and driver installation, accounts, updates and backups, and responsible recycling. Supporting other users, networks and administering systems belong to the IT Support and Networking field ladder above it; circuit design and soldering to Electronics; designing computer hardware itself to the Computer Hardware Engineering field ladder, whose rung 20 this ladder counts toward.
 rungs:
 - slug: know-the-parts
   name: Know the Parts
@@ -19,6 +19,8 @@ rungs:
 counts_toward:
 - ladder: it-and-networking
   rung: 30
+- ladder: computer-hardware-engineering
+  rung: 20
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -28,6 +30,7 @@ related_ladders:
   feeds:
   - it-and-networking
   - electronics
+  - computer-hardware-engineering
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

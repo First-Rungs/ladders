@@ -31,6 +31,9 @@ jobs:
       # No tracking, no third-party requests: only the cookieless Plausible script, never on the private pages (tools/outbound.mjs).
       - name: No third-party requests
         run: node tools/outbound.mjs
+      # schema.org JSON-LD on the home, ladder and rung pages parses, keeps Draft as Draft and points only at built pages (tools/structured-data.mjs).
+      - name: Structured data
+        run: node tools/structured-data.mjs
       # Fast on a cheap phone: one cached stylesheet for every page, and a compressed size limit per page (tools/page-weight.mjs).
       - name: Page weight
         run: node tools/page-weight.mjs
@@ -46,3 +49,9 @@ jobs:
       # WCAG 2.2 A/AA on one page of every kind, phone, desktop and dark, plus rung-track pages at 320 px (tools/a11y.mjs, axe-core, offline).
       - name: Accessibility (axe-core)
         run: node tools/a11y.mjs
+      # Rung-track numbers, zone names and First job marks never overlap or run off the screen, on every distinct track layout at 320, 375 and 1100 px (tools/track-labels.mjs; axe cannot see these aria-hidden labels).
+      - name: Rung-track labels
+        run: node tools/track-labels.mjs
+      # Every ladder and family icon keeps brand/ICONS.md: canvas, the two inks, one stroke width, round caps, no fills or text, a title, 2.5 units of padding (tools/icon-lint.mjs).
+      - name: Icon style
+        run: node tools/icon-lint.mjs

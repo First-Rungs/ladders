@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (27 Dec 2026)
+- Scope: locks, keys, master key systems and safes as a trade now point to the new Locksmithing field ladder. No can-do changed.
+
 ## 1.0.0
 - First draft. Fourteen rungs: 0, 5, 10, 15, 20, 25, 30, 40, then every ten to 100; 66 can-dos.
 - Rungs 0 to 25 are home, school and classroom work: who keeps people safe, locking up, noticing and reporting, a home or classroom security survey, how the field fits together, and calm responses in drills and role-plays.

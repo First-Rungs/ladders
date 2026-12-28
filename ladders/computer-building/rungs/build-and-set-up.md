@@ -23,7 +23,9 @@ can_dos:
 prerequisites:
 - ladder: computer-building
   rung: plan-a-build
-next: []
+next:
+- ladder: computer-hardware-engineering
+  rung: 20
 safety:
 - can_do: computer-building-4-hands-1
   why: Assembly is done unplugged with static discharged; the power supply is installed whole and never opened; a mentor or qualified adult is nearby for a first build.
@@ -46,6 +48,8 @@ ways_to_learn:
 
 ## Summary
 The learner assembles a working computer from parts, solves start-up problems, installs and sets up the operating system, and leaves it updated and backed up. This meets the IT Support and Networking rung 30.
+
+Finishing this ladder also counts toward Computer Hardware Engineering rung 20 (Opens a computer and builds logic gates). Met: `computer-hardware-engineering-20-head-1` (rung 1 head-1 and rung 2 hands-2), `computer-hardware-engineering-20-hands-1` (rung 2 hands-1) and `computer-hardware-engineering-20-heart-1` (rung 2 heart-1 and rung 4 heart-1). Not met: `computer-hardware-engineering-20-head-2` (how bits stand for numbers, letters and colours) and `computer-hardware-engineering-20-hands-2` (logic gates and a half adder), which are learned on that rung.
 
 ## What it looks like
 The learner builds the planned editing computer with a mentor nearby, finds that it will not start because a power cable is loose, fixes it, installs the operating system and drivers, sets up a standard account and a weekly backup, and restores a test file.

@@ -1,5 +1,9 @@
 # Changelog — Microscopy
 
+## 1.0.2 (27 Dec 2026)
+
+- Counts toward the new Microbiology field ladder (`microbiology`) rung 20, and lists that ladder in `feeds` and as a next step from the last rung. The last rung lists which of its can-dos are met (three of five). The scope says so. No can-do or Safety Gate changed.
+
 ## 1.0.1 (19 Dec 2026)
 
 - Dead link replaced: the Wisconsin 4-H activity plan for a handheld digital microscope, which is gone, is replaced by Purdue Extension 4-H's Explore Nature activity. It uses a magnifying glass or a field microscope and does not compare the two sides of a leaf, so the title and the source line now say what it covers. No can-do changed.

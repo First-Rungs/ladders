@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Employment Projections Table 1.2, median annual wage 2025 (released 27 Aug 2026)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "mdiv", "data": "mdiv.csv", "title": "Master of Divinity students at ATS member schools, fall 2021 to fall 2025", "format": "num", "note": "Head count enrollment in the Master of Divinity at all member schools of the Association of Theological Schools in the United States and Canada (272 to 281 schools reporting). Source: ATS 2025–2026 Annual Data Tables, Table 2.2."}
+]

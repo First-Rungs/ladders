@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 24 Dec 2026
+- The scope now names the ladders for leather and footwear, upholstery and general manufacturing technology, including the Upholstery field ladder (`upholstery`), now drafted; it said they had their own catalog rows. No can-do changed.
+
 ## 1.0.1 — 20 Dec 2026
 - Dead link replaced on rungs 0 and 10: National Agriculture in the Classroom's listing of a film on cotton is replaced by the California Foundation for Agriculture in the Classroom's fact sheet, which follows cotton from the field through the gin and into thread. It says little about weaving. No can-do changed.
 

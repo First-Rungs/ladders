@@ -15,7 +15,7 @@ isced_f,title,ladders,match,live_ladder,new_ladder,note
 0215,Music and performing arts,music-performance;dance;theater-acting,direct,music-performance,,
 0221,Religion and theology,religious-ministry;philosophy-and-religious-studies,direct,religious-ministry,,
 0222,History and archaeology,history;archaeology,direct,history,,
-0223,Philosophy and ethics,philosophy-and-religious-studies,direct,,,
+0223,Philosophy and ethics,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
 0231,Language acquisition,linguistics;english-as-an-additional-language,partial,english-as-an-additional-language,world-languages,Foreign-language learning; any language without its own ladder
 0232,Literature and linguistics,literature;linguistics,direct,literature,,
 0288,Inter-disciplinary programmes and qualifications involving arts and humanities,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
@@ -50,7 +50,7 @@ isced_f,title,ladders,match,live_ladder,new_ladder,note
 0613,Software and applications development and analysis,software-development;computer-science;web-development,direct,software-development,,
 0688,Inter-disciplinary programmes and qualifications involving Information and Communication Tech,computer-science;software-development,partial,computer-science,,Not a single field; no field ladder by design
 0711,Chemical engineering and processes,chemical-engineering,direct,,,
-0712,Environmental protection technology,environmental-engineering;environmental-science,direct,environmental-science,,
+0712,Environmental protection technology,environmental-engineering;environmental-science,direct,environmental-engineering,,
 0713,Electricity and energy,electrical-trade;energy-systems;electrical-engineering,direct,electrical-trade,,
 0714,Electronics and automation,electronics;mechatronics;robotics,direct,electronics,,
 0715,Mechanics and metal trades,machining;welding;mechanical-engineering,direct,machining,,

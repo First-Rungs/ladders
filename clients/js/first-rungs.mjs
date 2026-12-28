@@ -33,7 +33,7 @@ export const PROTOCOL = {
   learnerRecord: 'first-rungs-learner-record/0.1',
   mentorCheck: 'first-rungs-mentor-check/0.1',
 };
-/** The words to show for each ladder status. A reader that displays a ladder MUST show its status (FEED.md). */
+/** The words to show for each ladder status. A reader that displays a ladder MUST show its status or link to its page_url (FEED.md). */
 export const STATUS_LABEL = { draft: 'Draft', 'under-review': 'Under review', 'expert-reviewed': 'Expert reviewed' };
 
 // Web Crypto: global in browsers, Deno and Node 19+; Node 18 has it on node:crypto.
