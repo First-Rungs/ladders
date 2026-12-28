@@ -38,7 +38,7 @@ Columns in the coverage files:
 | NCCER, Red Seal, SkillsUSA | 205 | 205 (100%) | 0 (0%) | 0 (0%) |
 | Trade schools and building trades | 151 | 151 (100%) | 0 (0%) | 0 (0%) |
 
-Writing the 39 catalogued field ladders that the gaps point to, plus 1 new field ladder, brings every career
+Writing the 13 catalogued field ladders that the gaps point to, plus 1 new field ladder, brings every career
 in every list to `covered`, except five O*NET occupations that still need a ladder named: Coroners, Hearing Aid
 Specialists, Crossing Guards and Flaggers, Stone Cutters and Carvers, and Cleaners of Vehicles and Equipment. The ranked order is in `GAPS.md`.
 
