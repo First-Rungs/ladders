@@ -3,7 +3,7 @@ name: Wood Products Manufacturing
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: wood-products-manufacturing
 summary: >
   Making wood products at industrial scale: from noticing what is made of
@@ -108,9 +108,9 @@ credential_crosswalk:
     note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Woodwork merit badge
     issuer: Scouting America
-    rung: 30
+    rung: 20
     url: https://www.scouting.org/merit-badges/woodwork/
-    note: About this rung, as on Cabinetmaking and Furniture. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung. It covers hand woodworking, not how a factory line runs, so it sits lower here than on Carpentry. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: WCA Sawblade Certificate
     issuer: Woodwork Career Alliance of North America
     rung: 45

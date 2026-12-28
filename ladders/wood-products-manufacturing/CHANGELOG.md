@@ -1,5 +1,9 @@
 # Changelog — Wood Products Manufacturing
 
+## 1.0.2 — 28 Dec 2026
+
+- Credential mapping: the Woodwork merit badge moves from rung 30 to 20, because rung 30 is about mapping a factory line. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 — 19 Dec 2026
 
 - Dead link replaced: Virginia Tech's graduate page moved. The note and source line now say only what the new page says, so timber engineering, lumber drying and lean manufacturing are gone from them, and the note adds that the degrees are awarded in Forestry and Forest Products. No can-do changed.
