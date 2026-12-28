@@ -6,7 +6,8 @@
 // current rung and the same First job rung draw the same track, so about 2,400 layouts cover all 4,300 track
 // pages), measures the visible labels and fails when two in one row sit closer than MIN_GAP px or one runs off
 // the screen. Each layout is swapped into one real ladder page and one real rung page, so the site's own CSS and
-// fonts apply; nothing is fetched from the network.
+// fonts apply; nothing is fetched from the network. On a rung page the current rung's number must always show.
+// The demo tracks on /design-system/ are measured too, each in its own container.
 // Usage: node site/build.mjs && node tools/track-labels.mjs [--quick]   (--quick: one layout in 20)
 // Needs playwright and Chromium (CI: npm i --no-save playwright && npx playwright install chromium).
 // PLAYWRIGHT_MODULE=<path to playwright/index.mjs> uses a copy installed elsewhere. Apache-2.0.
@@ -43,7 +44,25 @@ function measure() {
   const vis = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden' ? r : null; };
   const row = (sel) => [...document.querySelectorAll(sel)].map((e) => [e, vis(e)]).filter(([, r]) => r)
     .map(([e, r]) => ({ text: e.textContent.trim(), left: r.left, right: r.right }));
-  return { numbers: row('.track li > span'), jobs: row('.track li > .fj'), zones: row('.track .zones > span') };
+  return { numbers: row('.track li > span'), jobs: row('.track li > .fj'), zones: row('.track .zones > span'), current: row('.track li.on > span') };
+}
+
+// In the page: the same rows for each track on its own (the /design-system/ page shows four demo tracks).
+function measureEach() {
+  const vis = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden' ? r : null; };
+  return [...document.querySelectorAll('.track')].map((t) => {
+    const row = (sel) => [...t.querySelectorAll(sel)].map((e) => [e, vis(e)]).filter(([, r]) => r)
+      .map(([e, r]) => ({ text: e.textContent.trim(), left: r.left, right: r.right }));
+    return { on: !!t.querySelector('li.on'), numbers: row('li > span'), jobs: row('li > .fj'), zones: row('.zones > span'), current: row('li.on > span') };
+  });
+}
+
+// One track's rows: crowded pairs, labels off the screen, and (when a rung is current) its number must show.
+export function trackProblems(m, width, hasCurrent) {
+  const out = [...crowded(m.numbers, width), ...crowded(m.jobs, width)];
+  if (m.numbers.length < 2) out.push(`only ${m.numbers.length} rung numbers visible; check the selectors in measure()`);
+  if (hasCurrent && m.current.length !== 1) out.push(`the current rung's number is not visible (${m.current.length} shown)`);
+  return out;
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -102,6 +121,7 @@ if (isMain) {
   ];
   const failures = [];
   let closest = Infinity;
+  let demosChecked = 0;
   for (const v of VIEWS) {
     const { name, ...opts } = v;
     const ctx = await browser.newContext({ ...opts, deviceScaleFactor: 1, reducedMotion: 'reduce' });
@@ -124,19 +144,32 @@ if (isMain) {
           cur.replaceWith(tmp.firstElementChild);
           return (0, eval)(`(${fn})`)();
         }, [t.ol, measure.toString()]);
-        const w = v.viewport.width;
-        if (m.numbers.length < 2) failures.push(`${name} px, ${t.url}: only ${m.numbers.length} rung numbers visible; check the selectors in measure()`);
-        const ps = [...crowded(m.numbers, w), ...crowded(m.jobs, w)];
+        const ps = trackProblems(m, v.viewport.width, /<li class="on[ "]/.test(t.ol));
         const s = [...m.numbers].sort((a, b) => a.left - b.left);
         for (let i = 1; i < s.length; i++) closest = Math.min(closest, s[i].left - s[i - 1].right);
         for (const p of ps) failures.push(`${name} px, ${t.url}${t.pages > 1 ? ` (and ${t.pages - 1} more with this track)` : ''}: ${p}`);
       }
     }
+    // The demo tracks on /design-system/, each measured on its own in its own container.
+    // A build without the page fails, as a build without track pages does, so the step cannot skip it silently.
+    if (!fs.existsSync(path.join(dist, 'design-system', 'index.html'))) failures.push(`${name} px: no /design-system/ page in ${dist}; build the site first (node site/build.mjs)`);
+    else {
+      await pg.goto(`${base}/design-system/`, { waitUntil: 'load' });
+      await pg.evaluate(() => document.fonts.ready);
+      const demos = await pg.evaluate(measureEach);
+      if (!demos.length) failures.push(`${name} px, /design-system/: no demo tracks found; check the selectors in measureEach()`);
+      demosChecked = demos.length;
+      demos.forEach((m, i) => {
+        const ps = [...trackProblems(m, v.viewport.width, m.on), ...crowded(m.zones, v.viewport.width)];
+        if (m.zones.length !== 3) ps.push(`${m.zones.length} zone names visible (expected 3)`);
+        for (const p of ps) failures.push(`${name} px, /design-system/ demo track ${i + 1}: ${p}`);
+      });
+    }
     await ctx.close();
   }
   await browser.close();
   server.close();
-  console.log(`${pagesSeen} track pages, ${layouts.size} distinct layouts${quick ? ` (${todo.length} checked, --quick)` : ''}, at 320, 375 and 1100 px; closest rung numbers ${closest.toFixed(1)} px apart (at least ${MIN_GAP})`);
+  console.log(`${pagesSeen} track pages, ${layouts.size} distinct layouts${quick ? ` (${todo.length} checked, --quick)` : ''}, ${demosChecked} /design-system/ demo tracks, at 320, 375 and 1100 px; closest rung numbers ${closest.toFixed(1)} px apart (at least ${MIN_GAP})`);
   if (failures.length) {
     console.error(`\n${failures.length} label problems:`);
     for (const f of failures.slice(0, 40)) console.error(`  - ${f}`);
