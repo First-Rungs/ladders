@@ -1,0 +1,309 @@
+{
+ "ladder": "osha-10",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-osha-10-young-worker-safety-1",
+   "name": "My Rights at Work",
+   "summary": "The learner explains the safety rights every young worker has.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and write",
+     "do": [
+      "Find the labor agency's page for young workers",
+      "Put five rights in your own words"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain them to someone who may get a job",
+      "Answer questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "young-worker-safety",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-young-worker-safety-2",
+   "name": "Jobs I Can't Do Yet",
+   "summary": "The learner checks which tasks the law keeps from workers their age.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and check",
+     "do": [
+      "Pick two jobs you'd like",
+      "Look up federal and state limits with an adult"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Mark allowed, not allowed and ask",
+      "Keep it for an interview"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "young-worker-safety",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-young-worker-safety-3",
+   "name": "Speak Up at Work",
+   "summary": "The learner practices saying no to unsafe work and asking for training.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and practice",
+     "do": [
+      "Make three short sentences you could really say",
+      "Act it out with a pushy boss and a kind one"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Name who to tell next",
+      "Write the agency's contact in your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "young-worker-safety",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-young-worker-safety-4",
+   "name": "Spot the Hazard Walk",
+   "summary": "With an adult, the learner looks for hazards in a public workplace area.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and look",
+     "do": [
+      "Choose a shop, library or office, never a building site, farm or factory",
+      "Get permission from the manager and keep your adult beside you",
+      "Stay where visitors may go",
+      "Find things that could trip, burn, cut or fall"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Suggest one fix for each",
+      "Thank the manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "young-worker-safety",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-young-worker-safety-5",
+   "name": "Safety Card for a First Job",
+   "summary": "The learner makes a pocket card that helps teens stay safe at work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and make",
+     "do": [
+      "Learn what new workers wish they had known",
+      "Include rights, questions and who to call"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have an adult check facts",
+      "Give it to a school or youth center"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "young-worker-safety",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-osha-10-hour-card-1",
+   "name": "Finish the Ten-Hour Course",
+   "summary": "The learner completes the course with an authorized trainer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick construction or general industry",
+      "Confirm the trainer is authorized"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Finish every session",
+      "Ask about your future job"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Check your name before the card is issued",
+      "Store it safely"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "osha-10-hour-card",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-osha-10-hour-card-2",
+   "name": "Hazard of the Week",
+   "summary": "The learner studies one workplace hazard each week and how to control it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick and study",
+     "do": [
+      "Choose falls, electricity, chemicals or machines",
+      "Find a real case",
+      "Name what could have stopped it"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Explain it to a coworker or friend",
+      "Keep your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "osha-10-hour-card",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-osha-10-hour-card-6",
+   "name": "Ladder, Label, Exit, Stop",
+   "summary": "Find twelve hazards in workplace photos and write a control for each in the right order, before any site visit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use the current course's hazard controls",
+      "Choose photos of an office, store, workshop and building site"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Circle falls, blocked exits, missing guards, cords, chemicals and lifting",
+      "Add who could be hurt and how"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Try to remove or replace the hazard first",
+      "Then guard, change the job and add protective gear last",
+      "Write who must act today"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a trainer add three photos",
+      "Name one hazard you missed",
+      "Show how you would report it without touching or fixing it yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "osha-10-hour-card",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-osha-10-osha-30-hour-card-6",
+   "name": "Three Trades, One Safety Handover",
+   "summary": "Write a shift handover for a job where electricians, roofers and cleaners share one area and each creates a hazard for the others.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Use a real plan or an invented remodel",
+      "Mark work, people, deliveries, openings, chemicals, power and exits by hour"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Write how each trade changes another's hazard",
+      "Name the competent or qualified person",
+      "Put stop-work and permit conditions beside the task"
+     ]
+    },
+    {
+     "name": "Handover",
+     "do": [
+      "Write finished, unfinished, isolated, defective and expected next",
+      "Use names, times and signatures",
+      "Include language needs"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a trainer read it cold and ask what may start at 7 a.m",
+      "Fix every answer that needed a phone call"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "osha-10",
+     "rung": "osha-30-hour-card",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

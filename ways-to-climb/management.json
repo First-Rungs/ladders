@@ -1,0 +1,1907 @@
+{
+ "ladder": "management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-management-000-5",
+   "name": "Nobody's Favorite Job",
+   "summary": "The learner takes a turn at a job nobody likes and finishes it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and do",
+     "do": [
+      "Ask which job people avoid, and let a grown-up pick one that is right for you",
+      "Finish it without a second reminder"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say it's done",
+      "Find one way to make it nicer next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-heart-1",
+      "management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-005-5",
+   "name": "Swap Week",
+   "summary": "Family members trade jobs and learn if the shares are really fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List and swap",
+     "do": [
+      "Put every job and its time on paper",
+      "Let a grown-up choose which jobs are safe for you to swap",
+      "Do someone else's for a week"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Say what surprised you",
+      "Agree on one change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-heart-1",
+      "management-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-4",
+   "name": "Late? Say It Early",
+   "summary": "The planner builds the habit of telling people before a deadline slips.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan and check",
+     "do": [
+      "Put three tasks on a timeline",
+      "Look two days before each date"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Give a new honest time as soon as you know",
+      "Notice how people respond"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-heart-1",
+      "management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-5",
+   "name": "Break It Into Steps",
+   "summary": "The planner turns one repeated group job into steps anyone could follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and order",
+     "do": [
+      "See the job done once",
+      "Write each step",
+      "Mark what can happen at the same time"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Run it from your plan",
+      "Fix the step that caused waiting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-head-1",
+      "management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-5",
+   "name": "Name the Quiet Work",
+   "summary": "The team lead finds and credits the work people usually miss.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and ask",
+     "do": [
+      "Notice who tidies, checks and helps",
+      "Have each person name someone else's effort"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Say it when the work is shown",
+      "Include exact examples"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-heart-1",
+      "management-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-000-1",
+   "name": "Draw the Dinner Machine",
+   "summary": "The learner watches how dinner really gets onto the table and cleared away, then draws a big poster of every job it took and who did each one. At the end the poster hangs in the kitchen with the learner's own job on it, done and reported.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch one dinner",
+     "do": [
+      "Follow one dinner from start to finish and notice every job someone does",
+      "Say each job out loud to a grown-up, such as shopping, cooking, setting the table, clearing, washing and drying"
+     ]
+    },
+    {
+     "name": "Do your job",
+     "do": [
+      "Pick one job from the list, such as setting the table or clearing the plates",
+      "Do it all the way to the end",
+      "Tell the grown-up who asked that it is done"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw a picture for every job on a big sheet, with who did it",
+      "Circle the job you did",
+      "Show the family the poster and point to your job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-head-1",
+      "management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-005-1",
+   "name": "Build the Family Job Wheel",
+   "summary": "The learner builds a turning job wheel that lists every household job, who has it this week and when it turns. At the end the wheel has been turned and used for at least four weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List every job",
+     "do": [
+      "Walk the house and write every shared job, such as bins, pet food, dishes and laundry",
+      "Ask each person which jobs they think are missing"
+     ]
+    },
+    {
+     "name": "Build the wheel",
+     "do": [
+      "Make two card circles held with a split pin: jobs on one, names on the other",
+      "Write on the wheel which day it turns",
+      "Hang it where everyone sees it"
+     ]
+    },
+    {
+     "name": "Run it for four weeks",
+     "do": [
+      "Turn the wheel on the agreed day every week with a grown-up",
+      "Mark on a card each week whether every job got done"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Show a grown-up the wheel and the four weeks of marks",
+      "Say one thing you would change on the wheel and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-005-3",
+   "name": "Run the Team Kit Rota",
+   "summary": "The learner makes a job chart for a team, club or class job that repeats, like carrying the kit, handing out snacks or tidying the room, and keeps it going for several weeks with the coach or teacher. At the end the group has a chart that worked and a child who handled a fairness complaint calmly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "Ask the coach, leader or teacher if you can run a job chart for the group",
+      "List every job, who does it and when the jobs change hands",
+      "Show the adult the chart and fix anything they spot"
+     ]
+    },
+    {
+     "name": "Run it for several weeks",
+     "do": [
+      "Remind the group of the chart at the start of each meeting",
+      "Move names on when the jobs change hands"
+     ]
+    },
+    {
+     "name": "Handle a fairness question",
+     "do": [
+      "When someone says their job is unfair, listen to them without arguing",
+      "Bring it to the group and accept the change the group agrees",
+      "Show the adult in charge the chart after several weeks and tell them what changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-hands-1",
+      "management-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-1",
+   "name": "Plan the Family Day Out",
+   "summary": "The learner plans a family day out, like a picnic or a day hike, by breaking it into steps, putting them in order, and writing a timeline of who does each step and when. At the end the day happens off the learner's checked-off timeline.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break it into steps",
+     "do": [
+      "List every step the day needs, such as checking the weather, packing food, water and a first aid kit, telling someone where you are going and leaving on time",
+      "Put the steps in order and mark which ones must happen first"
+     ]
+    },
+    {
+     "name": "Write the timeline",
+     "do": [
+      "Write who does each step and the day and time it is due",
+      "Share it with the family and change anything they cannot do"
+     ]
+    },
+    {
+     "name": "Run the plan",
+     "do": [
+      "Check each step off as it gets done",
+      "If your own step will be late, tell the family early and give a new time",
+      "After the day, show a grown-up the checked timeline and say which step you would move next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-head-1",
+      "management-10-hands-1",
+      "management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-2",
+   "name": "The New Helper Test",
+   "summary": "The learner writes a checklist for a job that comes round every week, like setting up a club room or bin and recycling night, then hands it to a new helper who has never done it. At the end the checklist has been fixed until the helper can do the whole job without asking a single question.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the checklist",
+     "do": [
+      "Do the job once and write down every step as you go",
+      "Mark the steps that must come first and say why",
+      "Write each step short enough to read at a glance"
+     ]
+    },
+    {
+     "name": "Run the test",
+     "do": [
+      "Give the checklist to a cousin, friend or younger sibling who has never done the job",
+      "Watch them do it without helping, and write down every time they stop or ask"
+     ]
+    },
+    {
+     "name": "Fix and prove it",
+     "do": [
+      "Fix every step where they got stuck",
+      "Run the test again with a new helper",
+      "Show a grown-up the first and final checklist side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-hands-2",
+      "management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-000-3",
+   "name": "Trusted With the Table",
+   "summary": "For two weeks the learner sets and clears the table every evening, including the scraping and wiping nobody likes, and says \"done\" to the grown-up each time. At the end the grown-up checks it with them and hands the job over for keeps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the job",
+     "do": [
+      "Watch a grown-up set and clear the table once and say each step back",
+      "Practice it with the grown-up beside you"
+     ]
+    },
+    {
+     "name": "Do it every evening",
+     "do": [
+      "Set and clear the table every evening for two weeks",
+      "Do the scraping and wiping too, the first time you are asked",
+      "Tell the grown-up \"done\" each time"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Do the whole job once while the grown-up only watches",
+      "Hear whether the table job is yours from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-hands-1",
+      "management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-000-4",
+   "name": "Our Turn Wheel",
+   "summary": "The family makes a turn wheel for the small jobs nobody likes, such as wiping the table, carrying the recycling out and pairing the shoes by the door, and for three weeks the learner does their turn the first time they are asked and says it is done. These are the family's shared jobs, so nobody is paid for them and there is no prize; everyone, grown-ups too, takes a turn.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the wheel",
+     "do": [
+      "Help list the small jobs nobody in your home likes, and say which ones a child can do",
+      "Draw a wheel with a slice for each job and a name card for each person",
+      "Agree that everyone, grown-ups too, takes a turn"
+     ]
+    },
+    {
+     "name": "Take your turn",
+     "do": [
+      "Each week, turn the wheel and do the job it lands on the first time you are asked",
+      "Tell the person who asked that it is done",
+      "When it is recycling, carry it out and leave any broken glass or sharp can lid for a grown-up"
+     ]
+    },
+    {
+     "name": "Show the turns are kept",
+     "do": [
+      "After three weeks, point to each job on the wheel and say who did it this week",
+      "Do your job once while a grown-up only watches, then tell them it is done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-heart-1",
+      "management-00-hands-1",
+      "management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-005-4",
+   "name": "Sunday Fair Shares Check",
+   "summary": "For four weeks the family takes ten minutes every Sunday to look at who did which jobs, and the learner leads the check. Anyone, the learner included, can say calmly that a share felt unfair, and the family agrees what changes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree a time each week for a ten-minute jobs check",
+      "Bring the job chart or list to every check"
+     ]
+    },
+    {
+     "name": "Run the checks",
+     "do": [
+      "Go through each person's jobs for the week",
+      "If a share felt unfair to you, say so calmly and give one reason",
+      "Listen to everyone else's view before answering"
+     ]
+    },
+    {
+     "name": "Show what changed",
+     "do": [
+      "Keep a note of each change the family agreed, even ones you did not want",
+      "After four weeks, show a grown-up the notes and say which change worked best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-heart-1",
+      "management-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-3",
+   "name": "Run the Weekly Setup Timeline",
+   "summary": "The learner writes a timeline for a job a club or class does every week, like laying out supplies, name cards and the sign-in sheet, and runs it for several weeks. When their own step is going to be late, they tell the group early with a new time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the timeline",
+     "do": [
+      "Ask the adult in charge if you can plan the weekly setup",
+      "List each step, which must come first, who does it and by when"
+     ]
+    },
+    {
+     "name": "Run it each week",
+     "do": [
+      "Check steps off as the group finishes them",
+      "If your own step will be late, tell the group before it is due and give a new time"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After several weeks, show the adult the checked timelines",
+      "Say which step you moved and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-hands-1",
+      "management-10-heart-1",
+      "management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-010-6",
+   "name": "Chairs Before Snacks Card Race",
+   "summary": "Sort picture cards for setting up a club room, race the wrong order against the right one, and leave a timeline the group can use weekly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw six setup jobs, such as sweep, tables, chairs, name tags, snacks and sign",
+      "Ask a grown-up to help with any words"
+     ]
+    },
+    {
+     "name": "Find the locks",
+     "do": [
+      "Put one card behind another whenever it has to wait, as chairs wait for sweeping",
+      "Set side by side any two jobs that different people could do at once"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Act out a bad order with doll furniture and count how many things get moved twice",
+      "Fix the row and act it again"
+     ]
+    },
+    {
+     "name": "Put it to work",
+     "do": [
+      "Add a picture of who does each job and a clock face for when",
+      "Clip a peg to each card as the real group finishes it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 10,
+     "can_dos": [
+      "management-10-head-1",
+      "management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-6",
+   "name": "Four Jobs, Four Strengths",
+   "summary": "Hold a ten-minute role talk with a team of three to five and leave with a role sheet everyone agreed to.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List the work",
+     "do": [
+      "Write every job the project needs over its few weeks, including dull ones such as saving files and cleaning up",
+      "Mark which happen every week"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have each person name one job they do well, one they want to learn and one they would hate",
+      "Write their words, not your guess"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Give everyone a main job and a backup",
+      "Split the jobs nobody wants so they rotate"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Read the sheet aloud and let each person say what \"done\" means for their job",
+      "Change anything that got a shrug and show your teacher or adviser"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-7",
+   "name": "Done, Next, Stuck in Ten",
+   "summary": "Run two standing check-ins a week for three weeks and keep each one under ten minutes by asking the same three questions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the time",
+     "do": [
+      "Choose two fixed moments the whole team can make",
+      "Put the three questions on a card, what is done, what is next and what is stuck"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Let each person speak for about a minute",
+      "Save long problem-solving for after, with only the people who need it"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write stuck items with the name of who will help and by when",
+      "Start the next check-in by reading that list"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count how many stuck items were cleared before the deadline",
+      "Explain to the team what would have gone wrong if you had only checked on the last day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-head-1",
+      "management-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-8",
+   "name": "The Overloaded Teammate Puzzle",
+   "summary": "Solve three made-up project boards in which one teammate is drowning, and move the work without missing the deadline or insulting anyone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the boards",
+     "do": [
+      "Write task cards with owner, hours and due date for a team of four",
+      "Hide one overload, one person who has gone quiet and one job waiting on another"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Spot it",
+     "do": [
+      "Add up each person's hours for the week",
+      "Circle the first sign of trouble that a check-in would have shown"
+     ]
+    },
+    {
+     "name": "Move it",
+     "do": [
+      "Shift, split or drop a task so nobody has more hours than they have free",
+      "Keep one job with its owner if they are close to done"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Practice the sentence you would use, such as \"You have three things due Thursday, which one can I take?\"",
+      "Have your parent tell you how it felt to hear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-hands-2",
+      "management-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-9",
+   "name": "Halfway Check on a Real Deadline",
+   "summary": "Lead a halfway review of your team's real project and prove the plan still fits the days that are left.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Count finished, started and untouched tasks",
+      "Compare them with the days gone and the days left"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have each teammate rate their part green, yellow or red and give one reason",
+      "Thank the first person who says red"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one thing to cut, one to move and one to ask an adult about",
+      "Rewrite the role sheet the same day"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Take the old and new plans to your teacher or adviser",
+      "Explain which change saves the deadline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-hands-2",
+      "management-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-015-10",
+   "name": "Watch a Real Shift Huddle",
+   "summary": "Visit a library, office or store team your parent knows, watch its start-of-shift huddle and borrow one habit for your own group.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask someone you know if your child can stand at the back of a short team huddle in a meeting room or public area",
+      "Go along and agree on where to stand"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Time the huddle and mark when they talk about what is done, what is next and what is stuck",
+      "Notice who speaks first and what the leader does with a problem"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out from the leader what happens on days they skip it",
+      "Write one example of trouble that a huddle caught early"
+     ]
+    },
+    {
+     "name": "Borrow",
+     "do": [
+      "Choose one habit, such as standing up or ending with a read-back",
+      "Try it at your team's next check-in and tell your adviser whether it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 15,
+     "can_dos": [
+      "management-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-6",
+   "name": "Income Statement in Plain Words",
+   "summary": "Read a business unit's budget and income report and explain its health to a non-finance manager in five minutes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find revenue, cost of goods sold, gross margin, operating expenses and operating income",
+      "Calculate each as a percent of revenue"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set actual against budget and last year",
+      "Separate a volume effect from a price or cost effect"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "List three things the report cannot show, such as unpaid invoices or tired staff",
+      "Name the document you would ask for"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Brief someone without using jargon they cannot define",
+      "Have an accounting instructor or manager mark any wrong inference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-7",
+   "name": "Swim Lanes for a Slow Process",
+   "summary": "Map a real process in swim lanes during an internship or class project and recommend one change with its costs and benefits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Walk it",
+     "do": [
+      "Follow three actual items from request to finish",
+      "Record touch time and waiting time at every handoff"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Give each role a lane and mark rework loops, approvals and queues",
+      "Have the people who do the work correct the map"
+     ]
+    },
+    {
+     "name": "Find the constraint",
+     "do": [
+      "Work out the share of time in which someone is truly working on the item",
+      "Locate the step that limits the rest"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Estimate hours saved, setup cost and who loses out",
+      "Present it to the sponsor with a small trial and a stop condition"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-8",
+   "name": "One-Page Decision Memo",
+   "summary": "Write a decision memo that compares three real options, including doing nothing, and recommends one that a busy manager could approve today.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Put the decision, deadline and recommendation in the first two sentences",
+      "Name who will live with the result"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Choose criteria before scoring",
+      "Show cost, benefit, risk and evidence for each option and work out payback or net present value where money is spread over time"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Change the shakiest assumption by a third and see if the answer flips",
+      "Say so in the memo"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a manager two minutes to read it",
+      "Revise if they cannot repeat the choice, the reason and the main risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-9",
+   "name": "The Hours Cut Hearing",
+   "summary": "Hold a mock hearing on cutting staff hours to meet a budget and argue for a choice that is fair to those affected.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the case",
+     "do": [
+      "Write the shortfall, the staff affected and what each would lose",
+      "Include customers and the people who keep their hours"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Assign someone to outcomes, someone to rights and someone to fairness",
+      "Make each give their strongest case for a different choice"
+     ]
+    },
+    {
+     "name": "Search wider",
+     "do": [
+      "Price at least two alternatives, such as shared reductions or a delayed purchase",
+      "Name who has not been asked"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State your choice, the harm it still causes and what you owe those people",
+      "Have an ethics or management instructor challenge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-10",
+   "name": "Five Functions, One Launch",
+   "summary": "Visit a small business with permission, interview the people behind five functions and report how one product decision ties them together.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Arrange a visit with the owner",
+      "Write questions for operations, marketing, finance, people and strategy, even if one person does them all"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask each how the same product changed their week",
+      "Collect one number and one worry from each"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Draw how a price change would travel through staffing, stock, cash and promises to customers",
+      "Mark where two functions want opposite things"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give the owner a two-page report and hear what you got wrong",
+      "Remove figures they do not want shared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-head-1",
+      "management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-070-11",
+   "name": "Supplier Conditions Audit on Paper",
+   "summary": "Trace one product's supply chain from public records and recommend what a purchasing manager should do about working conditions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Choose a product and find its supplier list, code of conduct or modern slavery statement",
+      "Mark where the trail goes dark"
+     ]
+    },
+    {
+     "name": "Weigh evidence",
+     "do": [
+      "Compare company claims with labor inspectorate, union or research reports",
+      "Rate each for independence and date"
+     ]
+    },
+    {
+     "name": "Compare options",
+     "do": [
+      "Set staying and improving against changing supplier or leaving",
+      "Think through what happens to the workers under each"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Write a memo with cost, conditions, dates and what would make you walk away",
+      "Defend it to someone who thinks price settles it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 70,
+     "can_dos": [
+      "management-70-heart-1",
+      "management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-6",
+   "name": "Goals the Team Helped Write",
+   "summary": "Set a year of goals with your team so each links to the unit's result, has a fair measure and survives a midyear challenge.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Explain what the unit must deliver and what is fixed",
+      "Ask the team what they would measure if they owned it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Agree on three to five goals with a baseline, target and owner",
+      "Add a guard measure so speed is not bought with quality"
+     ]
+    },
+    {
+     "name": "Check fairness",
+     "do": [
+      "Ask whether each person controls enough of the outcome to be judged on it",
+      "Change goals that reward luck"
+     ]
+    },
+    {
+     "name": "Revisit",
+     "do": [
+      "Review monthly and rewrite openly when facts change",
+      "Show your own manager one goal you dropped and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-hands-1",
+      "management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-7",
+   "name": "One-to-One Notebook",
+   "summary": "Hold regular one-to-one meetings with every direct report and use a private log to turn talk into growth and kept promises.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Agree on a rhythm, such as thirty minutes every two weeks",
+      "Let their topics come first and move the meeting rather than cancel it"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Cover work, obstacles and where they want to go",
+      "Offer one piece of stretch work with the support it needs"
+     ]
+    },
+    {
+     "name": "Keep promises",
+     "do": [
+      "Log what each of you agreed to and nothing about health or family",
+      "Open the next meeting by reporting on yours"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Every quarter check who gets stretch work, credit and time from you",
+      "Correct the pattern if it favors those most like you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-heart-1",
+      "management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-8",
+   "name": "Review Without Surprises",
+   "summary": "Write fair performance reviews from evidence gathered all year and have another manager test them for bias before they are delivered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use goals, work samples and notes from the whole year",
+      "Mark reviews that rest only on the last six weeks"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Rate against the standard, not against teammates",
+      "Give two examples for each judgment and one future step"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Swap with another manager, names covered",
+      "Compare the words used for different people and rewrite \"abrasive\" or \"nice\" as behavior"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Confirm that nothing important is new to the person",
+      "Ask for their view and correct facts before the review is filed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-hands-1",
+      "management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-9",
+   "name": "Hire Against the Criteria",
+   "summary": "Hire for one role with human resources and leave a file that shows why the chosen person met the criteria best.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the job description from the work to be done in the first year",
+      "Separate what is essential from what can be learned"
+     ]
+    },
+    {
+     "name": "Screen",
+     "do": [
+      "Agree on criteria and weights before opening applications",
+      "Use the same structured questions and one short work sample for everyone"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Score alone, then compare",
+      "Challenge \"culture fit\" until someone names the behavior they mean"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Record the reasons with human resources and give every finalist a timely answer",
+      "Check after ninety days whether your top criterion predicted anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-10",
+   "name": "A Friend Falls Behind",
+   "summary": "Rehearse a performance conversation with a friend who reports to you and write the coaching plan that you would use for anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the gap in facts, what good looks like and what support was given",
+      "Tell your own manager about the friendship"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague play the friend who says \"I thought you had my back\"",
+      "Hold the standard and stay kind"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write two or three measurable improvements, help, check dates and what happens next",
+      "Have human resources review it before use"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare the plan with how you treated the last person in the same position",
+      "Remove any favor or extra harshness"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-heart-1",
+      "management-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-080-11",
+   "name": "Checks an AI Draft Must Pass",
+   "summary": "Set the written tests that AI-drafted schedules, reports and job posts must pass before your team may use them, and prove they catch errors.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Choose three uses and write what could go wrong in each, such as unfair weekend shifts, invented figures or wording that puts groups of people off",
+      "Write the harm to a person if nobody noticed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Plant five errors in sample drafts and see whether your checks find them",
+      "Compare schedule burden across people"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Name data that never goes into the tool, such as pay or health details",
+      "Get the approval of information security and human resources"
+     ]
+    },
+    {
+     "name": "Own it",
+     "do": [
+      "Put a named person's sign-off on each output",
+      "Review errors quarterly and withdraw any use that costs more checking than it saves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 80,
+     "can_dos": [
+      "management-80-hands-3",
+      "management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-6",
+   "name": "Spans and Layers Study",
+   "summary": "Analyze an organization's structure and propose a design with clear spans, layers and decision rights that serves its strategy.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw the real reporting lines and count spans and layers",
+      "Mark managers with one or two reports and those with too many to coach"
+     ]
+    },
+    {
+     "name": "Follow decisions",
+     "do": [
+      "Trace three recent decisions and record who recommended, agreed, decided and carried them out",
+      "Count the days each waited"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare a functional, divisional and matrix form against the strategy",
+      "Say what each would make worse"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present one design with its costs and transition risks",
+      "Have a senior leader test it on a decision that went badly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-7",
+   "name": "Strategy to Unit Goals",
+   "summary": "Turn a one-page strategy into linked goals for several units and expose where they would pull against each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "State what the organization will do, will not do and how it expects to win",
+      "Cut any sentence every rival could also sign"
+     ]
+    },
+    {
+     "name": "Cascade",
+     "do": [
+      "Have each manager draft their own goals in answer",
+      "Map every goal to a strategic choice and drop the ones that match none"
+     ]
+    },
+    {
+     "name": "Find conflict",
+     "do": [
+      "Compare sales, service, cost and quality targets side by side",
+      "Settle trade-offs before the quarter begins"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Ask a front-line employee in each unit what matters most this quarter",
+      "Fix the message where their answers differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-head-1",
+      "management-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-8",
+   "name": "Quarterly Review of Managers",
+   "summary": "Run quarterly reviews with several managers that hold them to account for results, people and the health of their teams.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the frame",
+     "do": [
+      "Use the same page for each, covering results against goals, turnover, hiring, risks and one thing they need from you",
+      "Limit it to what they can write in half an hour"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Read it beforehand and choose the two questions that matter",
+      "Meet the team one level down with the manager's knowledge"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Spend the time on causes and decisions, not on reciting numbers",
+      "Agree on actions with dates"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Open the next review with the old actions, including yours",
+      "Act on a manager who meets targets by burning out their team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-9",
+   "name": "Change Plan With Real Resisters",
+   "summary": "Lead a change across several units with a plan shaped by the people most likely to oppose it and measured by whether it is used.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Interview the strongest critics in each unit",
+      "Sort their reasons into loss, workload, distrust and faults in the plan itself"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the reason, the pilot unit, training, support and communication by audience",
+      "Keep a risk log with triggers and owners"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Run it in one unit and publish what broke",
+      "Change the plan before the next unit starts"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track adoption, performance and errors for at least a season",
+      "Report results against the original case and retire the old way for good"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-10",
+   "name": "Telling Them Yourself",
+   "summary": "Prepare and rehearse the announcement of a restructure so those affected hear the truth, in the right order, from the person who decided.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check the decision",
+     "do": [
+      "Write the options rejected and who carries the cost",
+      "Have legal and human resources review process, notice and selection criteria"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Say what is happening, why, when and what support exists",
+      "Remove \"rightsizing\" and any claim that everyone wins"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have colleagues ask \"Is my job gone?\", \"Who chose this?\" and \"Will there be more?\"",
+      "Answer yes, no or not known yet"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Plan private conversations first, then the wider group, then a return visit in two weeks",
+      "Have a trusted critic judge whether it was honest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-090-11",
+   "name": "Two Teams, One Way of Working",
+   "summary": "Bring two merged teams to a shared way of working by comparing how each does the same job and letting both shape the result.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Have mixed pairs shadow each other's process and record tools, handoffs, customs and pay or title differences",
+      "Publish the comparison without calling either team better"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Decide with clear criteria which practice stays, which goes and which must be new",
+      "Explain any choice that favors one side"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Name the people at risk of leaving or losing status",
+      "Meet them one by one and keep what you promise"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check delivery, errors and cross-team requests for help each month",
+      "Ask the leaders of both teams to report together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 90,
+     "can_dos": [
+      "management-90-hands-2",
+      "management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-6",
+   "name": "Method Choice Under Fire",
+   "summary": "Choose the methods for an unfamiliar management problem and defend them to experienced reviewers who prefer a different approach.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the problem as a decision with a cost of being wrong",
+      "Separate symptoms the client named from causes you suspect"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Weigh three methods, such as a queueing model, a field experiment and case comparison",
+      "State assumptions, data needs and blind spots"
+     ]
+    },
+    {
+     "name": "Justify",
+     "do": [
+      "Cite the research behind your choice and one study that argues against it",
+      "Say what result would change your recommendation"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take questions from faculty or senior managers for thirty minutes",
+      "Write a revised design that answers the best objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-7",
+   "name": "Consulting Engagement to Adoption",
+   "summary": "Complete an original analysis for an organization and stay until its people are using the answer without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Contract",
+     "do": [
+      "Agree on the question, access, confidentiality, ownership and what success means",
+      "Name an internal owner on day one"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Gather records and interviews, test a rival explanation",
+      "Keep a trail from every claim to its source"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Submit it to experienced managers or faculty for written criticism",
+      "Answer each point in the final version"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Help the owner run the first cycle and then step out",
+      "Return after a quarter to measure use, results and unintended effects"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-8",
+   "name": "Business Unit Year in Review",
+   "summary": "Run a unit for a full year against a published set of strategic bets and write an honest account of which ones paid.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Bet",
+     "do": [
+      "State three choices with the money, people and evidence behind each",
+      "Write what would make you stop"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Shape structure, budget and measures around those choices",
+      "Move resources from something that still has defenders"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Review leading and lagging measures monthly",
+      "Separate market luck from your own decisions"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Publish a year-end review with results against plan, one bet you ended late and what the next leader should know",
+      "Have the board or your superior question it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-hands-2",
+      "management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-9",
+   "name": "Stakeholder Ledger for a Hard Choice",
+   "summary": "Write a full decision record for a major choice in which the ethical option costs money, and test it before and after you act.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List staff, customers, owners, suppliers and community with what each stands to gain, lose and never recover from",
+      "Speak with those who have least power"
+     ]
+    },
+    {
+     "name": "Price it",
+     "do": [
+      "Calculate what the ethical option costs and who pays",
+      "Refuse to hide the figure or claim it will surely pay back"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Ask a skeptical director to argue for the cheaper choice at full strength",
+      "Record what moved you and what did not"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Reopen the record after a year",
+      "Report the harm, benefits and the promise you kept or broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-10",
+   "name": "Managers Who Made Managers",
+   "summary": "Develop several managers over years and judge your work by how well the people they lead are led.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick people for judgment and care, not likeness to you",
+      "Agree with each on the experience they lack"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Give them a turnaround, a start-up task or a hard team, matched to what they are ready for",
+      "Let them decide while you hold the risk"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Meet after every hard decision to ask what they saw, chose and would repeat",
+      "Tell them your own failures in detail"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Compare team results, turnover and promotions two steps down",
+      "Ask former reports what you taught without meaning to and correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-management-100-11",
+   "name": "Teaching Case for Other Managers",
+   "summary": "Research and publish a teaching case on a real management decision, with a teaching note that has been tried in a classroom.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Get written release from the organization",
+      "Interview at least three people who saw the decision differently and collect the figures they had then"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Stop the story at the moment of choice",
+      "Include what was unknown and leave out your own verdict"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it with a class or manager group and record where discussion stalls",
+      "Build a board plan and an analysis that supports more than one answer"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Revise from peer review and offer it to a case collection or school",
+      "Keep the evidence file for questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "management",
+     "rung": 100,
+     "can_dos": [
+      "management-100-head-1",
+      "management-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

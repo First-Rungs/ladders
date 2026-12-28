@@ -1,0 +1,973 @@
+{
+ "ladder": "electronics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-electronics-000-4",
+   "name": "Power-Safe Sign-off",
+   "summary": "The learner learns the house rules for power and shows a grown-up in three short tests that they know what to do. At the end the family has the rules on the wall and a sign-off sheet saying the learner is trusted to follow them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the power rules",
+     "do": [
+      "Say in your own words why outlets, cords and power lines can badly hurt a person",
+      "Draw a poster of the three rules: leave outlets alone, leave broken cords alone, leave open devices alone"
+     ]
+    },
+    {
+     "name": "Practice the right move",
+     "do": [
+      "Practice handing a paper circle that stands for a coin battery straight to a grown-up",
+      "Practice walking away and telling a grown-up when you see a cord with its wires showing"
+     ]
+    },
+    {
+     "name": "Show the three tests",
+     "do": [
+      "In front of a grown-up, show what you do when you find a coin battery, a broken cord and an opened-up toy",
+      "Have your grown-up sign the power-safe sheet once all three are right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-head-2",
+      "electronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-005-2",
+   "name": "The Broken Circuit Mystery",
+   "summary": "A grown-up secretly breaks a working kit circuit in a different way each round: a loose snap, a flat battery, a battery the wrong way round, a switch left open. The learner hunts down each fault by checking one thing at a time, and ends the weekend with a fault-finding checklist they wrote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the mystery",
+     "do": [
+      "Have the learner build a working light circuit and then leave the room",
+      "Break it one way, using only a loose snap, a flat battery, a flipped battery or an open switch"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Solve four rounds",
+     "do": [
+      "Check each connection, then the switch, then the battery, one at a time",
+      "Say what was wrong and fix it before the next round",
+      "Keep a count of how many checks each round took"
+     ]
+    },
+    {
+     "name": "Write the fault-finding checklist",
+     "do": [
+      "Write the order you check things in when a circuit will not work",
+      "Use your checklist to solve one last fault in front of the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 5,
+     "can_dos": [
+      "electronics-05-hands-2",
+      "electronics-05-head-1"
+     ]
+    },
+    {
+     "ladder": "basic-circuits",
+     "rung": "closed-loop",
+     "can_dos": [
+      "basic-circuits-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "letters-by-ear",
+     "can_dos": [
+      "morse-code-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-005-3",
+   "name": "Kit Keeper Season",
+   "summary": "The learner takes charge of the family's circuit kit for a season, building one new circuit from the book each week and putting every part back in its place. At the end the kit is complete, the battery holder is empty, and the learner has a page of circuits they built.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the parts list",
+     "do": [
+      "Count every part in the kit and write or draw a parts list for the lid",
+      "Show a grown-up where the batteries come out and the switch goes off"
+     ]
+    },
+    {
+     "name": "Build one circuit a week",
+     "do": [
+      "Each week pick a new circuit from the kit's pictures and build it",
+      "Tick it off on a page of circuits you have built"
+     ]
+    },
+    {
+     "name": "Pack it away right",
+     "do": [
+      "After every build, put each part back in its place and take out or switch off the batteries",
+      "At the end of the season, count the kit against the parts list with a grown-up watching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 5,
+     "can_dos": [
+      "electronics-05-heart-1",
+      "electronics-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "basic-circuits",
+     "rung": "closed-loop",
+     "can_dos": [
+      "basic-circuits-1-hands-1",
+      "basic-circuits-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-005-5",
+   "name": "Buzzer Game for Game Night",
+   "summary": "A family member asks the learner for a buzzer for game night, and the learner builds one from a snap-together kit: press the switch and it buzzes. At the end the family plays with a working buzzer, and the learner can show where the loop opens and closes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Keep a grown-up nearby",
+      "Ask the person who wants the buzzer what it should do and when they need it",
+      "Find the battery holder, switch and buzzer in the kit"
+     ]
+    },
+    {
+     "name": "Build and test",
+     "do": [
+      "Follow the kit picture to build the battery, switch and buzzer loop",
+      "Press the switch ten times to check it buzzes every time",
+      "If it fails, check each snap, the switch and the battery one at a time"
+     ]
+    },
+    {
+     "name": "Hand it over at game night",
+     "do": [
+      "Show the family where the electricity goes when the switch is pressed and where the loop opens",
+      "After the game, take the battery out and pack the kit away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 5,
+     "can_dos": [
+      "electronics-05-hands-1",
+      "electronics-05-head-1"
+     ]
+    },
+    {
+     "ladder": "basic-circuits",
+     "rung": "closed-loop",
+     "can_dos": [
+      "basic-circuits-1-head-1",
+      "basic-circuits-1-hands-1",
+      "basic-circuits-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "letters-by-ear",
+     "can_dos": [
+      "morse-code-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-000-6",
+   "name": "Wall Power or Battery Power Walk",
+   "summary": "Walk through the home with a grown-up and decide whether each machine gets its power from the wall or from batteries.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Point to things that light up, beep or spin",
+      "Look for a cord without touching it",
+      "Look for a little battery door"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Say \"wall\" when there is a cord to an outlet",
+      "Say \"battery\" when there is none",
+      "Ask a grown-up about ones that use both, such as a phone"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Draw one wall machine with a long tail",
+      "Draw one battery machine with a little door",
+      "Point to which kind is for learning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-000-7",
+   "name": "Bumps Up, Flats Down Flashlight",
+   "summary": "Load a flashlight with big batteries, make it shine, and fix it when a grown-up puts one in backwards on purpose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Let a grown-up open the case and hand you the batteries one at a time",
+      "Find the plus by the bump and the minus on the flat end",
+      "Find the same marks inside the case"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Match plus to plus",
+      "Let the grown-up close the lid",
+      "Press the switch"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Look away while the grown-up flips one battery",
+      "Open it together and find the wrong one",
+      "Turn it round and light it up"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Tell someone why it stayed dark",
+      "Give every battery back to the grown-up and count them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-000-8",
+   "name": "The Paper Coin Hand-Over Game",
+   "summary": "Practice the most important battery rule, never keep it and never taste it, using a big paper battery cut wider than your hand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Cut a paper circle wider than the learner's palm",
+      "Draw a plus sign on it",
+      "Put every real button battery up high and out of reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Find the paper battery where a grown-up left it",
+      "Carry it on a flat hand straight to an adult",
+      "Say \"battery for you\""
+     ]
+    },
+    {
+     "name": "Play again",
+     "do": [
+      "Try it in a new room every few days",
+      "Try it when you are busy with a toy",
+      "Keep the paper one away from your mouth too"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Find it with no reminder",
+      "Tell a grandparent what to do with a shiny round battery"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-000-9",
+   "name": "Where the Wires Come In",
+   "summary": "Stand with a grown-up on the sidewalk and trace with your eyes how electricity gets from the pole or ground box to your home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Find the pole, the wires or the green metal box from far off",
+      "Follow the path to the meter with your pointing finger",
+      "Never go up to any of them"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Hear from a grown-up why these carry far more push than a toy battery",
+      "Say what you would do about a wire on the ground, which is stay far away and tell an adult",
+      "Say why kites and trees near wires are off limits"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show pole, house, outlet and lamp in order",
+      "Color the whole path red for hands off",
+      "Draw a flashlight off to the side in green"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Walk someone along the picture",
+      "Tell them the two reasons that batteries are for learning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-000-10",
+   "name": "Battery Door Checkers",
+   "summary": "Go round the home with a parent and find every small gadget whose battery door can be opened without a tool.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Spot remotes, musical cards, bathroom scales and light-up toys",
+      "Put a sticker on each one",
+      "Keep your own fingers off the doors"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try each door yourself",
+      "Look for a screw that holds it",
+      "Tape or put away any that opens easily, and call Poison Control or emergency services at once if a button battery is ever swallowed"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw a lock beside each gadget that held",
+      "Draw an open door beside each that did not",
+      "Help choose a high shelf for the open ones"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Tell the family which gadget was the biggest surprise",
+      "Ask a parent to check the open ones again next week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 0,
+     "can_dos": [
+      "electronics-00-head-1",
+      "electronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-015-5",
+   "name": "Predict It Before You Probe",
+   "summary": "Work out what five resistors will read and what current each would draw from a battery, then find out how close the meter comes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Read the color bands on five resistors above 200 ohms",
+      "Write each value and its tolerance band",
+      "Use Ohm's law to find the current each would draw from a fresh 1.5-volt cell"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "With nothing connected to a battery, set the meter to ohms and read each resistor",
+      "Set it to DC volts and read the cell",
+      "Keep the leads in the jacks marked for volts and ohms, never the amps jack"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out each resistor's percent error",
+      "Circle any outside its gold or silver band",
+      "Recalculate one current from the measured values"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Have an adult hand you a mystery resistor",
+      "Name its value within tolerance",
+      "Say why these probes stay away from a wall outlet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 15,
+     "can_dos": [
+      "electronics-15-head-1",
+      "electronics-15-hands-1",
+      "electronics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-030-6",
+   "name": "Add Two Numbers With NAND",
+   "summary": "Build a half adder from logic chips on a battery pack and prove that it matches your binary sums on paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Paper first",
+     "do": [
+      "Write the truth table for adding two one-bit numbers",
+      "Name the sum column XOR and the carry column AND",
+      "Redraw both using only NAND gates"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Read the chip's data sheet for its pinout and supply range",
+      "Add a small capacitor across its power pins",
+      "Tie unused inputs to a fixed level so they do not float"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Set the switches to all four input pairs",
+      "Compare the two LEDs with your table",
+      "Find any wrong row by checking one gate output at a time"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Convert 13 and 6 to binary and add them on paper",
+      "Show where your circuit's carry would go next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 30,
+     "can_dos": [
+      "electronics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-030-7",
+   "name": "Out of Stock Substitute",
+   "summary": "Find a replacement for a part that cannot be bought and defend it line by line from two data sheets.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the need",
+     "do": [
+      "Take a transistor, regulator or op-amp from a published schematic",
+      "List the voltage, current and power it really sees",
+      "Note its package and pin order"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Find three candidates",
+      "Compare maximum ratings, not just the headline number",
+      "Check whether each is through-hole or surface-mount"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rule out two for a written reason, such as a different pinout or too little headroom",
+      "Draw any change the board would need"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show the comparison to someone who builds electronics",
+      "Answer what fails first if your choice is wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 30,
+     "can_dos": [
+      "electronics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-030-8",
+   "name": "Three Benches, Three Jobs",
+   "summary": "Visit or call three people in different kinds of electronics work with a parent and compare what they learned, fixed and wished they had known.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Choose people through family, school or a workplace you know",
+      "Set the time and go along or join the call",
+      "Agree on what can be photographed"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Talk with a repair technician, an assembler or inspector and a design engineer",
+      "Ask what they used a meter for this week",
+      "Ask what training or certificate got them hired"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Chart schooling, tools, mistakes that cost the most and a normal day",
+      "Mark which job uses the most writing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write which one you would try for a week",
+      "Name the first course or skill it needs",
+      "Send each person thanks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 30,
+     "can_dos": [
+      "electronics-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-030-9",
+   "name": "The Notebook a Stranger Can Build From",
+   "summary": "Keep an engineering notebook for one project so complete that someone else can rebuild a stage without asking you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the habit",
+     "do": [
+      "Number and date each page",
+      "Draw the schematic as built and not as planned",
+      "Write units on every measurement"
+     ]
+    },
+    {
+     "name": "Record failure",
+     "do": [
+      "Note the symptom, your guess, the test and the result",
+      "Cross out with one line instead of erasing",
+      "Paste in photos of wiring"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Write who suggested each idea, including tutorials and AI tools",
+      "Mark code or circuits you copied and what you changed"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give a friend three pages and the parts",
+      "Watch silently while they rebuild",
+      "Fix every page that made them stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 30,
+     "can_dos": [
+      "electronics-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-6",
+   "name": "Find the Cable's End Without Looking",
+   "summary": "Measure the length and fault of a coaxial cable from its echoes, and explain the result from transmission-line theory.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Derive the reflection coefficient for open, short and matched ends",
+      "Look up the cable's velocity factor",
+      "Calculate the echo time for a known length"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Send a fast low-voltage edge from a generator through a tee to a scope",
+      "Capture all three endings",
+      "Read the delay between the edge and its echo"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Find an unknown length to within five percent",
+      "Swap in a capacitor as the load and explain the curve",
+      "Have a partner hide the ending"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Derive when a board trace must be treated as a line, from edge rate and delay",
+      "Let an instructor challenge the assumption"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-7",
+   "name": "Spec, Simulate, Build, Explain",
+   "summary": "Design a fourth-order active low-pass filter to a written specification and account for every decibel between the simulation and the bench.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "State corner frequency, passband ripple, stopband loss and noise",
+      "Choose Butterworth or Chebyshev for a stated reason",
+      "Factor it into two biquad stages"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Use real op-amp models",
+      "Run Monte Carlo on part tolerances",
+      "Order the stages to avoid clipping"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Build it on a low-voltage supply",
+      "Sweep gain and phase over three decades",
+      "Repeat with measured component values in the model"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Plot specification, simulation and measurement together",
+      "Name the cause of each difference over half a decibel",
+      "Defend it to a lab instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-8",
+   "name": "The Capacitor That Shrinks",
+   "summary": "Run a designed experiment on how ceramic capacitors lose capacitance under DC bias, with statistics that an engineer would accept.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose two dielectric types, two package sizes and four bias voltages within rating",
+      "Decide the sample size from a pilot",
+      "Randomize the order of measurement"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check the meter with a known standard each session",
+      "Let parts settle",
+      "Record temperature and raw readings over several days"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Fit an analysis of variance",
+      "Test the size-by-voltage interaction",
+      "Check the residuals before you trust a p-value"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Give the effect with a confidence interval",
+      "Compare with the maker's curve",
+      "Write one design rule and its limits for a reviewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-9",
+   "name": "Four Ways to Power a Sensor",
+   "summary": "Write the design trade-off memo that decides how a thousand remote sensors get their power for ten years.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "State load profile, temperature range and the cost of a site visit",
+      "Set weights for safety, life cost, environmental effect and social effect before scoring"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Study primary lithium cells, a rechargeable pack with solar, wired low voltage and energy harvesting",
+      "Include disposal, mining and shipping limits",
+      "Give a source for every figure"
+     ]
+    },
+    {
+     "name": "Test the choice",
+     "do": [
+      "Vary the weights and the two weakest figures",
+      "Show when the winner changes",
+      "State who bears each risk"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present it to a capstone team and an outside engineer",
+      "Record the best objection and your answer in the memo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-10",
+   "name": "Phasors for the Struggling Row",
+   "summary": "Lead a weekly problem session for students in a first circuits course and move them from memorized steps to real understanding.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With the instructor choose problems where time and frequency views meet, such as an RLC step and its resonance",
+      "Work each by differential equation, phasor and Laplace transform"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students predict the shape before calculating",
+      "Make them check units and limits",
+      "Ask one to explain at the board each time"
+     ]
+    },
+    {
+     "name": "Find the gap",
+     "do": [
+      "Collect one-minute written answers",
+      "Sort errors by idea",
+      "Open the next session with the commonest"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give a short problem before and after the term",
+      "Share the change with the instructor",
+      "Hand over your notes for the next leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electronics-070-11",
+   "name": "Capstone Gate With No Excuses",
+   "summary": "Take a capstone team through requirements, design and test reviews where nothing passes without evidence.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write requirements",
+     "do": [
+      "Agree with the sponsor on each one as a measurable statement",
+      "Link each to a test",
+      "Mark safety items that cannot be traded away"
+     ]
+    },
+    {
+     "name": "Divide",
+     "do": [
+      "Draw the interfaces between subsystems with voltages, connectors and timing",
+      "Give each an owner",
+      "Hold a short weekly meeting with a visible action list"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Invite an outside engineer to each gate",
+      "Bring simulation, bench data and open risks",
+      "Let them send you back"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Show the requirements table with pass, fail or waived and the proof",
+      "Have teammates rate whether you delivered what you promised on time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electronics",
+     "rung": 70,
+     "can_dos": [
+      "electronics-70-heart-1",
+      "electronics-70-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

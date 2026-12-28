@@ -42,7 +42,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9111.00,Medical and Health Services Managers,covered,health-administration,direct,,,
 11-9121.00,Natural Sciences Managers,covered,management;biology;chemistry,direct,,,
 11-9121.01,Clinical Research Coordinators,covered,public-health;biology;nursing,direct,,,study coordination from rung 70; CCRC and CCRP at 90; the science of each trial belongs to medicine and biology
-11-9121.02,Water Resource Specialists,planned,environmental-science;conservation-and-natural-resources,partial,environmental-engineering,,
+11-9121.02,Water Resource Specialists,covered,environmental-engineering;environmental-science;conservation-and-natural-resources,partial,,,"water supply, stormwater and watershed planning from rung 60; program and policy work at 90 and 100"
 11-9131.00,Postmasters and Mail Superintendents,covered,postal-and-courier-services,direct,,,
 11-9141.00,"Property, Real Estate, and Community Association Managers",covered,real-estate,direct,,,
 11-9151.00,Social and Community Service Managers,covered,nonprofit-and-community-service;leadership,direct,,,
@@ -52,24 +52,24 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9179.01,Fitness and Wellness Coordinators,covered,coaching;fitness-and-strength,direct,,,
 11-9179.02,Spa Managers,covered,esthetics-and-nail-technology;cosmetology,direct,,,leading a studio or spa at rungs 90 and 100
 11-9199.00,"Managers, All Other",covered,management;leadership;project-management,direct,,,
-11-9199.01,Regulatory Affairs Managers,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
-11-9199.02,Compliance Managers,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
+11-9199.01,Regulatory Affairs Managers,covered,regulatory-affairs-and-compliance;law,direct,,,leading regulatory strategy at rungs 90 and 100
+11-9199.02,Compliance Managers,covered,regulatory-affairs-and-compliance;law,direct,,,designing and reporting on compliance programs at rungs 90 and 100
 11-9199.08,Loss Prevention Managers,covered,security-management,partial,,,
-11-9199.09,Wind Energy Operations Managers,planned,,none,wind-turbine-technology,,
+11-9199.09,Wind Energy Operations Managers,covered,wind-turbine-technology;energy-systems,partial,,,maintenance side: site lead at 90 and 100; managing a large fleet and its business beyond 100
 11-9199.10,Wind Energy Development Managers,covered,energy-systems,direct,,,
-11-9199.11,Brownfield Redevelopment Specialists and Site Managers,planned,environmental-science;civil-engineering,partial,environmental-engineering,,
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,covered,environmental-engineering;environmental-science;civil-engineering,partial,,,"site assessment and remediation from rung 60; leading a brownfield feasibility study at 90"
 13-1011.00,"Agents and Business Managers of Artists, Performers, and Athletes",covered,arts-and-entertainment-management;tourism-recreation-and-sport-management,direct,,,
 13-1021.00,"Buyers and Purchasing Agents, Farm Products",covered,supply-chain-and-logistics;crop-farming;livestock-and-ranching,direct,,,
 13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",covered,supply-chain-and-logistics;sales,direct,,,Procurement needs purchasing field
 13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",covered,supply-chain-and-logistics;sales,direct,,,Procurement needs purchasing field
 13-1031.00,"Claims Adjusters, Examiners, and Investigators",covered,insurance-and-risk,direct,,,
 13-1032.00,"Insurance Appraisers, Auto Damage",covered,insurance-and-risk;collision-repair;automotive-technology,direct,,,Needs auto damage appraisal and insurance; damage analysis and estimating at collision-repair rung 90
-13-1041.00,Compliance Officers,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
+13-1041.00,Compliance Officers,covered,regulatory-affairs-and-compliance;public-administration,direct,,,first job at rung 60 (compliance assistant); licensing examination and enforcement on the government strand from 60
 13-1041.01,Environmental Compliance Inspectors,covered,law;environmental-science,direct,,,
 13-1041.03,Equal Opportunity Representatives and Officers,covered,human-resources,direct,,,
-13-1041.04,Government Property Inspectors and Investigators,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
+13-1041.04,Government Property Inspectors and Investigators,covered,regulatory-affairs-and-compliance;public-administration,direct,,,inspection at rungs 60 and 90; investigation at 80
 13-1041.06,Coroners,new,,none,,,Review 6 Dec 2026: forensic-science does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (medicolegal death investigation)
-13-1041.07,Regulatory Affairs Specialists,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
+13-1041.07,Regulatory Affairs Specialists,covered,regulatory-affairs-and-compliance,direct,,,first job at rung 60 (regulatory affairs intern); specialist with a bachelor's at 80
 13-1041.08,Customs Brokers,covered,supply-chain-and-logistics,direct,,,
 13-1051.00,Cost Estimators,covered,construction-management;carpentry;civil-engineering,direct,,,
 13-1071.00,Human Resources Specialists,covered,human-resources,direct,,,
@@ -80,7 +80,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13-1081.02,Logistics Analysts,covered,supply-chain-and-logistics,direct,,,
 13-1082.00,Project Management Specialists,covered,project-management,direct,,,
 13-1111.00,Management Analysts,covered,management;project-management;data-science,direct,,,
-13-1121.00,"Meeting, Convention, and Event Planners",planned,project-management,partial,event-planning,,
+13-1121.00,"Meeting, Convention, and Event Planners",covered,event-planning;project-management,direct,,,"first job at 50 (event assistant); coordinator at 60; lead planner at 70; CMP at about 90"
 13-1131.00,Fundraisers,covered,nonprofit-and-community-service;sales,direct,,,
 13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",covered,human-resources,direct,,,
 13-1151.00,Training and Development Specialists,covered,human-resources;teaching;public-speaking,direct,,,
@@ -100,7 +100,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13-2052.00,Personal Financial Advisors,covered,finance-and-investing;personal-finance,direct,,,
 13-2053.00,Insurance Underwriters,covered,insurance-and-risk;finance-and-investing;mathematics,direct,,,
 13-2054.00,Financial Risk Specialists,covered,finance-and-investing;mathematics,direct,,,
-13-2061.00,Financial Examiners,covered,accounting;finance-and-investing,direct,,,
+13-2061.00,Financial Examiners,covered,accounting;finance-and-investing;regulatory-affairs-and-compliance,direct,,,
 13-2071.00,Credit Counselors,covered,personal-finance,direct,,,
 13-2072.00,Loan Officers,covered,finance-and-investing;personal-finance,direct,,,
 13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",covered,accounting,direct,,,
@@ -128,7 +128,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15-1255.01,Video Game Designers,covered,game-development;computer-science,direct,,,
 15-1299.00,"Computer Occupations, All Other",covered,computer-science;software-development;it-and-networking,direct,,,
 15-1299.01,Web Administrators,covered,web-development;it-and-networking,direct,,,
-15-1299.02,Geographic Information Systems Technologists and Technicians,planned,computer-science;data-science,partial,gis-and-mapping,,
+15-1299.02,Geographic Information Systems Technologists and Technicians,covered,gis-and-mapping;geography;data-science,direct,,,first job at rung 60 (GIS technician); GIS analyst with a bachelor's at 80
 15-1299.03,Document Management Specialists,covered,archives-and-records;it-and-networking,direct,,,Document management systems; records field
 15-1299.04,Penetration Testers,covered,cybersecurity,direct,,,
 15-1299.05,Information Security Engineers,covered,cybersecurity;software-development;it-and-networking,direct,,,
@@ -136,7 +136,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15-1299.07,Blockchain Engineers,covered,software-development;computer-science;cybersecurity,direct,,,
 15-1299.08,Computer Systems Engineers/Architects,covered,software-development;it-and-networking;computer-science,direct,,,
 15-1299.09,Information Technology Project Managers,covered,project-management;software-development,direct,,,
-15-2011.00,Actuaries,planned,mathematics;finance-and-investing;data-science,partial,actuarial-science,,
+15-2011.00,Actuaries,covered,actuarial-science;mathematics;statistics,direct,,,"first job at 70 (actuarial intern or analyst, Exams FM and P); ASA and master's at 100; FSA and FCAS past 100"
 15-2021.00,Mathematicians,covered,mathematics,direct,,,
 15-2031.00,Operations Research Analysts,covered,mathematics;data-science;computer-science,direct,,,
 15-2041.00,Statisticians,covered,statistics;data-science;mathematics,direct,,,
@@ -148,21 +148,21 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15-2099.01,Bioinformatics Technicians,covered,bioinformatics;biology,direct,,,
 17-1011.00,"Architects, Except Landscape and Naval",covered,architecture;cad-and-drafting,direct,,,
 17-1012.00,Landscape Architects,planned,horticulture-and-gardening;architecture,partial,landscape-architecture,,
-17-1021.00,Cartographers and Photogrammetrists,planned,cad-and-drafting;data-science,partial,gis-and-mapping,,
+17-1021.00,Cartographers and Photogrammetrists,covered,gis-and-mapping;geography,direct,,,"map compilation, photogrammetry and cartographic design from rung 70"
 17-1022.00,Surveyors,covered,surveying;civil-engineering,direct,,,
 17-1022.01,Geodetic Surveyors,covered,surveying,direct,,,geodesy and control networks at rungs 70 to 100
 17-2011.00,Aerospace Engineers,covered,aerospace-engineering,direct,,,
 17-2021.00,Agricultural Engineers,covered,agricultural-and-biosystems-engineering;mechanical-engineering;crop-farming,direct,,,"Farm machinery, irrigation, ag systems engineering"
-17-2031.00,Bioengineers and Biomedical Engineers,planned,mechanical-engineering;biology;electrical-engineering,partial,biomedical-engineering,,
-17-2041.00,Chemical Engineers,planned,chemistry;mechanical-engineering,partial,chemical-engineering,,
+17-2031.00,Bioengineers and Biomedical Engineers,covered,biomedical-engineering,direct,,,"engineering path from rung 60; first engineering post at 70 (accredited degree, FE); design under design controls at 80"
+17-2041.00,Chemical Engineers,covered,chemical-engineering,direct,,,"first engineering post at 70 (accredited degree, FE Chemical); process engineer in a running plant at 80"
 17-2051.00,Civil Engineers,covered,civil-engineering,direct,,,
 17-2051.01,Transportation Engineers,covered,civil-engineering,direct,,,
-17-2051.02,Water/Wastewater Engineers,covered,civil-engineering;environmental-science,direct,,,
-17-2061.00,Computer Hardware Engineers,planned,electrical-engineering;electronics;computer-science,partial,computer-hardware-engineering,,
+17-2051.02,Water/Wastewater Engineers,covered,civil-engineering;environmental-engineering;environmental-science,direct,,,
+17-2061.00,Computer Hardware Engineers,covered,computer-hardware-engineering;electrical-engineering;electronics,direct,,,"first engineering post at 70 (accredited degree, FE Electrical and Computer, RAPIDS 3050CB completion); hardware test technician trainee at 60"
 17-2071.00,Electrical Engineers,covered,electrical-engineering,direct,,,
 17-2072.00,"Electronics Engineers, Except Computer",covered,electrical-engineering;electronics,direct,,,
 17-2072.01,Radio Frequency Identification Device Specialists,covered,electronics;electrical-engineering,direct,,,
-17-2081.00,Environmental Engineers,planned,environmental-science;civil-engineering;chemistry,partial,environmental-engineering,,
+17-2081.00,Environmental Engineers,covered,environmental-engineering,direct,,,"first job at rung 70 (engineer in training); the PE and BCEE sit beyond 100"
 17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",covered,occupational-safety,direct,,,
 17-2111.02,Fire-Prevention and Protection Engineers,covered,mechanical-engineering;occupational-safety,direct,,,Fire protection engineering
 17-2112.00,Industrial Engineers,covered,industrial-engineering;mechanical-engineering;mathematics,direct,,,
@@ -175,7 +175,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
 17-2141.02,Automotive Engineers,covered,mechanical-engineering;automotive-technology,direct,,,
 17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",covered,mining-engineering;earth-science-and-geology;civil-engineering,direct,,,Geological engineering shared with earth-science-and-geology
-17-2161.00,Nuclear Engineers,planned,physics;mechanical-engineering,partial,nuclear-engineering,,
+17-2161.00,Nuclear Engineers,covered,nuclear-engineering;physics;mechanical-engineering,direct,,,"accredited degree and FE at rung 70; staff engineer at 80; master's depth at 100"
 17-2171.00,Petroleum Engineers,covered,petroleum-engineering;earth-science-and-geology;chemistry;mechanical-engineering,direct,,,Drilling and reservoir engineering; planned under mining-engineering until the petroleum-engineering ladder
 17-2199.00,"Engineers, All Other",covered,mechanical-engineering;electrical-engineering;civil-engineering,direct,,,
 17-2199.03,"Energy Engineers, Except Wind and Solar",covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
@@ -195,7 +195,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,covered,electronics;electrical-engineering,direct,,,
 17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,covered,mechatronics;electronics;robotics;mechanical-engineering,direct,,,
 17-3024.01,Robotics Technicians,covered,robotics;electronics,direct,,,
-17-3025.00,Environmental Engineering Technologists and Technicians,planned,environmental-science,partial,environmental-engineering,,
+17-3025.00,Environmental Engineering Technologists and Technicians,covered,environmental-engineering;environmental-science,direct,,,"field and lab work under an engineer from rung 60; a two-year technology degree sits about rung 60"
 17-3026.00,Industrial Engineering Technologists and Technicians,covered,industrial-engineering;mechanical-engineering,direct,,,
 17-3026.01,Nanotechnology Engineering Technologists and Technicians,covered,semiconductor-technology;materials-engineering;chemistry,direct,,,technician work in fabs and shared nanofabrication labs at rungs 50 to 80; nanoscale materials in materials-engineering
 17-3027.00,Mechanical Engineering Technologists and Technicians,covered,mechanical-engineering;cad-and-drafting,direct,,,
@@ -204,17 +204,17 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",covered,mechanical-engineering;electronics,direct,,,
 17-3029.01,Non-Destructive Testing Specialists,covered,quality-and-inspection;physics;welding,direct,,,"Inspection methods: ultrasonic, radiographic, magnetic particle"
 17-3029.08,Photonics Technicians,covered,photonics-and-optics;physics;electronics,direct,,,"first job at rung 50, qualified technician at 60; three paths from rung 60"
-17-3031.00,Surveying and Mapping Technicians,covered,surveying,direct,,,first job at rung 50; map production from GIS data belongs to gis-and-mapping
+17-3031.00,Surveying and Mapping Technicians,covered,surveying;gis-and-mapping,direct,,,first job at rung 50; map production from GIS data on gis-and-mapping from rung 60
 19-1011.00,Animal Scientists,covered,animal-science,direct,,,
 19-1012.00,Food Scientists and Technologists,covered,food-science,direct,,,
 19-1013.00,Soil and Plant Scientists,covered,botany-and-plant-science;crop-farming,direct,,,
-19-1021.00,Biochemists and Biophysicists,planned,chemistry;biology,partial,genetics-and-molecular-biology,,
-19-1022.00,Microbiologists,planned,biology,partial,microbiology,,
+19-1021.00,Biochemists and Biophysicists,covered,genetics-and-molecular-biology;chemistry;biology,partial,,,biochemistry and molecular biology here; biophysics and chemistry outside living systems with Chemistry
+19-1022.00,Microbiologists,covered,microbiology;biology,direct,,,first job at 70 (laboratory technician credentials); bachelor's at 80; research master's at 100
 19-1023.00,Zoologists and Wildlife Biologists,covered,ecology-and-wildlife-biology,direct,,,
 19-1029.00,"Biological Scientists, All Other",covered,biology,direct,,,
 19-1029.01,Bioinformatics Scientists,covered,bioinformatics,direct,,,
-19-1029.02,Molecular and Cellular Biologists,planned,biology,partial,genetics-and-molecular-biology,,
-19-1029.03,Geneticists,planned,biology,partial,genetics-and-molecular-biology,,
+19-1029.02,Molecular and Cellular Biologists,covered,genetics-and-molecular-biology;biology,direct,,,research technician at rung 70 (first job); bachelor's with research at 80; research master's at 100
+19-1029.03,Geneticists,covered,genetics-and-molecular-biology;biology,direct,,,research technician at rung 70 (first job); bachelor's with research at 80; research master's at 100; doctorate and ABMGG certification beyond 100
 19-1029.04,Biologists,covered,biology,direct,,,
 19-1031.00,Conservation Scientists,covered,conservation-and-natural-resources;environmental-science,direct,,,
 19-1031.02,Range Managers,covered,conservation-and-natural-resources;livestock-and-ranching,direct,,,
@@ -235,7 +235,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-2042.00,"Geoscientists, Except Hydrologists and Geographers",covered,earth-science-and-geology,direct,,,
 19-2043.00,Hydrologists,covered,earth-science-and-geology;environmental-science,direct,,,
 19-2099.00,"Physical Scientists, All Other",covered,physics;earth-science-and-geology;chemistry,direct,,,
-19-2099.01,Remote Sensing Scientists and Technologists,planned,earth-science-and-geology;data-science,partial,gis-and-mapping,,
+19-2099.01,Remote Sensing Scientists and Technologists,covered,gis-and-mapping;earth-science-and-geology;data-science,direct,,,image processing and classification from rung 70; research methods at 90 and 100
 19-3011.00,Economists,covered,economics,direct,,,
 19-3011.01,Environmental Economists,covered,economics;environmental-science,direct,,,
 19-3022.00,Survey Researchers,covered,statistics;data-science;psychology,direct,,,
@@ -257,18 +257,18 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4012.01,Precision Agriculture Technicians,covered,crop-farming;drone-operations;data-science,direct,,,
 19-4013.00,Food Science Technicians,covered,food-science,direct,,,
 19-4021.00,Biological Technicians,covered,biology;chemistry,direct,,,
-19-4031.00,Chemical Technicians,covered,chemistry,direct,,,
+19-4031.00,Chemical Technicians,covered,chemistry;chemical-engineering,direct,,,chemical engineering technician path on chemical-engineering from rung 60 (RAPIDS 0969 completion at 70)
 19-4042.00,"Environmental Science and Protection Technicians, Including Health",covered,environmental-science,direct,,,
 19-4043.00,"Geological Technicians, Except Hydrologic Technicians",covered,earth-science-and-geology,direct,,,
 19-4044.00,Hydrologic Technicians,covered,earth-science-and-geology;environmental-science,direct,,,
-19-4051.00,Nuclear Technicians,planned,physics,partial,nuclear-engineering,,
-19-4051.02,Nuclear Monitoring Technicians,planned,physics;occupational-safety,partial,nuclear-engineering,,
+19-4051.00,Nuclear Technicians,covered,nuclear-engineering;physics,direct,,,first job at rung 60 with a nuclear technology associate degree
+19-4051.02,Nuclear Monitoring Technicians,covered,nuclear-engineering;occupational-safety;physics,direct,,,radiation protection technician trainee at rung 60; NRRPT at 90
 19-4061.00,Social Science Research Assistants,covered,sociology-and-anthropology;psychology;data-science,direct,,,first job at rung 80
 19-4071.00,Forest and Conservation Technicians,covered,forestry;conservation-and-natural-resources,direct,,,
 19-4092.00,Forensic Science Technicians,covered,forensic-science;chemistry;biology,direct,,,
 19-4099.00,"Life, Physical, and Social Science Technicians, All Other",covered,biology;chemistry;physics,direct,,,
 19-4099.01,Quality Control Analysts,covered,chemistry;data-science,direct,,,
-19-4099.03,Remote Sensing Technicians,planned,earth-science-and-geology;drone-operations,partial,gis-and-mapping,,
+19-4099.03,Remote Sensing Technicians,covered,gis-and-mapping;drone-operations,direct,,,imagery processing and checking at rungs 60 and 70
 19-5011.00,Occupational Health and Safety Specialists,covered,occupational-safety,direct,,,
 19-5012.00,Occupational Health and Safety Technicians,covered,occupational-safety,direct,,,
 21-1011.00,Substance Abuse and Behavioral Disorder Counselors,covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
@@ -329,7 +329,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-1123.00,"English Language and Literature Teachers, Postsecondary",covered,literature;writing,direct,,,
 25-1124.00,"Foreign Language and Literature Teachers, Postsecondary",covered,spanish;french;mandarin-chinese,direct,,,
 25-1125.00,"History Teachers, Postsecondary",covered,history,direct,,,
-25-1126.00,"Philosophy and Religion Teachers, Postsecondary",planned,,none,philosophy-and-religious-studies,,
+25-1126.00,"Philosophy and Religion Teachers, Postsecondary",covered,philosophy-and-religious-studies,direct,,,philosophy and religious studies through a master's at rung 100; college teaching beyond 100 (doctorate)
 25-1192.00,"Family and Consumer Sciences Teachers, Postsecondary",covered,family-life;nutrition;tailoring-and-sewing,direct,,,
 25-1193.00,"Recreation and Fitness Studies Teachers, Postsecondary",covered,fitness-and-strength,direct,,,
 25-1194.00,"Career/Technical Education Teachers, Postsecondary",covered,teaching,direct,,,Needs the trade ladder being taught plus teaching
@@ -395,8 +395,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 27-3011.00,Broadcast Announcers and Radio Disc Jockeys,covered,broadcasting-and-podcasting;voice-singing,direct,,,
 27-3023.00,"News Analysts, Reporters, and Journalists",covered,journalism,direct,,,
 27-3031.00,Public Relations Specialists,covered,marketing;writing;public-speaking,direct,,,
-27-3041.00,Editors,planned,writing;literature,partial,editing-and-publishing,,
-27-3042.00,Technical Writers,planned,writing,partial,technical-writing,,
+27-3041.00,Editors,covered,editing-and-publishing;writing;journalism;literature,direct,,,"first job at rung 60 (editorial assistant); book editing at 80, acquiring at 90, leading a list at 100"
+27-3042.00,Technical Writers,covered,technical-writing;writing,direct,,,"first job at 70 (junior technical writer, RAPIDS 3037 admission); bachelor's at 80; master's at 100"
 27-3043.00,Writers and Authors,covered,creative-writing;writing,direct,,,
 27-3043.05,"Poets, Lyricists and Creative Writers",covered,creative-writing;writing,direct,,,
 27-3091.00,Interpreters and Translators,covered,translation-and-interpreting;american-sign-language;english-as-an-additional-language;spanish,direct,,,
@@ -489,7 +489,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2052.00,Pharmacy Technicians,covered,pharmacy,direct,,,
 29-2053.00,Psychiatric Technicians,covered,nursing;psychology,direct,,,Direct patient support role
 29-2055.00,Surgical Technologists,covered,allied-health-technology;medicine,direct,,,Clinical technical role; needs allied-health technology field
-29-2056.00,Veterinary Technologists and Technicians,planned,veterinary-medicine,partial,veterinary-technology,,Animal care support role
+29-2056.00,Veterinary Technologists and Technicians,covered,veterinary-technology;veterinary-medicine,direct,,,"accredited program student at rung 60; credentialed technician or nurse at 70; bachelor's technologist at 80; VTS-depth specialty practice at 100"
 29-2057.00,Ophthalmic Medical Technicians,covered,optometry-and-vision-care;medicine,direct,,,
 29-2061.00,Licensed Practical and Licensed Vocational Nurses,covered,nursing,direct,,,
 29-2072.00,Medical Records Specialists,covered,health-informatics;health-administration,direct,,,
@@ -502,7 +502,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2099.08,Patient Representatives,covered,health-administration,direct,,,Patient access and records
 29-9021.00,Health Information Technologists and Medical Registrars,covered,health-informatics;health-administration,direct,,,
 29-9091.00,Athletic Trainers,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
-29-9092.00,Genetic Counselors,planned,biology,partial,genetics-and-molecular-biology,,Genetics plus counseling
+29-9092.00,Genetic Counselors,covered,genetics-and-molecular-biology;counseling-and-social-work;biology,partial,,,Genetics plus counseling: the genetics and the ethics of genetic information here; counselling skills and the ACGC master's and ABGC certification with Counseling and Social Work and the licensed health fields
 29-9093.00,Surgical Assistants,covered,allied-health-technology;medicine,direct,,,Clinical technical role; needs allied-health technology field
 29-9099.00,"Healthcare Practitioners and Technical Workers, All Other",covered,allied-health-technology;medicine,direct,,,Residual healthcare role
 29-9099.01,Midwives,covered,nursing;medicine,direct,,,Midwifery
@@ -521,7 +521,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
 31-9095.00,Pharmacy Aides,covered,pharmacy,direct,,,
-31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,planned,veterinary-medicine;animal-training-and-care,partial,veterinary-technology,,Animal care support role
+31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,covered,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,,,"first job at rung 50 as a veterinary assistant, kennel assistant or laboratory animal caretaker; AALAS ALAT at 60, LAT at 70, LATG at 80"
 31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",covered,allied-health-technology;medicine,direct,,,Residual healthcare role
 31-9099.01,Speech-Language Pathology Assistants,covered,speech-language-pathology,direct,,,
@@ -533,7 +533,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 33-1099.00,"First-Line Supervisors of Protective Service Workers, All Other",covered,law-enforcement,direct,,,
 33-2011.00,Firefighters,covered,firefighting;emergency-medical-services,direct,,,
 33-2021.00,Fire Inspectors and Investigators,covered,firefighting,direct,,,
-33-2022.00,Forest Fire Inspectors and Prevention Specialists,planned,forestry,partial,wildland-fire,,
+33-2022.00,Forest Fire Inspectors and Prevention Specialists,covered,wildland-fire;forestry,direct,,,"home wildfire risk assessments and prevention work at 70 (RAPIDS 3065CB admission); prevention programs and community wildfire plans at 80 and 90"
 33-3011.00,Bailiffs,covered,law-enforcement,direct,,,
 33-3012.00,Correctional Officers and Jailers,covered,criminal-justice-and-corrections;law-enforcement,direct,,,
 33-3021.00,Detectives and Criminal Investigators,covered,law-enforcement,direct,,,
@@ -593,7 +593,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-3021.00,Motion Picture Projectionists,covered,gaming-and-recreation-operations;technical-theater;filmmaking,direct,,,projection equipment operation
 39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers",covered,gaming-and-recreation-operations,direct,,,
 39-3091.00,Amusement and Recreation Attendants,covered,gaming-and-recreation-operations,direct,,,
-39-3092.00,Costume Attendants,planned,tailoring-and-sewing;technical-theater,partial,makeup-and-costume,,
+39-3092.00,Costume Attendants,covered,makeup-and-costume;tailoring-and-sewing;technical-theater,direct,,,dresser or wardrobe assistant at rung 50 (first job); costume technician at 60 to 70; wardrobe supervisor at 80
 39-3093.00,"Locker Room, Coatroom, and Dressing Room Attendants",covered,gaming-and-recreation-operations,direct,,,
 39-3099.00,"Entertainment Attendants and Related Workers, All Other",covered,gaming-and-recreation-operations,direct,,,
 39-4011.00,Embalmers,covered,funeral-service,direct,,,
@@ -602,7 +602,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-4031.00,"Morticians, Undertakers, and Funeral Arrangers",covered,funeral-service,direct,,,
 39-5011.00,Barbers,covered,cosmetology,direct,,,
 39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",covered,cosmetology,direct,,,
-39-5091.00,"Makeup Artists, Theatrical and Performance",planned,technical-theater,partial,makeup-and-costume,,
+39-5091.00,"Makeup Artists, Theatrical and Performance",covered,makeup-and-costume;technical-theater,direct,,,makeup assistant at rung 50 where state law allows; qualified makeup and hair technician at 70; department head or key artist at 80; designer at 90 to 100
 39-5092.00,Manicurists and Pedicurists,covered,esthetics-and-nail-technology;cosmetology;nail-art,direct,,,apprentice at rung 50; state nail license at 70
 39-5093.00,Shampooers,covered,cosmetology,direct,,,
 39-5094.00,Skincare Specialists,covered,esthetics-and-nail-technology;cosmetology,direct,,,apprentice at rung 50; state esthetician license at 70
@@ -691,7 +691,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",covered,office-administration,direct,,,
 43-9061.00,"Office Clerks, General",covered,office-administration,direct,,,
 43-9071.00,"Office Machine Operators, Except Computer",covered,office-administration,direct,,,
-43-9081.00,Proofreaders and Copy Markers,planned,writing,partial,editing-and-publishing,,
+43-9081.00,Proofreaders and Copy Markers,covered,editing-and-publishing;writing,direct,,,proofreading typeset pages at rung 60; book-length proofreading and copy editing at 70
 43-9111.00,Statistical Assistants,covered,statistics;data-science;mathematics,direct,,,
 43-9199.00,"Office and Administrative Support Workers, All Other",covered,office-administration,direct,,,
 45-1011.00,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",covered,crop-farming;livestock-and-ranching;forestry,direct,,,"supervision across farm, fishing, forestry"
@@ -810,15 +810,15 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 49-9051.00,Electrical Power-Line Installers and Repairers,covered,power-line-work;electrical-trade,direct,,,
 49-9052.00,Telecommunications Line Installers and Repairers,covered,telecommunications;electronics,direct,,,
 49-9061.00,Camera and Photographic Equipment Repairers,covered,precision-instruments-and-horology;photography;electronics,direct,,,
-49-9062.00,Medical Equipment Repairers,planned,electronics,partial,biomedical-engineering,,
+49-9062.00,Medical Equipment Repairers,covered,biomedical-engineering;electronics,direct,,,"first job at rung 60 (biomedical equipment technician trainee); CBET and RAPIDS 0888 completion at 70"
 49-9063.00,Musical Instrument Repairers and Tuners,covered,instrument-making-and-repair,direct,,,
 49-9064.00,Watch and Clock Repairers,covered,precision-instruments-and-horology,direct,,,
 49-9069.00,"Precision Instrument and Equipment Repairers, All Other",covered,precision-instruments-and-horology;electronics,direct,,,
 49-9071.00,"Maintenance and Repair Workers, General",covered,building-maintenance-and-services;carpentry;electrical-trade,direct,,,
-49-9081.00,Wind Turbine Service Technicians,planned,electrical-trade,partial,wind-turbine-technology,,
+49-9081.00,Wind Turbine Service Technicians,covered,wind-turbine-technology;electrical-trade,direct,,,first job at 50 (wind technician trainee); completed RAPIDS 2000CB or 2000HY apprenticeship at 70; lead technician at 80; site lead at 90
 49-9091.00,"Coin, Vending, and Amusement Machine Servicers and Repairers",covered,industrial-maintenance;electronics,direct,,,
-49-9092.00,Commercial Divers,planned,welding,partial,scuba-and-diving,,
-49-9094.00,Locksmiths and Safe Repairers,planned,,none,locksmithing,,
+49-9092.00,Commercial Divers,covered,scuba-and-diving;welding,direct,,,"first commercial card at 70 (entry level tender/diver); air diver at 80; diving supervisor at 100; first diving job at 60 (divemaster or dive guide)"
+49-9094.00,Locksmiths and Safe Repairers,covered,locksmithing,direct,,,locksmith and safe technician through rung 100; journey level at rung 70
 49-9095.00,Manufactured Building and Mobile Home Installers,covered,diesel-and-heavy-equipment-mechanics;carpentry,direct,,,
 49-9096.00,Riggers,covered,ironworking,direct,,,
 49-9097.00,Signal and Track Switch Repairers,covered,rail-operations;electronics,direct,,,
@@ -832,7 +832,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-2023.00,Electromechanical Equipment Assemblers,covered,manufacturing-technology;electronics;mechanical-engineering,direct,,,
 51-2031.00,Engine and Other Machine Assemblers,covered,manufacturing-technology;automotive-technology,direct,,,Engine assembly
 51-2041.00,Structural Metal Fabricators and Fitters,covered,welding,direct,,,Fitting and fabrication; welding is part
-51-2051.00,Fiberglass Laminators and Fabricators,planned,,none,composites-fabrication,,
+51-2051.00,Fiberglass Laminators and Fabricators,covered,composites-fabrication,direct,,,first job at 50 (fiberglass laminator trainee); production on one process at 60; journey level at 70
 51-2061.00,Timing Device Assemblers and Adjusters,covered,manufacturing-technology,direct,,,Precision timepiece assembly
 51-2092.00,Team Assemblers,covered,manufacturing-technology,direct,,,
 51-2099.00,"Assemblers and Fabricators, All Other",covered,manufacturing-technology,direct,,,
@@ -884,7 +884,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-6064.00,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",covered,textile-and-apparel-manufacturing,direct,,,
 51-6091.00,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",covered,textile-and-apparel-manufacturing,direct,,,
 51-6092.00,Fabric and Apparel Patternmakers,covered,fashion-design;tailoring-and-sewing,direct,,,Pattern drafting
-51-6093.00,Upholsterers,planned,,none,upholstery,,
+51-6093.00,Upholsterers,covered,upholstery,direct,,,shop assistant or trainee at rung 50 (first job); apprentice in a chosen path at 60; journey-level upholsterer at 70; master at 100
 51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",covered,textile-and-apparel-manufacturing,direct,,,
 51-7011.00,Cabinetmakers and Bench Carpenters,covered,cabinetmaking-and-furniture;carpentry,direct,,,
 51-7021.00,Furniture Finishers,covered,cabinetmaking-and-furniture;painting-and-finishing,partial,,,
@@ -893,7 +893,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-7099.00,"Woodworkers, All Other",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
-51-8011.00,Nuclear Power Reactor Operators,covered,process-plant-operations;physics,direct,,,Reactor operation licence path
+51-8011.00,Nuclear Power Reactor Operators,covered,nuclear-engineering;process-plant-operations;physics,direct,,,"operations path: research reactor RO at rung 70, power reactor RO at 80, SRO at 100"
 51-8012.00,Power Distributors and Dispatchers,covered,energy-systems;electrical-engineering,direct,,,
 51-8013.00,Power Plant Operators,covered,process-plant-operations;electrical-engineering,direct,,,
 51-8013.03,Biomass Plant Technicians,covered,process-plant-operations;electrical-engineering,direct,,,

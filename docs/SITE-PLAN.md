@@ -1,6 +1,6 @@
 # Site plan: firstrungs.org
 
-> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 21 Dec 2026). Changes still go through a pull request and Independent Review.
+> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 27 Dec 2026). Changes still go through a pull request and Independent Review.
 
 ## Stack (as built)
 
@@ -13,8 +13,8 @@
 
 | Path | What it shows | Status |
 |---|---|---|
-| `/` | What First Rungs is, how to start, featured ladders | Live |
-| `/ladders` | All ladders by family, with search and one filter: all, field ladders, skill ladders, reference ladders or coming ones; catalogued ladders not yet written shown as "Coming". The first plan's status filter waits until some ladder is past Draft | Live |
+| `/` | What First Rungs is, how to start, featured ladders, the categories and a ladder search. The search's rows come from `/search/ladders.json` (every ladder's name, words and icon; about 80 KB gzipped), fetched from the site itself only when someone focuses or types in the box, so the page itself stays small (about 15 KB gzipped, limit 40 KB); without JavaScript the box submits to `/ladders/?q=` (`site/ladder-search.mjs`) | Live |
+| `/ladders` | All ladders by family, with search and one filter: all, field ladders, skill ladders, reference ladders or coming ones; catalogued ladders not yet written shown as "Coming". The same search also lists rungs whose titles match, from `/search/rungs.json` (every rung title, about 80 KB with brotli), fetched from the site itself only once someone types; nothing typed is kept or counted (`site/rung-search.mjs`). The first plan's status filter waits until some ladder is past Draft | Live |
 | `/ladders/{id}` | One ladder: summary, why it matters, scope, rungs 0 to 100, its skill ladders (field) or the field rung it counts toward (skill), credentials, sources, maintainers, version and status, "Download JSON" | Live |
 | `/ladders/{id}/{rung}` | One rung page: every section of the rung, can-dos with IDs and mentor checks, safety, ways to learn (sponsors labelled), "suggest a change" pre-filled | Live |
 | `/ladders/{id}/mentor-guide` | The whole ladder as a mentor's checklist: every can-do with its one-line check, printable | Live |
@@ -50,4 +50,6 @@ The contribution forms post to two Vercel functions in `api/`, `submit.js` and `
 - Links out to institutions are cited, never copied.
 - Sponsors are labelled wherever they appear.
 - **No third-party requests.** Fonts, icons, scripts and images are self-hosted. The only outside load is the cookieless Plausible script (`site/analytics.json`), and never on the Climb Card, the web app, the design system or the video sign-up page. `node tools/outbound.mjs` (a CI step after the site build) fails on anything else. The browser enforces the same rule: every page carries a Content Security Policy (`site/csp.mjs`) that allows only the site's own files, each inline script by its hash, and Plausible on the pages that load it; `vercel.json` adds `frame-ancestors 'none'`, `nosniff`, a referrer policy and a permissions policy to every page but `/api/`. `node tools/csp.mjs` (CI) checks every page offline and opens a sample in Chromium, failing on any violation.
+- **Structured data that says no more than the page.** The home page carries schema.org JSON-LD for the site and First Rungs; each ladder page describes the ladder as a free LearningResource under CC BY 4.0 with its version, rungs, JSON file and review status (Draft stays Draft); each rung page lists its can-dos as what it teaches; ladder, rung and ladder sub-pages carry a breadcrumb trail (`site/structured-data.mjs`). `node tools/structured-data.mjs` (CI) fails on JSON-LD that does not parse, an address that was not built or that uses another firstrungs.org origin (http://, www.), a missing block, or any status anywhere in the data that differs from ladder.yaml.
 - **No broken internal links.** `node tools/internal-links.mjs` (CI) checks every internal link on the built site and every internal redirect and rewrite destination in `vercel.json`, #fragments included.
+- **Labels and icons keep the design rules.** `node tools/track-labels.mjs` (CI) measures the rung numbers, zone names and First job marks on every distinct 0 to 100 track on the ladder and rung pages (about 2,400 layouts across 4,400 pages) and the four demo tracks on /design-system/ at 320, 375 and 1100 px and fails on two closer than 2 px, one off the screen, or a rung page whose current rung number is hidden; `node tools/icon-lint.mjs` (CI) holds every icon to brand/ICONS.md.

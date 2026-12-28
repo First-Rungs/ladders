@@ -1,0 +1,211 @@
+{
+ "ladder": "strength-training",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-strength-training-bodyweight-basics-1",
+   "name": "Six Moves Scavenger Hunt",
+   "summary": "The learner hunts through one ordinary day at home and around the neighborhood for people doing the six basic movement patterns: squat, hinge, push, pull, carry and brace. At the end there is a six-box chart with a drawing or photo of a real everyday action in each box.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the six names",
+     "do": [
+      "With a parent, act out each pattern slowly with no weight: squat, hinge, push, pull, carry and brace",
+      "Draw a chart with six boxes and write one pattern name in each"
+     ]
+    },
+    {
+     "name": "Go on the hunt",
+     "do": [
+      "At home, find one everyday action for each pattern, such as sitting down in a chair or pushing a door",
+      "On a walk or a shopping trip with your family, find a second action for at least four of the patterns",
+      "Draw or photograph each one in the right box, asking before you photograph a person"
+     ]
+    },
+    {
+     "name": "Teach the chart",
+     "do": [
+      "Show your chart to someone and name all six patterns without looking",
+      "Have them call out three new everyday actions and say which pattern each one is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "strength-training",
+     "rung": "bodyweight-basics",
+     "can_dos": [
+      "strength-training-1-head-1"
+     ]
+    },
+    {
+     "ladder": "fitness-and-strength",
+     "rung": 15,
+     "can_dos": [
+      "fitness-and-strength-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-strength-training-bodyweight-basics-4",
+   "name": "Sore or Stop Poster",
+   "summary": "The learner makes a two-sided poster for wherever the family exercises: one side for normal muscle soreness a day or two after training, the other for pain that means stop. At the end the poster is up and the learner has taught it to the family with three what-would-you-do questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the difference",
+     "do": [
+      "Ask a PE teacher, coach or parent, or read a library book about exercise, to learn what normal muscle soreness feels like and when it shows up",
+      "Write down the three signs of pain that means stop: sharp pain, pain in a joint, and pain that does not ease",
+      "Write what to do about each: easy movement and rest for soreness; stop and tell the adult in charge for pain"
+     ]
+    },
+    {
+     "name": "Make and teach the poster",
+     "do": [
+      "Make a poster with a \"sore\" side and a \"stop\" side, with a picture and a what-to-do line for each sign",
+      "Ask the family three what-would-you-do questions, such as \"my knee hurts sharply when I squat\"",
+      "Hang the poster where the family exercises and explain it in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "strength-training",
+     "rung": "bodyweight-basics",
+     "can_dos": [
+      "strength-training-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-strength-training-bodyweight-basics-5",
+   "name": "Dowel Down the Back Hinge",
+   "summary": "Learn a hip hinge in which a dowel stays touching the head, upper back and tailbone for ten slow repetitions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Stand with feet hip width",
+      "Have an adult place a light dowel along your spine",
+      "Soften the knees"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Push hips straight back until you feel the backs of the thighs",
+      "Keep all three touch points",
+      "Stand by squeezing the seat, without leaning back"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Film from the side",
+      "Stop the set when one point leaves the dowel",
+      "Show an adult two sets of ten and use one cue they give"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "strength-training",
+     "rung": "bodyweight-basics",
+     "can_dos": [
+      "strength-training-1-hands-1",
+      "strength-training-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-strength-training-bodyweight-basics-6",
+   "name": "Plank Until the Line Breaks",
+   "summary": "Build front and side planks by stopping at the first loss of a straight line and logging clean seconds only.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Put elbows under shoulders",
+      "Draw a line from ears to heels in your mind",
+      "Start with the knee version if hips sag"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Breathe slowly",
+      "Have a partner say \"line\" when hips rise or drop",
+      "Rest twice as long as you held"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record front, left and right on three days a week",
+      "Compare the two sides",
+      "Show an adult your best clean hold and name muscle tiredness versus a pain that means stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "strength-training",
+     "rung": "bodyweight-basics",
+     "can_dos": [
+      "strength-training-1-hands-2",
+      "strength-training-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-strength-training-bodyweight-basics-7",
+   "name": "Step-Up Without a Push",
+   "summary": "Show an adult eight controlled step-ups and reverse lunges on each leg with no bounce from the back foot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a step that cannot tip and is no higher than mid-shin",
+      "Clear the floor",
+      "Wear shoes that grip"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Put the whole foot down",
+      "Keep the knee in line with the middle toes",
+      "Take three seconds to lower"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do eight each side while the adult watches from the front",
+      "Use a lower step if the knee falls inward",
+      "Write which leg needs an extra set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "strength-training",
+     "rung": "bodyweight-basics",
+     "can_dos": [
+      "strength-training-1-hands-3",
+      "strength-training-1-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

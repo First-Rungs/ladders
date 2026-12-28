@@ -1,0 +1,285 @@
+{
+ "ladder": "astronomy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-astronomy-005-4",
+   "name": "Moon Flip Book",
+   "summary": "The learner draws the Moon's shape on every night they can see it for two weeks, then in one making session puts the drawings in order and turns them into a flip book that shows the Moon growing or shrinking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the Moon",
+     "do": [
+      "Each evening the Moon is out, look from a window or the doorstep with a grown-up",
+      "Draw its shape on a small card and write the date on the back"
+     ]
+    },
+    {
+     "name": "Build the flip book",
+     "do": [
+      "Shuffle the cards and put them back in order by shape, without peeking at the dates",
+      "Check your order against the dates",
+      "Clip the cards into a flip book and show a grown-up the Moon changing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 5,
+     "can_dos": [
+      "astronomy-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-6",
+   "name": "Star Model in Four Equations",
+   "summary": "Build a simple numerical model of a star and explain at third-year depth where it succeeds and fails.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Derive",
+     "do": [
+      "Write mass, pressure, luminosity and temperature gradients",
+      "Solve the Lane-Emden equation for a polytrope first",
+      "Check the n equals 1 case against its exact answer"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set the model beside a published solar model",
+      "Find where convection takes over",
+      "Show how the result changes with mean molecular weight"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give a board talk on what happens as core hydrogen runs out",
+      "Link the star's end to the gas it returns to the interstellar medium",
+      "Have the adviser ask two questions beyond the model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-7",
+   "name": "Exposure Time by Hand",
+   "summary": "Work out signal-to-noise by hand for eight targets across the spectrum before you open any exposure calculator.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "List collecting area, throughput, sky background, read noise, dark current and pixel scale for two real instruments",
+      "Note what the atmosphere blocks",
+      "Write what replaces photon counting at radio wavelengths"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Do bright-star, sky-limited and read-noise-limited cases",
+      "Show how the needed time grows for each when the target is one magnitude fainter",
+      "Pick the number of exposures that keeps read noise small"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with the observatory's own calculator",
+      "Explain any gap above twenty percent",
+      "Have an instrument scientist or adviser change the seeing and ask for a new time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-8",
+   "name": "Query, Match, Doubt",
+   "summary": "Complete an adviser's archive research task from query to written result with every false match accounted for.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Query",
+     "do": [
+      "Write the science question and the needed columns",
+      "Test the query on a small patch of sky",
+      "Save it with the release number and the date"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Join two catalogs with a radius chosen from their position errors",
+      "Move stars for proper motion",
+      "Shift one catalog by an arcminute to count chance matches"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Apply quality cuts and show how each one changes the sample",
+      "Reproduce one published number before giving a new one",
+      "Hand the adviser a report with the query, code and open doubts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-9",
+   "name": "Two Pages for One Night",
+   "summary": "Write a two-page observing or data proposal and defend it before a mock time-allocation panel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put the question and why it matters in the first paragraph",
+      "Justify the sample size and not only the targets",
+      "State what you will conclude if you see nothing"
+     ]
+    },
+    {
+     "name": "Prove feasibility",
+     "do": [
+      "Give signal-to-noise, dates, Moon limits and overheads",
+      "Show the archive holds no data that would do",
+      "Name a backup for bad weather"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have three readers score it against a real call's criteria",
+      "Answer the harshest in one minute",
+      "Revise until a reader from another field can restate the question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-10",
+   "name": "Author List Before the Paper",
+   "summary": "Draft a data, credit and authorship agreement for a student research group from a real collaboration's published policy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Compare two collaborations' policies on proprietary data, internal review and author order",
+      "List what counts as a contribution",
+      "Note how disputes are settled"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write who may use which data and when",
+      "Add the citations and acknowledgment wording for archives and software",
+      "Say how a student who leaves keeps credit"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try it on a late contributor, a leaked plot and a tool written by someone outside",
+      "Change the clause that fails",
+      "Have the adviser and every member agree in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-astronomy-070-11",
+   "name": "Referee an Older Classic",
+   "summary": "Attend a department seminar series and referee one landmark paper as if it had just been submitted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Attend",
+     "do": [
+      "Go to four research talks",
+      "Write each speaker's question, evidence and weakest step",
+      "Ask one question in person or in writing"
+     ]
+    },
+    {
+     "name": "Referee",
+     "do": [
+      "Choose a paper such as an early rotation-curve or supernova distance study",
+      "Check the data, selection and errors with the knowledge of its day",
+      "Write major and minor points"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read what later work confirmed or overturned",
+      "Mark which of your objections mattered",
+      "Discuss the report with an adviser who knows the field"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "astronomy",
+     "rung": 70,
+     "can_dos": [
+      "astronomy-70-head-1",
+      "astronomy-70-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

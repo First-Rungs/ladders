@@ -1,0 +1,344 @@
+{
+ "ladder": "environmental-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-environmental-science-000-3",
+   "name": "Don't Touch, Go Tell",
+   "summary": "The learner learns which things on the ground are never touched, such as broken glass, a needle, a spill or a dead animal, and practices keeping away and telling a grown-up. At the end the learner shows a grown-up on a family walk that they step back and tell, every time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four things",
+     "do": [
+      "Look at picture cards of broken glass, a needle, a spilled liquid and a dead animal with a grown-up",
+      "Say the rule: don't touch, step away, go tell"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "A grown-up hides picture cards in the yard; when you find one, step back and come tell",
+      "Practice five times until you do it fast"
+     ]
+    },
+    {
+     "name": "Show it on a walk",
+     "do": [
+      "On a family walk, point out anything you should not touch and tell your grown-up",
+      "Show your grown-up that you step back first and never pick it up, so they can trust you on every walk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 0,
+     "can_dos": [
+      "environmental-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-000-5",
+   "name": "Right Bin at the Picnic",
+   "summary": "At a family picnic or a community event, the learner stands by the bins with a grown-up and helps people put their trash and recycling in the right bin, using picture signs they drew. At the end the bins are sorted and the learner can say how a bag or can left on the ground could hurt an animal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the bin signs",
+     "do": [
+      "Draw a picture sign for trash and one for recycling",
+      "Say one way litter on the grass could hurt a bird or a squirrel"
+     ]
+    },
+    {
+     "name": "Help at the bins",
+     "do": [
+      "Stand by the bins with your grown-up and point people to the right one",
+      "Put your own family's trash and recycling in the right bins"
+     ]
+    },
+    {
+     "name": "Check together",
+     "do": [
+      "Peek in the bins with your grown-up at the end and say what was in the wrong one",
+      "Leave anything sharp or messy for your grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 0,
+     "can_dos": [
+      "environmental-science-00-hands-1",
+      "environmental-science-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-000-6",
+   "name": "Duck's Clear Pond and Muddy Pond",
+   "summary": "Look at a clear pond and a muddy pond in two sealed jars and help a toy duck choose its home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fill two clear plastic jars with water and add a spoon of soil to one",
+      "Screw both lids tight and tape them shut"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make mud",
+     "do": [
+      "Shake the soil jar until it turns brown",
+      "Hold the duck behind each jar and look for its feet"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set the duck beside the water where it could see its food",
+      "Say who else needs clean water, such as a fish, a tree or you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 0,
+     "can_dos": [
+      "environmental-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-000-7",
+   "name": "Cinnamon Hands Garden Wash",
+   "summary": "Learn what soap does with cinnamon and oil, then wash well after every garden or puddle play for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pretend germs",
+     "do": [
+      "Rub a drop of cooking oil and a pinch of cinnamon on your child's hands",
+      "Keep it away from eyes"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test two ways",
+     "do": [
+      "Rinse one hand with water only",
+      "Scrub the other with soap while singing the alphabet and see which comes clean"
+     ]
+    },
+    {
+     "name": "Keep it up",
+     "do": [
+      "Go straight to the sink after soil or water play and before food",
+      "Put a hand stamp on the chart when nobody had to remind you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 0,
+     "can_dos": [
+      "environmental-science-00-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-040-5",
+   "name": "Pounds per Day Nutrient Load",
+   "summary": "Calculate the nitrogen and phosphorus carried by one gauged stream and find the days that deliver most of it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get paired data",
+     "do": [
+      "Match flow with nutrient concentration by date from public records",
+      "Confirm total or dissolved form"
+     ]
+    },
+    {
+     "name": "Convert",
+     "do": [
+      "Multiply milligrams per liter by cubic feet per second by 5.39 for pounds per day",
+      "Derive that number once from the units"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate load per acre",
+      "Find the share carried on the highest-flow tenth of your days"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Link the result to fertilizer, manure, sewage or soil",
+      "Tell a mentor why a low concentration can still be a large load"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 40,
+     "can_dos": [
+      "environmental-science-40-hands-2",
+      "environmental-science-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-040-6",
+   "name": "Five Power Sources Trade-Off Sheet",
+   "summary": "Compare fossil gas, nuclear, hydro, wind and solar for one imagined town using life-cycle numbers and hourly need.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the need",
+     "do": [
+      "Choose a yearly use and a winter evening peak",
+      "List whether storage and transmission are included"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Find a range for grams of carbon dioxide equivalent per kilowatt-hour from named studies",
+      "Add land, water, cost and capacity factor"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Propose two mixes",
+      "Test each on a still night, a dry year and a heat wave"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a mentor switch the priority from cost to land use",
+      "Change the choice only where the numbers justify it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 40,
+     "can_dos": [
+      "environmental-science-40-head-2",
+      "environmental-science-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-040-7",
+   "name": "Monitor Gap Air Story",
+   "summary": "Answer one neighborhood question from public air monitor records and show clearly who the monitors do not represent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the question",
+     "do": [
+      "Ask a class or local group with an adult what they want to know",
+      "Turn it into one place, pollutant and time period"
+     ]
+    },
+    {
+     "name": "Check the data",
+     "do": [
+      "Note monitor method, distance, missing hours and flags",
+      "Convert time zones before comparing"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Show daily pattern and yearly pattern",
+      "Put the health standard only on data with the right averaging time"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write the answer, source and three gaps",
+      "Let the group ask one new question and say whether the data can answer it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 40,
+     "can_dos": [
+      "environmental-science-40-hands-1",
+      "environmental-science-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-environmental-science-040-8",
+   "name": "Fair Hearing on a Local Issue",
+   "summary": "Lead a discussion on a contested local issue in which each side agrees you stated its best evidence fairly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a question such as a dam, a tree rule or a road change",
+      "Read one strong source for each main view"
+     ]
+    },
+    {
+     "name": "State both",
+     "do": [
+      "Write each case in 90 seconds",
+      "Ask someone holding that view to correct it before the meeting"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Set time limits and separate facts, values and guesses on a board",
+      "Draw in quiet people"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Say what everyone accepts and what evidence would settle a dispute",
+      "Give your own view last and label it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "environmental-science",
+     "rung": 40,
+     "can_dos": [
+      "environmental-science-40-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "ladder": "archaeology-fieldwork",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-4",
+   "name": "Old Map, New Eyes",
+   "summary": "The learner compares an old map with today's to guess where people once lived.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and compare",
+     "do": [
+      "Get an old map online or at a library",
+      "Mark water, roads and flat ground"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Visit one public place with an adult",
+      "Sketch what you see without digging"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-head-1",
+      "archaeology-fieldwork-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-5",
+   "name": "Draw the Object",
+   "summary": "The learner practices describing objects well enough for someone else to picture.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and draw",
+     "do": [
+      "Use household objects, never something from a site",
+      "Show shape, size and marks"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let someone find the object from your page",
+      "Add what was missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-hands-2",
+      "archaeology-fieldwork-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-1",
+   "name": "Site Scout Scorecard",
+   "summary": "The learner learns what made a place good to live or camp in long ago, then walks a nearby park, trail or stretch of countryside scoring four spots for water, shelter, level ground and old routes, and looking for signs on the surface. It ends with a filled-in scorecard and the learner arguing which spot is most likely to hold a site.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and make the scorecard",
+     "do": [
+      "Read a library book about archaeology to find out why people chose the places they lived and camped in",
+      "Make a scorecard with rows for water nearby, shelter from wind, level ground and an old road or path",
+      "Add a row for signs on the surface, such as odd bumps and dips, lines of old stones, or plants growing differently in a patch"
+     ]
+    },
+    {
+     "name": "Score four spots",
+     "do": [
+      "Walk a nearby public park, trail or stretch of countryside with a parent and choose four different spots",
+      "Score each spot on every row and write one sentence on what you saw",
+      "Look with your eyes only, staying on paths and leaving every stone and object where it lies"
+     ]
+    },
+    {
+     "name": "Argue for the likeliest",
+     "do": [
+      "Pick the spot you think is most likely to hold a site",
+      "Explain your choice to a parent or mentor using your scores, and say what an archaeologist would look for next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-2",
+   "name": "Record It Where It Lies",
+   "summary": "In one day the learner records five objects a parent has laid out on the ground, drawing and describing each one exactly where it lies and never picking one up. It ends with five record sheets good enough that someone else can pick out each object from the sheet alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Lay out five safe household objects on the ground outside or on a floor, such as an old key, a button, a spoon and a piece of a plant pot with no sharp edge",
+      "Mix in three similar objects later, for the test at the end"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record five objects in place",
+     "do": [
+      "Make a record sheet with boxes for material, shape, size, marks and a drawing",
+      "Lay a ruler beside each object, without touching the object, and write down its length and width",
+      "Draw each object from above with its marks, scratches or writing, and note what it is made of and exactly where it lies"
+     ]
+    },
+    {
+     "name": "Test the sheets and take the pledge",
+     "do": [
+      "Hand your sheets to someone who has not seen the objects and ask them to pick each one out from the mixed set",
+      "Improve any sheet they could not match",
+      "On your next walk, record one old thing you notice in the same way, leave it where it lies, and tell your parent if it looks truly old"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-hands-2",
+      "archaeology-fieldwork-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-3",
+   "name": "Pace Count Practice",
+   "summary": "For a few weeks the learner learns their own pace count and uses it with a compass to sketch-map a new small place each week, such as the yard, a playground or a picnic area. It ends with four sketch maps, each with a north arrow and paced distances a parent has checked with a tape measure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count your pace",
+     "do": [
+      "Lay a tape measure along 10 meters of flat ground and walk it at your normal step five times, counting each time",
+      "Work out how many of your steps make 10 meters and write it on a card"
+     ]
+    },
+    {
+     "name": "Map one place a week",
+     "do": [
+      "Each week, pick a small place with a parent and find north with a compass",
+      "Pace the edges and the distances to three features, such as a tree, a bench and a gate",
+      "Draw the map with a north arrow, the paced distances and a key"
+     ]
+    },
+    {
+     "name": "Check with a tape",
+     "do": [
+      "With a parent, measure two of your paced distances with a tape and write how far off you were",
+      "Re-count your pace if you were off by a lot"
+     ]
+    },
+    {
+     "name": "Keep the best",
+     "do": [
+      "Lay out your four maps and show a parent or mentor how your maps got more accurate",
+      "Explain why an archaeologist maps a place before touching anything in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-recording-the-site-1",
+   "name": "Plan and Profile Drawing",
+   "summary": "A parent builds a deep, clear-sided box of layered soils and buries a few objects, and the learner draws the box's floor as a plan and one side as a profile, both to scale on graph paper, labeling each soil by color and texture. It ends with two drawings good enough that someone else can rebuild the box from them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the box",
+     "do": [
+      "Layer three or four soils and sands in a clear plastic box or tank, with a few safe objects on the top surface",
+      "Give the learner graph paper, a ruler, a pencil and a string grid laid over the top"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Draw the plan",
+     "do": [
+      "Choose a scale, such as one square for every two centimeters, and write it on the drawing",
+      "Measure each object's place from two edges of the grid and draw it on the plan with a north arrow"
+     ]
+    },
+    {
+     "name": "Draw the profile",
+     "do": [
+      "Measure the top and bottom of each layer down one side and draw the side view to the same scale",
+      "Label each layer by color and by feel, such as gritty, sticky or crumbly"
+     ]
+    },
+    {
+     "name": "Rebuild from paper",
+     "do": [
+      "Give your drawings to someone who has not seen the box and ask them to say what is where",
+      "Explain to them why a site dug away is gone, and why these drawings are all that is left of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "recording-the-site",
+     "can_dos": [
+      "archaeology-fieldwork-3-hands-1",
+      "archaeology-fieldwork-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-recording-the-site-2",
+   "name": "The Photo Board Habit",
+   "summary": "The learner makes a photo board, a scale bar and a north arrow, and for a few weeks photographs one 'feature' a day, such as a garden bed edge or a line of stones in the yard, logging every photo. It ends with a photo log of twenty shots where every picture can be matched to its line in the log.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the kit",
+     "do": [
+      "Make a small board where you can chalk the place, the feature number, the date and the direction you face",
+      "Make a scale bar in 10-centimeter blocks and a north arrow from card"
+     ]
+    },
+    {
+     "name": "Shoot one a day",
+     "do": [
+      "Each day, set a feature at home or in the yard with the board, scale and north arrow beside it, all in the frame",
+      "Take the photo straight on and in even light"
+     ]
+    },
+    {
+     "name": "Log every photo",
+     "do": [
+      "Write each photo's number, what it shows, the direction and the time in a paper log the same day",
+      "Check every few days that the photo numbers and log lines still match"
+     ]
+    },
+    {
+     "name": "Hand over the log",
+     "do": [
+      "Give the photos and the log to a parent or mentor and ask them to find three photos from the log alone",
+      "Fix any line that did not lead them to the right photo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "recording-the-site",
+     "can_dos": [
+      "archaeology-fieldwork-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-recording-the-site-5",
+   "name": "Write What You Saw",
+   "summary": "A mentor sets up a layered tray and tells the learner what they 'expect' to find, but hides something that does not fit. The learner records the tray layer by layer and must write down the surprise honestly. It ends with a mentor sign-off that the notes match the tray, surprise and all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hear the expectation",
+     "do": [
+      "Layer a tray with soils and safe objects and hide one thing that does not fit the story, such as a modern bottle cap in a deep layer",
+      "Tell the learner what they should expect to find, without mentioning the surprise"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record each layer",
+     "do": [
+      "Scrape the tray down one layer at a time with an old spoon and record each layer's color, feel and finds on a form",
+      "Draw where each find lay before lifting it"
+     ]
+    },
+    {
+     "name": "Write the surprise",
+     "do": [
+      "When something does not fit, write exactly what and where it was, and do not change earlier notes",
+      "Write one line on what the surprise might mean, marked as a guess"
+     ]
+    },
+    {
+     "name": "Get the sign-off",
+     "do": [
+      "Hand your forms to the mentor to check against the tray",
+      "Explain why a record that hides a surprise would mislead everyone who reads it later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "recording-the-site",
+     "can_dos": [
+      "archaeology-fieldwork-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-reading-the-ground-6",
+   "name": "Compass Loop That Closes",
+   "summary": "You map a park clearing by walking a loop of compass bearings and find out how far your ending misses your start.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set stations",
+     "do": [
+      "With an adult, choose six points around the clearing, such as trees and posts",
+      "Find your pace length over a measured hundred feet"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Read the bearing to the next point, pace the distance and write both",
+      "Stand clear of cars, fences and metal belt buckles"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use a protractor and a scale such as one inch to fifty feet",
+      "Add a north arrow, scale bar, features and date"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Measure the gap between your last point and the first",
+      "Reshoot the worst leg until the gap is under one tenth of the loop, then show a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "reading-the-ground",
+     "can_dos": [
+      "archaeology-fieldwork-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-recording-the-site-6",
+   "name": "Map Pin Privacy Plan",
+   "summary": "You record a practice location three ways and decide which version could be published without helping looters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "With an adult, take a GPS reading of a park bench and write datum, coordinates and stated accuracy",
+      "Repeat after ten minutes and measure the difference"
+     ]
+    },
+    {
+     "name": "Blur",
+     "do": [
+      "Write the same place as an exact point, as a one-mile grid square and as a county",
+      "Ask what each version is good for"
+     ]
+    },
+    {
+     "name": "Check hidden leaks",
+     "do": [
+      "Look for coordinates in a photo's file details and landmarks in its background",
+      "Remove them from a copy"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Sort six pretend requests from a landowner, tribe, researcher, reporter, collector and class",
+      "Have a mentor compare your answers with your state's site records rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "recording-the-site",
+     "can_dos": [
+      "archaeology-fieldwork-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-fieldwork-recording-the-site-7",
+   "name": "Rebuild It From Paper",
+   "summary": "You record a small arranged scene so well that someone who never saw it can rebuild it after you take it apart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set a scene",
+     "do": [
+      "Have a partner arrange fifteen objects in a one-meter square with two overlapping",
+      "Leave it untouched until your records are done"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw a plan at one to ten, measure depths or heights, photograph with scale and north arrow and describe what lies over what",
+      "Write down anything odd instead of tidying it"
+     ]
+    },
+    {
+     "name": "Destroy",
+     "do": [
+      "Take it apart in order from the top, which is how a dig works",
+      "Hand over only your paper and photos"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone rebuild it and measure how far each object is off",
+      "Name the missing record behind the biggest error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology-fieldwork",
+     "rung": "recording-the-site",
+     "can_dos": [
+      "archaeology-fieldwork-3-head-1",
+      "archaeology-fieldwork-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

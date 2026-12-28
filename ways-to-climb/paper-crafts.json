@@ -1,0 +1,192 @@
+{
+ "ladder": "paper-crafts",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-paper-crafts-cut-weave-and-collage-1",
+   "name": "Weave a Paper Placemat",
+   "summary": "The learner cuts strips from two colors of paper and weaves them over and under into a placemat that holds together. At the end the mat is on the table at a family meal and the learner shows where a strip goes over and where it goes under.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cut the strips",
+     "do": [
+      "With a grown-up, rule straight lines a finger wide across a sheet of colored paper",
+      "Cut along the lines with safety scissors, keeping the hand that holds the paper away from the blades",
+      "Fold a second sheet in half and cut slits from the fold, stopping a finger width from the edge, to make the frame"
+     ]
+    },
+    {
+     "name": "Weave the mat",
+     "do": [
+      "Weave the first strip over, under, over, under all the way across",
+      "Start the next strip the other way round, under first, and push it snug against the first",
+      "Keep going until the frame is full, checking that no two strips next to each other match"
+     ]
+    },
+    {
+     "name": "Finish and show it",
+     "do": [
+      "Glue down the loose ends with a glue stick so the mat holds together when you lift it",
+      "Set the mat at someone's place at a family meal",
+      "Point to one strip and show where it goes over and where it goes under, and say why the next strip does the opposite"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-hands-1",
+      "paper-crafts-1-head-2"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 5,
+     "can_dos": [
+      "fiber-arts-05-head-1",
+      "fiber-arts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-head-1",
+      "heritage-crafts-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paper-crafts-cut-weave-and-collage-3",
+   "name": "Collage Cards for Neighbors",
+   "summary": "The learner makes three torn- and cut-paper collage cards and delivers them with a parent to neighbors or relatives who would enjoy a surprise. Every card is arranged first, glued flat with no lifting edges, and handed over in person.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the cards",
+     "do": [
+      "Pick three people nearby who would like a card and decide what picture suits each one",
+      "Collect scrap paper in lots of colors: old magazines, wrapping paper, envelopes",
+      "Fold three pieces of card in half to make the blank cards"
+     ]
+    },
+    {
+     "name": "Make the collages",
+     "do": [
+      "Tear some shapes and cut others with safety scissors",
+      "Lay every shape on the card and move them around until you like the picture, before any glue",
+      "Glue each shape with a glue stick right to its edges and press it flat",
+      "Run a finger over each card and re-glue any edge that lifts"
+     ]
+    },
+    {
+     "name": "Deliver and tidy up",
+     "do": [
+      "Walk each card to its person with a parent and hand it over yourself",
+      "Put the scraps in the recycling and cap the glue",
+      "Tell the person who showed you how to make a collage thank you, and show them a card before it goes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-hands-2",
+      "paper-crafts-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paper-crafts-cut-weave-and-collage-4",
+   "name": "Scissor Skills Path",
+   "summary": "The learner works up through four cutting levels with safety scissors: straight lines, zigzags, curves and a spiral. It ends with a paper snake that hangs and spins, cut in front of a grown-up with the holding hand kept clear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Straight lines and corners",
+     "do": [
+      "Have a grown-up show you how to hold the scissors, thumb on top, and where the holding hand goes",
+      "Cut along five straight lines a grown-up has drawn, staying on the line",
+      "Cut along a zigzag line, stopping and turning the paper at each corner"
+     ]
+    },
+    {
+     "name": "Curves and circles",
+     "do": [
+      "Cut along a wavy line, turning the paper with the holding hand instead of twisting the scissors",
+      "Cut out three circles drawn around a cup",
+      "Keep your best cut from each day in an envelope"
+     ]
+    },
+    {
+     "name": "Cut the spiral snake",
+     "do": [
+      "Draw a spiral on a paper circle and add a snake's head in the middle",
+      "Cut along the spiral in front of a grown-up, with the holding hand clear of the blades the whole way",
+      "Hang the snake from a thread and put the scraps in the recycling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-paper-crafts-cut-weave-and-collage-5",
+   "name": "Family Paper Hour",
+   "summary": "For four weeks the family keeps one paper hour a week at the same table. Each week someone shows the learner one small thing, the learner makes a collage with it, thanks the teacher and runs the clean-up, and the four collages go up as a row on the wall.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the paper hour",
+     "do": [
+      "Pick a day and a table for the paper hour and write it where everyone can see",
+      "Fill a box with scrap paper, safety scissors and glue sticks",
+      "Agree the closing jobs: scraps in the recycling, glue capped, table wiped"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep four paper hours",
+     "do": [
+      "Each week, ask a family member or neighbor to show you one thing, such as tearing a soft edge or layering light paper over dark",
+      "Make a small collage using it, arranging the shapes first and then gluing them flat",
+      "Say thank you to the person who showed you, and say what you learned from them",
+      "Do the closing jobs before you leave the table"
+     ]
+    },
+    {
+     "name": "Hang the row",
+     "do": [
+      "Check each collage for lifting edges and glue them back down",
+      "Hang the four collages in a row where the family walks past",
+      "Tell a visitor who taught you each trick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-heart-1",
+      "paper-crafts-1-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

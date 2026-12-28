@@ -63,7 +63,7 @@ The first year takes the largest share. The survival rate fell 20.4 percentage p
 ## Degrees and credentials
 
 - **Master's degrees.** BLS says top executives of large corporations may have a master's degree in business administration (MBA), that some employers of management analysts prefer an MBA, and that a master's degree is often required for leadership jobs in market research (Handbook pages for [top executives](https://www.bls.gov/ooh/management/top-executives.htm), [management analysts](https://www.bls.gov/ooh/business-and-financial/management-analysts.htm) and [market research analysts](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm)).
-- **The ladder's own crosswalk.** The Entrepreneurship ladder maps youth programs and degrees to rungs, from Lemonade Day (about rung 10) and the JA Company Program (about rung 40) to Kauffman FastTrac (about rung 60) and a master's degree in entrepreneurship or entrepreneurial leadership (about rung 100, with Babson College as one example). These are proposals until the issuers confirm them. See the [Entrepreneurship ladder page](/ladders/entrepreneurship/).
+- **The ladder's own crosswalk.** The Entrepreneurship ladder maps youth programs and degrees to rungs, from Lemonade Day (about rung 10) and the JA Company Program (about rung 40) to Kauffman FastTrac (about rung 50) and a master's degree in entrepreneurship or entrepreneurial leadership (about rung 100, with Babson College as one example). These are proposals until the issuers confirm them. See the [Entrepreneurship ladder page](/ladders/entrepreneurship/).
 
 ## How AI and robots are changing the first rungs
 

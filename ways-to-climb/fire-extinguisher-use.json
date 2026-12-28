@@ -1,0 +1,172 @@
+{
+ "ladder": "fire-extinguisher-use",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fire-extinguisher-use-checking-extinguishers-4",
+   "name": "Read the Tag",
+   "summary": "The checker explains what an inspection tag says and who does which check.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and read",
+     "do": [
+      "Look at three tags with an adult",
+      "Don't lift or unhook anything",
+      "Point out dates and who signed"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what the monthly look covers",
+      "Say what needs a professional"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fire-extinguisher-use",
+     "rung": "checking-extinguishers",
+     "can_dos": [
+      "fire-extinguisher-use-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fire-extinguisher-use-checking-extinguishers-3",
+   "name": "Clear Exits Check",
+   "summary": "The learner offers a fire safety look-around to the adult in charge of a place the family already uses, such as a club hall or a sports building. With permission they walk it with a short checklist and report what they found, good and bad, politely and on the same day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and prepare",
+     "do": [
+      "With your grown-up, ask the adult in charge of the place if you may do a look-around and report back",
+      "Write a checklist: exits clear, fire doors shut, extinguishers present and in plain sight, gauges in the green",
+      "Practice saying one finding politely, starting with what you saw and where"
+     ]
+    },
+    {
+     "name": "Walk the building",
+     "do": [
+      "Walk every room you are allowed into with your grown-up and tick the checklist, looking only",
+      "Write the exact place of anything wrong, such as a blocked exit or a propped-open fire door",
+      "Note two things the building does well"
+     ]
+    },
+    {
+     "name": "Report it",
+     "do": [
+      "Tell the adult in charge what you found on the same day, starting with the good things",
+      "Hand over your checklist and leave the fixing to them",
+      "Thank them, and tell your family afterwards how the report went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fire-extinguisher-use",
+     "rung": "checking-extinguishers",
+     "can_dos": [
+      "fire-extinguisher-use-2-heart-1",
+      "fire-extinguisher-use-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fire-extinguisher-use-checking-extinguishers-6",
+   "name": "Twelve Dots on the Tag",
+   "summary": "Take over the monthly look at your home's extinguishers and keep a record that a service technician could read.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the maker's instructions with an adult",
+      "Find the gauge, pin, tamper seal, nozzle, date and maintenance advice"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Once a month, leave each unit on its hook and check that it is in sight, not blocked, in the green and undamaged",
+      "Note that carbon dioxide units have no gauge and are weighed at service"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the date, your initials and any fault",
+      "Tell an adult the same day about a broken seal or a needle out of the green"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Explain which jobs are yours, and which belong to a certified technician every year",
+      "Say why even a short squeeze means recharge or replacement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fire-extinguisher-use",
+     "rung": "checking-extinguishers",
+     "can_dos": [
+      "fire-extinguisher-use-2-hands-1",
+      "fire-extinguisher-use-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fire-extinguisher-use-checking-extinguishers-7",
+   "name": "School Exit Walk Notes",
+   "summary": "Walk one school or library floor with the person in charge and report its fire features like a careful inspector.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Have a parent or teacher ask the building manager for a time",
+      "Bring a floor plan"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Mark exit signs, pull stations, sprinkler heads, smoke detectors, fire doors, cabinets and the assembly point",
+      "Say what each does without touching it"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Look for a propped fire door, boxes in an exit path or a sprinkler blocked by stacked things",
+      "Ask why it is a problem"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell the manager one thing that works and any fault, with its exact place",
+      "Ask later if it was fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fire-extinguisher-use",
+     "rung": "checking-extinguishers",
+     "can_dos": [
+      "fire-extinguisher-use-2-head-2",
+      "fire-extinguisher-use-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

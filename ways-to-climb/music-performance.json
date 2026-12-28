@@ -1,0 +1,951 @@
+{
+ "ladder": "music-performance",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-music-performance-000-5",
+   "name": "Whole Song Listener",
+   "summary": "A learner listens to one short piece of music a day from a cozy listening spot, all the way through, and says one thing they noticed, until they can share a favorite piece with the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the listening spot",
+     "do": [
+      "Pick ten short pieces of music in different styles, each under three minutes",
+      "Make a cozy listening spot with a blanket and no screens in view"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Listen all the way through",
+     "do": [
+      "Listen to one piece a day from start to finish without talking",
+      "After each piece, say one thing you noticed, like an instrument, a loud part or a fast part",
+      "Draw a quick picture of how the piece felt"
+     ]
+    },
+    {
+     "name": "Share a favorite",
+     "do": [
+      "Pick your favorite piece and play it for the family",
+      "Tell them before it starts what to listen for, then point when that part comes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 0,
+     "can_dos": [
+      "music-performance-00-heart-1",
+      "music-performance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-010-1",
+   "name": "Three Weeks of Practice",
+   "summary": "A learner sets up a practice spot and a practice notebook, practices a few minutes on most days for three weeks, puts the instrument away with care each time, and ends by playing their best clear sound and song for the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up a practice spot",
+     "do": [
+      "Pick a spot where the instrument lives and a time of day to practice",
+      "Start a practice notebook for the next three weeks",
+      "Show a grown-up how you set up with the posture your teacher showed"
+     ]
+    },
+    {
+     "name": "Practice most days",
+     "do": [
+      "Practice for five to ten minutes on most days, with one reminder allowed",
+      "Write one line in the notebook after each practice about what you played",
+      "Put the instrument away with care every time, case closed and stand folded"
+     ]
+    },
+    {
+     "name": "Play your best sound",
+     "do": [
+      "Play or sing one long, clear, steady note for a grown-up",
+      "Play the song you have been practicing and say what got easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 10,
+     "can_dos": [
+      "music-performance-10-heart-1",
+      "music-performance-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-020-2",
+   "name": "Question and Answer Jam",
+   "summary": "In one weekend a child learns to make up musical answers to short phrases, then builds and performs a call-and-answer piece with a family partner, inventing at least one answer on the spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up the ears",
+     "do": [
+      "Echo back short phrases someone plays or sings, exactly as you hear them",
+      "Echo them again but change just the last note"
+     ]
+    },
+    {
+     "name": "Answer the question",
+     "do": [
+      "Listen to a four-beat phrase and make up a different four-beat answer that sounds finished",
+      "Try answers that go up, go down and stay still, and pick your favorite",
+      "Make up answers to ten different phrases in one sitting"
+     ]
+    },
+    {
+     "name": "Play the jam show",
+     "do": [
+      "Build a short piece from four question and answer pairs with a family partner",
+      "Perform it for the family, with the learner making up at least one answer on the spot"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 20,
+     "can_dos": [
+      "music-performance-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-030-4",
+   "name": "Question and Answer Tune",
+   "summary": "Compose an eight-bar melody with a four-bar question and a four-bar answer, then play it from your own written page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the question",
+     "do": [
+      "Choose five notes of one scale and a time signature",
+      "Make four bars that end on the second or fifth note so the tune sounds unfinished"
+     ]
+    },
+    {
+     "name": "Write the answer",
+     "do": [
+      "Keep the first bar's rhythm so the two halves match",
+      "End on the home note"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Add a tempo, two dynamics and one slur or staccato",
+      "Check that each bar adds up to the right number of beats"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Perform from the page for your teacher",
+      "Have someone else play it and fix whatever they read differently from what you meant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 30,
+     "can_dos": [
+      "music-performance-30-hands-3",
+      "music-performance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-030-5",
+   "name": "Three Tunes by Ear",
+   "summary": "Learn three folk melodies from recordings alone and play each one back with no written notes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three short tunes, such as a lullaby, a round and a spiritual",
+      "Listen to each five times before you touch the instrument"
+     ]
+    },
+    {
+     "name": "Sing first",
+     "do": [
+      "Hum one phrase and tap its beat",
+      "Find the home note and the starting note"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Find the phrase by steps and skips",
+      "Check it by playing along at a slow speed"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Play each from memory to a parent or teacher along with the recording",
+      "Name the measure where your ear fooled you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 30,
+     "can_dos": [
+      "music-performance-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-030-7",
+   "name": "Who Made This Song",
+   "summary": "Trace one piece you play back to its maker and write the card that belongs beside it at a concert.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the page",
+     "do": [
+      "Find composer, arranger, publisher and copyright line",
+      "Look up every Italian word and symbol in the first line"
+     ]
+    },
+    {
+     "name": "Trace it",
+     "do": [
+      "Use a library to learn where it came from",
+      "If it is traditional, name the people or place that carried it and who wrote it down"
+     ]
+    },
+    {
+     "name": "Check the legal way",
+     "do": [
+      "Find out whether it is in the public domain or needs permission",
+      "List two lawful ways to get the notes and a recording"
+     ]
+    },
+    {
+     "name": "Write the card",
+     "do": [
+      "Tell the story in eighty words",
+      "Read it to your teacher and correct any claim you cannot show a source for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 30,
+     "can_dos": [
+      "music-performance-30-heart-2",
+      "music-performance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-050-6",
+   "name": "Baroque Beside Romantic",
+   "summary": "Prepare one Baroque and one Romantic piece and perform them so differently that a listener could name the period.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen closely",
+     "do": [
+      "Compare two recordings of each, with one on period instruments",
+      "Note vibrato, tempo change, articulation and trills"
+     ]
+    },
+    {
+     "name": "Set the rules",
+     "do": [
+      "For the Baroque piece decide where trills begin and how long notes are shaped",
+      "For the Romantic one decide where rubato goes and where the peak is"
+     ]
+    },
+    {
+     "name": "Practice the contrast",
+     "do": [
+      "Play eight bars of one straight into eight of the other",
+      "Exaggerate and then trim"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play both to listeners who do not know the titles, from memory if the tradition expects it",
+      "Explain two choices with the recording that shaped each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 50,
+     "can_dos": [
+      "music-performance-50-head-2",
+      "music-performance-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-050-7",
+   "name": "Folk Tune for Four Parts",
+   "summary": "Arrange a public domain tune for four players you know and lead the sectional that brings it to life.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know your players",
+     "do": [
+      "Write each comfortable range and transposition, such as a B-flat clarinet sounding a step lower than written",
+      "Choose a key that suits the weakest register"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Give the tune to a different part in the second verse",
+      "Use contrary motion between top and bass",
+      "Leave rests so players can breathe"
+     ]
+    },
+    {
+     "name": "Proof the parts",
+     "do": [
+      "Play every part yourself or by computer",
+      "Check cues, bar numbers and transpositions"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Rehearse it in thirty minutes with no more than three notes at a time",
+      "Revise the measure that failed twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 50,
+     "can_dos": [
+      "music-performance-50-hands-3",
+      "music-performance-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-050-8",
+   "name": "Never Stop Sight-Reading",
+   "summary": "Read a new short piece every day for three weeks at a steady tempo and train yourself to leave mistakes behind.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather material",
+     "do": [
+      "Borrow collections two grades below your concert level",
+      "Do not look through them, so every page is new"
+     ]
+    },
+    {
+     "name": "Scan for thirty seconds",
+     "do": [
+      "Check key, meter, hardest rhythm and highest note",
+      "Set the tempo by the hardest bar"
+     ]
+    },
+    {
+     "name": "Play once",
+     "do": [
+      "Keep the metronome going",
+      "Drop notes before you drop the beat",
+      "Read a bar ahead"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Record beats lost rather than wrong notes",
+      "Have a teacher hand you an unseen page at the end and lose no more than two beats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 50,
+     "can_dos": [
+      "music-performance-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-050-9",
+   "name": "Four Bar Dictation Drill",
+   "summary": "Write down short melodies and name chords by ear until you can catch a four-bar tune in four hearings.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix your anchors",
+     "do": [
+      "Sing every interval up and down from one note",
+      "Link each to its place in a scale, not only to a song"
+     ]
+    },
+    {
+     "name": "Hear chords",
+     "do": [
+      "Have a partner play major, minor, diminished and dominant seventh chords",
+      "Sing the root and then name the quality"
+     ]
+    },
+    {
+     "name": "Take it down",
+     "do": [
+      "On hearing one write the rhythm",
+      "On two the first and last notes",
+      "On three and four fill the middle"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let a teacher play five unseen melodies in major and minor",
+      "Compare your page with the score and list which interval you miss most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 50,
+     "can_dos": [
+      "music-performance-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-070-6",
+   "name": "Sight Singing to Jury Standard",
+   "summary": "Train daily with solfege and dictation until you can sing chromatic melodies at sight and write down a modulating progression.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the level",
+     "do": [
+      "Get the syllabus of a second-year aural skills course",
+      "List its rhythm, melody and harmony goals"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Read one new melody a day with movable or fixed syllables and conduct as you sing",
+      "Include secondary dominants and a change of key"
+     ]
+    },
+    {
+     "name": "Dictate",
+     "do": [
+      "Write bass and soprano first",
+      "Add Roman numerals",
+      "Check applied chords and the pivot chord"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Take an old final exam under time",
+      "Have an aural skills teacher score it against the course's own passing mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 70,
+     "can_dos": [
+      "music-performance-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-070-7",
+   "name": "Program Notes With Sources",
+   "summary": "Write program notes for a real student recital, in your own words, with a source behind every fact.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use a scholarly music encyclopedia, the critical edition's preface and one letter or review from the time",
+      "Note the page for each fact"
+     ]
+    },
+    {
+     "name": "Find the door",
+     "do": [
+      "Choose one thing a listener can hear, such as a bass line that descends four notes again and again",
+      "Tell when it happens"
+     ]
+    },
+    {
+     "name": "Write 200 words per work",
+     "do": [
+      "Cut praise and unproven stories",
+      "Credit the tradition when the work grew from one"
+     ]
+    },
+    {
+     "name": "Release it",
+     "do": [
+      "Have a musicologist or librarian check the facts",
+      "Give the players the final text in time for printing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 70,
+     "can_dos": [
+      "music-performance-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-070-8",
+   "name": "Trio With No Leader",
+   "summary": "Prepare one movement of a piano trio or similar work in which cues and decisions belong to everyone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study the full score",
+     "do": [
+      "Mark who has the melody, who has the pulse and who breathes for each entrance",
+      "Rehearse from the score, not only your part"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Put a different player in charge of each rehearsal",
+      "Try every idea in sound before arguing over it"
+     ]
+    },
+    {
+     "name": "Test the ensemble",
+     "do": [
+      "Play facing away from each other",
+      "Then play with no counting in",
+      "Fix entrances that drift"
+     ]
+    },
+    {
+     "name": "Perform for a coach",
+     "do": [
+      "Ask where they could not tell who led",
+      "Settle those bars and play again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 70,
+     "can_dos": [
+      "music-performance-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-070-9",
+   "name": "Keyboard Harmony Sign-Off",
+   "summary": "Pass a keyboard check in chord progressions and simple accompaniment, even if piano is not your instrument.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Drill the frame",
+     "do": [
+      "Play I, IV, cadential six-four, V7, I in all major and minor keys",
+      "Keep common tones and avoid parallel fifths"
+     ]
+    },
+    {
+     "name": "Add color",
+     "do": [
+      "Play ii, V, I with sevenths around the circle of fifths",
+      "Use the smallest hand movement"
+     ]
+    },
+    {
+     "name": "Accompany",
+     "do": [
+      "Set a folk tune with two patterns, block chords and broken chords",
+      "Keep time while someone sings"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Let a keyboard teacher call six keys and hand you a melody",
+      "Play without stopping at 60 beats a minute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 70,
+     "can_dos": [
+      "music-performance-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-070-10",
+   "name": "Master Class Follow-Up",
+   "summary": "Play in a public master class, try the change in front of the audience and prove two weeks later that it stuck.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring a movement at jury level, learned and performed at least once",
+      "Write one question you truly want answered"
+     ]
+    },
+    {
+     "name": "Try it at once",
+     "do": [
+      "Repeat the instruction in your own words",
+      "Make the change bigger than feels natural",
+      "Do not explain why you did it the old way"
+     ]
+    },
+    {
+     "name": "Capture",
+     "do": [
+      "Write the advice within the hour with bar numbers",
+      "Ask an audience member what they heard change"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Practice the idea in a second piece",
+      "Play both for your own teacher with before and after recordings and say what you kept and what you set aside"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 70,
+     "can_dos": [
+      "music-performance-70-heart-1",
+      "music-performance-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-6",
+   "name": "Treatise Beside the Score",
+   "summary": "Use a source from the composer's own time to rethink one work, then record the choices it changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the source",
+     "do": [
+      "Match it to the work, such as the treatise by C. P. E. Bach, Quantz or Leopold Mozart, or the recorded lineage of an oral tradition",
+      "Write down where it was made and for which instrument"
+     ]
+    },
+    {
+     "name": "Extract",
+     "do": [
+      "Copy every passage that touches tempo, ornaments, articulation or dynamics",
+      "Note who the author was writing for"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play a problem bar by the source and by modern habit",
+      "Keep a table of what convinced you and what did not"
+     ]
+    },
+    {
+     "name": "Publish the choices",
+     "do": [
+      "Record the work",
+      "Write two pages that separate what the source says from what you decided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-7",
+   "name": "Lecture Recital on One Hinge",
+   "summary": "Give a lecture-recital built around one analytical discovery and let the audience hear it before and after you explain it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the hinge",
+     "do": [
+      "Analyze the whole work",
+      "Choose one feature that explains much, such as a motive that returns in disguise or a delayed cadence"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Limit the talk to 25 minutes",
+      "Play short examples at least eight times",
+      "Use one diagram, not ten"
+     ]
+    },
+    {
+     "name": "Rehearse the switch",
+     "do": [
+      "Practice going from speaking to playing within five seconds",
+      "Warm up the hardest entry"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Perform the full work after the talk",
+      "Have a theorist and a nonmusician each write what they heard differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-8",
+   "name": "Screened Mock Panel",
+   "summary": "Play a complete professional audition list behind a screen for three listeners and fix what costs you points.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the list",
+     "do": [
+      "Use a real published list for your instrument or voice type",
+      "Collect full scores and know what sounds around each excerpt"
+     ]
+    },
+    {
+     "name": "Set the standard",
+     "do": [
+      "Record every excerpt at the expected tempo",
+      "Check rhythm against a click and pitch against a drone"
+     ]
+    },
+    {
+     "name": "Run it cold",
+     "do": [
+      "Play in the order the panel calls with one chance each",
+      "Have each listener mark rhythm, pitch, sound and style from 1 to 10"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Work the three lowest excerpts for a week",
+      "Hold a second panel and compare the scores"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-9",
+   "name": "Forty-Eight Hour Sub Folder",
+   "summary": "Train to step into an ensemble at short notice by learning three unfamiliar programs in two days each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the drill",
+     "do": [
+      "Have a colleague hand you a full concert part you have never played",
+      "Start the clock"
+     ]
+    },
+    {
+     "name": "Triage",
+     "do": [
+      "Mark exposed solos, page turns, tempo changes and repeats",
+      "Leave what the ear will not miss until last"
+     ]
+    },
+    {
+     "name": "Fit in",
+     "do": [
+      "Play with two different recordings",
+      "Match their pitch, bow stroke, breath or vowel",
+      "Pencil in who you listen to at each entrance"
+     ]
+    },
+    {
+     "name": "Get checked",
+     "do": [
+      "Play the exposed parts for a section leader on the second evening",
+      "Ask to be placed on the list only when they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-10",
+   "name": "Quartet Season Agreement",
+   "summary": "Lead a chamber group through a season with an agreed way to rehearse, disagree and decide.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write it together",
+     "do": [
+      "Settle rehearsal length, who runs each one, how money and dates are handled and what happens on a split vote",
+      "Have every player sign and keep a copy"
+     ]
+    },
+    {
+     "name": "Plan the arc",
+     "do": [
+      "Assign goals to each rehearsal, such as tuning in one and pacing in the next",
+      "Keep the last one free of new ideas"
+     ]
+    },
+    {
+     "name": "Handle a dispute",
+     "do": [
+      "Play both versions, record them and wait a day",
+      "Let the person who lost choose the next one"
+     ]
+    },
+    {
+     "name": "Review midseason",
+     "do": [
+      "Ask each player privately what they are not saying",
+      "Change one habit and tell the group why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-performance-090-11",
+   "name": "Errata List for a Working Part",
+   "summary": "Compare a common performing edition with the best critical edition and give fellow players a clean list of its errors.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get the working part, a critical edition and, if a library has it, a facsimile of the manuscript or first print",
+      "Write the publisher, editor and date of each"
+     ]
+    },
+    {
+     "name": "Collate",
+     "do": [
+      "Go bar by bar for notes, slurs, dynamics and articulation",
+      "Log bar, beat, part and the reading in each source"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark each difference as misprint, editor's addition or true disagreement between sources",
+      "Give your reason"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have a second player check ten entries at random",
+      "Give the list to a library or section with every source named"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-performance",
+     "rung": 90,
+     "can_dos": [
+      "music-performance-90-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

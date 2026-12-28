@@ -3,7 +3,7 @@ name: Statistics
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Learning from data when answers vary and nothing is certain: from asking a
   question and counting the answers, through school inference and regression,
@@ -72,7 +72,7 @@ scope: >
   machine learning and analytics products belongs to Data Science and
   Analytics and to Databases and Data Engineering. Fields that apply these
   methods, such as epidemiology, econometrics and actuarial work, belong to
-  their own fields; Economics has its own ladder. Data and Statistics Basics (statistics-basics)
+  their own fields; Economics and Actuarial Science have their own ladders. Data and Statistics Basics (statistics-basics)
   counts toward rung 20. Software and AI tools now compute summaries, fit
   models and draft reports; the can-dos ask the learner to choose, check,
   judge and explain that work. Rung 50 is the depth of AP Statistics, rung 80
@@ -89,7 +89,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [mathematics]
-  feeds: [data-science, economics, public-health]
+  feeds: [data-science, economics, public-health, actuarial-science]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

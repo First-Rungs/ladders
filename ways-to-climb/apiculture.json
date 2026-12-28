@@ -1,0 +1,818 @@
+{
+ "ladder": "apiculture",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-apiculture-080-6",
+   "name": "Eleven Colonies Is Not Enough",
+   "summary": "Lead a monthly journal club that takes apart one honey bee paper at a time and says what a beekeeper may do with it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose across the field",
+     "do": [
+      "Rotate mites, nutrition, pesticides, genetics and pollination",
+      "Pair a laboratory result with a field trial on the same question"
+     ]
+    },
+    {
+     "name": "Question the design",
+     "do": [
+      "Find the true unit of replication, colony numbers, controls, blinding and season",
+      "Look for effects reported without uncertainty"
+     ]
+    },
+    {
+     "name": "Write the plain verdict",
+     "do": [
+      "Put in three sentences what it shows, does not show and would need next",
+      "Agree on whether anyone should change a practice today"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After six papers ask which verdict changed a practice",
+      "Send one polite question to a corresponding author"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-080-10",
+   "name": "Bee School Night Three",
+   "summary": "Teach a three-session course for new beekeepers that is accurate, local and open about what nobody yet knows.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the starting point",
+     "do": [
+      "Survey what people believe before the first night",
+      "Build a session around the most harmful myth"
+     ]
+    },
+    {
+     "name": "Teach with hands",
+     "do": [
+      "Use frames, photos, sugar roll jars and real labels",
+      "Have learners make three decisions in each session"
+     ]
+    },
+    {
+     "name": "Mark the edges",
+     "do": [
+      "Sort your advice into well tested, common practice and still argued",
+      "Cite a source for each claim about treatment"
+     ]
+    },
+    {
+     "name": "Measure it",
+     "do": [
+      "Give the same six questions before and after",
+      "Have an extension educator sit in and correct you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-10",
+   "name": "Loss Survey, Every Yard",
+   "summary": "Give your operation's or club's honest loss and mite data to national surveys every year and bring the findings home.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Clean the records",
+     "do": [
+      "Agree on what counts as a dead colony and a season",
+      "Check entries against yard books before sending"
+     ]
+    },
+    {
+     "name": "Bring others in",
+     "do": [
+      "Help ten beekeepers answer, small and large",
+      "Explain how privacy is kept and what the numbers are used for"
+     ]
+    },
+    {
+     "name": "Read what returns",
+     "do": [
+      "Compare your region with the nation",
+      "Look for who is missing from the sample before drawing a lesson"
+     ]
+    },
+    {
+     "name": "Act on it",
+     "do": [
+      "Choose one change for the coming year with the club",
+      "Report the next year whether it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-11",
+   "name": "Common Ground at the Forage Table",
+   "summary": "Serve on a committee that brings beekeepers, native bee specialists, growers and land managers to agree on one shared action.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Hear the conflict",
+     "do": [
+      "Read the evidence on competition, disease spill-over and forage loss",
+      "Let each group state its worry without reply"
+     ]
+    },
+    {
+     "name": "Find one action",
+     "do": [
+      "Choose a planting, a hive density limit for a natural area or a spray notice system",
+      "Name who gains and who gives something up"
+     ]
+    },
+    {
+     "name": "Write it down",
+     "do": [
+      "Draft it with sources, costs, a measure and an end date",
+      "Send it out for objections before a vote"
+     ]
+    },
+    {
+     "name": "Follow it through",
+     "do": [
+      "Visit the site or check compliance after a season",
+      "Report honestly to all four groups and repair what failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-heart-1",
+      "apiculture-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-6",
+   "name": "A Question Nobody Had Tested",
+   "summary": "Complete an original study, method or diagnostic at thesis depth and put it where others can repeat and challenge it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the real gap",
+     "do": [
+      "Write a critical review and ask five people in the field why it has not been solved",
+      "Drop the question if they have the answer"
+     ]
+    },
+    {
+     "name": "Design for doubt",
+     "do": [
+      "Register the plan and analysis before you start",
+      "Include the control most likely to prove you wrong"
+     ]
+    },
+    {
+     "name": "Do the work",
+     "do": [
+      "Run at least two seasons or sites",
+      "Keep raw data and failed versions"
+     ]
+    },
+    {
+     "name": "Give it away",
+     "do": [
+      "Publish methods, data and limits",
+      "Help an independent group repeat it and report if they cannot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-9",
+   "name": "Where the Evidence Runs Thin",
+   "summary": "Defend a map of what is known, likely and unknown in honey bee biology before a panel of specialists.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw the map",
+     "do": [
+      "Cover genetics, physiology, behavior, pathology and ecology",
+      "Grade twenty common practices by the strength of their evidence"
+     ]
+    },
+    {
+     "name": "Hunt your own bias",
+     "do": [
+      "Find two things you teach that rest on one small study or on habit",
+      "Say so in writing"
+     ]
+    },
+    {
+     "name": "Face the panel",
+     "do": [
+      "Invite a geneticist, a pathologist, a commercial keeper and a native bee ecologist",
+      "Answer for an hour without notes"
+     ]
+    },
+    {
+     "name": "Turn it to use",
+     "do": [
+      "Rank the five studies the field needs most",
+      "Share the map with students and funders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-080-12",
+   "name": "Liebefeld Estimates Against the Pixels",
+   "summary": "You train your eye to estimate brood and bee cover on frame photographs, then check yourself against a measured count.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the truth",
+     "do": [
+      "Take thirty clear frame images and mark brood area with image software",
+      "Keep the answers in a sealed file"
+     ]
+    },
+    {
+     "name": "Estimate blind",
+     "do": [
+      "Judge each frame in tenths or in square decimeters, as in the Liebefeld method",
+      "Do ten a day in random order"
+     ]
+    },
+    {
+     "name": "Study the error",
+     "do": [
+      "Plot your guess against the truth and look for bias on nearly empty and nearly full frames",
+      "Find how much two observers differ"
+     ]
+    },
+    {
+     "name": "Set the trial rule",
+     "do": [
+      "Decide how many observers a field trial needs and how often they recalibrate",
+      "Write it into a protocol a colleague can follow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-080-13",
+   "name": "Did Cell Phones Kill the Bees",
+   "summary": "You trace a famous claim about bees and phones back to the small study it came from and publish what it did and did not show.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Work backward",
+     "do": [
+      "Start with ten news or social posts and follow each source link",
+      "Mark where a careful line turned into a certain one"
+     ]
+    },
+    {
+     "name": "Read the original",
+     "do": [
+      "Record the device used, number of colonies, what was measured and what the authors themselves claimed",
+      "Compare it with later work on colony losses"
+     ]
+    },
+    {
+     "name": "Explain the gap",
+     "do": [
+      "Write four hundred words for beekeepers with the best evidence on losses today",
+      "Give the open questions their own paragraph"
+     ]
+    },
+    {
+     "name": "Test the tone",
+     "do": [
+      "Have a believer and a skeptic read it",
+      "Rewrite any line that mocks a reader instead of informing them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-head-1",
+      "apiculture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-080-14",
+   "name": "Mail-In Sample Kit",
+   "summary": "You put together empty sample kits and one-page instructions that let club members send a diagnostic laboratory something it can use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the lab",
+     "do": [
+      "Get its current instructions for adult bees, brood comb and suspected pesticide kills",
+      "Note which need alcohol, which must be frozen and which must never be sealed in plastic"
+     ]
+    },
+    {
+     "name": "Write the page",
+     "do": [
+      "Use one drawing per step, with amount, container and label",
+      "Add a history form for date, treatments, neighbors' crops and share of colony affected"
+     ]
+    },
+    {
+     "name": "Fill the kits",
+     "do": [
+      "Pack labels, bags, paper wrap and the form, but no chemicals",
+      "Put the state inspector's contact on the outside for signs of a reportable disease"
+     ]
+    },
+    {
+     "name": "Pilot it",
+     "do": [
+      "Have three members pack a pretend sample of dry beans",
+      "Ask the lab which one it would reject and fix the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-080-15",
+   "name": "Say What We Do Not Know",
+   "summary": "You rehearse the ten hardest public questions about bees and learn to give a clear answer that keeps its uncertainty.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the questions",
+     "do": [
+      "Ask club officers and Extension staff what they are asked most, such as \"Should I get a hive to save the bees?\"",
+      "Pick the ten where evidence is mixed"
+     ]
+    },
+    {
+     "name": "Build each answer",
+     "do": [
+      "Give the short answer first, then the evidence, then what would change your mind",
+      "Hold it to one minute"
+     ]
+    },
+    {
+     "name": "Face a panel",
+     "do": [
+      "Have a gardener, a grower and a beekeeper ask follow-ups",
+      "Log each time you slid into jargon or overclaimed"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Record three final answers",
+      "Have a researcher in the subject mark each as sound, overstated or too timid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 80,
+     "can_dos": [
+      "apiculture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-12",
+   "name": "Giant Hornet on Line One",
+   "summary": "You design and run a tabletop exercise in which a state gets its first credible report of an invasive hornet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the script",
+     "do": [
+      "Start with a blurry photo, a worried caller and a reporter",
+      "Feed in new facts every ten minutes, including one false sighting"
+     ]
+    },
+    {
+     "name": "Fill the chairs",
+     "do": [
+      "Seat an inspector, a university entomologist, a public health voice, a beekeeper and a press officer",
+      "Give each the current agency guidance and no answers"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Track who confirms the species, who tells beekeepers and who warns people not to destroy look-alike native insects",
+      "Stop at the first decision nobody owns"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write five fixes with a name and date on each",
+      "Send them to the agency or association that could adopt them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-13",
+   "name": "Case Night for Bee Mentors",
+   "summary": "You run an evening that teaches experienced beekeepers how to mentor, using written cases instead of hives.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write six cases",
+     "do": [
+      "Include the learner who opens the hive daily, the one afraid of stings, the one who hides a loss and the one who trusts only videos",
+      "Give each a real record sheet"
+     ]
+    },
+    {
+     "name": "Teach the method",
+     "do": [
+      "Have mentors ask before telling and name one next step only",
+      "Compare a correction that shuts a learner down with one they can use"
+     ]
+    },
+    {
+     "name": "Practice in threes",
+     "do": [
+      "Rotate mentor, learner and observer",
+      "Have the observer count questions, orders and praise tied to a fact"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Ask each mentor to write a first-season plan for one learner",
+      "Read them later and tell the club which advice was missing most often"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-14",
+   "name": "Deformed Wing Virus on One Page",
+   "summary": "You draw a one-page evidence map linking varroa, viruses and winter loss, with the strength of proof marked on every arrow.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Read at least twelve papers, from laboratory injection to large surveys",
+      "Note strain, season, sample size and how virus load was measured"
+     ]
+    },
+    {
+     "name": "Draw the arrows",
+     "do": [
+      "Show mite feeding, virus growth, shorter-lived winter bees and colony death",
+      "Make strong evidence thick, mixed evidence dashed and guesses gray"
+     ]
+    },
+    {
+     "name": "Add the doubts",
+     "do": [
+      "Mark where nutrition, pesticides or other viruses could change the picture",
+      "Write the one study that would sharpen each dashed arrow"
+     ]
+    },
+    {
+     "name": "Release it",
+     "do": [
+      "Have a virologist and an inspector review the arrows",
+      "Publish it with the search method and a date to update it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-090-15",
+   "name": "Terms for Sharing Hive Records",
+   "summary": "You write the agreement that lets a club's hive records reach national researchers without exposing any member's yard.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the worries",
+     "do": [
+      "Interview eight members about theft, blame, registration and who profits",
+      "List what each survey or project actually asks for"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Cover ownership, consent, location blurring, withdrawal and who may publish",
+      "Keep it to two pages of plain words"
+     ]
+    },
+    {
+     "name": "Match the data",
+     "do": [
+      "Agree on common units, dates and hive numbers so records can be joined",
+      "Drop any field nobody can explain a use for"
+     ]
+    },
+    {
+     "name": "Bring it to a vote",
+     "do": [
+      "Present one fair argument against it as well as for it",
+      "Record the changes made and the first set of records shared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 90,
+     "can_dos": [
+      "apiculture-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-12",
+   "name": "Dance Language Dispute Revisited",
+   "summary": "You write a critical history of the argument over whether honey bees use the waggle dance, from Karl von Frisch to his doubters and after.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read the originals",
+     "do": [
+      "Compare von Frisch's experiments with the odor-search case made by Adrian Wenner and colleagues",
+      "Record what each side predicted that the other did not"
+     ]
+    },
+    {
+     "name": "Judge the tests",
+     "do": [
+      "Study later work with displaced foragers, robot bees and radar tracking",
+      "Say which result was hardest for each side to explain"
+     ]
+    },
+    {
+     "name": "Ask the live question",
+     "do": [
+      "Separate \"dances carry information\" from \"how often recruits use it\"",
+      "Show where habitat and season change the answer"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Submit the essay to a specialist reader or seminar",
+      "Answer the best counterargument with evidence, not authority"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-13",
+   "name": "Hard Season Control Room",
+   "summary": "You lead a table exercise in which an operation loses staff, forage and a third of its colonies in six weeks and the sensors disagree with the crew.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the season",
+     "do": [
+      "Prepare weather, mite counts, scale data, crew notes and contract dates",
+      "Plant two false alarms and one real one the system misses"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Assign yards, people and spending in half-hour rounds",
+      "Say aloud what evidence would send a person to open a hive before the data is trusted"
+     ]
+    },
+    {
+     "name": "Take the hit",
+     "do": [
+      "Handle a quarantine order, an injured worker report and a grower who wants an answer now",
+      "Record each decision before its result is revealed"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Have the players say when your orders were unclear",
+      "Rewrite the operation's plan for who decides what when you cannot be reached"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-14",
+   "name": "Protocol a Stranger Can Repeat",
+   "summary": "You turn a method you developed into a published protocol and have another laboratory or yard follow it without your help.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write every step",
+     "do": [
+      "Give materials, timing, colony condition, stopping rules and how data is scored",
+      "Add the mistakes that ruined your own early runs"
+     ]
+    },
+    {
+     "name": "Send it cold",
+     "do": [
+      "Give it to a team you have not trained",
+      "Answer questions only in writing and count them"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at their results beside yours, with the spread shown",
+      "Decide whether a difference comes from bees, place or wording"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Release the protocol, both data sets and the known limits",
+      "Name the other team's contribution and the version number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-apiculture-100-15",
+   "name": "Neighbor Code for City Apiaries",
+   "summary": "You lead the writing of a public code for keeping honey bees in a crowded place that also gives native bees and neighbors a fair hearing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Bring people in",
+     "do": [
+      "Meet with beekeepers, a native bee ecologist, an allergy doctor, city staff and residents near hives",
+      "Write down points of real conflict"
+     ]
+    },
+    {
+     "name": "Draft with reasons",
+     "do": [
+      "Set out hive density, water, flight paths, swarm response, records and disease reporting",
+      "Put the evidence and its weakness beside each rule"
+     ]
+    },
+    {
+     "name": "Hear objections",
+     "do": [
+      "Post a draft for comment and answer every distinct point",
+      "Show which rules changed and which did not"
+     ]
+    },
+    {
+     "name": "Make it last",
+     "do": [
+      "Agree who updates it and what data would force a change",
+      "Offer a short lesson that a club can teach from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "apiculture",
+     "rung": 100,
+     "can_dos": [
+      "apiculture-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

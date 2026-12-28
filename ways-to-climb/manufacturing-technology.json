@@ -1,0 +1,1582 @@
+{
+ "ladder": "manufacturing-technology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-manufacturing-technology-000-4",
+   "name": "Steps Out of Order",
+   "summary": "The learner finds out what happens when building steps get mixed up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and mix",
+     "do": [
+      "Follow four picture steps",
+      "Shuffle them",
+      "Try again"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which step had to come first",
+      "Sort the pieces away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-head-1",
+      "manufacturing-technology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-000-5",
+   "name": "Sort Race, Slow and Right",
+   "summary": "The learner sorts building pieces by shape and size before starting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort and build",
+     "do": [
+      "Use two rules, one after the other",
+      "Find each piece without digging"
+     ]
+    },
+    {
+     "name": "Put away",
+     "do": [
+      "Return them by group",
+      "Ask someone to find one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-hands-1",
+      "manufacturing-technology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-010-4",
+   "name": "Undo Is Allowed",
+   "summary": "The builder practices backing up a step instead of forcing a part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and stop",
+     "do": [
+      "Check the picture after every step",
+      "When it won't fit, find the last right step"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write what the clue was",
+      "Finish and test it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 10,
+     "can_dos": [
+      "manufacturing-technology-10-heart-1",
+      "manufacturing-technology-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-010-5",
+   "name": "Parts List Detective",
+   "summary": "The builder checks a kit completely before opening any tools.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count and read",
+     "do": [
+      "Match every part with the list",
+      "Say what each diagram arrow means"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Note anything missing",
+      "Explain the hardest step to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 10,
+     "can_dos": [
+      "manufacturing-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-020-5",
+   "name": "In or Out of Size",
+   "summary": "The maker sorts parts by a real size limit and remakes the misses.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and measure",
+     "do": [
+      "Choose the size and how far off is allowed",
+      "Check ten pieces twice",
+      "Record each"
+     ]
+    },
+    {
+     "name": "Remake",
+     "do": [
+      "Fix the cause",
+      "Make good ones from paper, card or clay to replace the bad, with an adult beside you for any cutting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 20,
+     "can_dos": [
+      "manufacturing-technology-20-heart-1",
+      "manufacturing-technology-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-000-1",
+   "name": "Sort It Then Build It",
+   "summary": "The learner tips out a jumble of building blocks, sorts every piece by shape and size into a tray, then builds a small model from picture steps a grown-up drew. At the end there is a sorted tray, a finished model and a child who can say why the steps came in that order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Mix a pile of building blocks of different shapes and sizes; for a child under three, use only blocks too big to fit in the mouth",
+      "Draw four or five picture steps for a small model the blocks can make"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort the pieces",
+     "do": [
+      "Sort every piece into a muffin tin or egg box, one shape and size in each cup",
+      "Count how many pieces are in each cup"
+     ]
+    },
+    {
+     "name": "Build and explain",
+     "do": [
+      "Build the model by following the picture steps one at a time",
+      "Try doing step four before step one and see what goes wrong",
+      "Tell a grown-up why the steps are shown in order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-hands-1",
+      "manufacturing-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-000-2",
+   "name": "Watch Something Get Made",
+   "summary": "The family goes out to watch something being made in steps, like bread at a bakery window, a key at a key-cutting counter or a bike being fixed, and the learner draws the steps in order. At the end there is a step-by-step picture strip the learner can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch the steps",
+     "do": [
+      "Go with a grown-up to a place where you can watch something get made or fixed, holding hands near streets and car parks",
+      "Watch from start to finish and say each step out loud as it happens",
+      "If it is okay, ask the worker one question about what comes next"
+     ]
+    },
+    {
+     "name": "Draw the picture strip",
+     "do": [
+      "Draw each step in its own box, in the order it happened",
+      "Number the boxes"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Tell the family the steps using your picture strip",
+      "Say what would go wrong if two of the steps swapped places"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-000-3",
+   "name": "Every Part Has a Home",
+   "summary": "The learner labels a home for every tool and building part they use, then for a few weeks puts everything back after each build without being asked. At the end there is a labeled storage shelf that stays in order.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the homes",
+     "do": [
+      "Sort your building parts and child tools into boxes by shape and size",
+      "Draw or write a label for each box",
+      "Pick a shelf where the boxes live"
+     ]
+    },
+    {
+     "name": "Put back every time",
+     "do": [
+      "After every build, put each tool and part back in its labeled home",
+      "After putting things away, check the shelf against the labels and fix anything in the wrong box"
+     ]
+    },
+    {
+     "name": "Show the shelf",
+     "do": [
+      "After a few weeks, show a grown-up the shelf and find any part they name",
+      "Close up the shelf in front of them after one last build"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-heart-1",
+      "manufacturing-technology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-010-2",
+   "name": "Build Kits for the Toy Drive",
+   "summary": "The learner assembles several wooden or plastic toy kits from their instructions and gives the finished toys to a toy drive or a family who needs them. At the end there are three or more finished, checked toys ready to give.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Find out what a nearby toy drive accepts",
+      "Get three simple toy kits that build with a screwdriver or by hand",
+      "Check the age label on each kit: toys with small parts go only to children three and older"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read and sort",
+     "do": [
+      "For each kit, read the parts list and diagram and lay the parts out",
+      "Check you have every part before starting"
+     ]
+    },
+    {
+     "name": "Assemble and check",
+     "do": [
+      "Build each toy step by step, checking each step against the diagram",
+      "Test that wheels turn, joints hold and nothing is loose or sharp"
+     ]
+    },
+    {
+     "name": "Give them",
+     "do": [
+      "Show a grown-up each finished toy and the step you checked twice",
+      "Pack and drop off the toys"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 10,
+     "can_dos": [
+      "manufacturing-technology-10-hands-1",
+      "manufacturing-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-000-6",
+   "name": "Snack Tray Kitting Line",
+   "summary": "Fill a family's snack trays by moving down a line of bowls in picture order, so every tray comes out the same.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Tape down picture cards of cup, napkin, soft fruit and cracker in order",
+      "Cut round fruit such as grapes lengthwise into quarters",
+      "Put each part in its own big bowl"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Run the line",
+     "do": [
+      "Slide one tray along",
+      "Put on the part each picture shows",
+      "Stop at the last picture and look for an empty spot"
+     ]
+    },
+    {
+     "name": "Close the line",
+     "do": [
+      "Carry one tray at a time to the table",
+      "Put the bowls and cards back where they live",
+      "Say what happens if the napkin goes on last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 0,
+     "can_dos": [
+      "manufacturing-technology-00-hands-1",
+      "manufacturing-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-010-6",
+   "name": "Exploded Drawing of a Flashlight",
+   "summary": "Take apart a simple flashlight, draw it as an exploded view with a parts list, and have someone rebuild it from your page.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take apart",
+     "do": [
+      "With an adult, choose a twist-apart flashlight with ordinary household batteries, not button cells",
+      "Lay each part on a towel in the order it came off",
+      "Note which way the spring and batteries face"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Line the parts up along one dashed line",
+      "Number each bubble",
+      "Make a list with number, name and quantity"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the page and parts to someone who did not watch",
+      "Stay silent while they build",
+      "Fix the step where they had to undo something"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 10,
+     "can_dos": [
+      "manufacturing-technology-10-head-1",
+      "manufacturing-technology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-010-7",
+   "name": "Loose Bolt Round at Home",
+   "summary": "Tighten the wobbly screws and bolts on your family's chairs and shelves with the right driver, and keep a record of what you touched.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Rock each chair, stool and low shelf with a parent",
+      "Tag each wobble",
+      "Look at the fastener and name it as slotted, cross, hex or nut"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Try the tool for a snug fit with no rocking",
+      "Hold a nut still while you turn the bolt",
+      "Start each thread by fingers"
+     ]
+    },
+    {
+     "name": "Tighten",
+     "do": [
+      "Snug all the fasteners first and then go around again",
+      "Stop if one spins or the wood cracks and tell the parent",
+      "Sit test each chair with the parent and check it again in a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 10,
+     "can_dos": [
+      "manufacturing-technology-10-hands-2",
+      "manufacturing-technology-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-020-6",
+   "name": "Factory in Six Stations",
+   "summary": "Follow one real product through a plant tour or a full factory film and draw its route from raw material to packed box.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a product such as bread, bottles or pencils",
+      "Guess its steps",
+      "Ask a parent to book a public tour or find a complete factory film"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Write what goes in, what changes and what comes out at six stations",
+      "Look for one check that stops bad parts",
+      "Count how many people and machines each has"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use a box for a step, a diamond for a check and a triangle for waiting",
+      "Compare it with your guess",
+      "Explain why the most time may be spent waiting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 20,
+     "can_dos": [
+      "manufacturing-technology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-020-8",
+   "name": "Calipers Against the Coin",
+   "summary": "Measure the same five coins every other day for two weeks and find out how much of the change is really you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Close the jaws and check for zero",
+      "Hold the caliper square to the coin",
+      "Read to the tenth of a millimeter"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Measure five coins in mixed order without looking at old numbers",
+      "Write thickness and width",
+      "Have a partner do the same"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the biggest gap for each coin",
+      "Look up the mint's listed size",
+      "Name one change in grip that made your numbers closer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 20,
+     "can_dos": [
+      "manufacturing-technology-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-020-9",
+   "name": "Two Hundred Gift Tags Line",
+   "summary": "Make matching gift tags for a library sale or a family event with a card template, a hole guide and a check at every step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the standard",
+     "do": [
+      "Make one good sample",
+      "Write length, width and hole position with a two millimeter limit",
+      "Get the organizer's approval with a parent"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Trace and cut from a stiff template",
+      "Use a corner guide so every hole lands alike",
+      "Pass tags in tens and check the first and last"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Remake any outside the limits",
+      "Count good, remade and waste",
+      "Deliver them with the sample on top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 20,
+     "can_dos": [
+      "manufacturing-technology-20-hands-2",
+      "manufacturing-technology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-6",
+   "name": "Is It in Control or Just Lucky",
+   "summary": "Study one process with control charts first and capability second, and say honestly whether it can meet the drawing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trust the gauge",
+     "do": [
+      "Run a gauge study with three people, ten parts and repeats",
+      "Stop if measurement error eats too much of the tolerance"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Plot twenty-five or more subgroups",
+      "Find special causes and remove them",
+      "Do not compute capability while the chart is unstable"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Work out Cp and Cpk against the customer's target, often 1.33 or more",
+      "Explain a centered but wide process and a narrow but shifted one",
+      "Name your next action"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-7",
+   "name": "Shift Plan When Two Call Out",
+   "summary": "Run a shift short of people by changing the plan in the first ten minutes instead of the last hour.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Keep a skills matrix with who may run what",
+      "Mark the bottleneck and the orders due",
+      "Set the work you will not do when short"
+     ]
+    },
+    {
+     "name": "Start",
+     "do": [
+      "Check who is present and any machine locked out",
+      "Protect the bottleneck and breaks",
+      "Tell the planner the new number at once"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare safety, quality, delivery and count by hour",
+      "Hand over one open risk",
+      "Write what would have cut the shortage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-hands-1",
+      "manufacturing-technology-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-8",
+   "name": "A3 on Scrap by Half",
+   "summary": "Lead a team to halve one kind of scrap and prove the gain on a chart that includes the weeks after everyone stopped watching.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the gap in pieces and hours",
+      "Break it down by machine, part and time",
+      "Let the crew find root causes at the machine"
+     ]
+    },
+    {
+     "name": "Do and check",
+     "do": [
+      "Try one countermeasure at a time",
+      "Keep the denominator the same",
+      "Mark start dates on the chart"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Change standard work, training and layered checks",
+      "Compare eight weeks after",
+      "List the idea that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-hands-2",
+      "manufacturing-technology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-9",
+   "name": "Red Tag While Behind",
+   "summary": "Record every decision you make when output is behind and show your crew that a hazard still stops the line.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set lines",
+     "do": [
+      "List the hazards that stop work with no debate",
+      "Tell the crew and your own manager before the pressure comes",
+      "Name a deputy with the same power"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Note the shortage, the hazard, what you did and how many minutes it took",
+      "Include the time you were tempted"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Share one real example a month with the crew",
+      "Fix the hazard that comes back",
+      "Compare near-miss reports on good and bad weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-10",
+   "name": "Layered Audit With Operators",
+   "summary": "Set up short daily checks by leaders at three levels that find drift before the customer or an injury does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick five items tied to past injuries or complaints",
+      "Word each so two people would score it alike",
+      "Test it with operators"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have the team lead check daily, the supervisor weekly and the manager monthly",
+      "Ask why the standard is hard to follow",
+      "Fix small things on the spot"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Chart the misses",
+      "Drop checks that never fail",
+      "Add the one behind your last escape"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-hands-1",
+      "manufacturing-technology-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-070-11",
+   "name": "Process Failure Review Panel",
+   "summary": "Defend a process failure mode analysis before quality, maintenance and an operator who runs the step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "List function, failure, effect and cause for each step",
+      "Score severity, occurrence and detection with your own data",
+      "Put severe effects first whatever the product of scores"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain a low detection score to the operator",
+      "Accept the failure mode they add",
+      "Show which control prevents and which only finds"
+     ]
+    },
+    {
+     "name": "Update",
+     "do": [
+      "Match every high-risk line to the control plan",
+      "Assign dates",
+      "Bring back proof that two actions changed the score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 70,
+     "can_dos": [
+      "manufacturing-technology-70-head-1",
+      "manufacturing-technology-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-6",
+   "name": "Cardboard Cell at Full Scale",
+   "summary": "Build a new workcell in cardboard with its future operators and settle layout, reach and flow before buying steel.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set needs",
+     "do": [
+      "Calculate takt, work content and people",
+      "List part sizes, lifts and utilities",
+      "Draw three layouts that differ and not one with small changes"
+     ]
+    },
+    {
+     "name": "Mock up",
+     "do": [
+      "Tape the floor and build benches and bins",
+      "Have short and tall operators run fifty cycles",
+      "Time walking and mark each blind reach"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Check lifts with the NIOSH equation",
+      "Confirm escape and maintenance access",
+      "Have operators sign the layout they chose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-hands-1",
+      "manufacturing-technology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-7",
+   "name": "Install, Operate, Perform",
+   "summary": "Write and run the installation, operational and performance qualification for one process and defend the evidence.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Turn product needs into process limits",
+      "Set sample size and pass values with a statistician",
+      "Freeze the protocol before the run"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Verify install and calibration",
+      "Challenge the edges of each setting",
+      "Make normal lots with real shifts, material and operators"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Treat every deviation in writing",
+      "Show stability before capability",
+      "Face an auditor's trace from one part back to one setting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-head-1",
+      "manufacturing-technology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-8",
+   "name": "Robot, Fixture or Leave It",
+   "summary": "Compare three ways to do one hard job and recommend automation only if it wins on measured trials.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure today",
+     "do": [
+      "Record cycle, defects, injuries and job rotation",
+      "Ask operators which part should be taken away and which needs their judgment"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Build a better fixture, a lift assist and a robot test with real part variation",
+      "Test vision or AI on known bad parts",
+      "Count recovery time as well as speed"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show cost over the product's life",
+      "Write who may override and how staff will be retrained",
+      "Reject the robot if the fixture does it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-hands-2",
+      "manufacturing-technology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-9",
+   "name": "Line Balance Under Bad Luck",
+   "summary": "Simulate a planned line with breakdowns and uneven cycle times and size its buffers before the layout is final.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Enter cycle spread, changeovers, failures and repair times",
+      "Check it against Little's law and one existing line",
+      "Run many repeats"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Find the true bottleneck",
+      "Move one buffer at a time",
+      "Compare with cutting repair time or changeover"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Give output as a range",
+      "Remove buffers that add delay and no output",
+      "Write the first thing to measure after launch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-hands-1",
+      "manufacturing-technology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-10",
+   "name": "Launch Ramp Beside the Crew",
+   "summary": "Stay with a new line from first saleable part until it is stable and hand it over only when the numbers say so.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set exit rules",
+     "do": [
+      "Write yield, output, open safety actions and trained people needed",
+      "Publish them on the line",
+      "Name who can halt the ramp"
+     ]
+    },
+    {
+     "name": "Ramp",
+     "do": [
+      "Raise rate only after a stable period",
+      "List the top five losses daily with owners",
+      "Let operators change the standard after a proven trial"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Run a week without engineers touching it",
+      "Close or accept each open item",
+      "Return after a month and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-hands-1",
+      "manufacturing-technology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-080-11",
+   "name": "Supplier Process Audit Day",
+   "summary": "Audit a supplier's process by following one shipped lot backward and leave findings they can act on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the control plan and past defects",
+      "Choose the special process with the greatest risk",
+      "Agree on scope, gear and escort"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Choose a part and follow material, settings, gauge records and operator training",
+      "Look at what happens to rejects",
+      "Test whether an AI or vision check is challenged daily"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Give each finding a requirement, evidence and gap",
+      "Separate it from advice",
+      "Verify the fix at the machine and not by email alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 80,
+     "can_dos": [
+      "manufacturing-technology-80-head-1",
+      "manufacturing-technology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-6",
+   "name": "Tier Meeting to Boardroom Trace",
+   "summary": "Connect a plant's yearly goals to one operator's hourly board and remove every measure that helps no decision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "List safety, quality, delivery and cost goals",
+      "Follow each down through areas to a station",
+      "Mark where a measure stops, changes or fights another"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Choose one leading and one result measure for each goal",
+      "Write who acts when it goes red and how fast",
+      "Retire duplicate reports"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask five operators what today's number tells them to do",
+      "Join two shift meetings",
+      "Change what they could not answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-7",
+   "name": "Three Areas, One Constraint",
+   "summary": "Lead three production areas through a demand jump by running them to the plant's true constraint.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Follow orders and queues to the real limit",
+      "Agree with supervisors on its schedule, breaks and quality check before it",
+      "Stop other areas making parts nobody needs"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Meet the supervisors at the constraint daily",
+      "Settle shared labor and maintenance in advance",
+      "Hold injury and overtime limits"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show delivery, stock and cost across all three",
+      "Change bonuses or reports that rewarded local output",
+      "Record what each supervisor led"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-8",
+   "name": "Operator to Technician Ladder",
+   "summary": "Build a paid path that takes operators to maintenance, quality or controls technician by shown skill.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write the tasks each job must do alone",
+      "Find the math, reading and shift barriers",
+      "Get the wage steps approved before you invite anyone"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Give paid hours, a mentor and a real project each term",
+      "Use the plant's machines out of production",
+      "Assess by performance with a second judge"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Report who applies, finishes and moves up by shift and group",
+      "Ask those who left why",
+      "Fix one barrier a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-9",
+   "name": "Supervisor's First Ninety Days",
+   "summary": "Guide a new supervisor through a hard first year with weekly floor walks and one honest review a month.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Agree on three duties they must own and one you will keep for now",
+      "Introduce them to the crew's informal leaders",
+      "Ask how they like bad news"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Let them lead",
+      "Ask what they see, what is normal and what they will do",
+      "Correct in private and back them in public"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Rehearse the first discipline talk and the first safety stop",
+      "Review overtime and their own rest",
+      "Have the crew rate support at six and twelve months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-heart-1",
+      "manufacturing-technology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-10",
+   "name": "Plant Shutdown Readiness Review",
+   "summary": "Judge whether several areas are ready for a major shutdown and refuse the date if the work cannot be controlled.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Review scope, critical parts, permits, contractor training, isolation plans and restart tests",
+      "Have each supervisor show evidence and not a green box"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Visit the three riskiest jobs from outside their barriers",
+      "Look for work that overlaps above, beside or on the same energy",
+      "Name who controls the whole"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say go, go with conditions or no",
+      "Publish the reason",
+      "Compare injuries, delay and restart defects with your judgment afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-hands-1",
+      "manufacturing-technology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-090-11",
+   "name": "Trade Places Supervisor Exchange",
+   "summary": "Swap supervisors between two areas for a week and turn what outsiders notice into two plant-wide changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Choose a shared question such as late changeovers or near misses",
+      "Brief them on area hazards",
+      "Keep the home supervisor on call for restricted work"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Have each write ten things they cannot understand",
+      "Join every shift",
+      "Ask operators what happened to their last three ideas"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Hear both reports together",
+      "Choose two practices to test in the other area",
+      "Have the visiting supervisor return to see the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 90,
+     "can_dos": [
+      "manufacturing-technology-90-hands-1",
+      "manufacturing-technology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-6",
+   "name": "Production System on One Wall",
+   "summary": "Design a complete production system for a new plant and show how product, flow, quality, people and learning fit together.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set principles",
+     "do": [
+      "List customer promise, volume, variety and limits on harm",
+      "Choose make-to-stock or make-to-order for each family",
+      "Show which trade-offs you accept"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Draw material and information flow, pull rules, quality response, maintenance, staffing and training",
+      "Size it with queue models and demand swings"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have operators, suppliers and a rival-minded expert attack one hard week",
+      "Revise",
+      "Write which rule may never be changed for speed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-hands-1",
+      "manufacturing-technology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-7",
+   "name": "Research Paper to Pilot Cell",
+   "summary": "Take one finding from manufacturing research and prove or disprove it in a new product's pilot cell.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Choose a paper on scheduling, human and robot teams or inspection",
+      "List its assumptions",
+      "Mark which your plant breaks"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Write the prediction and failure limit first",
+      "Run with matched shifts and include setup and training time",
+      "Have someone outside the project analyze it"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Teach the result, good or bad",
+      "Send methods to a peer group",
+      "Use it, adapt it or drop it with a reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-head-1",
+      "manufacturing-technology-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-8",
+   "name": "Plant Leaders' Problem Studio",
+   "summary": "Train plant leaders at a live problem until they can coach others without giving the answer.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Bring leaders from different plants to one real delivery, injury or quality problem",
+      "Get the host crew's agreement",
+      "Bar slides from the first day"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask for facts seen by their own eyes",
+      "Have them write target, obstacle and next test",
+      "Stop them when they skip the operator"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Watch each coach a supervisor through three cycles",
+      "Get the supervisor's view",
+      "Visit the leader's own plant after half a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-9",
+   "name": "Good Work Standard for Automation",
+   "summary": "Write the standard every automation project in the company must meet for safety, pace, skill and say.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Visit three automated jobs",
+      "Measure pace control, lifting, monitoring load, noise and time alone",
+      "Ask what skill was lost and what was gained"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Require a risk assessment, operator seat in design, a person's right to stop and a retraining plan with pay",
+      "Set the evidence for each"
+     ]
+    },
+    {
+     "name": "Enforce",
+     "do": [
+      "Review a live project and send it back if it fails",
+      "Publish injuries and job changes after a year",
+      "Revise with worker representatives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-heart-1",
+      "manufacturing-technology-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-10",
+   "name": "Failed Launch Case Class",
+   "summary": "Write a teaching case about a production launch that failed and use it to train process designers and plant leaders.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Get permission and first-hand accounts from operator, engineer and leader",
+      "Build a dated chain of decisions",
+      "Keep apart what was known then and later"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "End at the point of choice",
+      "Include raw yield, staffing and test data with one weak number hidden in plain sight",
+      "Prepare a teaching note"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have groups commit to launch, delay or redesign",
+      "Reveal the result",
+      "Ask each person to name the sign they will now act on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-hands-2",
+      "manufacturing-technology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-manufacturing-technology-100-11",
+   "name": "Gemba Month in Four Plants",
+   "summary": "Study the same process in four plants and design one system that keeps what each does best.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one process and matching measures",
+      "Ask each plant to pick a host operator",
+      "Correct for volume, product and age before you compare"
+     ]
+    },
+    {
+     "name": "See",
+     "do": [
+      "Spend full shifts including nights",
+      "Draw what happens and not what the manual says",
+      "Note injuries, waiting, workarounds and pride"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Bring the four hosts together to write shared rules and local choices",
+      "Test in the weakest and strongest plant",
+      "Let either stop a rule that harms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "manufacturing-technology",
+     "rung": 100,
+     "can_dos": [
+      "manufacturing-technology-100-hands-1",
+      "manufacturing-technology-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

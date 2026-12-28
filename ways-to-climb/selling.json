@@ -1,0 +1,280 @@
+{
+ "ladder": "selling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-selling-listens-first-1",
+   "name": "Feature or Benefit Deck",
+   "summary": "The learner makes a deck of cards about three things they sell or could sell, with features on some cards and benefits on others, and uses it for a sorting game. At the end there is a chart for one item that shows how the same feature turns into a different benefit for three different buyers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the difference and make the deck",
+     "do": [
+      "Write the two meanings on one card: a feature is what the item is or has, a benefit is what it does for this buyer",
+      "Pick three things you sell or could sell and write four feature cards for each",
+      "For every feature, write a benefit card that finishes the sentence: so you can"
+     ]
+    },
+    {
+     "name": "Play the sorting game",
+     "do": [
+      "Shuffle the deck and have the family sort the cards into features and benefits",
+      "Match each feature to its benefit, and fix any card that people argue about",
+      "Ask each player which benefit would matter most to them, and notice that the answers differ"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the three-buyer chart",
+     "do": [
+      "Choose one item and three different buyers, such as a grandparent, a small child and a busy neighbor",
+      "Make a chart with one feature and the benefit it gives each of the three buyers",
+      "Use the chart to explain the difference between a feature and a benefit to someone who was not in the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "listens-first",
+     "can_dos": [
+      "selling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-selling-listens-first-3",
+   "name": "Book Swap Matchmaker",
+   "summary": "The learner runs a free swap table of outgrown books, games or toys for families they know, and acts as the matchmaker who asks each visitor what they are looking for before suggesting anything. At the end the table has been run once and there is a match log, with the times the learner said nothing here fits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect and get to know the stock",
+     "do": [
+      "Collect outgrown books, games or toys from your own home and from families you know",
+      "Look through every item and note who it would suit and who it would not",
+      "Agree with a parent on a place and time, such as a family gathering or a club meeting"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ask, listen and match",
+     "do": [
+      "Ask each visitor two or three open questions about who the item is for and what they like",
+      "Repeat back what you heard before you suggest anything",
+      "Suggest one or two items and give only the reasons that fit what they told you",
+      "When nothing fits, say so plainly and suggest something else or nothing at all"
+     ]
+    },
+    {
+     "name": "Count the matches and the honest no's",
+     "do": [
+      "Keep a log of each visitor: what they wanted, what you suggested and whether it fit",
+      "Count how many times you told someone that nothing fit",
+      "Show the log to a parent and tell the story of one honest no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "listens-first",
+     "can_dos": [
+      "selling-2-hands-1",
+      "selling-2-hands-2",
+      "selling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-selling-listens-first-4",
+   "name": "Watch a Good Seller",
+   "summary": "The learner goes with a parent to a local market or a row of small shops as a real buyer with a real need, and studies how different sellers treat them. At the end there is a field report on who asked questions, who just talked, and what a seller said about telling a buyer no.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to shop",
+     "do": [
+      "Choose something the family really needs to buy, such as a gift or a piece of sports gear",
+      "Write down what you need it for, so you can tell if a seller finds out",
+      "Make a count sheet with three columns: questions asked, features told, benefits for me"
+     ]
+    },
+    {
+     "name": "Visit three sellers",
+     "do": [
+      "With a parent, ask three different sellers for help finding the thing you need",
+      "After each one, step away and fill in the count sheet",
+      "Note whether any seller told you their item was not right for you"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Interview one seller",
+     "do": [
+      "With a parent, ask one seller who is not busy, or a neighbor who sells for a living, if they have five minutes",
+      "Ask what they try to find out from a buyer first",
+      "Ask about a time they told a buyer not to buy, and what happened next"
+     ]
+    },
+    {
+     "name": "Write the field report",
+     "do": [
+      "Write one page on which seller you trusted most and why",
+      "Give one feature and one benefit you heard, and say which is which",
+      "Tell the family when you would tell a buyer that your own item does not fit them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "listens-first",
+     "can_dos": [
+      "selling-2-head-1",
+      "selling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-selling-asks-and-accepts-the-answer-1",
+   "name": "Pressure Tactic Spotter File",
+   "summary": "The learner collects real sales messages from flyers, catalogs, shop signs and saved letters, marks every pressure tactic and rewrites each one honestly. At the end there is a spotter file with at least eight marked examples and an honest version of each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four tactics",
+     "do": [
+      "Write a card for each tactic: a made-up deadline, guilt, flattery, and everyone else bought one",
+      "For each card, write why it pushes a buyer to decide before they are ready"
+     ]
+    },
+    {
+     "name": "Collect real examples",
+     "do": [
+      "Gather at least eight sales messages from flyers, catalogs, shop signs or letters the family has kept",
+      "Ask a parent to help you pick out any from the family's email or texts, so you do not open messages on your own"
+     ]
+    },
+    {
+     "name": "Mark and rewrite",
+     "do": [
+      "Mark each pressure tactic and write which of the four it is",
+      "Rewrite each message so it gives the buyer true facts and time to decide",
+      "Keep one message that uses no pressure at all and say what makes it fair"
+     ]
+    },
+    {
+     "name": "Teach the family to spot them",
+     "do": [
+      "Show the file to the family and read out two messages without saying which tactic they use",
+      "Let the family guess, then explain why an honest seller does not use that tactic"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "asks-and-accepts-the-answer",
+     "can_dos": [
+      "selling-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-selling-asks-and-accepts-the-answer-2",
+   "name": "Weekly Buyer Worry Drill",
+   "summary": "Once a week for a few weeks the family plays buyers with real worries about something the learner sells, and the learner answers each worry with facts and then asks for the sale in plain words. At the end there is a worry-and-answer sheet for the item that has been tested in every drill.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List the worries",
+     "do": [
+      "Pick one real thing you sell or could sell",
+      "Write the four kinds of worry a buyer might have: price, need, timing and trust",
+      "Under each, write the exact question a buyer might ask"
+     ]
+    },
+    {
+     "name": "Write true answers",
+     "do": [
+      "Write a short, true answer to each worry, using only facts you have checked",
+      "Where the honest answer is that the item is not right for them, write that down too",
+      "Write the plain words you will use to ask, such as: would you like one"
+     ]
+    },
+    {
+     "name": "Drill once a week",
+     "do": [
+      "Each week ask a family member to play a buyer with one of the worries",
+      "Answer with facts, then ask for the sale once",
+      "After each drill, fix any answer that sounded unsure or untrue"
+     ]
+    },
+    {
+     "name": "Show the finished sheet",
+     "do": [
+      "Do one last drill with every worry in a row while a parent watches",
+      "Explain to the parent which answer changed most over the weeks and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "asks-and-accepts-the-answer",
+     "can_dos": [
+      "selling-3-head-1",
+      "selling-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-selling-asks-and-accepts-the-answer-4",
+   "name": "Listen for the Pressure",
+   "summary": "The learner goes with a parent to a busy market or shopping street as a real shopper for something the family needs, and listens for how sellers answer worries and whether any of them use pressure. At the end there is a field sheet that sorts what sellers said into fair answers and pressure tactics.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the trip",
+     "do": [
+      "Choose with a parent one real thing the family needs to buy",
+      "Write down the worries you really have about it, such as price or whether it will last",
+      "Make a field sheet with two columns: fair answer and pressure"
+     ]
+    },
+    {
+     "name": "Ask sellers real questions",
+     "do": [
+      "With the parent beside you, ask two or three sellers your real worries",
+      "Listen to each answer without buying anything you had not planned to buy",
+      "Step away after each one and write down what was said"
+     ]
+    },
+    {
+     "name": "Sort and report",
+     "do": [
+      "Put each thing a seller said in the fair or pressure column, and name any tactic",
+      "Tell the family which seller you would go back to and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "selling",
+     "rung": "asks-and-accepts-the-answer",
+     "can_dos": [
+      "selling-3-head-1",
+      "selling-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

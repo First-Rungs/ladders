@@ -1,0 +1,2057 @@
+{
+ "ladder": "teaching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-teaching-000-5",
+   "name": "Calm Teacher Challenge",
+   "summary": "The learner practices staying kind while someone gets a simple task wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and wait",
+     "do": [
+      "Teach a card trick or knot",
+      "Count to five before helping"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Name what was right each time",
+      "Tell when you felt impatient"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-heart-1",
+      "teaching-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-000-1",
+   "name": "Step Cards for My Trick",
+   "summary": "The learner picks something they can already do, like a knot, a card trick or a paper fold, and draws it as a short set of numbered step cards. Then they use the cards to teach it to someone at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Break it into steps",
+     "do": [
+      "Pick one thing you can do well, like tying a bow, a card trick or folding a paper hat",
+      "Do it very slowly and say out loud each thing your hands do",
+      "Write the steps in order, no more than six"
+     ]
+    },
+    {
+     "name": "Draw the step cards",
+     "do": [
+      "Draw one picture for each step on its own card and number it",
+      "Check the cards by following them yourself without thinking ahead"
+     ]
+    },
+    {
+     "name": "Teach it with your cards",
+     "do": [
+      "Show a family member the trick slowly, one card at a time",
+      "Hand it over and let them try it themselves while you watch",
+      "Fix any card that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-head-1",
+      "teaching-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-000-2",
+   "name": "Weekly Family Teach Swap",
+   "summary": "For a few weeks, the learner teaches one family member one small thing each week, like a whistle, a card shuffle or a hand-clap rhythm, and learns one thing back. A swap chart on the fridge shows who taught what.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the swap",
+     "do": [
+      "Make a chart with each family member's name and a box for each week",
+      "List five small things you could teach someone"
+     ]
+    },
+    {
+     "name": "Teach one thing a week",
+     "do": [
+      "Each week, show one person your thing slowly and then let them try",
+      "When they get it wrong, take a breath and show that step again kindly",
+      "Write it on the chart when they can do it"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Teach your favorite thing one more time while a grown-up watches",
+      "Tell them what you did when your learner got stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-hands-1",
+      "teaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-1",
+   "name": "Show Me Back Game Night",
+   "summary": "The family holds a game night where each person teaches a quick skill, and a learner only counts as having it when they can do it alone with no hints. The learner runs the check sheet and spots who really learned it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the night",
+     "do": [
+      "Ask everyone to pick a skill they can teach in five minutes",
+      "Make a check sheet: a tick next to a learner's name only when they do it alone with no hints"
+     ]
+    },
+    {
+     "name": "Teach and check",
+     "do": [
+      "Teach your own skill, then ask your learner to show it back with no help",
+      "If they miss a step, help with just that step and have them try again",
+      "Note who nodded along but could not do it alone"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Tell the family the difference you saw between nodding and doing it alone",
+      "Name the teaching move that got the most people to do it alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-head-1",
+      "teaching-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-2",
+   "name": "Nod or Know Detective",
+   "summary": "The learner teaches the same paper fold to three people, then checks the next day whether each one can still do it alone. They keep a detective notebook of the clues that show someone truly understood.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Teach three learners",
+     "do": [
+      "Teach a paper boat or paper cup fold to three different people",
+      "Write down whether each one said 'got it' or showed you they got it"
+     ]
+    },
+    {
+     "name": "The next-day check",
+     "do": [
+      "The next day, ask each person to make it alone while you only watch",
+      "Write down the exact step where anyone got stuck",
+      "Re-teach just that step and have them try once more"
+     ]
+    },
+    {
+     "name": "Share your clues",
+     "do": [
+      "Show a grown-up your notebook and the clues that someone was only nodding along",
+      "Explain which check worked best: watching them do it, or having them explain it back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-head-1",
+      "teaching-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-3",
+   "name": "Listen First Helper Weeks",
+   "summary": "For a few weeks, whenever a brother, sister or friend at home asks for help with something, the learner asks 'what part is hard?' and listens before saying anything else. Then they help with that part and have the person explain it back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Write the rule on a card: ask what is hard, then listen until they stop",
+      "Practice with a grown-up who pretends to be stuck and talks for a while"
+     ]
+    },
+    {
+     "name": "Help for real",
+     "do": [
+      "Each time you help someone, ask what part is hard and listen first",
+      "Help only with that part, then ask them to show or tell it back to you",
+      "Make a count of how many times you listened all the way to the end"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Tell a grown-up about one time listening first changed how you helped",
+      "Ask someone you helped whether they felt heard, and share their answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-heart-1",
+      "teaching-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-5",
+   "name": "Phone Skill for a Grandparent",
+   "summary": "The learner helps a grandparent or older relative learn one thing on their phone they have asked about, like sending a photo. A week later, the learner checks whether they can do it alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what is hard",
+     "do": [
+      "Ask your grandparent which phone job they find hard and listen until they finish",
+      "Write down the exact steps you use to do that job"
+     ]
+    },
+    {
+     "name": "Teach and show back",
+     "do": [
+      "Show the steps slowly while they hold the phone",
+      "Ask them to do it again on their own while you only watch",
+      "Help with just the step they missed, then let them try again"
+     ]
+    },
+    {
+     "name": "The week-later check",
+     "do": [
+      "A week later, ask them to do it alone with no hints while a parent watches",
+      "Tell your parent whether they had really learned it or had only nodded along, and how you could tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-head-1",
+      "teaching-05-hands-1",
+      "teaching-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-1",
+      "teaching-a-skill-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-000-6",
+   "name": "My Turn, Our Turn, Tower",
+   "summary": "Teach a grown-up or friend to build a big-block tower by showing it, building it together and then letting them do it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "My turn",
+     "do": [
+      "Put three or four big blocks in a row",
+      "Build the tower slowly while your learner only watches",
+      "Say \"big one first\""
+     ]
+    },
+    {
+     "name": "Our turn",
+     "do": [
+      "Build it again with one block each",
+      "Wait for them to pick"
+     ]
+    },
+    {
+     "name": "Your turn",
+     "do": [
+      "Sit on your hands while they try",
+      "If it falls, smile and say \"try again\"",
+      "Show only the part they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-hands-1",
+      "teaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-000-7",
+   "name": "Hands Behind Your Back Coach",
+   "summary": "Teach a paper plane or paper hat using words and one slow demonstration, without touching your learner's paper.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Make it yourself",
+      "Count the folds",
+      "Draw or say each step in order, such as \"corner to the middle line\""
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show the whole thing once slowly",
+      "Give your learner fresh paper",
+      "Keep your hands behind your back while they fold"
+     ]
+    },
+    {
+     "name": "Fix words",
+     "do": [
+      "When they get stuck, say the step a new way and point on your own paper",
+      "Never sigh or grab"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have them make another while you stay quiet",
+      "A grown-up checks that it opens, folds or flies as it should"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-head-1",
+      "teaching-00-hands-1",
+      "teaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-6",
+   "name": "Three-Person Teaching Chain",
+   "summary": "Teach one person a skill, have them teach the next, and see which step got lost along the way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Choose something short, such as a hand-clap rhythm or napkin fold",
+      "Teach the first person until they can do it with no help from you"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Go out of hearing while they teach the second person",
+      "Have the second teach a third in the same way"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Watch the last person do it",
+      "Find the step that changed or vanished",
+      "Ask each person what they thought it was"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Teach that one step again in clearer words",
+      "Run the chain once more and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-head-1",
+      "teaching-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-005-7",
+   "name": "Stuck Step Spotter's Sheet",
+   "summary": "Teach the same small skill to three people and mark where each one gets stuck, so that you can teach the next one better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Draw the steps of a skill you know, such as a card shuffle or shoe bow, one picture a step",
+      "Do it yourself from the pictures to be sure none is missing"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Teach one person",
+      "Ask them to do it alone",
+      "Put a dot beside any step they miss, even if they said \"I get it\""
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Say \"what was hard about that bit?\" and wait while you count to five",
+      "Write or draw their answer"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "After the third person look for the step with most dots",
+      "Make up a better way to show it and try it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 5,
+     "can_dos": [
+      "teaching-05-head-1",
+      "teaching-05-hands-1",
+      "teaching-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-015-6",
+   "name": "Ten-Minute Station Leader",
+   "summary": "Run one ten-minute activity station for a club, class or camp group while the adult in charge runs the session nearby.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "With the adult, choose one skill, a group of no more than six and a place in sight",
+      "Write the first sentence you will say"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Lay out everything beforehand",
+      "Do the activity yourself with a timer",
+      "Make an easier start and an extra challenge"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Show it in under a minute",
+      "Get everyone doing it",
+      "Walk around and look at hands before faces"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have each person show one result",
+      "Ask the adult for one thing that worked and one to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 15,
+     "can_dos": [
+      "teaching-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-015-7",
+   "name": "Name It, Next It Notebook",
+   "summary": "Practice feedback for three weeks until every comment names one real strength and one thing to try next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Turn \"good job\" into what you saw, such as \"you kept the same beat in all four lines\"",
+      "Turn \"you rushed\" into \"next time count two before you turn\""
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Ask an adult for sample drawings, stories or videos that may be shared",
+      "Write two comments for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Read a comment to someone",
+      "Can they point to the exact place and say what to try? Rewrite it if they cannot"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Give five comments at a club while the adult listens",
+      "Have them mark any that were vague or gave more than one next step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 15,
+     "can_dos": [
+      "teaching-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-015-8",
+   "name": "Three Doors Into One Game",
+   "summary": "Redesign a group game so that a shy, new or struggling person can join in from the start without being pointed out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Pick a game your group plays",
+      "List where someone could feel lost, such as fast rules, reading aloud or picking teams"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Make three ways in, such as watch then join, work with a partner or keep score",
+      "Offer them to everyone at once"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Try it with family",
+      "Let one person secretly play someone who does not want to talk",
+      "See whether anyone calls attention to them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain your changes to the adult in charge",
+      "Use them if the adult agrees and ask privately how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 15,
+     "can_dos": [
+      "teaching-15-heart-1",
+      "teaching-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-015-9",
+   "name": "Fast, Slow and Stuck Cards",
+   "summary": "Show an adult leader that you can plan one activity for people who finish early, need longer or cannot begin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think",
+     "do": [
+      "Write four fair reasons people learn at different speeds, such as past practice, language, sight or a tired day",
+      "Say which ones you have felt yourself"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "For one activity, write a hint for the stuck, a middle check and a deeper task for the fast",
+      "Make the deeper task more interesting, not just more"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have family draw a card saying how they will behave",
+      "Run the activity and give each what they need"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Tell the leader why you did not say \"the slow ones\"",
+      "Adjust one card they think would not work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 15,
+     "can_dos": [
+      "teaching-15-head-1",
+      "teaching-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-015-10",
+   "name": "Watch the Coach, Not the Ball",
+   "summary": "Sit in on a practice, class or story hour with permission and record how a good leader helps different people at once.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "With a parent, ask the leader where you may sit and what you may write",
+      "Use no names"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Every five minutes note what the leader is doing, how long they talk and whom they go to next",
+      "Mark the moments when nobody is waiting"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Copy down three pieces of feedback",
+      "Mark the strength and the next step in each"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Thank the leader",
+      "Ask how they knew who needed help",
+      "Choose one habit to copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 15,
+     "can_dos": [
+      "teaching-15-head-1",
+      "teaching-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-6",
+   "name": "Same Wrong Answer, Four Ages",
+   "summary": "Explain how thinking changes across four ages in one topic and show how a lesson must change with it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use published student work or video on one idea, such as fractions or evaporation",
+      "Choose samples from four grade bands"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Describe the reasoning before calling it wrong",
+      "Connect it to working memory, language, prior ideas or social development"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Draft the first ten minutes for each age",
+      "State what stays the same and what must change"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an experienced teacher challenge any claim that rests only on age",
+      "Replace it with evidence from the samples"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-7",
+   "name": "Accommodation or Modification Bench",
+   "summary": "Read three sample plans and turn every support into something you would actually do in one lesson.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Use invented IEP and 504 plans",
+      "Label which supports change how a learner gets in and which change what is expected"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write one lesson with extra time, text-to-speech, reduced clutter or changed goals exactly where the plan calls for them",
+      "Mark the minute when each is used"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Make sure that support is given without announcing it",
+      "Find any plan item you skipped because it was awkward"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a special educator question you",
+      "Correct the terms and the lesson"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-8",
+   "name": "Ten Hours With a Coding Sheet",
+   "summary": "Observe expert teachers for ten hours with one narrow question at a time and choose a technique worth trying.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Get permission from the school",
+      "Learn its visitor and privacy rules",
+      "Choose questions such as who speaks, how long the wait is and what happens after a wrong answer"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write times and exact teacher words",
+      "Keep judgments in a second column",
+      "Use no student names"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Ask each teacher what they noticed that you did not",
+      "Look for the plan behind the move"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Describe one technique in steps with the condition where it works",
+      "Have the teacher correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-9",
+   "name": "Wait Time, Tried Twice",
+   "summary": "Try one observed technique in two supervised lessons and compare what learners did before and after.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "With your supervising teacher, choose a move such as three to five seconds of wait time",
+      "Count responses, length and who answers"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use it in a real lesson under supervision",
+      "Have the teacher keep count without names"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Find where you filled the silence",
+      "Adjust the question and try once more"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put the two counts side by side",
+      "Say what else could explain the difference and what your teacher saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-hands-1",
+      "teaching-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-10",
+   "name": "Who Gets Called On",
+   "summary": "Track your own patterns with learners for three weeks and change one that treats some people unfairly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Write whom you think you call on, praise, correct and help",
+      "Seal it"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Have an observer map several practice or supervised lessons, by seat and not name",
+      "Include wait time and kind of question"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Look for patterns by seat, language, gender or behavior with your mentor",
+      "Name the belief that might drive one"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Use a fair routine for two weeks",
+      "Count again and ask learners through an approved form how it feels"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-060-11",
+   "name": "New-to-English Science Station",
+   "summary": "Give a school or teaching center one grade-level lesson that learners still gaining English can enter without being given baby work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a real lesson with a demanding idea",
+      "List its key words, sentence patterns and background knowledge"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Add a demonstration, picture glossary, sentence starters, partner talk and home-language thinking",
+      "Keep the idea at full strength"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a language teacher and an adult learner of English try it",
+      "Ask what helped and what felt childish"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Revise it with notes on when to remove each support",
+      "Hand it to a supervising teacher for use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 60,
+     "can_dos": [
+      "teaching-60-head-2",
+      "teaching-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-6",
+   "name": "License Exam Error Map",
+   "summary": "Prepare for your state's required exams by working from what your mistakes show, until two full practice sets pass.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Confirm",
+     "do": [
+      "Use the state education department's page for your subject and level",
+      "List each test, passing score and test-day rule"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Take one timed set",
+      "Label misses as content, reading of the question, teaching knowledge or time"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Spend most time on the two largest groups",
+      "Explain answers aloud",
+      "Return to missed items after gaps"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Clear two unseen practice sets with a margin",
+      "Take the exams and file the official result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-7",
+   "name": "Assessment Blueprint, Then Questions",
+   "summary": "Design a unit assessment from a blueprint so that every point can be traced to what was taught.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Put goals down the side and kinds of thinking across the top",
+      "Share the points by importance, not ease of writing"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Include short, open and performance tasks",
+      "Write the key, rubric and a likely wrong idea for each question"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have your mentor teacher and two colleagues take it",
+      "Remove clues, tricks and needless reading"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "After your class takes it, study each question's results",
+      "Plan what to reteach and which question to throw out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-8",
+   "name": "Ninety Seconds of Hard Feedback",
+   "summary": "Take one tough piece of feedback after each of three lessons and make its change visible in the next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear",
+     "do": [
+      "Let your mentor teacher speak for ninety seconds",
+      "Repeat the point in your own words",
+      "Ask for the evidence, not reassurance"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Turn it into one action at one moment, such as checking three desks before helping one",
+      "Write what learners should do differently because of it"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Tell the mentor when to look",
+      "Do the action",
+      "Have them record what learners did"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put the three rounds on one page",
+      "Ask whether the change is now a habit or still a performance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-9",
+   "name": "Full Load, Eight-Week Handover",
+   "summary": "Take over a mentor teacher's classes step by step, teach the full load for weeks and hand them back ready to continue.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the curriculum, plans for learners who need support, routines and emergency procedures",
+      "Agree when each class passes to you"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Plan units before lessons",
+      "Submit plans early",
+      "Keep grading to a time that leaves you sleep"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Use weekly evidence to change pace and groups",
+      "Meet the mentor daily with one question"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Hand over grades, what each class can do, unfinished work and contacts made",
+      "Get the final assessment against the program's standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-hands-1",
+      "teaching-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-10",
+   "name": "Two-Page Learner Context Study",
+   "summary": "Learn what your placement community offers and needs, and let it change one unit you are about to teach.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Use public data, the school's family events and staff knowledge",
+      "Visit a library or community place open to all with a colleague"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask families and learners, through the school's approved channels, what they are proud of and what gets in the way of schoolwork",
+      "Keep names and private stories out of your notes"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Put one local strength into the unit",
+      "Remove one hidden cost or assumption"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain the choice to your mentor teacher",
+      "Compare who took part before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-hands-1",
+      "teaching-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-070-11",
+   "name": "Shared Lesson for the Next Cohort",
+   "summary": "Leave student teachers who follow you one tested lesson, with its failures marked, that they could teach tomorrow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a lesson you have taught at least twice and changed because of learners' work",
+      "Keep the learners' work that made you change it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give goal, timing, questions, expected wrong ideas, supports, materials and a check",
+      "Explain why you made each change"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Remove names and private details",
+      "Replace learners' work with your own copies unless permission is written"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have a classmate teach from it cold",
+      "Mark each question they had",
+      "Revise it and have your mentor teacher approve it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 70,
+     "can_dos": [
+      "teaching-70-hands-1",
+      "teaching-70-hands-2",
+      "teaching-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-080-6",
+   "name": "Year on One Wall",
+   "summary": "Map a full year's units, checks and return visits on one page before the first week begins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Name the few big ideas",
+      "Set real teaching days after tests, trips and holidays",
+      "Leave at least a tenth unplanned"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Place units by what depends on what",
+      "Return to each important skill at least three times"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Put in quick checks and larger tasks",
+      "Design accommodations and access in from the start, not as later fixes"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the teachers of the year before and after find gaps and repeats",
+      "Revise it each term from evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 80,
+     "can_dos": [
+      "teaching-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-080-8",
+   "name": "Good News First Contact Cycle",
+   "summary": "Make useful contact with every family twice in a term, with the first message about something their learner did well.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List families, preferred language and channel",
+      "Schedule five a day",
+      "Use only the school's system"
+     ]
+    },
+    {
+     "name": "Contact",
+     "do": [
+      "Name one exact strength",
+      "Ask what the family sees at home",
+      "Write any promise down"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Bring real concerns early, with evidence, a plan and a question",
+      "Include counselors or specialists where needed"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "See who has not been reached and why",
+      "Try another time, interpreter or channel before calling anyone \"hard to reach\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 80,
+     "can_dos": [
+      "teaching-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-080-9",
+   "name": "Belonging Survey, Read Honestly",
+   "summary": "Use a short approved class survey and an outside observer to find who does not yet feel able to take risks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With the school's approval, use three clear questions, such as \"When I make a mistake here, I can still learn from it\"",
+      "Keep it anonymous"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Have a colleague note who speaks, who is interrupted and what happens to wrong answers",
+      "Ask for examples, not a score"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose one change, such as private thinking time or model errors",
+      "Tell the class what you heard from them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat both after six weeks",
+      "Show the colleague what improved and for whom it did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 80,
+     "can_dos": [
+      "teaching-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-080-10",
+   "name": "Support Team Case Table",
+   "summary": "Bring one learner's puzzle to colleagues, counselors and specialists and leave with a plan that fits real lessons.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect dated work, attendance, what has been tried and the learner's own view",
+      "Share only what each person is allowed to know"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Describe strengths first",
+      "Keep facts apart from theories",
+      "Choose one or two supports"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Write exactly when each support happens and who does it",
+      "Explain it to the learner with respect"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look at evidence after four weeks",
+      "Keep, change or refer",
+      "Make sure the family is included as rules require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 80,
+     "can_dos": [
+      "teaching-80-hands-2",
+      "teaching-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-080-11",
+   "name": "Neighbor Classroom Exchange",
+   "summary": "Trade four visits with another teacher and rebuild one unit because of what you saw in their room.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pair",
+     "do": [
+      "Choose someone who teaches differently",
+      "Agree on one question each and rules on privacy"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Watch learners more than the teacher",
+      "Copy tasks and exact questions",
+      "Note who is thinking"
+     ]
+    },
+    {
+     "name": "Borrow",
+     "do": [
+      "Change one task, assessment or accommodation",
+      "Invite the colleague back to see it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use learners' work from before and after",
+      "Tell the colleague what failed when moved into your room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 80,
+     "can_dos": [
+      "teaching-80-hands-1",
+      "teaching-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-6",
+   "name": "Gain, Gap or Different Test",
+   "summary": "Analyze two years of learner evidence and write a careful account of what your teaching did and did not cause.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use approved, de-identified results, work samples and attendance",
+      "Confirm that the measures match in content and difficulty"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at growth and not only end scores",
+      "Break results down by starting point and group",
+      "Include people who left"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Test rival causes, such as extra tutoring, a new cohort or an easier test",
+      "Link one gain to a dated change in teaching"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a data-wise colleague attack the claim",
+      "Write what you will repeat, stop and still do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-7",
+   "name": "First-Year Teacher's Trusted Ear",
+   "summary": "Mentor one new teacher through a year, moving from help that saves the day to questions they can ask without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Keep mentoring apart from evaluation",
+      "Settle privacy, meeting time and the first need, however small"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch for one thing the new teacher chose",
+      "Bring exact evidence",
+      "Ask before advising"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Rehearse the next move together",
+      "Teach a lesson for them only if it leads to one they teach"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Compare early and late lessons",
+      "Have the teacher choose the next goal and plan it alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-8",
+   "name": "One Course, Four Classrooms",
+   "summary": "Lead colleagues to repair a shared course using common tasks and learners' work instead of opinion.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose the part where results are weakest",
+      "Write three common goals and one shared task"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Bring anonymous work",
+      "Mark it alone, then compare",
+      "Settle what \"good\" looks like before discussing teaching"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Have each person teach one agreed change in their own style",
+      "Collect the same evidence"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep what helped across rooms",
+      "Put it in the course with notes on where it did not work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-9",
+   "name": "Video Mirror Every Other Friday",
+   "summary": "Study your own teaching on film twice a month for a term and show one habit changed for good.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Clear",
+     "do": [
+      "Get the school's and families' permission",
+      "Frame only what you need",
+      "Store and delete it under school rules"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Once with no sound, once for questions and once for one learner's whole experience",
+      "Write facts before feelings each time"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Choose one measure, such as talk time or follow-up questions",
+      "Practice the replacement before the next lesson"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a colleague count an unannounced lesson late in the term",
+      "Compare it with your belief and the first film"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-10",
+   "name": "Observation Notes, Judge the Judge",
+   "summary": "Have an expert mentor assess how well you observe and give feedback, not how well you teach.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "With two others, view the same approved lesson film",
+      "Write evidence only",
+      "Compare what each missed or assumed"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Hold a ten-minute feedback talk with a colleague acting as the teacher",
+      "Ask, share one piece of evidence and agree on one practice"
+     ]
+    },
+    {
+     "name": "Receive",
+     "do": [
+      "Let the expert score accuracy, listening, usefulness and who did the thinking",
+      "Ask for the moment behind the lowest mark"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do another film and talk",
+      "Show which mark improved and what you still tend to overlook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-hands-1",
+      "teaching-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-090-11",
+   "name": "Learning Walk With No Clipboard Scores",
+   "summary": "Plan and lead a morning in which teachers visit one another's rooms to answer a shared question about learning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose a question such as \"What do learners do when stuck?\"",
+      "Promise that no one is rated and get each host's consent"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Visit five rooms for ten minutes",
+      "Talk quietly to learners if hosts agree",
+      "Write what they do and say"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put the evidence into patterns with no teacher names",
+      "Look for a strength to spread before a gap"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Have the group choose one experiment and return date",
+      "Thank the hosts and tell them what was learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 90,
+     "can_dos": [
+      "teaching-90-hands-2",
+      "teaching-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-6",
+   "name": "Study Quality Tribunal",
+   "summary": "Judge five studies behind a popular teaching practice and defend a recommendation before colleagues who favor it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find the original studies, one review and one failed replication",
+      "Include work outside the practice's own promoters"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check comparison group, starting differences, effect size, outcome made by the researchers, dropouts and cost",
+      "Rate your trust in each before reading its conclusion again"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Compare those learners, teachers and hours with your setting",
+      "Say what must be true for it to transfer"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a use, test or refuse verdict",
+      "Have the strongest supporter question you and revise any unfair point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-7",
+   "name": "Curriculum With Proof Built In",
+   "summary": "Design a program across grades or courses, try it in stages and show its effect with evidence planned before launch.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Map how the central ideas deepen",
+      "Align tasks, texts and assessment",
+      "Include access from the first draft"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Write the theory of change, comparison and measure before teaching starts",
+      "Include a transfer task"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Support a few teachers",
+      "Record what was changed, skipped or invented",
+      "Repair the materials"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report learning, fidelity, cost and unequal effects",
+      "Have outside readers decide whether the claim is earned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-8",
+   "name": "Inquiry Others Can Repeat",
+   "summary": "Carry out a year-long inquiry into a teaching problem at your school and publish methods that another teacher can follow.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Narrow the problem to a question",
+      "Read prior work",
+      "Get the school's and any review board's approval and consent"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Use at least two kinds of evidence, such as work and interviews",
+      "Keep a dated log of changes to the method"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Code samples with a second reader",
+      "Look for cases that contradict you",
+      "Write limits beside findings"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Publish the instruments and steps without identifying anyone",
+      "Help one other teacher repeat it and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-9",
+   "name": "Who Gets the Best Teaching Audit",
+   "summary": "Trace who is given experienced teachers, strong courses and rich tasks, then win one change for learners who are often missed out.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Use approved data on staffing, course entry, discipline and support",
+      "Protect small groups",
+      "Look at how people get in, not only results"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hear from learners, families and staff through trusted channels",
+      "Pay for or fit around their time where the school can"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Choose one gate, such as a teacher recommendation rule",
+      "Test a fairer route with support for success"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Publish who entered, stayed and learned",
+      "Bring the evidence back to those who spoke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-heart-1",
+      "teaching-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-10",
+   "name": "Graduate Seminar in Real Cases",
+   "summary": "Teach a term-long seminar in which experienced teachers use research to solve problems from their own classrooms.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask members for cases",
+      "Match each with a foundational and a recent study",
+      "Design the final performance first"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have members commit to a view before discussion",
+      "Teach by the learning principles you assign"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Let pairs redesign a lesson or policy and try it",
+      "Have them return with evidence"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Assess changed decisions, not agreement with you",
+      "Give the last session to two members and report what you will reteach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-head-1",
+      "teaching-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-100-11",
+   "name": "School Visit With One Hard Question",
+   "summary": "Lead a team to study another school's teaching program and bring home a tested idea rather than a souvenir.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a school with learners like yours and evidence of growth",
+      "Agree on the question, privacy rules and what would count as proof"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Divide the team among lessons, materials, schedules and learners' work",
+      "Ask what it cost and what they gave up"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Tell surface features from the conditions that make them work",
+      "Find one reason it may fail at home"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Run a small version with a comparison",
+      "Report to both schools, including what did not travel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching",
+     "rung": 100,
+     "can_dos": [
+      "teaching-100-head-1",
+      "teaching-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

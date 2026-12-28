@@ -1,0 +1,740 @@
+{
+ "ladder": "morse-code",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-morse-code-first-signals-3",
+   "name": "Signals All Around",
+   "summary": "The learner finds signs that send a message without words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and say",
+     "do": [
+      "Find ten sounds, lights, flags or hand signs with an adult",
+      "Tell what each means"
+     ]
+    },
+    {
+     "name": "Invent",
+     "do": [
+      "Make one for home",
+      "Test if others understand it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "first-signals",
+     "can_dos": [
+      "morse-code-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-first-signals-4",
+   "name": "Tap Out My Name",
+   "summary": "The learner learns to send their name in dots and dashes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and send",
+     "do": [
+      "Copy the letters from a chart",
+      "Tap or flash it to a partner"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have them write it",
+      "Make the gaps clearer and try again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "first-signals",
+     "can_dos": [
+      "morse-code-1-hands-1",
+      "morse-code-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-flags-lights-and-codes-4",
+   "name": "Say Again, Please",
+   "summary": "The signaler practices asking for a repeat instead of guessing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree and send",
+     "do": [
+      "Choose signals for repeat, wait and got it",
+      "Pass five short messages across a yard"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare what was sent and received",
+      "Swap jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "flags-lights-and-codes",
+     "can_dos": [
+      "morse-code-3-heart-1",
+      "morse-code-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-5",
+   "name": "Slow Down Partner Practice",
+   "summary": "The sender keeps to the pace that the listener can really copy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and send",
+     "do": [
+      "Find a comfortable speed",
+      "Use clear gaps",
+      "Watch for a slow-down signal"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Copy each other for ten minutes",
+      "Tell what made it easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-heart-1",
+      "morse-code-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-first-signals-1",
+   "name": "Phonetic Alphabet Name Signs",
+   "summary": "The learner learns to spell their name with the phonetic alphabet and makes a door sign for each family member with their name spelled the same way. It ends with the learner spelling their name and a short word aloud to someone who writes down what they hear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn your letters",
+     "do": [
+      "Find the phonetic alphabet in a library book or on a chart a grown-up prints",
+      "Write your first name with its phonetic word under each letter",
+      "Say it aloud until you can do it without looking"
+     ]
+    },
+    {
+     "name": "Make the signs",
+     "do": [
+      "Make a door sign for each family member with their name spelled in phonetic words",
+      "Pick a short word, such as a pet's name, and learn to spell it the same way"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Spell your name and your short word aloud to a family member in another room or on a call with a relative",
+      "Have them write down the letters they hear and check they got it right",
+      "Explain why Bravo is easier to hear than plain B"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "first-signals",
+     "can_dos": [
+      "morse-code-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-first-signals-2",
+   "name": "Three Means Help Cards",
+   "summary": "The learner learns to pick out SOS by sound and by light, then makes a pocket card for every family member showing SOS and the rule of three. It ends with the learner teaching the family the card and why these signals are for real trouble only.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the signals",
+     "do": [
+      "Find SOS on a Morse code chart, which is three short, three long, three short",
+      "Have a grown-up tap a mix of patterns on a table and put your hand up each time you hear SOS",
+      "Do the same with a flashlight indoors, spotting SOS by light",
+      "Learn that three whistle blasts or three flashes, repeated, also mean a call for help"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make a pocket card for each family member showing SOS and the rule of three",
+      "Add a line in your own words on why these signals are for real trouble only",
+      "Put a card and a whistle in each outing bag"
+     ]
+    },
+    {
+     "name": "Teach the family",
+     "do": [
+      "Teach your family the card using quiet taps and an indoor flashlight, so no one outside mistakes the drill for a real call",
+      "Explain what could happen to rescuers and to people in real trouble if someone sends a false call for help",
+      "Ask each person to tell you back what three of anything means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "first-signals",
+     "can_dos": [
+      "morse-code-1-head-2",
+      "morse-code-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-letters-by-ear-2",
+   "name": "Two Letters a Day Pact",
+   "summary": "For a season the learner practices Morse by ear for about ten minutes on most days, adding two new letters at a time and writing everything on paper. It ends with the learner copying every letter and number by ear with no chart, and a practice log to show for it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the pact",
+     "do": [
+      "Choose a free Morse training app or a set of recordings that sends letters at full speed with long gaps between them",
+      "Agree a short practice time on most days, about ten minutes, and where the log will live",
+      "Start a paper log with columns for the date, the minutes and the letters added"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the alphabet",
+     "do": [
+      "Each session, listen and write each letter on paper without looking at a chart",
+      "Add two new letters only when you get the old ones right nearly every time",
+      "Fill in the log after every session",
+      "If you use a sounder, put it away with the battery disconnected"
+     ]
+    },
+    {
+     "name": "Add the numbers",
+     "do": [
+      "Add the ten numbers the same way, two at a time",
+      "Once a week, look back through the log and circle the letters that still trip you up"
+     ]
+    },
+    {
+     "name": "Copy the lot",
+     "do": [
+      "With a mentor watching, copy a run of every letter and number in mixed order from the app or recording, with no chart",
+      "Mark it together and show your log of practice days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "letters-by-ear",
+     "can_dos": [
+      "morse-code-2-hands-2",
+      "morse-code-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-letters-by-ear-4",
+   "name": "Teach Five Letters by Sound",
+   "summary": "The learner teaches a sibling, friend or grandparent five Morse letters as whole sounds, in three short lessons with no chart in sight. It ends with a listening quiz for the learner and the learner explaining why they taught by sound.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lessons",
+     "do": [
+      "Write in your own words why Morse is learned as whole sounds and not as counted dots and dashes",
+      "Choose five letters and a way to teach them, such as two at a time at full speed with long gaps",
+      "Find someone willing to learn, such as a sibling, a friend or a grandparent"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run three short lessons on different days using a training app, a recording or your sounder",
+      "Have your learner say the letter as soon as they hear its sound, with no chart in sight",
+      "Note which letters stuck and which did not"
+     ]
+    },
+    {
+     "name": "Quiz and report",
+     "do": [
+      "Give your learner a five-letter listening quiz",
+      "Tell a mentor why you taught by sound and describe the method you used",
+      "Say what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "letters-by-ear",
+     "can_dos": [
+      "morse-code-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-6",
+   "name": "CQ to SK, Scripted",
+   "summary": "Write out a full short Morse contact line by line with its procedure signals and act it out with a partner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn signals",
+     "do": [
+      "List CQ, DE, K, AR, SK, QTH, QRS, QSL and RST",
+      "Write each in plain words",
+      "Note that AR and SK are sent as one run-together sign"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Script call, answer, signal report, name, location and sign-off",
+      "Make up practice call signs that are not real people's"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Read both sides aloud in dits and dahs or tap them",
+      "Pause where K hands over the turn"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Shuffle the lines and have your partner put them in order",
+      "Then take a Q code each and ask it as a question by adding a question mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-7",
+   "name": "Listening Log on Forty Meters",
+   "summary": "Listen to real Morse on the air for three weeks and keep a log that shows when, where and whom you heard.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With a parent, use a shortwave receiver or an online receiver",
+      "Choose Morse mode and a narrow filter",
+      "Look up the Morse part of the 40-meter band"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Spend ten minutes at a set time each day",
+      "Write UTC time, frequency, call sign and anything you copied",
+      "Ask nobody and send nothing"
+     ]
+    },
+    {
+     "name": "Decode",
+     "do": [
+      "Use call sign prefixes to find the country",
+      "Mark uncertain letters with a dash",
+      "Note when distant stations come in best"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Map ten stations",
+      "Explain to someone why listening needs no license and sending on the air does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-8",
+   "name": "Five Words a Minute, No Sheet",
+   "summary": "Copy a plain message by ear each day until you can write down fifty letters with no more than five missed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the speed",
+     "do": [
+      "Use a practice recording with letters sent fast and long gaps between them",
+      "Begin near five words a minute"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Write each letter as it comes",
+      "Leave a dash for a miss and keep going",
+      "Never count dits"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare only after the end",
+      "List the pairs you mix up, such as S and H or U and V",
+      "Drill those for two minutes"
+     ]
+    },
+    {
+     "name": "Step up",
+     "do": [
+      "Shorten the gaps once you reach nine in ten",
+      "Have someone give you a new recording",
+      "Copy it cold and read the message back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-9",
+   "name": "The Decoder Is a Tough Judge",
+   "summary": "Send the same message on a practice oscillator until a decoding app prints it exactly three times running.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set your hand",
+     "do": [
+      "Rest the forearm on the table",
+      "Hold the key knob loosely",
+      "Send dahs three times as long as dits"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Tap out a pangram such as THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG",
+      "Record it",
+      "Leave three dits between letters and seven between words"
+     ]
+    },
+    {
+     "name": "Read errors",
+     "do": [
+      "When the app prints two letters for one, close the gap inside the letter",
+      "When it joins letters, open the gap between them",
+      "Note which are yours and which are noise"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Send a line your mentor hands you",
+      "Show three clean printouts",
+      "Let a human copy it too and ask if it was pleasant to hear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-sending-and-copying-10",
+   "name": "An Evening at the Key",
+   "summary": "Visit a licensed amateur radio operator or club station with a parent and follow a live Morse contact from call to sign-off.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "With a parent, ask a club about a visitors' night",
+      "Learn the order of a contact first so you can follow along"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Ask the operator to call out each part",
+      "Note CQ, report, name and place",
+      "Look at the call sign and license on the wall"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what they do when someone sends too fast",
+      "Ask how band and time of day decide who they reach",
+      "Ask before touching any equipment"
+     ]
+    },
+    {
+     "name": "Bring back",
+     "do": [
+      "Write the contact as you heard it",
+      "Have the operator correct it",
+      "Tell your family what a license allows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "sending-and-copying",
+     "can_dos": [
+      "morse-code-4-head-1",
+      "morse-code-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-signals-operator-6",
+   "name": "Which Signal Will They See",
+   "summary": "Make a pocket card that picks the best distress signal for day, night, near and far, and defend it against six situations.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use an official survival or aviation guide",
+      "List whistle, flashlight, mirror and ground markings with range and weakness"
+     ]
+    },
+    {
+     "name": "Write rules",
+     "do": [
+      "Put three of anything for distress",
+      "Draw the ground-to-air V for help and X for medical help",
+      "Add SOS in light"
+     ]
+    },
+    {
+     "name": "Plan size",
+     "do": [
+      "Work out how big ground letters must be to be seen from the air by the guide",
+      "Choose materials that contrast with snow, grass or sand"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an adult read six situations, such as fog at noon",
+      "Choose and explain",
+      "Never practice with real distress signals in public or flash light at drivers, aircraft or eyes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "signals-operator",
+     "can_dos": [
+      "morse-code-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-signals-operator-7",
+   "name": "Ten Minutes Head Copy",
+   "summary": "Hold short key conversations with a partner until you can follow common words without writing them down.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn words by sound",
+     "do": [
+      "Take THE, AND, NAME, IS, HR, UR and WX as whole tunes",
+      "Add five each week"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Twice a week exchange name, place, signal report and one piece of news on practice oscillators",
+      "Keep the pace steady and equal"
+     ]
+    },
+    {
+     "name": "Drop the pencil",
+     "do": [
+      "Write only names and numbers",
+      "Hold a word in your head until the gap",
+      "Ask for a repeat with a question mark"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Hold a ten-minute talk with a mentor listening",
+      "Tell them what your partner said from memory",
+      "Have them check it against a recording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "signals-operator",
+     "can_dos": [
+      "morse-code-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-signals-operator-8",
+   "name": "Relay Through Four Stations",
+   "summary": "Pass a written message down a line of four people by ear and key and account for every changed letter at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set stations",
+     "do": [
+      "Place four partners out of sight of each other with oscillators",
+      "Give each a log for sender, time in, time out and text"
+     ]
+    },
+    {
+     "name": "Relay",
+     "do": [
+      "Seal the original with a mentor",
+      "Send it once",
+      "Copy, repeat back anything doubtful and only then pass it on"
+     ]
+    },
+    {
+     "name": "Switch method",
+     "do": [
+      "Send a second message by semaphore or light over open ground for one leg",
+      "Compare its copy with the original word for word"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Lay the four copies side by side",
+      "Find where each error entered",
+      "Work out words correct and total minutes",
+      "Change one procedure and beat the first result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "signals-operator",
+     "can_dos": [
+      "morse-code-5-hands-3",
+      "morse-code-5-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-morse-code-signals-operator-9",
+   "name": "K and M Come First",
+   "summary": "Give a beginner three short lessons that teach their first letters and SOS by sound alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose two contrasting letters such as K and M",
+      "Prepare a sound recording or key",
+      "Put away all dot-and-dash charts"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Play each letter as a tune and have them sing it back",
+      "Mix them",
+      "Stop at ten minutes even if it goes well"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add a letter only after nine right in ten",
+      "Teach SOS as one unbroken rhythm and when it must never be used",
+      "Praise the ear, not speed"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Let them send while you copy",
+      "Ask what felt rushed",
+      "Have a mentor watch the last lesson and say how often you gave the answer too soon"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "morse-code",
+     "rung": "signals-operator",
+     "can_dos": [
+      "morse-code-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

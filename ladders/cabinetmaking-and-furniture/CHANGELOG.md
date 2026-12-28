@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 24 Dec 2026
+- The scope now names the Upholstery field ladder (`upholstery`), now drafted, for upholstering seats, sofas and chairs, and `upholstery` is added to `feeds`. No can-do changed.
+
 ## 1.0.1 — 20 Dec 2026
 - Dead link replaced: Salt Lake Community College's SkillsUSA contest page, which is gone, is replaced by SkillsUSA Florida's contest descriptions, which describe the same Cabinetmaking contest. No can-do changed.
 

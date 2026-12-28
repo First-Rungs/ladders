@@ -1,0 +1,446 @@
+{
+ "ladder": "computer-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-computer-building-know-the-parts-5",
+   "name": "Follow a Click",
+   "summary": "The learner draws what each computer part does when someone opens a photo.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and draw",
+     "do": [
+      "Name the processor, memory, storage and screen",
+      "Show the photo's trip from click to screen"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Have family members play the parts",
+      "Swap roles and run it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "know-the-parts",
+     "can_dos": [
+      "computer-building-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-1",
+   "name": "Three Uses, Three Parts Lists",
+   "summary": "The learner plans three complete desktop parts lists on paper, one each for schoolwork, video editing and games, each inside a budget the family sets. It ends with a parts binder where every part is checked for fit and every choice has a written trade-off.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn what must match",
+     "do": [
+      "Read a library book or beginner guide on choosing computer parts",
+      "Write a check sheet: processor socket and motherboard, memory type, case size and motherboard size, and power supply wattage",
+      "Explain each check to a parent in one sentence"
+     ]
+    },
+    {
+     "name": "Plan the first list",
+     "do": [
+      "Choose one use and write what it needs most, such as many browser tabs or a strong graphics card",
+      "Pick every part from shop listings or printed price lists and note the price of each",
+      "Run your check sheet down the list and fix anything that does not match"
+     ]
+    },
+    {
+     "name": "Two more lists",
+     "do": [
+      "Plan a second list for a different use at the same budget",
+      "Plan a third list at half the budget and note what you gave up",
+      "Mark one part in each list where a good used or refurbished part could save money"
+     ]
+    },
+    {
+     "name": "Defend the trade-offs",
+     "do": [
+      "Put the three lists in a binder with the total cost on each",
+      "Show a mentor or parent why each list fits its use and its budget",
+      "Answer their questions about one part you would change if the budget grew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-hands-1",
+      "computer-building-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-2",
+   "name": "Spot the Mistakes Sign-off",
+   "summary": "A mentor or parent hands the learner parts lists with hidden mistakes, including one made by an AI chat tool and one from a shop's ready-made build. The learner finds every mismatch and every poor-value part, and from then on checks any parts list the family is shown.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the lists",
+     "do": [
+      "Have a parent or mentor ask an AI chat tool for a parts list for a stated use and budget, and print it",
+      "Have them copy a shop's ready-made build list and write one more list with mistakes they hide on purpose",
+      "Agree that the learner checks the lists alone and then shows the mentor"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check each list",
+     "do": [
+      "Run your compatibility check sheet down every list: socket, memory type, case size and power supply wattage",
+      "Compare each part's price with two other shop listings",
+      "Note any part that is far more than the stated use needs"
+     ]
+    },
+    {
+     "name": "Show the mentor",
+     "do": [
+      "Mark every mistake in red and write why it is wrong",
+      "Rewrite one list so it fits and gives better value",
+      "Walk the mentor through the mistakes, including any the AI tool made, and say how you would check an AI answer next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-head-2",
+      "computer-building-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-3",
+   "name": "Plan a Computer for Someone",
+   "summary": "The learner plans a desktop for a relative or family friend who needs one, from a talk about what they use it for to a costed parts list inside their budget with refurbished options. It ends with a written plan handed over and explained, and the person deciding what to buy.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "With a parent, offer to plan a computer for a relative or family friend who wants one",
+      "Agree up front whether this is a favor or paid work, and if paid, a fair price for the hours of planning",
+      "Agree that the person, not the learner, decides what to buy and pays for it"
+     ]
+    },
+    {
+     "name": "Ask what they need",
+     "do": [
+      "With your parent there, ask what they will use it for, what they already own and the most they want to spend",
+      "Write their answers on a job sheet and read it back to check you got it right",
+      "Ask whether they would be happy with a refurbished or used part"
+     ]
+    },
+    {
+     "name": "Plan inside the budget",
+     "do": [
+      "Plan a full parts list that fits the use and stays inside the budget",
+      "Price a refurbished or used choice for at least two parts and compare it with new",
+      "Check every part for fit with your compatibility check sheet"
+     ]
+    },
+    {
+     "name": "Hand over the plan",
+     "do": [
+      "Write a one-page plan with the list, the total and one sentence on each trade-off",
+      "Explain it to the person with your parent there and answer their questions",
+      "Ask them what was clear and what was not, and note one thing to do better next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-hands-1",
+      "computer-building-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-4",
+   "name": "Used Parts Price Hunt",
+   "summary": "With a parent, the learner visits a shop that sells refurbished computers or parts, or a repair café or school surplus sale, to compare used and new parts for a planned build. It ends with a chart showing what each used part would save and the checks the learner would want before choosing it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Bring a parts list you planned and a chart with columns for new price, used price and what to check",
+      "With a parent, find a nearby place that sells refurbished computers or parts, or a repair café or surplus sale",
+      "Write three questions, such as how used parts are tested and whether they come with a return period"
+     ]
+    },
+    {
+     "name": "Visit and compare",
+     "do": [
+      "Go with your parent and find a used or refurbished version of at least three parts on your list",
+      "Write down each price and anything written about testing or returns",
+      "Ask a staff member your questions when they have a free moment"
+     ]
+    },
+    {
+     "name": "Chart and decide",
+     "do": [
+      "Finish the chart with what each used part would save",
+      "Mark which parts you would buy used and which new, and why",
+      "Tell the family which choices fit the budget you agreed, and leave any buying to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-heart-1",
+      "computer-building-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-5",
+   "name": "Weekly Parts Price Watch",
+   "summary": "For a season the learner keeps a weekly watch on the prices of one planned build's parts, new and refurbished, and notes which shop listings and ready-made deals are good value and which are not. It ends with a price notebook and a buy-or-wait recommendation the learner gives the family.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Fix the list",
+     "do": [
+      "Choose one parts list you planned and write the budget the family agreed at the top of a notebook page",
+      "Rule a page per part with columns for the date, new price and refurbished price"
+     ]
+    },
+    {
+     "name": "Watch each week",
+     "do": [
+      "Once a week, look up the price of each part in at least two places and write them in",
+      "Note any bundle or ready-made build offered as a deal and check whether its parts really match and are worth the price",
+      "Keep going for the whole season, even in weeks when nothing changes"
+     ]
+    },
+    {
+     "name": "Advise the family",
+     "do": [
+      "Draw a simple line chart of the total cost over the season",
+      "Write whether the family should buy now or wait, and which parts to buy refurbished",
+      "Explain your advice to a mentor or parent using the notebook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-head-2",
+      "computer-building-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-know-the-parts-6",
+   "name": "Spec Sheet for Every Screen",
+   "summary": "Find the processor, memory and storage of three home devices and make a page that compares them fairly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the owner's permission for each device",
+      "Open its system information or about page"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Copy processor name, memory in gigabytes and storage total and free",
+      "Keep serial numbers and account names off the page"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Separate memory from storage",
+      "Say which device suits schoolwork, video editing and travel"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the owner point to the same three facts",
+      "Correct any you mixed up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "know-the-parts",
+     "can_dos": [
+      "computer-building-1-hands-1",
+      "computer-building-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-know-the-parts-7",
+   "name": "Label the Motherboard Photo",
+   "summary": "Turn a large top-down motherboard photo into a labeled map without touching a computer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Print",
+     "do": [
+      "Use a photo from a motherboard manual",
+      "Cover its labels"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Mark the processor socket, memory slots, graphics slot, M.2 slot, SATA ports and coin cell",
+      "Color power connectors differently from data"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Add what plugs into each and what it does",
+      "Trace where the power supply feeds the board"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Uncover the manual's labels",
+      "Have someone point to six parts for you to name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "know-the-parts",
+     "can_dos": [
+      "computer-building-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-know-the-parts-8",
+   "name": "Old Electronics Drop-Off Run",
+   "summary": "Find where your household's old devices can truly go and take one load there with a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write down each device and whether it works",
+      "Let a grown-up handle anything with a battery and keep swollen ones out of the box"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Check the city's or county's list for reuse, e-waste and battery drop-offs",
+      "Note what each refuses"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Back up and erase devices that held data",
+      "Tape battery contacts as the drop-off directs"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Take the load together",
+      "Post a home list saying where the next cable, battery and laptop should go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "know-the-parts",
+     "can_dos": [
+      "computer-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-building-plan-a-build-6",
+   "name": "Clearance and Watts Audit",
+   "summary": "Audit one full parts list for fit and power and issue a signed page of passes, fails and fixes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Compare graphics card length, cooler height and radiator size with the case maker's limits",
+      "Check motherboard form factor too"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Confirm socket and firmware support for the exact processor",
+      "Check memory type and the board's supported speeds"
+     ]
+    },
+    {
+     "name": "Power",
+     "do": [
+      "Add the parts' peak draws",
+      "Compare with the graphics maker's recommended supply and check its actual connectors"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Mark each item with its source",
+      "Replace one weak choice and explain what it costs in money, noise or speed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-building",
+     "rung": "plan-a-build",
+     "can_dos": [
+      "computer-building-3-head-1",
+      "computer-building-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

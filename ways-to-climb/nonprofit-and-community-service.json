@@ -1,0 +1,142 @@
+{
+ "ladder": "nonprofit-and-community-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-nonprofit-and-community-service-000-1",
+   "name": "Our Helpers Map",
+   "summary": "The learner and a parent walk or drive around their area and find places that help people, animals or the outdoors, like a food pantry, a library story time or an animal shelter. At the end there is a hand-drawn map with each place and who it helps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the helpers",
+     "do": [
+      "Ask a parent to name places nearby that help others",
+      "Pass by or visit three of them with a parent"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw your street and the helper places on a big sheet",
+      "Draw who each place helps: people, animals or the outdoors",
+      "Tell a grown-up about one place and who it helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nonprofit-and-community-service",
+     "rung": 0,
+     "can_dos": [
+      "nonprofit-and-community-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nonprofit-and-community-service-000-2",
+   "name": "Donation Drop Day",
+   "summary": "The learner picks some food from the cupboard with a parent, carries the bag to a collection box or food pantry, and puts it in themselves. At the end the learner can say who the food is for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack the bag",
+     "do": [
+      "Choose three cans or boxes from the cupboard with a parent",
+      "Check each one is not past its date"
+     ]
+    },
+    {
+     "name": "Make the drop",
+     "do": [
+      "Carry the bag from the car or the door to the collection box",
+      "Put each item in yourself",
+      "Say who the food will help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nonprofit-and-community-service",
+     "rung": 0,
+     "can_dos": [
+      "nonprofit-and-community-service-00-hands-1",
+      "nonprofit-and-community-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nonprofit-and-community-service-000-4",
+   "name": "Finish the Job Sign-off",
+   "summary": "The learner helps a parent with one small job for other people, such as packing a care bag for a neighbor or sorting outgrown clothes to give away, and finishes it without stopping halfway. The parent signs off and trusts them with that job next time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the job",
+     "do": [
+      "Choose a small job for others that a young child can finish in under an hour",
+      "Explain who it is for"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Do and finish it",
+     "do": [
+      "Do every part of the job beside a parent",
+      "Keep going until the last item is packed or sorted",
+      "Tell the parent who it is for and why it helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nonprofit-and-community-service",
+     "rung": 0,
+     "can_dos": [
+      "nonprofit-and-community-service-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nonprofit-and-community-service-010-1",
+   "name": "Thank-You Card Crew",
+   "summary": "After the family helps on a project, the learner makes thank-you cards for the leaders, volunteers or donors, each saying what their help made possible. At the end the cards are handed over in person or mailed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what it made possible",
+     "do": [
+      "List the people who led or helped on the project",
+      "Ask the leader what the project made possible, such as how many families got food"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make one card per person or group",
+      "Write one sentence about what their help made possible"
+     ]
+    },
+    {
+     "name": "Deliver them",
+     "do": [
+      "Hand the cards over in person at the next shift, or mail them",
+      "Say thank you out loud to at least one leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nonprofit-and-community-service",
+     "rung": 10,
+     "can_dos": [
+      "nonprofit-and-community-service-10-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

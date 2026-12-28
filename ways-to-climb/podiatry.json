@@ -1,0 +1,844 @@
+{
+ "ladder": "podiatry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-podiatry-000-5",
+   "name": "Shoe Size Check-Up",
+   "summary": "The learner checks that socks and shoes still fit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and check",
+     "do": [
+      "Stand and trace both feet with an adult",
+      "Feel for toe room and rubbing"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which pair hurts",
+      "Help choose what to pass on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 0,
+     "can_dos": [
+      "podiatry-00-hands-1",
+      "podiatry-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-000-1",
+   "name": "My Foot Map",
+   "summary": "The learner stands on a big sheet of paper while a grown-up traces around one foot, then turns the outline into a map with the toes, heel, arch, ankle and toenails drawn in and named. The map goes up on the wall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace and find",
+     "do": [
+      "Stand still on the paper while a grown-up traces around your bare foot",
+      "Touch your own toes, heel, arch, ankle and a toenail as the grown-up says each word",
+      "Wiggle or tap each part and say its name back"
+     ]
+    },
+    {
+     "name": "Make the map",
+     "do": [
+      "Draw toenails on the toes and color the heel and the arch in different colors",
+      "Draw the ankle at the top and help the grown-up write each name beside its part",
+      "Point to each part on the map and name it for someone in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 0,
+     "can_dos": [
+      "podiatry-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-010-1",
+   "name": "Shoe Fit Checker",
+   "summary": "The learner learns the two checks for a shoe that fits, a thumb's width of room at the longest toe and no squeeze across the widest part, and runs them on every pair of their own shoes. The result is a fit card for each pair, handed to a parent who decides what happens next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the checks",
+     "do": [
+      "Stand on paper in your socks late in the day, trace both feet and measure the length and the widest part",
+      "Learn the length check: standing up, feel for about half an inch of room, roughly a thumb's width, past your longest toe",
+      "Learn the width check: the widest part of your foot sits on the sole, not bulging over the edge"
+     ]
+    },
+    {
+     "name": "Check every pair",
+     "do": [
+      "Run both checks on each pair of your own shoes, on both feet",
+      "Write a fit card for each pair: length ok or short, width ok or tight, and any worn spots",
+      "Hand the cards to a parent, who decides what to keep, pass on or replace"
+     ]
+    },
+    {
+     "name": "Explain why",
+     "do": [
+      "Show a family member both checks on the shoes you are wearing",
+      "Explain in your own words why shoes must fit, why toenails are cut straight across and why wet feet in shoes cause problems"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 10,
+     "can_dos": [
+      "podiatry-10-hands-1",
+      "podiatry-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-010-2",
+   "name": "Dry Feet All Season",
+   "summary": "Through one whole sports season the learner owns their foot care without a single reminder: clean dry socks for every session, feet washed and dried after, shoes aired, and a quick look for sore spots. A pocket log, initialed each week by a parent who has stayed quiet, proves it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the routine",
+     "do": [
+      "List what you will do before and after every practice: fresh socks, wash, dry between the toes, air the shoes, look for sore spots",
+      "Pack a spare pair of socks in your kit bag and choose where wet shoes will dry",
+      "Agree with a parent that they will not remind you, only initial the log each week"
+     ]
+    },
+    {
+     "name": "Run it all season",
+     "do": [
+      "Do the routine after every practice and game",
+      "Tick the log yourself each time, and mark honestly any day you skipped",
+      "Show any sore spot, blister or nail that looks odd to an adult the same day"
+     ]
+    },
+    {
+     "name": "Review the season",
+     "do": [
+      "Count the sessions and the ticks and work out how often you kept the routine",
+      "Walk a parent through the log and say what made it easy or hard to remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 10,
+     "can_dos": [
+      "podiatry-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-010-3",
+   "name": "Wet Shoe Drying Station",
+   "summary": "The learner designs and builds a drying station by the door for the family's wet shoes, using a crate or box, sticks or rolled newspaper and no tools sharper than scissors. A small sign on it explains in the learner's words why wet feet in shoes cause problems.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test how shoes dry",
+     "do": [
+      "Keep a grown-up nearby",
+      "Read in a library book about skin why damp, warm shoes cause sore skin and smells",
+      "Dampen two old shoes the same amount, stuff one with newspaper and leave one closed up",
+      "Check both the next morning and write which dried better and why you think so"
+     ]
+    },
+    {
+     "name": "Build the station",
+     "do": [
+      "Sketch a station that holds shoes open with air moving around them, away from any heater",
+      "Build it from a crate or strong box with sticks or rolled newspaper to hold the shoes open",
+      "Add a basket of newspaper for stuffing and a spot for damp socks"
+     ]
+    },
+    {
+     "name": "Put it to work",
+     "do": [
+      "Write a short sign explaining why wet feet in shoes cause problems",
+      "Show the family how the station works and use it yourself after the next wet day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 10,
+     "can_dos": [
+      "podiatry-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-010-4",
+   "name": "Outgrown Shoe Sort",
+   "summary": "The learner gathers the household's outgrown shoes, measures each pair's inside length and width, cleans them, and labels them by size so the next wearer can find a pair that fits. The labeled pairs go to a local shoe collection or are passed down to younger relatives.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather and check",
+     "do": [
+      "Ask each family member for shoes they have outgrown, and use the length and width checks to confirm your own are too small",
+      "Set aside pairs with worn-through soles or broken backs and ask an adult what to do with them",
+      "Leave out any pair worn by someone who has had athlete's foot, and wash your hands after handling the shoes"
+     ]
+    },
+    {
+     "name": "Measure and label",
+     "do": [
+      "Measure the inside length of each shoe with a strip of card and a ruler",
+      "Measure across the widest part of the sole",
+      "Wipe each pair clean, tie or band the pair together and attach a label with both measurements"
+     ]
+    },
+    {
+     "name": "Hand them on",
+     "do": [
+      "Find a local shoe collection or a younger relative together and ask what they accept",
+      "Deliver the labeled pairs and show an adult there how the labels match a traced foot to a shoe"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 10,
+     "can_dos": [
+      "podiatry-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-010-5",
+   "name": "Long Walk Foot Check",
+   "summary": "The learner gets their own feet ready for a long family walk on a nearby trail: checking shoe fit, choosing socks, packing a small clean kit, and practicing with an adult the steps for looking after a small blister on their own foot. On the walk they stop at the halfway point to check for hot spots and report them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Run the length and width fit checks on your walking shoes in the socks you will wear",
+      "Pack a small kit with an adult: clean plasters, wipes and a spare pair of dry socks",
+      "With an adult watching, practice on your own heel: wash your hands, clean and dry the skin, cover it with a plaster"
+     ]
+    },
+    {
+     "name": "Walk and check",
+     "do": [
+      "Stop at halfway, take your shoes off and look and feel for any hot or rubbed spot",
+      "Show any sore spot to your adult right away and do the clean steps together, leaving any blister unpopped",
+      "Change into dry socks if yours are wet"
+     ]
+    },
+    {
+     "name": "Review afterwards",
+     "do": [
+      "Wash, dry and look over your feet at home and show an adult anything you find",
+      "Tell the family what you would change about your shoes or socks next time, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 10,
+     "can_dos": [
+      "podiatry-10-hands-1",
+      "podiatry-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-1",
+   "name": "Build a Foot Skeleton",
+   "summary": "The learner builds a life-size model of the bones of the foot and ankle from air-dry clay or rolled paper on a traced outline, labeling the main bones and joints and marking the arches. The finished model is used to show how weight is shared from heel to toes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study the diagram",
+     "do": [
+      "Find a clear diagram of the foot and ankle bones in a library anatomy book",
+      "Copy it by hand onto a tracing of your own foot, top view and side view",
+      "List the main bones: the ankle and heel bones, the midfoot bones, the five long bones and the toe bones"
+     ]
+    },
+    {
+     "name": "Build the model",
+     "do": [
+      "Shape each bone from air-dry clay or rolled paper and set it in place on the tracing",
+      "Prop the model from the side so the long inside arch shows",
+      "Add flags naming the main bones, the ankle joint and the arches"
+     ]
+    },
+    {
+     "name": "Demonstrate it",
+     "do": [
+      "Press gently on the model's ankle and trace with a finger where the weight goes: heel, arch, ball of the foot, toes",
+      "Explain to a family member how the bones and arches share weight during a step, then name five bones when they point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-2",
+   "name": "Gait Watch at the Park",
+   "summary": "On a flat path at a nearby park the learner films or closely watches a willing family member walking from the side and from behind, then breaks one step into its stages from heel strike to toe-off. The result is a strip of four labeled sketches or frames and a spoken walk-through. It is description only, with no judging whether a walk is right or wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the stages",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Read about the walking cycle and write the stages in order: heel strike, foot flat, heel lift, toe-off, swing",
+      "Walk slowly across a room yourself and say each stage as you feel it"
+     ]
+    },
+    {
+     "name": "Film or watch",
+     "do": [
+      "Ask a family member if they are happy to be watched or filmed walking, and agree the clip stays in the family",
+      "Watch or film ten steps from the side and ten from behind on a flat path, at their normal pace",
+      "Note what the heel, the arch and the toes do at each stage"
+     ]
+    },
+    {
+     "name": "Describe one step",
+     "do": [
+      "Draw or pick four moments from one step and label each with its stage",
+      "Talk the family through the strip from heel strike to toe-off, describing only what you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-3",
+   "name": "Foot Bone Card Ladder",
+   "summary": "The learner makes their own flash cards for the bones, joints and arches of the foot and ankle and climbs a three-level quiz ladder over a few weeks: name it from a picture, point to it on your own foot, then explain what it does. A score chart shows the climb, including the bad days.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Draw one card for each main bone, the ankle joint and each arch, with the name on the back",
+      "Invent a memory trick for the hardest five names and write it on the card",
+      "Set a five-minute drill time for each day"
+     ]
+    },
+    {
+     "name": "Climb the ladder",
+     "do": [
+      "Level one: name every card from its picture",
+      "Level two: point to each one on your own foot and ankle",
+      "Level three: say what each one does when you walk",
+      "Record your score after each drill, and keep the missed cards in a pile to try again first next time"
+     ]
+    },
+    {
+     "name": "Pass the final quiz",
+     "do": [
+      "Ask a family member to quiz you on the shuffled deck at all three levels",
+      "Show them your score chart and say which names were hardest and how you got them to stick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-heart-1",
+      "podiatry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-4",
+   "name": "Wet Footprint Arch Lab",
+   "summary": "In a weekend sprint the learner collects wet footprints on dark paper from willing family members, sitting and then standing, and measures how the print changes when the arch takes weight. A poster of the prints explains how arches spread load. It compares shapes only and makes no call on whose feet are good or bad.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the prints",
+     "do": [
+      "Keep a grown-up nearby",
+      "Write a prediction: will a footprint get wider in the middle when you stand on it, and why",
+      "Lay dark paper on a towel so nobody slips, and take a wet print from each willing person sitting down",
+      "Take a second print from each person standing on that foot, and outline both in chalk before they dry"
+     ]
+    },
+    {
+     "name": "Measure and compare",
+     "do": [
+      "Measure the narrowest part of the middle of each print and the widest part at the ball of the foot",
+      "Put the numbers in a table and work out how much each print changed from sitting to standing"
+     ]
+    },
+    {
+     "name": "Explain with a poster",
+     "do": [
+      "Mount one pair of prints and draw the three arches over them",
+      "Explain to the family how the arches flatten a little to share weight between heel and forefoot, and whether your prediction held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-5",
+   "name": "Teach the Foot Class",
+   "summary": "The learner prepares and gives a ten-minute lesson on how the foot is built and how it carries a step, for a younger class, a club or a group of cousins, with a prop they made and a five-question quiz. The lesson is about how feet work; any question about a sore foot is passed to a grown-up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Choose the five facts a younger child should leave with about bones, joints, arches and a step",
+      "Ask a teacher, club leader or relative for a ten-minute slot",
+      "Write a five-question quiz with picture answers"
+     ]
+    },
+    {
+     "name": "Make and rehearse",
+     "do": [
+      "Make a large labeled drawing or model of the foot that can be seen from the back of the room",
+      "Rehearse for a family member and quiz yourself on every bone name until you need no notes",
+      "Change the parts they found confusing"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Give the lesson and have everyone walk three slow steps, calling out heel, flat, toes",
+      "Run the quiz and count the right answers",
+      "Pass any question about pain or injury to the adult in the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-head-1",
+      "podiatry-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-000-7",
+   "name": "Where Is the Lump",
+   "summary": "Play a sock game that teaches you to point to the exact spot where something rubs and tell a grown-up straight away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hide",
+     "do": [
+      "Sit your learner on the carpet",
+      "Tuck a soft rolled sock into the toe, side or heel of a big slipper",
+      "Keep small hard things out of the game"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Slide your foot in gently and sit still",
+      "Point to the spot",
+      "Say \"It rubs my heel\" or \"It rubs my toe\""
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Take the slipper off and find the lump",
+      "Smooth your sock",
+      "Try the words with your own shoes the next time you go out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 0,
+     "can_dos": [
+      "podiatry-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-000-8",
+   "name": "Heel Walk, Toe Walk Parade",
+   "summary": "Lead a barefoot parade in which every animal walks on a different part of the foot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clear the floor",
+     "do": [
+      "Move toys and rugs that slide",
+      "Let everyone take off shoes and socks"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Be a tall giraffe on your toes, a penguin on your heels and a bear on your whole foot",
+      "Hold a grown-up's hand if you wobble",
+      "Circle your ankles like a sleepy cat"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Touch your toes, heel, arch, ankle and toenails when the music stops",
+      "Ask a grown-up which part their animal used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 0,
+     "can_dos": [
+      "podiatry-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-020-6",
+   "name": "Two-Scale Standing Test",
+   "summary": "Measure how your body weight is shared between heel and forefoot, and explain the result with the bones and arches involved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put two matching bathroom scales end to end beside a wall",
+      "Check that both read the same with one book",
+      "Have an adult close enough to steady you"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Stand with one foot across both scales, heel on one and ball on the other, and the other foot on a book of the same height",
+      "Share your weight evenly and read both scales three times",
+      "Lean forward slightly and read again"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Mark the heel bone and the heads of the first and fifth metatarsals as the main contact points",
+      "Sketch the inner arch, outer arch and arch across the foot"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Turn readings into percentages",
+      "Say what changes when the heel lifts late in a step",
+      "List one reason bathroom scales are only a rough test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 20,
+     "can_dos": [
+      "podiatry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-030-6",
+   "name": "The Tack He Never Felt",
+   "summary": "Make an illustrated chain of events showing how a small injury can become serious when diabetes has harmed nerves and blood flow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use a national health agency and one textbook",
+      "Define neuropathy, poor circulation, ulcer and infection",
+      "Keep nerve damage and vessel damage in separate boxes"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Start with a tack in a shoe",
+      "Show why it is not felt, why it heals slowly and where each daily habit could break the chain"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Add that most steps can be prevented or treated",
+      "Remove pictures meant only to shock"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Teach it to a health teacher or school nurse",
+      "Have them ask why bare feet and hot sand matter",
+      "Correct any claim you cannot source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 30,
+     "can_dos": [
+      "podiatry-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-030-8",
+   "name": "Tarsal Quiz Host",
+   "summary": "Run a weekly ten-minute quiz for your health science class that helps the quietest classmates remember foot anatomy.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With the teacher or adviser, set five questions a week",
+      "Begin with the seven tarsal bones and move to arteries, nerves and skin"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Let pairs answer before anyone speaks alone",
+      "Use a model or drawing",
+      "Ask \"How did you remember that?\""
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Bring last week's most-missed question back",
+      "Let a classmate write one round"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare the first and last class scores without names",
+      "Ask the adviser what made people join in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 30,
+     "can_dos": [
+      "podiatry-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-030-9",
+   "name": "Daily Foot Check Card",
+   "summary": "Create a large-print daily foot check card for people with diabetes and have a nurse or podiatrist correct it before anyone uses it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read official foot care advice",
+      "List what to look for, such as a cut, blister, redness, swelling, warmth or color change",
+      "Find out who should call the clinic the same day"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Use a mirror picture for the sole",
+      "Add wash, dry, look, shoes and socks",
+      "Write in short lines at 16 points or larger"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "With a parent or adviser, ask a clinician to correct it",
+      "Test it on an older adult who does not have to share any health details"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand the approved file to the clinic, senior center or class that agreed to use it",
+      "Put the review date on the back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 30,
+     "can_dos": [
+      "podiatry-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-030-10",
+   "name": "Inside the Therapeutic Shoe",
+   "summary": "Visit a pedorthist or shoe fitting shop with a parent and learn how a shoe can protect a foot that cannot feel.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Call ahead for a quiet time",
+      "Explain that it is a learning visit",
+      "Ask which questions are welcome"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Compare toe depth, seams, sole stiffness and removable insoles in two display shoes",
+      "Press a finger inside to find what could rub"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out how a foot is measured in length, width and depth",
+      "Ask why both feet are measured and why new shoes are worn for short periods first"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Draw a cutaway shoe with five features and the harm each prevents",
+      "Send it to the fitter to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 30,
+     "can_dos": [
+      "podiatry-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-podiatry-030-11",
+   "name": "Ten Patients, One Risk Table",
+   "summary": "Read ten invented patient stories and sort them by foot risk with your class, giving the reason and not only the answer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Write or borrow cases that vary in feeling, circulation, past ulcer, foot shape, eyesight and smoking",
+      "Use no real person's story"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Place each in lower, higher or needs care today",
+      "Underline the clue that moved it",
+      "Discuss two a week"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at a published risk chart with a teacher",
+      "See where yours differs",
+      "Never use it to judge a relative's foot"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Help one classmate explain the hardest case",
+      "Have the teacher check both your answer and your patience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "podiatry",
+     "rung": 30,
+     "can_dos": [
+      "podiatry-30-head-1",
+      "podiatry-30-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

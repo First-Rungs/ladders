@@ -1,0 +1,855 @@
+{
+ "ladder": "teaching-a-skill",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-teaching-a-skill-check-and-coach-5",
+   "name": "Can They Do It Alone",
+   "summary": "The coach checks if someone can really do a skill without help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Show and wait",
+     "do": [
+      "Teach one small skill",
+      "Let them try with no hints",
+      "Watch the missed step"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Check again the next day",
+      "Coach only that step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-5",
+   "name": "Quiet Corner Check-In",
+   "summary": "The helper includes someone quiet without putting them on the spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and offer",
+     "do": [
+      "Notice who waits, copies or stops",
+      "Ask softly",
+      "Give two ways to join"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Tell the adult in charge what worked",
+      "Plan one better choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-heart-1",
+      "teaching-a-skill-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-show-how-1",
+   "name": "Paper Plane Flight School",
+   "summary": "The learner takes a paper plane they can already fold, breaks it into a few numbered steps on a picture card, and teaches one family member to fold it side by side. It ends with a finished step card and two planes flown together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the steps",
+     "do": [
+      "Fold your favorite paper plane very slowly and stop after every fold",
+      "Count the folds and group them into four to six steps in order",
+      "Draw each step on a card with a number and a few words"
+     ]
+    },
+    {
+     "name": "Teach it side by side",
+     "do": [
+      "Sit next to your learner, facing the same way, so your paper looks like theirs",
+      "Do one step slowly, then wait while they do the same step on their paper",
+      "When a fold goes wrong, smile, unfold it together and show that step again"
+     ]
+    },
+    {
+     "name": "Fly and improve the card",
+     "do": [
+      "Fly both planes together in a clear space",
+      "Fix any step on your card that confused your learner",
+      "Show the finished card to a grown-up and explain each step out loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "show-how",
+     "can_dos": [
+      "teaching-a-skill-1-head-1",
+      "teaching-a-skill-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-show-how-2",
+   "name": "One Knot Every Week",
+   "summary": "For four weeks the learner teaches one knot they know to a different person each week, using a short length of rope. At the end there is a knot board with each knot tied by the person who learned it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the rope ready",
+     "do": [
+      "Find two short pieces of soft rope or thick cord for each lesson",
+      "Help the learner choose four knots they can already tie without looking"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plan the knots",
+     "do": [
+      "For each knot, say the steps out loud in order, three or four steps each",
+      "Pick a different person to teach each week and ask them for ten minutes"
+     ]
+    },
+    {
+     "name": "Teach a knot each week",
+     "do": [
+      "Stand beside your learner, not across from them, so the rope moves the same way for both of you",
+      "Tie it slowly one step at a time while they copy you",
+      "When they get it wrong, stay calm and kind and show just that step again"
+     ]
+    },
+    {
+     "name": "Make the knot board",
+     "do": [
+      "Ask each learner to tie their knot on a piece of cord for the board",
+      "Tape or tie the four knots to a piece of card with each knot's name and steps",
+      "Show the board to a grown-up and teach them one knot from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "show-how",
+     "can_dos": [
+      "teaching-a-skill-1-head-1",
+      "teaching-a-skill-1-hands-1",
+      "teaching-a-skill-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-show-how-3",
+   "name": "Teach a Game to Little Ones",
+   "summary": "The learner picks a simple game they love, such as a clapping game or a ball game, and teaches it to a few younger children at a family gathering or a neighborhood get-together, with a grown-up nearby. It ends with the little ones playing the game on their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and practice",
+     "do": [
+      "Pick a game that takes less than a minute to explain and needs little or no equipment",
+      "Break it into three or four steps and say them out loud to a grown-up",
+      "Practice showing it slowly to someone at home"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "At a gathering where a grown-up is nearby, invite two to four younger children to learn your game",
+      "Show each step slowly, then let them try it with you",
+      "Keep your voice kind when someone gets it wrong, and help them try again"
+     ]
+    },
+    {
+     "name": "Let them play",
+     "do": [
+      "Step back and let the younger children play a round without you",
+      "Afterwards tell a grown-up which step was hardest for them and how you helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "show-how",
+     "can_dos": [
+      "teaching-a-skill-1-hands-1",
+      "teaching-a-skill-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-check-and-coach-1",
+   "name": "Shoelace Coach",
+   "summary": "The learner coaches a younger child who is learning to tie shoelaces, over about a week of short practice times. The learner watches, asks the learner to show it back, helps only with the step that is missed, and ends when the learner ties their own shoes alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch first",
+     "do": [
+      "Ask your learner to tie a shoe while you only watch and say nothing",
+      "Ask them which part feels hardest and listen to the whole answer",
+      "Write down the step where it goes wrong"
+     ]
+    },
+    {
+     "name": "Coach the missed step",
+     "do": [
+      "Show only the missed step, then hand the laces back",
+      "Practice for five minutes a day for a week and note how many tries work",
+      "Each day tell them one thing they did well and one thing to try next"
+     ]
+    },
+    {
+     "name": "Solo tie test",
+     "do": [
+      "Explain to a grown-up the difference between your learner watching you tie and tying alone",
+      "With the grown-up watching, have your learner tie both shoes with no help at all",
+      "If it does not work yet, plan one more week on the step still missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-1",
+      "teaching-a-skill-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-check-and-coach-2",
+   "name": "Family Skill Swap Afternoon",
+   "summary": "In one afternoon each person in the family teaches a small skill to someone else, such as shuffling cards, folding a paper crane or juggling two scarves. The learner acts as the coach for the whole event, runs a can-you-do-it-alone check for each pair, and hands out feedback cards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the swap",
+     "do": [
+      "Ask each family member for one small skill they can teach in fifteen minutes",
+      "Pair people up so everyone teaches once and learns once",
+      "Make a feedback card for each pair with two lines, one thing done well and one thing to try next"
+     ]
+    },
+    {
+     "name": "Run the rounds",
+     "do": [
+      "Time each teaching round and walk between the pairs",
+      "Notice which learners are only watching and which are trying it themselves, and point it out"
+     ]
+    },
+    {
+     "name": "Solo checks and feedback",
+     "do": [
+      "Ask each learner to show the skill back alone while their teacher keeps hands off",
+      "Where a learner gets stuck, help with only that one step",
+      "Fill in each feedback card with one thing done well and one thing to try next, and read it out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-1",
+      "teaching-a-skill-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-check-and-coach-3",
+   "name": "Paper Frog Coaching Table",
+   "summary": "The learner runs a paper-folding table for younger children at a library craft time or a community event, with the event's grown-up in charge. Each visitor folds a jumping paper frog, and the learner checks that they can fold the next one alone before they leave.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange the table",
+     "do": [
+      "Ask a nearby library or community event whether a child may run a supervised folding table",
+      "Agree with the grown-up in charge where the table goes and that they stay nearby"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Get ready",
+     "do": [
+      "Fold ten frogs until you can do it without the picture",
+      "Write down the two steps most likely to go wrong and how you will help with each",
+      "Cut a stack of square paper and make a sample frog for the table"
+     ]
+    },
+    {
+     "name": "Coach at the table",
+     "do": [
+      "Fold the first frog alongside each visitor, then ask them to fold a second one while you watch",
+      "Ask what part feels tricky and listen before you show anything",
+      "Tell each visitor one thing they did well and one thing to try on their next frog"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count how many visitors folded a second frog with no help",
+      "Tell the grown-up in charge which step needed the most help and how you would change your teaching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-hands-1",
+      "teaching-a-skill-2-hands-2",
+      "teaching-a-skill-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-check-and-coach-4",
+   "name": "Three Scarf Juggling Coach",
+   "summary": "Over three weeks the learner coaches a family member from zero to juggling three light scarves, with two short coaching sessions a week. It ends with a solo check where the learner keeps the scarves going alone while the learner only watches.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start by listening",
+     "do": [
+      "Ask your learner what they think will be hard and let them finish before you answer",
+      "Watch them try one scarf, then two, without saying anything",
+      "Write down the one step they find hardest"
+     ]
+    },
+    {
+     "name": "Coach twice a week",
+     "do": [
+      "Hold two ten-minute sessions each week for three weeks",
+      "Each time, tell them one thing they did well and one thing to try next",
+      "Mark on a chart whether they did each step alone or only after watching you"
+     ]
+    },
+    {
+     "name": "Solo check",
+     "do": [
+      "Explain to a grown-up how you can tell watching from doing it alone",
+      "Ask your learner to juggle three scarves for ten throws while you keep your hands behind your back",
+      "If they are not there yet, plan one more week on the step still missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "check-and-coach",
+     "can_dos": [
+      "teaching-a-skill-2-head-1",
+      "teaching-a-skill-2-hands-2",
+      "teaching-a-skill-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-show-how-4",
+   "name": "Teach While a Mentor Watches",
+   "summary": "The learner teaches one small skill they know well, such as a card trick or a paper fold, to a family member while a trusted adult watches. The adult signs off when the learner has broken it into steps, shown it from the same side, and stayed kind through the mistakes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a skill you can do without thinking, such as a card trick, a paper fold or a hand-clap pattern",
+      "Write it as three to six numbered steps",
+      "Ask a parent or another trusted adult in the family to be your watcher"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Sit beside your learner, facing the same way, so your hands look like theirs",
+      "Show one step slowly, then let them try it before the next",
+      "When they get it wrong, say something kind and show only that step again"
+     ]
+    },
+    {
+     "name": "The sign-off",
+     "do": [
+      "Ask your watcher which of your steps was clear and which was muddled",
+      "Fix your step list and teach it once more to someone new while the watcher sees it",
+      "Ask the watcher to sign off the three things: steps in order, same-side showing, kind and patient"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "show-how",
+     "can_dos": [
+      "teaching-a-skill-1-head-1",
+      "teaching-a-skill-1-hands-1",
+      "teaching-a-skill-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "teaching",
+     "rung": 0,
+     "can_dos": [
+      "teaching-00-head-1",
+      "teaching-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-plan-a-lesson-1",
+   "name": "Paper Fortune Teller Lesson",
+   "summary": "The learner writes a one-page lesson plan for teaching three family members or friends to fold and play a paper fortune teller, gets the paper ready, and teaches it. It ends with a marked-up plan and three working fortune tellers made by the learners.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the plan",
+     "do": [
+      "Write one goal: by the end, each learner folds a fortune teller alone",
+      "Plan four parts with minutes for each: show it, fold it together, practice alone, check",
+      "Write the check: each learner folds a second one with no help"
+     ]
+    },
+    {
+     "name": "Get the materials ready",
+     "do": [
+      "Cut or fold square sheets, two for each learner and one spare",
+      "Fold a finished sample and a half-folded one to show the tricky step",
+      "Set the table before your learners arrive"
+     ]
+    },
+    {
+     "name": "Teach and check",
+     "do": [
+      "Run the lesson from your plan and watch the clock",
+      "If a step takes longer than planned, slow down and skip a part rather than rush",
+      "Do the check and note who folded the second one alone"
+     ]
+    },
+    {
+     "name": "Ask and improve",
+     "do": [
+      "Ask your learners what helped and what didn't",
+      "Write their answers on your plan in a different color and change one thing for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "plan-a-lesson",
+     "can_dos": [
+      "teaching-a-skill-3-head-1",
+      "teaching-a-skill-3-hands-1",
+      "teaching-a-skill-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-plan-a-lesson-3",
+   "name": "Teach the Laundry Sorting Job",
+   "summary": "The learner takes a real household job they do, such as sorting and folding laundry, and plans a short lesson to hand it to a younger brother or sister. It ends with the younger child doing the job alone and the job list updated.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Agree with both children which household job is being handed over",
+      "Agree that once the younger child can do it alone, the job is theirs on the family job list"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Write one goal, such as: sorts a load into lights and darks and folds towels alone",
+      "Plan a demonstration, practice with you watching, and a check at the end",
+      "Lay out a basket, a few clothes for each pile and two towels before you start"
+     ]
+    },
+    {
+     "name": "Teach and check",
+     "do": [
+      "Teach from the plan and change it if your learner gets stuck",
+      "For the check, watch them do a whole load while you keep your hands off",
+      "Ask what part was hard and what helped"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Change the family job list to show the job is theirs now",
+      "Write one change to your plan for the next time you teach a job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "plan-a-lesson",
+     "can_dos": [
+      "teaching-a-skill-3-head-1",
+      "teaching-a-skill-3-hands-2",
+      "teaching-a-skill-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 5,
+     "can_dos": [
+      "personal-and-household-services-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-plan-a-lesson-4",
+   "name": "Mini Lesson at a Family Gathering",
+   "summary": "At a family gathering the learner teaches a fifteen-minute lesson to a small group of cousins or relatives, such as a string figure or a folding trick, from a written plan. It ends with the group showing the skill and the learner's notes on what to change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan for a mixed group",
+     "do": [
+      "Write a plan with one goal, a demonstration, practice and a check",
+      "Plan an easier and a harder version for people who are faster or slower"
+     ]
+    },
+    {
+     "name": "Pack the kit",
+     "do": [
+      "Pack enough string or paper for everyone plus spares",
+      "Make a finished sample to show what they are aiming for"
+     ]
+    },
+    {
+     "name": "Teach and check",
+     "do": [
+      "Ask the host where and when you may run it, with a grown-up from your family there",
+      "Teach from your plan and check that each person can do it alone at the end"
+     ]
+    },
+    {
+     "name": "Ask what helped",
+     "do": [
+      "Ask two people what helped and what did not",
+      "Write it on your plan and say one change you would make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "plan-a-lesson",
+     "can_dos": [
+      "teaching-a-skill-3-head-1",
+      "teaching-a-skill-3-hands-1",
+      "teaching-a-skill-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "teaching",
+     "rung": 10,
+     "can_dos": [
+      "teaching-10-head-1",
+      "teaching-10-hands-1",
+      "teaching-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-6",
+   "name": "Three Speeds, One Knot",
+   "summary": "Plan one group lesson on a shoelace-weight bowline with a first step, a main task and a stretch for people who learn at different speeds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Break down",
+     "do": [
+      "Tie it slowly and write each move",
+      "Find the step where most hands go wrong",
+      "Make a large two-color sample"
+     ]
+    },
+    {
+     "name": "Plan three ways in",
+     "do": [
+      "A rope lying on a printed outline",
+      "The normal tie",
+      "Tying it behind the back or around a post"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Write three reasons someone may be slow, such as left-handedness, missing the start or stiff fingers",
+      "Add a help for each"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Teach four people with the leader present",
+      "Note the minute each succeeds",
+      "Explain to the leader why the slowest was not the least able"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-head-1",
+      "teaching-a-skill-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-7",
+   "name": "Two Notes for Everyone",
+   "summary": "Circulate through a session and give each of at least six people one exact strength and one next step.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn to see",
+     "do": [
+      "With the adult in charge, choose three things that make the skill good",
+      "Write what each looks like when right"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Watch a video of the skill",
+      "Say \"your elbow stayed high, and next, wait for the bounce\" and never just \"nice\""
+     ]
+    },
+    {
+     "name": "Circulate",
+     "do": [
+      "Spend under a minute with each person while the adult runs the session",
+      "Mark names so no one is skipped",
+      "Come back to see if the next step was tried"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask three people to repeat their note",
+      "Count how many acted on it",
+      "Have the adult tell you which note was too much at once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-8",
+   "name": "Ten Minute Station Leader",
+   "summary": "Run one repeating activity station for a club, class or camp while the adult in charge supervises the whole room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Write aim, group size, equipment, stop signal and what you will send to the adult",
+      "Choose an activity with no sharp, hot, high or water hazard"
+     ]
+    },
+    {
+     "name": "Set out",
+     "do": [
+      "Lay everything in the order it is used",
+      "Place yourself so you can see every face",
+      "Make a finished example and a half-finished one"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Explain in under a minute",
+      "Show once",
+      "Start hands moving",
+      "Give a hesitant person a real role, such as tester, without announcing why"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Change one thing between groups",
+      "Record minutes waiting against minutes doing",
+      "Show the adult the gain by the third round"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-hands-1",
+      "teaching-a-skill-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-9",
+   "name": "Helper of the Helpers",
+   "summary": "Train two younger helpers to coach beginners by asking first and touching last.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With the leader, pick two helpers and a simple skill they already do well",
+      "Get their parents' agreement if they are minors"
+     ]
+    },
+    {
+     "name": "Teach coaching",
+     "do": [
+      "Show \"watch, ask, show, wait\"",
+      "Practice keeping hands off the learner's work",
+      "Role-play a learner who says \"I can't\""
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Sit in while they help one person each with the leader nearby",
+      "Mark questions asked and times they took over"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Let them speak first",
+      "Name one strength and one next step",
+      "Repeat until each gets a beginner to finish with their own hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-head-1",
+      "teaching-a-skill-4-hands-2",
+      "teaching-a-skill-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-teaching-a-skill-teach-a-group-10",
+   "name": "What They Could Do After",
+   "summary": "Test a three-session mini-course by measuring what each person in the group could do before and after it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the target",
+     "do": [
+      "Write one thing they will do, how well and without what help, such as \"read a bus timetable and choose a bus in two minutes\"",
+      "Have the leader agree it is worth learning"
+     ]
+    },
+    {
+     "name": "Before",
+     "do": [
+      "Give each a quick private try with the leader's agreement",
+      "Record done, done with help or not yet",
+      "Tell them it is a test of the teaching"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Plan session two from the results of session one",
+      "Use pairs of mixed speed",
+      "End each with every person doing it"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Repeat the same task with a new example",
+      "Chart each person's change",
+      "Tell the leader what you would cut and which learner needs another way in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "teaching-a-skill",
+     "rung": "teach-a-group",
+     "can_dos": [
+      "teaching-a-skill-4-hands-1",
+      "teaching-a-skill-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

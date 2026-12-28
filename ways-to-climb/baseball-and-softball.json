@@ -1,0 +1,1092 @@
+{
+ "ladder": "baseball-and-softball",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-baseball-and-softball-035-8",
+   "name": "A Whole Season at One Spot",
+   "summary": "Log every inning at your main position from the first game to the last and turn it into an honest season report.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the log",
+     "do": [
+      "Make a row for each game with innings, chances, clean plays, errors, throwing or pitching notes and the score when you came in",
+      "Agree with the coach what counts as a clean play"
+     ]
+    },
+    {
+     "name": "Fill it honestly",
+     "do": [
+      "Write each game up the same night",
+      "Note the plays you did not reach as well as the ones you booted",
+      "Mark the innings you sat and why"
+     ]
+    },
+    {
+     "name": "Write the report",
+     "do": [
+      "Figure your clean plays per chance for each month of the season",
+      "Name the play that improved and the one that did not",
+      "Hand it to your coach before the exit meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 35,
+     "can_dos": [
+      "baseball-and-softball-35-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-035-9",
+   "name": "Two Rows Back at a College Game",
+   "summary": "Spend one game watching nothing but the college player at your position and bring home three details to try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Pick a college game within reach and sit where the position can be seen",
+      "Bring a notebook and a watch"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch one player",
+     "do": [
+      "Ignore the ball between pitches",
+      "Record where the player sets up for left-handed and right-handed hitters and with two strikes",
+      "Time the first step or the release on five plays"
+     ]
+    },
+    {
+     "name": "Steal three details",
+     "do": [
+      "Write each as something you could do on Monday",
+      "Show the list to your coach",
+      "Try one for a week and report whether it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 35,
+     "can_dos": [
+      "baseball-and-softball-35-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-035-10",
+   "name": "Warm-Up Guide for the New Child",
+   "summary": "Bring a newer teammate through the team's whole warm-up and throwing routine until they can run it without you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the order",
+     "do": [
+      "List each movement, how long it lasts and the throwing distances your team uses",
+      "Ask the coach or athletic trainer why each part comes where it does"
+     ]
+    },
+    {
+     "name": "Walk it together",
+     "do": [
+      "Do the routine side by side for three practices",
+      "Explain one reason a day rather than all of them at once",
+      "Keep both of you in the team's throwing line"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Let your teammate lead while you follow",
+      "Correct only what the coach would stop",
+      "Ask the coach to watch the fourth day and sign off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 35,
+     "can_dos": [
+      "baseball-and-softball-35-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-035-11",
+   "name": "The Twenty-Four Hour Inning",
+   "summary": "Practice a set way to own a bad inning, in the dugout and the day after, and keep a record of how each one went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write your script",
+     "do": [
+      "Choose a first sentence that names your part, such as \"I left that pitch up\"",
+      "Choose one useful thing to do on the bench",
+      "Ban two phrases that blame a teammate or an umpire"
+     ]
+    },
+    {
+     "name": "Use it in games",
+     "do": [
+      "Say the sentence once and get on with the job",
+      "Have a trusted teammate score you yes or no after each rough inning"
+     ]
+    },
+    {
+     "name": "Next-day page",
+     "do": [
+      "Write what happened, what you control and one drill for it",
+      "Do not write about anyone else",
+      "After five pages, show your coach what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 35,
+     "can_dos": [
+      "baseball-and-softball-35-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-040-6",
+   "name": "How They Got Me Out",
+   "summary": "Cut twelve clips of your own at bats or innings and name, with a count to prove it, the plan opponents used on you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather clips",
+     "do": [
+      "Collect twelve plate appearances or three innings against good teams",
+      "Label each with the count, pitch type and location, and result"
+     ]
+    },
+    {
+     "name": "Find the attack",
+     "do": [
+      "Tabulate first pitches, two-strike pitches and the location of your outs, or the counts where hitters did damage if you pitch",
+      "Circle the pattern that repeats most"
+     ]
+    },
+    {
+     "name": "Choose one fix",
+     "do": [
+      "Watch the clips with your coach and agree on one adjustment, such as moving in the box or changing the 2-0 pitch",
+      "Try it in the next game",
+      "Clip that game and report the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 40,
+     "can_dos": [
+      "baseball-and-softball-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-040-7",
+   "name": "Ballpark Emergency Map",
+   "summary": "Make a one-page emergency map of your home field that a brand-new teammate or a visiting parent could follow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk the field",
+     "do": [
+      "Go with the coach or athletic trainer to find the first aid kit, the nearest AED and the gate an ambulance can fit through",
+      "Time the walk from home plate to the AED"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Mark the gate, the AED, the exact street address and who holds the gate key",
+      "Write which adult calls 911, who meets the ambulance and who keeps players back"
+     ]
+    },
+    {
+     "name": "Drill it",
+     "do": [
+      "Hand the map to a new teammate and name a made-up injury",
+      "Watch without helping",
+      "Fix what confused them and ask the coach to post it in both dugouts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 40,
+     "can_dos": [
+      "baseball-and-softball-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-040-8",
+   "name": "First Aid Card before First Pitch",
+   "summary": "Earn a current certificate from a recognized first aid and CPR course and show how it applies to three baseball injuries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the course",
+     "do": [
+      "Sign up with a parent for one that includes hands-on CPR and AED practice",
+      "Finish the skills test in person",
+      "Write down the expiration date"
+     ]
+    },
+    {
+     "name": "Apply it",
+     "do": [
+      "Match what the course taught to a ball to the chest with a collapse, a head injury and a deep cleat cut",
+      "Write the first two actions for each in the course's own order"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Talk the coach through all three using the field's emergency plan",
+      "Name what you would leave to the athletic trainer",
+      "Put a copy of the card in the team folder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 40,
+     "can_dos": [
+      "baseball-and-softball-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-040-11",
+   "name": "The No-Thanks Calendar",
+   "summary": "Run one family calendar of games, school, sleep and rest, and use it to turn down the events that break your plan.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Put it all in",
+     "do": [
+      "Enter school deadlines, games, travel, lifts and true days off",
+      "Set a sleep target with a parent and block it like a game",
+      "Write the workload limits your coach set"
+     ]
+    },
+    {
+     "name": "Meet weekly",
+     "do": [
+      "Look seven days ahead together",
+      "Mark any day with two heavy items",
+      "Decide what gives before the week starts"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Say no well",
+     "do": [
+      "Write a short, polite reply that turns down extra innings or an event",
+      "Use it when the calendar shows a clash",
+      "At season's end count the events declined, the sleep targets met and the grades kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 40,
+     "can_dos": [
+      "baseball-and-softball-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-070-6",
+   "name": "Fifty-Two Weeks on One Sheet",
+   "summary": "Plan a full training year with your coach and athletic trainer and explain the reason for every block on it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix the hard dates",
+     "do": [
+      "Enter opening day, the likely last game, travel stretches and the medical check",
+      "Block complete rest from throwing next",
+      "Put the ramp back after it"
+     ]
+    },
+    {
+     "name": "Load the blocks",
+     "do": [
+      "Set weekly throwing, swing, lifting and sprint loads for off-season, preseason and in-season",
+      "Write the trigger that would cut each load, such as lost shoulder range or poor sleep"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Walk the coach and athletic trainer through the sheet",
+      "Answer why each block sits where it does",
+      "Revise at mid-season and keep both versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 70,
+     "can_dos": [
+      "baseball-and-softball-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-070-7",
+   "name": "Third Time through the Order",
+   "summary": "Track what changes when a good opponent sees you a second and third time, and prove your counter-move works.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Chart by trip",
+     "do": [
+      "Split your season into first, second and third meetings with the same opponent",
+      "Record pitch mix or swing decisions, contact quality and result for each"
+     ]
+    },
+    {
+     "name": "Prepare the switch",
+     "do": [
+      "Choose a second look, such as opening with the breaking ball or moving off the plate for the sinker",
+      "Write the sign that tells you to use it",
+      "Rehearse it before the series"
+     ]
+    },
+    {
+     "name": "Review it",
+     "do": [
+      "Check after each game whether you changed too early, on time or late",
+      "Compare third-meeting results before and after",
+      "Explain two cases to your coach on video"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 70,
+     "can_dos": [
+      "baseball-and-softball-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-070-9",
+   "name": "Slump Rules, Written While Hot",
+   "summary": "Write your own slump plan during a good stretch and follow it, unchanged, the next time results disappear for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Record what good looks like",
+     "do": [
+      "Save five clips, your pregame routine and your swing or strike-zone numbers while things go well",
+      "Note sleep and meals too"
+     ]
+    },
+    {
+     "name": "Set the rules",
+     "do": [
+      "Choose the measures you will trust, such as hard contact or first-pitch strikes",
+      "Allow one mechanical change at most and only with the coach",
+      "Name the teammate who will be honest with you"
+     ]
+    },
+    {
+     "name": "Use it and judge it",
+     "do": [
+      "Start the plan when the staff agrees you are in a slump",
+      "Keep the routine for ten games",
+      "Afterward write which rule you broke and what the numbers did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 70,
+     "can_dos": [
+      "baseball-and-softball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-070-10",
+   "name": "First Pro Clubhouse Interview",
+   "summary": "Learn how a first professional season really runs by questioning two people who have lived it, then write your own readiness list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the people",
+     "do": [
+      "Ask your coach to introduce you to a former player and a staff member who worked in the minors, an independent league or professional softball",
+      "Send them your questions first"
+     ]
+    },
+    {
+     "name": "Ask what is hard",
+     "do": [
+      "Cover housing, food on the road, daily schedule, coaching changes, release and pay",
+      "Ask each what they did in the first ten days",
+      "Do not ask for favors"
+     ]
+    },
+    {
+     "name": "Write the list",
+     "do": [
+      "Sort what you heard into skills, habits and paperwork",
+      "Mark what you already have",
+      "Review the gaps with your coach and a family member before you sign anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 70,
+     "can_dos": [
+      "baseball-and-softball-70-hands-1",
+      "baseball-and-softball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-080-7",
+   "name": "Quiet Post, Loud Crowd",
+   "summary": "Run a season-long media and online routine that keeps you accurate, calm and out of trouble, and check it against the record.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the routine",
+     "do": [
+      "Decide who handles your messages after a loss",
+      "Write three honest answers to questions you dread",
+      "Choose the hours when your phone is off"
+     ]
+    },
+    {
+     "name": "Practice under fire",
+     "do": [
+      "Have the team's media staff put hostile questions to you on camera",
+      "Cut any answer that blames a teammate, reveals an injury or guesses at a roster move"
+     ]
+    },
+    {
+     "name": "Check the record",
+     "do": [
+      "Review every quote and post at the end of each homestand",
+      "Correct an error in public once and plainly",
+      "Report threats to team security instead of replying"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 80,
+     "can_dos": [
+      "baseball-and-softball-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-080-8",
+   "name": "Report the Approach",
+   "summary": "Prove to your integrity officer that you know what to do when someone asks for inside information, a favor or a fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the clauses",
+     "do": [
+      "Find the current betting, inside-information and anti-doping rules that bind you",
+      "Write down the duty to report and the time allowed"
+     ]
+    },
+    {
+     "name": "Work four cases",
+     "do": [
+      "Decide what to do about a friend's question on tonight's starter, a paid prediction, a contaminated supplement and a missed test",
+      "Name who you call for each"
+     ]
+    },
+    {
+     "name": "Get checked",
+     "do": [
+      "Talk through your answers with the integrity or players' association contact",
+      "Fix what you got wrong",
+      "Keep the reporting line in your phone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 80,
+     "can_dos": [
+      "baseball-and-softball-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-080-9",
+   "name": "Overseas Season, One Bag of Notes",
+   "summary": "Keep a working notebook through a season in a new league and turn it into a guide for the next foreign player.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study before you land",
+     "do": [
+      "Learn the league's ball, strike-zone habits, practice culture and foreign-player rules",
+      "Learn twenty phrases for the field and the clinic in the local language"
+     ]
+    },
+    {
+     "name": "Note each series",
+     "do": [
+      "Write how you were pitched or hit, what you ate and how you recovered",
+      "Ask a local teammate to explain one thing that puzzled you"
+     ]
+    },
+    {
+     "name": "Leave the guide",
+     "do": [
+      "Turn the notes into five pages on playing, living and respect for the clubhouse's customs",
+      "Have a local teammate correct it",
+      "Hand it to the club for the next arrival"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 80,
+     "can_dos": [
+      "baseball-and-softball-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-080-10",
+   "name": "Selection Tournament Role Book",
+   "summary": "Prepare for a senior national team role by writing the job you would be picked for, not the job you hold at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the format",
+     "do": [
+      "Read the tournament's current rules on roster size, pitching limits, tiebreaker innings and substitutions",
+      "Work out how they change your use"
+     ]
+    },
+    {
+     "name": "Write the role",
+     "do": [
+      "Describe three jobs you could fill, such as pinch runner, lefty matchup or second catcher",
+      "List what each needs that you have not done lately"
+     ]
+    },
+    {
+     "name": "Rehearse it",
+     "do": [
+      "Ask your club for game chances in one of those jobs",
+      "Keep the results",
+      "Send the national team staff a one-page record when they ask for availability"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 80,
+     "can_dos": [
+      "baseball-and-softball-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-080-11",
+   "name": "Teach the Tag Play to Rookies",
+   "summary": "Give your club's newest players a one-hour session on one craft of your position and see it used in a game.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the craft",
+     "do": [
+      "Pick one thing you do better than most, such as catching the ball deep on a tag, holding runners or reading spin",
+      "Find three clips of you doing it and one of you failing"
+     ]
+    },
+    {
+     "name": "Teach the hour",
+     "do": [
+      "Show the failure first",
+      "Give one cue and twenty repetitions",
+      "Have each player teach it back to a partner"
+     ]
+    },
+    {
+     "name": "Look for it",
+     "do": [
+      "Watch the next ten games for the skill",
+      "Give each player one private note",
+      "Tell the coordinator who has it and who needs another hour"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 80,
+     "can_dos": [
+      "baseball-and-softball-80-hands-1",
+      "baseball-and-softball-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-6",
+   "name": "Run the Advance Meeting",
+   "summary": "Lead the scouting meeting before a series with a plan each player can carry onto the field in one sentence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it with the analysts",
+     "do": [
+      "Rank opposing hitters by how they do damage and pitchers by what they throw in each count",
+      "Check small samples against video",
+      "Decide what to leave out"
+     ]
+    },
+    {
+     "name": "Set the defense and the end",
+     "do": [
+      "Mark alignment for each hitter within the current shift rules",
+      "Settle which hitter you will not let beat you late",
+      "Match relievers to pockets of the order"
+     ]
+    },
+    {
+     "name": "Test the room",
+     "do": [
+      "Ask three players to repeat their job in one sentence",
+      "Hold the meeting under twenty minutes",
+      "Grade each call after the series as right plan, wrong plan or not carried out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-7",
+   "name": "First Slump, Second Locker",
+   "summary": "Stand beside a newly promoted teammate through the first month, with a plan for the road, the crowds and the first bad week.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start before trouble",
+     "do": [
+      "Show them the arrival time, meal room, meeting habits and how to get family tickets",
+      "Ask what helped them play well in the minors",
+      "Offer to eat together on the first trip"
+     ]
+    },
+    {
+     "name": "Catch the slump",
+     "do": [
+      "Watch for the player adding extra swings or going silent",
+      "Show them your own worst month in numbers",
+      "Steer them back to the one routine that was theirs"
+     ]
+    },
+    {
+     "name": "Let the staff in",
+     "do": [
+      "Point mental health or injury worries to the team's professionals",
+      "Check in weekly without talking mechanics unless asked",
+      "Hand off the role when they start helping someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-8",
+   "name": "Stay Up Audit",
+   "summary": "Study how the league has adjusted to you since your debut and write the plan that keeps you there another year.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Compare the books",
+     "do": [
+      "Set your first two months beside your latest two for pitch mix faced, zone share and damage by location",
+      "Pitchers compare how hitters now treat each pitch"
+     ]
+    },
+    {
+     "name": "Find the hole",
+     "do": [
+      "Ask an advance scout from your own club to write the plan for beating you",
+      "Accept it without arguing",
+      "Rank the holes by how often they cost runs"
+     ]
+    },
+    {
+     "name": "Close one",
+     "do": [
+      "Choose the most expensive hole",
+      "Train it with the coaches through one off-season block",
+      "Test it in spring games and show the before and after numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-9",
+   "name": "Hundred Sixty-Two Mornings",
+   "summary": "Hold one repeatable readiness routine through a full top-league schedule and learn which parts truly matter.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the core",
+     "do": [
+      "Agree with the athletic trainer and strength coach on a routine of no more than forty minutes",
+      "Write a short version for day games after night games",
+      "Include food and sleep"
+     ]
+    },
+    {
+     "name": "Mark every day",
+     "do": [
+      "Record core done, short version or missed",
+      "Add a readiness score before the game",
+      "Note time zones crossed"
+     ]
+    },
+    {
+     "name": "Test and trim",
+     "do": [
+      "At the halfway point compare the readiness score with and without each part",
+      "Drop what makes no difference",
+      "Teach the final version to a younger teammate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-10",
+   "name": "Starting Nine in Another Jersey",
+   "summary": "Take a starting job on the senior national team and prove within three workouts that you know a new team's whole system.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it early",
+     "do": [
+      "Get the signs, bunt coverages, relay rules and pitch-calling cards before camp",
+      "Write where they differ from your club's",
+      "Sort out insurance and workload terms with both medical staffs"
+     ]
+    },
+    {
+     "name": "Join fast",
+     "do": [
+      "Learn every teammate's name and preferred call language on the first day",
+      "Ask the catcher and middle infielders how they want balls called",
+      "Run each coverage once at walking speed"
+     ]
+    },
+    {
+     "name": "Pass the check",
+     "do": [
+      "Have the bench coach fire twenty situations at you",
+      "Get nineteen right",
+      "Write a page after the event on what the next new player should learn first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-090-11",
+   "name": "Community Diamond Workday",
+   "summary": "Bring teammates to repair a youth field properly, using a groundskeeper's standards, and leave a care plan behind.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask what is needed",
+     "do": [
+      "Walk the field with the league's volunteers and a groundskeeper",
+      "List low spots, lips at the grass edge, loose bases and torn fencing",
+      "Check base distances against the rulebook"
+     ]
+    },
+    {
+     "name": "Do the work",
+     "do": [
+      "Rake infield soil along the base paths instead of across into the grass",
+      "Fill and tamp the holes at the plate and the mound",
+      "Replace worn base anchors"
+     ]
+    },
+    {
+     "name": "Leave the plan",
+     "do": [
+      "Write a one-page routine for dragging, watering and covering",
+      "Show two volunteers each step",
+      "Ask the league for a photo of the field a month later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 90,
+     "can_dos": [
+      "baseball-and-softball-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-100-6",
+   "name": "Where the Series Turned",
+   "summary": "Present a pitch-level account of why a championship-level series turned, and mark where the tracking data misled the club.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the hinges",
+     "do": [
+      "Use win probability to list the ten plate appearances that moved the series most",
+      "Watch each in full",
+      "Record count, pitch choice, location and defensive alignment"
+     ]
+    },
+    {
+     "name": "Weigh the numbers",
+     "do": [
+      "Compare the pregame plan with what was thrown",
+      "Mark one place where the data was right and ignored and one where it was wrong or the sample too small"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Take the coaches through it in thirty minutes with six clips",
+      "Make one recommendation for pitch selection and one for alignment",
+      "Write down the objections and answer them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 100,
+     "can_dos": [
+      "baseball-and-softball-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-100-9",
+   "name": "The Example on Film",
+   "summary": "Let coaches film your ordinary habits for a season and see whether the player they point to is the player you are.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask for the camera",
+     "do": [
+      "Have staff clip every ground ball you hit, every called third strike and every between-innings jog",
+      "Agree that you will see all of it"
+     ]
+    },
+    {
+     "name": "Score yourself",
+     "do": [
+      "Count hard runs to first, silent reactions and on-time injury reports",
+      "Give yourself no credit for the ones on television",
+      "Ask a teammate which habit slips when you lose"
+     ]
+    },
+    {
+     "name": "Fix and share",
+     "do": [
+      "Work on the worst habit for a month and be scored again",
+      "Choose five clips, one of them bad, for a youth coach to use",
+      "Speak to them yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 100,
+     "can_dos": [
+      "baseball-and-softball-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-100-10",
+   "name": "A Defensive Craft in Print",
+   "summary": "Write and film a teaching manual on one skill of your position that coaches at any level could use without you there.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define the skill",
+     "do": [
+      "Choose something narrow, such as the backhand from the hole, framing the low strike or the rise ball grip and spin",
+      "List what beginners, high schoolers and professionals each do wrong"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Film each phase from two angles",
+      "Write the cue, the common fault and the drill that cures it",
+      "Have a biomechanist or master coach challenge each claim"
+     ]
+    },
+    {
+     "name": "Trial it",
+     "do": [
+      "Give it to three coaches at different levels",
+      "Ask for before and after scores from their players",
+      "Revise what they misread and publish it free through a coaching association"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 100,
+     "can_dos": [
+      "baseball-and-softball-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baseball-and-softball-100-11",
+   "name": "Hand On the Position",
+   "summary": "Prepare the player who will take your job, openly and thoroughly, through one full season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name it",
+     "do": [
+      "Tell the staff and the younger player that you will teach them",
+      "List what you know that is written nowhere, such as umpires' zones, park quirks and hitters' tells"
+     ]
+    },
+    {
+     "name": "Work side by side",
+     "do": [
+      "Share your pregame preparation each series",
+      "Let them lead it by midseason",
+      "Argue out two decisions a week with the clips open"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Have the player run a series alone while you only watch",
+      "Review it once",
+      "Give the staff an honest note on what is ready and what still needs you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baseball-and-softball",
+     "rung": 100,
+     "can_dos": [
+      "baseball-and-softball-100-hands-2",
+      "baseball-and-softball-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

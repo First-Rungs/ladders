@@ -1,0 +1,610 @@
+{
+ "ladder": "japanese",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-japanese-000-1",
+   "name": "Bow, Greet and Shoes Off",
+   "summary": "The learner learns how to greet and enter a home politely in Japanese and practices it for a day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Practice hello and thank you with a speaker or recording",
+      "Learn a small bow"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Make a shoe spot by the door",
+      "Line shoes up facing out"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Greet everyone who comes in",
+      "Say thank you for each meal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-010-1",
+   "name": "Read Your First Kana",
+   "summary": "The learner learns a first set of hiragana, a few a day, and proves it by reading real words.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn a row",
+     "do": [
+      "Trace, copy and say five signs",
+      "Make up a picture to remember each"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Mix old and new cards daily",
+      "Write three from memory"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Sound out ten short words",
+      "Find out what they mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "hiragana-and-katakana",
+     "rung": "basic-hiragana",
+     "can_dos": [
+      "hiragana-and-katakana-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-020-1",
+   "name": "Origami Directions in Japanese",
+   "summary": "The learner folds a model from Japanese instructions and then teaches it using the same words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the words",
+     "do": [
+      "Find fold, open, turn over and corner",
+      "Match each to a movement"
+     ]
+    },
+    {
+     "name": "Fold",
+     "do": [
+      "Follow step by step",
+      "Go back when it doesn't look right"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lead someone through it in Japanese",
+      "Give them the finished model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "origami",
+     "rung": "first-folds-and-a-square",
+     "can_dos": [
+      "origami-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "origami",
+     "rung": "bases-symbols-and-standing-forms",
+     "can_dos": [
+      "origami-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-030-1",
+   "name": "Bento Label and Lunch",
+   "summary": "The learner packs lunches for the family, labels each food in Japanese and explains the choices.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose five colors of food",
+      "Learn the names"
+     ]
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Prepare it with a parent",
+      "Write labels in kana and any kanji you know"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what's inside and why",
+      "Use the set phrases before and after eating"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-040-1",
+   "name": "Polite or Plain",
+   "summary": "The student learns when to use polite and plain speech and acts out the same scene both ways.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Note how speakers talk to a friend, teacher and customer",
+      "List the changes"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a short scene in two versions",
+      "Have a speaker correct them"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Perform both",
+      "Explain why each fits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-050-1",
+   "name": "Haiku Walk and Notebook",
+   "summary": "The student writes a small book of haiku in Japanese from daily walks, with a season word in each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the form",
+     "do": [
+      "Read ten well-known ones",
+      "Find the season word and the turn"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Take a short walk each day",
+      "Draft one and count the sounds"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Choose seven",
+      "Copy them by hand and read them to a listener"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-020-2",
+   "name": "Three Bottles, Two Books, One Cat",
+   "summary": "Count twenty real things in Japanese with the right counter and catch the sound changes hidden in one, three, six and eight.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Group",
+     "do": [
+      "Put out flat things, long thin things, books and small objects",
+      "Use mai, hon, satsu and ko",
+      "Use pictures for animals and people with hiki and nin"
+     ]
+    },
+    {
+     "name": "Read aloud",
+     "do": [
+      "Write one to ten for each in kana",
+      "Mark changes such as ippon, sanbon and roppon",
+      "Mark hitori and futari as special"
+     ]
+    },
+    {
+     "name": "Ask and answer",
+     "do": [
+      "Have a partner ask \"nan-bon desu ka\" or the matching question",
+      "Answer in a full sentence and place the number before the verb"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher point to twelve pictures",
+      "Get ten counters and sounds right",
+      "Write the two you missed on tomorrow's list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-030-2",
+   "name": "Te-Form Morning, One Breath",
+   "summary": "Tell your whole morning in linked te-form sentences and show that you know the sound rule behind each verb.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Put twenty morning verbs into ichidan, godan and irregular groups",
+      "Write how endings such as mu, ku, su and ru change",
+      "Mark itte as the exception"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Draw eight pictures, such as okite, kao o aratte and gohan o tabete",
+      "Put te kara where one action must finish before the next"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Tell it with only one tense ending at the close",
+      "Record it and listen for tte, nde and ite"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let a teacher change three verbs and the final tense",
+      "Tell it again",
+      "Explain the rule for any form you guessed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-040-2",
+   "name": "Door Opens, I Open the Door",
+   "summary": "Pair fifteen Japanese intransitive and transitive verbs through small actions and use them to describe who did what, or that nobody is named.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Draw pairs such as aku and akeru, kieru and kesu, ochiru and otosu",
+      "Write ga beside one kind and o beside the other"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Open a door and describe the act",
+      "Then look at an open one and use aite iru or akete aru",
+      "Explain what the second says about a purpose"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Write a ten-line kitchen mishap",
+      "Change one line so it admits blame and one so it only reports the result"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher point to eight pictures",
+      "Choose verb, particle and form",
+      "Say how your choice changes who seems responsible"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-050-2",
+   "name": "Teacher Is Out, Humble Phone Call",
+   "summary": "Handle a role-played office or school phone call in Japanese using respectful words for them and humble words for your side.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Put common verbs in a three-column chart, such as iku, irassharu and mairu, or iu, ossharu and mosu",
+      "Mark who is raised and who is lowered"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Practice answering, asking who is calling, saying Tanaka is out and offering a message",
+      "Drop san when naming your own side's person to an outsider"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Have a teacher call with a name, time and number",
+      "Repeat each back",
+      "Pause with small listening sounds and not silence"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hand over the written message",
+      "Correct double honorifics and mixed directions",
+      "Repeat with the caller now a friend and change the style"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-070-1",
+   "name": "Kishotenketsu Rewrite",
+   "summary": "Write one opinion in Japanese twice, first with the point at the front and then with a turn that changes how the reader sees the opening.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read three short newspaper columns",
+      "Mark introduction, development, turn and close",
+      "Note that not every Japanese essay follows this pattern"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the claim in the first line of version one",
+      "In version two, open with an everyday scene and let a new angle arrive in the third part"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Use links such as tokoro ga, sate and tsumari where they earn their place",
+      "Keep plain or de aru style steady to the end"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have two proficient readers say where they first knew your view",
+      "Ask which suited a report and which a column",
+      "Revise the turn if it felt like a mistake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-080-1",
+   "name": "Hojoki's River in Three Japaneses",
+   "summary": "Read the opening of Hojoki in classical Japanese and turn it into modern Japanese and English without flattening its river image.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use an annotated school edition",
+      "Mark classical endings such as zu and tari, and old kana spelling",
+      "Look up verbs in a classical dictionary"
+     ]
+    },
+    {
+     "name": "Parse",
+     "do": [
+      "Write particle, verb form and hidden subject under the first five sentences",
+      "Read aloud until the paired phrases balance"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write one close version and one that a modern reader would enjoy",
+      "Compare with two published translations only after yours is finished"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Explain impermanence as the text presents it and one word that has no neat match",
+      "Have a teacher test five forms and correct any modern meaning you read into them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-090-1",
+   "name": "Nemawashi Before the Ringi Form",
+   "summary": "Prepare one proposal in Japanese by sounding out the people it affects before a decision document moves for approval.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "With a Japanese-speaking colleague, choose a real or teaching proposal",
+      "List who is affected, who decides and what each may worry about",
+      "Do not assume every office works this way"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Draft short openings such as \"go-sodan ga aru no desu ga\"",
+      "Hold separate talks",
+      "Record concern, evidence and what you changed"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a one-page proposal with purpose, cost, schedule and risk",
+      "Give changes from the talks",
+      "Check company form, titles and order of approval"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have two people read tone and logic",
+      "Present it in a meeting",
+      "Report which objection was settled early and which was only politely delayed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-japanese-100-1",
+   "name": "Who Did It When Nobody Says",
+   "summary": "Interpret and translate twelve Japanese passages with missing subjects and show the evidence for every \"I\", \"we\", \"they\" or passive you add.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With a trainer, choose speech, contract, medical training and fiction passages with permission",
+      "Hide names from any real case"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Use honorific direction, giving and receiving verbs, topic and earlier lines to find the likely actor",
+      "Mark one, two or more possible readings"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "In translation, keep useful ambiguity",
+      "In interpreting, choose a neutral form, wait or ask",
+      "Never turn a guess into someone's admission"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a second professional work the same twelve",
+      "Argue only from the source",
+      "Record which cases need a clarification question and how you would ask it openly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "japanese",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

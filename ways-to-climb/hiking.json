@@ -1,0 +1,66 @@
+{
+ "ladder": "hiking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hiking-first-trail-1",
+   "name": "Trail Ready Door Kit",
+   "summary": "The learner builds their own trail kit that lives by the door: a whistle on a cord, a water bottle, a snack pouch, a trash bag and a picture card for choosing shoes and a jacket or hat. At the end there is a kit ready to grab and a child who can show the lost-child whistle drill.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather your kit",
+     "do": [
+      "Find a small bag or bin that can sit by the door and put your name on it",
+      "Add a water bottle you can open yourself and a pouch for a snack",
+      "Add a bag for carrying your own trash home",
+      "Tie a whistle to a cord you can clip to your bag or jacket"
+     ]
+    },
+    {
+     "name": "Make the get-dressed card",
+     "do": [
+      "Draw a card with three kinds of day: hot and sunny, cold, and wet",
+      "Next to each day, draw the jacket or hat you would wear",
+      "Pick out your shoes that fit and grip best, and ask an adult to check the fit and the soles"
+     ]
+    },
+    {
+     "name": "Practice the whistle drill",
+     "do": [
+      "In a yard or a park, play a game where the adults step out of sight for a moment",
+      "Stop, stay right where you are and blow three blasts on your whistle",
+      "Play it three times, and stay put until an adult comes back to you each time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the kit and the drill",
+     "do": [
+      "Look outside, choose your shoes and your jacket or hat for today, and have an adult check",
+      "Show each thing in your kit and say what it is for, including why your trash comes home",
+      "Tell an adult what you would do if you lost sight of your group on a trail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hiking",
+     "rung": "first-trail",
+     "can_dos": [
+      "hiking-1-hands-2",
+      "hiking-1-head-1",
+      "hiking-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "search-and-rescue-basics",
+     "rung": "stays-found",
+     "can_dos": [
+      "search-and-rescue-basics-1-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

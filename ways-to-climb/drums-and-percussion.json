@@ -1,0 +1,1875 @@
+{
+ "ladder": "drums-and-percussion",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-drums-and-percussion-000-2",
+   "name": "Walk the Beat",
+   "summary": "The learner practices feeling a steady beat with feet, hands and voice for a few minutes each day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "March",
+     "do": [
+      "Walk to a song so your feet land on the beat",
+      "Stop when it stops"
+     ]
+    },
+    {
+     "name": "Add hands",
+     "do": [
+      "Clap on every step",
+      "Then clap on every second step"
+     ]
+    },
+    {
+     "name": "Keep it silent",
+     "do": [
+      "Keep the beat inside for four counts",
+      "Come back in together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-000-4",
+   "name": "Echo Game Leader",
+   "summary": "The learner leads a clap-and-copy game for younger children at home or at a gathering.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make patterns",
+     "do": [
+      "Invent five short clap patterns",
+      "Put them from easy to tricky"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say the pattern in words so it's easy to remember",
+      "Try them on a grown-up"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Clap and point when it's their turn",
+      "Let a younger child be the leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-010-3",
+   "name": "Hearing Helper",
+   "summary": "The learner sets up a safe practice spot that protects ears and neighbors, and shows a grown-up the plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn why",
+     "do": [
+      "Ask a grown-up to explain how loud sound harms hearing",
+      "Try your ear protection on"
+     ]
+    },
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose quiet pads or mutes",
+      "Agree on practice hours"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Walk a grown-up through the plan",
+      "Keep to it for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-010-5",
+   "name": "Drum Shop or Band Room Visit",
+   "summary": "The learner tries several percussion instruments with someone who can show how each one is struck.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask a band teacher or shop for a quiet time",
+      "Ask before touching"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try three",
+     "do": [
+      "Play a drum, a cymbal and a tuned instrument",
+      "Ask where on each to hit"
+     ]
+    },
+    {
+     "name": "Record it",
+     "do": [
+      "Draw the three",
+      "Write one word for each sound"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-020-1",
+   "name": "Read the Rhythm Card",
+   "summary": "The learner makes a set of rhythm cards, learns to read them and builds longer patterns by laying them in a row.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Write one measure on each of ten cards",
+      "Include rests"
+     ]
+    },
+    {
+     "name": "Read them",
+     "do": [
+      "Say each out loud, then play it",
+      "Sort out the tricky ones"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Lay four in a row and play without stopping",
+      "Have someone rearrange them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-020-2",
+   "name": "Click Track Friend",
+   "summary": "The learner practices with a click every day until speeding up and slowing down become easy to hear.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start at a comfy speed",
+     "do": [
+      "Play one beat for two minutes",
+      "Notice when you rush"
+     ]
+    },
+    {
+     "name": "Take the click away",
+     "do": [
+      "Mute it for four counts and see if you come back together",
+      "Stretch the silence"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Record a groove without the click",
+      "Check it against one afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-020-3",
+   "name": "Eight Rudiments Passed",
+   "summary": "The learner learns eight basic sticking patterns and plays each slow, faster and slow again for a teacher or experienced drummer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn two a week",
+     "do": [
+      "Say the sticking as you play",
+      "Keep both hands low and loose"
+     ]
+    },
+    {
+     "name": "Open and close",
+     "do": [
+      "Start slow, speed up smoothly, then slow down",
+      "Stop if it gets tight"
+     ]
+    },
+    {
+     "name": "Play them",
+     "do": [
+      "Show all eight in any order",
+      "Have each one checked off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-020-4",
+   "name": "Beat for a Friend's Song",
+   "summary": "The learner plays simple percussion for someone else's song and learns to support rather than show off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Ask the singer or player to do the song twice",
+      "Choose the right volume"
+     ]
+    },
+    {
+     "name": "Choose less",
+     "do": [
+      "Pick one pattern that fits",
+      "Leave space when they breathe"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Perform together",
+      "Ask whether the beat helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-030-2",
+   "name": "Three Grooves, Three Styles",
+   "summary": "The learner learns a groove from each of three styles and records a short sample of each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Find a good recording for each style",
+      "Tap what the drummer repeats"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Play the main pattern slowly",
+      "Add one detail that makes it sound right"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Make a one-minute sample of each",
+      "Say where the style comes from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-030-3",
+   "name": "Mallet Tune",
+   "summary": "The learner learns a short melody on a xylophone or glockenspiel and reads it from the page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know the bars",
+     "do": [
+      "Find every C and F",
+      "Say note names as you move"
+     ]
+    },
+    {
+     "name": "Learn it",
+     "do": [
+      "Alternate hands",
+      "Look ahead at the page rather than at the mallets"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play it for the family",
+      "Add a second part with a partner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-030-4",
+   "name": "Setup and Strike Crew",
+   "summary": "The learner helps set up and pack percussion for a school, club or community concert.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask the person in charge",
+      "Work beside an adult, who lifts the heavy and tall items"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Follow the stage plan",
+      "Check stands are tight"
+     ]
+    },
+    {
+     "name": "Strike",
+     "do": [
+      "Pack every item where it belongs",
+      "Report anything loose or broken"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-030-5",
+   "name": "Play a Whole Song Chart",
+   "summary": "The learner reads a full song chart and plays it with others from the count-in to the last hit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark it",
+     "do": [
+      "Circle repeats, stops and the ending",
+      "Choose where fills belong"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Play it with a recording",
+      "Fix the form before the details"
+     ]
+    },
+    {
+     "name": "Play it live",
+     "do": [
+      "Count the group in",
+      "End together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-1",
+   "name": "Four Limbs at Once",
+   "summary": "The student builds independence with short daily patterns that give each limb its own job.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the base",
+     "do": [
+      "Keep one hand and one foot on a repeating pattern",
+      "Get it automatic"
+     ]
+    },
+    {
+     "name": "Add a layer",
+     "do": [
+      "Move the free hand through simple rhythms",
+      "Add the last limb when it's easy"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Put one pattern into a song",
+      "Check it still feels relaxed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-2",
+   "name": "Section Feature",
+   "summary": "The student writes a one-minute feature for a percussion group and rehearses it to performance.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Give each player a clear part",
+      "Include one surprise"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Teach it slowly in layers",
+      "Write in louds and softs"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play it at a concert or practice",
+      "Ask players what to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-3",
+   "name": "Beat Class for Beginners",
+   "summary": "The student teaches a one-hour beginner session at a library, club or school with staff present.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose one beat everyone can leave with",
+      "Gather safe things to tap"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Build it from feet to hands",
+      "Go around and help"
+     ]
+    },
+    {
+     "name": "End strong",
+     "do": [
+      "Play along with a song",
+      "Tell them how to keep going at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-4",
+   "name": "Learn a Tradition From a Player",
+   "summary": "The student learns a rhythm from a drumming tradition with someone who grew up with it or has studied it deeply.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find a teacher",
+     "do": [
+      "Ask at a cultural center or community group",
+      "Go with a parent each time"
+     ]
+    },
+    {
+     "name": "Learn with respect",
+     "do": [
+      "Ask what the rhythm is for and when it's played",
+      "Learn the words or sounds that go with it"
+     ]
+    },
+    {
+     "name": "Share properly",
+     "do": [
+      "Ask what's fine to perform",
+      "Name your teacher and the tradition when you play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-5",
+   "name": "Audition the Groove",
+   "summary": "The student plays set grooves, a prepared piece and a reading line for an experienced drummer or director.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ready five grooves at slow and fast speeds",
+      "Learn a short snare or mallet piece"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Set your own tempo each time",
+      "Read a new line once through"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Ask what would get you into the next group",
+      "Practice that first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-050-1",
+   "name": "Style Deep Dive",
+   "summary": "The student spends a season inside one style, learning its history, key players and essential feel.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build a listening list",
+     "do": [
+      "Choose ten recordings across the years",
+      "Note what changed"
+     ]
+    },
+    {
+     "name": "Learn the feel",
+     "do": [
+      "Copy one groove a week",
+      "Record yourself beside the original"
+     ]
+    },
+    {
+     "name": "Join in",
+     "do": [
+      "Play with others who know the style",
+      "Ask what to work on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-050-2",
+   "name": "Record Drums for a Friend's Track",
+   "summary": "The student records a drum or percussion part for someone's song and works to their directions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the brief",
+     "do": [
+      "Ask for tempo, mood and examples",
+      "Agree on the deadline"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Tune the drums to suit the song",
+      "Plan the parts section by section"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Record two versions",
+      "Label the files and make one round of changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-050-3",
+   "name": "Percussion Trio Set",
+   "summary": "Three players prepare a short set that mixes tuned and untuned instruments.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose music",
+     "do": [
+      "Include one written work and one of your own",
+      "Plan instrument moves"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Watch each other for cues",
+      "Practice the changes between pieces"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play for an audience",
+      "Explain one unusual instrument"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-050-4",
+   "name": "Drumline Mentor",
+   "summary": "The student helps new members of a school or community drumline learn technique and marching habits.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the job",
+     "do": [
+      "Ask the leader what beginners need",
+      "Agree on how you'll help"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Teach grip and timing before speed",
+      "Praise effort you can name"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Let the new players lead a warm-up",
+      "Tell the leader who is ready for more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-1",
+   "name": "Audition on Every Instrument",
+   "summary": "The student prepares snare, mallets, timpani or drum set as schools require for a percussion audition.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare rules",
+     "do": [
+      "List what each school asks",
+      "Find where you can practice timpani and marimba"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Give each instrument set days",
+      "Keep a warm-up for each"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Make a full run on all of them",
+      "Ask a teacher which is weakest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-2",
+   "name": "Four Mallet Habit",
+   "summary": "The student develops a relaxed four-mallet grip with daily exercises and a first solo.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the grip",
+     "do": [
+      "Get shown in person",
+      "Stop if the hand aches"
+     ]
+    },
+    {
+     "name": "Exercise",
+     "do": [
+      "Practice each stroke type for a few minutes",
+      "Use a mirror"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Learn a short solo",
+      "Memorize it in sections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-3",
+   "name": "Timpani Tuning Test",
+   "summary": "The student learns to hear, sing and tune timpani and proves it with a mentor calling pitches.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Train the ear",
+     "do": [
+      "Sing each interval from a given note",
+      "Hum it quietly to yourself"
+     ]
+    },
+    {
+     "name": "Learn the pedal",
+     "do": [
+      "Slide up to the note, never down past it",
+      "Check without striking hard"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Tune four called pitches",
+      "Change one during a counted rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-4",
+   "name": "See a Percussion Studio",
+   "summary": "The student visits a university percussion studio and learns about its instruments, ensembles and practice rooms.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask about visiting a rehearsal",
+      "Plan the trip together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explore",
+     "do": [
+      "Ask how students share instruments and time",
+      "Listen to a percussion ensemble"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write what you'd gain there",
+      "List two questions for the next visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-5",
+   "name": "Benefit Percussion Concert",
+   "summary": "The student plans a concert that raises support for instruments at a school or center.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan with adults",
+     "do": [
+      "Choose the need, the hall and who handles money",
+      "Invite performers"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Plan a stage map for quick changes",
+      "Write short introductions"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Perform and thank helpers",
+      "Report what was raised"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-070-1",
+   "name": "Diploma Program Across Percussion",
+   "summary": "The student performs a diploma-level program on several instruments with smooth setup changes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design it",
+     "do": [
+      "Follow the rules on timing and variety",
+      "Order works to cut stage moves"
+     ]
+    },
+    {
+     "name": "Rehearse the moves",
+     "do": [
+      "Time each change",
+      "Train a stage helper"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Hold a full trial",
+      "Trim whatever ran long"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-070-2",
+   "name": "Recording Critique Month",
+   "summary": "The student records daily and reviews one element at a time: time, touch, tone or shape.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the weeks",
+     "do": [
+      "Give each week one focus",
+      "Pick a fixed passage"
+     ]
+    },
+    {
+     "name": "Record and listen",
+     "do": [
+      "Keep it under two minutes",
+      "Write one sentence"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Hear day one beside the last day",
+      "Share both with a teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-070-3",
+   "name": "Lead Percussion for a Musical",
+   "summary": "The student covers a full percussion book for a stage show and stays reliable all run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare the book",
+     "do": [
+      "Plan the layout so nothing is out of reach",
+      "Mark cues"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Work with the conductor on quiet scenes",
+      "Prepare backup sticks"
+     ]
+    },
+    {
+     "name": "Play the run",
+     "do": [
+      "Check the setup before each show",
+      "Note and fix any slip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-070-4",
+   "name": "Excerpts With a Principal Player",
+   "summary": "The student plays standard orchestral percussion excerpts for an experienced orchestral player.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Learn each one from the full score",
+      "Pick sticks for each"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Perform in a random order",
+      "Adjust when they ask for a different sound"
+     ]
+    },
+    {
+     "name": "Write it down",
+     "do": [
+      "Note stick and sound choices",
+      "Replay a month later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-070-5",
+   "name": "Community Percussion Workshop",
+   "summary": "The student plans and teaches a workshop series for adults or teens new to percussion.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan three sessions",
+     "do": [
+      "Set one goal for each",
+      "Borrow enough instruments"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Start with the body, then instruments",
+      "Keep everyone playing"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Share a short performance",
+      "Pass members to an ongoing group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-080-2",
+   "name": "Groove With Many Bands",
+   "summary": "The performer freelances with several groups in one season and learns to fit each quickly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Prepare a compact kit",
+      "Build a chart-reading habit"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Learn each set before the first rehearsal",
+      "Ask leaders what they want"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Track income, costs and travel",
+      "Keep the groups that help you grow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-080-3",
+   "name": "Hands-On School Show",
+   "summary": "The performer gives a school show where children help build a piece live.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on numbers and sound level with the school",
+      "Design call-and-response parts"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Demonstrate instruments from several traditions and name them properly",
+      "Build the piece with the audience"
+     ]
+    },
+    {
+     "name": "Leave a trail",
+     "do": [
+      "Give the teacher three classroom rhythms",
+      "Answer questions by letter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-080-4",
+   "name": "Technique Rebuild",
+   "summary": "The performer picks one weakness, such as rolls or foot speed, and rebuilds it from the ground up.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the cause",
+     "do": [
+      "Film it",
+      "Ask a teacher to name what's behind it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Practice slowly every day",
+      "Avoid music that brings back the old habit for a month"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Bring it into a piece",
+      "Film again and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-080-5",
+   "name": "Ensemble Assessment",
+   "summary": "The performer leads a percussion ensemble through one work and is assessed on preparation and results.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Study the score",
+      "Set the layout and stickings"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Run two rehearsals",
+      "Solve one balance problem and one timing problem"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Perform for faculty",
+      "Discuss what you'd do with one more week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-090-1",
+   "name": "Multi-Percussion Premiere",
+   "summary": "The performer works with a composer on a new piece for a custom setup and gives its first performance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan together",
+     "do": [
+      "Agree on a setup that can travel",
+      "Share sounds the composer may not know"
+     ]
+    },
+    {
+     "name": "Test drafts",
+     "do": [
+      "Try each section",
+      "Suggest clearer notation"
+     ]
+    },
+    {
+     "name": "Premiere",
+     "do": [
+      "Perform it",
+      "Write a setup guide for the next player"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-090-2",
+   "name": "Rhythm Field Study",
+   "summary": "The performer studies a drumming tradition over time with recognized teachers and writes about it with their approval.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask and agree",
+     "do": [
+      "Explain your purpose",
+      "Agree on credit, pay and recording"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Attend lessons and gatherings",
+      "Keep daily notes"
+     ]
+    },
+    {
+     "name": "Share back",
+     "do": [
+      "Show your teachers the draft first",
+      "Correct what they say is wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-090-3",
+   "name": "Guest Coach at a Festival",
+   "summary": "The performer coaches percussion students at a festival under its rules and gives each one something useful.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask for repertoire ahead",
+      "Bring sticks and spare parts"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Hear first, then pick one idea",
+      "Have the student teach it back"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write notes for the students' teachers",
+      "Thank the hosts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-090-4",
+   "name": "Defend a Master's Program",
+   "summary": "The performer presents a graduate program and answers a panel's questions about choices and sources.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Link the works with a clear idea",
+      "Gather sources for each"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play the program",
+      "Stay calm through equipment surprises"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain your choices",
+      "Revise your notes afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-090-5",
+   "name": "Free Tuning Clinic",
+   "summary": "The performer helps schools and groups get their drums tuned, padded and safe.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the day",
+     "do": [
+      "List each school's drums",
+      "Gather heads and tools"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Tune with the students and show them why",
+      "Mark what needs a repair shop"
+     ]
+    },
+    {
+     "name": "Leave a guide",
+     "do": [
+      "Write a one-page care chart",
+      "Check in at the end of term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-1",
+   "name": "Build a Percussion Season",
+   "summary": "The musician plans and plays a full season of recitals, ensemble work and teaching with a real budget.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set goals for income, art and rest",
+      "Map instrument transport"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Confirm each date in writing",
+      "Keep gear insured and maintained"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare results with goals",
+      "Decide what to drop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-2",
+   "name": "Percussion Group With a Purpose",
+   "summary": "The musician founds a percussion ensemble with a distinct purpose and leads it through its first concerts.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Name the purpose",
+     "do": [
+      "Write it in one sentence",
+      "Choose members who share it"
+     ]
+    },
+    {
+     "name": "Build repertoire",
+     "do": [
+      "Mix commissions and existing works",
+      "Settle rights"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Perform three times",
+      "Ask for frank reviews from people you respect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-3",
+   "name": "Teach Teachers to Teach Drums",
+   "summary": "The musician trains general music teachers to lead percussion safely and well.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the need",
+     "do": [
+      "Ask what gear and time they have",
+      "Plan around it"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Teach grip, tuning and class control",
+      "Let each teacher lead"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Share recordings",
+      "Answer questions through the term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-4",
+   "name": "Studio That Lasts",
+   "summary": "The musician runs a percussion studio with written goals, safe practice and two recitals a year.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set standards",
+     "do": [
+      "Write policies on hearing safety, fees and progress",
+      "Review them yearly"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Balance reading, ear and creativity",
+      "Record each student twice a year"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Bring in a guest artist",
+      "Help students find groups to join"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-5",
+   "name": "Principal Audition or Showcase",
+   "summary": "The musician prepares for a top-level audition or showcase and performs it under real conditions.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the plan",
+     "do": [
+      "Work back from the date",
+      "Schedule mocks with colleagues"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Polish the first ten seconds of everything",
+      "Practice after travel"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Take it",
+      "Write a review with one person you trust"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-030-6",
+   "name": "Drum Fill Phrase Puzzle",
+   "summary": "Write one two-beat, one four-beat and one crash-ended fill that all bring a groove back on the same beat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With the teacher, choose a slow two-bar groove",
+      "Count every eighth or sixteenth aloud",
+      "Use ear protection at a full kit"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put rests in the first fill",
+      "Keep the bass-drum pulse in the second",
+      "Choose a crash only for the third",
+      "Draw sticking under each note"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Play four rounds at 70 beats a minute",
+      "Use a click",
+      "Have a listener speak \"one\" as you return",
+      "Fix the fill, not the volume"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let the teacher pick the fill just before bar four",
+      "Land all three on beat one",
+      "Play the winning one with a bass player or recording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-040-6",
+   "name": "Four Percussion Parts, One Room",
+   "summary": "Set and balance a four-player percussion passage from the score before one person covers another person's quiet line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "With the director, choose a safe room and written passage",
+      "Draw instruments, reach, sightlines, page turns and clear walkways",
+      "Use hearing protection where needed"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Circle the thinnest instrument, a two-hand change and every note that must ring",
+      "Write who catches a ring or changes a mallet"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Play with half the group at a time",
+      "Ask players to name another line",
+      "Change stick, mallet, place or distance before asking for less music"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record from the audience's place",
+      "Have a listener name the lead line at eight points",
+      "Mark a new set-up card for the next group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-060-6",
+   "name": "Rudiment Etude From One Motive",
+   "summary": "Write and record a one-page solo that uses one rhythmic idea to show control, texture and at least four standard rudiments.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a teacher, pick one short motive",
+      "Write it on snare, muted drum or practice pad first",
+      "Mark stickings and where hearing protection is needed"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Use at least a paradiddle, flam, drag and roll",
+      "Vary accent, size and silence",
+      "Keep one version for a pad and one for a larger drum"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Play slow without a click, then with offbeat clicks",
+      "Protect your hands and rest when your grip hardens",
+      "Test three endings"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Perform it for a teacher",
+      "Have them name the motive after one hearing",
+      "Correct any flashy bar that only hides loose timing and give the player a clean score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-080-6",
+   "name": "Studio Drum Mix From One Mic",
+   "summary": "Plan and mix a drum recording with one main microphone before adding close sounds, so the kit still sounds like one player.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Work in a trained studio or on supplied multitracks",
+      "Protect hearing",
+      "Get permission",
+      "Choose a song and draw what the kit must do in verse, chorus and gap"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Compare one overhead, room and kick recording",
+      "Check time and polarity between tracks",
+      "Write what is missing before turning up close tracks"
+     ]
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Keep the monitors at a level you can talk over",
+      "Carve one place for vocal and bass",
+      "Use compression only for a stated reason",
+      "Render three versions at matched volume"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a drummer and producer choose blind",
+      "Explain why one loses groove or tone",
+      "Give the engineer a labeled session with a dry copy and credit sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drums-and-percussion-100-6",
+   "name": "New Notation, No Demonstration",
+   "summary": "Publish an original percussion work whose instrument setup, rare sounds and notation let another ensemble perform it without you there.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Choose four sounds and one reason they belong together",
+      "List legal instruments, substitutions, noise level and any culture or player whose work shaped it"
+     ]
+    },
+    {
+     "name": "Notate",
+     "do": [
+      "Give exact beater, zone, damping, sound length, stickings and staging",
+      "Write a full legend, a scale drawing and one easier substitute for a rare instrument"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Send score and parts to an ensemble through the agreed channel",
+      "Do not demonstrate",
+      "Record every question and dangerous reach or hearing issue"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Revise, add credit and performance permission",
+      "Have the ensemble play it from the second version",
+      "Publish only what the players agree may be shared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

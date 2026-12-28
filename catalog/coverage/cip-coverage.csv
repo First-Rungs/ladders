@@ -91,8 +91,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 01.8203,Veterinary Reception/Receptionist.,43-1011;43-4171,office-administration;retail-and-customer-service;veterinary-medicine,partial,office-administration,,Veterinary reception
 01.8204,Veterinary Administrative/Executive Assistant and Veterinary Secretary.,43-1011;43-6013,office-administration;veterinary-medicine;keyboarding,partial,office-administration,,Veterinary administrative support
 01.8299,"Veterinary Administrative Services, Other.",,office-administration;veterinary-medicine;management,partial,office-administration,,Veterinary front-office administration
-01.8301,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,25-1071;29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-medicine,,
-01.8399,"Veterinary/Animal Health Technologies/Technicians, Other.",29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-medicine,,
+01.8301,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,25-1071;29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-technology,,
+01.8399,"Veterinary/Animal Health Technologies/Technicians, Other.",29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-technology,,
 01.9999,"Agricultural/Animal/Plant/Veterinary Science and Related Fields, Other.",,animal-science;crop-farming;botany-and-plant-science;veterinary-medicine,direct,animal-science,,Other/catch-all code; mapped to family ladders
 03.0101,"Natural Resources/Conservation, General.",19-1031;19-1032;19-4071;25-1043,conservation-and-natural-resources;environmental-science;forestry,direct,conservation-and-natural-resources,,
 03.0103,Environmental Studies.,13-1041;19-2041;25-1053,environmental-science;conservation-and-natural-resources;sustainability-practices,direct,environmental-science,,
@@ -210,10 +210,10 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 09.0905,Health Communication.,21-1091;21-1094;25-1122;27-3031,public-health;writing;marketing,partial,public-health,,Health messaging specialty
 09.0906,Sports Communication.,13-1011;25-1122;27-2099;27-3011;27-3023;27-3031,broadcasting-and-podcasting;journalism;coaching,partial,broadcasting-and-podcasting,,Sports media specialty
 09.0907,International and Intercultural Communication.,11-2032;25-1122;27-3023;27-3031,cultural-studies;public-speaking;journalism;translation-and-interpreting,partial,public-speaking,,Cross-cultural communication
-09.0908,Technical and Scientific Communication.,25-1122;27-3041;27-3042,technical-writing;editing-and-publishing;writing,direct,writing,,
+09.0908,Technical and Scientific Communication.,25-1122;27-3041;27-3042,technical-writing;editing-and-publishing;writing,direct,technical-writing,,
 09.0909,Communication Management and Strategic Communications.,11-2032;11-2033,management;marketing;public-speaking,partial,management,public-relations-and-strategic-communications,Strategic communications management
 09.0999,"Public Relations, Advertising, and Applied Communication, Other.",,marketing;writing;public-speaking;nonprofit-and-community-service,partial,marketing,public-relations-and-strategic-communications,PR and applied communication need own ladder
-09.1001,Publishing.,27-3041,editing-and-publishing;writing;graphic-design,direct,writing,,
+09.1001,Publishing.,27-3041,editing-and-publishing;writing;graphic-design,direct,editing-and-publishing,,
 09.9999,"Communication, Journalism, and Related Programs, Other.",25-1122;27-3041;27-3043,public-speaking;writing;journalism;digital-content-creation,partial,public-speaking,,Broad communication; no single ladder spans it
 10.0105,Communications Technology/Technician.,27-3099;27-4012;27-4014;27-4032,audio-production;filmmaking;broadcasting-and-podcasting;it-and-networking,partial,audio-production,,Communications equipment technology
 10.0201,Photographic and Film/Video Technology/Technician.,27-4011;27-4015,photography;filmmaking;video-editing,direct,photography,,
@@ -273,7 +273,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 12.0401,"Cosmetology/Cosmetologist, General.",39-5012;39-5091;39-5092;39-5093;39-5094,cosmetology,direct,cosmetology,,
 12.0402,Barbering/Barber.,39-5011,cosmetology,direct,cosmetology,,
 12.0404,Electrolysis/Electrology and Electrolysis Technician.,39-5012,cosmetology,partial,cosmetology,,Electrolysis hair removal is a licensed specialty beyond cosmetology core.
-12.0406,Make-Up Artist/Specialist.,39-5012;39-5091,makeup-and-costume;cosmetology,direct,cosmetology,,
+12.0406,Make-Up Artist/Specialist.,39-5012;39-5091,makeup-and-costume;cosmetology,direct,makeup-and-costume,,
 12.0407,Hair Styling/Stylist and Hair Design.,39-5011;39-5012,cosmetology;hair-braiding,direct,cosmetology,,
 12.0408,Facial Treatment Specialist/Facialist.,39-5094,esthetics-and-nail-technology;cosmetology,direct,esthetics-and-nail-technology,,
 12.0409,Aesthetician/Esthetician and Skin Care Specialist.,39-5094,esthetics-and-nail-technology;cosmetology,direct,esthetics-and-nail-technology,,
@@ -417,21 +417,21 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.0299,"Aerospace, Aeronautical, and Astronautical/Space Engineering, Other.",11-9041;17-2011;25-1032;49-2091,aerospace-engineering;aviation-maintenance,direct,aerospace-engineering,,
 14.0301,Agricultural Engineering.,11-9041;17-2021;25-1032,agricultural-and-biosystems-engineering;mechanical-engineering;civil-engineering;crop-farming;farm-mechanics,direct,agricultural-and-biosystems-engineering,,
 14.0401,Architectural Engineering.,11-9041;17-2199;25-1031;25-1032,civil-engineering;architecture;electrical-engineering;energy-systems,partial,civil-engineering,,"Building systems engineering across structural, MEP and architecture"
-14.0501,Bioengineering and Biomedical Engineering.,11-9041;17-2031;25-1032,biomedical-engineering,direct,,,
+14.0501,Bioengineering and Biomedical Engineering.,11-9041;17-2031;25-1032,biomedical-engineering,direct,biomedical-engineering,,
 14.0601,Ceramic Sciences and Engineering.,11-9041;17-2041;17-2131;25-1032,materials-engineering;ceramics,direct,materials-engineering,,Ceramic materials science and engineering
-14.0701,Chemical Engineering.,11-9041;17-2041;25-1032,chemical-engineering,direct,,,
-14.0702,Chemical and Biomolecular Engineering.,11-9041;17-2031;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering,direct,,,
-14.0799,"Chemical Engineering, Other.",11-9041;17-2041;25-1032,chemical-engineering,direct,,,
+14.0701,Chemical Engineering.,11-9041;17-2041;25-1032,chemical-engineering,direct,chemical-engineering,,
+14.0702,Chemical and Biomolecular Engineering.,11-9041;17-2031;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering,direct,chemical-engineering,,
+14.0799,"Chemical Engineering, Other.",11-9041;17-2041;25-1032,chemical-engineering,direct,chemical-engineering,,
 14.0801,"Civil Engineering, General.",11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
 14.0802,Geotechnical and Geoenvironmental Engineering.,11-9041;17-2051;17-2081;17-2151;17-2171;17-2199;25-1032,civil-engineering;environmental-engineering;mining-engineering,direct,civil-engineering,,
 14.0803,Structural Engineering.,11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
 14.0804,Transportation and Highway Engineering.,11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
 14.0805,Water Resources Engineering.,11-9041;17-2051;17-2081;17-2199;25-1032,civil-engineering;environmental-engineering;oceanography,direct,civil-engineering,,
 14.0899,"Civil Engineering, Other.",11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
-14.0901,"Computer Engineering, General.",11-9041;15-1241;15-1243;15-1252;15-1253;17-2061;25-1032,computer-hardware-engineering;software-development;electrical-engineering,direct,software-development,,
-14.0902,Computer Hardware Engineering.,11-9041;17-2061;25-1032,computer-hardware-engineering,direct,,,
+14.0901,"Computer Engineering, General.",11-9041;15-1241;15-1243;15-1252;15-1253;17-2061;25-1032,computer-hardware-engineering;software-development;electrical-engineering,direct,computer-hardware-engineering,,computer engineering; software on software-development
+14.0902,Computer Hardware Engineering.,11-9041;17-2061;25-1032,computer-hardware-engineering,direct,computer-hardware-engineering,,
 14.0903,Computer Software Engineering.,11-9041;15-1243;15-1252;15-1253;25-1032,software-development;computer-science,direct,software-development,,
-14.0999,"Computer Engineering, Other.",11-9041;15-1241;25-1032,computer-hardware-engineering;software-development,direct,software-development,,
+14.0999,"Computer Engineering, Other.",11-9041;15-1241;25-1032,computer-hardware-engineering;software-development,direct,computer-hardware-engineering,,
 14.1001,Electrical and Electronics Engineering.,11-9041;17-2011;17-2061;17-2071;17-2072;25-1032,electrical-engineering;electronics,direct,electrical-engineering,,
 14.1003,Laser and Optical Engineering.,11-9041;17-2199;25-1032,photonics-and-optics;physics;electrical-engineering,direct,physics,,
 14.1004,Telecommunications Engineering.,11-9041;17-2072;17-2199;25-1032,electrical-engineering;electronics;it-and-networking,partial,electrical-engineering,,Telecom/signal systems are a subfield of EE
@@ -439,13 +439,13 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.1101,Engineering Mechanics.,11-9041;17-2141;17-2199;25-1032,mechanical-engineering;physics,direct,mechanical-engineering,,
 14.1201,Engineering Physics/Applied Physics.,11-9041;11-9121;17-2199;19-2012;25-1032,engineering-science;physics;electrical-engineering;mechanical-engineering,direct,engineering-science,,
 14.1301,Engineering Science.,11-9041;17-2199;25-1032,engineering-science;mechanical-engineering;physics;mathematics;engineering-design-process,direct,engineering-science,,
-14.1401,Environmental/Environmental Health Engineering.,11-9041;17-2081;17-2111;25-1032,environmental-engineering;environmental-science,direct,environmental-science,,
+14.1401,Environmental/Environmental Health Engineering.,11-9041;17-2081;17-2111;25-1032,environmental-engineering;environmental-science,direct,environmental-engineering,,
 14.1801,Materials Engineering.,11-9041;13-1051;17-2131;25-1032,materials-engineering,direct,materials-engineering,,
 14.1901,Mechanical Engineering.,11-9041;13-1051;17-2011;17-2141;25-1032,mechanical-engineering,direct,mechanical-engineering,,
 14.2001,Metallurgical Engineering.,11-9041;17-2131;25-1032,materials-engineering,direct,materials-engineering,,
 14.2101,Mining and Mineral Engineering.,11-9041;17-2151;25-1032,mining-engineering,direct,mining-engineering,,
 14.2201,Naval Architecture and Marine Engineering.,11-9041;17-2121;25-1032,marine-engineering,direct,marine-engineering,,
-14.2301,Nuclear Engineering.,11-9041;17-2161;25-1032,nuclear-engineering,direct,,,
+14.2301,Nuclear Engineering.,11-9041;17-2161;25-1032,nuclear-engineering,direct,nuclear-engineering,,
 14.2401,Ocean Engineering.,11-9041;17-2199;25-1032,marine-engineering;civil-engineering,direct,marine-engineering,,
 14.2501,Petroleum Engineering.,11-9041;17-2171;25-1032,petroleum-engineering;mining-engineering;chemical-engineering;earth-science-and-geology,direct,petroleum-engineering,,
 14.2701,Systems Engineering.,11-9041;15-1243;17-2112;17-2199;25-1032,industrial-engineering;mechanical-engineering;electrical-engineering,partial,industrial-engineering,,BROADEN: industrial-engineering to OR and systems
@@ -461,8 +461,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.4001,Paper Science and Engineering.,11-9041;17-2041;17-2199;25-1032,paper-and-packaging;chemical-engineering;materials-engineering,direct,paper-and-packaging,,
 14.4101,Electromechanical Engineering.,11-9041;17-2071;17-2141;17-2199;25-1032,mechanical-engineering;electrical-engineering;mechatronics,direct,mechanical-engineering,,
 14.4201,"Mechatronics, Robotics, and Automation Engineering.",11-9041;17-2199;25-1032,mechatronics;robotics;electrical-engineering;mechanical-engineering,direct,mechatronics,,
-14.4301,Biochemical Engineering.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering;biology,direct,biology,,
-14.4401,Engineering Chemistry.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;chemistry,direct,chemistry,,
+14.4301,Biochemical Engineering.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering;biology,direct,chemical-engineering,,
+14.4401,Engineering Chemistry.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;chemistry,direct,chemical-engineering,,engineering chemistry; chemistry as a science on chemistry
 14.4501,Biological/Biosystems Engineering.,11-9041;17-2031;17-2199;25-1032,agricultural-and-biosystems-engineering;biomedical-engineering;environmental-engineering;chemical-engineering;crop-farming,direct,agricultural-and-biosystems-engineering,,
 14.4701,Electrical and Computer Engineering.,11-9041;17-2061;17-2071;17-2199;25-1032,electrical-engineering;computer-hardware-engineering,direct,electrical-engineering,,
 14.4801,"Energy Systems Engineering, General.",11-9041;17-2199;25-1032,energy-systems;electrical-engineering;mechanical-engineering,direct,energy-systems,,
@@ -479,7 +479,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.0306,Integrated Circuit Design Technology/Technician.,17-3012;17-3023,electronics;semiconductor-technology;computer-hardware-engineering,direct,electronics,,
 15.0307,Audio Engineering Technology/Technician.,17-3029;27-2091;27-4014,audio-production,direct,audio-production,,
 15.0399,"Electrical/Electronic Engineering Technologies/Technicians, Other.",17-3023,electronics;electrical-engineering,direct,electronics,,
-15.0401,Biomedical Technology/Technician.,17-3028;17-3029;49-9062,biomedical-engineering;electronics,partial,electronics,,Biomedical equipment technician; ladder covers engineering side more
+15.0401,Biomedical Technology/Technician.,17-3028;17-3029;49-9062,biomedical-engineering;electronics,direct,biomedical-engineering,,biomedical equipment technician path; associate degree about rung 60
 15.0403,Electromechanical/Electromechanical Engineering Technology/Technician.,17-3012;17-3024,mechatronics;electronics;robotics,direct,mechatronics,,
 15.0404,Instrumentation Technology/Technician.,17-3024;17-3028;49-9069,mechatronics;electronics;industrial-maintenance,direct,mechatronics,,
 15.0405,Robotics Technology/Technician.,17-3024,robotics;mechatronics;robot-building,direct,robotics,,
@@ -490,7 +490,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.0503,Energy Management and Systems Technology/Technician.,,energy-systems;energy-auditing;hvac-refrigeration,direct,energy-systems,,
 15.0505,Solar Energy Technology/Technician.,,solar-installation;energy-systems,direct,solar-installation,,
 15.0506,Water Quality and Wastewater Treatment Management and Recycling Technology/Technician.,17-3025;19-4042;51-8031,water-and-wastewater-treatment;environmental-science;environmental-engineering;plumbing,direct,water-and-wastewater-treatment,,
-15.0507,Environmental/Environmental Engineering Technology/Technician.,17-3025;19-4042,environmental-engineering;environmental-science,direct,environmental-science,,
+15.0507,Environmental/Environmental Engineering Technology/Technician.,17-3025;19-4042,environmental-engineering;environmental-science,direct,environmental-engineering,,two-year technology degree about rung 60
 15.0508,Hazardous Materials Management and Waste Technology/Technician.,17-3025;19-4042;47-4041,environmental-science;occupational-safety;chemistry,partial,environmental-science,,Hazmat handling and waste management; HAZWOPER-type practice
 15.0599,"Environmental Control Technologies/Technicians, Other.",17-3029,environmental-science;environmental-engineering,direct,environmental-science,,
 15.0607,Plastics and Polymer Engineering Technology/Technician.,17-3029,materials-engineering;chemical-engineering;plastics-and-rubber-processing,partial,materials-engineering,,Plastics processing technology
@@ -498,9 +498,9 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.0612,Industrial Technology/Technician.,17-3026,manufacturing-technology;industrial-engineering,direct,manufacturing-technology,,
 15.0613,Manufacturing Engineering Technology/Technician.,17-3026,manufacturing-technology;machining;industrial-engineering,direct,manufacturing-technology,,
 15.0614,Welding Engineering Technology/Technician.,17-3029;51-4121,welding;materials-engineering;welding-basics,direct,welding,,
-15.0615,Chemical Engineering Technology/Technician.,17-3029,chemical-engineering;chemistry,partial,chemistry,,Process technician for chemical plants
+15.0615,Chemical Engineering Technology/Technician.,17-3029,chemical-engineering;chemistry,direct,chemical-engineering,,chemical engineering technician path; associate degree about rung 60
 15.0616,Semiconductor Manufacturing Technology/Technician.,17-3023;51-9141,semiconductor-technology;electronics,direct,semiconductor-technology,,
-15.0617,Composite Materials Technology/Technician.,17-3029,composites-fabrication;composite-layup;materials-engineering,direct,composite-layup,,
+15.0617,Composite Materials Technology/Technician.,17-3029,composites-fabrication;composite-layup;materials-engineering,direct,composites-fabrication,,
 15.0699,"Industrial Production Technologies/Technicians, Other.",17-3026,manufacturing-technology;industrial-engineering,direct,manufacturing-technology,,
 15.0701,Occupational Safety and Health Technology/Technician.,19-5011,occupational-safety;osha-10,direct,occupational-safety,,
 15.0702,Quality Control Technology/Technician.,51-9061,quality-and-inspection;manufacturing-technology;industrial-engineering,direct,quality-and-inspection,,
@@ -521,11 +521,11 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1102,Surveying Technology/Surveying.,17-1021;17-1022;17-3019;17-3031,surveying;gis-and-mapping,direct,surveying,,
 15.1103,Hydraulics and Fluid Power Technology/Technician.,17-3027;17-3029,mechanical-engineering;mechatronics;industrial-maintenance,partial,mechanical-engineering,,Fluid power is a specialty within mechanical/industrial maintenance
 15.1199,"Engineering-Related Technologies/Technicians, Other.",,mechanical-engineering;electronics;manufacturing-technology,partial,mechanical-engineering,,Residual engineering-related technologies
-15.1201,Computer Engineering Technology/Technician.,15-1253;17-3023;17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,electronics,,
+15.1201,Computer Engineering Technology/Technician.,15-1253;17-3023;17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,computer-hardware-engineering,,technician path; associate degree about rung 60
 15.1202,Computer/Computer Systems Technology/Technician.,15-1253;17-3023;17-3029,it-and-networking;electronics;computer-hardware-engineering,direct,it-and-networking,,
 15.1203,Computer Hardware Technology/Technician.,17-3029,it-and-networking;computer-building;computer-hardware-engineering,direct,it-and-networking,,
 15.1204,Computer Software Technology/Technician.,15-1251;15-1252;15-1253;17-3029,software-development;computer-science,direct,software-development,,
-15.1299,"Computer Engineering Technologies/Technicians, Other.",17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,electronics,,
+15.1299,"Computer Engineering Technologies/Technicians, Other.",17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,computer-hardware-engineering,,
 15.1301,"Drafting and Design Technology/Technician, General.",17-3011;17-3012;17-3013;17-3019,cad-and-drafting;technical-sketching,direct,cad-and-drafting,,
 15.1302,CAD/CADD Drafting and/or Design Technology/Technician.,17-3011;17-3012;17-3013;17-3019,cad-and-drafting;3d-modeling,direct,cad-and-drafting,,
 15.1303,Architectural Drafting and Architectural CAD/CADD.,17-3011,cad-and-drafting;architecture;floor-plan-drawing,direct,cad-and-drafting,,
@@ -534,7 +534,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1306,Mechanical Drafting and Mechanical Drafting CAD/CADD.,17-3013,cad-and-drafting;mechanical-engineering,direct,cad-and-drafting,,
 15.1307,3-D Modeling and Design Technology/Technician.,17-3011;17-3012;17-3013;17-3019,cad-and-drafting;3d-modeling;3d-fabrication,direct,cad-and-drafting,,
 15.1399,"Drafting/Design Engineering Technologies/Technicians, Other.",17-3019,cad-and-drafting,direct,cad-and-drafting,,
-15.1401,Nuclear Engineering Technology/Technician.,17-3029;19-4051,nuclear-engineering;nuclear-science-basics,direct,nuclear-science-basics,,
+15.1401,Nuclear Engineering Technology/Technician.,17-3029;19-4051,nuclear-engineering;nuclear-science-basics,direct,nuclear-engineering,,
 15.1501,Engineering/Industrial Management.,11-3013;11-3051;11-9041;17-2112;17-3026,industrial-engineering;management;project-management,partial,industrial-engineering,,Engineering management blends technical and management ladders
 15.1502,Engineering Design.,11-9041;17-2199;25-1032,mechanical-engineering;industrial-design;engineering-design-process,partial,mechanical-engineering,,Design-process program; no stand-alone engineering design ladder
 15.1503,Packaging Science.,11-9041;17-2112;17-3026;17-3029;25-1032;25-1199;27-1021,paper-and-packaging;industrial-design;industrial-engineering;manufacturing-technology,direct,paper-and-packaging,,
@@ -543,7 +543,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1701,Energy Systems Technology/Technician.,17-3029;27-1021,energy-systems;electrical-trade;solar-installation,direct,energy-systems,,
 15.1702,Power Plant Technology/Technician.,17-3029;49-2095;51-8013,energy-systems;electrical-engineering;industrial-maintenance;process-plant-operations,partial,energy-systems,,Power plant operation and maintenance technician
 15.1703,Solar Energy Technology/Technician.,17-3029;47-2231,solar-installation;energy-systems,direct,solar-installation,,
-15.1704,Wind Energy Technology/Technician.,17-3029;49-9081,wind-turbine-technology;energy-systems,direct,energy-systems,,
+15.1704,Wind Energy Technology/Technician.,17-3029;49-9081,wind-turbine-technology;energy-systems,direct,wind-turbine-technology,,
 15.1705,Hydroelectric Energy Technology/Technician.,17-3029;51-8013,energy-systems;electrical-engineering;industrial-maintenance,partial,energy-systems,,Hydroelectric plant technology; energy ladder covers generally
 15.1706,Geothermal Energy Technology/Technician.,17-3029,energy-systems;hvac-refrigeration;earth-science-and-geology,partial,energy-systems,,Geothermal systems technology; energy ladder covers generally
 15.1799,"Energy Systems Technologies/Technicians, Other.",17-3029,energy-systems,direct,energy-systems,,
@@ -712,7 +712,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 23.0101,"English Language and Literature, General.",25-1123;25-2031;43-9081,literature;writing;teaching,direct,literature,,
 23.1301,"Writing, General.",25-1123;25-1199;27-3041;27-3042;27-3043;43-9081,writing;debate-and-rhetoric;editing-and-publishing,direct,writing,,
 23.1302,Creative Writing.,25-1123;25-1199;27-3041;27-3043,creative-writing;writing,direct,creative-writing,,
-23.1303,"Professional, Technical, Business, and Scientific Writing.",25-1123;25-1199;27-3041;27-3042;27-3043,technical-writing;writing,direct,writing,,
+23.1303,"Professional, Technical, Business, and Scientific Writing.",25-1123;25-1199;27-3041;27-3042;27-3043,technical-writing;writing,direct,technical-writing,,
 23.1304,Rhetoric and Composition.,25-1123;25-1199;27-3041;27-3043,writing;debate-and-rhetoric;editing-and-publishing,direct,writing,,
 23.1399,"Rhetoric and Composition/Writing Studies, Other.",25-1123;27-3041;27-3043;43-9081,writing;debate-and-rhetoric;editing-and-publishing,direct,writing,,
 23.1401,General Literature.,25-1123;27-3041;27-3043,literature;writing,direct,literature,,
@@ -736,13 +736,13 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.0102,"Biomedical Sciences, General.",19-1042;19-4021;25-1042,biology;medicine,direct,biology,,
 26.0202,Biochemistry.,11-9121;19-1021;19-1042;19-4013;19-4021;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0203,Biophysics.,11-9121;19-1021;19-1042;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
-26.0204,Molecular Biology.,11-9121;19-1029;19-1042;19-4021;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,biology,,
+26.0204,Molecular Biology.,11-9121;19-1029;19-1042;19-4021;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,genetics-and-molecular-biology,,
 26.0205,Molecular Biochemistry.,11-9121;19-1021;19-1042;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0206,Molecular Biophysics.,11-9121;19-1021;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
 26.0207,Structural Biology.,11-9121;19-1021;19-1022;19-1029;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,biology,,
 26.0208,Photobiology.,11-9121;19-1029;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
 26.0209,Radiation Biology/Radiobiology.,11-9121;19-1029;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
-26.0210,Biochemistry and Molecular Biology.,11-9121;19-1021;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
+26.0210,Biochemistry and Molecular Biology.,11-9121;19-1021;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,genetics-and-molecular-biology,,
 26.0299,"Biochemistry, Biophysics and Molecular Biology, Other.",11-9121;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0301,Botany/Plant Biology.,11-9121;19-1013;19-1029;25-1042,botany-and-plant-science;biology,direct,botany-and-plant-science,,
 26.0305,Plant Pathology/Phytopathology.,11-9121;19-1013;19-1029;25-1042,botany-and-plant-science;biology;genetics-and-molecular-biology,direct,botany-and-plant-science,,
@@ -755,29 +755,29 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.0406,Cell/Cellular and Molecular Biology.,11-9121;19-1029;19-1042;19-4021;25-1042,biology;genetics-and-molecular-biology;microbiology,direct,biology,,
 26.0407,Cell Biology and Anatomy.,19-1029;19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 26.0499,"Cell/Cellular Biology and Anatomical Sciences, Other.",11-9121;19-1021;19-1022;19-1029;25-1042,biology;genetics-and-molecular-biology,direct,biology,,
-26.0502,"Microbiology, General.",11-9121;19-1022;19-4013;19-4021;25-1042,microbiology;biology,direct,biology,,
-26.0503,Medical Microbiology and Bacteriology.,11-9121;19-1029;19-1042;19-4021;25-1042;25-1071,microbiology;biology,direct,biology,,
-26.0504,Virology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,biology,,
-26.0505,Parasitology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,biology,,
-26.0506,Mycology.,19-1029;25-1042,microbiology;botany-and-plant-science;biology,direct,botany-and-plant-science,,
-26.0507,Immunology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,biology,,
-26.0508,Microbiology and Immunology.,11-9121;19-1022;19-1029;19-1042;19-4021;25-1042,microbiology;biology,direct,biology,,
+26.0502,"Microbiology, General.",11-9121;19-1022;19-4013;19-4021;25-1042,microbiology;biology,direct,microbiology,,
+26.0503,Medical Microbiology and Bacteriology.,11-9121;19-1029;19-1042;19-4021;25-1042;25-1071,microbiology;biology,direct,microbiology,,
+26.0504,Virology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,microbiology,,
+26.0505,Parasitology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,microbiology,,
+26.0506,Mycology.,19-1029;25-1042,microbiology;botany-and-plant-science;biology,direct,microbiology,,
+26.0507,Immunology.,11-9121;19-1022;19-1029;19-1042;25-1042,microbiology;biology,direct,microbiology,,
+26.0508,Microbiology and Immunology.,11-9121;19-1022;19-1029;19-1042;19-4021;25-1042,microbiology;biology,direct,microbiology,,
 26.0509,Infectious Disease and Global Health.,11-9111;19-1029;19-1041;19-1042,public-health;microbiology;medicine,direct,public-health,,
-26.0599,"Microbiological Sciences and Immunology, Other.",11-9121;19-1022;25-1042,microbiology;biology,direct,biology,,
+26.0599,"Microbiological Sciences and Immunology, Other.",11-9121;19-1022;25-1042,microbiology;biology,direct,microbiology,,
 26.0701,Zoology/Animal Biology.,11-9121;19-1023;19-4021;25-1042,biology;ecology-and-wildlife-biology;marine-biology,direct,biology,,
 26.0702,Entomology.,11-9121;19-1023;19-1029;25-1042,ecology-and-wildlife-biology;biology;insect-study;apiculture,direct,ecology-and-wildlife-biology,,
 26.0707,Animal Physiology.,11-9121;19-1023;19-1029;25-1042,physiology-and-pharmacology;biology;animal-science,direct,physiology-and-pharmacology,,
 26.0708,Animal Behavior and Ethology.,19-1023;19-4021,ecology-and-wildlife-biology;biology;animal-training-and-care,direct,ecology-and-wildlife-biology,,
 26.0709,Wildlife Biology.,19-1023;19-4021,ecology-and-wildlife-biology;biology;animal-training-and-care,direct,ecology-and-wildlife-biology,,
 26.0799,"Zoology/Animal Biology, Other.",11-9121;19-1023;25-1042,biology;ecology-and-wildlife-biology;marine-biology,direct,biology,,
-26.0801,"Genetics, General.",19-1029;19-4021;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0802,Molecular Genetics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0803,Microbial and Eukaryotic Genetics.,19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0804,Animal Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0805,Plant Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0806,Human/Medical Genetics.,19-1042;25-1042;29-9092,genetics-and-molecular-biology;medicine,direct,medicine,,
-26.0807,Genome Sciences/Genomics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0899,"Genetics, Other.",11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
+26.0801,"Genetics, General.",19-1029;19-4021;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0802,Molecular Genetics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0803,Microbial and Eukaryotic Genetics.,19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0804,Animal Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0805,Plant Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0806,Human/Medical Genetics.,19-1042;25-1042;29-9092,genetics-and-molecular-biology;medicine,direct,genetics-and-molecular-biology,,
+26.0807,Genome Sciences/Genomics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0899,"Genetics, Other.",11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
 26.0901,"Physiology, General.",19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 26.0902,Molecular Physiology.,19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 26.0903,Cell Physiology.,19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
@@ -804,7 +804,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.1103,Bioinformatics.,15-1221;15-1299;15-2051;19-4021,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
 26.1104,Computational Biology.,11-9121;15-1299;15-2051;15-2099;19-1029;19-4021;25-1042,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
 26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other.",11-9121;15-2021;15-2051;15-2099;19-1029;25-1042,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
-26.1201,Biotechnology.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
+26.1201,Biotechnology.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
 26.1301,Ecology.,11-9121;19-1023;19-1029;19-1031;19-1099;25-1042;25-1043,ecology-and-wildlife-biology;conservation-and-natural-resources;biology,direct,ecology-and-wildlife-biology,,
 26.1302,Marine Biology and Biological Oceanography.,11-9121;19-1023;19-1029;19-4021;25-1042,marine-biology;ecology-and-wildlife-biology,direct,marine-biology,,
 26.1303,Evolutionary Biology.,11-9121;19-1023;19-1029;25-1042,biology;ecology-and-wildlife-biology;paleontology,direct,biology,,
@@ -921,7 +921,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.2299,"Classical and Ancient Studies, Other.",19-3091;19-3093;25-1061;25-1062;25-1125,history;archaeology;latin-and-classical-greek;cultural-studies,direct,history,,
 30.2301,Intercultural/Multicultural and Diversity Studies.,19-3099;25-1062,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
 30.2501,"Cognitive Science, General.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
-30.2502,Contemplative Studies/Inquiry.,21-1099;21-2021;21-2099;25-1199;25-3021,philosophy-and-religious-studies;mindfulness;psychology,partial,mindfulness,,
+30.2502,Contemplative Studies/Inquiry.,21-1099;21-2021;21-2099;25-1199;25-3021,philosophy-and-religious-studies;mindfulness;psychology,partial,philosophy-and-religious-studies,,
 30.2599,"Cognitive Science, Other.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
 30.2601,Cultural Studies/Critical Theory and Analysis.,19-3099;25-1062;25-1199,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
 30.2701,Human Biology.,11-9121;19-1029;19-3091;19-3099;25-1042;25-1069,biology;sociology-and-anthropology;medicine,partial,biology,,
@@ -1044,23 +1044,23 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 37.0106,Investing/Wealth Management/Retirement Planning.,,personal-finance;finance-and-investing;saving-and-investing,direct,personal-finance,,non-degree program
 37.0107,Self-Defense.,,self-defense-basics;martial-arts;personal-safety,direct,self-defense-basics,,non-degree program
 37.0199,"Personal Awareness and Self-Improvement, Other.",,mindfulness;time-management;personal-finance,partial,mindfulness,,non-degree program
-38.0001,"Philosophy and Religious Studies, General.",25-1126,philosophy-and-religious-studies,direct,,,
-38.0101,Philosophy.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0102,Logic.,11-9121;15-2021;25-1022,philosophy-and-religious-studies;mathematics;logic-puzzles,partial,mathematics,,formal logic touches math
-38.0103,Ethics.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0104,Applied and Professional Ethics.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0199,"Philosophy, Other.",25-1126,philosophy-and-religious-studies,direct,,,
-38.0201,Religion/Religious Studies.,25-1126,philosophy-and-religious-studies;cultural-studies,direct,,,
-38.0202,Buddhist Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0203,Christian Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0204,Hindu Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0205,Islamic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0206,Jewish/Judaic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0207,Talmudic Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0208,Catholic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0209,Mormon Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0299,"Religion/Religious Studies, Other.",,philosophy-and-religious-studies;cultural-studies,direct,,,
-38.9999,"Philosophy and Religious Studies, Other.",25-1126,philosophy-and-religious-studies,direct,,,
+38.0001,"Philosophy and Religious Studies, General.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0101,Philosophy.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0102,Logic.,11-9121;15-2021;25-1022,philosophy-and-religious-studies;mathematics;logic-puzzles,partial,philosophy-and-religious-studies,,formal logic touches math
+38.0103,Ethics.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0104,Applied and Professional Ethics.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0199,"Philosophy, Other.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0201,Religion/Religious Studies.,25-1126,philosophy-and-religious-studies;cultural-studies,direct,philosophy-and-religious-studies,,
+38.0202,Buddhist Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0203,Christian Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0204,Hindu Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0205,Islamic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0206,Jewish/Judaic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0207,Talmudic Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0208,Catholic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0209,Mormon Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0299,"Religion/Religious Studies, Other.",,philosophy-and-religious-studies;cultural-studies,direct,philosophy-and-religious-studies,,
+38.9999,"Philosophy and Religious Studies, Other.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
 39.0201,Bible/Biblical Studies.,21-2021;25-1126,religious-ministry;philosophy-and-religious-studies,direct,religious-ministry,,
 39.0301,Missions/Missionary Studies.,21-2021;25-1126,religious-ministry;cultural-studies,partial,religious-ministry,,missions/church planting; ministry core covered
 39.0302,Church Planting.,21-2099,religious-ministry;cultural-studies,partial,religious-ministry,,missions/church planting; ministry core covered
@@ -1134,7 +1134,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 41.0000,"Science Technologies/Technicians, General.",19-4043;19-4044;19-4099,earth-science-and-geology;environmental-science;lab-safety-and-technique,partial,earth-science-and-geology,,Non-degree technician programs; general science lab/field technician work
 41.0101,Biology/Biotechnology Technology/Technician.,19-4021,biology;lab-safety-and-technique,direct,biology,,Technician-level program
 41.0204,Industrial Radiologic Technology/Technician.,19-4051,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
-41.0205,Nuclear/Nuclear Power Technology/Technician.,19-4051;51-8011,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
+41.0205,Nuclear/Nuclear Power Technology/Technician.,19-4051;51-8011,nuclear-engineering;medical-imaging,direct,nuclear-engineering,,Nuclear power technology at rung 60; reactor operator licensing at 70 to 100
 41.0299,"Nuclear and Industrial Radiologic Technologies/Technicians, Other.",19-4051,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
 41.0301,Chemical Technology/Technician.,19-4031;51-8091;51-9011,chemistry;lab-safety-and-technique,direct,chemistry,,Technician-level program
 41.0303,Chemical Process Technology.,19-4031;19-4043;19-4099;51-8091;51-9011,process-plant-operations;chemistry;chemical-engineering;industrial-maintenance,direct,process-plant-operations,,
@@ -1198,7 +1198,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0203,Fire Science/Fire-fighting.,33-1021;33-2011;33-2021;33-2022,firefighting,direct,firefighting,,
 43.0204,Fire Systems Technology.,,firefighting;building-inspection;electrical-trade,partial,firefighting,,Alarm and suppression systems installation specialty
 43.0205,Fire/Arson Investigation and Prevention.,33-1021;33-2021,firefighting;forensic-science,direct,firefighting,,
-43.0206,Wildland/Forest Firefighting and Investigation.,33-2011;33-2022,wildland-fire;firefighting,direct,firefighting,,
+43.0206,Wildland/Forest Firefighting and Investigation.,33-2011;33-2022,wildland-fire;firefighting,direct,wildland-fire,,
 43.0299,"Fire Protection, Other.",33-1021;33-2011,firefighting,direct,firefighting,,
 43.0301,Homeland Security.,11-9161;11-9199;33-1012,emergency-management,partial,emergency-management,,"Counterterrorism, border security and intelligence reach beyond emergency management"
 43.0302,Crisis/Emergency/Disaster Management.,11-9161;11-9199;33-1012,emergency-management,direct,emergency-management,,
@@ -1211,7 +1211,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0404,Cybersecurity Defense Strategy/Policy.,11-9199;25-1111;33-1012;33-1099;55-1017;55-3018,cybersecurity;civics-and-government;military-service,partial,cybersecurity,,Policy and strategy emphasis beyond technical cybersecurity
 43.0405,Financial Forensics and Fraud Investigation.,13-2011;13-2061;25-1111;33-3021;33-9021,accounting;forensic-science;law-enforcement,partial,accounting,,Fraud examination touches accounting and investigation
 43.0406,Forensic Science and Technology.,19-4092;19-4099;25-1111,forensic-science,direct,forensic-science,,
-43.0407,Geospatial Intelligence.,17-1021;19-3092;25-1064;25-1111;33-1012;33-3021;55-1017;55-3018,gis-and-mapping;geography;law-enforcement,direct,geography,,
+43.0407,Geospatial Intelligence.,17-1021;19-3092;25-1064;25-1111;33-1012;33-3021;55-1017;55-3018,gis-and-mapping;geography;law-enforcement,direct,gis-and-mapping,,
 43.0408,Law Enforcement Intelligence Analysis.,25-1111;33-3021,law-enforcement;data-science,direct,law-enforcement,,
 43.0499,"Security Science and Technology, Other.",25-1111;33-1012;33-1091,security-management;occupational-safety;law-enforcement;emergency-management,direct,security-management,,
 43.9999,"Homeland Security, Law Enforcement, Firefighting and Related Protective Services, Other.",,law-enforcement;firefighting;emergency-management,direct,law-enforcement,,
@@ -1254,7 +1254,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 45.0605,International Economics.,11-9199;19-3011;25-1063,economics,direct,economics,,
 45.0699,"Economics, Other.",11-9199;19-3011;25-1063,economics,direct,economics,,
 45.0701,Geography.,11-9199;17-3031;19-3092;25-1064,geography,direct,geography,,
-45.0702,Geographic Information Science and Cartography.,11-9199;17-1021;17-3031;19-3092;25-1064,gis-and-mapping;geography,direct,geography,,
+45.0702,Geographic Information Science and Cartography.,11-9199;17-1021;17-3031;19-3092;25-1064,gis-and-mapping;geography,direct,gis-and-mapping,,
 45.0799,"Geography, Other.",11-9199;19-3092;25-1064,geography,direct,geography,,
 45.0901,International Relations and Affairs.,11-9199;19-3094;25-1065,international-relations;civics-and-government;history;military-service,direct,international-relations,,
 45.0902,National Security Policy Studies.,11-9199;19-3094;25-1065,international-relations;civics-and-government;history;military-service,direct,international-relations,,
@@ -1313,7 +1313,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 47.0303,Industrial Mechanics and Maintenance Technology/Technician.,47-4021;49-9012;49-9041;49-9043;49-9044;49-9045;49-9081,industrial-maintenance;wind-turbine-technology,direct,industrial-maintenance,,
 47.0399,"Heavy/Industrial Equipment Maintenance Technologies/Technicians, Other.",,industrial-maintenance;wind-turbine-technology,direct,industrial-maintenance,,
 47.0402,Gunsmithing/Gunsmith.,49-9099,blacksmithing-and-metalsmithing;machining;shooting-sports,partial,machining,,gunsmithing is a distinct specialty; metalworking covers craft base
-47.0403,Locksmithing and Safe Repair.,49-9094,locksmithing,direct,,,
+47.0403,Locksmithing and Safe Repair.,49-9094,locksmithing,direct,locksmithing,,
 47.0404,Musical Instrument Fabrication and Repair.,49-9063,instrument-making-and-repair,direct,instrument-making-and-repair,,
 47.0408,Watchmaking and Jewelrymaking.,49-9064;51-2061;51-9071,jewelry-making;instrument-making-and-repair,partial,jewelry-making,,watchmaking and clock repair is a distinct specialty
 47.0409,Parts and Warehousing Operations and Maintenance Technology/Technician.,49-9099,supply-chain-and-logistics;industrial-maintenance,partial,supply-chain-and-logistics,,parts and warehouse operations
@@ -1338,13 +1338,13 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 47.0699,"Vehicle Maintenance and Repair Technologies/Technicians, Other.",,automotive-technology;diesel-and-heavy-equipment-mechanics,partial,automotive-technology,,
 47.0701,Energy Systems Installation and Repair Technology/Technician.,49-1011;49-9041;49-9081;49-9099,energy-systems;industrial-maintenance;solar-installation,partial,energy-systems,,energy systems repair spans several ladders
 47.0703,Solar Energy System Installation and Repair Technology/Technician.,47-2231;49-1011;49-9099,solar-installation,direct,solar-installation,,
-47.0704,Wind Energy System Installation and Repair Technology/Technician.,49-1011;49-9081,wind-turbine-technology,direct,,,
+47.0704,Wind Energy System Installation and Repair Technology/Technician.,49-1011;49-9081,wind-turbine-technology,direct,wind-turbine-technology,,
 47.0705,Hydroelectric Energy System Installation and Repair Technology/Technician.,49-1011;49-9041;49-9099,energy-systems;industrial-maintenance,partial,energy-systems,,hydro/geothermal plant specialty
 47.0706,Geothermal Energy System Installation and Repair Technology/Technician.,49-1011;49-9041;49-9099,energy-systems;industrial-maintenance,partial,energy-systems,,hydro/geothermal plant specialty
 47.0799,"Energy Systems Maintenance and Repair Technologies/Technicians, Other.",49-9099,energy-systems;industrial-maintenance;solar-installation,partial,energy-systems,,energy systems repair spans several ladders
 47.9999,"Mechanic and Repair Technologies/Technicians, Other.",,industrial-maintenance;automotive-technology;electronics,partial,industrial-maintenance,,general mechanics and repairers catch-all
 48.0000,"Precision Production Trades, General.",,manufacturing-technology;machining;welding,partial,manufacturing-technology,,catch-all precision production
-48.0303,Upholstery/Upholsterer.,51-6093,upholstery,direct,,,
+48.0303,Upholstery/Upholsterer.,51-6093,upholstery,direct,upholstery,,
 48.0304,"Shoe, Boot and Leather Repair.",51-6041;51-6042,leather-and-footwear;leatherwork;upholstery,direct,leather-and-footwear,,
 48.0399,"Leatherworking and Upholstery, Other.",,leatherwork;upholstery,direct,leatherwork,,
 48.0501,Machine Tool Technology/Machinist.,51-4021;51-4022;51-4023;51-4031;51-4032;51-4033;51-4034;51-4035;51-4041;51-4081;51-4191;51-4192;51-4199,machining;manufacturing-technology,direct,machining,,
@@ -1379,7 +1379,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 49.0209,Forklift Operation/Operator.,53-7051,heavy-equipment-operation;occupational-safety;ground-transportation-operations,partial,heavy-equipment-operation,,
 49.0299,"Ground Transportation, Other.",,supply-chain-and-logistics;occupational-safety;ground-transportation-operations,partial,supply-chain-and-logistics,,
 49.0303,Commercial Fishing.,53-5021,fisheries-and-aquaculture;seamanship-and-boating,direct,fisheries-and-aquaculture,,
-49.0304,"Diver, Professional and Instructor.",49-9092,scuba-and-diving;scuba-certification,direct,,,
+49.0304,"Diver, Professional and Instructor.",49-9092,scuba-and-diving;scuba-certification,direct,scuba-and-diving,,dive leader at 60; instructor and commercial diver at 70
 49.0309,Marine Science/Merchant Marine Officer.,53-5021;53-5022;53-5031,maritime-operations;seamanship-and-boating;marine-engineering,direct,maritime-operations,,
 49.0399,"Marine Transportation, Other.",53-5022,maritime-operations;seamanship-and-boating;marine-engineering,direct,maritime-operations,,
 49.9999,"Transportation and Materials Moving, Other.",,supply-chain-and-logistics;heavy-equipment-operation,partial,supply-chain-and-logistics,,catch-all transportation and materials moving
@@ -1406,7 +1406,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 50.0506,Acting.,25-1121;27-2011,theater-acting;acting-basics,direct,theater-acting,,
 50.0507,Directing and Theatrical Production.,25-1121;27-2011;27-2012;27-2099,theater-acting;technical-theater;filmmaking,partial,theater-acting,,directing and production management specialty
 50.0509,Musical Theatre.,25-1121;27-2011;27-2012;27-2031;27-2032;27-2041;27-2042,musical-theater;voice-singing;theater-acting;dance,direct,musical-theater,,
-50.0510,Costume Design.,25-1121;27-1022,makeup-and-costume;fashion-design;tailoring-and-sewing,direct,fashion-design,,
+50.0510,Costume Design.,25-1121;27-1022,makeup-and-costume;fashion-design;tailoring-and-sewing,direct,makeup-and-costume,,
 50.0511,Comedy Writing and Performance.,25-1121;27-2011;27-3043,theater-acting;improv;creative-writing,direct,theater-acting,,
 50.0512,Theatre and Dance.,25-1121;27-2011;27-2012;27-2031;27-2032;27-2099,theater-acting;dance,direct,theater-acting,,
 50.0599,"Dramatic/Theatre Arts and Stagecraft, Other.",25-1121;27-2011;27-2012;27-2099;39-3092,theater-acting;technical-theater;makeup-and-costume,partial,theater-acting,,
@@ -1499,7 +1499,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0717,Medical Staff Services Technology/Technician.,13-1041;31-9099,health-administration;public-health;management;occupational-safety,direct,health-administration,,
 51.0718,Long Term Care Administration/Management.,11-9111,health-administration;management;public-health,direct,health-administration,,
 51.0719,Clinical Research Coordinator.,11-9033;11-9111;11-9199,health-administration;public-health;management;occupational-safety,direct,health-administration,,
-51.0720,Regulatory Science/Affairs.,11-9111;13-1041,regulatory-affairs-and-compliance;health-administration;public-health;management;occupational-safety,direct,health-administration,,
+51.0720,Regulatory Science/Affairs.,11-9111;13-1041,regulatory-affairs-and-compliance;health-administration;public-health;management;occupational-safety,direct,regulatory-affairs-and-compliance,,
 51.0721,Disease Registry Data Management.,11-9111;29-2072;29-9021,health-informatics;data-science;office-administration,direct,health-informatics,,
 51.0722,Healthcare Innovation.,11-9111,health-administration;management;public-health,direct,health-administration,,
 51.0723,Healthcare Information Privacy Assurance and Security.,15-1212;29-9021,health-informatics;cybersecurity;data-science,direct,health-informatics,,
@@ -1509,7 +1509,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0803,Occupational Therapist Assistant.,25-1071;31-2011,physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,,OT assistant; covered by combined PT/OT ladder
 51.0805,Pharmacy Technician/Assistant.,25-1071;29-2052,pharmacy,direct,pharmacy,,Technician level
 51.0806,Physical Therapy Assistant.,31-2021,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,
-51.0808,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,veterinary-medicine,,
+51.0808,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,veterinary-technology,,
 51.0809,Anesthesiologist Assistant.,31-9092,medicine;physician-assistant,partial,medicine,,
 51.0810,Emergency Care Attendant (EMT Ambulance).,53-3011,emergency-medical-services,direct,emergency-medical-services,,
 51.0811,Pathology/Pathologist Assistant.,29-2055,medical-laboratory-science;medicine,partial,medical-laboratory-science,,Pathology assistant
@@ -1533,7 +1533,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0911,Radiologic Technology/Science - Radiographer.,25-1071;29-2034,medical-imaging,direct,medical-imaging,,
 51.0912,Physician Associate/Assistant.,25-1071;29-1071,physician-assistant;medicine,direct,physician-assistant,,
 51.0913,Athletic Training/Trainer.,25-1071;29-9091,physical-therapy-and-rehabilitation;fitness-and-strength;emergency-medical-services,partial,physical-therapy-and-rehabilitation,,Athletic training: injury prevention and rehab
-51.0914,Gene/Genetic Therapy.,25-1071;29-2099,genetics-and-molecular-biology,partial,,,"Gene therapy; genetics neighbour, not allied-health technology"
+51.0914,Gene/Genetic Therapy.,25-1071;29-2099,genetics-and-molecular-biology,partial,genetics-and-molecular-biology,,"Gene therapy; genetics neighbour, not allied-health technology"
 51.0915,Cardiopulmonary Technology/Technologist.,25-1071;29-2031;29-2099,allied-health-technology;medicine;nursing,direct,allied-health-technology,,
 51.0916,Radiation Protection/Health Physics Technician.,19-4051;19-5012;25-1071;29-2099,physics;occupational-safety;nuclear-engineering,partial,physics,,Radiation safety specialty
 51.0917,Polysomnography.,25-1071;29-2099,allied-health-technology;medicine;nursing;medical-assisting,direct,allied-health-technology,,
@@ -1673,7 +1673,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.3103,Dietetic Technician.,29-2051,nutrition,direct,nutrition,,
 51.3104,Dietitian Assistant.,29-2051,nutrition,direct,nutrition,,
 51.3199,"Dietetics and Clinical Nutrition Services, Other.",29-1031,nutrition,direct,nutrition,,
-51.3201,Bioethics/Medical Ethics.,21-2021;25-1126;29-9099,philosophy-and-religious-studies;medicine,partial,medicine,,Bioethics
+51.3201,Bioethics/Medical Ethics.,21-2021;25-1126;29-9099,philosophy-and-religious-studies;medicine,partial,philosophy-and-religious-studies,,Bioethics
 51.3202,Health Professions Education.,11-9033;25-1071;25-1081,teaching;medicine;nursing,partial,teaching,,Education of health professionals
 51.3203,Nursing Education.,11-9033;25-1072,teaching;nursing,partial,teaching,,Education of health professionals
 51.3204,Medical/Health Humanities.,19-3041;19-3091;19-3092;19-3093;19-3099;25-1069;25-1199,cultural-studies;medicine,partial,medicine,,Medical humanities
@@ -1789,7 +1789,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 52.0904,Hotel/Motel Administration/Management.,11-3013;11-9051;11-9081;13-1199,hospitality-management;management;customer-service,direct,hospitality-management,,
 52.0905,Restaurant/Food Services Management.,11-9051;11-9081,hospitality-management;culinary-arts;management;food-handling,direct,hospitality-management,,
 52.0906,Resort Management.,11-9072;11-9081,hospitality-management;management;customer-service,direct,hospitality-management,,
-52.0907,Meeting and Event Planning.,13-1121,event-planning;planning-an-event;hospitality-management,direct,planning-an-event,,
+52.0907,Meeting and Event Planning.,13-1121,event-planning;planning-an-event;hospitality-management,direct,event-planning,,meeting and event planning; Planning an Event counts toward rung 20
 52.0908,Casino Management.,11-9071;39-1013,hospitality-management;management;finance-and-investing,partial,hospitality-management,,Gaming operations and regulation are distinct
 52.0909,"Hotel, Motel, and Restaurant Management.",11-9051;11-9081;25-1011,hospitality-management;management,direct,hospitality-management,,
 52.0910,Brewery/Brewpub Operations/Management.,11-9051,fermentation-and-brewing;hospitality-management;food-science;culinary-arts;management,direct,fermentation-and-brewing,,
@@ -1808,7 +1808,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 52.1299,"Management Information Systems and Services, Other.",11-3021;25-1021,information-systems;it-and-networking;management,direct,information-systems,,
 52.1301,Management Science.,11-1011;11-1021;13-1111;15-2031;15-2051;25-1011,data-science;mathematics;statistics;management,direct,data-science,,
 52.1302,Business Statistics.,15-2041;15-2051;19-3022;25-1011;25-1022,statistics;data-science;mathematics,direct,statistics,,
-52.1304,Actuarial Science.,13-2053;13-2054;15-2011;25-1011,actuarial-science;statistics;insurance-and-risk,direct,statistics,,
+52.1304,Actuarial Science.,13-2053;13-2054;15-2011;25-1011,actuarial-science;statistics;insurance-and-risk,direct,actuarial-science,,
 52.1399,"Management Sciences and Quantitative Methods, Other.",,data-science;statistics;mathematics,direct,data-science,,
 52.1401,"Marketing/Marketing Management, General.",11-2011;11-2021;11-2022;11-2033;13-1131;13-1161;25-1011,marketing;sales;advertising-and-promotion,direct,marketing,,
 52.1402,Marketing Research.,11-2021;13-1161;19-3022;25-1011,marketing;statistics;data-science,direct,marketing,,

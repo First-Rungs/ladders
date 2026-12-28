@@ -1,0 +1,261 @@
+{
+ "ladder": "room-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-room-design-my-space-5",
+   "name": "Reach and Walk Test",
+   "summary": "The learner moves things so favorites are close and the floor is clear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and move",
+     "do": [
+      "Notice what you use most for a day",
+      "Put those at hand",
+      "Ask for help with anything heavy"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Walk through in low light",
+      "Fix what's in the way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-hands-1",
+      "room-design-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-room-design-my-space-1",
+   "name": "Three Box Sort",
+   "summary": "In one weekend the learner sorts everything in one part of their room into three boxes: keep, give away and put away. Every kept thing ends up with a labeled home, and the give-away box leaves the house.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort one zone",
+     "do": [
+      "Pick one zone to start with, such as the toy shelf, the desk or under the bed",
+      "Label three boxes keep, give away and put away, with words or pictures",
+      "Pick up one thing at a time and choose a box for it, without making a maybe pile"
+     ]
+    },
+    {
+     "name": "Give every kept thing a home",
+     "do": [
+      "Carry the put-away box round the house and return each thing to the room it belongs in",
+      "Choose a shelf, bin or drawer for each group of kept things and put a label on it",
+      "Go with a parent to pass the give-away box on to someone who can use it"
+     ]
+    },
+    {
+     "name": "Show the finished zone",
+     "do": [
+      "Give a family member a tour and say where each kind of thing now lives",
+      "Let them name three things and fetch each one from its home in under ten seconds",
+      "Say which zone you will sort next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-room-design-my-space-3",
+   "name": "Five Minute Reset Pact",
+   "summary": "For a few weeks the learner runs a five-minute reset of their space at the same time each day, keeping the floor path clear and the most-used things easy to reach. A simple check chart shows which days the reset happened and which spots keep going wrong, so the learner can fix the layout.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the reset",
+     "do": [
+      "Choose the five things you use most and give each one an easy-reach spot",
+      "Walk the path from the door to your bed and decide what must never be left on it",
+      "Pick a reset time with a parent and make a check chart for three weeks"
+     ]
+    },
+    {
+     "name": "Keep the reset going",
+     "do": [
+      "Each day, set a five-minute timer, clear the path and put your five things back in their spots",
+      "Tick the chart yourself when the timer ends",
+      "After the first week, change any spot that is not working and tell a parent why"
+     ]
+    },
+    {
+     "name": "Show the room on the last day",
+     "do": [
+      "Ask a family member to walk the path from the door to your bed and check that nothing is lying on it",
+      "Reach each of your five things from where you use it, without moving anything else",
+      "Show the chart and explain which spots worked, which you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-room-design-my-space-4",
+   "name": "Shared Space Agreement",
+   "summary": "The learner learns how to change a shared space fairly: ask first, listen, offer an idea, agree, try it for a week, then check in. It works for a shared bedroom, or for a corner of a family room that the learner shares with everyone else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Choose a space you share, such as a bedroom, a play corner or a homework table",
+      "Ask each person who shares it what they do there and what they need for it, and write down their answers",
+      "Say back what you heard and ask whether you got it right"
+     ]
+    },
+    {
+     "name": "Agree one change each",
+     "do": [
+      "Offer one change you would like and say what it is for",
+      "Ask the other person for one change they would like",
+      "Write both changes on a sheet, move nothing of theirs until they say yes, and both sign it"
+     ]
+    },
+    {
+     "name": "Try it and check in",
+     "do": [
+      "Make the agreed changes together and live with them for one week",
+      "Hold a short check-in and ask whether each change is working for the other person",
+      "Keep, adjust or undo each change together, and tell a parent what you agreed and how you reached it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-heart-1",
+      "room-design-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-room-design-my-space-6",
+   "name": "Blanket Zones on the Floor",
+   "summary": "Lay blankets to show the sleeping, reading and playing parts of your room, then act out a whole day in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clear a start",
+     "do": [
+      "Move small sharp or heavy things away",
+      "Choose three blankets of different colors",
+      "Let your child do the placing"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Lay",
+     "do": [
+      "Put one where you sleep, one where you read and one where you play",
+      "Tell what each place needs, such as light or a soft seat"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Pretend to wake up, get a book, play and go to bed",
+      "Stop when you trip or have to climb over something"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Move one toy box or basket",
+      "Act it again",
+      "Show someone the clear path from the bed to the door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-head-1",
+      "room-design-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-room-design-my-space-7",
+   "name": "Shoebox Bedroom Rehearsal",
+   "summary": "Try three layouts in a shoebox model of your room and agree on one with whoever shares it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Cut paper shapes for bed, desk and shelf by comparing their sizes in footsteps",
+      "Mark the door, window and heater"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Set out three layouts",
+      "Walk a small toy figure from door to bed to desk",
+      "Reject any that blocks the door, window or heater"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Ask the person who shares the room what they would hate to lose",
+      "Move one thing for them",
+      "Vote only after both have tried"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Draw the winning layout",
+      "Show a parent what must move",
+      "Let an adult move anything heavy and check that the path is clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "room-design",
+     "rung": "my-space",
+     "can_dos": [
+      "room-design-1-hands-1",
+      "room-design-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

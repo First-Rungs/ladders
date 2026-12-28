@@ -85,3 +85,23 @@ test('"Who referred you?" is kept private with the contact details, never in the
   assert.match(none.calls[1].body.body, /Referred by: \(none given\)/, 'odd shapes are ignored');
   assert.equal((await call({ ...base, email: '' })).calls.length, 1, 'no email, credited, no referral: public issue only');
 });
+
+test('activities are reviewed on the same form: counted apart, each one named, and labelled for maintainers', async () => {
+  const ways = [
+    { id: 'fr-skiing-002-1', name: 'Draw the <b>trail map</b>', verdict: 'keep', note: '' },
+    { id: 'fr-skiing-002-2', name: 'Teach a turn', verdict: 'remove', note: 'Unsafe @someone' },
+    { id: 'fr-skiing-002-3', name: 'Note only', verdict: '', note: 'Needs a time' },
+    { id: 'fr-skiing-002-4', name: 'Blank', verdict: '', note: '' },
+    { id: '../x', name: 'Bad ID', verdict: 'keep' }, null];
+  const r = await call({ ...base, rungs: [{ label: 'Rung 2', title: 'Green Runs', canDos: [], ways }] });
+  assert.equal(r.code, 200);
+  const pub = r.calls[0].body.body;
+  assert.match(pub, /\*\*Summary:\*\* 0 kept, 0 to change, 0 to remove\./);
+  assert.match(pub, /\*\*Ways to climb:\*\* 1 kept, 1 to change, 1 to remove\./);
+  assert.match(pub, /KEEP\*\* `fr-skiing-002-1`/);
+  assert.match(pub, /CHANGE\*\* `fr-skiing-002-3`/);
+  assert.ok(!pub.includes('<b>') && !pub.includes('@someone') && !pub.includes('../x') && !pub.includes('fr-skiing-002-4'));
+  assert.ok(r.calls[0].body.labels.includes('ways-to-climb'));
+  const none = await call(base);
+  assert.ok(!none.calls[0].body.labels.includes('ways-to-climb') && !none.calls[0].body.body.includes('Ways to climb'));
+});

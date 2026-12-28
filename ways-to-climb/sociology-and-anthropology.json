@@ -1,0 +1,412 @@
+{
+ "ladder": "sociology-and-anthropology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sociology-and-anthropology-000-1",
+   "name": "Who Does What at Home",
+   "summary": "The learner draws everyone in their household, or in their class, and writes or tells what each person usually does there. They add a second picture of another group they belong to and one thing that group does together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch and draw",
+     "do": [
+      "For a few days, notice what each person at home usually does: cooks, reads, fixes, feeds the pet",
+      "Draw each person doing their usual thing"
+     ]
+    },
+    {
+     "name": "Add a second group and show it",
+     "do": [
+      "Draw another group you belong to, such as a class or team, and one thing it does together",
+      "Show both pictures to a grown-up and tell them what each person or group does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 0,
+     "can_dos": [
+      "sociology-and-anthropology-00-hands-1",
+      "sociology-and-anthropology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-000-2",
+   "name": "Why Do We Do That",
+   "summary": "Once a week for a month, the learner picks something the family does a certain way, asks one family member why, and listens to the whole answer before speaking. They keep each answer as a drawing or a few words in a little book.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask each week",
+     "do": [
+      "Pick one thing your family does a certain way, such as how the table is set or what happens at bedtime",
+      "Ask a family member why, and listen until they have finished",
+      "Ask one more question about what they said"
+     ]
+    },
+    {
+     "name": "Keep the answers",
+     "do": [
+      "Draw or write each answer in a little book",
+      "At the end, read the book to the family and say which answer surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 0,
+     "can_dos": [
+      "sociology-and-anthropology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-000-3",
+   "name": "Show Our Family Ways",
+   "summary": "The learner shows a visiting relative or family friend how their family greets each other, shares a meal and marks a special day, acting each one out and explaining it. The visitor and the learner then swap: the visitor shows one of their own family's ways.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick your family's greeting, one meal custom and one special-day custom",
+      "Practice showing each one with a parent"
+     ]
+    },
+    {
+     "name": "Show and swap",
+     "do": [
+      "Show and explain all three to a visiting relative or family friend",
+      "Ask them to show you one way their own family does things, and listen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 0,
+     "can_dos": [
+      "sociology-and-anthropology-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-000-4",
+   "name": "Watch a Group Together",
+   "summary": "The family goes to watch a group the learner belongs to or knows, such as a sibling's team practice, a choir rehearsal or a club meeting open to families. The learner notices what the group does together and how you can tell who belongs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and watch",
+     "do": [
+      "With a grown-up, watch the group from where visitors sit",
+      "Notice one thing they all do together and one thing that shows who belongs, like a shirt or a song"
+     ]
+    },
+    {
+     "name": "Tell it at home",
+     "do": [
+      "Name two groups you belong to and one thing each does together",
+      "Draw the group you watched doing its thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 0,
+     "can_dos": [
+      "sociology-and-anthropology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-000-6",
+   "name": "Hello Ways Picture Book",
+   "summary": "Make a picture book of the hugs, bows, words and waves that people in your family use to say hello.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Watch at the door when someone comes home",
+      "Tell a grown-up what their hands, face and words did"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one page for each person saying hello",
+      "Tell a grown-up the words to write under it",
+      "Add a page for how your class or team says hello"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask one family member who taught them their hello",
+      "Listen to the whole answer",
+      "Act it out together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 0,
+     "can_dos": [
+      "sociology-and-anthropology-00-hands-2",
+      "sociology-and-anthropology-00-head-1",
+      "sociology-and-anthropology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-040-6",
+   "name": "Shells, Armbands and Birthday Gifts",
+   "summary": "Compare the kula exchange of the Trobriand Islands with gift giving in your own family and show what a gift does besides please someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take a chapter or good summary of Malinowski on the kula and of Marcel Mauss on the gift",
+      "Draw the ring of islands with necklaces going one way and armshells the other"
+     ]
+    },
+    {
+     "name": "Map your own",
+     "do": [
+      "Draw who gives to whom at one family holiday",
+      "Mark what must be returned, when and what happens if it is not"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use giving, receiving and repaying as three rows",
+      "Write what is alike and what is not",
+      "Say how you can understand a practice without having to approve of it"
+     ]
+    },
+    {
+     "name": "Check yourself",
+     "do": [
+      "Have a family member read it for any word that makes one side sound strange",
+      "Swap that word for a plain one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 40,
+     "can_dos": [
+      "sociology-and-anthropology-40-head-2",
+      "sociology-and-anthropology-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-040-7",
+   "name": "Two Counties, One Honest Table",
+   "summary": "Build a table and graph from public census data that compare two counties and say exactly what the numbers cannot tell.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "Choose one measure, such as median household income or the share of adults with a high school diploma",
+      "Use the same table and the same years for both",
+      "Copy the table number"
+     ]
+    },
+    {
+     "name": "Record the question",
+     "do": [
+      "Find the wording people were asked",
+      "Copy the margin of error for each figure",
+      "Note who is left out"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a table with units and a graph whose axis starts where you can defend",
+      "Show the margins of error as bars"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Write a caption that claims a difference only if the margins support it",
+      "List two explanations that the table alone cannot choose between",
+      "Have a parent try to misread your graph"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 40,
+     "can_dos": [
+      "sociology-and-anthropology-40-hands-1",
+      "sociology-and-anthropology-40-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-040-8",
+   "name": "Three Causes for One Gap",
+   "summary": "Write a fair briefing for a teacher or librarian on one measured gap between groups, with three explanations that researchers have really tested.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix the gap",
+     "do": [
+      "Pick one, such as reading scores by family income or life expectancy by county",
+      "State its size, year and source before you explain anything"
+     ]
+    },
+    {
+     "name": "Find the tests",
+     "do": [
+      "With a librarian, find a study for each of three explanations",
+      "Write the data used, the comparison made and the result"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Note where the studies agree",
+      "Mark what each one could not rule out",
+      "Use \"is linked with\" unless the design earns \"causes\""
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Write one page with a small table",
+      "Have the teacher or librarian underline anything unclear or one-sided",
+      "Revise it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 40,
+     "can_dos": [
+      "sociology-and-anthropology-40-head-3",
+      "sociology-and-anthropology-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-040-9",
+   "name": "Say It So They'd Sign It",
+   "summary": "State the other side of a disputed social question so fairly that someone who holds it would put their name to it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a parent, pick a real dispute, such as school uniforms or year-round school",
+      "Write your own view first and set it aside"
+     ]
+    },
+    {
+     "name": "Split it",
+     "do": [
+      "List the claims that evidence could settle and the ones that rest on values",
+      "Find one good source for each side"
+     ]
+    },
+    {
+     "name": "Write theirs",
+     "do": [
+      "Use words its supporters use",
+      "Give their best reason first",
+      "Leave out every \"they think\" and every sneer"
+     ]
+    },
+    {
+     "name": "Get the signature",
+     "do": [
+      "Show it to a relative or teacher who holds that view",
+      "Change it until they say \"yes, that is what I mean\"",
+      "Then write one place where your own view has shifted or sharpened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 40,
+     "can_dos": [
+      "sociology-and-anthropology-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sociology-and-anthropology-040-10",
+   "name": "Lunch Table Through Three Lenses",
+   "summary": "Explain who sits where at lunch in three ways, one a week, without letting any of them win too soon.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Week one",
+     "do": [
+      "Use Durkheim's question of what holds the group together",
+      "Write what the seating does for the whole room",
+      "Name what this view would never notice"
+     ]
+    },
+    {
+     "name": "Week two",
+     "do": [
+      "Ask who gains and who loses, as a conflict theorist would",
+      "Think about space, status and who can move",
+      "Name what it misses"
+     ]
+    },
+    {
+     "name": "Week three",
+     "do": [
+      "Ask what a seat means to the people in it, as a symbolic interactionist would",
+      "Use only what you remember in general, with no names and no questioning of classmates"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw one table with what each view explains well, badly and not at all",
+      "Tell a teacher what evidence would help decide between two of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sociology-and-anthropology",
+     "rung": 40,
+     "can_dos": [
+      "sociology-and-anthropology-40-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2000 @@
+{
+ "ladder": "architecture",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-architecture-000-1",
+   "name": "Room Detective Tour",
+   "summary": "The learner explores their home room by room like a detective, works out what each room is for and what makes it good for that job, and ends by giving the family a guided tour.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk every room",
+     "do": [
+      "Visit every room in your home with a grown-up",
+      "Say what each room is for, like sleeping, cooking or washing",
+      "Find the room with the most light and the room that is most quiet"
+     ]
+    },
+    {
+     "name": "Make clue cards",
+     "do": [
+      "Draw one card for each room showing what happens there",
+      "Add one thing that makes the room good for its job, like a big window or a soft rug",
+      "Add one thing you would change to make it even better"
+     ]
+    },
+    {
+     "name": "Lead the family tour",
+     "do": [
+      "Take your family round the home using your cards",
+      "Tell them in each room what it is for and what makes it good for that",
+      "Answer one question from the family about your favorite room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 0,
+     "can_dos": [
+      "architecture-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-000-3",
+   "name": "Block Village Build Day",
+   "summary": "The family pours every building block onto the floor and builds a village together in one afternoon, where every house needs a door and a window and everyone shares the pile.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build your house",
+     "do": [
+      "Build a house or tower from blocks or small boxes",
+      "Give it a door and a window that you can point to",
+      "Ask for blocks you need and hand over blocks someone else asks for"
+     ]
+    },
+    {
+     "name": "Build the village together",
+     "do": [
+      "Put all the houses together into one village",
+      "Build one shared thing with a partner, like a bridge or a big tower",
+      "Fix it together if something falls down, without blaming",
+      "If a baby or toddler is building too, give them only blocks too big to fit in the mouth"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the village",
+     "do": [
+      "Show a grown-up the door and the window on your house",
+      "Say who you built the shared part with and what they added"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 0,
+     "can_dos": [
+      "architecture-00-hands-1",
+      "architecture-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-000-5",
+   "name": "Places People Love",
+   "summary": "Once a week for a season the learner visits a different place in the community, like a library, a shop or a waiting room, and says what it is for and what makes it good for that, building a little picture book of places.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the place book",
+     "do": [
+      "Fold paper into a small book with a page for each week",
+      "Make a list with a grown-up of places you could visit"
+     ]
+    },
+    {
+     "name": "Visit a place each week",
+     "do": [
+      "Visit one place a week holding a grown-up's hand near roads, and say what it is for",
+      "Notice if it is bright or dark, big or small, loud or quiet",
+      "Draw it in your book and tell a grown-up what makes it good for its job"
+     ]
+    },
+    {
+     "name": "Share the book",
+     "do": [
+      "Pick your favorite place in the book",
+      "Tell your family why that place is so good for what people do there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 0,
+     "can_dos": [
+      "architecture-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-005-1",
+   "name": "Map My Bedroom",
+   "summary": "The learner learns what a floor plan is by looking down on toys, then draws a bird's-eye map of their bedroom with the bed, desk and door in the right places, and paces out how long the room is.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See from above",
+     "do": [
+      "Set a few toys on the floor, stand over them and trace their shapes from above",
+      "Explain to a grown-up how a view from above is like a map"
+     ]
+    },
+    {
+     "name": "Pace the room",
+     "do": [
+      "Walk heel to toe along each wall of your bedroom and count your steps",
+      "Write the step count for each wall on a scrap of paper"
+     ]
+    },
+    {
+     "name": "Draw the bedroom map",
+     "do": [
+      "Draw the walls of your room as seen from above",
+      "Draw the bed, desk, door and window in the right places",
+      "Write the step counts along the walls",
+      "Show the map to a grown-up and point out where things are"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 5,
+     "can_dos": [
+      "architecture-05-head-1",
+      "architecture-05-hands-1",
+      "architecture-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-head-1",
+      "floor-plan-drawing-1-hands-1",
+      "floor-plan-drawing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-005-3",
+   "name": "How Long Is a Room",
+   "summary": "The learner measures rooms three ways, with their own steps, a string and then a tape measure, and makes a chart of how long each room in the home is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Steps and string",
+     "do": [
+      "Pace the length of three rooms heel to toe and write down the counts",
+      "Stretch a string along one wall and count how many string lengths fit in each room"
+     ]
+    },
+    {
+     "name": "Use a tape measure",
+     "do": [
+      "Learn to read a tape measure with a grown-up",
+      "Measure the same three rooms with the tape and write the numbers",
+      "Notice which way of measuring gave the same answer every time"
+     ]
+    },
+    {
+     "name": "Make the room chart",
+     "do": [
+      "Draw a simple outline of each room and write its length on it",
+      "Show the chart to a grown-up and say which room is longest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 5,
+     "can_dos": [
+      "architecture-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "surveying",
+     "rung": 0,
+     "can_dos": [
+      "surveying-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-005-4",
+   "name": "Fix the Family Room Together",
+   "summary": "In one afternoon the learner maps a shared room, asks every family member what they would change about it, marks the ideas on the map, and the family tries out one change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map and ask",
+     "do": [
+      "Draw a quick bird's-eye map of the room",
+      "Ask each person what they would change and listen without arguing",
+      "Write each idea on the map next to where it would happen"
+     ]
+    },
+    {
+     "name": "Try one change",
+     "do": [
+      "Pick one idea everyone can agree to try",
+      "Make the change, with grown-ups moving anything heavy",
+      "Ask the person whose idea it was if it worked the way they hoped",
+      "Check with a grown-up that anything strapped to the wall is strapped back before you use the room"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 5,
+     "can_dos": [
+      "architecture-05-heart-1",
+      "architecture-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-005-5",
+   "name": "A Map for the New Child",
+   "summary": "The learner draws a clear bird's-eye map of their classroom or club room so a new child can find the coat hooks, books and door, and asks a helper what to add before handing it over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the room map",
+     "do": [
+      "Ask the grown-up in charge if you may map the room",
+      "Draw the room from above with the door, tables, books and coat hooks in the right places",
+      "Add little labels so a new child knows what each thing is"
+     ]
+    },
+    {
+     "name": "Listen and hand it over",
+     "do": [
+      "Ask the teacher or leader what a new child most needs to find, and add it",
+      "Give the map to a new child and walk the room with them using it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 5,
+     "can_dos": [
+      "architecture-05-hands-1",
+      "architecture-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-1",
+      "floor-plan-drawing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-010-1",
+   "name": "Wheels and Steps Access Walk",
+   "summary": "The learner tests the way into a public building the family uses, pushing a pushchair or a wheeled suitcase, sketches each place it gets hard, and hands a short, polite list of suggested changes to the front desk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test the way in",
+     "do": [
+      "Pick a public building you use, like a library or a community hall",
+      "Push a pushchair or wheeled suitcase from the pavement to the main room, with a grown-up beside you",
+      "Note every step, heavy door, narrow gap or high counter that gets in the way"
+     ]
+    },
+    {
+     "name": "Sketch the hard spots",
+     "do": [
+      "Sketch each hard spot and label what it is made of",
+      "Note any ramp, wide door or low counter that already works well"
+     ]
+    },
+    {
+     "name": "Suggest a change",
+     "do": [
+      "Write a short, polite list of who each hard spot is hard for and one change for each",
+      "Hand the list to the front desk and explain your best idea in person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 10,
+     "can_dos": [
+      "architecture-10-heart-1",
+      "architecture-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-010-2",
+   "name": "Roof Test Lab",
+   "summary": "In one afternoon the learner builds three little card roofs, steep, flat and with a shady porch, tests them with water, cotton snow and the sun, and explains which climate each one suits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Research and build",
+     "do": [
+      "Find pictures in a library book of houses from snowy, rainy and hot places",
+      "Fold three small roofs from card: one steep, one flat and one with a porch overhang",
+      "Set each roof on a small box house"
+     ]
+    },
+    {
+     "name": "Test and explain",
+     "do": [
+      "Sprinkle water and pile cotton snow on each roof and watch what stays",
+      "Put the houses in the sun and see which one shades its front door",
+      "Explain to a grown-up which roof suits snow, which suits rain and which suits heat, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 10,
+     "can_dos": [
+      "architecture-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-010-3",
+   "name": "Shoebox House Parts",
+   "summary": "The learner builds a shoebox house in layers, foundation, walls, floor, roof and openings, labels every part with what it does, and then finds the same parts on their real home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build in layers",
+     "do": [
+      "Glue a card base as the foundation and stand card walls on it, using glue a grown-up has checked is labeled safe for children",
+      "Add a floor, a roof and cut-out doors and windows with safety scissors"
+     ]
+    },
+    {
+     "name": "Label the jobs",
+     "do": [
+      "Stick a flag on each part saying what it does, like holding the house up or keeping rain out",
+      "Take one part away and explain what would go wrong without it"
+     ]
+    },
+    {
+     "name": "Find them for real",
+     "do": [
+      "Walk round the outside of your home and point to each of the five parts",
+      "Explain to a grown-up what each part of your real home does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 10,
+     "can_dos": [
+      "architecture-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-010-4",
+   "name": "Building Sketchbook Season",
+   "summary": "Every week for a season the learner sketches a different kind of building, a barn, a shop, a station, a school, labels its parts and materials, and writes one line on why it is shaped the way it is.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the sketchbook",
+     "do": [
+      "List ten different kinds of buildings you could visit",
+      "Practice drawing a building's outline, then its doors, windows and roof"
+     ]
+    },
+    {
+     "name": "Sketch a building a week",
+     "do": [
+      "Sketch one building each week with a grown-up, standing well back from the curb on the sidewalk",
+      "Label its walls, roof, openings and the materials they are made of",
+      "Write one line on how its use, its site or the weather shaped it"
+     ]
+    },
+    {
+     "name": "Share the best page",
+     "do": [
+      "Pick your best sketch and explain its parts and materials to a grown-up",
+      "Say what you would ask the person who designed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 10,
+     "can_dos": [
+      "architecture-10-hands-1",
+      "architecture-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-000-6",
+   "name": "Our House Has a Face",
+   "summary": "You sit in front of your home with a grown-up, well back from the street, and draw its front with every door, window and roof edge in the right place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Sit on the lawn or the house side of the sidewalk with your grown-up beside you",
+      "Count the windows up high and the windows down low"
+     ]
+    },
+    {
+     "name": "Draw the big shape",
+     "do": [
+      "Draw the outside edge first",
+      "Put the roof on and say if it is flat, pointed or sloped one way"
+     ]
+    },
+    {
+     "name": "Add the parts",
+     "do": [
+      "Put the door where it really is",
+      "Draw each window under or beside the one it lines up with"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hold the picture up beside the real house",
+      "Add one thing you missed, such as a step, a pipe or a chimney"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 0,
+     "can_dos": [
+      "architecture-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-000-7",
+   "name": "Sunny Window Box House",
+   "summary": "You and a partner turn one big box into a house for a stuffed animal and choose the wall that lets in the most light.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Share the job",
+     "do": [
+      "Pick who holds and who tapes, then trade",
+      "Agree on which toy will live there and what it likes"
+     ]
+    },
+    {
+     "name": "Plan openings",
+     "do": [
+      "Draw a door taller than the toy",
+      "Draw one window where you want light to land"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Cut along the lines yourself with children sitting back",
+      "Fold the door so it swings"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Turn the box near a sunny window until light falls on the toy's bed",
+      "Tell which room is for sleeping and what makes it good for that"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 0,
+     "can_dos": [
+      "architecture-00-hands-1",
+      "architecture-00-heart-1",
+      "architecture-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-030-6",
+   "name": "Column Grid Meets the Parking",
+   "summary": "You and an engineer mentor choose a structural grid for a small mixed-use project and show what each option does to the rooms.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask the mentor for common spans for wood, steel and concrete",
+      "Note the beam depth each span brings with it"
+     ]
+    },
+    {
+     "name": "Try three",
+     "do": [
+      "Draw three grids over the same plan",
+      "Mark the rooms and parking spaces a column would spoil"
+     ]
+    },
+    {
+     "name": "Section",
+     "do": [
+      "Draw floor-to-floor height with structure, ducts and ceiling",
+      "See which grid leaves the best headroom"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write the trade in one sentence",
+      "Have the mentor question the longest span and revise it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 30,
+     "can_dos": [
+      "architecture-30-head-1",
+      "architecture-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-030-7",
+   "name": "Two Percent Daylight Test",
+   "summary": "You test a classroom design for daylight with a scale model or a simulation and change the windows until light reaches the back row.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Draw the section and mark window head height",
+      "Shade a depth of about twice that height as the likely daylit zone"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Use an overcast sky and light meter readings inside and outside a model, or a free simulation",
+      "Compute daylight factor at three rows"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Try a higher head, a clerestory or a light shelf",
+      "Measure again with all else the same"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the gain in light beside the added glass and heat loss",
+      "Tell a mentor which version you would build and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 30,
+     "can_dos": [
+      "architecture-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-030-9",
+   "name": "Section Through the Stair",
+   "summary": "You draw a long section that cuts your team's building through its stair and makes plan, height and structure agree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the cut",
+     "do": [
+      "Mark the cut line and view direction on every plan",
+      "Choose the place that shows the most, not the easiest"
+     ]
+    },
+    {
+     "name": "Work the stair",
+     "do": [
+      "Divide floor height into equal risers",
+      "Check riser, tread and headroom against the building code your mentor names"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use heavy lines for what is cut and light for what lies beyond",
+      "Add people, ground line and floor levels"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Overlay plan, section and elevation at one scale",
+      "Fix every window or landing that disagrees"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 30,
+     "can_dos": [
+      "architecture-30-hands-2",
+      "architecture-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-030-10",
+   "name": "Clash Night With the Team",
+   "summary": "You run a coordination meeting where architecture, structure and building services are overlaid and every clash gets an owner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Gather each teammate's latest plan at the same scale and origin",
+      "Number the sheets you are comparing"
+     ]
+    },
+    {
+     "name": "Overlay",
+     "do": [
+      "Stack them on a light table or in CAD",
+      "Circle each beam through a duct, door in a brace or pipe in a window"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Let the engineer teammate explain what cannot move",
+      "Trade ceiling height, route or room size and write who will redraw it"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Send a list with owner and date the same night",
+      "Show the mentor the clean overlay a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 30,
+     "can_dos": [
+      "architecture-30-heart-1",
+      "architecture-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-030-11",
+   "name": "Twenty Minutes to a Jury",
+   "summary": "Your team presents its building project to outside professionals with boards and a model and brings back a marked set.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Order the boards",
+     "do": [
+      "Lead with site and need, then concept, plans, sections and model",
+      "Print one to test line weights from six feet away"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give each member the part they made",
+      "Prepare answers on cost, structure, energy and access"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Point at the drawing while you speak",
+      "Say who solved what, including engineering and construction teammates"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write each juror comment on the sheet it concerns",
+      "Agree on three changes with your mentors and draw them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 30,
+     "can_dos": [
+      "architecture-30-hands-1",
+      "architecture-30-hands-2",
+      "architecture-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-050-6",
+   "name": "Wall Section at Three Inches",
+   "summary": "You detail a full wall section from footing to parapet and prove that water, air, vapor and heat each meet an unbroken layer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Set the section at one and a half inches to one foot and the tricky joints at three",
+      "Name every layer"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Run four colored lines for water, air, vapor and thermal control without lifting the pencil",
+      "Circle each break at slab edge, window and roof"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Calculate the assembly R-value including the studs",
+      "Plot the winter temperature through the wall and find the dew point"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Fix each break in detail",
+      "Have your building technology instructor try to leak water into it on paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 50,
+     "can_dos": [
+      "architecture-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-050-7",
+   "name": "Comprehensive Studio Code Sheet",
+   "summary": "You make the code analysis sheet for your studio building and redesign what it proves will not pass.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Classify",
+     "do": [
+      "Set occupancy group, construction type and sprinkler choice from the adopted code",
+      "Work out allowable height and area"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Compute occupants for each room from the load factor table",
+      "Size exits and doors from the totals"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Draw common path, travel distance and exit separation on each plan",
+      "Mark rated walls and shafts"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Redesign at least one part of the plan that failed",
+      "Have the studio professor check three rooms from your table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 50,
+     "can_dos": [
+      "architecture-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-050-8",
+   "name": "Model to Sheets, No Mismatch",
+   "summary": "You coordinate plans, sections and door schedule from one building information model and pass a cold check by a classmate.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Agree levels, grids, units and origin",
+      "Name views and families by one written rule"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Link structural and mechanical models",
+      "Run clash detection and sort real clashes from harmless ones"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Pull doors with size, rating and hardware set",
+      "Follow twenty doors from schedule to plan to elevation"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Hand a classmate the printed set",
+      "Correct in the model, never on the sheet, until they find none of the twenty wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 50,
+     "can_dos": [
+      "architecture-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-050-9",
+   "name": "Studio Without the All-Nighter",
+   "summary": "You run a full studio term on a written schedule with a sleep floor and finish without a false claim about your work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan back",
+     "do": [
+      "Start from the review and set dates for design freeze, plotting and model",
+      "Hold two days empty before pin-up"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Track hours by task each day",
+      "Compare your guess with the real time for a section, a rendering and a model"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Cut a drawing rather than sleep when you slip",
+      "Tell your professor early, with the smaller scope in hand"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Credit helpers, sources and AI images on the boards",
+      "Show your adviser the log and one habit you will keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 50,
+     "can_dos": [
+      "architecture-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-050-10",
+   "name": "Duct, Beam and Ceiling Dig",
+   "summary": "You read one campus building from its public rooms and record drawings and explain how structure, envelope and air systems share space.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the set",
+     "do": [
+      "Ask the facilities office for permission to view drawings",
+      "Find the framing plan, a wall section and the main duct route"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Visit public areas only",
+      "Match columns, supply grilles, returns and window mullions to the sheets"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a cutaway of one bay with ceiling space dimensioned from the drawings",
+      "Follow air from the outside louver to a desk"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Name the place the three systems compete hardest",
+      "Tell an instructor how your studio project would settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 50,
+     "can_dos": [
+      "architecture-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-6",
+   "name": "Zoning Envelope From the Ordinance",
+   "summary": "You read the ordinance for a real parcel and model the largest building the law allows before any design begins.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Get parcel lines, district and overlays from the public map",
+      "List permitted uses, setbacks, height, coverage, floor area ratio and parking"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Build the envelope with every setback and slope plane",
+      "Note the section number that sets each face"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Mark each unclear definition, such as how height is measured on a slope",
+      "Write the question a planner could answer"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put by-right, special permit and variance on one page",
+      "Have a licensed architect check two faces against the text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-7",
+   "name": "Thesis With a Working Core",
+   "summary": "You complete a professional degree project in which the idea, the structure, the systems and the code all show in one section.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Claim",
+     "do": [
+      "State the question your building tests and what would count as failure",
+      "Choose a real site and program to match"
+     ]
+    },
+    {
+     "name": "Integrate",
+     "do": [
+      "Set grid, core, shafts and egress early",
+      "Ask a structural and a mechanical adviser to mark the same section"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Take one bay to a detail that carries the idea",
+      "Test daylight, energy or flood with numbers"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the section before the renderings",
+      "Record where the jury thought the argument failed and answer in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-8",
+   "name": "Hours That Count Toward Licensure",
+   "summary": "You keep your Architectural Experience Program record honest and current and use it to ask for the work you are missing.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the six experience areas and the reporting deadline in the current guidelines",
+      "Set up your record"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Enter hours each week with project, task and area",
+      "Keep a drawing or note that shows what you did"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Compare your areas every quarter",
+      "Ask your supervisor for construction or practice work where you are thin"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Go through the entries with your supervisor before approval",
+      "Correct any hour that names work you only watched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-9",
+   "name": "Redlines Back Without a Miss",
+   "summary": "You pick up a licensed architect's redlines on a construction document set and return it with every mark closed or questioned.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read all",
+     "do": [
+      "Go through the full set before drawing",
+      "Group marks that touch more than one sheet"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Highlight each mark as you finish it",
+      "Follow a moved wall through plan, ceiling plan, section, finish and door schedule"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "List marks that conflict with code, structure or another mark",
+      "Propose an answer beside each question"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Run your own back-check on fresh prints",
+      "Have the architect sample twenty marks and log any you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-10",
+   "name": "Say No to the Locked Exit",
+   "summary": "You work through three cases in which a client wants something that endangers the public and defend your answer to a licensed architect.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the cases",
+     "do": [
+      "Write up a chained exit door, a removed ramp and a deleted fire damper",
+      "Find the code or law each one breaks"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State what you would say, to whom and in what order",
+      "Separate what you may advise from what you must refuse"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Have the architect play a client who controls your next project",
+      "Hold the position while offering a lawful option"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the follow-up letter",
+      "Compare it with your state's rules of conduct on reporting unsafe work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-heart-1",
+      "architecture-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-060-11",
+   "name": "Ramp Survey for a Local Nonprofit",
+   "summary": "You survey a community building's entrance and restroom with its permission and give the owner a ranked list of access barriers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Meet the director and a licensed architect who will review your work",
+      "Say in writing what the survey is not, such as a legal certification"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check slope with a digital level, door clear width, thresholds, reach heights and turning space",
+      "Photograph with a tape in view"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Order fixes by approach and entrance first, then services, restrooms and extras",
+      "Separate quick fixes from work that needs a permit"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Have the architect check the findings",
+      "Walk the owner through them with someone who uses the building"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 60,
+     "can_dos": [
+      "architecture-60-head-1",
+      "architecture-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-080-7",
+   "name": "Six Divisions, One Plan",
+   "summary": "You schedule and pass every division of the registration exam and finish your experience record so you can apply for a state license.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Set an order for the six divisions around your current work",
+      "Check your state's education, experience and exam rules"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Tie each objective to a drawing or contract from practice",
+      "Take a timed practice set before booking a date"
+     ]
+    },
+    {
+     "name": "Learn from a miss",
+     "do": [
+      "Read the score report by content area",
+      "Change the study method before the retake"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Send transcripts, experience record and results to the state board",
+      "Show a mentor the license and the renewal and continuing education dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 80,
+     "can_dos": [
+      "architecture-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-080-8",
+   "name": "Before the Stamp Goes On",
+   "summary": "You take responsible charge of a small project and seal only the sheets you can explain line by line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "List the sheets under your control and those sealed by consultants",
+      "Confirm your state's rule on direct supervision"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Review life safety, access, structure coordination, envelope and drainage in separate passes",
+      "Record each pass with date"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a second licensed architect point to any ten notes",
+      "Explain the source and the reason for each"
+     ]
+    },
+    {
+     "name": "Seal",
+     "do": [
+      "Correct, recheck and stamp the final set",
+      "Keep the record set and the review file for the period your state and insurer require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 80,
+     "can_dos": [
+      "architecture-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-080-9",
+   "name": "Letter Declining the Work",
+   "summary": "You write a short ethics response each week to a real published conduct ruling and build your own rule for when to say no.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Choose rulings from your state board or professional ethics body",
+      "Note the duty at issue, such as candor, conflicts or public welfare"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give your answer before reading the outcome",
+      "Compare reasoning, not just result"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write the letter you would send that client, with a lawful option where one exists",
+      "Strike any line that hides behind the contract"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "After six rulings write a half-page rule",
+      "Ask a senior architect for a case that breaks it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 80,
+     "can_dos": [
+      "architecture-80-head-1",
+      "architecture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-080-10",
+   "name": "Heat Map for a Shade Shelter",
+   "summary": "You design a public shade structure free of charge for the hottest block in your area and explain it to the people who wait there.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Overlay public heat, tree canopy and transit rider maps",
+      "Meet residents through a neighborhood group in an indoor room it picks"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set orientation from sun angles at the hours people wait",
+      "Provide seating, wheelchair space and night visibility"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write a limited-scope contract and check insurance",
+      "Bring in a structural engineer and the property owner"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Present two options with cost and upkeep",
+      "Record the choice residents made and what you changed for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 80,
+     "can_dos": [
+      "architecture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-080-11",
+   "name": "Owner, Architect and the Fine Print",
+   "summary": "You negotiate an owner and architect agreement for a small project and come away with scope, standard of care and exclusions in plain words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Start from a standard form agreement",
+      "Fill in phases, consultants, fee, schedule and who carries which insurance"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Mark clauses that promise perfection, free redesign or duties to the contractor's workers",
+      "Write a fair replacement for each"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Take it to your attorney and insurer",
+      "Learn why each change matters to coverage"
+     ]
+    },
+    {
+     "name": "Sign",
+     "do": [
+      "Walk the owner through what is not included",
+      "Send a one-page summary and correct any point they understood another way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 80,
+     "can_dos": [
+      "architecture-80-head-1",
+      "architecture-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-090-6",
+   "name": "One Sentence the Building Obeys",
+   "summary": "You set a design direction for a large project in one sentence and five tests that let the team decide without you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Read the brief, site and budget for the real conflict",
+      "Write ten sentences and drop those that fit any building"
+     ]
+    },
+    {
+     "name": "Turn it into tests",
+     "do": [
+      "Draw what the idea requires of entry, section, structure, material and ground",
+      "Draw one thing it forbids"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell it to the client, the team and a neighbor in different words",
+      "Ask each to draw what they heard"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the team three open design questions",
+      "Compare the answers they reach alone with what the sentence should have produced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 90,
+     "can_dos": [
+      "architecture-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-090-7",
+   "name": "Value Engineering Without Surrender",
+   "summary": "You lead a team through a real cost overrun and deliver a design at budget with the idea intact.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know the cost",
+     "do": [
+      "Reconcile two estimates by system",
+      "Find quantity errors before cutting anything"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Sort elements as life safety, core idea, long-term cost and finish",
+      "Agree with the client which order governs"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Test area, structure and facade repetition first",
+      "Price each option with its life-cycle effect"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Record every cut, its saving and what it does to users",
+      "Check the next estimate against the promise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 90,
+     "can_dos": [
+      "architecture-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-090-8",
+   "name": "Red Pencil Design Review",
+   "summary": "You review other teams' projects every two weeks for a season and track whether your comments made the buildings better.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Ask each team for its idea, its stage and the question it needs answered",
+      "Read plans and section before the images"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Test arrival, light, structure, access and the worst room",
+      "Give no more than three comments, ranked"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Log each comment and what the team did",
+      "Mark those that came too late to use"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Ask the teams which notes helped and which cost them time",
+      "Move your reviews earlier or change how you frame them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 90,
+     "can_dos": [
+      "architecture-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-090-9",
+   "name": "The Quiet Person's Drawing",
+   "summary": "You change how a design team works so that junior, part-time and differently trained people shape the building, and measure whether it happened.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Count who presents, who draws details and whose schemes survive over a month",
+      "Ask privately what stops people"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Use silent pin-ups, rotating leads and named credit on sheets",
+      "Fix meeting times that shut out caregivers"
+     ]
+    },
+    {
+     "name": "Back it",
+     "do": [
+      "Give one emerging designer real authority over a visible part",
+      "Hold back your own sketch until theirs is discussed"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count again after three months",
+      "Share the numbers with the team and let them choose the next change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 90,
+     "can_dos": [
+      "architecture-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-090-10",
+   "name": "Public Hearing, Hard Room",
+   "summary": "You explain a large project at a public hearing and leave with a written list of what the opposition was right about.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Model shadow, traffic and view effects at the times that hurt most",
+      "Meet the strongest opponents beforehand"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the worst view before the best",
+      "Use a model or street-level drawings with true heights"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Restate each concern before answering",
+      "Say plainly what cannot change and who decided it"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Publish responses item by item",
+      "Bring back at least one drawn change and say whose point it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 90,
+     "can_dos": [
+      "architecture-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-6",
+   "name": "Where Your Work Sits in History",
+   "summary": "You write a critical essay that places three of your buildings against named precedents and says exactly what they add.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose lines",
+     "do": [
+      "Pick the traditions you draw on and the one you argue with",
+      "Read their primary texts and drawings again"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Redraw your plans and sections beside theirs at one scale",
+      "Mark borrowed, changed and new"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State a claim a historian could dispute",
+      "Include the building of yours that fails it"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Send it to a historian and a critic for written reply",
+      "Publish the essay with your answer to the strongest objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-7",
+   "name": "Two Years After the Ribbon",
+   "summary": "You run a post-occupancy evaluation of your own building and change a standard detail or rule in your practice because of it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Get the owner's permission and promise users their answers stay anonymous",
+      "Set targets from the original brief"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare a year of energy bills with the design estimate",
+      "Log temperature, noise and light in the rooms people complain about"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Survey occupants, cleaners and maintenance staff",
+      "Walk with them to workarounds such as taped vents and propped doors"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Publish the misses with causes",
+      "Rewrite one office standard and show it used in the next project"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-heart-1",
+      "architecture-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-8",
+   "name": "Prize Jury With Reasons",
+   "summary": "You serve on a design jury and insist that each award rests on evidence of use, not only on photographs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Declare conflicts",
+      "Agree criteria and weights before opening an entry"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Study plan, section and performance data before images",
+      "Ask entrants for occupancy or energy results"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Speak for one entry others dismissed",
+      "Ask who maintains it, who is shut out and what it cost in carbon"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write reasons for winners and near misses",
+      "Note what the entry form failed to ask and send a better one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-head-1",
+      "architecture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-9",
+   "name": "Optimizer on a Short Leash",
+   "summary": "You set your practice's rules for computational and AI design by running a tool against people's needs it was never told about.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trial",
+     "do": [
+      "Give a generative layout tool a finished project's brief",
+      "Compare its best options with the built plan"
+     ]
+    },
+    {
+     "name": "Probe",
+     "do": [
+      "Test for egress, wheelchair turning, privacy, daylight and odd users",
+      "List the goals that were easy to count and those that vanished"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write what the tool may propose, what a named architect checks and what clients are told",
+      "Cover data ownership and credit"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Review a year of uses",
+      "Withdraw or narrow one use that went wrong and explain why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-10",
+   "name": "Open Detail for Better Access",
+   "summary": "You develop an original detail that improves access or cuts carbon, test it with users and publish it free for others to build.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Target",
+     "do": [
+      "Choose a failure you have seen repeatedly, such as a flush threshold that leaks",
+      "Gather field evidence from several buildings"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Draw options with a builder and people who depend on the feature",
+      "Have a qualified lab test water, load or slip"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Publish drawings, limits, climate range and test results",
+      "Say where it must not be used"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Collect reports from three outside firms",
+      "Issue a revision that credits those who found faults"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-hands-1",
+      "architecture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-architecture-100-11",
+   "name": "Studio Final at Master Critic",
+   "summary": "You teach an advanced studio around one unsolved question in your field and submit your own answer to the students' final jury.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Pick a question such as reuse of failing towers or housing in heat",
+      "Write a brief whose answer you do not know"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give precedents that disagree",
+      "Require students to log how they used computational tools and what they rejected"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Work the same brief and pin up your scheme without a name",
+      "Let the jury treat it like the rest"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Compare your scheme with the best student's",
+      "Publish the brief, the failures and what changed in your own work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "architecture",
+     "rung": 100,
+     "can_dos": [
+      "architecture-100-head-1",
+      "architecture-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

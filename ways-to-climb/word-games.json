@@ -1,0 +1,927 @@
+{
+ "ladder": "word-games",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-word-games-word-play-1",
+   "name": "Rhyme and Chain Jar",
+   "summary": "Every day for two weeks the family plays one quick rhyming or word-chain game, at breakfast, on a walk or in the car, and the learner drops their favorite word of the day into a jar. At the end the jar is full and the learner can lead both games.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two games",
+     "do": [
+      "Play a rhyming round by taking turns to say words that rhyme with hat until someone runs out",
+      "Play a word-chain round where each word starts with the last sound of the word before",
+      "Decorate a jar and cut paper slips for the word of the day"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play every day",
+     "do": [
+      "Choose which game to play today and pick the starting word",
+      "After the game, write or draw your favorite word on a slip and drop it in the jar",
+      "Try a new place to play, such as a walk, the bath or the dinner table"
+     ]
+    },
+    {
+     "name": "Lead a round",
+     "do": [
+      "Tip out the jar and read or say the words with a parent",
+      "Explain the rules of one game to someone who has not played it",
+      "Lead a full round of each game for the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-play-2",
+   "name": "Make My Letter Tiles",
+   "summary": "The learner makes a set of letter tiles from cardboard squares, says the sound for each one and uses them to build small words. At the end there is a bag of tiles and a list of every word the learner made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the tiles",
+     "do": [
+      "Cut about forty small squares from a cereal box with child scissors, with a grown-up in the room",
+      "Write one letter on each, with extra tiles for the letters a, e, i, o, u, s and t",
+      "Say the sound each letter usually makes as you finish its tile",
+      "Make or find a bag to keep the tiles in"
+     ]
+    },
+    {
+     "name": "Build small words",
+     "do": [
+      "Pull out seven tiles without looking and make as many small words as you can",
+      "Push the sounds together out loud to check each one is a real word",
+      "Write each word on your list and swap the tiles for seven new ones"
+     ]
+    },
+    {
+     "name": "Show your words",
+     "do": [
+      "Pull seven fresh tiles in front of a family member and build three words while they watch",
+      "Read your whole word list aloud",
+      "Give them seven tiles and take turns making words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-head-1",
+      "word-games-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-play-5",
+   "name": "Word Search Weekend",
+   "summary": "In one weekend the learner works through a stack of simple word searches from a puzzle book or printed sheets and finds their own tricks for spotting hidden words. At the end there are five finished puzzles and the learner can show how they hunt.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start the hunt",
+     "do": [
+      "Choose five simple word searches from a library puzzle book or sheets a parent has printed",
+      "Solve the first one together, looking for the first letter of each word and then its neighbors",
+      "Circle each word you find and cross it off the list"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Solve and show",
+     "do": [
+      "Solve the next four puzzles by yourself, taking a break when your eyes get tired",
+      "Keep going on a word that is hard to find instead of skipping it for good",
+      "Solve one more in front of a family member and tell them your two best tricks for finding words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-puzzles-1",
+   "name": "A Ladder a Day",
+   "summary": "For two weeks the learner solves one word ladder or one set of anagrams every day and keeps them in a puzzle notebook. At the end the notebook holds fourteen days of solved puzzles and the learner sets one of each for the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two puzzles",
+     "do": [
+      "Solve a three-step word ladder, such as turning cat into dog by changing one letter at a time",
+      "Unscramble five anagrams of words with four or five letters",
+      "Start a puzzle notebook and choose the time of day you will do your puzzle"
+     ]
+    },
+    {
+     "name": "One a day",
+     "do": [
+      "Solve a word ladder on one day and a set of anagrams on the next, from a library puzzle book or ones a parent writes out",
+      "Write each solved puzzle in the notebook with the date",
+      "Put a star by any puzzle you had to come back to and note what finally cracked it"
+     ]
+    },
+    {
+     "name": "Set one for the family",
+     "do": [
+      "Pick your favorite ladder and your favorite anagram from the notebook",
+      "Give them to the family to solve and offer one hint if they are stuck",
+      "Solve a new ladder in front of them, saying each step out loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-puzzles-2",
+   "name": "How Crosswords Work Poster",
+   "summary": "The learner solves an easy crossword made for young solvers, then turns it into a poster that shows how the clues and the crossing letters work. At the end the poster hangs where the family does puzzles and the learner can teach from it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Solve and sort",
+     "do": [
+      "Solve an easy crossword from a children's puzzle book, starting with the clues you are sure of",
+      "Mark which clues are definitions and which are fill-in-the-blanks",
+      "Find one answer you only got because a crossing word gave you a letter"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Copy part of the solved grid large onto poster paper",
+      "Label one definition clue and one fill-in-the-blank clue with an arrow to each answer",
+      "Color a square where two words cross and write how the shared letter helped"
+     ]
+    },
+    {
+     "name": "Teach from it",
+     "do": [
+      "Hang the poster and explain it to someone who does not do crosswords",
+      "Start a fresh easy crossword with them and point out each kind of clue as it comes up",
+      "Show them a crossing letter helping with a clue neither of you knew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-head-1",
+      "word-games-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-puzzles-3",
+   "name": "Family Tile Game Tournament",
+   "summary": "Over one weekend the learner runs a family tournament of a crossword-style tile game, playing words that connect on the board, keeping the score sheet and settling challenges with a dictionary. At the end there is a finished score sheet whose sums every player has checked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the game",
+     "do": [
+      "Play a practice game with tiles face up so everyone can help each other",
+      "Practice adding a word that connects to one already on the board and count its score",
+      "Agree which dictionary settles challenges and what happens to a word that is not in it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the tournament",
+     "do": [
+      "Draw up a score sheet and a list of who plays whom",
+      "Play your games, counting your own score aloud after each turn",
+      "When a word is challenged, look it up and accept the result, even when the word is yours"
+     ]
+    },
+    {
+     "name": "Add up and wrap up",
+     "do": [
+      "Add up the scores and have another player check your sums",
+      "Shake hands with every player and name the best word someone else played",
+      "Show a parent the score sheet and explain how one of your words was scored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-hands-2",
+      "word-games-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-puzzles-4",
+   "name": "The Dictionary Judge",
+   "summary": "The learner trains to be the family's word judge by learning to find any word quickly in a printed dictionary and to rule fairly on challenged words. At the end the family has written challenge rules and a judge who rules the same way for everyone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get fast with the dictionary",
+     "do": [
+      "Use the guide words at the top of each page to find ten words a parent calls out",
+      "Time yourself and try to find each word in under a minute",
+      "Find three words that turned out not to be in the dictionary and say how you knew"
+     ]
+    },
+    {
+     "name": "Write the challenge rules",
+     "do": [
+      "Write down which dictionary the family uses and who looks the word up",
+      "Decide with the family what happens when a challenge is right and when it is wrong",
+      "Keep the rules card in the game box"
+     ]
+    },
+    {
+     "name": "Judge real games",
+     "do": [
+      "Be the judge for three family word games and look up every challenged word",
+      "Read the ruling aloud and show the page to the players",
+      "Tell a parent about a time the ruling went against you or your favorite player and how you handled it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-1",
+   "name": "The Early-Week Crossword Habit",
+   "summary": "For a few weeks the learner solves one easy early-week newspaper crossword each week, on their own, and marks honestly on the page any help they used. At the end there is a folder of finished grids and a help log that shows the help getting smaller.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the right puzzles",
+     "do": [
+      "Collect early-week crosswords from a newspaper, a library puzzle collection or printouts a parent makes",
+      "Pick a regular time each week that is yours for solving",
+      "Make a help log with a line for each puzzle: what help you used and where"
+     ]
+    },
+    {
+     "name": "Solve one a week",
+     "do": [
+      "Solve with a pencil, starting with fill-in-the-blank clues and short answers",
+      "When you look something up or ask someone, write it in the help log before you go on",
+      "Check each finished grid against the answers and circle any square you got wrong"
+     ]
+    },
+    {
+     "name": "A clean solve",
+     "do": [
+      "Solve a fresh early-week puzzle with no help while a family member is in the room",
+      "Show them your help log from the first week to the last and say what changed",
+      "Explain one clue that used to stump you and how you cracked it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-hands-1",
+      "word-games-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-2",
+   "name": "My Crossword Clue Field Guide",
+   "summary": "The learner collects real clues from easy newspaper crosswords and sorts them into a small field guide of clue kinds: definitions, fill-in-the-blanks, abbreviations, wordplay marked with a question mark, and theme clues. At the end the guide has a page for each kind with real examples and the learner can teach from it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and sort",
+     "do": [
+      "Copy thirty clues and their answers from finished easy crosswords",
+      "Sort them into piles: definition, fill-in-the-blank, abbreviation, question-mark wordplay and theme",
+      "Find the long theme answers in one puzzle and work out what links them"
+     ]
+    },
+    {
+     "name": "Write the guide",
+     "do": [
+      "Make one page for each kind of clue, with three real examples and their answers",
+      "Write in your own words the signal that tells a solver which kind a clue is, such as abbr. or a question mark",
+      "Add a page on themes showing one puzzle's theme answers and the link between them"
+     ]
+    },
+    {
+     "name": "Teach from it",
+     "do": [
+      "Give a family member five clues you have not shown them and ask them to name each kind",
+      "Use your guide to explain any they got wrong",
+      "Keep the guide with the family's puzzles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-head-1"
+     ]
+    },
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-3",
+   "name": "Tile Game Strategy Sign-off",
+   "summary": "The learner learns tile-game strategy, the two-letter words, the premium squares and how to keep a balanced rack, then plays a full game against an experienced adult player, saying each choice out loud. At the end that player agrees the learner plays with strategy, not just luck.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the tools",
+     "do": [
+      "Learn the two-letter words from a list in a word-game dictionary, a handful each day",
+      "Mark on a blank board drawing where the double and triple squares are and why they matter",
+      "Practice keeping a balanced rack, with a mix of vowels and consonants, and swapping tiles when it goes wrong"
+     ]
+    },
+    {
+     "name": "Play with a plan",
+     "do": [
+      "Play five games with family, writing down after each one your best move and why",
+      "Try one game where you aim for at least three plays that use a premium square or a two-letter word",
+      "Play without looking up any word during the game, and say so if you did"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Play a full game against an experienced adult player, such as a relative who plays well, and say why you chose each move",
+      "Ask them to point out one move you missed and talk it through",
+      "Agree with them that you can explain rack balance, premium squares and two-letter plays"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-hands-2",
+      "word-games-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-4",
+   "name": "Honest Timed Solve Night",
+   "summary": "The learner sets up a family timed-solve evening with copies of one easy crossword, a timer and a help line at the bottom of every page where each solver writes any help they used. At the end the family has solved together under time and every solver, starting with the learner, has said honestly what help they used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Pick an easy early-week crossword and make a copy for each solver",
+      "Add a help line to the bottom of every copy",
+      "Write the house rules: no looking up answers during the time, and any help is written on the help line"
+     ]
+    },
+    {
+     "name": "Run the solve",
+     "do": [
+      "Start the timer and solve alongside everyone else without looking anything up",
+      "When time is up, have everyone fill in their help line before checking answers",
+      "Read the answers aloud and let each solver check their own grid"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "Say first what help you used, even if it was none",
+      "Ask each solver which clue was hardest and what kind of clue it was",
+      "Agree with the family whether to keep a timed-solve night going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-heart-1",
+      "word-games-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-5",
+   "name": "First Crossword Coach",
+   "summary": "The learner helps a family member who has never finished a newspaper crossword, a parent, grandparent or older cousin, solve their first early-week puzzle over a few sittings, explaining clue kinds instead of giving answers. At the end that person has finished a puzzle and says they could start the next one alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to coach",
+     "do": [
+      "Ask a family member who does not do crosswords whether they would like to learn",
+      "Choose two easy early-week puzzles you have already solved",
+      "Make a one-page cheat sheet of the main clue kinds with an example of each"
+     ]
+    },
+    {
+     "name": "Coach the solve",
+     "do": [
+      "Sit with them and point out what kind each clue is, without saying the answer",
+      "Show how a crossing word gives a letter when they are stuck",
+      "Let them write every answer themselves"
+     ]
+    },
+    {
+     "name": "Watch them finish",
+     "do": [
+      "Coach them through the second puzzle with fewer hints",
+      "Ask them which clue kind they now spot easily",
+      "Explain to a parent which clue kinds were hardest to teach and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-head-1",
+      "word-games-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "word-games",
+     "rung": "word-puzzles",
+     "can_dos": [
+      "word-games-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-play-6",
+   "name": "Slow Robot Talk",
+   "summary": "Play a daily robot game where one of you says a word in separate sounds and the other puts it back together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Be the robot first",
+     "do": [
+      "Say short words sound by sound, such as c-a-t or s-u-n",
+      "Say pure sounds, \"sss\" and not \"suh\""
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fix the robot",
+     "do": [
+      "Blend the sounds and shout the word",
+      "Do what it says when it is a move, such as h-o-p or s-i-t"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Be the robot yourself with a thing you can see",
+      "Let your grown-up guess",
+      "Give another turn when they miss"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Solve five new robot words for someone else in the family",
+      "Say \"good game\" whether they get yours or not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-head-1",
+      "word-games-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-word-play-7",
+   "name": "Hop the Chalk Word",
+   "summary": "Hop from letter to letter on chalk circles to spell small words, then make as many as you can from the same eight letters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Chalk eight big circles on a dry driveway away from cars",
+      "Write s, a, t, p, i, n, m and d",
+      "Stay beside the player"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hop",
+     "do": [
+      "Listen to a word such as \"pin\"",
+      "Say each sound as you land on it",
+      "Say the whole word at the end"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make your own words",
+      "Have your grown-up write each one down",
+      "Swap one letter to turn \"pin\" into \"pan\""
+     ]
+    },
+    {
+     "name": "Play fair",
+     "do": [
+      "Take turns choosing the word",
+      "Clap for the other player",
+      "Read the whole list back together at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-hands-2",
+      "word-games-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-crossword-solving-6",
+   "name": "Crack the Theme First",
+   "summary": "Solve four easy themed crosswords and explain in one sentence each how the long answers are tied together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Before solving, find the longest across answers and any clue that mentions other entries",
+      "Read the title if there is one"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Start with fill-in-the-blanks and three-letter words",
+      "Match tense, number and abbreviation between clue and answer",
+      "Put likely S endings in lightly"
+     ]
+    },
+    {
+     "name": "Crack",
+     "do": [
+      "Once two long answers fall, guess what links them",
+      "Use it on the third",
+      "Note any question-mark clue that was a joke"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Tell someone the theme and point to the proof",
+      "Circle letters you got only from crossings",
+      "Count squares you looked up, aiming for none on the last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "crossword-solving",
+     "can_dos": [
+      "word-games-3-head-1",
+      "word-games-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-making-and-competing-7",
+   "name": "Legal Grid From Scratch",
+   "summary": "Draw an empty fifteen-by-fifteen crossword grid that passes every American construction rule before one word goes in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Place black squares in pencil",
+      "Put each one's twin opposite through the center so the grid looks the same upside down"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count every across and down entry",
+      "Allow none under three letters",
+      "Make sure each white square sits in two words"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Trace a path through all white squares without lifting your finger",
+      "Open any corner that is cut off",
+      "Keep the total at 78 words or fewer"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Number it in order",
+      "Rotate the page for a mentor",
+      "Have them hunt for a one- or two-letter word and find none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "making-and-competing",
+     "can_dos": [
+      "word-games-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-making-and-competing-8",
+   "name": "A Five-by-Five Every Week",
+   "summary": "Make one five-by-five mini crossword a week for a season and watch your fill get cleaner.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Fill",
+     "do": [
+      "Start with the hardest corner",
+      "Use words people say",
+      "Allow at most one abbreviation",
+      "Never cross two obscure names"
+     ]
+    },
+    {
+     "name": "Clue",
+     "do": [
+      "Write two clues for each answer, one plain and one playful",
+      "Match part of speech",
+      "Check facts in a dictionary or atlas"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Time one solver a week without helping",
+      "Note where they stopped",
+      "Change either the clue or the crossing"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Compare week one with the last",
+      "Count abbreviations and tired words",
+      "Choose your best six and make a booklet with an answer page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "making-and-competing",
+     "can_dos": [
+      "word-games-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-making-and-competing-9",
+   "name": "Unfair Clue Clinic",
+   "summary": "Put a crossword you made through three test-solvers and repair every clue that beat them for the wrong reason.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Give each solver a clean copy",
+      "Stay silent",
+      "Mark long pauses, wrong answers that fit and squares left blank"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Label trouble as hard but fair, wrong tense, two right answers, unknown name or bad crossing",
+      "Mark whether more than one solver hit it"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Change only what was unfair",
+      "Keep one hard clue you can defend",
+      "Refill a corner if two strange words cross"
+     ]
+    },
+    {
+     "name": "Recheck",
+     "do": [
+      "Give the fixed puzzle to someone new",
+      "Show a mentor each complaint beside its fix",
+      "Thank the solver who was toughest on you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "making-and-competing",
+     "can_dos": [
+      "word-games-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-making-and-competing-10",
+   "name": "Tile Tournament, Four Rounds",
+   "summary": "Run a fair word-tile tournament for a class, club or family with rules, pairings and results posted for all to see.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Name the dictionary",
+      "Decide time limit, challenge penalty and what happens with an odd number",
+      "Ask the adult in charge to approve the room"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Match people with equal wins after each round",
+      "Avoid repeat games",
+      "Break ties by total point spread"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Start clocks together",
+      "Settle challenges from the dictionary without opinion",
+      "Have both players sign each score slip"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Post standings and the best word",
+      "Check every score adds up",
+      "Ask three players what slowed the day and write it for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "making-and-competing",
+     "can_dos": [
+      "word-games-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-word-games-making-and-competing-11",
+   "name": "One Puzzle for One Reader",
+   "summary": "Make a themed mini crossword for a person who solves puzzles, built from words out of their own life.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask someone close to them for places, sayings and hobbies",
+      "Choose three theme words of matching or balanced length",
+      "Keep private matters out"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set the theme words first in a seven-by-seven or nine-by-nine symmetric grid",
+      "Fill around them",
+      "Check every letter crosses"
+     ]
+    },
+    {
+     "name": "Clue",
+     "do": [
+      "Write clues only they would smile at and enough plain ones for a foothold",
+      "Print squares large enough for their eyes"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Have one other person test it first",
+      "Watch the reader solve it",
+      "Write down which clue delighted them and which one fell flat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "word-games",
+     "rung": "making-and-competing",
+     "can_dos": [
+      "word-games-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

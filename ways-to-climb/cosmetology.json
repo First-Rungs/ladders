@@ -1,0 +1,1341 @@
+{
+ "ladder": "cosmetology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cosmetology-000-1",
+   "name": "My Own Hair Kit",
+   "summary": "The learner gathers their own comb, brush, hair ties and towel into a box or bag they decorate and mark as theirs. At the end they have a kit they can name piece by piece and keep to themselves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the kit",
+     "do": [
+      "If you are under four, a grown-up keeps the hair ties and hands you one only while they are beside you.",
+      "Pick out your own comb, brush, hair ties and towel with a grown-up",
+      "Decorate a box or bag and put your mark or picture on it",
+      "Choose a spot in the bathroom or bedroom where the kit lives"
+     ]
+    },
+    {
+     "name": "Show and tell the kit",
+     "do": [
+      "Hold up each tool, say its name and say what it is for",
+      "Say why your comb, brush and hair ties stay yours and are not shared",
+      "Put every tool back in the kit by yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-head-1",
+      "cosmetology-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-head-1",
+      "hair-braiding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-000-2",
+   "name": "Tangle Free Mornings",
+   "summary": "For two weeks the learner brushes or combs their own hair every morning, starting at the ends and working up. A picture card of the steps on the mirror reminds them how.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the gentle way",
+     "do": [
+      "Watch a grown-up brush a small piece of hair from the ends upward",
+      "Try it on your own hair, holding the hair above the tangle so it does not pull",
+      "Draw a picture card of the steps and stick it by the mirror"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the mornings",
+     "do": [
+      "Brush or comb your own hair each morning, following your picture card",
+      "Tell a grown-up when a tangle is too tight instead of yanking it"
+     ]
+    },
+    {
+     "name": "Show a full brush-out",
+     "do": [
+      "Brush your hair from the ends upward in front of a grown-up until the comb slides through",
+      "Say why you start at the ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-000-3",
+   "name": "Clean Hands Clean Comb",
+   "summary": "The learner learns the two clean-up habits of doing hair: washing hands with soap before and after, and rinsing their own comb or brush. They finish by doing the whole routine on their own while a grown-up watches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice the two washes",
+     "do": [
+      "Wash your hands with soap, rubbing fronts, backs and between fingers, then dry them",
+      "Pull the loose hair out of your comb or brush and put it in the bin",
+      "Rinse the comb or brush under the tap and set it on a towel to dry"
+     ]
+    },
+    {
+     "name": "Show the routine start to finish",
+     "do": [
+      "Wash your hands, brush your hair, rinse your comb and wash your hands again with no reminders",
+      "Tell a grown-up why hands get washed before and after doing hair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-000-4",
+   "name": "Watch a Haircut Up Close",
+   "summary": "The learner goes along to a family member's haircut and watches how a stylist or barber works. They come home with a drawing of the tools they spotted and what each one did.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and watch",
+     "do": [
+      "Before you go, name the comb, brush, hair tie and towel at home so you know what to look for",
+      "Sit where the grown-up shows you and watch the haircut from start to end",
+      "Notice what the stylist or barber does with the comb and towel when the haircut is over"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw the tools you saw and tell a grown-up what each one was for",
+      "Say why each customer gets a clean comb and towel, and why your own comb stays yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-head-1",
+      "cosmetology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-000-5",
+   "name": "Family Comb Wash Helper",
+   "summary": "The learner helps a grown-up give every comb and brush in the home a rinse, keeping each person's tools apart so nothing gets mixed up. Every family member gets their own clean comb handed back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Rinse them owner by owner",
+     "do": [
+      "Wash your hands with soap before you start",
+      "Help collect each person's comb or brush and lay each on its own towel or plate",
+      "Rinse one person's tools at a time and put them back on that person's towel"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hand them back",
+     "do": [
+      "Give each person their own dry comb or brush and say whose it is",
+      "Tell one family member why combs and brushes are not shared",
+      "Wash your hands again when the job is done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-2",
+      "cosmetology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-005-1",
+   "name": "Doll Salon Ponytail Day",
+   "summary": "The learner sets up a small salon for a doll or practice head and learns to brush its hair smooth and gather it into a ponytail held by one hair tie. They end with a row of photos or drawings of the ponytails they made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up and brush",
+     "do": [
+      "Lay out a brush, a comb and hair ties beside a doll or practice head",
+      "Brush the hair from the ends upward until there are no tangles",
+      "Gather all the hair in one hand and smooth the bumps with the brush"
+     ]
+    },
+    {
+     "name": "Tie three ponytails",
+     "do": [
+      "Tie a low ponytail with one hair tie so it holds when the doll is tipped",
+      "Take it out gently and tie a high ponytail and a side ponytail",
+      "Show a grown-up the best one and tie it again while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-005-2",
+   "name": "Do My Own Hair Week",
+   "summary": "The learner picks one simple style that suits their own hair, such as a ponytail, a puff or a headband, and does it without help every morning for a week or two, with a step card on the mirror.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and practice",
+     "do": [
+      "Pick one simple style that works for your hair and lay out what it needs",
+      "Practice it three times in a mirror, asking for help only when stuck",
+      "Make a step card for the style and put it on the mirror"
+     ]
+    },
+    {
+     "name": "Keep the mornings",
+     "do": [
+      "Do your own style each morning using the step card",
+      "Fix it yourself if it slips during the day"
+     ]
+    },
+    {
+     "name": "Show it solo",
+     "do": [
+      "Do the style from start to finish while a grown-up watches and does not help",
+      "Put your comb, brush and ties away afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-005-3",
+   "name": "Four Kinds of Hair Hunt",
+   "summary": "The learner goes to a library to hunt through picture books for people with straight, wavy, curly and coily hair. They come home with a four-part page showing each kind and one true thing about caring for it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt at the library",
+     "do": [
+      "Learn the words straight, wavy, curly and coily and look at your own hair in a mirror",
+      "Find picture books that show people with each of the four kinds of hair",
+      "Borrow a library book about hair and how people look after it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the four-part page",
+     "do": [
+      "Draw one head for each kind of hair and label it",
+      "Tell a grown-up which kind your own hair is closest to",
+      "Explain in your own words that every kind of hair deserves the same care and respect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-head-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-head-1",
+      "hair-braiding-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-005-4",
+   "name": "Ask First Hair Rules",
+   "summary": "The learner practices the first rule of doing hair: ask before touching, take a no at once, and say something kind without comparing. They finish by using the rule for real with family members.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice asking",
+     "do": [
+      "Choose your asking words, such as asking if you may touch someone's hair",
+      "Act it out with a grown-up who sometimes says yes and sometimes says no",
+      "When the answer is no, take your hand back at once and say okay without sulking"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice kind words",
+     "do": [
+      "Say one kind thing about three different styles without saying one is better than another",
+      "Talk with a grown-up about why comparing hair can hurt feelings"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Ask two family members before touching their hair and do what each one answers",
+      "Tell a grown-up what you would do if a friend touched your hair without asking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-005-5",
+   "name": "Three Hair Checks",
+   "summary": "The learner passes three checks: a doll ponytail, their own style done alone, and the asking rule. A family member signs off each check on a card, and from then on the learner does their own simple style.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the checks",
+     "do": [
+      "Agree with a grown-up what each of the three checks looks like when passed",
+      "Make a check card with three boxes: doll ponytail, my own style, asking first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice for the checks",
+     "do": [
+      "Brush a doll's hair and tie a ponytail with one hair tie until it holds every time",
+      "Do your own simple style without help on three different days"
+     ]
+    },
+    {
+     "name": "Pass the three checks",
+     "do": [
+      "Tie the doll ponytail and do your own style while a family member watches",
+      "Ask a family member before touching their hair and do what they answer",
+      "Get each box signed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-hands-1",
+      "cosmetology-05-hands-2",
+      "cosmetology-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-1",
+      "hair-braiding-1-hands-2",
+      "hair-braiding-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-010-1",
+   "name": "Three Strand Braid Challenge",
+   "summary": "The learner learns a three-strand braid in steps, first on thick yarn, then on a practice head or their own hair, starting from a straight part made with the tail of a comb. They finish with a neat braid they can make in front of someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the braid on yarn",
+     "do": [
+      "Tape three thick pieces of yarn to a table and cross outside over middle, again and again",
+      "Braid the yarn five times until the crossings look even"
+     ]
+    },
+    {
+     "name": "Make a straight part",
+     "do": [
+      "Draw a line from front to back on a practice head or your own hair with the tail of a comb",
+      "Check the part in a mirror and redo it until it is straight",
+      "Clip one side out of the way"
+     ]
+    },
+    {
+     "name": "Show a part and a braid",
+     "do": [
+      "Make a straight part and a three-strand braid while a grown-up watches",
+      "Point out one thing that got better since your first try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-010-3",
+   "name": "Build a Hair Strand Model",
+   "summary": "The learner builds a model from clay, cardboard or yarn showing the skin, the follicle under it and the strand above it. They use the model to explain why a strand can be shaped but cannot heal itself.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out and plan",
+     "do": [
+      "Read a library book or a children's science page about how hair grows",
+      "Sketch the model: skin line, follicle below, strand above",
+      "Gather clay, cardboard, yarn or whatever you will build with"
+     ]
+    },
+    {
+     "name": "Build and explain",
+     "do": [
+      "Build the model and label the skin, the follicle and the strand",
+      "Explain to a family member where the hair is growing and where it is not",
+      "Say why rough brushing damages the strand for good and what gentle handling looks like"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-head-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-010-4",
+   "name": "Brush Cleaning Crew",
+   "summary": "The learner takes on cleaning the family's brushes and combs: pulling out the hair, washing each tool, drying it and returning it to its owner. Every tool in the home ends up clean and back in its place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clean every tool",
+     "do": [
+      "Ask each family member for their brushes and combs and keep each person's set apart",
+      "Pull the hair out of each brush and comb with your fingers or the tail of a comb",
+      "Wash each tool in warm soapy water, rinse it and lay it bristles down to dry"
+     ]
+    },
+    {
+     "name": "Return and keep it going",
+     "do": [
+      "Put every dry tool back in its owner's place",
+      "Show a grown-up one tool before and after, and say what builds up in a brush",
+      "Pick a day each month for the next cleaning and write it on the family calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-010-5",
+   "name": "Three Questions for a Stylist",
+   "summary": "The learner goes along to a family haircut with three questions ready about how hair grows, why it is handled gently and how tools are cleaned between customers. They bring back a one-page report of the answers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready and go",
+     "do": [
+      "Write three questions about how hair grows, gentle handling and cleaning tools",
+      "With a grown-up, ask the stylist or barber if they have a minute for your questions",
+      "Ask your questions, listen and say thank you"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Write or draw the three answers on one page",
+      "Tell the family what happens to the tools after each customer",
+      "Clean and put away your own tools the same day, the way a professional would"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-head-1",
+      "cosmetology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-030-7",
+   "name": "Fade Map Before Clippers",
+   "summary": "Draw, chalk and rehearse a guarded taper on a practice head until each guideline is level on both sides.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the guards",
+     "do": [
+      "Use the clipper maker's chart to write each guard's length",
+      "Line up unplugged guards from longest to shortest",
+      "Note that brands may differ"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Mark neckline, occipital bone and parietal ridge on a head sheet",
+      "Plan where each length begins and disappears",
+      "Use three views"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "With the clipper unplugged and its blade cover on, move it up and out in the planned path",
+      "Stop below the top guide",
+      "Have a mentor watch for a dug-in heel"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Place string at matching heights left and right",
+      "Redraw any line that tilts",
+      "Explain where a real blend would open or close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 30,
+     "can_dos": [
+      "cosmetology-30-hands-2",
+      "cosmetology-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-030-9",
+   "name": "Clean Log With a Missing Comb",
+   "summary": "Keep your practice station log for a season and find every tool that could have crossed from used to clean.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Number combs, clips and brushes",
+      "Draw clean, in use, used and drying zones",
+      "Make a line for date, cleaning, disinfecting by a cleared person and your initials"
+     ]
+    },
+    {
+     "name": "Close each session",
+     "do": [
+      "Count before the head goes away",
+      "Remove hair and dirt",
+      "Record who handled the approved disinfectant and the label contact time"
+     ]
+    },
+    {
+     "name": "Audit weekly",
+     "do": [
+      "Have a mentor pull one tool and ask where it was at each step",
+      "Stop using the set if one comb cannot be placed"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Count misses each month",
+      "Change the layout or container, not only the reminder",
+      "Show ten sessions with every item accounted for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 30,
+     "can_dos": [
+      "cosmetology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-070-6",
+   "name": "License Wall and Shop Log Check",
+   "summary": "Audit your own license, establishment display, continuing education and inspection file as if the inspector were at the door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the rule",
+     "do": [
+      "Use the current state board forms for your license and work arrangement",
+      "List renewal date, credits, posted documents and records with sections"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Check names, addresses, dates, clean storage, contact-time chart, blade disposal and client privacy",
+      "Photograph no client record"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Rank what could harm someone first",
+      "Fix or stop the affected service",
+      "Keep proof and tell the owner where the lease puts a duty on them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask a licensed colleague to call five inspection points at random",
+      "Find each in one minute",
+      "Put the next renewal steps in your calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 70,
+     "can_dos": [
+      "cosmetology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-070-9",
+   "name": "The Honest No Book",
+   "summary": "Build a returning clientele for a season by keeping time, following up and giving a good reason when a service would harm the hair.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set a base",
+     "do": [
+      "Write new, returned, late, corrected and refused appointments from the last twenty",
+      "Look for a pattern without blaming one client"
+     ]
+    },
+    {
+     "name": "Practice no",
+     "do": [
+      "With a colleague, answer six requests that fail a strand test, exceed your license or need a doctor",
+      "Offer care, a smaller change or a referral"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Ask agreed clients about wear and comfort after one week",
+      "Own the fix you owe",
+      "Keep the next appointment time realistic"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare return rate, on-time finish and corrections after three months",
+      "Read refused cases with a mentor",
+      "Keep the option that built trust, not only sales"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 70,
+     "can_dos": [
+      "cosmetology-70-heart-1",
+      "cosmetology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-070-10",
+   "name": "Time Is a Product Cost",
+   "summary": "Price six services from your own chair time, product, rent, tax and cleanup, then book a week that leaves the numbers true.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Time setup through payment for six typical visits",
+      "Weigh or measure product used",
+      "Include unpaid consultation, laundry and failed bookings"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Add rent or commission, supplies, insurance, tools, education, card fees, taxes to be set aside and your wage",
+      "Divide shared cost by booked hours"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare each true cost with its price",
+      "Find the service that loses money",
+      "Adjust time, method or price with written notice, never product safety"
+     ]
+    },
+    {
+     "name": "Book",
+     "do": [
+      "Use the new times for one week",
+      "Compare real finish with plan",
+      "Let a bookkeeper check three totals",
+      "Explain one change plainly to a returning client"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 70,
+     "can_dos": [
+      "cosmetology-70-hands-2",
+      "cosmetology-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-080-6",
+   "name": "Color History, Four Reds Deep",
+   "summary": "Write three correction plans for a head with overlapping reds, with chemistry and a stop point at every step.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the history",
+     "do": [
+      "Use a training photo and record with dates, home color, salon color, swim days, irons and medicines the client chose to share",
+      "Mark what is only a guess"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Map level, tone, width of bands and strand-test result",
+      "Tell artificial pigment removal from natural pigment lifting",
+      "Choose the weakest band to set the limit"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write one-day, staged and leave-it plans with product type, pH, oxidation, time, tone, cost and strength",
+      "Include stop, rinse and aftercare"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Bring it to an experienced color educator",
+      "Explain which bonds and pigments change",
+      "Let them change one strand result",
+      "Choose the plan that protects the hair, not the photo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 80,
+     "can_dos": [
+      "cosmetology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-080-10",
+   "name": "Photo Shoot That Sees the Back",
+   "summary": "Design an editorial updo on a practice head that keeps its shape from four camera angles and through a gentle movement test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Make a board with form, shadow, wrapping, texture and named style traditions",
+      "Ask permission before copying a living artist's new work"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Draw anchors and direction",
+      "Use cool sets, pins and removable supports",
+      "Check that no pin scratches the practice scalp",
+      "Photograph each stage"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Turn front, back, left and right under one light",
+      "Shake gently",
+      "Repair the first weak anchor, not the visible flyaway",
+      "Make a removal order"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write technique, time, support and source notes",
+      "Have a stylist repeat one part from your page",
+      "Change it if their hands cannot follow the words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 80,
+     "can_dos": [
+      "cosmetology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-080-11",
+   "name": "Infection Rounds With No Names",
+   "summary": "Coach three stations through monthly infection-control rounds and show if the same gap is really shrinking.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the sheet",
+     "do": [
+      "Use the current board, label and shop rule for tool separation, contact time, laundry, clean storage and blade disposal",
+      "Pilot it on an empty station"
+     ]
+    },
+    {
+     "name": "Round",
+     "do": [
+      "Inspect with the operator present",
+      "Describe a fault, not a person",
+      "Stop a used tool from returning to a client",
+      "Let the operator demonstrate the correct step"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Count the same items and same number of stations each month",
+      "Find whether layout, time, stock or knowledge causes the miss"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Train one real cause with the person doing the work",
+      "Check after a week and a month",
+      "Share results without client or staff names and thank the person who found the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 80,
+     "can_dos": [
+      "cosmetology-80-heart-1",
+      "cosmetology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-090-6",
+   "name": "Booth Rent, Chair by Chair",
+   "summary": "Build a full-year chair and shop budget that shows what rent, commission and employee pay do to each person at slow and busy times.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Collect a sample lease, booth agreement, state shop-license duties, utility and insurance quotes",
+      "Ask an accountant or lawyer what each contract leaves open"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Add products, laundry, taxes, payroll duties, repairs, vacancy, education and the owner's wage",
+      "Separate personal from shop money"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Compare a full book, half book and four-week closure",
+      "Find break-even for one chair and the whole shop",
+      "Name who pays for unsold hours"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one model with written duties, renewal and exit",
+      "Have a bookkeeper find an error",
+      "Make a cash plan for the slowest month before you sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 90,
+     "can_dos": [
+      "cosmetology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-090-7",
+   "name": "The Preview Against the Real Crown",
+   "summary": "Test five app or AI hair previews against real head shape, strand history, texture, time and care.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use mannequins or consenting adults",
+      "Make a preview without uploading a private photo unless the owner allows that service",
+      "Save the prompt and version"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark hidden crown, hairline, density, curl pattern, lift limits, chemical history, daily work and salon time",
+      "Note any altered face or skin tone"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a pretend client what is possible now, in stages or not at all",
+      "Offer a sketch that keeps the wish and changes the method"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have two stylists predict the real result from your notes and photos alone",
+      "Compare both forecasts with the preview for shape and color",
+      "Write when the tool must be refused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 90,
+     "can_dos": [
+      "cosmetology-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-090-9",
+   "name": "The Floor at Four O'Clock",
+   "summary": "Lead a scheduled busy period from the desk, balance the services and check finishes without taking a chair or powered tool.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Read bookings, skill, break and room",
+      "Protect reset time and one spare opening",
+      "Put a licensed person's name on every service"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Name allergies, access needs, late starts and who approves a change",
+      "Make sure stylists do not hide a problem to stay on time"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask for next finish every fifteen minutes",
+      "Help a client before they have waited",
+      "Move work only with client and stylist consent",
+      "Check shape, comfort and closeout before payment"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare on-time starts, corrections, skipped breaks and client words",
+      "Thank a person who stopped unsafe work",
+      "Change one booking rule before next week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 90,
+     "can_dos": [
+      "cosmetology-90-hands-2",
+      "cosmetology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-090-10",
+   "name": "Complaint With Two Truths",
+   "summary": "Role-play a painful, late or uneven service complaint and reach a fair next step without blaming the client or throwing a colleague away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the case",
+     "do": [
+      "Write a client's view, stylist's view, record, photo and gap in each",
+      "Have a colleague play each person",
+      "Put no real client name in the exercise"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Move to privacy",
+      "Ask what happened and what they need now",
+      "Address a burn, reaction or fear before refund or repair",
+      "Say what you still must check"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare record, product and policy",
+      "Offer correction by a chosen qualified person, refund or medical referral where due",
+      "State who will call and when"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Write facts and follow-up",
+      "Ask if both people felt heard",
+      "Change training or scheduling if it caused the fault",
+      "Do not make the client prove hurt feelings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 90,
+     "can_dos": [
+      "cosmetology-90-heart-1",
+      "cosmetology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-090-11",
+   "name": "Shop Rules Written From the Chairs",
+   "summary": "Write a working shop standard on infection control, consent, texture and respect with the people who must live by it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask clients, assistants, stylists and cleaners where they feel hurried, unseen or unsafe",
+      "Use private written choices",
+      "Find any group not at the table"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put each rule beside its reason and action",
+      "Cover touch, photos, head coverings, all hair types, sanitation time, scent, complaint and stop authority"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Post it for two weeks",
+      "Watch clean transfer and consultation, never private services",
+      "Let each person mark one line that cannot be followed"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Revise with a vote or agreed owner process",
+      "Train a new hire from it",
+      "Audit twice a year and publish changes, starting with a rule the owner broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 90,
+     "can_dos": [
+      "cosmetology-90-heart-1",
+      "cosmetology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-100-6",
+   "name": "Write the Question Behind the Answer",
+   "summary": "Create a fair, exam-ready set of thirty hair science questions with full reasoning and evidence for each answer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the blueprint",
+     "do": [
+      "Choose outcomes across structure, infection control, texture, heat, pH and chemistry",
+      "Set easy, middle and difficult reasoning without tricks"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use a real client or product decision, not a word hunt",
+      "Give one defensible answer",
+      "Explain why each other answer is wrong or incomplete"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Cite current texts, labels and rules",
+      "Ask two licensed educators and a chemist to answer without the key",
+      "Test for confusing language or texture bias"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Try it with willing learners at different stages",
+      "Study which strong learners choose the \"wrong\" answer",
+      "Repair or remove weak questions before use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 100,
+     "can_dos": [
+      "cosmetology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cosmetology-100-7",
+   "name": "Six Corrective Cases, Fully Told",
+   "summary": "Build a corrective-service reference file from cleared cases that shows when another licensed professional should treat, stage or leave the hair.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask permission and remove identifying details",
+      "Choose uneven cut, color bands, chemical breakage, tension damage, poor finish and a client whose wish was misunderstood"
+     ]
+    },
+    {
+     "name": "Reconstruct",
+     "do": [
+      "Write history, condition, tests, chemistry, tool angle, possible causes and what is unknown",
+      "Draw a plan that respects length and texture"
+     ]
+    },
+    {
+     "name": "Ask three masters",
+     "do": [
+      "Have experts choose a plan before seeing the outcome",
+      "Mark where they agree, disagree and would send the client elsewhere"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Put the turning point, stop rule and long-term result on one page",
+      "Include one case where doing nothing was best",
+      "Get feedback from a newer colleague"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cosmetology",
+     "rung": 100,
+     "can_dos": [
+      "cosmetology-100-hands-1",
+      "cosmetology-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+id: event-planning
+name: Event Planning
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: event-planning
+summary: >
+  Planning, designing and delivering events that do what they are for, safely
+  and within budget: from helping plan a family gathering and running part of
+  a school event, through coordinating meetings and events for clients, to
+  leading large, complex events and setting event strategy at the depth of a
+  master's degree in event management.
+why_it_matters: >
+  Conferences, festivals, weddings, fundraisers, trade shows and community
+  events bring people together, and when they go wrong, guests can be hurt and
+  money lost. Booking tools and AI now draft schedules, seating plans,
+  invitations and registration pages, so the planners who climb are the ones
+  who can judge and direct that work, negotiate with venues and suppliers,
+  keep crowds safe and decide calmly when plans change.
+who_masters:
+  summary: >
+    People who master event planning tend to reach out to people easily, take
+    the lead when a group needs a plan, and stay positive when the weather,
+    a supplier or a speaker lets them down. They start the next job before
+    anyone asks and keep every promise to a client. The work is enterprising
+    and organised, with a strong social side, and it rewards good working
+    relationships, independence and achievement. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: "At rung 10 the learner asks every guest about allergies before a family gathering, at rung 50 talks with an event planner about the work, and at rung 60 keeps a client informed with short, honest updates."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 40 the learner leads a team of peers through a school event, at rung 70 leads staff and volunteers through an event day, and at rung 90 mentors junior planners."
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: "At rung 30 the learner stays calm and polite with an unhappy guest, and at rung 80 makes the call and keeps everyone informed when severe weather or a cancelled act hits a large event."
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: "At rung 30 the learner keeps the run sheet up to date as plans change, and at rung 50 spots a short catering order or a wrong floor plan and reports it at once."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 20 the learner shows that every sum of money matches the receipts, at rung 30 has their part of an event ready on time, and at rung 60 carries a client's event from the brief to the final bill."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-1121.00, 11-9072.00, 11-9081.00, 13-1131.00, 41-3091.00, 11-2011.00]
+workforce_entry:
+  rung: 50
+  roles: ["event assistant", "conference and events assistant"]
+  basis:
+    method: job-data
+    note: "Rung 50 is where a learner is first ready to be paid to support an events team: setting up rooms, running registration, looking after guests and suppliers on site and checking orders and plans, the entry-level event assistant role England's former level 3 Event assistant standard described. Coordinating events for clients is rung 60, where England's level 3 Event co-ordinator apprenticeship ends."
+    sources:
+      - title: "Event assistant (ST0168, version 1.1, retired 2 Dec 2026)"
+        publisher: "Skills England"
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0168-v1-1
+      - title: "Meeting, Convention, and Event Planners (13-1121.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/13-1121.00
+scope: >
+  Planning, designing and delivering planned events: meetings, conferences
+  and conventions, exhibitions and trade shows, incentive and corporate
+  events, weddings and celebrations, fundraising galas, festivals and
+  community events, sporting events, and hybrid and virtual events. It covers
+  purpose and objectives, audiences and programme design, budgets and event
+  finance, venue sourcing and site selection, requests for proposals,
+  contracts and negotiation, suppliers, registration and the guest's
+  experience, food and beverage planning with caterers, accessibility,
+  licences and permits, risk, crowd safety and emergency planning,
+  sustainability (ISO 20121 and the Events Industry Council's Sustainable
+  Event Standards), on-site operations, evaluation, teams and volunteers,
+  clients and event strategy. The bottom rungs use family gatherings and
+  school and club events with an adult; the middle rungs follow 4-H, FCCLA's
+  Event Management event, the Meeting and Business Event Competency Standards
+  and England's level 3 events apprenticeship; the top rungs follow event
+  management degrees, the Events Industry Council's Certified Meeting
+  Professional and a master's in event management.
+  Neighbouring ladders: Hospitality and Food Service Management owns running
+  hotels, restaurants and their departments; Food and Beverage Service owns
+  serving food and drink, alcohol service included; Culinary Arts and Baking
+  and Pastry own cooking and catering menus; Tourism, Recreation and Sport
+  Management owns recreation programmes, destinations and sport
+  organisations; Arts and Entertainment Management owns arts venues, seasons
+  and artists; Gaming and Recreation Operations owns operating venues and
+  attractions; Project Management owns projects in general; Marketing owns
+  marketing in general; Fundraising owns fundraising strategy; Floral Design
+  owns flowers; Technical Theater and Stage Lighting and Sound own staging,
+  rigging, lighting and sound, which planners coordinate but never operate;
+  Security Management owns security operations. This ladder uses them for
+  events and does not repeat their can-dos.
+  The Planning an Event skill ladder counts toward rung 20. No rung puts the
+  learner in charge of alcohol service, temporary structures or crowd safety
+  except as the gates on each rung allow, and the planner never builds or
+  signs off stages, tents or rigging.
+  Placement: the first job (event assistant) at 50; England's Event
+  co-ordinator apprenticeship (ST0168) and a crowd manager certificate at 60;
+  a bachelor's degree in event or hospitality management at 70; the Certified
+  Meeting Professional at about 90, because it asks for 36 months of
+  full-time work in the field, or 24 months with a degree in event or
+  hospitality management, plus 25 hours of continuing education; 100 is a
+  highly capable graduate of a master's in event management.
+  Beyond 100 (a note, not a rung): ILEA's Certified Special Events
+  Professional (CSEP, about five years of full-time event work), MPI's
+  Certificate in Meeting Management (CMM, seven or more years in the industry,
+  three in management and two with profit-and-loss responsibility), leading
+  an events company or an organising committee for a world championship or
+  Olympic Games, and doctoral research in event studies.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [planning-an-event, project-management, customer-service, hospitality-management, leadership]
+  feeds: [hospitality-management, tourism-recreation-and-sport-management, arts-and-entertainment-management, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "FCCLA STAR Events: Event Management"
+    issuer: Family, Career and Community Leaders of America (FCCLA)
+    rung: 40
+    url: https://fcclainc.org/compete/star-events
+    note: About this rung; students plan an event for a school, community group, business or government body and present it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Event co-ordinator apprenticeship, level 3 (ST0168), started
+    issuer: Skills England
+    rung: 50
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0168-v2-0
+    note: Starting about this rung; version 2.0 (Event co-ordinator) replaced the Event assistant standard for starts from 3 Dec 2026. Proposal until a maintainer confirms.
+  - credential: Event co-ordinator apprenticeship, level 3 (ST0168), completed
+    issuer: Skills England
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0168-v2-0
+    note: Completion about this rung; the assessment plan covers event operations and on-site delivery, compliance, risk and legislation, budgeting and evaluation (https://skillsengland.education.gov.uk/media/rqtdwrlc/st0168-event_co-ordinator-aap-240326.pdf). Proposal until a maintainer confirms.
+  - credential: Crowd manager certificate (for example, the Maryland State Fire Marshal and NASFM online course)
+    issuer: State fire marshals with the National Association of State Fire Marshals
+    rung: 60
+    url: https://firemarshal.maryland.gov/education-and-outreach/crowd-manager-training
+    note: About this rung; the fire codes require trained crowd managers in assembly occupancies, at one for every 250 people under NFPA 101 as Maryland applies it. Which course counts is set by the local fire authority. Proposal until a maintainer confirms.
+  - credential: ServSafe Allergens
+    issuer: National Restaurant Association
+    rung: 60
+    url: https://www.servsafe.com/ServSafe-Allergens
+    note: About this rung for planners who order and check event menus. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in event, meeting or hospitality management
+    issuer: Accredited colleges and universities
+    rung: 70
+    url: https://www.onetonline.org/link/summary/13-1121.00
+    note: About this rung, the usual degree route into event planning. Proposal until a maintainer confirms.
+  - credential: ServSafe Alcohol or TIPS
+    issuer: National Restaurant Association; Health Communications, Inc.
+    rung: 70
+    url: https://www.servsafe.com/ServSafe-Alcohol
+    note: About this rung for planners who plan alcohol service; TIPS at https://www.gettips.com/. Serving alcohol is the Food and Beverage Service ladder. Proposal until a maintainer confirms.
+  - credential: Certified Meeting Professional (CMP)
+    issuer: Events Industry Council
+    rung: 90
+    url: https://www.eventscouncil.org/CMP
+    note: About rungs 85 to 90; eligibility asks for 36 months of full-time work in meetings, events or hospitality (24 months with a degree in event or hospitality management) and 25 hours of continuing education, then an exam. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in event management (example, M.S. in Event Management, NYU School of Professional Studies)
+    issuer: Accredited universities (example, New York University)
+    rung: 100
+    url: https://www.sps.nyu.edu/explore/degrees-and-programs/ms-in-event-management.html
+    note: About rungs 90 to 100 for knowledge depth (36 credits, with event design, operations, business and research analytics and a consulting capstone or thesis); rung 100 also asks for leading major events with evidence. Proposal until a maintainer confirms.
+sources:
+  - title: Meeting and Business Event Competency Standards (MBECS)
+    publisher: Meeting Professionals International, with the Canadian Tourism Human Resource Council
+    url: https://www.mpi.org/docs/default-source/academy/mbecs-standards.pdf
+    used_for: rungs 50 to 100 (the twelve domains, from strategic planning, project and risk management to site management, marketing, professionalism and communication; summarized by topic, not reworded)
+  - title: Certified Meeting Professional (CMP)
+    publisher: Events Industry Council
+    url: https://www.eventscouncil.org/CMP
+    used_for: rung 90 placement (the page builds its text with scripts; eligibility read from MPI Chicago Area's "Five steps to earn your CMP", https://www.mpi.org/chapters/chicago-area/chapter-news/single-blog/c-c-articles/2020/05/05/five-steps-to-earn-your-cmp, and IMEX's CMP explainer, https://imexevents.com/events-industry-knowledge-hub/what-is-cmp-certification)
+  - title: Become a CSEP
+    publisher: International Live Events Association (ILEA)
+    url: https://www.ileahub.com/becomeacsep
+    used_for: the Beyond 100 note (five years of full-time event experience, or fewer with supporting documents; read through WebFetch because ileahub.com refuses plain automated requests)
+  - title: Certificate in Meeting Management (CMM)
+    publisher: Meeting Professionals International, with San Diego State University
+    url: https://www.mpi.org/cmm
+    used_for: the Beyond 100 note (seven or more years in the industry, three in management, two with profit-and-loss responsibility)
+  - title: M.S. in Event Management
+    publisher: NYU School of Professional Studies, Jonathan M. Tisch Center of Hospitality
+    url: https://www.sps.nyu.edu/explore/degrees-and-programs/ms-in-event-management.html
+    used_for: rungs 90 and 100 (36 credits; event design, operations, business and analytics; consulting capstone or thesis; internship)
+  - title: Event assistant (ST0168 v1.1) and Event co-ordinator (ST0168 v2.0)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0168-v2-0
+    used_for: rungs 50 and 60 and workforce_entry (v1.1 at https://skillsengland.education.gov.uk/apprenticeships/st0168-v1-1; v2.0 assessment plan, level 3)
+  - title: Meeting, Convention, and Event Planners, 13-1121.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/13-1121.00
+    used_for: rungs 50 to 80 and workforce_entry
+  - title: Events manager (job profile)
+    publisher: National Careers Service (England)
+    url: https://nationalcareers.service.gov.uk/job-profiles/events-manager
+    used_for: rungs 50 to 70 (routes into the work in England)
+  - title: Crowd manager training
+    publisher: Maryland Office of the State Fire Marshal
+    url: https://firemarshal.maryland.gov/education-and-outreach/crowd-manager-training
+    used_for: rung 60 and the crowd safety gate (NFPA 101 crowd manager ratio)
+  - title: NFPA 101, Life Safety Code
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101
+    used_for: rungs 60 to 80 (assembly occupancy limits, exits and crowd managers)
+  - title: Crowd management (event safety guidance)
+    publisher: Health and Safety Executive (UK)
+    url: https://www.hse.gov.uk/event-safety/crowd-management.htm
+    used_for: rungs 70 and 80 and the crowd safety gate
+  - title: Event Safety Guide and resources
+    publisher: Event Safety Alliance
+    url: https://eventsafetyalliance.org/
+    used_for: rungs 70 to 100 (event safety planning; the second edition's first chapters were released 1 Dec 2026)
+  - title: The Purple Guide to health, safety and welfare at music and other events
+    publisher: Events Industry Forum
+    url: https://www.thepurpleguide.co.uk/
+    used_for: rung 80 (outdoor event safety; subscription)
+  - title: ISO 20121, Event sustainability management systems
+    publisher: International Organization for Standardization
+    url: https://www.iso.org/iso-20121-sustainable-events.html
+    used_for: rungs 70 and 90 (iso.org refuses automated requests; cited by its title and scope only)
+  - title: Sustainable Event Standards
+    publisher: Events Industry Council
+    url: https://insights.eventscouncil.org/Sustainability/Sustainability-Events-Standards
+    used_for: rungs 70 and 90
+  - title: STAR Events (Event Management)
+    publisher: Family, Career and Community Leaders of America (FCCLA)
+    url: https://fcclainc.org/compete/star-events
+    used_for: rung 40 (event information sheet at https://fcclainc.org/sites/default/files/Event%20Management.pdf)
+  - title: 4-H programs
+    publisher: 4-H (National 4-H Council)
+    url: https://4-h.org/programs/
+    used_for: rungs 0 to 30 (club events planned and run by members)
+  - title: Food Allergies, What You Need to Know; Serving Safe Buffets
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
+    used_for: rungs 10 to 60 and the allergy notes (buffets at https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets)
+  - title: Accessible Meetings and Events
+    publisher: U.S. Department of Justice (ADA archive)
+    url: https://archive.ada.gov/business/accessiblemtg.pdf
+    used_for: rungs 40 to 70 (accessible venues, communication and registration)
+  - title: ServSafe Alcohol; TIPS
+    publisher: National Restaurant Association; Health Communications, Inc.
+    url: https://www.servsafe.com/ServSafe-Alcohol
+    used_for: rung 70 and the alcohol gate (TIPS at https://www.gettips.com/)
+  - title: Lightning safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/lightning
+    used_for: the weather plan in the crowd safety gate (rungs 60 to 100)
+  - title: Planning an Event (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/planning-an-event/
+    used_for: calibration of rungs 10 and 20 (its Event Plan rung counts toward rung 20) and the reused parent notes
+license: CC-BY-4.0

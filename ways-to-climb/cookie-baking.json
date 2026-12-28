@@ -1,0 +1,241 @@
+{
+ "ladder": "cookie-baking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cookie-baking-first-batch-5",
+   "name": "Flour Scoop Showdown",
+   "summary": "The baker finds out why flour is spooned instead of scooped.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Fill a cup both ways",
+      "Weigh each"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Do it three times",
+      "Find the difference"
+     ]
+    },
+    {
+     "name": "Bake",
+     "do": [
+      "Choose the better way for a batch",
+      "Have an adult use the oven"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-hands-1",
+      "cookie-baking-1-head-2"
+     ]
+    },
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 10,
+     "can_dos": [
+      "baking-and-pastry-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cookie-baking-first-batch-6",
+   "name": "Where Did the Flour Go",
+   "summary": "Track how far raw flour travels while you mix, then clean every place it landed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the trap",
+     "do": [
+      "Lay dark paper around the bowl and beside the sink",
+      "Put on a dark apron"
+     ]
+    },
+    {
+     "name": "Mix and look",
+     "do": [
+      "Stir flour, sugar and soft butter for one minute",
+      "Circle every white spot you can find on paper, apron and hands"
+     ]
+    },
+    {
+     "name": "Clean the trail",
+     "do": [
+      "Wash hands with soap for twenty seconds",
+      "Wipe the bench, then the bowl handles and the faucet"
+     ]
+    },
+    {
+     "name": "Tell why",
+     "do": [
+      "Explain to a grown-up why raw flour and raw egg are not for tasting",
+      "Ask them to look for a spot you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cookie-baking-first-batch-8",
+   "name": "What Is Missing From the Bench",
+   "summary": "You read a drop cookie recipe to the end, set out everything it needs, and spot the one thing a grown-up has hidden.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read it through",
+     "do": [
+      "Follow with a finger, or have it read to you, all the way to \"cool on a rack\"",
+      "Draw a tiny picture beside each ingredient and tool"
+     ]
+    },
+    {
+     "name": "Set it out",
+     "do": [
+      "Put the packages and tools on the bench in the order they are used",
+      "Touch each one and match it to its picture"
+     ]
+    },
+    {
+     "name": "Play the hiding game",
+     "do": [
+      "One person takes a single item away",
+      "Find it by walking through the recipe, not by guessing"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try new recipes",
+     "do": [
+      "Play with a different cookie each time",
+      "Stop when you have won five rounds without a second look at the recipe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cookie-baking-first-batch-9",
+   "name": "Twelve Clay Cookie Twins",
+   "summary": "You scoop modeling clay into twelve matching balls and lay them out so that no two would run together in the oven.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scoop",
+     "do": [
+      "Fill a cookie scoop or a round spoon and level it",
+      "Roll each lump into a ball between flat hands"
+     ]
+    },
+    {
+     "name": "Match them",
+     "do": [
+      "Weigh the first ball or set it beside each new one",
+      "Pinch off or add clay until all twelve look like twins"
+     ]
+    },
+    {
+     "name": "Leave room",
+     "do": [
+      "Set them on a cold lined sheet in rows with three fingers between",
+      "Flatten each to cookie size and see if any touch"
+     ]
+    },
+    {
+     "name": "Show a baker",
+     "do": [
+      "Ask an adult who bakes to pick the biggest and smallest",
+      "Fix those two and say why one small cookie would burn first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cookie-baking-first-batch-10",
+   "name": "No-Lick Puppet Show",
+   "summary": "You put on a puppet show that teaches a younger child why nobody eats raw dough and why the best cookie is worth the wait.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cast",
+     "do": [
+      "Draw faces on paper bags for a baker, a hungry mouse and a careful cat",
+      "Ask a grown-up why raw flour and raw egg can both carry germs"
+     ]
+    },
+    {
+     "name": "Write three scenes",
+     "do": [
+      "Let the mouse reach for the bowl, forget to wash and grab a hot cookie",
+      "Have the cat give the reason each time"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Stop before each answer and let the audience call it out",
+      "End with the puppets washing hands, bowls and bench"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask your audience which two foods in the dough are raw",
+      "Ask what the mouse should do while the cookies cool"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-head-1",
+      "cookie-baking-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+id: gis-and-mapping
+name: GIS and Mapping
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: gis-and-mapping
+summary: >
+  Capturing, managing, analyzing and mapping geographic data, from a first
+  map of a familiar place and points logged on a walk, through answering
+  questions with a GIS, satellite images and field data collected for an
+  employer, to designing, testing and defending a geospatial system and its
+  analyses at the depth of a master's degree in GIS or GIScience.
+why_it_matters: >
+  Emergency services, utilities, farms, city plans, conservation and disaster
+  response all run on maps and location data that someone has to collect,
+  check and explain. Software and AI now trace buildings, classify imagery and
+  make routine maps on their own, so the people who climb in this field are
+  the ones who can ask the right spatial question, test what the machines
+  produce, protect the people in the data and say honestly how sure a map is.
+who_masters:
+  summary: >
+    People who master GIS and mapping tend to keep asking why a pattern sits
+    where it does, try new tools and methods once the old way works, and keep
+    going when the data are patchy. The work joins careful, orderly data work
+    with investigation and some field work, and it rewards independence and
+    achievement. Each of these habits is built on the rungs, from a first map
+    of a playground to a defended master's project; none is given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner works out why a phone's position jumped under trees, at rung 50 judges a data set from its metadata, and at rung 90 finds the weak assumption in a published method."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 60 the learner replaces a repeated manual task with a script a co-worker can run, and at rung 100 tests a new AI tool before an organization relies on it."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 40 the learner measures a change in satellite images and says how sure they are, and at rung 70 shows a decision-maker how much a site ranking depends on its weights."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 30 the learner finishes every layout with a legend, scale and sources, at rung 60 runs quality checks before data are published, and at rung 70 tests a drone map against points held back from it."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "From rung 20 the learner marks doubtful points instead of hiding them, at rung 60 reports an error in published data even when it is their own, and at rung 80 credits every source and keeps to its licence."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1299.02, 17-1021.00, 19-2099.01, 19-4099.03, 19-3092.00, 17-3031.00]
+workforce_entry:
+  rung: 60
+  roles: ["GIS technician", "GIS intern", "mapping technician"]
+  basis:
+    method: rung-text
+    note: "Rung 60 holds what an entry-level GIS technician does under an analyst: maintaining an organization's layers to its standard with quality checks, automating repeated tasks and collecting field data to a stated accuracy, with a college GIS certificate, an associate degree or Germany's three-year geomatics technician apprenticeship. O*NET places GIS technologists and technicians in Job Zone Four, where most hires hold a bachelor's degree, so many employers hire analysts at rung 80; technician and intern posts open earlier."
+    sources:
+      - title: "Geographic Information Systems Technologists and Technicians (15-1299.02)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/15-1299.02
+      - title: "Verordnung über die Berufsausbildung in der Geoinformationstechnologie"
+        publisher: "German Federal Ministry of Justice (gesetze-im-internet.de)"
+        url: https://www.gesetze-im-internet.de/geoitausbv/BJNR069400010.html
+scope: >
+  Geographic information science and technology as one field: capturing
+  spatial data (satellite positioning, digitizing, field forms, satellite and
+  aerial imagery, drone photogrammetry and lidar), managing it (spatial
+  databases, standards, metadata and quality), analyzing it (spatial
+  statistics, overlay, network, suitability and change analysis, image
+  classification), showing it (cartography, web maps and story maps),
+  automating it (scripts and pipelines), and the ethics and law of location
+  data. The strands follow the knowledge areas of the UCGIS GIS&T Body of
+  Knowledge and the technical tiers of the US Department of Labor's
+  Geospatial Technology Competency Model (positioning and data acquisition,
+  analysis and modeling, software and application development). All learners
+  meet every strand through rung 80; from rung 90 the learner deepens one,
+  such as remote sensing, cartography, geospatial software or spatial
+  analysis.
+
+  Neighbours: understanding places and doing geographic research belongs to
+  Geography, which uses GIS as one of its tools; measuring the land, survey
+  control and boundaries belong to Surveying, and only a licensed surveyor
+  says where a boundary lies (this ladder never presents GIS lines as a
+  boundary determination); finding the way on foot belongs to Map and
+  Compass; first hand-drawn and digital maps also belong to the Map Making
+  and GPS Cache Hunting skill ladders, which feed this one; flying drones
+  belongs to Drone Operations, and this ladder plans drone mapping and judges
+  its products; general statistics and machine learning belong to Data
+  Science, and general software engineering to Software Development; rocks
+  and landforms to Earth Science and Geology; geospatial intelligence as
+  national security work to Intelligence and National Security. No skill
+  ladder counts toward a rung yet.
+
+  Location privacy runs through every rung: the learner keeps their own home,
+  school and routes off shared maps from rung 0, and from rung 50 decides
+  what a map must leave out or blur to protect other people and sensitive
+  places.
+
+  Safety: parent notes cover map apps and accounts (10, 20, 40), open-map
+  editing (30) and field visits and surveys of people while a minor (20, 50),
+  in wording reused from Geography and Map Making. A Safety Gate for field
+  data collection for an employer or program starts at rung 60. Drone flights
+  for work use the ratified Drone Operations rung 50 gate (70); university
+  field work uses the Geography rung 70 and 90 gates (80, 90, 100).
+
+  Placement: GIS has no license of its own. 100 is master's depth in GIS,
+  GIScience or geomatics (Penn State's Master of GIS and Wisconsin's
+  cartography and GIS master's as examples, and England's level 7 spatial
+  data specialist apprenticeship) with the practice to lead a team to a
+  production system. A bachelor's degree with a capstone and the GISP-E sit
+  at 80, as on Geography. Beyond 100 (a note, not a rung): the full GISP
+  (portfolio of experience, contributions, the core technical knowledge exam
+  and an ethics commitment); ASPRS Mapping Scientist and Certified
+  Photogrammetrist (six years in the specialty); chartered status through
+  RICS or the Chartered Institution of Civil Engineering Surveyors; a
+  doctorate; and leading a national mapping or Earth observation program.
+  Some US states license photogrammetry as surveying; that work then follows
+  the Surveying ladder.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [map-making, map-and-compass, geocaching, geography, mathematics, computer-science]
+  feeds: [surveying, data-science, drone-operations, intelligence-and-national-security]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Geocaching merit badge"
+    issuer: "Scouting America"
+    rung: 20
+    url: https://www.scouting.org/merit-badges/geocaching/
+    note: "About this rung for coordinates and satellite positioning in the field; GPS Cache Hunting places it on its fourth named rung. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Orienteering merit badge"
+    issuer: "Scouting America"
+    rung: 20
+    url: https://www.scouting.org/merit-badges/orienteering/
+    note: "About this rung for map symbols, scale and position; Wilderness Skills places it at 30 for navigation, which this ladder does not ask for. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "ArcGIS Online School Competition, state entry"
+    issuer: "Esri with the National Council for Geographic Education and state organizers"
+    rung: 40
+    url: https://www.esri.com/en-us/landing-page/lp/school-competition
+    note: "Students in grades 4 to 12, alone or in pairs, map a question about their state in a story map; states run their own rounds. A national round was not held in 2025, as Esri's competition hub reported in a search result this run, and some states continue. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "ArcGIS Online School Competition, state winner"
+    issuer: "Esri with the National Council for Geographic Education and state organizers"
+    rung: 50
+    url: https://www.esri.com/en-us/landing-page/lp/school-competition
+    note: "A placed high school project shows the independent project of this rung. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Associate degree or college certificate in geographic information systems"
+    issuer: "Accredited colleges"
+    rung: 60
+    url: https://www.onetonline.org/link/summary/15-1299.02
+    note: "Technician-level preparation in data editing, databases, field collection and scripting. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Geomatiker/Geomatikerin (geomatics technician), final apprenticeship examination"
+    issuer: "Competent bodies under Germany's vocational training law"
+    rung: 60
+    url: https://www.gesetze-im-internet.de/geoitausbv/BJNR069400010.html
+    note: "A three-year apprenticeship in capturing, processing, checking and visualizing geodata and making geodata products, under the same ordinance as the surveying technician that Surveying places at 60. A strong graduate may stand nearer 70. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Registered Apprenticeship, geospatial specialist (RAPIDS 1062CB)"
+    issuer: "U.S. Department of Labor and its registered program sponsors"
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: "A competency-based apprenticeship on the Department of Labor's list of apprenticeable occupations (linked to O*NET 17-1021.00 in First Rungs' apprenticeship coverage). Its current work processes and length were not confirmed this run; completion is placed where a working technologist stands. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Remote Pilot Certificate (Part 107)"
+    issuer: "Federal Aviation Administration"
+    rung: 70
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+    note: "Only for the drone mapping strand; most GIS work needs no certificate. Drone Operations places it at 50, where flying for clients is that ladder's anchor, and RC Aviation at 60. The FAA sets a minimum age. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Bachelor's degree in geography or GIScience, with a senior thesis or capstone"
+    issuer: "Accredited universities"
+    rung: 80
+    url: https://www.aag.org/
+    note: "The same rung as on Geography. Degrees in geomatics, geospatial science or GIS count alike when they include a capstone delivered to a real client. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "GISP-E (Emerging GIS Professional), after passing the PreGISP exam"
+    issuer: "GIS Certification Institute"
+    rung: 80
+    url: https://www.gisci.org/Want-to-be-a-GISP-E/Pathways-to-GISP
+    note: "For recent graduates with a degree or coursework in geography, GIS or a related field; no experience is asked for. The same rung as on Geography. The full GISP sits beyond 100. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Geospatial mapping and science specialist (degree) apprenticeship, level 6"
+    issuer: "Skills England standard ST0492, with RICS- or CICES-accredited universities"
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0492-v1-0
+    note: "A five-year degree apprenticeship in England ending in an accredited geospatial bachelor's degree, with options in geospatial engineering, hydrography, utilities or geospatial surveying. A revised version has been agreed. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "ASPRS certification, Technologist level (photogrammetry, remote sensing or lidar)"
+    issuer: "American Society for Photogrammetry and Remote Sensing"
+    rung: 80
+    url: https://www.asprs.org/certification
+    note: "Asks for three years of active experience in the specialty and an exam, so it is readiness only; Drone Operations places the UAS specialty at the same level at 80. The Mapping Scientist level (six years) sits beyond 100. Proposal until the issuer or a maintainer confirms."
+  - credential: "Master of Geographic Information Systems (example, Penn State MGIS)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://bulletins.psu.edu/graduate/programs/majors/geographic-information-systems/
+    note: "One worked example: thirty-three credits with a supervised capstone, an independent applied project presented formally and written up as a scholarly paper. The degree shows the knowledge of this rung; the can-dos also ask for leading a team to a production system. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master's degree in cartography and GIS (example outcomes, University of Wisconsin-Madison)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://guide.wisc.edu/graduate/geography/cartography-geographic-information-systems-ms
+    note: "A second example, also placed at 100 on Geography. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Spatial data specialist (integrated master's) apprenticeship, level 7"
+    issuer: "Skills England standard ST0957, with universities"
+    rung: 100
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0957-v1-1
+    note: "A master's-level apprenticeship in England, approved in 2024 with the Royal Geographical Society, Ordnance Survey and the Geospatial Commission among the employers who wrote it; apprentices finish with a master's degree. Proposal until a maintainer confirms. Readiness, not requirement."
+sources:
+  - title: "GIS&T Body of Knowledge (topics, and the concept list with its knowledge areas)"
+    publisher: "University Consortium for Geographic Information Science"
+    url: https://gistbok-topics.ucgis.org/
+    used_for: "the strands of the ladder and rungs 60 to 100 (analytics and modeling, computing platforms, cartography and visualization, domain applications, data capture, data management, foundational concepts, GIS&T and society, programming and development; concept list at https://gistbok-ltb.ucgis.org/current/concept/list, version of 15 Sep 2026); cited, never copied"
+  - title: "Geospatial Technology Competency Model"
+    publisher: "U.S. Department of Labor, Employment and Training Administration (CareerOneStop Competency Model Clearinghouse)"
+    url: https://www.careeronestop.org/CompetencyModel/competency-models/geospatial-technology.aspx
+    used_for: "rungs 50 to 80 (the technical tiers: crosscutting geospatial knowledge, positioning and data acquisition, analysis and modeling, software and application development; foundational tiers updated 2025). The page refuses automated requests; read through a search-engine copy at cloudfront.careeronestop.org. Cited, never copied"
+  - title: "Geographic Information Systems (Master of GIS), Graduate Bulletin"
+    publisher: "The Pennsylvania State University"
+    url: https://bulletins.psu.edu/graduate/programs/majors/geographic-information-systems/
+    used_for: "defining rung 100 (thirty-three credits, a capstone project with a formal presentation and a scholarly paper, and five outcome areas from technical knowledge to professional ethics and leading geospatial organizations); cited, never copied"
+  - title: "Cartography and Geographic Information Systems MS"
+    publisher: "University of Wisconsin-Madison"
+    url: https://guide.wisc.edu/graduate/geography/cartography-geographic-information-systems-ms
+    used_for: "rungs 90 and 100, as a second worked example; cited, never copied"
+  - title: "Spatial data specialist (ST0957)"
+    publisher: "Skills England"
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0957-v1-1
+    used_for: "rung 100 (a level 7 apprenticeship, approved March 2024, end-point assessment plan revised September 2024); cited, never copied"
+  - title: "Spatial data specialist apprenticeship"
+    publisher: "Royal Geographical Society"
+    url: https://www.rgs.org/professionals/spatial-data-specialist-apprenticeship/
+    used_for: "rung 100 (integrated master's degree on completion); cited, never copied"
+  - title: "Geospatial mapping and science specialist (degree) (ST0492)"
+    publisher: "Skills England"
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0492-v1-0
+    used_for: "rung 80 (level 6, five years, an accredited geospatial bachelor's degree, four options); cited, never copied"
+  - title: "Pathways to the GISP"
+    publisher: "GIS Certification Institute"
+    url: https://www.gisci.org/Want-to-be-a-GISP-E/Pathways-to-GISP
+    used_for: "rung 80 (GISP-E after the PreGISP exam) and the Beyond 100 note (the full GISP portfolio and exam); cited, never copied"
+  - title: "ASPRS Certification Program"
+    publisher: "American Society for Photogrammetry and Remote Sensing"
+    url: https://www.asprs.org/certification
+    used_for: "rung 80 and the Beyond 100 note (Technologist after three years and Mapping Scientist after six years in a specialty); cited, never copied"
+  - title: "Verordnung über die Berufsausbildung in der Geoinformationstechnologie"
+    publisher: "German Federal Ministry of Justice (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/geoitausbv/BJNR069400010.html
+    used_for: "rung 60 and workforce_entry (the three-year Geomatiker/Geomatikerin apprenticeship and its training areas); cited, never copied"
+  - title: "Geographic Information Systems Technologists and Technicians (15-1299.02)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/15-1299.02
+    used_for: "rungs 60 to 80 and workforce_entry (tasks, Job Zone Four, sample job titles from geospatial technician to GIS analyst); cited, never copied"
+  - title: "Cartographers and Photogrammetrists (17-1021.00)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/17-1021.00
+    used_for: "rungs 70 and 80 (map compilation, photogrammetry and cartographic design); cited, never copied"
+  - title: "Remote Sensing Scientists and Technologists (19-2099.01)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/19-2099.01
+    used_for: "rungs 70 to 100 (image analysis and research); cited, never copied"
+  - title: "Remote Sensing Technicians (19-4099.03)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/19-4099.03
+    used_for: "rungs 60 and 70 (imagery processing and checking); cited, never copied"
+  - title: "Become a drone pilot (Part 107)"
+    publisher: "Federal Aviation Administration"
+    url: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+    used_for: "rung 70 (the Remote Pilot Certificate) and its Safety Gate; cited, never copied"
+  - title: "ArcGIS Online School Competition"
+    publisher: "Esri"
+    url: https://www.esri.com/en-us/landing-page/lp/school-competition
+    used_for: "rungs 40 and 50 (grades 4 to 12, state rounds, story maps of a state question); cited, never copied"
+  - title: "GeoMentors"
+    publisher: "American Association of Geographers"
+    url: https://www.aag.org/geomentors/
+    used_for: "rungs 30 to 50 (volunteer mentors for teachers and youth groups using GIS); cited-unopened in this run"
+  - title: "The Nature of Geographic Information"
+    publisher: "The Pennsylvania State University (open textbook)"
+    url: https://www.e-education.psu.edu/natureofgeoinfo/
+    used_for: "rungs 30 to 60 (coordinate systems, data models and accuracy, as background); cited, never copied"
+  - title: "Geocaching and Orienteering merit badges"
+    publisher: "Scouting America"
+    url: https://www.scouting.org/merit-badges/geocaching/
+    used_for: "placing rung 20; cited, not copied (scouting.org refuses automated requests; topics as GPS Cache Hunting, Map and Compass and Wilderness Skills record them)"
+license: CC-BY-4.0

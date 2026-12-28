@@ -1,0 +1,1788 @@
+{
+ "ladder": "sales",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sales-000-5",
+   "name": "Good For, Not Good For",
+   "summary": "The learner describes a favorite thing honestly, including its weak spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and tell",
+     "do": [
+      "Pick one toy, book or tool",
+      "Say two good things and one not-so-good"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Answer a question",
+      "Repeat what the person said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 0,
+     "can_dos": [
+      "sales-00-head-1",
+      "sales-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-000-1",
+   "name": "Honest Label for My Toy",
+   "summary": "The learner makes a big label card for a favorite toy that says what it is, what it is great for and one thing it is not good for. At the end the label sits by the toy and the learner can explain every line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think it through",
+     "do": [
+      "Pick a favorite toy or thing you own",
+      "Play with it and say what it does really well",
+      "Say one thing it is not good for, like a ball is not good for drawing"
+     ]
+    },
+    {
+     "name": "Make the label",
+     "do": [
+      "Draw the toy on a card",
+      "Tell a grown-up the words for good for and not good for while they help you write them"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Stand the label by the toy and read it to a family member",
+      "Answer their questions truthfully, even if the answer makes the toy sound less great"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 0,
+     "can_dos": [
+      "sales-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-000-3",
+   "name": "Show a Relative What I Made",
+   "summary": "The learner makes something, like a drawing or a clay figure, and takes it on a visit to a grandparent or other relative to show it, answer their questions truthfully and then listen to their story about something they love. At the end the learner has shown their work and said back the relative's story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make something",
+     "do": [
+      "Make a drawing, a clay figure or a block build you are proud of",
+      "Practice telling a grown-up how you made it"
+     ]
+    },
+    {
+     "name": "Show it on the visit",
+     "do": [
+      "Show it to your relative and say what it is",
+      "Answer their questions truthfully, including what was hard or did not work"
+     ]
+    },
+    {
+     "name": "Listen and say back",
+     "do": [
+      "Ask your relative to tell you about something they love",
+      "Listen without interrupting, then say back what you heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 0,
+     "can_dos": [
+      "sales-00-hands-1",
+      "sales-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-000-4",
+   "name": "Honest Book Swap Cards",
+   "summary": "The learner picks outgrown picture books to pass on, makes an honest card for each saying what it is good for and who might not like it, and leaves them in a neighborhood book-swap box or gives them to a younger family friend. At the end other children have new books with honest notes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the books",
+     "do": [
+      "Choose three books you have outgrown",
+      "Say what each book is good for, like bedtime or laughing"
+     ]
+    },
+    {
+     "name": "Make honest cards",
+     "do": [
+      "Draw a card for each book with a grown-up writing your words",
+      "Add one honest line, like this one is a bit scary for little children"
+     ]
+    },
+    {
+     "name": "Give or trade",
+     "do": [
+      "Leave one in a book-swap box and take one back, or give one to a younger child you know",
+      "Tell a grown-up whether you gave, traded or sold each book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 0,
+     "can_dos": [
+      "sales-00-head-1",
+      "sales-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-6",
+   "name": "Call Stage Autopsy",
+   "summary": "Take apart three recorded training sales calls and mark where each stage starts, stalls or gets skipped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the calls",
+     "do": [
+      "Ask a teacher or company trainer for calls recorded for teaching, or use role-plays filmed with everyone's yes",
+      "Choose one that ended well and one that did not"
+     ]
+    },
+    {
+     "name": "Mark the time",
+     "do": [
+      "Label opening, needs, presenting, objections, commitment and follow-up",
+      "Count how long the seller talks against the buyer"
+     ]
+    },
+    {
+     "name": "Find the turn",
+     "do": [
+      "Note the question that opened the buyer up",
+      "Mark the moment the seller presented too soon"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play one minute to a mentor and say what you would ask instead",
+      "Write the follow-up message that call deserved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-7",
+   "name": "Who Decides at a School",
+   "summary": "Map how a school or small business really buys something, from first idea to paid invoice, by asking a person who has done it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With a teacher or parent arranging it, interview an office manager or principal",
+      "Ask who uses, who checks, who signs and who can say no"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put each person on a chart with what they worry about",
+      "Add the budget year, bid limit and any vote"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw the same purchase for a household",
+      "Mark where the business sale takes longer and why"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain to a mentor when you would call and whom you would call first",
+      "List what you would need in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-8",
+   "name": "Checked Call Plan",
+   "summary": "Write a one-page call plan on a real organization with every AI-supplied fact checked against its own documents.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Ask an AI tool for a profile, then mark each claim as a claim",
+      "Check names, size, news and priorities on the organization's own pages or reports"
+     ]
+    },
+    {
+     "name": "Keep an error list",
+     "do": [
+      "Note what was wrong, old or made up",
+      "Replace it or drop it"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the call goal, three likely needs, six open questions, two objections and the next step you will ask for",
+      "Keep all of it on one side of the page"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand a mentor the plan with a source beside each fact",
+      "Have them pick any three to verify"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-9",
+   "name": "Fifteen Minute Buyer Role-Play",
+   "summary": "Run a timed role-play in which an adult buyer holds a hidden need, and end it with a dated next step they agree to.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare the buyer",
+     "do": [
+      "Write a role with a budget, a boss, one hidden worry and one false objection",
+      "Give up the worry only if asked well"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Set the agenda, then use situation, problem, implication and need-payoff questions",
+      "Write the buyer's words"
+     ]
+    },
+    {
+     "name": "Link and answer",
+     "do": [
+      "Present only benefits tied to what they said",
+      "For an objection, pause, ask about it, answer and check"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Close with who does what by when",
+      "Have the buyer read out the hidden worry and say whether you found it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-10",
+   "name": "Same Scene Twice Feedback Log",
+   "summary": "Repeat one role-play every week for a season with a judge's notes, changing a single habit each time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Film the first run with everyone's yes",
+      "Choose one habit from the judge's notes, such as talking over a pause"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Practice that habit alone for ten minutes on three days, such as counting to three after each question",
+      "Have a family member catch each slip"
+     ]
+    },
+    {
+     "name": "Rerun",
+     "do": [
+      "Play the same scene with the same judge",
+      "Ask only about that habit first"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Lay the first and last films side by side",
+      "Have the judge name the change without being told what it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-heart-1",
+      "sales-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-040-11",
+   "name": "Trade Show Booth Watch",
+   "summary": "Spend half a day at a public trade show or business fair and study how twenty booth talks open, qualify and end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Go with a parent or teacher if you are under 18",
+      "Make a sheet for first words, first question, length and next step"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Stand where you do not block buyers",
+      "Note who asks before telling and who scans a badge and never asks a thing"
+     ]
+    },
+    {
+     "name": "Talk to one seller",
+     "do": [
+      "Ask what they do in the week after the show",
+      "Write how many people help their buyers decide"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Teach a friend the best and worst opening you heard",
+      "Rewrite the worst one so that it starts with the visitor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 40,
+     "can_dos": [
+      "sales-40-head-1",
+      "sales-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-6",
+   "name": "Commit Best Case Forecast",
+   "summary": "Forecast your own quarter every week in commit, best case and pipeline, and learn from each miss.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get your rates",
+     "do": [
+      "Work out stage conversion, win rate, average deal size and cycle length",
+      "Use your last two quarters and note how few deals each rests on"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Place each deal by buyer actions and not by hope",
+      "Add the value your pipeline must hold to cover the number"
+     ]
+    },
+    {
+     "name": "Log the misses",
+     "do": [
+      "Write each slip as wrong amount, wrong date or wrong read of the buyer",
+      "Look for the kind you repeat"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare week one, week six and the final number with your manager",
+      "Bring your error down the next quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-7",
+   "name": "Pay Plan Temptation Memo",
+   "summary": "Read a real or sample commission plan and write where it could tempt an honest seller to mislead, and what stands guard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Work the plan",
+     "do": [
+      "Calculate pay just under quota, at quota and in the accelerator",
+      "Add clawback, cap and split rules"
+     ]
+    },
+    {
+     "name": "Find the pull",
+     "do": [
+      "Look at quarter-end discounts, overselling seats, side promises and pushing a richer product",
+      "Learn from the bank scandal in which staff opened accounts that customers never asked for"
+     ]
+    },
+    {
+     "name": "Name the guards",
+     "do": [
+      "Link each to a company rule, a consumer protection law or a manager's check",
+      "Mark those with no guard"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Go through it with a mentor in sales",
+      "Write the two promises you will keep to when you are one deal short"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-8",
+   "name": "Territory Ninety Day Plan",
+   "summary": "Build and work a ninety-day plan for a new territory, with activity targets worked back from the number.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Rank",
+     "do": [
+      "Sort accounts by fit and likely value into three groups",
+      "Choose how often each group hears from you"
+     ]
+    },
+    {
+     "name": "Work back",
+     "do": [
+      "Go from quota to deals, meetings and first contacts using real rates",
+      "Block the hours in your calendar"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Review every Friday what was planned, done and learned",
+      "Change the mix and not only the volume"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present results against plan to your manager at 30, 60 and 90 days",
+      "Drop one activity that produced nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-hands-1",
+      "sales-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-9",
+   "name": "Overrule the Lead Score",
+   "summary": "Check fifty lead scores and AI next steps against what you know of the account, and log each time you follow or override them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict first",
+     "do": [
+      "Write your own call before you open the score",
+      "Note what evidence you have that the tool lacks"
+     ]
+    },
+    {
+     "name": "Override with reasons",
+     "do": [
+      "Write a sentence, such as \"champion left last week\"",
+      "Never override only because the account is pleasant"
+     ]
+    },
+    {
+     "name": "Score both",
+     "do": [
+      "Check after a month which calls were right, yours or the tool's",
+      "Look for a kind of account that each gets wrong"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring the results to whoever runs the tool",
+      "Suggest one input to add or stop using"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-10",
+   "name": "Kept Promise Case Talk",
+   "summary": "Tell a sales leader about one promise you kept at a cost and walk through how you would report a colleague's misleading claim.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the first",
+     "do": [
+      "Give what was promised, what changed and what keeping it cost",
+      "Add what the customer was told and when"
+     ]
+    },
+    {
+     "name": "Study the second",
+     "do": [
+      "Use a realistic case, such as a teammate saying a feature exists",
+      "Gather the exact words and the harm"
+     ]
+    },
+    {
+     "name": "Plan the report",
+     "do": [
+      "Learn the company's channels and protection from retaliation",
+      "Decide what you would say to the colleague and what goes straight to a manager"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play the report with the leader",
+      "Change any line that accuses without a fact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-heart-1",
+      "sales-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-060-11",
+   "name": "Ride-Along With a Veteran",
+   "summary": "Spend a day on real customer visits with an experienced seller and come back with a changed plan for one of your own accounts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the record of each account",
+      "Ask what the veteran wants from each visit and what you should do in the room"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Write the questions and silences, who else was in the room and what was not said",
+      "Leave your phone away"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Compare your notes after each stop",
+      "Ask what they noticed that you missed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Rewrite the plan for one of your accounts",
+      "Tell your manager the result within two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 60,
+     "can_dos": [
+      "sales-60-hands-1",
+      "sales-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-6",
+   "name": "Buying Group Account Map",
+   "summary": "Write a plan for a major account that maps every person who decides, what each stands to lose and what comes due when.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Name the economic buyer, users, technical judge, champion and blocker",
+      "Mark each as met, heard of or guessed"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "List their goals in their own words, renewal and notice dates, open problems",
+      "Add two places to grow that would help them and not only you"
+     ]
+    },
+    {
+     "name": "Look for risk",
+     "do": [
+      "Check single-contact dependence, falling use, a rival's trial and a budget change",
+      "Give each a sign and an answer"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Review it with delivery and support staff",
+      "Correct what they know better and set the next three actions with owners"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-7",
+   "name": "Value Case in Their Numbers",
+   "summary": "Build a value case with a customer from their own data and point out the weakest assumption before they find it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the baseline",
+     "do": [
+      "Work with the person who owns the data",
+      "Agree on today's cost, volume, error rate or hours"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Show savings, new income, full cost and payback",
+      "Keep low, likely and high cases on one page"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Change each input by a fifth and see which one breaks the case",
+      "Leave out soft savings no one would cut from a budget"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the customer's finance person check the math",
+      "Put their name for the weakest input on the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-8",
+   "name": "Renewal With Five Voices",
+   "summary": "Lead one renewal or expansion with several deciders, bringing in legal, finance and delivery before terms become a fight.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start early",
+     "do": [
+      "Open the talk well before the notice date",
+      "Ask each decider what would make them sign again and what nearly made them leave"
+     ]
+    },
+    {
+     "name": "Prepare trades",
+     "do": [
+      "List what you can give and what each is worth, such as term, volume or start date",
+      "Agree on limits with finance and legal"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Trade and never just concede",
+      "Keep one list of open terms that both sides can see"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Close with delivery's yes that it can be done",
+      "Review with colleagues what was given and what came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-hands-1",
+      "sales-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-9",
+   "name": "Bad News First Call",
+   "summary": "Rehearse and then make the call that tells a customer about a problem before they find it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the facts",
+     "do": [
+      "Ask delivery what happened, who is hit, what is known and when more will be",
+      "Write what you must not guess at"
+     ]
+    },
+    {
+     "name": "Script the start",
+     "do": [
+      "Put the problem in the first sentence, then its effect on them, then the plan and next update",
+      "Leave out \"unfortunately\" and blame"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague react with anger, then with silence",
+      "Answer with facts and a time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Make the call the same day with your manager aware",
+      "Keep every update you promised and ask the customer afterward how it was handled"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-10",
+   "name": "First Ten Calls Coach",
+   "summary": "Coach a newer seller through ten recorded calls with one point to keep and one to change on each.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the ground",
+     "do": [
+      "Get the recording consent the law and company require",
+      "Agree on the skill they want to build"
+     ]
+    },
+    {
+     "name": "Listen twice",
+     "do": [
+      "Go through once as the buyer and once as the coach",
+      "Mark the time of the moment that turned the call"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask what they heard before you say what you heard",
+      "Play thirty seconds, name the skill and rehearse a better line at once"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare calls one and ten on talk time, questions and next steps",
+      "Have the seller coach you on a call of yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-070-11",
+   "name": "Day in the Customer's Shop",
+   "summary": "Spend a day where your customer uses what you sell, with their permission, and return with facts that no meeting gave you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask your contact for a day with users and say you are not there to sell",
+      "Follow the site's visitor rules and stay with your host"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note workarounds, waiting and the paper taped to the screen",
+      "Time one task that your product is meant to shorten"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what they would miss if it were gone",
+      "Ask what they wish it would stop doing"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Send the customer a one-page note of what you saw",
+      "Correct your account plan and value case where the day proved them wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 70,
+     "can_dos": [
+      "sales-70-head-1",
+      "sales-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-6",
+   "name": "Quota Fairness Test",
+   "summary": "Design territories, quotas and a pay plan for a team and test them on last year's results before anyone's pay depends on them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Balance",
+     "do": [
+      "Divide accounts by potential and workload, not by map alone",
+      "Show the spread between the richest and the thinnest territory"
+     ]
+    },
+    {
+     "name": "Set the pay",
+     "do": [
+      "Choose base and variable mix, accelerators, caps and clawbacks",
+      "Write which behavior each one buys"
+     ]
+    },
+    {
+     "name": "Back-test",
+     "do": [
+      "Run last year's sales through the new plan",
+      "Look for who wins by luck, who is punished for a long cycle and where misleading a buyer would pay"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk two sellers and finance through it",
+      "Change one rule they show can be gamed and write the trade-off you accepted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-7",
+   "name": "Deals at Risk Roll-Up",
+   "summary": "Build the team forecast weekly for a quarter from buyer evidence and explain the gap to the final number.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "Ask of each large deal who signs, why now, what is next and when we last heard",
+      "Move it if the answer is about the seller and not the buyer"
+     ]
+    },
+    {
+     "name": "Combine",
+     "do": [
+      "Set the sellers' call beside a stage-weighted and a history-based number",
+      "Write why you chose yours"
+     ]
+    },
+    {
+     "name": "Watch the signs",
+     "do": [
+      "Mark single contacts, pushed dates, late discounts and silence",
+      "Decide who helps and on which deal"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain the final gap to leaders by cause and amount",
+      "Name one deal you misread and the question that would have caught it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-8",
+   "name": "Hire by Work Sample",
+   "summary": "Hire one seller with a scored work sample and structured interview, then bring them to a first solo deal on a written plan.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write five things the job needs, with an example of weak and strong for each",
+      "Ask each candidate the same questions"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use a discovery role-play with feedback and a second try",
+      "Score alone before the panel talks"
+     ]
+    },
+    {
+     "name": "Onboard",
+     "do": [
+      "Set what they must know and do by weeks 2, 6 and 12",
+      "Sit in on calls and hold a weekly deal review"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare interview scores with results after six months",
+      "Drop a question that predicted nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-9",
+   "name": "AI Use Lines for the Team",
+   "summary": "Write and test a one-page rule on what AI tools may do in outreach, lead scoring and call notes, and what stays with people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Collect a week of real outputs",
+      "Mark false claims, wrong names, private data and scores that shut out a kind of customer"
+     ]
+    },
+    {
+     "name": "Draw lines",
+     "do": [
+      "Say what may be automatic, what needs a person's eye and what no tool does, such as promising terms or telling a customer bad news",
+      "Keep it to one page"
+     ]
+    },
+    {
+     "name": "Set checks",
+     "do": [
+      "Sample twenty outputs a week with a named checker",
+      "Tell buyers when a call is recorded or a bot is answering"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report the error rate to the team after a month",
+      "Loosen or tighten one line because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-10",
+   "name": "Top Seller Ethics Case",
+   "summary": "Decide, in front of a senior leader and a human resources adviser, what happens when the best seller on a team misled a customer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Set out the record, the customer's account and the seller's account",
+      "Keep a person from judging before all three are in"
+     ]
+    },
+    {
+     "name": "Put the customer right",
+     "do": [
+      "Choose a refund, corrected contract or release",
+      "Tell them plainly what was wrong"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Apply the same step as you would to the lowest seller",
+      "Look at what in the pay plan or your own pressure helped cause it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend the decision and its cost to the number",
+      "Write what the team will be told without shaming anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-heart-1",
+      "sales-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-080-11",
+   "name": "Open Coaching Hour",
+   "summary": "Hold a weekly hour in which sellers from any team, or a local business class, bring one live problem to be worked on together.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree on names left out and no reporting to managers",
+      "Choose one problem an hour"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Ask what the buyer said, then what is known, then what could be tried",
+      "Rehearse the next line out loud before anyone leaves"
+     ]
+    },
+    {
+     "name": "Keep it honest",
+     "do": [
+      "Stop any idea that hides a price or a flaw from the buyer",
+      "Say why and find another way to win"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask what happened after each session",
+      "Share the three questions that helped most with the people who coach the other teams"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 80,
+     "can_dos": [
+      "sales-80-hands-1",
+      "sales-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-6",
+   "name": "Channel Cost to Serve Model",
+   "summary": "Design a sales model that puts each kind of customer in the right channel, with cost and coverage worked out for each.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Segment",
+     "do": [
+      "Group customers by need, order size and buying complexity",
+      "Find what it costs today to win and keep one in each group"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Match groups to field, inside, partner or online sales",
+      "Work out headcount from calls needed, hours and travel"
+     ]
+    },
+    {
+     "name": "Look for clashes",
+     "do": [
+      "Write who is paid when a partner and a seller touch the same deal",
+      "Set rules for handing accounts between channels"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare cost, coverage and risk with today's model for finance and sales leaders",
+      "Name the customers who would be served worse and what you will do for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-7",
+   "name": "Stage Definitions Everyone Trusts",
+   "summary": "Rewrite an organization's sales stages, data rules and review calendar so that two managers reading one record reach the same answer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Test today",
+     "do": [
+      "Have five managers stage the same ten deals",
+      "Write down how often they disagree"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Define each stage by a buyer action that can be checked",
+      "Keep only the fields someone uses to make a decision"
+     ]
+    },
+    {
+     "name": "Set the rhythm",
+     "do": [
+      "Fix weekly deal, monthly forecast and quarterly plan reviews",
+      "Give each an owner, a report and a decision it must end with"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run the ten-deal test again",
+      "Report the new agreement and the hours of data entry saved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-8",
+   "name": "New Process Pilot With Controls",
+   "summary": "Lead a change in how sellers work and measure it against a group that did not change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Write the result you expect, by when and what would make you stop",
+      "Pick matched pilot and comparison teams"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Have respected sellers help design it",
+      "Remove an old task for each new one and train managers first"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Log workarounds and complaints weekly",
+      "Separate a bad idea from a bad rollout"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare both groups on the measure you set, with early novelty in mind",
+      "Recommend spread, fix or stop to leaders who can see all the data"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-9",
+   "name": "Claims to Contracts Program",
+   "summary": "Build a sales compliance program with legal colleagues that covers claims, email, calls, customer data and contracts, and prove it works.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map the risk",
+     "do": [
+      "List each promise and message that reaches a buyer",
+      "Rank by harm and likelihood with counsel"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make an approved claims library with proof on file, do-not-call and opt-out controls, data access limits and a rule against side letters",
+      "Name who answers a seller's question the same day"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Use real past cases from the industry",
+      "End with choices and not a slide quiz"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Test it with sample call reviews and a planted opt-out request",
+      "Report failures to leaders with owners and dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-10",
+   "name": "Sales Leaders Clinic",
+   "summary": "Mentor three newer sales leaders through a season of monthly clinics built on their own team problems.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose together",
+     "do": [
+      "Ask each for one team result and one leadership habit to change",
+      "Watch each lead a real meeting first"
+     ]
+    },
+    {
+     "name": "Teach by case",
+     "do": [
+      "Work through a forecast miss, a hiring mistake and a firing done fairly",
+      "Make each take a turn leading the talk"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Visit between sessions",
+      "Ask one of their sellers what has changed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have each present the case they handled worst and what they do now",
+      "Hand one clinic over for a mentee to lead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-090-11",
+   "name": "Peer Operations Exchange",
+   "summary": "Trade a day with a sales operations leader in an unrelated field and return with one practice tested against your own numbers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get both employers' written yes",
+      "Agree on what is confidential and leave prices, customers and competitors out of it"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Sit in on a forecast review and a training session",
+      "Trace one deal through their records from first contact to invoice"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Show them your weakest report and ask what they would delete",
+      "Look at one of theirs and say what you would ask of it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Try one practice for a month",
+      "Tell both leaders whether it earned its place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 90,
+     "can_dos": [
+      "sales-90-hands-1",
+      "sales-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-6",
+   "name": "Read the Study Not the Slogan",
+   "summary": "Review the research behind three major sales methods and write what each study can and cannot support.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the first source",
+     "do": [
+      "Get the original book or paper, such as the Huthwaite study behind SPIN or work on group buying",
+      "Note who paid for it and how sales were sampled"
+     ]
+    },
+    {
+     "name": "Question it",
+     "do": [
+      "Check outcome measures, size of sale, era and whether top sellers were compared with average ones",
+      "Look for replication"
+     ]
+    },
+    {
+     "name": "Judge a new one",
+     "do": [
+      "Turn your checks into ten questions",
+      "Apply them to a method now being sold to your organization"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the verdicts to sales leaders and a researcher",
+      "State what evidence would change your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-7",
+   "name": "Automate or Keep Position Paper",
+   "summary": "Publish a position on what selling work to automate and what stays with people, and defend it before leaders and buyers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break the work down",
+     "do": [
+      "List thirty selling tasks",
+      "Rate each on harm if wrong, need for trust and how well a tool does it today"
+     ]
+    },
+    {
+     "name": "Ask buyers",
+     "do": [
+      "Interview ten about where they want a person and where they do not",
+      "Ask how they want to be told a machine is talking"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set rules for disclosure, data, consent and who answers for an error",
+      "Include the strongest case against your view"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend it in an open session",
+      "Print the objection you could not fully answer beside your reply"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-8",
+   "name": "Capstone on a Leaking Funnel",
+   "summary": "Take one real sales problem through data, cause, design and trial, and present the solution to senior leaders.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Turn \"we need more leads\" into a problem with a number, place and time",
+      "Agree with leaders on what success means"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Compare cohorts, stages, sellers and segments",
+      "Test at least three causes and drop the ones the data does not support"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Write two solutions with cost, risk and effect",
+      "Pilot the better one long enough to see a full sales cycle"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give leaders a ten-minute answer with an appendix",
+      "Tell them how sure you are and what the pilot could not show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-9",
+   "name": "Full Year Region Report",
+   "summary": "Lead a region through plan, forecast, coaching and review for a year and write a report that explains the result without excuses.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set targets with the people who must hit them",
+      "Write the assumptions about market, hiring and price on page one"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold the forecast and coaching rhythm even in a bad month",
+      "Record when you changed the plan and why"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Work out how much of the result came from market, price, mix, new people and skill",
+      "Mark any split that is a guess"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present to senior leaders with the misses first",
+      "Have a peer check that credit and blame match the numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-10",
+   "name": "Guest Lecture on Honest Persuasion",
+   "summary": "Teach a college or training class where persuasion ends and manipulation begins, using live cases from your own career.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose four cases, one of which you handled badly",
+      "Tie each to research on influence and to consumer law"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students rewrite a misleading pitch and sell it honestly to a skeptical partner",
+      "Stop to compare what buyers felt"
+     ]
+    },
+    {
+     "name": "Leave something",
+     "do": [
+      "Give them a one-page test for a claim, a deadline and a discount",
+      "Show how it would have caught your own bad case"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Collect the students' rewritten pitches",
+      "Publish the case notes, with names removed, for other teachers to use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-heart-1",
+      "sales-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sales-100-11",
+   "name": "Successor Runs the Number",
+   "summary": "Grow one sales leader until they own a region's number, hire their own team and correct you in a review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree on the gaps",
+     "do": [
+      "Use results and what their sellers say",
+      "Choose two stretch jobs, such as a failing territory or a price change"
+     ]
+    },
+    {
+     "name": "Hand over in order",
+     "do": [
+      "Give the deal review first, then the forecast, hiring and the budget",
+      "Stay away from the customers you used to keep"
+     ]
+    },
+    {
+     "name": "Back them",
+     "do": [
+      "Let one decision you dislike stand",
+      "Talk about it after the result is in"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Sit in as they present the full-year plan to senior leaders without you speaking",
+      "Ask them to name whom they are growing next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sales",
+     "rung": 100,
+     "can_dos": [
+      "sales-100-heart-1",
+      "sales-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

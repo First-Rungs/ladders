@@ -1,0 +1,380 @@
+{
+ "ladder": "fashion-sketching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fashion-sketching-poses-and-garments-1",
+   "name": "Wardrobe Parts Safari",
+   "summary": "A learner explores the family's wardrobes and one second-hand clothes shop with a sketchbook, hunting for each garment silhouette and each garment part. They come back with a field guide of small labeled drawings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt at home",
+     "do": [
+      "Write a checklist of silhouettes: A-line, straight, fitted, oversized and empire waist",
+      "With permission, lay out garments from the family's wardrobes and find one for as many silhouettes as you can",
+      "Draw a small flat sketch of each and write its silhouette under it"
+     ]
+    },
+    {
+     "name": "Hunt in a shop",
+     "do": [
+      "Visit a second-hand clothes shop with a parent and find the silhouettes still missing from your list",
+      "Turn one shirt or jacket inside out and find the seams, darts and closures",
+      "Sketch it and note where each seam and dart sits"
+     ]
+    },
+    {
+     "name": "Finish the field guide",
+     "do": [
+      "Draw one garment large and label the neckline, collar, sleeve, cuff, waistband, hem, seams, darts and closures",
+      "Put all the pages together into a field guide",
+      "Quiz a family member: point to parts on your drawing, then name the parts on what they are wearing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "poses-and-garments",
+     "can_dos": [
+      "fashion-sketching-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-poses-and-garments-3",
+   "name": "Design a Rainy Day Outfit",
+   "summary": "A learner designs a full outfit for one stated occasion and kind of weather, such as a wet walk to school or a hot outdoor party, and draws it on a croquis so the clothes wrap around the body. At the end there is a colored fashion sketch with the occasion and weather written on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the brief and rough it out",
+     "do": [
+      "Write the occasion, the weather and what the wearer needs to be able to do",
+      "Draw six small rough outfit ideas and pick the best one",
+      "Decide the neckline, sleeves, lengths and closures and note them beside the rough"
+     ]
+    },
+    {
+     "name": "Draw it on the figure",
+     "do": [
+      "Trace your croquis lightly and draw the outfit over it",
+      "Curve the hems, cuffs and waistline around the body instead of drawing them straight across",
+      "Add folds where the fabric pulls, bunches or hangs, and place seams and closures where they would be sewn"
+     ]
+    },
+    {
+     "name": "Color and present",
+     "do": [
+      "Color the outfit with pencils or markers that carry the AP seal for safe art materials, leaving light areas where the fabric catches the light",
+      "Label the neckline, sleeves, length and closures",
+      "Show the sketch to the family and explain how each choice suits the occasion and the weather"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "poses-and-garments",
+     "can_dos": [
+      "fashion-sketching-2-hands-3",
+      "fashion-sketching-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 5,
+     "can_dos": [
+      "fashion-design-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-poses-and-garments-4",
+   "name": "One Garment Two Bodies",
+   "summary": "In one weekend a child takes a single garment, such as a jacket or a dress, and draws it on two clearly different croquis, solving how it must fit and fall differently on each. The bodies stay as they are, and the learner ends with the two sketches and a list of what changed in the garment.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw it on the first body",
+     "do": [
+      "Choose one garment and two of your croquis with clearly different bodies, such as a standing figure and a seated one",
+      "Draw the garment on the first figure, with hems and cuffs curving around the body",
+      "Mark where the fabric pulls, bunches or hangs on this body"
+     ]
+    },
+    {
+     "name": "Solve it on the second body",
+     "do": [
+      "Trace the second croquis exactly as it is, changing nothing about the body",
+      "Draw the same garment on it and work out what must change: length, width, where darts or seams sit, where it folds",
+      "Redraw any part where the garment looks painted on instead of sitting around the body"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Put the two sketches side by side and list three things you changed in the garment",
+      "Explain to a mentor why the garment changed and the bodies did not",
+      "Use only neutral words for the two bodies while you explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "poses-and-garments",
+     "can_dos": [
+      "fashion-sketching-2-heart-1",
+      "fashion-sketching-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-poses-and-garments-5",
+   "name": "Sketch for a Real Client",
+   "summary": "A learner takes a family member or friend as a client with a real occasion coming up, asks what they need, and designs an outfit for it on a croquis in a pose that suits the occasion. At the end the client is given a colored, labeled sketch to keep.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the brief",
+     "do": [
+      "Ask someone you know to be your client and ask about their occasion, the likely weather and the colors they like",
+      "Ask what they need to do in the outfit, such as dance, sit for a long time or carry things",
+      "Write the brief down and read it back to them, talking only about the clothes"
+     ]
+    },
+    {
+     "name": "Design and draw",
+     "do": [
+      "Rough out three outfit ideas and let the client choose one",
+      "Draw a croquis in a pose that suits the occasion, such as walking or a three-quarter view, with shoulder and hip lines tilted to match",
+      "Draw the outfit on it, showing the neckline, sleeves, length and closures"
+     ]
+    },
+    {
+     "name": "Color and present",
+     "do": [
+      "Color the sketch in the colors the client asked for",
+      "Label the main parts and write the occasion and weather at the bottom",
+      "Present the sketch to the client, explain your choices and give it to them to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "poses-and-garments",
+     "can_dos": [
+      "fashion-sketching-2-hands-3",
+      "fashion-sketching-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-rendering-fabric-1",
+   "name": "Build a Fabric Swatch Library",
+   "summary": "A learner collects small pieces of real fabric from a scrap bag, worn-out clothes the family agrees to cut up, or free shop samples, and groups them by weight, stretch and drape. At the end there is a swatch page with each fabric labeled, matched to a garment it might suit and drawn beside it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and sort",
+     "do": [
+      "Gather at least eight fabric scraps, asking before you cut anything that was clothing",
+      "Sort them three ways: light to heavy, no stretch to lots of stretch, stiff to drapey",
+      "Hold each up to the light and note which ones are sheer, shiny or dull"
+     ]
+    },
+    {
+     "name": "Make the swatch page",
+     "do": [
+      "Cut each scrap to a small square with scissors and glue it to the page in its group",
+      "Label each with its weight, stretch, drape and a garment it might suit, such as a flowing skirt or a stiff jacket",
+      "Draw a small rendered sample beside each, showing its texture and how light falls on it"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Show the page to a mentor and explain why each fabric suits the garment you chose",
+      "Point to one woven and one knit and say how you told them apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-hands-1",
+      "fashion-sketching-3-head-1"
+     ]
+    },
+    {
+     "ladder": "cosplay",
+     "rung": "plan-budget-and-thrift",
+     "can_dos": [
+      "cosplay-2-hands-3"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-rendering-fabric-3",
+   "name": "Four Fabrics on the Figure",
+   "summary": "For four weeks a child practices rendering one fabric a week on a garment on the figure: a sheer that shows what is beneath, a soft ribbed knit, denim with twill and topstitching, and a print scaled to the figure that follows its folds. At the end there are four finished renderings with light and shadow on the folds.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study and practice",
+     "do": [
+      "Each week, hold a real piece of that fabric under a lamp and note where it is lightest and darkest",
+      "Fill a page with small practice swatches of that fabric in markers, colored pencils or a drawing program",
+      "Try the folds: where the fabric pulls, bunches and hangs"
+     ]
+    },
+    {
+     "name": "Render on the figure",
+     "do": [
+      "Draw a garment in that fabric on a croquis of any body you choose",
+      "Add light and shadow on every fold, and the texture the fabric needs, such as rib lines or twill",
+      "For the print, scale it to the figure and bend it with the folds"
+     ]
+    },
+    {
+     "name": "Show the set",
+     "do": [
+      "Lay the four renderings side by side for a mentor",
+      "Explain how you made each fabric look different",
+      "Redo the one the mentor says reads least like its fabric"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-rendering-fabric-4",
+   "name": "Color Story and Credit Check",
+   "summary": "A learner builds a color story of three to five colors with a color wheel for an outfit idea, and writes where the idea came from, crediting the designer, artist or tradition that inspired it. They end by explaining to a mentor which colors match, which stand out, and what in the design is their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the color story",
+     "do": [
+      "Choose an inspiration, such as a painting, a textile tradition or a designer's work in a library book",
+      "Pick three to five colors with a color wheel and paint or color a chip of each",
+      "Mark which colors were chosen to match and which to stand out"
+     ]
+    },
+    {
+     "name": "Credit and explain",
+     "do": [
+      "Write a credit line naming the designer, artist or tradition that inspired you",
+      "Write what in your design is your own and what you borrowed",
+      "Explain the color story and the credit to a mentor and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-head-2",
+      "fashion-sketching-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-sketching-rendering-fabric-5",
+   "name": "Render a Relative's Fabric Pick",
+   "summary": "A relative is planning to sew, alter or buy a garment and lends the learner a small swatch of the fabric; the learner draws the garment in that fabric, in a color story built around it, so the relative can see it before cutting or buying. At the end the relative has a credited, colored rendering beside their swatch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask a relative who is planning a garment what it is and whether they can lend you a small swatch of the fabric",
+      "Agree up front, with your parent there, what drawing they will get and by when, and any pay, which is only what the drawing is worth to them"
+     ]
+    },
+    {
+     "name": "Read the fabric",
+     "do": [
+      "Decide whether the swatch is woven or knit, and read the label or ask what fibers it is",
+      "Write down how its weight, stretch, sheen and see-through-ness will change the way it falls and the way you will draw it"
+     ]
+    },
+    {
+     "name": "Pick the colors and render",
+     "do": [
+      "Build a color story of three to five colors around the fabric with a color wheel, and mark which colors match and which one stands out",
+      "Render the garment on a figure in that fabric with colored pencils or markers that carry the AP seal, with light and shadow on the folds; open a window and cap the markers if they are alcohol-based",
+      "Write a credit line for any picture, designer or tradition that inspired the shape or print"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Show the drawing to your relative next to the swatch and explain how you made the fabric look like itself",
+      "Ask for one change, make it, and hand over the finished page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-head-1",
+      "fashion-sketching-3-head-2",
+      "fashion-sketching-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-head-1",
+      "fashion-design-10-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

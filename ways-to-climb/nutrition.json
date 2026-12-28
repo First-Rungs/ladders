@@ -1,0 +1,1220 @@
+{
+ "ladder": "nutrition",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-nutrition-000-1",
+   "name": "Food Group Sorting Shop",
+   "summary": "A learner makes a deck of food picture cards and five labeled baskets, then runs a pretend shop where every food a shopper asks for has to come out of the right food-group basket.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the food cards",
+     "do": [
+      "Tear pictures of foods from old store flyers, or draw them, and let a grown-up cut out any that need scissors",
+      "Glue them onto cards until you have at least twenty"
+     ]
+    },
+    {
+     "name": "Build the five baskets",
+     "do": [
+      "Label five boxes fruits, vegetables, grains, protein foods and dairy, with a picture on each",
+      "Sort every card into a box"
+     ]
+    },
+    {
+     "name": "Run the sorting shop",
+     "do": [
+      "Let a family member shop by asking for a food while the learner finds it in the right box",
+      "Sort all the cards again in front of a grown-up and say why each food goes where it does"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-head-1"
+     ]
+    },
+    {
+     "ladder": "food-and-nutrition",
+     "rung": "knows-the-food-groups",
+     "can_dos": [
+      "food-and-nutrition-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-000-2",
+   "name": "Grocery Store Group Hunt",
+   "summary": "On a real grocery trip a child hunts for one food from each of the five food groups, ticks them off a picture list, and sorts the shopping into groups when it comes home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the hunt list",
+     "do": [
+      "Draw five boxes on a sheet of paper, one for each food group",
+      "Talk about one food you might find for each box"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt at the store",
+     "do": [
+      "At the grocery store with a grown-up, find and point to a food from each group",
+      "Draw or tick each food in its box"
+     ]
+    },
+    {
+     "name": "Sort the bags at home",
+     "do": [
+      "Help unpack and put each food in a pile for its group",
+      "Tell a grown-up which group each food belongs to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-000-3",
+   "name": "Wash Before We Eat",
+   "summary": "For two weeks a child washes with soap before every meal, snack and kitchen job, and ends as the family's wash leader who starts the handwashing song before dinner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the wash song",
+     "do": [
+      "Pick a short song that lasts about twenty seconds to sing while scrubbing",
+      "Practice the steps: wet, soap, scrub for at least twenty seconds, rinse, dry"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Wash before every meal",
+     "do": [
+      "Wash with soap before every meal and snack for two weeks",
+      "Wash before helping with food, too"
+     ]
+    },
+    {
+     "name": "Be the wash leader",
+     "do": [
+      "Remind the family to wash before dinner and lead the song at the sink",
+      "Show a grown-up the whole wash with soap without any help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-000-4",
+   "name": "My Tummy Meter",
+   "summary": "A learner draws a tummy meter from very hungry to very full, checks in with it at meals, and learns to tell a grown-up in their own words when they are hungry and when they have had enough.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make a tummy meter",
+     "do": [
+      "Draw a meter from \"very hungry\" to \"very full\" with faces along it",
+      "Hang it near the table where you can point to it"
+     ]
+    },
+    {
+     "name": "Check in at meals",
+     "do": [
+      "Before a meal, point to where your tummy is on the meter",
+      "Check again partway through and at the end, and say if you have had enough",
+      "Agree as a family that it is fine to stop eating when you feel full"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Use your words",
+     "do": [
+      "Tell a grown-up \"I'm hungry\" or \"I've had enough\" at three meals without being asked",
+      "Say one way your body feels when it is hungry and one way it feels when it is full"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-000-5",
+   "name": "Food Drive Group Sort",
+   "summary": "The family collects unopened food for a food drive, the learner sorts every donation into the five food groups and finds the group with the fewest, and then helps deliver it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect food to give",
+     "do": [
+      "Ask neighbors or family friends for unopened food to give to a food drive",
+      "Pick a few foods from your own cupboard to add"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort the donations",
+     "do": [
+      "Sort everything into fruits, vegetables, grains, protein foods and dairy",
+      "Count the foods in each group and find the group with the fewest"
+     ]
+    },
+    {
+     "name": "Deliver and tell",
+     "do": [
+      "Help carry the food to a food drive or food bank with a grown-up",
+      "Tell the grown-up helping there which food groups you brought"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-010-3",
+   "name": "Missing Group Detective",
+   "summary": "A learner draws one family meal a day for a week, colors in the food groups it had, spots the missing ones, and helps add a food that fills a gap at a real dinner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the plate",
+     "do": [
+      "Draw a plate split into fruits, vegetables, grains, protein foods and dairy",
+      "Name three foods for each part"
+     ]
+    },
+    {
+     "name": "Investigate a week of meals",
+     "do": [
+      "Each day, draw one meal and color in the groups it had",
+      "Circle any group that was missing"
+     ]
+    },
+    {
+     "name": "Fill the gap",
+     "do": [
+      "For three meals with a missing group, name a food that would fill it",
+      "Help add that food to one real family meal and explain to the family why you picked it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 10,
+     "can_dos": [
+      "nutrition-10-head-1"
+     ]
+    },
+    {
+     "ladder": "food-and-nutrition",
+     "rung": "knows-the-food-groups",
+     "can_dos": [
+      "food-and-nutrition-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-010-6",
+   "name": "Two Group Snack Builder",
+   "summary": "You make your own snack from two food groups on ten days and mark which pair you built.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Stock a low shelf",
+     "do": [
+      "Put out washed fruit, cheese, soft bread, yogurt and cut vegetables",
+      "Check allergies and cut grapes and other round foods lengthwise for young eaters"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Pick two",
+     "do": [
+      "Choose one food from one group and one from another",
+      "Say both group names, such as fruit and dairy"
+     ]
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Put them together on a plate by yourself",
+      "Put the rest away"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Color in the two groups each day",
+      "Try a pair you have not used yet by the tenth day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 10,
+     "can_dos": [
+      "nutrition-10-hands-1",
+      "nutrition-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-010-7",
+   "name": "Rinse Station Helper",
+   "summary": "You run the rinsing job before a family meal and get every fruit and vegetable clean under running water.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a steady stool at the sink, turn on cool water and stay close",
+      "Set out a colander, clean towel and soft brush"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rinse",
+     "do": [
+      "Wash your hands first",
+      "Rub smooth foods with your fingers and scrub firm ones, such as potatoes, with the brush",
+      "Use no soap on food"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Rinse a melon or orange even though you will not eat the peel",
+      "Tell why the knife could carry dirt inside"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Pat things dry",
+      "Put them on the clean side, away from anything not washed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 10,
+     "can_dos": [
+      "nutrition-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-010-8",
+   "name": "Paper Plate Food Group Puzzle",
+   "summary": "You make a plate with five group shapes and use food pictures to find and fill the gap in ten meals.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Color plate spaces for fruits, vegetables, grains and protein, with a cup circle for dairy",
+      "Cut food pictures from flyers"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Put a meal on the plate, such as rice and chicken",
+      "Point to the empty space"
+     ]
+    },
+    {
+     "name": "Fill the gap",
+     "do": [
+      "Choose two foods that would fit",
+      "Decide where a mixed food such as a burrito or soup goes by naming what is inside"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look at tonight's dinner",
+      "Tell your family which group is there and which could come at breakfast"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 10,
+     "can_dos": [
+      "nutrition-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-010-9",
+   "name": "One New Vegetable Three Ways",
+   "summary": "You choose a vegetable you have never had from a market and taste it prepared three ways, with real words for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and pick",
+     "do": [
+      "Visit a market with your family",
+      "Choose one new vegetable, such as jicama, fennel or bok choy",
+      "Ask the seller or your grown-up how it is eaten"
+     ]
+    },
+    {
+     "name": "Prepare it",
+     "do": [
+      "Check allergies",
+      "Serve small thin pieces raw, cooked plain and in a family dish"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Taste",
+     "do": [
+      "Smell it, touch it to your tongue, then take a small bite if you wish",
+      "Say crunchy, bitter, earthy, smooth or sour"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Put the three in order from most to least liked",
+      "Say what changed when it was cooked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 10,
+     "can_dos": [
+      "nutrition-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-030-6",
+   "name": "Allergen Name Decoder",
+   "summary": "You build a decoder that links the nine major allergens to the words that show them on a package.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Put milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame on cards",
+      "Add words such as casein, whey, albumin, semolina and tahini"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Read ten packages for the ingredients list and the \"contains\" line",
+      "Note that \"may contain\" is a voluntary warning"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone read an ingredient aloud",
+      "Match it to the allergen or say you must ask"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write the question you will ask before sharing food",
+      "Explain why you never tell a friend a food is fine from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 30,
+     "can_dos": [
+      "nutrition-30-head-2",
+      "nutrition-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-030-9",
+   "name": "Pantry Label Report for Dinner",
+   "summary": "You compare the labels on three staples your family buys and recommend what to keep or swap, with numbers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what the family wants more or less of, such as fiber or sodium",
+      "Leave comments about bodies or weight out of it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Pick bread, canned beans and pasta sauce or similar",
+      "Match serving sizes",
+      "Put two choices of each in a table"
+     ]
+    },
+    {
+     "name": "Weigh it up",
+     "do": [
+      "Add taste, cost and who will eat it",
+      "Note where rinsing canned beans can lower the sodium"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give your family one keep and one swap at dinner",
+      "Try the swap for a week and ask whether it stays"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 30,
+     "can_dos": [
+      "nutrition-30-hands-1",
+      "nutrition-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-050-6",
+   "name": "Evidence Ladder Wall",
+   "summary": "You take one food question through a lab study, an observational study, a trial, a systematic review and a guideline and show what each can prove.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a question such as salt and blood pressure or eggs and heart disease",
+      "Find one source of each kind with a librarian if needed"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Write who was studied, for how long and what was measured",
+      "Circle where cause can and cannot be claimed"
+     ]
+    },
+    {
+     "name": "Show the revision",
+     "do": [
+      "Find advice that changed, such as the old daily cholesterol limit",
+      "Explain what new evidence did"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone hand you a headline",
+      "Place it on the wall and say what is missing before you would change a habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 50,
+     "can_dos": [
+      "nutrition-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-050-7",
+   "name": "Two Food Guides Side by Side",
+   "summary": "You compare the current U.S. Dietary Guidelines with another expert guide and write where and why they part.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get both",
+     "do": [
+      "Use the current official U.S. edition and one other, such as Canada's food guide or a university's healthy eating plate",
+      "Write each date"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Line up grains, protein, dairy, oils, drinks, sodium and alcohol",
+      "Quote the recommendation in a few words"
+     ]
+    },
+    {
+     "name": "Ask why",
+     "do": [
+      "Look for who wrote it, what evidence it used and who it is for",
+      "Separate a real conflict from a different way of drawing the plate"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell two adults the largest agreement and disagreement",
+      "Correct anything they catch by checking the document"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 50,
+     "can_dos": [
+      "nutrition-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-050-8",
+   "name": "Claim Check Friday Verdicts",
+   "summary": "You judge one popular nutrition claim a week and keep a file of short verdicts with sources.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Catch it",
+     "do": [
+      "Copy the claim word for word",
+      "Note who gains if you believe it and what it leaves vague, such as \"detox\""
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Look for a review, a guideline and the original study behind the claim",
+      "Check animals, dose, number of people and funding"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write true, false, too soon or missing context in under 150 words with links",
+      "Say what would change your mind"
+     ]
+    },
+    {
+     "name": "Get checked",
+     "do": [
+      "Have a health teacher, librarian or dietitian mark one in four",
+      "Post corrections above the old verdict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 50,
+     "can_dos": [
+      "nutrition-50-hands-1",
+      "nutrition-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-050-10",
+   "name": "Not My Place to Say Practice",
+   "summary": "You practice answers that turn down requests for personal diet advice and send the person to someone qualified.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Include a friend asking how to lose weight, a cousin with diabetes, a teammate cutting out food groups and an uncle on blood thinners",
+      "Underline the part that is personal advice"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Say what you can share in general",
+      "Say \"I'm not the right person for that\" and name a doctor or registered dietitian",
+      "Never comment on their body"
+     ]
+    },
+    {
+     "name": "Know the urgent one",
+     "do": [
+      "When a friend talks about not eating, throwing up or feeling faint, stay kind and listen",
+      "Tell a trusted adult that day"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have a parent or school nurse play three cases",
+      "Fix any answer that slid into telling them what to eat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 50,
+     "can_dos": [
+      "nutrition-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-050-11",
+   "name": "Myth Table at the Library",
+   "summary": "You run a one-hour table where visitors sort nutrition statements and leave with a source they can check themselves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get permission from the library or school with a parent if you are under 18",
+      "Choose eight statements a dietitian or health teacher has checked"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make cards with the evidence and kind of study on the back",
+      "Avoid body pictures, weight and shame"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Let visitors guess and turn the card",
+      "Offer to look up a new claim together",
+      "Send personal questions to a doctor or registered dietitian"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Count which statement fooled most people",
+      "Rewrite one card that caused an argument about wording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 50,
+     "can_dos": [
+      "nutrition-50-hands-1",
+      "nutrition-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-060-7",
+   "name": "Journey of a Bean Burrito",
+   "summary": "You trace one meal from mouth to cell and draw where starch, fat, protein, fiber and iron each go.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map digestion",
+     "do": [
+      "Put salivary and pancreatic amylase, stomach acid, pepsin, bile and lipase where they act",
+      "Show what is left at each stop"
+     ]
+    },
+    {
+     "name": "Map absorption",
+     "do": [
+      "Take glucose and amino acids into the portal vein",
+      "Take long-chain fats into lymph as chylomicrons"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Send fiber to the large intestine's microbes",
+      "Show why vitamin C in salsa helps absorb the beans' iron"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Explain the drawing without notes",
+      "Have a biology teacher ask about one nutrient you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 60,
+     "can_dos": [
+      "nutrition-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-060-8",
+   "name": "Iron Across the Life Stages",
+   "summary": "You chart how the need for iron, calcium, folate, vitamin D and protein shifts from pregnancy to age eighty and say why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find values",
+     "do": [
+      "Use the Dietary Reference Intakes tables",
+      "Pull RDA or AI for infancy, age 7, teens, pregnancy, midlife and over 70"
+     ]
+    },
+    {
+     "name": "Explain jumps",
+     "do": [
+      "Link folate to the neural tube, iron to growth and blood loss, calcium to bone building",
+      "Note where a baby's stores run low"
+     ]
+    },
+    {
+     "name": "Turn to food",
+     "do": [
+      "Give two foods for each shift in different cuisines",
+      "Leave doses of supplements to a clinician"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a dietitian, nurse or health teacher ask about two stages",
+      "Fix any place you mixed up an RDA with an upper limit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 60,
+     "can_dos": [
+      "nutrition-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-060-10",
+   "name": "Before You Suggest Interview",
+   "summary": "You interview four adults your family knows about how they eat and practice holding every suggestion until you know their food, money and day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write open questions on favorite dishes, who cooks, equipment, shopping, work hours and foods with meaning",
+      "Ask permission to take notes"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Reflect back what you heard",
+      "Keep quiet about changes for the whole talk",
+      "Skip weight and medical questions"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Write one common tip, such as \"cook more at home,\" that would fail for this person",
+      "Say which fact from the interview shows why"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask each person whether your summary was fair",
+      "Show a mentor how your questions changed by the fourth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 60,
+     "can_dos": [
+      "nutrition-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-060-12",
+   "name": "Tricky Gut Questions Panel",
+   "summary": "You answer ten questions about digestion and life stages from memory and draw the pathway as you talk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect questions such as why lactose bothers some adults, why newborns need vitamin K and why fat slows stomach emptying",
+      "Sort them into digestion, absorption and life stage"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Answer in under a minute with one drawing each",
+      "Check a physiology text for the step you waved past"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Have a biology or health teacher choose ten and add two follow-ups",
+      "Say \"I don't know\" rather than invent"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Rewrite the two weakest answers",
+      "Explain them again a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 60,
+     "can_dos": [
+      "nutrition-60-head-1",
+      "nutrition-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-6",
+   "name": "Nutrition Care Process Paper Case",
+   "summary": "You work a written case through all four steps of the Nutrition Care Process with PES statements that hold together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Sort the case into food history, anthropometrics, labs, physical findings and client history",
+      "Compare each with a named standard"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Write two PES statements in \"problem related to etiology as evidenced by signs\" form",
+      "Choose the one nutrition care can change"
+     ]
+    },
+    {
+     "name": "Intervene and monitor",
+     "do": [
+      "Aim the plan at the etiology",
+      "Choose an indicator that matches the signs, with a goal and a date"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a dietetics instructor cross out any part that does not link",
+      "Rewrite until sign, cause and measure line up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-7",
+   "name": "Cycle Menu Compliance Review",
+   "summary": "You check a two-week menu for a school, camp or care home against its rules and return a corrected version it can afford.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the rules",
+     "do": [
+      "Use the meal pattern that applies, budget per meal, equipment and special diets",
+      "Ask about the group's food customs and what comes back uneaten"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Analyze average energy, sodium, saturated fat and vegetable groups",
+      "Mark repeats, texture and color",
+      "Follow leftovers from cook to reuse"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the fewest recipes that solve the most failures",
+      "Reprice each",
+      "Write diet extensions for texture-modified and allergen-free meals"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Take it to the food service manager",
+      "Adjust for what the cooks say cannot be done at volume"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-8",
+   "name": "Kitchen Sanitation Walkthrough",
+   "summary": "You inspect a working kitchen with its manager, rank what fails by risk and return to verify the corrections.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use the local Food Code inspection form",
+      "Calibrate a thermometer in ice water",
+      "Wash hands, cover hair and follow the kitchen's rules"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Measure holding and cooling temperatures",
+      "Test sanitizer strength",
+      "Look at raw storage, date marks, allergen tools, hand sinks and pests"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Separate priority items that can cause illness from repairs",
+      "Watch at least one be corrected before you leave"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Check again in a week",
+      "Write a cooling log or training step for the fault that came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-9",
+   "name": "Food Bias Self Audit",
+   "summary": "You track your own food judgments for three weeks and show how you kept one of them out of a plan for someone else.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Write quick reactions to white rice, fast food, meat, fasting, supplements and large bodies",
+      "Mark where each belief came from"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Find evidence against your strongest one",
+      "Talk with someone who eats differently and listen"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Review a practice care plan for words such as \"good,\" \"clean\" or \"noncompliant\"",
+      "Replace foods you like with foods the client named"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring the before and after to a preceptor or instructor",
+      "Say what cue will warn you next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-10",
+   "name": "Scope and Ethics Scenario Board",
+   "summary": "You rule on twelve scenarios about credentials, conflicts and limits using the profession's code of ethics and your state's law.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the scope and standards of practice and code of ethics for nutrition professionals",
+      "Look up your state's licensure or title rules"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Work cases such as selling supplements, a coach writing a kidney diet, a friend's lab results and a gift from a formula maker",
+      "Cite the clause"
+     ]
+    },
+    {
+     "name": "Draw the line",
+     "do": [
+      "Write what a graduate without the credential may teach and where they must stop",
+      "Name the person each case would be referred to"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an ethics instructor or dietitian challenge four",
+      "Change any answer that rested on good intentions alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nutrition-080-11",
+   "name": "Special Diet Tray Line Help Sheet",
+   "summary": "You make a tray-check sheet for a care home or teaching kitchen that catches wrong textures, allergens and diets before the cart leaves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "With permission, follow one meal's tickets from diet order to tray",
+      "Count mismatches without recording names"
+     ]
+    },
+    {
+     "name": "Learn the diets",
+     "do": [
+      "Match IDDSI levels, thickened drinks, consistent carbohydrate, renal and allergy orders with what the plate should show",
+      "Photograph one correct example of each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put the four most common errors in the order a checker's eye moves",
+      "Add who must be called when ticket and tray disagree"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Get the dietitian's approval before anyone uses it",
+      "Have staff use it beside their usual check for ten meals",
+      "Compare errors caught and seconds added"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nutrition",
+     "rung": 80,
+     "can_dos": [
+      "nutrition-80-hands-1",
+      "nutrition-80-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

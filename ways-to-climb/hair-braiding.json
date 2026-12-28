@@ -1,0 +1,554 @@
+{
+ "ladder": "hair-braiding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hair-braiding-hair-care-tools-and-a-first-braid-2",
+   "name": "First Braid Bootcamp",
+   "summary": "A learner learns the three-strand braid in steps, first on three fat cords in different colors, then on a practice head's ponytail, until they can braid from start to tie with no help. They also put their own hair into one simple style alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the pattern on cords",
+     "do": [
+      "Keep a grown-up nearby",
+      "Tie three thick cords or strips of cloth in different colors to a chair back",
+      "Cross the right strand over the middle, then the left over the middle, saying the pattern out loud",
+      "Braid to the end three times, pulling evenly so the braid stays flat"
+     ]
+    },
+    {
+     "name": "Move to the practice head",
+     "do": [
+      "Brush a practice head's or long-haired doll's hair and gather it into a ponytail with one covered tie",
+      "Split the ponytail into three even parts and braid down to the ends",
+      "Finish with a covered tie and check that the braid does not fall apart when shaken gently",
+      "Undo it and repeat until you have made five braids on five different days"
+     ]
+    },
+    {
+     "name": "Show the braid and your own style",
+     "do": [
+      "Braid the practice head's ponytail from start to tie while a family member watches without helping",
+      "Put your own hair into a simple style that suits it, such as a ponytail, a puff or a single braid, by yourself",
+      "Point out one thing that got better between your first braid and this one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-hands-1",
+      "cosmetology-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-hair-care-tools-and-a-first-braid-3",
+   "name": "The Gentle Detangle Pact",
+   "summary": "For a few weeks a child takes over detangling their own hair the gentle way, from the ends up, on the days that suit their hair, and washes their hands and tools each time. A parent hands the job over for good at the end if the learner has kept it up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the gentle way",
+     "do": [
+      "Watch a parent detangle one section of your hair from the ends up with a wide-tooth comb or fingers",
+      "Do the next section yourself, holding the hair above the knot so it does not pull",
+      "Agree with your parent which days and what time fit your kind of hair, and write them on a chart"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the routine",
+     "do": [
+      "Wash your hands with soap before and after doing your hair",
+      "Detangle section by section from the ends up, stopping to work a knot loose instead of yanking it",
+      "Rinse your comb or brush afterwards and tick the chart"
+     ]
+    },
+    {
+     "name": "Take over the job",
+     "do": [
+      "Detangle your whole head while a parent watches and does not step in",
+      "Show your clean comb and brush and say why you keep them to yourself",
+      "Show the chart and agree with your parent that this job is now yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-1",
+      "hair-braiding-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-1",
+      "cosmetology-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-hands-2",
+      "cosmetology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-hair-care-tools-and-a-first-braid-4",
+   "name": "Doll Hair Rescue",
+   "summary": "A learner rescues well-loved dolls with matted hair, their own or a younger child's, by patiently detangling each one from the ends up and finishing it with a ponytail or a neat three-strand braid. The dolls go back to their owner or on to another family looking cared for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and detangle",
+     "do": [
+      "Ask a younger sibling, cousin or neighbor child whether you may fix their dolls' hair, and take only the ones they agree to",
+      "Dampen each doll's hair with a little water and work from the ends up with a wide-tooth comb",
+      "Hold the hair near the doll's head while you comb so it does not pull out"
+     ]
+    },
+    {
+     "name": "Style and return",
+     "do": [
+      "Brush each doll's hair smooth and gather it into a ponytail with one covered tie",
+      "Give at least two dolls a three-strand braid from start to tie",
+      "Hand the dolls back, or pass them on with your parent's help, and show the owner how to comb from the ends up",
+      "Rinse the combs you used and put everything away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-1",
+      "hair-braiding-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 5,
+     "can_dos": [
+      "cosmetology-05-hands-1",
+      "cosmetology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-parts-and-french-and-dutch-braids-1",
+   "name": "Wash Day Captain",
+   "summary": "A learner takes charge of their own wash day from start to finish: wash, condition, rinse, detangle, and clean and put away every tool. After a few wash days with a parent stepping back a little more each time, the learner runs one fully alone and ends with hair ready to braid.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the wash day",
+     "do": [
+      "Ask the grown-up who knows your hair best how often it should be washed and what it needs",
+      "Write your steps in order on a card: wash, condition, rinse, detangle, clean up",
+      "Set out your products, towel, wide-tooth comb and clips before you start"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run two wash days with backup",
+     "do": [
+      "Wash your scalp with your fingertips, not your nails, and rinse until the water runs clear",
+      "Work conditioner through, then detangle in sections from the ends up with a wide-tooth comb or fingers",
+      "Ask your parent to check for missed tangles and leftover product, and fix what they find"
+     ]
+    },
+    {
+     "name": "Run one alone",
+     "do": [
+      "Do the whole wash day from your card with no reminders",
+      "Pull the hair out of your comb and brush, wash them and put every tool and product away",
+      "Show a parent hair that a comb passes through from root to end, ready to braid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-hands-3",
+      "hair-braiding-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 0,
+     "can_dos": [
+      "cosmetology-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-hands-2",
+      "cosmetology-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "hair-braiding",
+     "rung": "hair-care-tools-and-a-first-braid",
+     "can_dos": [
+      "hair-braiding-1-hands-1",
+      "hair-braiding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-parts-and-french-and-dutch-braids-2",
+   "name": "French and Dutch Weekend",
+   "summary": "One weekend, one practice head, two braids. A learner learns the French braid, crossing over, and the Dutch braid, crossing under, and keeps trying until each runs evenly down to the nape and is finished with a covered tie.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Crack the French braid",
+     "do": [
+      "Keep a grown-up nearby",
+      "Start a three-strand braid at the crown of a practice head, crossing each strand over the middle",
+      "Before each cross, pick up a thin, even slice of loose hair from that side and add it in",
+      "Carry on to the nape, braid the tail and finish with a covered tie",
+      "Take a photo, undo it and try again until both sides look even"
+     ]
+    },
+    {
+     "name": "Crack the Dutch braid",
+     "do": [
+      "Start again at the crown, this time crossing each strand under the middle",
+      "Add even slices from each side as before and watch the braid stand up from the head",
+      "Finish at the nape with a covered tie and photograph each try"
+     ]
+    },
+    {
+     "name": "Show both",
+     "do": [
+      "Part the practice head down the middle and make a French braid on one side and a Dutch braid on the other",
+      "Show a family member and explain the one move that makes them different",
+      "Line up your photos from first try to last and pick out what improved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-parts-and-french-and-dutch-braids-3",
+   "name": "Too Tight Detective",
+   "summary": "A learner builds a model of a hair follicle under the skin and a warning-signs card that shows how to tell when a braid is too tight. They use both to teach the family why a strand can be shaped but not healed, and why tight styles worn too long can cause lasting hair loss.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out how hair grows",
+     "do": [
+      "Read a library book or a health service's page about hair, follicles and the hair loss called traction alopecia",
+      "Write down the difference between the living follicle under the skin and the strand above it",
+      "List the signs that a style is too tight: pain, stinging, skin pulled up into little tents, and broken hairs at the hairline"
+     ]
+    },
+    {
+     "name": "Build the model and the card",
+     "do": [
+      "Make a cut-away model of skin with a follicle and a hair from clay, card or a foam block and a pipe cleaner",
+      "Show on the model what steady pulling does to the follicle over time",
+      "Make a pocket card of the too-tight signs with a drawing for each"
+     ]
+    },
+    {
+     "name": "Teach the family",
+     "do": [
+      "Use the model to explain why hair can be shaped but not healed",
+      "Go through the warning-signs card and say what to do when someone feels one: loosen it or take it out",
+      "Keep the card in your hair kit and promise to ask does that feel too tight whenever you braid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-head-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-parts-and-french-and-dutch-braids-4",
+   "name": "Two Weeks of Straight Parts",
+   "summary": "A learner practices one center part and two side braids every day for two weeks on a practice head or their own hair, taking a photo each day. The photo strip at the end shows the part getting straighter and the braids firm but loose at the hairline.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the part",
+     "do": [
+      "Keep a grown-up nearby",
+      "Rest the tail of a rattail comb at the middle of the hairline and draw it straight back to the crown in one smooth line",
+      "Clip one side out of the way and check the part from above or in a second mirror",
+      "Redo it until the line of scalp is straight and no hairs cross over"
+     ]
+    },
+    {
+     "name": "Keep it up for two weeks",
+     "do": [
+      "Each day, make the part and a three-strand braid on each side",
+      "Slide a fingertip under each braid at the hairline to check it is not pulling",
+      "Take one photo from the top or back each day",
+      "Pull the hair from your comb, rinse it and put your tools away after every session"
+     ]
+    },
+    {
+     "name": "Show the photo strip",
+     "do": [
+      "Line up your photos in order and pick your straightest part",
+      "Make the part and both braids live for a family member",
+      "Show that the braids hold when shaken and still feel loose at the hairline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "parts-and-french-and-dutch-braids",
+     "can_dos": [
+      "hair-braiding-2-hands-1",
+      "hair-braiding-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 10,
+     "can_dos": [
+      "cosmetology-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-fishtails-cornrows-and-twists-3",
+   "name": "Cornrow and Twist Weeks",
+   "summary": "For a few weeks a child practices on a practice head, a row of straight-back cornrows one session and a set of two-strand twists the next, working toward even sections and a loose hairline.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Section evenly",
+     "do": [
+      "Keep a grown-up nearby",
+      "Part the practice head into straight rows from front to back with the tail of a rattail comb, clipping each row aside",
+      "Check the rows by eye from above and fix any that are wider than the rest"
+     ]
+    },
+    {
+     "name": "Practice most days",
+     "do": [
+      "Cornrow one or two rows each session, picking up even amounts of hair as you go",
+      "On other days, split sections into two-strand twists of the same size",
+      "Slide a fingertip under each row at the hairline to check it is loose, and take a photo each session"
+     ]
+    },
+    {
+     "name": "Show the photos",
+     "do": [
+      "Line up the photos and point out where sections became more even",
+      "Wash your hands and clean the tools after every session"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "fishtails-cornrows-and-twists",
+     "can_dos": [
+      "hair-braiding-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "cosmetology",
+     "rung": 30,
+     "can_dos": [
+      "cosmetology-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-fishtails-cornrows-and-twists-4",
+   "name": "Fishtail and Cornrow Sign-off",
+   "summary": "A learner shows a mentor or experienced family braider a fishtail braid, a row of straight-back cornrows and a set of two-strand twists on a practice head, each section the same size and the hairline loose.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Practice the fishtail, crossing a thin piece from the outside of each half to the other half",
+      "Set out your own comb, clips and covered ties on a clean towel"
+     ]
+    },
+    {
+     "name": "Braid in front of the mentor",
+     "do": [
+      "Make a fishtail braid from start to tie",
+      "Section and braid a row of straight-back cornrows",
+      "Twist a set of two-strand twists of the same size"
+     ]
+    },
+    {
+     "name": "Check together",
+     "do": [
+      "Ask the mentor to check the section sizes and the hairline",
+      "Take the styles down gently, clean the tools and put them away"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "fishtails-cornrows-and-twists",
+     "can_dos": [
+      "hair-braiding-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-fishtails-cornrows-and-twists-6",
+   "name": "A Shed Hair Under the Lens",
+   "summary": "Study shed hairs from willing family members with a strong lens and explain what porosity and curl mean for braiding.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask permission",
+      "Take shed hairs from a clean brush",
+      "Tape each to white card with its curl left alone",
+      "Keep them nameless"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Use a hand lens or school microscope",
+      "Draw round, oval or flat shape and any raised or worn cuticle",
+      "Mark the cortex on a diagram, since you may not see it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Mist a small curl with water",
+      "Time how fast it takes the drop in",
+      "Learn why the popular floating-hair test is a poor one, since oil and air change it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say why coils let scalp oil travel less far and often need more moisture",
+      "Say why tucked ends are called protective",
+      "Have someone who braids correct your card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "fishtails-cornrows-and-twists",
+     "can_dos": [
+      "hair-braiding-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hair-braiding-fishtails-cornrows-and-twists-7",
+   "name": "Chart the Rows Before Parting",
+   "summary": "Draw a cornrow plan for a practice head, part it to match and braid six straight-back rows of equal width.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Chart",
+     "do": [
+      "Trace the head shape from above on paper",
+      "Mark hairline, crown and nape",
+      "Draw six rows with the same width at front and widest point"
+     ]
+    },
+    {
+     "name": "Part",
+     "do": [
+      "Use a rat-tail comb flat against the practice head",
+      "Line up with nose and ears",
+      "Clip each section",
+      "Stand back and fix any curve"
+     ]
+    },
+    {
+     "name": "Braid",
+     "do": [
+      "Start with three small strands",
+      "Add a thin pick-up from beneath at each pass",
+      "Keep your hands close to the head and the hairline loose"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare row widths at three points with a strip of paper",
+      "Photograph it from above",
+      "Ask a braider which row drifts and redo that one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hair-braiding",
+     "rung": "fishtails-cornrows-and-twists",
+     "can_dos": [
+      "hair-braiding-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

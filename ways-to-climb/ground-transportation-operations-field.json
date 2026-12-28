@@ -1,0 +1,1732 @@
+{
+ "ladder": "ground-transportation-operations-field",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ground-transportation-operations-field-000-6",
+   "name": "Click, Tug, Low and Snug",
+   "summary": "Buckle your own belt or harness the same way ten rides in a row and let an adult check it before the car moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Buckle",
+     "do": [
+      "Sit with your back against the seat",
+      "Pull the belt out slowly",
+      "Push the tongue in until you hear the click"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Slide the lap part low on your hips",
+      "Put the shoulder part on your chest and not your neck",
+      "Pull out the slack with coat off"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Tug the belt and look for twists",
+      "Keep your child in the harness or booster their height, weight and seat maker call for",
+      "Start only after the click"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say why the car does not roll until everybody is buckled",
+      "Count ten good clicks on a paper road"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 0,
+     "can_dos": [
+      "ground-transportation-operations-field-00-hands-1",
+      "ground-transportation-operations-field-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-000-7",
+   "name": "Teddy Rides Buckled Too",
+   "summary": "Make a cardboard car for a stuffed animal and act out a calm, buckled ride to a pretend place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Sit in a big box",
+      "Help a grown-up tape a wide paper strip across Teddy as a belt",
+      "Pat it and say, click"
+     ]
+    },
+    {
+     "name": "Ride",
+     "do": [
+      "Hum like an engine",
+      "Keep Teddy's back on the seat",
+      "Stop the car if Teddy stands up"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk to the real car with your grown-up",
+      "Point to your own belt",
+      "Say, belt on, then go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 0,
+     "can_dos": [
+      "ground-transportation-operations-field-00-head-1",
+      "ground-transportation-operations-field-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-000-8",
+   "name": "Red Light Quiet Voices",
+   "summary": "Practice the calm riding game on short trips until sitting back and using a quiet voice feels normal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Tell them the trip rule before the car moves",
+      "Keep hard or heavy toys out of reach",
+      "Play the game only while they stay buckled"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ride",
+     "do": [
+      "Keep your back on the seat",
+      "Whisper when you see a red light",
+      "Keep hands, feet and soft toys to yourself"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Finish five short rides with bottom down and belt on",
+      "Say what to do if the belt comes loose, which is tell the driver and wait for the car to stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 0,
+     "can_dos": [
+      "ground-transportation-operations-field-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-000-9",
+   "name": "Every Trip, Even Next Door",
+   "summary": "Be the family's belt caller for two weeks and find out whether short trips are treated like long ones.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a grown-up why bodies keep moving when a car stops fast",
+      "Push a toy on a rolling book and stop the book",
+      "Put a ribbon on the toy and try again"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Ask, belts, before each trip",
+      "Look at front and back seats",
+      "Wait for every person to answer"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Color one square for each trip with all belts on",
+      "Use a special line for trips under five minutes",
+      "Show your family any empty square"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Tell a visitor the rule before a ride without sounding bossy",
+      "Ask your family what they will do on the next short trip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 0,
+     "can_dos": [
+      "ground-transportation-operations-field-00-head-1",
+      "ground-transportation-operations-field-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-010-9",
+   "name": "Bus Stop Helper Words",
+   "summary": "Help younger children at your stop remember the bus rules kindly for three weeks, with an adult in charge.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the bus adult's rules",
+      "Choose three reminders, such as one big line, wait for the signal, and leave dropped things",
+      "Practice saying them gently"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Stand where the adult puts you",
+      "Model the line and handrail",
+      "Say what to do and not just no"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Notice which rule gets missed when it rains or people are late",
+      "Ask the adult to change the waiting line if needed"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hear a younger child explain one rule to you",
+      "Let the adult tell you if your voice helped or bossed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 10,
+     "can_dos": [
+      "ground-transportation-operations-field-10-heart-1",
+      "ground-transportation-operations-field-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-020-6",
+   "name": "Hours on the Clock Puzzle",
+   "summary": "Lay out a truck driver's working day under current hours-of-service rules and find where fatigue could still win.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With an adult, find the current federal rules for a property-carrying driver",
+      "Copy driving, duty, break and off-duty limits with the date"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make strips for driving, loading, waiting and sleep",
+      "Place them on a 24-hour line",
+      "Test one legal day and one that breaks a rule"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Add a poor night of sleep, medicine and a delay at a dock",
+      "Mark where a legal driver should still stop"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain to a family member why a drowsy driver cannot beat it with loud music",
+      "Name the inspection work that also counts as duty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 20,
+     "can_dos": [
+      "ground-transportation-operations-field-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-020-7",
+   "name": "License for Every Seat",
+   "summary": "Build an information table for a career event that matches driving jobs with the vehicle, license, exams and hard parts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Compare long-haul, local freight, delivery, school bus, transit bus and shuttle",
+      "Look up weight and passenger limits for each license class",
+      "Note medical exam and endorsements"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent or teacher, interview two drivers about inspection, hours and home life",
+      "Get permission before you write a name"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Use one card for each job with a vehicle photo or drawing, usual shift and a common wrong idea",
+      "Leave blanks where states differ"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have visitors sort six vehicles by license",
+      "Correct cards that mislead them",
+      "Ask a trainer to check the final set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 20,
+     "can_dos": [
+      "ground-transportation-operations-field-20-head-1",
+      "ground-transportation-operations-field-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-6",
+   "name": "Near Miss in Three Layers",
+   "summary": "Investigate one near miss through driver action, work conditions and company decisions, then prove that the fix reached the road.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Preserve camera, vehicle, route, schedule, repair and hours data",
+      "Speak with people soon",
+      "Make a minute-by-minute line"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare speed and sight with distance",
+      "Check vision, workload, training, maintenance and pressure",
+      "Look for facts that defeat your favorite cause"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Choose one action at each layer",
+      "Give it an owner and date",
+      "Protect names while sharing the lesson"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Visit after a month",
+      "Check whether route, repair or schedule truly changed",
+      "Watch for the same event, not just completed forms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-8",
+   "name": "Camera Clip Triage Table",
+   "summary": "Review one month of driver-assistance and camera alerts and coach only events that show real risk or a real strength.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write privacy, access and retention rules with drivers",
+      "Name serious events, useful near events and noise",
+      "Include camera angle and system limits"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have two people score fifty events without seeing the driver's name",
+      "Compare",
+      "Look for heavy traffic, false objects and route differences"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Play enough before and after the alert",
+      "Ask what the driver saw",
+      "Agree on one cue and one check, or change the route or equipment"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare repeated critical behavior per thousand miles before and after",
+      "Report how many alerts were wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-hands-2",
+      "ground-transportation-operations-field-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-6",
+   "name": "Safety Score Under a Microscope",
+   "summary": "Rebuild a carrier's federal safety picture from source records and show which facts can improve it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the current federal method for inspections, crashes, driver, vehicle, hours and other categories",
+      "Note dates, exposure and severity"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Match thirty records with roadside reports and carrier files",
+      "Find wrong carrier, vehicle or duplicate entries",
+      "Use the legal correction process"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Compare depots, vehicle types, routes and time",
+      "Separate a bad score from true risk and a good score from few inspections"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Present one maintenance, one hours and one training action",
+      "Forecast what will change first",
+      "Check after three months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-9",
+   "name": "No-Fear Defect Week",
+   "summary": "Raise useful driver reports by proving for several weeks that a stopped trip leads to repair and not punishment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Ask drivers unsigned what happens after a report",
+      "Compare defects found by drivers, mechanics and roadside officers",
+      "Listen at shift change"
+     ]
+    },
+    {
+     "name": "Promise",
+     "do": [
+      "Agree on no punishment for an honest report",
+      "Separate reckless acts through a fair process",
+      "Train every dispatcher to say, park it"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Post the oldest report first",
+      "Call the driver after repair",
+      "Cover pay or duty changes openly under company policy"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Look for more useful reports and fewer repeat defects",
+      "Survey fear again",
+      "Have the general manager answer the worst comment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-heart-1",
+      "ground-transportation-operations-field-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-6",
+   "name": "Late Route Money Map",
+   "summary": "Build one plan for several depots that shows how service, safety and cost pull on each other before money is moved.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose useful trips, on-time service, harm, legal hours, vehicle time and full cost",
+      "Use the same rules at every depot"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Compare more vehicles, new stops, wider schedules, maintenance and shifts",
+      "Show the slow or poor area a single average hides"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Ask a supervisor, driver and customer group to test the plan",
+      "Protect safety and rest limits before savings"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run the choice for a season",
+      "Compare forecast and result by depot",
+      "Explain one trade-off you were wrong about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-7",
+   "name": "Three Supervisors, One Standard",
+   "summary": "Lead operations through depot supervisors by agreeing results and stop rules while leaving each site to solve its local problem.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use one page for safety, service, people, cost and escalation",
+      "Ask each supervisor to defend a local difference"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Visit on a hard shift and watch their decisions",
+      "Ask what they missed",
+      "Agree on one action",
+      "Do not take over the radio unless danger requires it"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Move vehicles, mechanics or money only after seeing the need",
+      "Share one good method and one failed one each month"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare depots' trends and turnover",
+      "Ask drivers if standards match",
+      "Let one supervisor lead the full review without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-hands-1",
+      "ground-transportation-operations-field-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-8",
+   "name": "Driver to Supervisor Bench",
+   "summary": "Build a route that prepares drivers for supervisor work through trial shifts, coaching and hard decisions, not only seniority.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Invite applications",
+      "Use scenario, driving record, peer view and interview with the same scoring",
+      "Tell those not chosen what to build"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Rotate dispatch, safety, maintenance, payroll and customer work",
+      "Use late vehicle, tired driver and discipline cases",
+      "Assign a coach"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Let them lead a small shift with real stop power",
+      "Watch how they hear bad news",
+      "Give another chance at one weak area"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare readiness reviews and first-year results",
+      "Ask their crew",
+      "Change selection if it favors only people already known"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-hands-2",
+      "ground-transportation-operations-field-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-9",
+   "name": "Bad First Winter Mentor",
+   "summary": "Mentor a new depot manager through a hard first year without rescuing them from decisions or leaving them alone with danger.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Name the three decisions they own now, two they must share and any that stop at once",
+      "Meet weekly in the first quarter"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Walk the depot at shift change and bad weather",
+      "Ask for facts, options and choice",
+      "Tell them early if they are losing trust"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Help prepare one budget, serious incident and performance talk",
+      "Let them lead",
+      "Stand with them when a right decision costs service"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Review staff, safety, service and their own workload at six and twelve months",
+      "Ask what your help got in the way of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-heart-1",
+      "ground-transportation-operations-field-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-6",
+   "name": "Human Factors for a New Operation",
+   "summary": "Review transport-safety research at master's depth and use it to shape one new service whose hazards are not yet fully known.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Define people, vehicle, roads, automation and harm",
+      "Search human factors, fatigue, exposure and implementation studies",
+      "Include results that disagree"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Grade sample, method, funding, setting and effect",
+      "Ask what a crash-free pilot is too short to show",
+      "Get a researcher to review"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Write design choices, limits and unknowns beside the evidence",
+      "Plan data and stop thresholds before launch"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend it to drivers, engineers and a public panel",
+      "Change what evidence cannot support",
+      "Publish the uncertainty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-9",
+   "name": "Safety Chiefs' Case School",
+   "summary": "Teach leaders to run safe transport by having them investigate, decide, face workers and revisit the result of real cases.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Collect cases across freight, school and transit",
+      "Include success, near miss and serious harm",
+      "Remove private facts and get permission"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Assign driver, mechanic, chief, regulator and family roles",
+      "Compare options before outcome",
+      "Bring a worker affected by the decision where it is right to do so"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have each leader fix one real risk at home",
+      "Pair them for a surprise visit",
+      "Make them publish a result and failure"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare the risk and reporting six months later",
+      "Have graduates teach the next case",
+      "Close teaching that changes no practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-hands-2",
+      "ground-transportation-operations-field-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-10",
+   "name": "Whole Network Safety Trial",
+   "summary": "Lead a controlled trial of one safety change across a carrier or public network and spread it only as far as the evidence reaches.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Choose a harm, change and comparison sites",
+      "Set exposure, sample, cost, side effects and stop rule with a researcher and workers"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Train and check use",
+      "Visit control and trial sites",
+      "Include night, poor weather and hard routes",
+      "Keep rules steady until the review"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare rate and severity, not only event count",
+      "Test other explanations",
+      "Publish poor sites and incomplete data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Adopt, limit or stop",
+      "Repeat in a second network",
+      "Train its leaders and return a year later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-hands-1",
+      "ground-transportation-operations-field-100-head-1",
+      "ground-transportation-operations-field-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-11",
+   "name": "Last Decision Belongs to Safety",
+   "summary": "Practice the top safety decision with your leadership group each quarter until service, politics and money cannot quietly outrank people.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring one real choice with worker, rider, public and financial effects",
+      "Let someone outside your team write the strongest objection"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Name what is known, unknown and too dangerous",
+      "Hear the lowest-power person first",
+      "Record the decision before discussing publicity"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Check who carried the cost or risk",
+      "Correct it",
+      "Revisit after new facts even when it makes you look wrong"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish eight decisions over two years",
+      "Have an outside panel rate reasoning and results",
+      "Hand the chair to a prepared successor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-heart-1",
+      "ground-transportation-operations-field-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-000-11",
+   "name": "Clay Rider, Sudden Stop",
+   "summary": "You send a clay rider down a ramp in a toy truck and see what a belt does when the truck stops and the rider does not.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the rider",
+     "do": [
+      "Shape a small clay person who sits on the truck without being stuck down",
+      "Lean a tray on two books as the ramp"
+     ]
+    },
+    {
+     "name": "Crash one",
+     "do": [
+      "Put a heavy book at the bottom and let the truck roll",
+      "Look where the rider lands and say what kept going"
+     ]
+    },
+    {
+     "name": "Belt up",
+     "do": [
+      "Tie a wide ribbon across the rider's hips and chest and roll again",
+      "Try a thin thread too and look at the mark it leaves in the clay"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Say why a belt is wide and why it goes on for short trips too",
+      "Show your next ride's driver that you remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 0,
+     "can_dos": [
+      "ground-transportation-operations-field-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-010-10",
+   "name": "Mitten Under the Bus",
+   "summary": "Your family acts out what to do when something you love drops near a school bus.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the bus",
+     "do": [
+      "Line up chairs as a bus on the living room floor and give the driver a paper stop sign",
+      "Mark a wide danger zone around it with yarn"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Drop it",
+     "do": [
+      "Let a mitten fall by the front wheel",
+      "Freeze, leave it and step back to where the driver's face can be seen"
+     ]
+    },
+    {
+     "name": "Tell the driver",
+     "do": [
+      "Call or wave and wait for their answer",
+      "Practice what to do if they do not hear"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Let the learner be the driver who cannot see a crouching person",
+      "Say together why no mitten is worth a reach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 10,
+     "can_dos": [
+      "ground-transportation-operations-field-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-010-11",
+   "name": "The Truck's Sneaky Back Wheels",
+   "summary": "You roll a toy truck around a paper corner and find out how much its back wheels cut inside the front ones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ink the wheels",
+     "do": [
+      "Dab washable paint on one front and one rear wheel of a long toy truck",
+      "Tape down a large paper street corner"
+     ]
+    },
+    {
+     "name": "Turn it",
+     "do": [
+      "Steer the front around the curb line",
+      "Look at the two tracks and measure the widest gap"
+     ]
+    },
+    {
+     "name": "Stand someone there",
+     "do": [
+      "Put a toy person on the curb and one a big step back",
+      "Turn again and see who gets touched"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Draw the hidden squeeze space beside a turning truck or bus",
+      "Tell a friend where to wait at a corner and why the driver cannot see them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 10,
+     "can_dos": [
+      "ground-transportation-operations-field-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-010-12",
+   "name": "Tabletop Town, Who Goes First",
+   "summary": "You build a paper town and solve twelve crossroads puzzles as a toy bike rider among cars, buses and trucks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the town",
+     "do": [
+      "Include a four-way stop, a traffic light, a driveway, a bus stop and a right-turn lane",
+      "Look up your state's bike rules with a parent"
+     ]
+    },
+    {
+     "name": "Write twelve moments",
+     "do": [
+      "Add a door opening, a truck signaling right and a car that waves you on",
+      "Put the answer on the back"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Say lane, signal, look and go or wait for each",
+      "Move the toys to prove it"
+     ]
+    },
+    {
+     "name": "Test an adult",
+     "do": [
+      "See which three they miss",
+      "Agree which of your real streets a rider your age should not use yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 10,
+     "can_dos": [
+      "ground-transportation-operations-field-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-010-13",
+   "name": "Say It Like a Friend",
+   "summary": "You turn bossy bus-stop warnings into kind ones and try them on your family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the bossy ones",
+     "do": [
+      "Write six, such as get back, don't run and you'll get squashed",
+      "Ask how each makes a small child feel"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Use a name, a true reason and something to do",
+      "Try come stand by me so the driver can see us"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Have a parent play a wiggly five-year-old who argues",
+      "Stay calm for three tries and then fetch an adult"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Pick your two",
+     "do": [
+      "Learn them by heart",
+      "Have your parent tell you after a week how your voice sounds with younger children"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 10,
+     "can_dos": [
+      "ground-transportation-operations-field-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-020-8",
+   "name": "Kitchen Table Driver Interview",
+   "summary": "You and a parent talk with a driver your family already knows and write up what one working day really asks of them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a relative, neighbor or friend who drives a bus, truck, van or shuttle",
+      "Write eight questions on license, inspection, sleep, breaks and hard passengers"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Talk with your parent there",
+      "Let them draw their day as a clock and mark when they are most tired"
+     ]
+    },
+    {
+     "name": "Look it up",
+     "do": [
+      "Find one rule they mentioned, such as hours or inspections, and check it",
+      "Ask again if it does not match"
+     ]
+    },
+    {
+     "name": "Thank them",
+     "do": [
+      "Send a one-page story of their day for them to correct",
+      "Tell your family one thing passengers do that helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 20,
+     "can_dos": [
+      "ground-transportation-operations-field-20-heart-1",
+      "ground-transportation-operations-field-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-12",
+   "name": "One Theory Module, Fully Built",
+   "summary": "You write one classroom unit of the federal entry-level driver curriculum so that another trainer could teach it tomorrow.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a listed theory topic such as visual search, fatigue or railroad crossings",
+      "Write three things a trainee must do to show they know it"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Plan ten minutes of input, a table exercise and a case",
+      "Prepare a test whose wrong answers each reveal a certain mistake"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Teach it to two colleagues in a classroom",
+      "Mark where they stopped writing or asked the same question"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Set the pass mark and what happens below it",
+      "File it with version, date and author for the training records"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-13",
+   "name": "Minute Zero Timeline",
+   "summary": "You rebuild a crash second by second from published investigation data and find the last moment when each party could have changed it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick a report",
+     "do": [
+      "Use a finished National Transportation Safety Board highway investigation",
+      "Read the facts before the probable cause"
+     ]
+    },
+    {
+     "name": "Build the line",
+     "do": [
+      "Place speed, braking, warnings, sleep history and road signs along one scale",
+      "Use a separate row for driver, vehicle, road and company"
+     ]
+    },
+    {
+     "name": "Ask further back",
+     "do": [
+      "Move from the last ten seconds to the last ten weeks",
+      "Mark training, schedule and maintenance choices"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write your causes and then read theirs",
+      "Explain the biggest difference to a safety colleague"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-14",
+   "name": "Three Trainers, One Scorecard",
+   "summary": "You bring three trainers together weekly to score the same recorded backing maneuver until a trainee would get the same grade from each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the sheet",
+     "do": [
+      "Use your state's skills test categories",
+      "Define pull-up, encroachment and get-out-and-look in one line each"
+     ]
+    },
+    {
+     "name": "Score apart",
+     "do": [
+      "Watch the same clip once and write without talking",
+      "Compare point by point"
+     ]
+    },
+    {
+     "name": "Fix the words",
+     "do": [
+      "Rewrite any line where you differ twice",
+      "Keep three clips as standards for clear pass, clear fail and borderline"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Track agreement for a month and reach nine in ten",
+      "Give new trainers the set before they grade anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-hands-1",
+      "ground-transportation-operations-field-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-070-15",
+   "name": "Red Pen on the Warning Letter",
+   "summary": "You rewrite six harsh letters to drivers so that each states the event, the risk and the help, and shames nobody.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather six",
+     "do": [
+      "Use old ones with names removed or write them from memory",
+      "Underline words such as careless and unacceptable"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Put date, facts and what could have happened in three lines",
+      "Ask the driver for their account before naming a cause"
+     ]
+    },
+    {
+     "name": "Add the way back",
+     "do": [
+      "Set one thing to practice, who helps and when it closes",
+      "Keep any discipline factual and in line with policy"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two drivers say what they would feel and do after reading each",
+      "Offer the best as the new template"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 70,
+     "can_dos": [
+      "ground-transportation-operations-field-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-12",
+   "name": "Lane-Keeping Rule Card",
+   "summary": "You read the maker's limits for one driver-assistance system and write the plain rules your drivers would need before it is switched on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the limits",
+     "do": [
+      "List speeds, weather, lane markings and sensor dirt that defeat it",
+      "Separate a warning from a system that steers or brakes"
+     ]
+    },
+    {
+     "name": "Write the rules",
+     "do": [
+      "Say when it is used, never used and who stays responsible",
+      "Add what to do after a false brake event"
+     ]
+    },
+    {
+     "name": "Try them on paper",
+     "do": [
+      "Give six drivers ten situations at a table",
+      "Fix any rule that got two answers"
+     ]
+    },
+    {
+     "name": "Plan the watch",
+     "do": [
+      "Choose what you will count, how long and what result ends the trial",
+      "Have legal, maintenance and a driver sign the draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-13",
+   "name": "Did the Program Really Work",
+   "summary": "You test whether last year's safety program cut crashes or whether luck did, using your own fleet's numbers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the measure",
+     "do": [
+      "Use crashes per million miles and not raw counts",
+      "Define what counts and hold that steady across the years"
+     ]
+    },
+    {
+     "name": "Look for the trap",
+     "do": [
+      "Check whether you chose the worst depot, which would likely have improved anyway",
+      "Compare it with a similar depot that had no program"
+     ]
+    },
+    {
+     "name": "Show the doubt",
+     "do": [
+      "Plot at least 24 months with a range around each rate",
+      "Say how many crashes would have to vanish before you could be sure"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell leaders proven, promising or no evidence",
+      "Propose the next trial with a comparison built in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-14",
+   "name": "Driver Files Before the Auditor",
+   "summary": "You run a mock audit of twenty driver qualification files and fix the weakness that let gaps appear.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the list",
+     "do": [
+      "Take the required contents from the federal rule, such as application, road test, record checks and medical proof",
+      "Add each item's renewal date"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Sample at random, with permission and privacy rules followed",
+      "Mark missing, late or unsigned"
+     ]
+    },
+    {
+     "name": "Trace the gap",
+     "do": [
+      "Find which handoff or reminder failed",
+      "Separate a paper fault from an unqualified driver and act on the second one at once"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Assign owners and dates",
+      "Sample ten more a month later and show the change to the manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-080-15",
+   "name": "Roster Against the Body Clock",
+   "summary": "You redraw one month of a depot's roster to cut fatigue without adding drivers, and price what it changes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark the risk",
+     "do": [
+      "Color starts before six, quick turnarounds, rotating weeks and long commutes",
+      "Count them for each driver"
+     ]
+    },
+    {
+     "name": "Read the science",
+     "do": [
+      "Use fatigue guidance on forward rotation, recovery nights and the early-morning low",
+      "Note where the law is looser than the science"
+     ]
+    },
+    {
+     "name": "Redraw",
+     "do": [
+      "Move starts, split the unpopular runs fairly and protect days off",
+      "Work out cost and late-route risk"
+     ]
+    },
+    {
+     "name": "Ask the people",
+     "do": [
+      "Show it to drivers and a dispatcher before managers",
+      "Set what near-miss or sick-day number should shift in 90 days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 80,
+     "can_dos": [
+      "ground-transportation-operations-field-80-hands-1",
+      "ground-transportation-operations-field-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-12",
+   "name": "Seven Numbers for Five Depots",
+   "summary": "You cut a crowded monthly report down to seven numbers that let five depots be compared fairly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List every figure now reported and who last acted on it",
+      "Drop any that nobody used in six months"
+     ]
+    },
+    {
+     "name": "Choose seven",
+     "do": [
+      "Cover safety, service, cost and people",
+      "Pair any number that can be gamed with one that would expose it"
+     ]
+    },
+    {
+     "name": "Make it fair",
+     "do": [
+      "Adjust for miles, urban share and fleet age",
+      "Write each definition so two clerks would get the same result"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run old and new side by side for a quarter",
+      "Ask the depot managers which decision changed because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-090-13",
+   "name": "In-Tray Morning Exercise",
+   "summary": "You design a two-hour paper exercise that shows whether a driver is ready to supervise, and prove that it is fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the tray",
+     "do": [
+      "Put fifteen items in it, such as a no-show, a defect, a customer threat, a harassment complaint and a birthday",
+      "Hide one that outranks all of them"
+     ]
+    },
+    {
+     "name": "Set the marking",
+     "do": [
+      "Decide what strong, fair and weak look like for order, safety and tone",
+      "Train two markers on a sample"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Have three good supervisors and three drivers try it",
+      "Check that the scores tell them apart for the right reasons"
+     ]
+    },
+    {
+     "name": "Use it to teach",
+     "do": [
+      "Give each person two strengths and one thing to practice",
+      "Show a senior leader how it feeds the development plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 90,
+     "can_dos": [
+      "ground-transportation-operations-field-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-12",
+   "name": "Evidence Review on Fatigue Sensors",
+   "summary": "You review the published research on in-cab fatigue detection and tell a carrier what is known, what is sold and what is guessed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the question",
+     "do": [
+      "Write population, device type, comparison and outcome before you search",
+      "Publish your rules for including a study"
+     ]
+    },
+    {
+     "name": "Search and grade",
+     "do": [
+      "Record databases, terms and counts",
+      "Rate each study for sample, funding, real roads against simulator, and false alarms"
+     ]
+    },
+    {
+     "name": "Weigh it",
+     "do": [
+      "Separate detecting drowsiness from preventing crashes",
+      "Work out how many alarms a week a typical driver would get"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Give a two-page brief with adopt, trial or wait",
+      "Have a sleep researcher and a driver each write a reply to attach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-transportation-operations-field-100-13",
+   "name": "Control Map for a Driverless Shuttle",
+   "summary": "You run a systems-theoretic hazard analysis on a proposed driverless shuttle and turn it into requirements its maker must meet.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name the losses",
+     "do": [
+      "Start from harm to riders, walkers and workers",
+      "Write the hazards that lead there"
+     ]
+    },
+    {
+     "name": "Draw the controls",
+     "do": [
+      "Map vehicle software, remote operator, dispatcher, maintenance and regulator with every command and feedback",
+      "Mark signals that arrive late or not at all"
+     ]
+    },
+    {
+     "name": "Find unsafe actions",
+     "do": [
+      "Ask what happens when each command is missing, wrong, mistimed or held too long",
+      "Trace each to a cause that design can remove"
+     ]
+    },
+    {
+     "name": "Set requirements",
+     "do": [
+      "Write each so a tester could fail it",
+      "Present them to operators, a disability advocate and engineers, and record any risk nobody will own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-transportation-operations-field",
+     "rung": 100,
+     "can_dos": [
+      "ground-transportation-operations-field-100-hands-1",
+      "ground-transportation-operations-field-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

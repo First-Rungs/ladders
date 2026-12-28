@@ -1,0 +1,279 @@
+{
+ "ladder": "crisis-line-volunteering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-6",
+   "name": "Certified and Case Ready",
+   "summary": "Earn or renew a mental health first aid or gatekeeper certificate and work five new cases with its action plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the full course",
+     "do": [
+      "Check that instructor and certificate are current",
+      "Ask what the course does not qualify you to do"
+     ]
+    },
+    {
+     "name": "Build the plan",
+     "do": [
+      "Write each action with a question and a referral",
+      "Keep it to one page"
+     ]
+    },
+    {
+     "name": "Work five cases",
+     "do": [
+      "Include panic, psychosis, substance use, grief and suicidal thoughts",
+      "Change the order when safety demands"
+     ]
+    },
+    {
+     "name": "Get reviewed",
+     "do": [
+      "Ask an instructor to challenge the weakest case",
+      "Put renewal on the calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-7",
+   "name": "Local Referral Map, Tested",
+   "summary": "Make a referral map for your workplace or congregation that shows cost, hours, language and wait time, with every entry checked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask what blocks people",
+     "do": [
+      "Talk with a clinic, a peer group and people who have used services",
+      "Include transport and childcare"
+     ]
+    },
+    {
+     "name": "Check each entry",
+     "do": [
+      "Call the office line, not a crisis line, and ask about new clients, insurance and age",
+      "Date the answer"
+     ]
+    },
+    {
+     "name": "Sort by urgency",
+     "do": [
+      "Put now, this week and ongoing help on different panels",
+      "Place 988 and emergency services first"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Have three people solve different needs",
+      "Remove dead ends and name who updates it each season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-head-1",
+      "crisis-line-volunteering-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-8",
+   "name": "Listening Without Fixing",
+   "summary": "Practice twenty short listening conversations and learn to wait, reflect and ask before giving any advice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the count",
+     "do": [
+      "Pair with a trained colleague",
+      "Use made-up or mild real topics and stop at ten minutes"
+     ]
+    },
+    {
+     "name": "Listen in order",
+     "do": [
+      "Leave three seconds of silence, reflect the feeling and ask one open question",
+      "Mark each \"at least\" or \"you should\""
+     ]
+    },
+    {
+     "name": "Offer, then ask",
+     "do": [
+      "Say \"Would some information help?\"",
+      "Give one choice and check what they think of it"
+     ]
+    },
+    {
+     "name": "Track change",
+     "do": [
+      "Record only your own habits",
+      "Have a partner say when they felt hurried or heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-hands-1",
+      "crisis-line-volunteering-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-10",
+   "name": "Stigma Edit of a Handbook",
+   "summary": "Edit one real workplace, school or club document so that it speaks of mental illness and substance use with accuracy and respect.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose a page people use",
+     "do": [
+      "Get the owner's permission",
+      "Mark labels, jokes, blame and threats that would stop someone from asking for help"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Put the person first, name behavior instead of character",
+      "State support and safety rules clearly"
+     ]
+    },
+    {
+     "name": "Ask readers with experience",
+     "do": [
+      "Invite and thank two people through a peer group",
+      "Accept that they may choose different words"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "Get HR or the leader to approve",
+      "Compare old and new and list each reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-12",
+   "name": "Saw, Heard, Assumed",
+   "summary": "You train yourself to separate what a person did from the story you tell about it, using scenes from a drama.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Choose two quiet scenes in a play or film about ordinary stress",
+      "Write everything you notice in three columns, saw, heard and assumed"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Move any word such as unstable, lazy or attention-seeking to assumed",
+      "Replace it with what a camera would show"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Write an opening line from the first two columns, such as I noticed you have eaten lunch alone this week",
+      "Add an open question"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read the lines to someone who took the course",
+      "Ask how each would feel to receive and change the one that sounds like a diagnosis"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-hands-1",
+      "crisis-line-volunteering-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crisis-line-volunteering-mental-health-first-aider-13",
+   "name": "Six Reasons People Say Not Yet",
+   "summary": "You prepare honest answers for the reasons people give for not seeing a professional.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Take six reasons, cost, waiting, past bad care, faith or family views, fear for a job and it is not that bad",
+      "Write what may be true in each"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look up one real option for every reason, such as sliding fees, a primary care visit, a peer group or an employee program",
+      "Check that it is still running"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Write a reply that asks permission before giving information",
+      "Leave the choice with the person unless there is a risk of harm, when the course's steps take over"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a course instructor or counselor play two people you have not prepared for",
+      "Ask them where you pushed and where you gave up too soon"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crisis-line-volunteering",
+     "rung": "mental-health-first-aider",
+     "can_dos": [
+      "crisis-line-volunteering-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,934 @@
+{
+ "ladder": "culinary-arts",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-culinary-arts-000-5",
+   "name": "Ready Bowls Chef",
+   "summary": "The learner gets every no-heat, no-blade part of a meal ready for the cook.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Wash and measure",
+     "do": [
+      "Clean hands well",
+      "Rinse produce",
+      "Put each ingredient in its bowl"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Pour or stir when asked",
+      "Wipe the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 0,
+     "can_dos": [
+      "culinary-arts-00-hands-2",
+      "culinary-arts-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-000-1",
+   "name": "Mine or Grown-Up Sorting Game",
+   "summary": "With the stove off and the knives put away, the learner plays a sorting game with picture cards of kitchen things, putting each in a mine pile or a grown-up pile. They finish by touring the real kitchen and naming the hot and sharp things without the cards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the picture cards",
+     "do": [
+      "Draw or cut out pictures of kitchen things: stove, oven, kettle, knife, grater, toaster, spoon, bowl, cup, salad spinner",
+      "Glue each picture onto its own card"
+     ]
+    },
+    {
+     "name": "Play the sorting game",
+     "do": [
+      "Sort the cards into a mine pile and a grown-up pile",
+      "For each grown-up card, say if it is hot, sharp, or both",
+      "Play again on another day until you get every card right"
+     ]
+    },
+    {
+     "name": "Name them in the real kitchen",
+     "do": [
+      "With the stove off and a grown-up beside you, walk the kitchen and point to each hot or sharp thing",
+      "Tell the family which ones you leave to a grown-up and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 0,
+     "can_dos": [
+      "culinary-arts-00-head-1"
+     ]
+    },
+    {
+     "ladder": "cooking-basics",
+     "rung": "first-recipe",
+     "can_dos": [
+      "cooking-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-000-3",
+   "name": "Kitchen Helper for Three Meals",
+   "summary": "The learner does the no-heat, no-blade jobs for three family meals: rinsing vegetables, measuring, stirring and pouring while a grown-up does the cooking. At the end the family's cook can count on them for those jobs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the helper jobs",
+     "do": [
+      "Practice rinsing vegetables in a colander under cold water",
+      "Practice scooping rice or flour into a measuring cup and leveling it off",
+      "Practice stirring a cold bowl of batter or dressing without spilling"
+     ]
+    },
+    {
+     "name": "Help with three meals",
+     "do": [
+      "Stand on a steady stool at the helper spot, away from the stove",
+      "Do at least two no-heat jobs for each meal while the grown-up cooks",
+      "Say out loud when you are done so the grown-up knows"
+     ]
+    },
+    {
+     "name": "Show your helper job",
+     "do": [
+      "Show the family your favorite helper job at the next dinner",
+      "Tell the cook which helper jobs you can now do without being shown"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 0,
+     "can_dos": [
+      "culinary-arts-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-000-4",
+   "name": "New Taste Passport",
+   "summary": "Each week for a few weeks the learner tries one food they have never had, cooked by a family member, a neighbor or a food stall, and says one thing they notice about it. They end with a hand-drawn passport full of new tastes and the words they found for them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the passport",
+     "do": [
+      "Before each new food, have a grown-up check what is in it and that it is safe for you.",
+      "Fold paper into a small booklet and decorate the cover",
+      "Make a page for each week with space for a drawing and a taste word"
+     ]
+    },
+    {
+     "name": "Taste and describe",
+     "do": [
+      "Each week, try at least one bite of a food someone cooked that you have never had",
+      "Say one thing you notice, like crunchy, sour, spicy or smells like lemons",
+      "Thank the person who cooked it, even if you did not like it"
+     ]
+    },
+    {
+     "name": "Share the passport",
+     "do": [
+      "Draw each food and have a grown-up help you write your taste word",
+      "Show the family the passport and say which new taste surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 0,
+     "can_dos": [
+      "culinary-arts-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-000-6",
+   "name": "Lettuce Tearing Station Chief",
+   "summary": "Rinse, dry and tear a whole head of lettuce so the family's salad is ready by hand alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Wash hands",
+     "do": [
+      "Rub soap on palms, backs and between fingers while you sing the alphabet song",
+      "Rinse and dry on a clean towel"
+     ]
+    },
+    {
+     "name": "Rinse the leaves",
+     "do": [
+      "Swish them in a big bowl of cold water",
+      "Lift them out and look for grit at the bottom"
+     ]
+    },
+    {
+     "name": "Dry and tear",
+     "do": [
+      "Roll the leaves in a towel and pat",
+      "Tear them into pieces about the size of your palm"
+     ]
+    },
+    {
+     "name": "Serve it",
+     "do": [
+      "Carry the bowl to the table with a grown-up",
+      "Let each person say if their leaves are crisp and dry"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 0,
+     "can_dos": [
+      "culinary-arts-00-hands-2",
+      "culinary-arts-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-020-7",
+   "name": "Bland Bean Seasoning Ladder",
+   "summary": "Turn a plain can of beans into a balanced dish by tasting after each small change and writing what happened.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start plain",
+     "do": [
+      "Rinse unsalted canned beans and mash or leave them whole",
+      "Taste one spoonful and describe it"
+     ]
+    },
+    {
+     "name": "Add salt",
+     "do": [
+      "Stir in one small measured pinch at a time and taste with a clean spoon",
+      "Stop when the beans taste more like beans and not salty"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Divide the bowl and try lemon in one, oil in one and pepper in one",
+      "Say which was missing brightness, richness or heat"
+     ]
+    },
+    {
+     "name": "Serve blind",
+     "do": [
+      "Give an adult the plain and finished bowls",
+      "Write how much salt you used for one cup and what you would do if you went too far"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 20,
+     "can_dos": [
+      "culinary-arts-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-030-5",
+   "name": "Nine Allergens Pantry Audit",
+   "summary": "Read every label in one cupboard and make a chart that shows which of the nine major allergens hides where.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the nine",
+     "do": [
+      "Write milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame",
+      "Note that other countries list more"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Check the ingredient list and the contains line on twenty packages",
+      "Copy surprise words such as casein, whey and tahini"
+     ]
+    },
+    {
+     "name": "Tell apart",
+     "do": [
+      "Mark contains and may contain differently",
+      "Find out why the second kind of statement is voluntary"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Plan one dinner that avoids two of the nine",
+      "Have an adult check each label again before calling it free of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 30,
+     "can_dos": [
+      "culinary-arts-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-030-6",
+   "name": "Cost Per Serving Grocery Walk",
+   "summary": "Walk a store with a parent and rebuild one family dinner until it meets a set cost for each plate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the dinner with exact amounts for your household",
+      "Ask about each person's dislikes and diet first"
+     ]
+    },
+    {
+     "name": "Price it",
+     "do": [
+      "Read unit prices and work out the cost of the amount used and not the whole package",
+      "Add up the plate"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Compare whole and cut chicken, dry and canned beans and fresh and frozen vegetables",
+      "Count the waste you would throw away"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose swaps that meet the budget and use every leftover in a second dinner",
+      "Show a parent the before and after cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 30,
+     "can_dos": [
+      "culinary-arts-30-head-1",
+      "culinary-arts-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-080-6",
+   "name": "One Dish Critical Point Plan",
+   "summary": "Write a complete food-safety plan for one risky dish and prove the records would catch a failure.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Flow",
+     "do": [
+      "Draw the dish from receiving to plate, including cooling and reheating",
+      "Walk the kitchen to check the drawing is true"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "List biological, chemical and physical hazards at each step",
+      "Decide which steps are critical and which are handled by basic cleaning and training"
+     ]
+    },
+    {
+     "name": "Set limits",
+     "do": [
+      "Write the time and temperature from your current food code, who checks, how often and what they do on a miss",
+      "Design the log"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Have a cook find what is wrong in a log you planted with two failures",
+      "Ask a certified food manager to challenge one critical point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 80,
+     "can_dos": [
+      "culinary-arts-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-080-7",
+   "name": "Forecast Versus the Real Night",
+   "summary": "Correct a software or spreadsheet forecast every service for three weeks and find out whether your judgment helps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Write the forecast covers and item counts before service",
+      "Add your own number and the reason, such as weather, a game or a large party"
+     ]
+    },
+    {
+     "name": "Prep",
+     "do": [
+      "Set the prep list from your number with a small stated buffer",
+      "Note what can be finished to order instead"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write actual sales, leftovers and items that ran out",
+      "Work out the average miss for you and the software"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Name the kind of night when you beat it and when you did not",
+      "Show the chef the rule you will use from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 80,
+     "can_dos": [
+      "culinary-arts-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-080-8",
+   "name": "Plate Cost Down to the Garnish",
+   "summary": "Cost a dish you created so accurately that the oil, garnish and trim are all in the number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the card",
+     "do": [
+      "List each ingredient by weight with method, yield, portion, plate drawing and allergens",
+      "Use the version you have already tested"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Price the usable amount after trim and cooking loss",
+      "Add oil, seasoning and a share of bread or sides"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Work out food cost percent at three menu prices",
+      "See what one supplier rise of ten percent does"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Cut cost once without shrinking the main item",
+      "Have another cook follow the card and compare plate weight with yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 80,
+     "can_dos": [
+      "culinary-arts-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-080-9",
+   "name": "Receiving Dock Refusal Sheet",
+   "summary": "Check real deliveries against the order for two weeks with the manager and build the sheet that backs up every refusal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the limits for chilled, frozen and live shellfish deliveries from your food code",
+      "Bring a clean thermometer, scale and the order"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test temperature between packages, weigh catchweight items and read dates and shellfish tags",
+      "Look for ice crystals that show thawing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Accept, accept with credit or refuse and write the reason",
+      "Have the driver and manager initial it"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Match the invoice and credit to the sheet",
+      "Show the manager which supplier fault came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 80,
+     "can_dos": [
+      "culinary-arts-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-080-11",
+   "name": "Station Mistake Written Up First",
+   "summary": "Take one real mistake from your station to the chef before anyone asks, with the cause and the fix already started.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say it",
+     "do": [
+      "Write what went wrong, who was affected and your part in one paragraph",
+      "Leave out other people's faults"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Ask why until you reach the setup, list or habit that let it happen",
+      "Check whether it has happened before"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one thing that works even when you are tired, such as a label, a par or a timer",
+      "Tell the crew plainly"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Count the next ten services",
+      "Report to the chef whether the fix held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 80,
+     "can_dos": [
+      "culinary-arts-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-090-6",
+   "name": "Theoretical Versus Actual Food Cost",
+   "summary": "Explain one week's food cost to the owner by separating price, menu mix, portion and waste.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take opening stock, purchases, closing stock and sales",
+      "Work out actual cost used and its percent"
+     ]
+    },
+    {
+     "name": "Build theory",
+     "do": [
+      "Multiply each dish sold by its recipe cost",
+      "Compare the total with what was really used"
+     ]
+    },
+    {
+     "name": "Split it",
+     "do": [
+      "Find how much of the change came from supplier prices, a shift in what sold and loss",
+      "Recount the three items with the largest gap"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write half a page with one cause, one number and one action",
+      "Have the chef try to blame something your figures rule out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 90,
+     "can_dos": [
+      "culinary-arts-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-090-7",
+   "name": "Calling the Pass on Paper",
+   "summary": "Practice expediting with paper tickets and a recorded kitchen noise track until your calls are short, timed and calm.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the board",
+     "do": [
+      "Write tables, seats, courses and allergies for thirty covers",
+      "Decide the mark for fired, up and gone"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Order in, fire and hands with a reply required for each",
+      "Hold a table when one station runs late"
+     ]
+    },
+    {
+     "name": "Check plates",
+     "do": [
+      "Compare photographs with the standard for portion, doneness, garnish and rim",
+      "Send back every fault in one sentence"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Listen to the recording and count repeated, vague and sharp calls",
+      "Have a chef sign when three rounds run with no table split"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 90,
+     "can_dos": [
+      "culinary-arts-90-hands-1",
+      "culinary-arts-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-090-9",
+   "name": "Allergy Ticket Chain of Custody",
+   "summary": "Prove that a guest's allergy travels from the first question to the table with a named person at each handoff.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Write server, ticket, expediter, cook, runner and guest in order",
+      "Name who repeats it and what mark they add"
+     ]
+    },
+    {
+     "name": "Set the steps",
+     "do": [
+      "Include fresh gloves and clean tools, checked labels, separate fryer rules and a covered plate",
+      "Decide who can say no we cannot do it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Send six pretend tickets through with a missing word, a changed side and a shared garnish",
+      "Stop where the chain breaks"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have each cook run it with you watching",
+      "Keep signed training records and the plan for calling emergency services after a reaction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 90,
+     "can_dos": [
+      "culinary-arts-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-090-10",
+   "name": "Three Sentences for a Bad Night",
+   "summary": "Prepare the words that stop disrespect and dangerous shortcuts in the middle of a rush, and practice until they come out level.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write six real situations such as shouting, a slur, a skipped thermometer and a cook working sick",
+      "Mark which end someone's shift"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make each answer three sentences long, naming the behavior, the limit and the next action",
+      "Cut any threat you would not carry out"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague interrupt and argue",
+      "Keep your voice below theirs"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Plan the private talk after service and the written record",
+      "Have a manager check it against house policy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 90,
+     "can_dos": [
+      "culinary-arts-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-100-6",
+   "name": "Costed Menu Draft Red Pen",
+   "summary": "Take apart an eight-dish menu draft, written by a cook or software, and return one the kitchen can really serve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test buying",
+     "do": [
+      "Check season, supplier minimums and what happens if one item is short",
+      "Mark each ingredient used in only one dish"
+     ]
+    },
+    {
+     "name": "Test the line",
+     "do": [
+      "Count pickups and pans for each station at peak",
+      "Move dishes until no station carries more than its share"
+     ]
+    },
+    {
+     "name": "Test the numbers",
+     "do": [
+      "Recost three dishes from raw invoices and true yields",
+      "Look for portions, trim or allergens the draft left out"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Return the menu with reasons, prep hours and the cost for each plate",
+      "Have the chef choose one change to argue against"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 100,
+     "can_dos": [
+      "culinary-arts-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-100-7",
+   "name": "Four Week Waste Log Cut",
+   "summary": "Measure what the kitchen throws away, change one cause and prove the food did not suffer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Weigh waste for two weeks as spoiled, prep trim, mistakes and plate scrapings",
+      "Put a cost on each"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the costliest cause the kitchen can control",
+      "Write the change in par, cut, portion or menu"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Run it for two weeks with the same weighing",
+      "Hold blind tastings of the old and new dish"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare waste for each hundred covers and guest returns",
+      "Write what to keep and what the savings cost in labor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 100,
+     "can_dos": [
+      "culinary-arts-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-100-8",
+   "name": "Mock Inspection Without Warning",
+   "summary": "Run a surprise inspection with the real local form and close every finding the way an inspector expects.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get the current inspection form and food code",
+      "Train one cook to be the inspector so it is not your own eyes"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Check hands, holding temperatures, cooling logs, dates, chemicals, pests and sanitizer strength",
+      "Score it as written"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Fix the serious items on the spot and write cause, owner and date for the rest",
+      "Discard food that failed"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Hold another within a month at a different hour",
+      "Show the chef that no serious finding came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 100,
+     "can_dos": [
+      "culinary-arts-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-culinary-arts-100-9",
+   "name": "Cooks Who Train Cooks Plan",
+   "summary": "Grow two cooks who can train others and change one thing about the kitchen that makes people leave.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hold a private talk with each cook about pay, hours, respect and what they want to learn",
+      "Report themes without names"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write each cook's next skill, coach and date",
+      "Pair them with a station they do not know"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let your trainee train someone else while you stay silent",
+      "Coach the trainer afterward and not the new cook"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare how many stayed, crossed stations and trained others after six months",
+      "Have a cook tell the owner what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "culinary-arts",
+     "rung": 100,
+     "can_dos": [
+      "culinary-arts-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

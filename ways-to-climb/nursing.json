@@ -1,0 +1,529 @@
+{
+ "ladder": "nursing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-nursing-000-5",
+   "name": "Quiet Company",
+   "summary": "The learner keeps a resting family member company without tiring them out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and help",
+     "do": [
+      "Find out from an adult what's okay",
+      "Bring water, read softly or just sit"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Tell the adult if they seem worse",
+      "Wash your hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 0,
+     "can_dos": [
+      "nursing-00-heart-1",
+      "nursing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-000-1",
+   "name": "Glitter Germ Hand Wash",
+   "summary": "A learner sees how pretend germs spread with a pinch of cinnamon, then keeps a two-week chart of washing well at the right times, and ends by teaching the full wash to someone younger.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See the germs",
+     "do": [
+      "Rub a little lotion and a pinch of cinnamon on your hands as pretend germs",
+      "Shake hands with a family member and look at where the pretend germs went",
+      "Wash once with just water, then with soap for twenty seconds, and compare"
+     ]
+    },
+    {
+     "name": "Wash at the right times",
+     "do": [
+      "Make a chart with the times to wash: after the bathroom, before eating, and after coughing, sneezing or blowing your nose",
+      "Wash well at those times every day for two weeks and tick the chart"
+     ]
+    },
+    {
+     "name": "Show the twenty-second wash",
+     "do": [
+      "Show a grown-up every step: wet, soap, scrub backs, between fingers and nails, rinse, dry",
+      "Teach the steps to a younger child or a stuffed animal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 0,
+     "can_dos": [
+      "nursing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-000-2",
+   "name": "Where Nurses Work",
+   "summary": "A learner finds out what nurses do by reading a library book and asking a nurse they know three questions, then draws a map of the places nurses work and explains it to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what nurses do",
+     "do": [
+      "Read a library book about nurses together",
+      "List three things a nurse does to help people"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Meet a nurse",
+     "do": [
+      "With a grown-up, ask the school nurse or a nurse you know if you may ask three questions",
+      "Ask where they work and what a normal day is like, and draw one thing they told you"
+     ]
+    },
+    {
+     "name": "Draw the nurse map",
+     "do": [
+      "Draw four places nurses work: a hospital, a school, a clinic and someone's home",
+      "Tell a family member what a nurse does in each place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 0,
+     "can_dos": [
+      "nursing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-000-3",
+   "name": "Get-Well Helper Basket",
+   "summary": "A learner makes a get-well basket of comfort things, practices being a quiet helper on a pretend sick day, and uses the basket to keep a sick family member company on a real one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fill the get-well basket",
+     "do": [
+      "Pick a basket or box and decorate it",
+      "Fill it with comfort things like tissues, a cup, a soft blanket, a book and a drawing",
+      "Leave medicine out of the basket, because only grown-ups give medicine"
+     ]
+    },
+    {
+     "name": "Practice being a quiet helper",
+     "do": [
+      "Play a pretend sick day where one family member rests on the couch",
+      "Bring things when the grown-up asks, speaking in a quiet, kind voice",
+      "Sit with the pretend patient and read or draw together quietly"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Help on a real sick day",
+     "do": [
+      "When someone at home is sick, bring them the basket once a grown-up says it is okay",
+      "Keep them company kindly for a little while, then tell a grown-up what they asked for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 0,
+     "can_dos": [
+      "nursing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-000-4",
+   "name": "Tell a Grown-Up Drill",
+   "summary": "A learner learns the signs that someone is sick or hurt, practices running to tell a grown-up and saying what they saw, and proves it in three surprise acted-out scenes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the signs",
+     "do": [
+      "Look at pictures or watch family members act out how someone looks when sick or hurt: pale, hot, coughing, crying or holding their tummy",
+      "Name three signs that mean \"tell a grown-up now\""
+     ]
+    },
+    {
+     "name": "Practice telling",
+     "do": [
+      "Play a game where a family member acts sick or hurt and the learner goes to tell a grown-up",
+      "Practice saying who it is, what you saw and where they are"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show you can tell right away",
+     "do": [
+      "Act out three surprise scenes and tell a grown-up each time, saying what you noticed",
+      "Name which grown-ups you would tell at home, at school and at a friend's house"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 0,
+     "can_dos": [
+      "nursing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-010-1",
+   "name": "Sneeze Spray Science",
+   "summary": "In one weekend a child tests how far a pretend sneeze sprays with no cover, a hand and an elbow, follows a flour germ trail around the house, and shows the family the results.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test the sneeze",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Spray colored water from a spray bottle at a big sheet of paper as a pretend sneeze",
+      "Do it again with a hand in front, then with an elbow in front",
+      "Measure how far the drops went each time and write it down"
+     ]
+    },
+    {
+     "name": "Follow the germ trail",
+     "do": [
+      "Put a little flour on one person's hands and have them go about the house for ten minutes",
+      "Find every place the pretend germs ended up, like door handles and the fridge"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the results",
+     "do": [
+      "Show the family your sneeze papers and the germ trail list",
+      "Explain how germs pass from one person to another and name three ways to slow them: covering coughs, washing hands and staying home when sick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 10,
+     "can_dos": [
+      "nursing-10-head-1"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-010-3",
+   "name": "Sick-Day Helper Season",
+   "summary": "Through cold season a child is the family's sick-day helper: they read the number on a digital thermometer while an adult takes the temperature, set up a comfort corner, and check on whoever is sick and report back.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Practice while everyone is well",
+     "do": [
+      "While everyone is well, watch an adult take each family member's temperature with a digital thermometer, then read the number on the screen out loud",
+      "Write each number and the time in a sick-day log"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Set up the comfort corner",
+     "do": [
+      "Gather a blanket, a cup, a bowl and tissues ready to fetch when an adult asks",
+      "Pick a calm game to keep younger children quiet while someone rests"
+     ]
+    },
+    {
+     "name": "Be the sick-day helper",
+     "do": [
+      "On a real sick day, check on the sick person every so often without being asked, and wash your hands after",
+      "Read the thermometer number back to the adult after the adult takes the temperature",
+      "Tell an adult right away if the person seems worse, and say what you noticed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 10,
+     "can_dos": [
+      "nursing-10-hands-1",
+      "nursing-10-hands-2",
+      "nursing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-010-4",
+   "name": "Germ Buster Lesson",
+   "summary": "A learner plans a short, fun lesson with a song or game for each germ-stopping habit, puts up handwashing reminders at home, and teaches the habits to a group of younger children.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Pick three habits to teach: washing hands, covering coughs and staying home when sick",
+      "Make up a short song or game for each one"
+     ]
+    },
+    {
+     "name": "Make the reminders",
+     "do": [
+      "Draw small signs showing the handwashing steps for the bathroom and kitchen sinks",
+      "Ask an adult where tissues and a bin should go and set them up there"
+     ]
+    },
+    {
+     "name": "Lead the germ buster lesson",
+     "do": [
+      "Teach the three habits to younger children, such as cousins or neighbors, with their grown-ups there",
+      "Explain in your own words how germs pass from one person to the next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 10,
+     "can_dos": [
+      "nursing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-030-6",
+   "name": "Four Nurses, Four Licenses",
+   "summary": "Build a one-page pathway chart from nursing assistant to advanced practice nurse, checked against your own state's rules.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Find your state board of nursing's requirements for each role",
+      "Record training, exam, license and who supervises",
+      "Note where the nursing assistant registry sits"
+     ]
+    },
+    {
+     "name": "Chart it",
+     "do": [
+      "Line up time, entry requirements and what each role may do",
+      "Mark points where a person can step from one to the next"
+     ]
+    },
+    {
+     "name": "Check with a nurse",
+     "do": [
+      "With a parent present, ask a nurse you know to correct it",
+      "Ask which part of their training mattered most",
+      "Add one path you would really consider"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 30,
+     "can_dos": [
+      "nursing-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-030-7",
+   "name": "Certificate in Hand",
+   "summary": "Earn a current first aid, CPR and AED certificate and keep the skill sharp for the month after.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the class",
+     "do": [
+      "Compare two recognized courses",
+      "Pick one with in-person practice on a manikin",
+      "Have a parent confirm the date"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Practice compressions until the feedback device or instructor confirms depth, rate and full release",
+      "Run the AED trainer steps without prompting"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "File the card with its expiration date",
+      "Once a week recite the steps from \"is the scene safe\" to \"help has taken over\"",
+      "Find the nearest AED in two places you go often"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 30,
+     "can_dos": [
+      "nursing-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-030-8",
+   "name": "Backup Power for the Medicine Fridge",
+   "summary": "Add a medical page to the family emergency plan that covers daily medicine, equipment and extra help for every person at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List needs",
+     "do": [
+      "Ask each person what they cannot go a day without",
+      "Include glasses, hearing aid batteries, inhalers and refrigerated medicine",
+      "Agree who can see the page"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Get answers",
+     "do": [
+      "Ask the pharmacist how to keep a supply and store it in an outage",
+      "Ask the equipment supplier about backup power",
+      "Lock up the medicine"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test the page",
+     "do": [
+      "Pretend the power is out for two days",
+      "Find what fails first",
+      "Fix it and date the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 30,
+     "can_dos": [
+      "nursing-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-030-9",
+   "name": "Evacuate With Everyone",
+   "summary": "Lead your household through two practice evacuations, one by day and one after dark, with the kit and the person who needs most help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw two ways out of each room",
+      "Pick a meeting place",
+      "Assign who helps whom and who takes the kit",
+      "Choose a backup if that person is away"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Sound the alarm",
+      "Have everyone walk to the meeting place while you time it, with windows and ladders only pointed at and never used",
+      "Check the kit for medicine list, water, light, shoes and copies of papers"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Ask the slowest person what would help",
+      "Change the plan",
+      "Repeat after dark with stair and path lights on and a grown-up beside anyone unsteady"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 30,
+     "can_dos": [
+      "nursing-30-hands-2",
+      "nursing-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-nursing-030-10",
+   "name": "Steady Voice Practice",
+   "summary": "Practice calming scared people with a partner until you can do it without fixing, arguing or making promises.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the words",
+     "do": [
+      "Write five openers, such as \"I'm here\" and \"What are you feeling right now?\"",
+      "Cross out \"calm down\" and \"you'll be fine\""
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Have a partner act out pain, panic, confusion or tears for three minutes",
+      "Get to eye level, slow your breathing and tell them what happens next"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask what helped and what made it worse",
+      "Keep a log for three weeks",
+      "Add a scene where you must send for help and still stay beside them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "nursing",
+     "rung": 30,
+     "can_dos": [
+      "nursing-30-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

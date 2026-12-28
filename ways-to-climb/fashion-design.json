@@ -1,0 +1,1552 @@
+{
+ "ladder": "fashion-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fashion-design-000-1",
+   "name": "Dress for the Day Game",
+   "summary": "A grown-up names a kind of weather and a place to go, and the learner picks an outfit from their own clothes and lays it out on the bed. After five rounds, the learner lays out tomorrow's real outfit and says why it fits the day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play five rounds",
+     "do": [
+      "Listen to the day a grown-up describes, such as a cold walk, a hot beach day or a family party",
+      "Choose a top, a bottom, shoes and anything extra from your own clothes",
+      "Lay the outfit out flat like a person and say why you chose each piece"
+     ]
+    },
+    {
+     "name": "Tomorrow's outfit",
+     "do": [
+      "Ask what the weather will be tomorrow and where you are going",
+      "Lay out your real outfit for tomorrow",
+      "Show a grown-up and tell them how it fits the weather and the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-000-2",
+   "name": "Touch and Sort Scrap Board",
+   "summary": "The learner sorts a bag of fabric scraps three ways: by color, by pattern and by feel. Then they glue their favorites onto a touch board with a row each for soft, rough and stretchy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort three ways",
+     "do": [
+      "Collect scraps a grown-up cuts from worn-out clothes, or use odd socks and cloths",
+      "Sort them into piles by color",
+      "Mix them up and sort again into stripes, dots and plain"
+     ]
+    },
+    {
+     "name": "Make the touch board",
+     "do": [
+      "Feel each scrap and sort into soft, rough and stretchy",
+      "Glue two or three of each onto card in three rows",
+      "Ask someone to close their eyes, touch a row and guess, then tell them the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-000-3",
+   "name": "Clothes With a Job Walk",
+   "summary": "The learner tours the coat hooks and shoe pile at home and then goes on a walk to spot clothes doing a job, like a raincoat, a sun hat, work boots or a bright vest. They come back with five drawings and can say what each garment is for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Home tour",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Name each thing on the coat hooks and by the door",
+      "For each one, say what it is for: keeping dry, keeping warm, shading from sun, protecting feet"
+     ]
+    },
+    {
+     "name": "Walk and draw",
+     "do": [
+      "Walk somewhere busy and quietly notice garments doing a job, without pointing at people",
+      "Back home, the learner draws five garments they saw",
+      "The learner tells someone the name of each garment and what it is for"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-000-4",
+   "name": "Kind Words About Clothes",
+   "summary": "For two weeks the learner says one kind thing each day about what someone is wearing (its color, its pattern or how it suits the day) and never about the person's body. At the end the learner tells the family which kind words they enjoyed noticing most.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what to notice",
+     "do": [
+      "Talk together about things to notice in clothes: color, pattern, a fun detail, how it suits the weather",
+      "Agree the rule: we talk about the clothes, never about anyone's body",
+      "Practice on each other's outfits today"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "A kind word a day",
+     "do": [
+      "Each day, tell one person something kind about what they are wearing",
+      "At bedtime, tell a grown-up what you noticed and said that day",
+      "At the end, tell the family three kind things you noticed about clothes and why you liked them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-000-5",
+   "name": "Family Laundry Sorter Job",
+   "summary": "The learner learns to sort the family's clean laundry, naming each garment, saying what it is for and matching up colors and patterns. After three careful sorts the family trusts them to do the sort from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the sort",
+     "do": [
+      "With a grown-up, tip out a basket of clean laundry",
+      "Name each garment as you pick it up and say what it is for",
+      "Make piles by kind, then match socks by color and pattern"
+     ]
+    },
+    {
+     "name": "Take on the job",
+     "do": [
+      "Sort a whole basket on three different days",
+      "Find and name one plain, one striped and one dotted thing each time",
+      "Show a grown-up your last sort and agree that the sort is your job from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 0,
+     "can_dos": [
+      "fashion-design-00-head-1",
+      "fashion-design-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-005-1",
+   "name": "One Theme Idea Board",
+   "summary": "The learner chooses one theme, such as the sea or a favorite season, and gathers pictures, fabric scraps, colors and small found things onto a board. The finished board shows the theme at a glance.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose one theme and write it at the top of a big piece of card",
+      "Collect pictures from old magazines, fabric scraps, trims, paint chips or your own drawings that fit the theme",
+      "Take out anything that does not fit the theme after all"
+     ]
+    },
+    {
+     "name": "Arrange and present",
+     "do": [
+      "Move the pieces around before gluing until you like how they sit together",
+      "Glue them down and add three color swatches along the bottom",
+      "Show the board to someone and see if they can guess the theme, then explain your choices"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 5,
+     "can_dos": [
+      "fashion-design-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-005-3",
+   "name": "Paper Doll Design Day",
+   "summary": "In one afternoon the learner designs three outfits from paper and fabric scraps for a paper doll or drawn figure, each for a different occasion. The family is the audience at a tabletop fashion show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Figure and plan",
+     "do": [
+      "Keep a grown-up nearby",
+      "Draw or trace a figure on card and cut it out, any body shape you like",
+      "Pick three occasions, such as a rainy day, a party and a sports day",
+      "Choose the paper and scraps for each outfit"
+     ]
+    },
+    {
+     "name": "Design and dress",
+     "do": [
+      "Trace around the figure so each garment fits it",
+      "Cut out and decorate the three outfits with scraps, crayons or paper shapes",
+      "Fix any piece that does not fit the figure by making it again"
+     ]
+    },
+    {
+     "name": "Tabletop show",
+     "do": [
+      "Dress the figure in each outfit in turn for the family",
+      "Say what each outfit is for and which part you like best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 5,
+     "can_dos": [
+      "fashion-design-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-005-5",
+   "name": "Weekly Weather Wardrobe",
+   "summary": "Once a week for a few weeks the learner designs one outfit for a doll or a drawn figure to suit that week's weather, choosing colors on purpose with a color wheel. The outfits are kept together as a small wardrobe.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose a doll, a soft toy or a drawn figure to design for",
+      "Keep a simple color wheel and a bag of paper and fabric scraps ready",
+      "Make a folder or box to be the wardrobe"
+     ]
+    },
+    {
+     "name": "One outfit a week",
+     "do": [
+      "Each week, look outside and decide what the figure needs for that weather",
+      "Pick colors that match or one color that stands out, using the wheel",
+      "Make the outfit from paper or scraps and fit it to the figure"
+     ]
+    },
+    {
+     "name": "Wardrobe show",
+     "do": [
+      "After four weeks, lay out all the outfits",
+      "For each one, tell someone the weather it was for and why you chose its colors, shape and pattern"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 5,
+     "can_dos": [
+      "fashion-design-05-head-1",
+      "fashion-design-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-010-1",
+   "name": "Swatch Page Fabric Hunt",
+   "summary": "The learner hunts for fabric samples in the family rag bag and at a fabric counter, tests each for weight, stretch and drape, and builds a labeled swatch page that says what each fabric might be used for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Cut small squares from worn-out clothes at home, with permission, and keep each care label with its square",
+      "Visit a shop that sells fabric and ask politely whether they have small off-cuts or sample squares to spare",
+      "Aim for at least eight different fabrics"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Look closely at each square and decide if it is woven, with criss-cross threads, or knit, with tiny loops",
+      "Pull each one gently to test stretch, and hang it over a finger to see how it drapes",
+      "Read the care labels you kept and note the fiber and whether it is natural or synthetic"
+     ]
+    },
+    {
+     "name": "Build the page",
+     "do": [
+      "Group the squares on a page by light or heavy, stretchy or firm, floppy or stiff",
+      "Label each with woven or knit, the fiber if you know it, and one garment it might be used for",
+      "Show the page to someone and explain two of your choices"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-head-1",
+      "fashion-design-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "cosplay",
+     "rung": "plan-budget-and-thrift",
+     "can_dos": [
+      "cosplay-2-hands-3"
+     ]
+    },
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-head-1",
+      "fashion-sketching-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-010-2",
+   "name": "Three Looks and a Credit Page",
+   "summary": "The learner sketches three garment designs on a figure template, each showing neckline, sleeves, length and closures, and colors them. A credit page says where each idea came from and what in the design is their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inspiration and template",
+     "do": [
+      "Pick three things that inspire you, such as a picture in a library book, a costume you saw or something in nature",
+      "Write down where each one came from and who made it, if you can find out",
+      "Trace or draw a simple figure template to design on, in any body shape"
+     ]
+    },
+    {
+     "name": "Sketch three designs",
+     "do": [
+      "Lay thin paper over the template and sketch one garment for each inspiration",
+      "Show the neckline, the sleeves, the length and how it closes, with a label for each",
+      "Color the three designs"
+     ]
+    },
+    {
+     "name": "Credit page",
+     "do": [
+      "For each design, write what inspired it and whose work that was",
+      "Write what you changed or added that is your own",
+      "Show the three sketches and the credit page to someone and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-hands-1",
+      "fashion-design-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "cosplay",
+     "rung": "plan-budget-and-thrift",
+     "can_dos": [
+      "cosplay-2-hands-1",
+      "cosplay-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "fashion-sketching",
+     "rung": "poses-and-garments",
+     "can_dos": [
+      "fashion-sketching-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-010-4",
+   "name": "Look of the Week Sketchbook",
+   "summary": "Once a week the learner designs one garment for a real occasion in the family's week, sketched and colored on a figure template, with the fabric named and the inspiration credited. After six weeks there is a sketchbook of six credited designs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the sketchbook",
+     "do": [
+      "Trace or print a figure template onto six pages of a sketchbook",
+      "Write a list of real occasions coming up, such as a school day, a rainy walk or a family party"
+     ]
+    },
+    {
+     "name": "One look a week",
+     "do": [
+      "Each week pick one occasion and sketch a garment for it on the template, showing the neckline, sleeves, length and closures",
+      "Color it with colored pencils",
+      "Find a similar garment at home, read its care label, and write under your sketch the fabric you would use and whether it is woven or knit"
+     ]
+    },
+    {
+     "name": "Credit as you go",
+     "do": [
+      "Under each sketch, write where the idea came from, such as a picture, a designer or something you saw someone wear",
+      "Circle the part of the design that is your own idea"
+     ]
+    },
+    {
+     "name": "Show the book",
+     "do": [
+      "After six weeks, show the sketchbook to a parent or mentor",
+      "Ask them to name an occasion, then draw a design for it on the spot and name each part you drew",
+      "Pick one sketch and tell them what inspired it and what you added"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 10,
+     "can_dos": [
+      "fashion-design-10-hands-1",
+      "fashion-design-10-heart-1",
+      "fashion-design-10-head-1"
+     ]
+    },
+    {
+     "ladder": "fashion-sketching",
+     "rung": "rendering-fabric",
+     "can_dos": [
+      "fashion-sketching-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-7",
+   "name": "Trend Pedigree Board",
+   "summary": "Trace one current trend back through street, runway and history, then say who will wear it next year and who will be tired of it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Track it",
+     "do": [
+      "Find the earliest three sightings with dates",
+      "Sort them into runway, subculture, film, sport or workwear"
+     ]
+    },
+    {
+     "name": "Test its legs",
+     "do": [
+      "Note how many price levels carry it, whether it solves a need and how fast it is changing",
+      "Compare it with a past trend that died in a season"
+     ]
+    },
+    {
+     "name": "Match a customer",
+     "do": [
+      "Describe one real kind of buyer by what they do, spend and avoid",
+      "Say which part of the trend they would take"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Forecast to a mentor in three minutes",
+      "Write what sign would prove you wrong and check it next season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-head-1",
+      "fashion-design-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-8",
+   "name": "Homage or Copy Hearing",
+   "summary": "Judge five pairs of real designs as inspiration, homage or copying, and defend each verdict to a mentor who argues the other side.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick pairs",
+     "do": [
+      "Include one tribute that names its source, one near-identical copy and one that borrows a community's sacred or traditional dress",
+      "Find a dated source for each side"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare silhouette, print, detail and what was said about the source",
+      "Ask who made money and who was asked"
+     ]
+    },
+    {
+     "name": "Look at the rules",
+     "do": [
+      "Read how copyright treats a print but not usually the cut of a garment in the United States",
+      "Note what trademark and design patents add"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give each verdict with one change that would make it fair, such as credit, permission, payment or leaving it alone",
+      "Answer the mentor's strongest objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-head-2",
+      "fashion-design-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-9",
+   "name": "Brief for One Buyer",
+   "summary": "Write a one-page brief with someone unlike you in taste, body or ability, then design six looks that answer it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask about their week, what they reach for, what pinches or annoys and what they will not wear",
+      "Use their words in the brief"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State who, occasion, season and price",
+      "Add three musts and one \"never\""
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch twenty quick ideas and choose six",
+      "Draw front and back flats by hand or as clean vector lines with one line weight for seams and a lighter one for topstitching"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Let the buyer rank the six against the brief",
+      "Redraw the lowest one from what they say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-hands-1",
+      "fashion-design-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-10",
+   "name": "True Cost of a Hoodie",
+   "summary": "Break one garment you own down to its cost sheet and find the price at which a small maker could sell it without losing money.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Work out fabric use from the pieces laid flat, with waste added",
+      "Count zipper, cord, rib, thread and labels"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "List each sewing step and estimate minutes",
+      "Use a fair hourly wage where you live and add overhead"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "Work out wholesale and retail with a markup you can explain",
+      "Compare it with the store tag and say what the difference might mean"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Change one thing that lowers cost without hurting the wearer",
+      "Defend the new sheet to someone who sews or sells"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-11",
+   "name": "Dressing With One Hand",
+   "summary": "Redesign a garment with a person who finds fastenings, seams or sitting comfort hard, and give them the flats and sample closures.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Work with someone you or your parent already knows",
+      "Ask what they want to do without help and what they are tired of being offered"
+     ]
+    },
+    {
+     "name": "Try it yourself",
+     "do": [
+      "Put on a shirt with one hand or while seated",
+      "Note each step that fails, though your try is not their life"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Test magnetic, side-seam and hook-and-loop openings on cloth swatches",
+      "Ask about implanted medical devices before any magnet is considered"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Let the person work the swatches and choose",
+      "Keep their style in charge and hand over the final flats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-heart-1",
+      "fashion-design-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-040-12",
+   "name": "Street Style Field Count",
+   "summary": "Spend two hours in a busy public place with a parent or trusted adult and count what people actually wear for one chosen use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the frame",
+     "do": [
+      "Choose one question, such as how commuters carry things",
+      "Make a count sheet with ten features and take no photos of strangers"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Record at least a hundred passersby by feature only",
+      "Sketch five details, such as a strap worn a way nobody designed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your counts against a fashion magazine's claims for the season",
+      "Name one gap a designer could fill"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Turn the best gap into one flat sketch",
+      "Explain which customer it serves and which counts support it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 40,
+     "can_dos": [
+      "fashion-design-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-6",
+   "name": "Question Before Collection",
+   "summary": "Write a thesis proposal in which the research question could be answered only by making clothes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sharpen",
+     "do": [
+      "Turn a theme such as \"memory\" into a question with a test, such as whether a coat can record its wearer's year",
+      "Reject any that an essay could settle"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Place it among five sources, at least two of them garments seen in person",
+      "Say what they leave undone"
+     ]
+    },
+    {
+     "name": "Plan the proof",
+     "do": [
+      "State the method, the number of looks and what each must show",
+      "Write what result would answer \"no\""
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend it to two advisers in fifteen minutes",
+      "Rewrite the question once with their hardest objection in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-7",
+   "name": "Fit Model Session Lead",
+   "summary": "Lead one fitting of a thesis look on a consenting adult fit model, from call sheet to corrected pattern.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Send the time, clothing to wear and who will be there",
+      "Have the last correction list and a changing space ready"
+     ]
+    },
+    {
+     "name": "Open well",
+     "do": [
+      "Ask before touching, say what you will do and agree on a word that stops everything",
+      "Get a yes before any photo"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Look from ten feet, then have the model sit, reach and walk",
+      "Give each correction as place, direction and amount, such as \"take up one centimeter at the back neck\""
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "True the pattern the same day",
+      "Have your adviser check the next toile against the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-8",
+   "name": "Digital Sample Meets Cloth",
+   "summary": "Build one look as a 3D garment and as a real sample, and measure where the simulation told the truth.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Enter the fabric's tested weight, stretch and bend in place of a preset",
+      "Use the same pattern file for both"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check eight points of measure, hem level, drape folds and strain",
+      "Photograph both from the same angles"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Sort the differences into fabric data, avatar, seam or pressing",
+      "Correct the file and run it again"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell a patternmaker which decisions you would now make on screen",
+      "Name the ones that still need cloth and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-9",
+   "name": "My AI Line in Writing",
+   "summary": "Write a one-page personal rule on AI in your design work and pass a spot check of your thesis files against it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the line",
+     "do": [
+      "State what you use it for, what you never do and what you do when a result looks like someone's work",
+      "Cover text, images and patterns"
+     ]
+    },
+    {
+     "name": "Set the check",
+     "do": [
+      "Write how you search for originality",
+      "Keep prompts, outputs and your own changes in dated files"
+     ]
+    },
+    {
+     "name": "Say it openly",
+     "do": [
+      "Draft the exact words you will put in the book and say to a jury",
+      "Read the school's and any contest's own policy"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Let an adviser pick three images from your process and ask for their history",
+      "Correct the rule where it proved vague"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-heart-1",
+      "fashion-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-10",
+   "name": "Finish Inspection Before the Jury",
+   "summary": "Inspect every thesis garment weekly through its last six weeks with a written standard, until no look fails.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the standard",
+     "do": [
+      "Write the seam, hem, closure, lining and pressing test for each fabric",
+      "Take one bought garment of high quality as the measure"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Turn each look inside out under strong light",
+      "Pull at closures, check pairs for symmetry and hang it overnight to see the hem drop"
+     ]
+    },
+    {
+     "name": "Triage",
+     "do": [
+      "Rank faults by what the jury will see and what will break on the body",
+      "Give each a day and a pair of hands"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a professional sample maker inspect two looks blind",
+      "Match their fault list to yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-080-11",
+   "name": "Hard Questions From Industry",
+   "summary": "Present the collection to working designers, buyers and makers and answer their hardest questions without explaining them away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rehearse the worst",
+     "do": [
+      "Write ten questions you dread, such as who it is for, what it costs and what is new",
+      "Practice short answers"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Open with the question and one garment in hand",
+      "Keep to the set time and let the jury touch the inside"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Say \"I do not know yet\" when it is so",
+      "Ask for the concern behind a sharp remark"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Send your adviser the questions, your answers and one you would answer differently",
+      "Make one change before the show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 80,
+     "can_dos": [
+      "fashion-design-80-heart-2",
+      "fashion-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-6",
+   "name": "Range Plan From Sell-Through",
+   "summary": "Plan a brand's next season by reading last season's sales, stock and returns, and set the number of styles at each price.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the numbers",
+     "do": [
+      "Work out sell-through, markdown share and return rate by category",
+      "Separate a bad design from bad timing or missing sizes"
+     ]
+    },
+    {
+     "name": "Place it",
+     "do": [
+      "Map the brand and four rivals by price and customer",
+      "Name what this customer comes here for and nowhere else"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set styles by category, color, fabric and good, better and best price",
+      "Mark carryovers, updates and the few real risks"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend the plan to a merchandiser",
+      "Say which five styles you would cut first and what the season loses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-7",
+   "name": "Sketch to Approved Sample",
+   "summary": "Direct one style through a patternmaker and sample maker until the sample is sealed as the standard for production.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Give the sketch, a reference garment, fabric and the one detail that may not change",
+      "Ask the patternmaker what worries them"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Comment on first and second samples with photos, numbers and priority",
+      "Hold back from a new idea after the second round"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Agree on tolerances, stitch, trims and cost",
+      "Record who solved what"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Sign and tag the sealed sample",
+      "Compare the final with the sketch and count the rounds you could have saved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-8",
+   "name": "Digital Sample Go or No Go",
+   "summary": "Decide in one meeting which of eight AI designs, forecasts and 3D samples a brand should keep, change or reject.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check the body",
+     "do": [
+      "Look for strain, reach and where the size range will fail",
+      "Ask which body the avatar stands for"
+     ]
+    },
+    {
+     "name": "Check the brand and the law",
+     "do": [
+      "Test each for customer fit and closeness to others' work",
+      "Ask what the forecast was trained on and what it cannot see"
+     ]
+    },
+    {
+     "name": "Check the factory",
+     "do": [
+      "Ask whether the seam, fabric and price can be done at the order size",
+      "Send doubtful ones to a technical designer"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give each a one-line verdict with evidence",
+      "Review the calls after real samples arrive and note your misses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-9",
+   "name": "Twenty Fittings Shorthand",
+   "summary": "Run twenty fittings with professional fit models and build a clear correction language that patternmakers trust.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the room",
+     "do": [
+      "Confirm consent, a private changing space, breaks and photo rules with the model",
+      "Ask about comfort as information and not as small talk"
+     ]
+    },
+    {
+     "name": "Read in order",
+     "do": [
+      "Check balance, grain, length, width and then detail",
+      "Have the model move and tell you where it binds"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write each change by point of measure and amount",
+      "Use words such as \"ease\" and \"length\" about the garment and never about the model"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Track how many corrections came back right the first time",
+      "Have the model and patternmaker each name one thing to change in how you work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-hands-2",
+      "fashion-design-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-10",
+   "name": "Whose Face Whose Body",
+   "summary": "Draft a consent and credit form for body scans and digital replicas with the models and makers it is meant to protect.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask a fit model, a pattern maker and an agent or lawyer what has gone wrong",
+      "Read the current state law or union language that applies"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "State what is captured, each use, how long, pay, who holds the file and how to withdraw",
+      "Make no the default for training any AI tool"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Set how models, sample makers and workers are named on the line sheet and online",
+      "Keep weight off every form"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk a model through it and have them explain it back",
+      "Put it in use on one shoot or fitting and correct what was unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-heart-1",
+      "fashion-design-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-090-11",
+   "name": "Shop Floor Listening Week",
+   "summary": "Work or observe beside sales staff for several days to hear why customers put garments back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Agree with the store manager on your role and what may be written down",
+      "Never record or photograph customers"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Log the words people use at the mirror and at the return desk",
+      "Separate fit, feel, price, care and look"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Take the three most common reasons to a pattern, fabric or price decision",
+      "Check them against the sales report"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring one change to the next line meeting with counts and quotes",
+      "Say what the shop floor cannot tell you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 90,
+     "can_dos": [
+      "fashion-design-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-6",
+   "name": "Vision Statement Under Challenge",
+   "summary": "State your design vision in two pages and defend its research and its place in fashion before a panel of industry leaders.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Say what you believe clothing should do now",
+      "Prove it with three garments from your own work and three from history"
+     ]
+    },
+    {
+     "name": "Name debts and rivals",
+     "do": [
+      "Credit the designers, crafts and communities you build on",
+      "Explain how you differ from the closest living approach"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a buyer, a critic and a maker attack it from their side",
+      "Drop any claim you cannot show on a garment"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Answer the panel with garments in hand",
+      "Record the question that landed and what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-7",
+   "name": "Studio Policy on Scans and Claims",
+   "summary": "Write a studio policy on AI tools, body data, digital replicas and green claims, and prove that people follow it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the rules",
+     "do": [
+      "Read current law on privacy, likeness and advertising claims where you sell, such as the FTC Green Guides",
+      "Have a lawyer check your reading"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say who may use which tools on what",
+      "Ban words such as \"eco-friendly\" with no proof and name the proof a claim needs"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Train the team and two suppliers with real cases",
+      "Ask each supplier what they cannot meet and settle it in writing"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Audit one season's hang tags, files and consents against the policy",
+      "Publish inside the studio what failed and the fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-8",
+   "name": "Concept to Runway Critical Path",
+   "summary": "Lead a full collection from research to show, with every look finished, fitted, cast and shown to industry.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the path",
+     "do": [
+      "Work back from show day through fittings, final samples, fabric and research",
+      "Hold two weeks spare and guard them"
+     ]
+    },
+    {
+     "name": "Edit hard",
+     "do": [
+      "Review the whole line-up at toile stage",
+      "Cut looks to protect the finish of the rest"
+     ]
+    },
+    {
+     "name": "Run show day",
+     "do": [
+      "Write the running order, dresser cards, quick-change plan and repair kit",
+      "Give models privacy, food, water and breaks"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Collect press, buyer and peer response",
+      "Write the review with your team, credits complete, before the next season starts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-9",
+   "name": "First Three Seasons Budget",
+   "summary": "Write a business plan for a label with a month-by-month cash budget that survives a late payment and a weak first season.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know the buyer",
+     "do": [
+      "State who, where they shop and proof from orders or tests",
+      "Choose direct, wholesale or made-to-order and say why"
+     ]
+    },
+    {
+     "name": "Build the cash plan",
+     "do": [
+      "Enter samples, minimums, deposits, production, shipping, returns and wages by month",
+      "Find the lowest point"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Run half the sales, a buyer paying 60 days late and a faulty batch",
+      "Write what you would cut first"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Take it to a lender, an accountant or a founder who has closed a label",
+      "Revise the number they trust least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-10",
+   "name": "Credits on Every Garment",
+   "summary": "Lead a team for a year in which every contributor is named and every maker and supplier is paid as agreed.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Agree on a credit line for design, pattern, sample, print and image",
+      "Write payment dates and revision limits into supplier contracts"
+     ]
+    },
+    {
+     "name": "Mentor",
+     "do": [
+      "Give each junior designer one style that is theirs from sketch to sale",
+      "Hold critique of the work and never the person"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask makers and models in private how they were treated",
+      "Compare invoices with payment dates each quarter"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish the full credits",
+      "Have two team members present their own work to industry while you sit in the audience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fashion-design-100-11",
+   "name": "Archive for the Next Designer",
+   "summary": "Keep a working archive of one collection a season, so that a student could rebuild a look and understand every choice.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Save the whole trail",
+     "do": [
+      "Keep brief, research, rejected ideas, toile photos, final pattern, spec, swatches and cost for each look",
+      "Date and label every file the same way"
+     ]
+    },
+    {
+     "name": "Write the reasons",
+     "do": [
+      "Record why a seam, cloth or look changed and who argued for it",
+      "Note what wore badly after a year of use"
+     ]
+    },
+    {
+     "name": "Teach from it",
+     "do": [
+      "Run a yearly seminar where students take a look apart on paper",
+      "Ask what they would solve differently today"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a student rebuild one piece from the file alone",
+      "Fill each gap they hit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fashion-design",
+     "rung": 100,
+     "can_dos": [
+      "fashion-design-100-head-1",
+      "fashion-design-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

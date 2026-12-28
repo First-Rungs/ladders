@@ -1,0 +1,454 @@
+{
+ "ladder": "food-handling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-handling-safe-food-at-home-1",
+   "name": "Clean Hands, Clean Counter",
+   "summary": "The learner shows clean habits before helping with food.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Wash hands with soap for the full time",
+      "Dry with a clean towel"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Clean the counter with an adult",
+      "Wash again after touching raw food or a pet"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do it for a week without reminders",
+      "Teach someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "safe-food-at-home",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-safe-food-at-home-4",
+   "name": "Refrigerator Rescue",
+   "summary": "The learner checks the refrigerator for safe storage and old food.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check and sort",
+     "do": [
+      "Find the thermometer and compare it with official guidance",
+      "Look at dates with an adult",
+      "Ask an adult to move raw meat below ready food, then everyone washes hands"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Label leftovers with the date",
+      "Repeat each week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "safe-food-at-home",
+     "can_dos": []
+    },
+    {
+     "ladder": "butchery",
+     "rung": 10,
+     "can_dos": [
+      "butchery-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-safe-food-at-home-5",
+   "name": "Grocery Trip Food Safety",
+   "summary": "The family keeps cold and raw foods safe from store to kitchen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Bring a cooler if the trip is long",
+      "List cold foods last"
+     ]
+    },
+    {
+     "name": "Shop",
+     "do": [
+      "Keep raw meat separate",
+      "Check packages and dates"
+     ]
+    },
+    {
+     "name": "Store",
+     "do": [
+      "Put cold food away first",
+      "Say how long it was out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "safe-food-at-home",
+     "can_dos": []
+    },
+    {
+     "ladder": "butchery",
+     "rung": 10,
+     "can_dos": [
+      "butchery-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-handler-certificate-1",
+   "name": "Pass the Food Handler Course",
+   "summary": "The learner completes a course accepted where they live or plan to work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check and learn",
+     "do": [
+      "Ask the local health department which course counts",
+      "Study germs, temperature, allergies and cleaning"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Take the test",
+      "Save the certificate and renewal date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-handler-certificate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-protection-manager-6",
+   "name": "Illness and Exclusion Decision Board",
+   "summary": "Make a manager's board for staff illness reports that matches the current local food code and protects private health facts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Collect the code's rules on vomiting, diarrhea, jaundice, sore throat with fever, infected cuts and diagnosed illnesses",
+      "Note regulator reporting and high-risk customers"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Write exclude, restrict or work with protection for ten cases",
+      "Include who clears return and what record is kept"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Practice asking for symptoms without demanding a private diagnosis",
+      "Tell the worker what happens to the shift"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have a food safety trainer score the ten",
+      "Correct any unsafe guess",
+      "Hand the wording to human resources or the owner for approval before use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-protection-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-safe-food-at-home-7",
+   "name": "Nine Allergens Label Hunt",
+   "summary": "You search the packages in your kitchen for the nine major allergens and make a household map of where each one hides.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the nine",
+     "do": [
+      "List milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame",
+      "Look for the word contains near the ingredients"
+     ]
+    },
+    {
+     "name": "Read twenty labels",
+     "do": [
+      "Copy the allergen words exactly",
+      "Mark any that says may contain and find out that this warning is voluntary"
+     ]
+    },
+    {
+     "name": "Trace a sandwich",
+     "do": [
+      "Follow a knife from the peanut butter to the jelly jar",
+      "Draw where the allergen went next"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Write a snack that a guest with one of these allergies could be offered",
+      "Have a parent check every label again and ask the guest's own family before anyone eats it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "safe-food-at-home",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-handler-certificate-9",
+   "name": "Order With an Allergy",
+   "summary": "You act out a restaurant order from a guest with a sesame allergy, from the table to the plate, and catch each point where it could go wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cast it",
+     "do": [
+      "Choose a guest, a server, a cook and a runner",
+      "Use paper plates and written ingredient labels"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run it badly",
+     "do": [
+      "Let the server say probably fine and the cook reuse a spoon",
+      "Have the others stop the scene at each slip"
+     ]
+    },
+    {
+     "name": "Run it well",
+     "do": [
+      "Repeat the allergy back, check labels, change gloves, wash hands, use clean tools and carry the plate alone",
+      "Mark the ticket so nobody misses it"
+     ]
+    },
+    {
+     "name": "Write the script",
+     "do": [
+      "Include the honest line for when the kitchen cannot be sure",
+      "Say when to call emergency services if a guest has trouble breathing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-handler-certificate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-protection-manager-8",
+   "name": "Reading Fifty Inspection Reports",
+   "summary": "You collect public restaurant inspection reports and find which violations matter most and which keep returning.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Take fifty reports from your health department's public records",
+      "Leave business names off your own sheet"
+     ]
+    },
+    {
+     "name": "Code them",
+     "do": [
+      "Sort each violation as priority, foundation or core using the Food Code's terms or your state's words",
+      "Match it to a risk factor such as holding temperature or poor hygiene"
+     ]
+    },
+    {
+     "name": "Look for repeats",
+     "do": [
+      "Find which ones come back at the next visit",
+      "Ask what sort of fix would have stopped them"
+     ]
+    },
+    {
+     "name": "Brief a manager",
+     "do": [
+      "Write one page with the top three and a daily check for each",
+      "Have a food protection manager say which check would never survive a Friday night"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-protection-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-protection-manager-9",
+   "name": "Outbreak at the Potluck",
+   "summary": "You work an invented outbreak from sick people's lists to a named food and the mistake behind it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the case",
+     "do": [
+      "Give forty guests a menu, who ate what and when they fell ill",
+      "Hide one badly cooled dish among six innocent ones"
+     ]
+    },
+    {
+     "name": "Draw the curve",
+     "do": [
+      "Graph cases by hour from the meal",
+      "Compare the peak with incubation times for Staph, Clostridium perfringens and norovirus"
+     ]
+    },
+    {
+     "name": "Find the food",
+     "do": [
+      "Work out the attack rate for people who ate each dish and those who did not",
+      "Divide the two and see which stands out"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "List what a manager keeps, throws out and reports to the health department",
+      "Say what must never be decided by the manager alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-protection-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-protection-manager-10",
+   "name": "Allergen Grid for Twelve Dishes",
+   "summary": "You build a dish-by-allergen grid for a real or sample menu and design how it stays correct after a supplier changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break down the dishes",
+     "do": [
+      "Get every recipe, sauce and garnish with its label",
+      "Mark the nine major allergens for each ingredient, down to the frying oil"
+     ]
+    },
+    {
+     "name": "Mark shared gear",
+     "do": [
+      "Add fryer, grill, slicer and cutting boards",
+      "Use a different sign for contains and for shared equipment"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Swap one supplier's bread for another with sesame",
+      "See how many places would need changing and who would notice"
+     ]
+    },
+    {
+     "name": "Set the rule",
+     "do": [
+      "Name who updates it, when and where old copies go",
+      "Have a second certified manager check three dishes against the packages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-protection-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-food-handling-food-protection-manager-11",
+   "name": "Four-Hour Rule Procedure",
+   "summary": "You write the procedure a kitchen would need to hold sandwiches by time instead of temperature, and test it on a pretend lunch rush.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the rule",
+     "do": [
+      "Find time as a public health control in the current Food Code",
+      "Write its starting temperature, limit, labels and written procedure requirements"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Say who marks the time, where and in what words",
+      "State that food past its time is thrown out and never goes back to the cooler"
+     ]
+    },
+    {
+     "name": "Test on paper",
+     "do": [
+      "Run twenty trays through a timeline with late labels and a shift change",
+      "Count any tray whose age nobody can prove"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Turn it into a card with no more than six lines",
+      "Check with the local health authority's published rules whether approval is needed first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-handling",
+     "rung": "food-protection-manager",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

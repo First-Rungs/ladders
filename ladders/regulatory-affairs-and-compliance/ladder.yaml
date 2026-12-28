@@ -1,0 +1,318 @@
+id: regulatory-affairs-and-compliance
+name: Regulatory Affairs and Compliance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: regulatory-affairs-and-compliance
+summary: >
+  Keeping products and organizations within the rules, from following and
+  explaining everyday rules and reading labels closely, through finding the
+  rules for a product and supporting a compliance team, to setting regulatory
+  strategy for new products and designing compliance programs at the depth of
+  a master's degree in regulatory affairs or compliance.
+why_it_matters: >
+  Every medicine, medical device, food, chemical, bank account and app that
+  holds personal data has to meet rules before and after it reaches people,
+  and someone has to know those rules, show the evidence and say no when
+  something is not allowed. Software and AI now draft routine documents and
+  screen transactions, so the people who climb in this field are the ones who
+  can judge what the machines produce, plan a path through rules that are
+  still changing and keep an organization honest under pressure.
+who_masters:
+  summary: >
+    People who master regulatory affairs and compliance tend to be honest in
+    every detail, think before they act and take the lead when a rule needs
+    explaining or a problem needs fixing. The work is orderly and exact, with
+    a strong share of persuading and leading others, and it rewards
+    independence, good working relationships and an organization that backs
+    its people. Each of these habits is built on the rungs, from telling the
+    truth about a broken rule to leading a meeting with a regulator; none is
+    given.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 0 the learner tells a parent what really happened when a rule was broken, at rung 50 steps back from a decision when they have a conflict of interest, and at rung 90 refuses to sign a misleading claim under deadline pressure."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner checks a package against a checklist before trusting it, at rung 70 tells a senior colleague they are not sure something is allowed, and at rung 100 sets the checks a person must still make before an organization relies on an AI tool."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 30 the learner gets a club to agree a code of conduct, at rung 70 designs training that changes what people do, and at rung 100 leads a meeting with a regulator and reports plainly to a board."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner traces a news story back to the agency's own notice, at rung 40 reads the official text of a regulation instead of a summary, and at rung 100 works through a question the rules have not yet settled."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 40 the learner puts a citation in every row of a product's rule table, at rung 60 finds gaps in a record set before a deadline, and at rung 70 checks every figure in a machine-drafted section against its source."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-1041.07, 11-9199.01, 13-1041.00, 13-1041.04, 13-2061.00]
+workforce_entry:
+  rung: 60
+  roles: ["compliance assistant", "regulatory affairs intern", "compliance and risk apprentice"]
+  basis:
+    method: rung-text
+    note: "Rung 60 holds the supporting work a regulatory affairs or compliance team pays a newcomer to do under supervision: keeping registrations, licences and training records complete, tracking rule changes, clearing flagged items by procedure and observing audits. England's level 3 compliance and risk officer apprenticeship hires at this point. O*NET places regulatory affairs specialists and compliance officers in Job Zone Four, where a bachelor's degree is usual, so most associate and specialist posts are filled at rung 80; internships, co-op terms and apprenticeships open earlier."
+    sources:
+      - title: "Regulatory Affairs Specialists (13-1041.07)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/13-1041.07
+      - title: "Compliance Officers (13-1041.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/13-1041.00
+      - title: "Compliance and risk officer (ST0362)"
+        publisher: "Skills England"
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0362-v1-1
+scope: >
+  Regulatory affairs and compliance as one field with three strands that all
+  learners meet through rung 80: product regulatory affairs (getting
+  medicines, medical devices, foods, cosmetics, chemicals and other regulated
+  products to market and keeping them there: routes to market, submissions,
+  labelling, duties after sale and dealing with regulators); organizational
+  compliance and ethics (compliance programs, policies, training, reporting
+  and investigation, monitoring and audit, with financial crime and privacy as
+  the two largest specialist areas); and regulation from the government side
+  (licensing examination, inspection and investigation by public agencies).
+  The product strand follows the domains of the Regulatory Affairs
+  Professionals Society's Regulatory Competency Framework; the program strand
+  follows the elements of an effective compliance program in the U.S.
+  Sentencing Guidelines as the Department of Justice's Evaluation of
+  Corporate Compliance Programs applies them. From rung 90 the learner
+  deepens one area, such as medicines, devices, food, chemicals, financial
+  crime, privacy or government inspection.
+
+  This ladder teaches about rules and how organizations keep them; it never
+  gives legal advice, and a compliance professional is not anyone's lawyer.
+  The practice of law, legal advice and the law license belong to Law, which
+  this ladder points to whenever a question needs counsel. Neighbours: how
+  laws and regulations are made, and policy argument, belong to Civics and
+  Government; running a public agency, including regulation, licensing and
+  inspection as administrative work, belongs to Public Administration, while
+  this ladder holds the examiner's, inspector's and investigator's own craft;
+  quality management systems, inspection and testing of products belong to
+  Quality and Inspection, and this ladder assesses them only against what a
+  regulator requires; workplace safety compliance belongs to Occupational
+  Safety; financial statement audit and internal control over financial
+  reporting belong to Accounting; health care privacy and compliance inside a
+  health organization are shared with Health Administration, which goes
+  deeper into that one sector; technical security belongs to Cybersecurity;
+  investing and advising clients to Finance and Investing; insurance
+  regulation to Insurance and Risk; sustainability reporting to
+  Sustainability and ESG; food chemistry and safety systems to Food Science;
+  permits and pollution control to Environmental Engineering; criminal
+  investigation to Law Enforcement. No skill ladder counts toward a rung yet.
+
+  Safety: parent notes cover recall lookups (20), public comments on
+  proposed rules (40), reviewing a club's records (50) and a first job with
+  confidential information (60). Interviews with professionals at 40 use the
+  approved Broadcasting and Podcasting rung 25 gate word for word; observing
+  audits and inspections of sites at 60 uses the approved Occupational Safety
+  rung 45 gate word for word with a closing passage. One new Safety Gate,
+  held for Jordan, covers taking part in internal investigations at 80.
+
+  Placement: the field has no license of its own. 100 is master's depth in
+  regulatory affairs, regulatory science or compliance (Northeastern's and San
+  Diego State's MS in Regulatory Affairs, a Master of Studies in Law with a
+  CCB-accredited compliance certificate, England's level 7 regulatory affairs
+  specialist apprenticeship) with the practice to lead strategy and a
+  program. A bachelor's degree with a regulatory or compliance internship sits
+  at 80. Professional certifications that ask for experience are placed where
+  their knowledge sits and say so: the CCEP and CHC (a year in a compliance
+  role, or an accredited university program) and CAMS (eligibility credits
+  from education, experience and training) at 90. Beyond 100 (a note, not a
+  rung): the Regulatory Affairs Certification (RAC-Drugs or RAC-Devices),
+  which asks for a master's degree and two years of regulatory experience, or
+  a bachelor's and three; RAPS Fellow status; leading a company's regulatory
+  function or serving as its chief compliance officer; senior roles in a
+  regulatory agency; and a doctorate in regulatory science.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government, research-and-citation, debate-and-rhetoric]
+  feeds: [law, quality-and-inspection, health-administration, public-administration, management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "FBLA Business Law or Business Ethics event (competed)"
+    issuer: "Future Business Leaders of America"
+    rung: 40
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: "High school events on business law and on ethical decisions in business; a competed event signals the head can-dos at 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "National High School Ethics Bowl, team member at a regional bowl"
+    issuer: "National High School Ethics Bowl (Parr Center for Ethics, University of North Carolina at Chapel Hill)"
+    rung: 40
+    url: https://nhseb.org/how
+    note: "Teams reason through published cases in civil, judged discussion; it signals the heart can-do at 40 and the case work of rung 30. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "HOSA Medical Law and Ethics event (competed)"
+    issuer: "HOSA-Future Health Professionals"
+    rung: 40
+    url: https://hosa.org/guidelines
+    note: "The same rung as on Health Administration, which lists this event with two others. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "FBLA Business Law or Business Ethics event, state or national placement"
+    issuer: "Future Business Leaders of America"
+    rung: 50
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: "A placement shows the depth of the mock review and pathway report of this rung; Accounting places FBLA placements at 50 in the same way. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Foundation in Regulatory Affairs (FRA): Introduction to Regulatory Affairs"
+    issuer: "Regulatory Affairs Professionals Society (RAPS)"
+    rung: 60
+    url: https://www.raps.org/certify-advance/credentials/fra.html
+    note: "An assessment-based certificate for students, newcomers and people moving in from quality or clinical work, with no experience required; the exam tests recall of basic facts about health product lifecycles and the US, Canadian and EU systems, in a device or a pharmaceutical track. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Compliance and risk officer apprenticeship, level 3 (ST0362)"
+    issuer: "Skills England, with employers and end-point assessment organizations"
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0362-v1-1
+    note: "England's entry apprenticeship for financial services compliance (about fifteen months); apprentices support reviews and audits, investigate issues such as suspicious transactions and keep records. Version 1.1 is linked; a version 2.0 has replaced it. Completion may sit nearer 70. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Foundation in Regulatory Affairs (FRA): Global Regulatory Strategy"
+    issuer: "Regulatory Affairs Professionals Society (RAPS)"
+    rung: 70
+    url: https://www.raps.org/certify-advance/credentials/fra.html
+    note: "The second FRA topic: global authorities, foundational strategy, and submissions across the product lifecycle; no experience required. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Information Privacy Professional/United States (CIPP/US)"
+    issuer: "International Association of Privacy Professionals (IAPP)"
+    rung: 70
+    url: https://iapp.org/certify/cippus
+    note: "Only for the privacy area. US privacy law and transfers of personal data to and from other places; the IAPP's page lists no experience requirement. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Securities Industry Essentials (SIE) exam passed"
+    issuer: "FINRA"
+    rung: 70
+    url: https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam
+    note: "Only for financial services compliance. The same rung as on Finance and Investing; FINRA sets a minimum age, and the exam alone does not permit securities business. finra.org refuses automated requests; placement follows Finance and Investing's reading. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Registered Apprenticeship, regulatory affairs specialist (RAPIDS 2062HY)"
+    issuer: "U.S. Department of Labor and its registered program sponsors"
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: "On the Department of Labor's list of apprenticeable occupations (linked to O*NET 13-1041.07 in First Rungs' apprenticeship coverage). Its current work processes and length were not confirmed this run; completion is placed where a working associate stands. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Bachelor's degree in a life science, engineering, business or related field, with a regulatory or compliance internship"
+    issuer: "Accredited universities"
+    rung: 80
+    url: https://www.onetonline.org/link/summary/13-1041.07
+    note: "O*NET places regulatory affairs specialists and compliance officers in Job Zone Four, where a bachelor's degree is usual. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Compliance and Ethics Professional (CCEP)"
+    issuer: "Compliance Certification Board (CCB), with the Society of Corporate Compliance and Ethics"
+    rung: 90
+    url: https://help.corporatecompliance.org/support/solutions/articles/47001285068-work-experience-and-ceu-requirements-for-eligibility-exam-requirements-
+    note: "Eligibility asks for a year in a full-time compliance role (or 1,500 hours of compliance duties) within the past two years plus twenty approved continuing education units, or completion of a CCB-accredited university program; then an exam. A capable learner reaches it a year or so after rung 80, or through an accredited master's route. The international CCEP-I follows the same rules. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified in Healthcare Compliance (CHC)"
+    issuer: "Compliance Certification Board (CCB), with the Health Care Compliance Association"
+    rung: 90
+    url: https://help.corporatecompliance.org/support/solutions/articles/47001285068-work-experience-and-ceu-requirements-for-eligibility-exam-requirements-
+    note: "The same eligibility rules as the CCEP, for health care compliance. Health Administration does not place it yet. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Anti-Money Laundering Specialist (CAMS)"
+    issuer: "Association of Certified Anti-Money Laundering Specialists (ACAMS)"
+    rung: 90
+    url: https://www.acams.org/en/cams
+    note: "Only for the financial crime area. Candidates need ACAMS membership and forty eligibility credits; the 2020 candidate handbook gives twenty for a bachelor's degree, thirty for a master's, ten for each year of financial crime work and one for each hour of related training. acams.org refuses automated requests; read through ACAMS's own eligibility page and handbook. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Master of Science in Regulatory Affairs (example, Northeastern University)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://catalog.northeastern.edu/graduate/professional-studies/masters-degree-programs/regulatory-affairs-ms/
+    note: "One worked example: thirty-four semester hours covering compliance, product lifecycle strategy, safety science, human research and food, drug and device law, with a capstone in global regulatory practice and optional concentrations in biopharmaceuticals, clinical research, global affairs or devices. The degree shows the knowledge of this rung; the can-dos also ask for leading strategy and a program. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master of Science in Regulatory Affairs (example outcomes, San Diego State University)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://regsci.sdsu.edu/msra-dlo/
+    note: "A second example, with published degree outcomes from research on the rules through submissions and support after approval to leadership on cross-functional teams. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master of Studies in Law with a CCB-accredited compliance certificate (example, USC Gould School of Law)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://gould.usc.edu/academics/certificates/ccb/
+    note: "The master's route for the compliance strand: CCB-accredited certificates in compliance, financial compliance and health care compliance, whose graduates are treated as meeting the CCB's experience and education requirements for a year after finishing. An MSL is not a law degree and does not lead to the bar. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Regulatory affairs specialist apprenticeship, level 7 (ST0586)"
+    issuer: "Skills England, with employers and end-point assessment organizations"
+    rung: 100
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0586-v1-1
+    note: "England's master's-level apprenticeship (about thirty months) for licensing human and veterinary medicines and medical devices and keeping their licences current; entrants usually hold a science, engineering or law degree. Skills England lists it as a non-degree qualification and shows a revised version due in 2027. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Regulatory Affairs Certification (RAC-Drugs or RAC-Devices), readiness only"
+    issuer: "Regulatory Affairs Professionals Society (RAPS)"
+    rung: 100
+    url: https://www.raps.org/certify-advance/credentials/rac.html
+    note: "The exam tests the applied knowledge of this rung, but eligibility asks for a master's degree and two years of regulatory or related experience (a bachelor's and three years, a doctorate and one, or ten years without a degree), so the credential itself is usually earned beyond 100. Proposal until the issuer or a maintainer confirms."
+sources:
+  - title: "Regulatory Competency Framework (2021 edition)"
+    publisher: "Regulatory Affairs Professionals Society"
+    url: https://www.raps.org/career-and-resources/research-reports/regulatory-competency-framework.html
+    used_for: "the product strand and rungs 60 to 100 (seven domains as RAPS announced them in December 2021: leadership, ethics, business acumen, scientific and health concepts, product development and registration, regulatory framework and strategy, and post-approval duties, across four career levels; the full framework is for members and was not read); cited, never copied"
+  - title: "Evaluation of Corporate Compliance Programs"
+    publisher: "U.S. Department of Justice, Criminal Division"
+    url: https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl?inline
+    used_for: "the compliance program strand and rungs 50, 80, 90 and 100 (whether a program is well designed, resourced and empowered, and works in practice; updated September 2024 with questions on AI and whistleblowers); cited, never copied"
+  - title: "General Compliance Program Guidance"
+    publisher: "U.S. Department of Health and Human Services, Office of Inspector General"
+    url: https://oig.hhs.gov/compliance/general-compliance-program-guidance/
+    used_for: "rung 50 (the elements of a compliance program in a health care setting); cited, never copied"
+  - title: "Regulatory Affairs MS, Graduate Catalog"
+    publisher: "Northeastern University"
+    url: https://catalog.northeastern.edu/graduate/professional-studies/masters-degree-programs/regulatory-affairs-ms/
+    used_for: "defining rung 100 (thirty-four semester hours, core courses and a capstone in global regulatory practice); cited, never copied"
+  - title: "MS in Regulatory Affairs, degree learning outcomes"
+    publisher: "San Diego State University"
+    url: https://regsci.sdsu.edu/msra-dlo/
+    used_for: "rungs 70 to 100 (nine outcomes from researching the rules to cross-functional leadership); cited, never copied"
+  - title: "CCB-accredited certificates"
+    publisher: "USC Gould School of Law"
+    url: https://gould.usc.edu/academics/certificates/ccb/
+    used_for: "rung 100 for the compliance strand and the CCEP placement (accredited coursework treated as meeting CCB eligibility); cited, never copied"
+  - title: "Regulatory affairs specialist (ST0586)"
+    publisher: "Skills England"
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0586-v1-1
+    used_for: "rung 100 (level 7, about thirty months, duties from strategy to licence applications, approved November 2018, in revision); cited, never copied"
+  - title: "Compliance and risk officer (ST0362)"
+    publisher: "Skills England"
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0362-v1-1
+    used_for: "rung 60 and workforce_entry (level 3, entry compliance work in financial services); cited, never copied"
+  - title: "Regulatory Affairs Certification (RAC)"
+    publisher: "Regulatory Affairs Professionals Society"
+    url: https://www.raps.org/certify-advance/credentials/rac.html
+    used_for: "rung 100 and the Beyond 100 note (eligibility by degree and years of experience); cited, never copied"
+  - title: "Foundation in Regulatory Affairs (FRA)"
+    publisher: "Regulatory Affairs Professionals Society"
+    url: https://www.raps.org/certify-advance/credentials/fra.html
+    used_for: "rungs 60 and 70 (two assessment-based certificates with no experience required); cited, never copied"
+  - title: "Work experience and CEU requirements for eligibility"
+    publisher: "Compliance Certification Board (Society of Corporate Compliance and Ethics help centre)"
+    url: https://help.corporatecompliance.org/support/solutions/articles/47001285068-work-experience-and-ceu-requirements-for-eligibility-exam-requirements-
+    used_for: "rung 90 (CCEP, CCEP-I and CHC eligibility); cited, never copied"
+  - title: "CAMS Candidate Handbook (September 2020) and eligibility rules"
+    publisher: "Association of Certified Anti-Money Laundering Specialists"
+    url: https://www.acams.org/en/contact-us/faqs/eligibility-rules
+    used_for: "rung 90 (forty eligibility credits from education, experience and training); the handbook was read at https://www.acams.org/sites/default/files/2020-09/EN-CAMS_HB_090120.pdf and may have been revised since; acams.org refuses automated link checks; cited, never copied"
+  - title: "CIPP/US"
+    publisher: "International Association of Privacy Professionals"
+    url: https://iapp.org/certify/cippus
+    used_for: "rung 70 (US privacy law certification for practitioners); cited, never copied"
+  - title: "Regulatory Affairs Specialists (13-1041.07)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/13-1041.07
+    used_for: "rungs 60 to 80 and workforce_entry (tasks, Job Zone Four, titles from regulatory submissions associate to regulatory consultant; read through My Next Move); cited, never copied"
+  - title: "Compliance Officers (13-1041.00)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/13-1041.00
+    used_for: "the government strand at rungs 60 to 80 (licensing examination and enforcement; Job Zone Four; read through My Next Move); cited, never copied"
+  - title: "Government Property Inspectors and Investigators (13-1041.04); Regulatory Affairs Managers (11-9199.01); Compliance Managers (11-9199.02)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/11-9199.01
+    used_for: "rungs 80 to 100 (inspection, investigation and leading regulatory and compliance functions); cited-unopened in this run"
+  - title: "A Guide to the Rulemaking Process"
+    publisher: "Office of the Federal Register"
+    url: https://www.federalregister.gov/uploads/2011/01/the_rulemaking_process.pdf
+    used_for: "rungs 30, 40 and 60 (how a proposed rule becomes final); cited-unopened in this run, link checked"
+  - title: "National High School Ethics Bowl: how it works"
+    publisher: "Parr Center for Ethics, University of North Carolina at Chapel Hill"
+    url: https://nhseb.org/how
+    used_for: "rungs 30 and 40 (case discussion and the regional bowl credential); cited-unopened in this run, link checked"
+  - title: "FBLA High School Competitive Events"
+    publisher: "Future Business Leaders of America"
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: "rungs 40 and 50 (Business Law and Business Ethics events, seen in state guidelines for 2026-27 in a search this run); cited, never copied"
+  - title: "Read the Label Youth Outreach Materials"
+    publisher: "U.S. Food and Drug Administration"
+    url: https://www.fda.gov/food/nutrition-facts-label/read-label-youth-outreach-materials
+    used_for: "rungs 10 and 20 (reading food labels with children); cited-unopened in this run, link checked"
+license: CC-BY-4.0

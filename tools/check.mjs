@@ -42,6 +42,7 @@
 //  select            every <select> in site/ and api/ source is the design system's Select:
 //                     class "f" inside <span class="select-box"> (/design-system/#c-select).
 
+import { checkWays } from './ways-to-climb.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -673,6 +674,10 @@ if (isMain) {
     }
     for (const m of perrs) console.log(`  x community/contributors.yaml [people] ${m}`);
     total += perrs.length;
+  }
+  // Ways to climb: real rungs, none with a Safety Gate or a parent note, drafts only, voice (docs/WAYS-TO-CLIMB.md).
+  if (process.argv.length <= 2) {
+    for (const m of checkWays(process.cwd(), (t) => voiceProblems(t, { kind: 'code' }))) { console.log(`  x ${m} [ways]`); total++; }
   }
   // 12 cut-off text in community/*.yaml.
   if (process.argv.length <= 2) {

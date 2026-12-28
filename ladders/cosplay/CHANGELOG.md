@@ -1,5 +1,9 @@
 # Changelog — Cosplay
 
+## 1.0.3 (24 Dec 2026)
+
+- Counts toward Makeup and Costume rung 20, now drafted: that rung's can-dos restate this ladder's reference board and plan, altering and machine sewing, wig, makeup, and consent and skin tone can-dos. `makeup-and-costume` added to `counts_toward` and `feeds`, and the scope names the field ladder for stage costume, wigs and makeup instead of calling it not yet drafted. No can-do changed.
+
 ## 1.0.2 (18 Dec 2026)
 
 - Dead link replaced: New York Comic Con's Cosplay and Prop Rules now point to their current address, and the source line follows their present wording on props. No can-do changed.

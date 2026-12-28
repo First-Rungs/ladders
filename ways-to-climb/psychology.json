@@ -1,0 +1,321 @@
+{
+ "ladder": "psychology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-psychology-005-2",
+   "name": "Homemade Memory Match",
+   "summary": "The learner draws a deck of matching picture pairs, plays memory match with the family, and figures out which tricks help them remember where the cards are. At the end there is a homemade game and a trick the learner can teach.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Cut twenty same-sized cards from card",
+      "Draw ten pictures, each one twice"
+     ]
+    },
+    {
+     "name": "Play and notice",
+     "do": [
+      "Play at least three games of memory match",
+      "After each game, say what helped you remember a card"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Teach your trick",
+     "do": [
+      "Pick your best trick, like saying the picture's name out loud or remembering its row",
+      "Teach it to a family member and play one more game using it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 5,
+     "can_dos": [
+      "psychology-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-005-3",
+   "name": "Brain Fuel Week",
+   "summary": "For a week the learner keeps a simple chart of sleep, breakfast and active play, and rates each day how sharp their brain felt. At the end the learner can say what the brain does and which habits seemed to help it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what the brain runs",
+     "do": [
+      "Read a library book page about the brain with a grown-up",
+      "Say that the brain runs thinking, feeling, moving and remembering"
+     ]
+    },
+    {
+     "name": "Chart the week",
+     "do": [
+      "Each morning, mark the chart for bedtime, wake time and breakfast",
+      "Each evening, mark active play and color a face for how sharp your brain felt"
+     ]
+    },
+    {
+     "name": "Share what helped",
+     "do": [
+      "Look at your chart and find your sharpest and foggiest days",
+      "Tell the family which of sleep, food and exercise seemed to help most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 5,
+     "can_dos": [
+      "psychology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-060-6",
+   "name": "Welch by Hand, Then Software",
+   "summary": "Run a t-test and a chi-square on open data in software, then check each a second way until the numbers match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "From an open data set, pick one mean comparison and one table of counts",
+      "Write the null hypothesis for each",
+      "Check independence and that expected counts are large enough"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Get Welch's t with degrees of freedom, p, a confidence interval and Cohen's d",
+      "Get chi-square with df and Cramer's V"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compute the t statistic and each expected count by hand or spreadsheet",
+      "Explain any difference beyond rounding",
+      "If an AI tool gave output, find where it chose a different test"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write both results in APA style",
+      "Add one plain sentence for each that never says \"proves\"",
+      "Have a teaching assistant or tutor mark them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 60,
+     "can_dos": [
+      "psychology-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-060-7",
+   "name": "Report Another Lab Could Run",
+   "summary": "Write an APA-style lab report on a class experiment or open data set, and have a stranger to the study rebuild the method from your pages alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Narrow the introduction from the problem to a hypothesis",
+      "Write method under participants, materials and procedure",
+      "Put results before any interpretation"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give only the method section to another student",
+      "Have them write the steps, timings and instructions they would use",
+      "Mark every guess they had to make"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Add what was missing",
+      "Check that each citation has a reference and each reference a citation",
+      "Report exact p values and effect sizes"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Compare it with the journal article reporting standards for quantitative work",
+      "Have an instructor grade the method on whether it could be repeated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 60,
+     "can_dos": [
+      "psychology-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-060-8",
+   "name": "Design Match Table",
+   "summary": "Match ten research questions to designs and defend each choice against an examiner who prefers another.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make two questions each for experimental, correlational, longitudinal, cross-sectional and case study designs",
+      "Hide the answers on the back"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "For each state the design, the main inference it allows and its worst threat, such as cohort effects, attrition or the third variable",
+      "Add why an experiment would be impossible or wrong where that is so"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Change one detail in five questions so that a different design becomes best",
+      "Explain what flipped"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an instructor or graduate student draw four",
+      "Answer in ninety seconds each",
+      "Revise any you lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 60,
+     "can_dos": [
+      "psychology-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-060-9",
+   "name": "Best Case for the Other Side",
+   "summary": "Write and argue both sides of a live dispute in psychology, such as whether smartphones harm teenagers' mental health, for a class or club audience.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find two meta-analyses or large studies that lean opposite ways",
+      "List effect sizes, samples and measures",
+      "Separate disagreement on facts from disagreement on values"
+     ]
+    },
+    {
+     "name": "Steelman",
+     "do": [
+      "Write the view you reject so well that someone who holds it signs off",
+      "Write your own case in the same length"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Present both in ten minutes",
+      "Let the audience question the evidence",
+      "Concede a sound point aloud"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Rewrite your position with what changed and why",
+      "State the finding that would move you further"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 60,
+     "can_dos": [
+      "psychology-60-heart-1",
+      "psychology-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-psychology-060-10",
+   "name": "Exam Problem Study Table",
+   "summary": "Run a weekly problem table for introductory psychology students that trains them to apply ideas to new cases.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Each week make four cases nobody has seen, such as an invented patient with damage to one lobe or a store's reward plan",
+      "Build one wrong answer from a common mix-up, such as encoding and retrieval"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have students answer alone, then compare reasons",
+      "Ask \"what in the case tells you that?\"",
+      "Keep real people's problems out of it"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Record which area causes most misses",
+      "Space those items back in two and five weeks later",
+      "Bring puzzles you cannot settle to the instructor"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "At term's end give fresh cases on all five areas",
+      "Compare with the first week",
+      "Hand the case bank to the next leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "psychology",
+     "rung": 60,
+     "can_dos": [
+      "psychology-60-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

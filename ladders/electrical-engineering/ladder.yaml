@@ -3,7 +3,7 @@ name: Electrical Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 summary: >
   Designing, analyzing and testing electrical systems that make, move, control
   and use energy and signals, from lighting a first bulb and making an
@@ -73,8 +73,10 @@ scope: >
   apprenticeship); Electronics holds hobby and technician circuit work,
   soldering, circuit boards and electronic product design; Robotics holds
   robots as whole systems; Mechanical Engineering holds the machines a motor
-  drives; Physics holds the physics itself; computer hardware and software
-  belong to Computer Science and IT and Networking.
+  drives; Physics holds the physics itself; designing computer hardware
+  (digital logic, processors, embedded systems and chips) belongs to
+  Computer Hardware Engineering, and software to Computer Science and IT and
+  Networking.
   Skill ladders that count toward this field once drafted: Electric Motors
   (about rungs 10 to 25), Solar Power Projects (about rung 20) and
   Microcontroller Projects (about rung 25). Finer rungs 5, 15, 25 and 35 split

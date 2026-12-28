@@ -1,0 +1,1390 @@
+{
+ "ladder": "heritage-crafts",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-heritage-crafts-005-5",
+   "name": "Thank Your Teacher Weaving",
+   "summary": "The learner makes a small woven piece for the person who taught them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and make",
+     "do": [
+      "Watch and copy the over-and-under",
+      "Weave a mat that holds together"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Say what they taught you",
+      "Show the row you're proudest of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-heart-1",
+      "heritage-crafts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 5,
+     "can_dos": [
+      "fiber-arts-05-head-1"
+     ]
+    },
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-hands-1",
+      "paper-crafts-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-010-5",
+   "name": "Over and Under a Season",
+   "summary": "The maker finishes one natural-material piece across several sittings.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan and work",
+     "do": [
+      "Learn how to soak, wrap and store it",
+      "Mark where you stop each time"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Let a grown-up do the trimming",
+      "Dry it",
+      "Tell how you kept it from cracking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-heart-1",
+      "heritage-crafts-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-000-1",
+   "name": "Our Handmade Shelf",
+   "summary": "A learner goes around the home with a grown-up finding things that were made by hand, then sets up a small display with a picture label for each. At the end they can point to each object and say what it is made of.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and gather",
+     "do": [
+      "Walk through the home with a grown-up and look for things made by hand, such as a basket, a quilt, a carved spoon or a belt",
+      "Touch each one gently and guess what it is made of",
+      "Choose five and set them out on a shelf or table, with a grown-up carrying anything breakable"
+     ]
+    },
+    {
+     "name": "Label and show",
+     "do": [
+      "Draw a small picture label for each object that shows what it is made of, such as a tree for wood or a sheep for wool",
+      "Give the family a tour, pointing to each thing and saying what it is and what it is made of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 0,
+     "can_dos": [
+      "heritage-crafts-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-000-2",
+   "name": "Feel and Bend Sorting Game",
+   "summary": "A learner explores a tray of natural craft materials with their hands and sorts them by how each one feels and bends. They pass when they can sort the tray two ways and name three materials with their eyes closed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the tray",
+     "do": [
+      "Gather small safe pieces of reed or raffia, a willow or other bendy twig, smooth wood, wool and a leather scrap",
+      "Check there are no splinters or sharp ends and lay the pieces on a tray"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort two ways",
+     "do": [
+      "Pick up each piece and say one word for how it feels",
+      "Sort the pieces into soft, smooth and rough piles",
+      "Bend each piece gently and sort again into bends easily, bends a little and does not bend"
+     ]
+    },
+    {
+     "name": "Play the eyes-closed game",
+     "do": [
+      "Close your eyes while a grown-up puts one piece in your hands",
+      "Name three materials by feel alone",
+      "Show a grown-up which piece would be best for tying and which for carving, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 0,
+     "can_dos": [
+      "heritage-crafts-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-000-3",
+   "name": "Three Handmade Stories",
+   "summary": "Over a few weeks a child asks three older relatives or neighbors about something they made by hand or were given, and really listens. At the end they have three drawings and can retell each story.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready to ask",
+     "do": [
+      "Choose three older people you know with a parent's help",
+      "Practice the question: is there something you made by hand, or that someone made for you",
+      "Practice listening with a parent until they finish talking before you speak"
+     ]
+    },
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Ask each person your question, in a visit or a call with a parent beside you",
+      "Ask one more thing, such as who made it or how long it took",
+      "Say thank you for the story"
+     ]
+    },
+    {
+     "name": "Keep the stories",
+     "do": [
+      "Draw each handmade thing after the visit",
+      "Retell one of the stories to the family from your drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 0,
+     "can_dos": [
+      "heritage-crafts-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-000-4",
+   "name": "Watch a Maker Work",
+   "summary": "A learner goes with a grown-up to a craft fair, a market stall, a museum or a neighbor's workroom to see handmade things and, if possible, someone making them. At the end they can name three things they saw, what each was made of and who made it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and look",
+     "do": [
+      "Go with a grown-up to a place where handmade things are shown or made",
+      "Keep your hands behind your back unless someone says you may touch",
+      "Point to three handmade things and say what you think each is made of"
+     ]
+    },
+    {
+     "name": "Ask and remember",
+     "do": [
+      "Ask a maker or a guide one question about how a thing was made, and listen to the answer",
+      "At home, draw the thing you liked best",
+      "Tell the family what it was made of and who made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 0,
+     "can_dos": [
+      "heritage-crafts-00-head-1",
+      "heritage-crafts-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-000-5",
+   "name": "Care for a Handmade Thing",
+   "summary": "A learner helps look after handmade things that belong to the family or an older relative: brushing dust from a basket, rubbing oil into a wooden spoon, airing a quilt. At the end each thing is cared for and the learner can say what it is made of and why that care suits it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Pick two or three handmade things with a grown-up, at home or at a relative's home",
+      "Say what each one is made of and feel how it is different",
+      "Ask the owner how they like it looked after"
+     ]
+    },
+    {
+     "name": "Do the care",
+     "do": [
+      "Brush the dust out of a basket with a soft dry brush",
+      "Rub a little cooking oil into a wooden spoon or bowl with a cloth, with a grown-up helping",
+      "Help shake out and air a quilt or woven blanket"
+     ]
+    },
+    {
+     "name": "Hand it back",
+     "do": [
+      "Give each thing back to its owner and tell them what you did",
+      "Say why wood gets oil but a basket gets a dry brush"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 0,
+     "can_dos": [
+      "heritage-crafts-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-005-1",
+   "name": "Woven Paper Place Mat",
+   "summary": "A learner weaves a place mat from paper or card strips, with every strip going over and under in turn so the mat holds together when lifted. At the end the mat is on the table at a family meal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the weave",
+     "do": [
+      "Keep a grown-up nearby",
+      "Cut or tear strips of stiff paper in two colors, with help using scissors if you need it",
+      "Tape one set of strips side by side along the top edge",
+      "Weave the first strip over one and under the next, all the way across"
+     ]
+    },
+    {
+     "name": "Weave the mat",
+     "do": [
+      "Start the second strip the opposite way, so it goes under where the first went over",
+      "Push each row snug against the last and check that every strip alternates",
+      "Glue or tape the loose ends so the mat can be picked up"
+     ]
+    },
+    {
+     "name": "Show how it works",
+     "do": [
+      "Lift the mat by one corner to prove it holds together",
+      "Point to one strip and show where it goes over and where it goes under",
+      "Set your place at dinner with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-hands-1",
+      "heritage-crafts-05-head-1"
+     ]
+    },
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 5,
+     "can_dos": [
+      "fiber-arts-05-head-1",
+      "fiber-arts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-head-2",
+      "paper-crafts-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-005-3",
+   "name": "Woven Bookmarks to Give",
+   "summary": "A learner weaves a set of small card-strip bookmarks and gives them away, starting with one for the person who showed them how to weave. At the end the bookmarks are with readers who can use them and the teacher has been thanked by name.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Weave and thank",
+     "do": [
+      "Weave one small mat from thin card strips, checking every strip alternates",
+      "Glue the ends and trim it to bookmark size with a grown-up's help",
+      "Give it to the person who showed you how to weave, and thank them"
+     ]
+    },
+    {
+     "name": "Weave a batch",
+     "do": [
+      "Weave five more bookmarks over a few sittings",
+      "Check each one holds together when you lift it by one end"
+     ]
+    },
+    {
+     "name": "Give them away",
+     "do": [
+      "Choose who gets them, such as a reading shelf at school, a library helper or neighbors who read",
+      "Hand them over and tell each person who taught you to weave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-heart-1",
+      "heritage-crafts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-hands-1",
+      "paper-crafts-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-010-1",
+   "name": "The Soak or Snap Test",
+   "summary": "In one weekend a child tests what soaking does to reed, cane or willow by bending dry pieces and pieces soaked for different times. At the end they have a results chart, a board of the bent samples, and a clear answer to why weavers soak first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Run the test",
+     "do": [
+      "Keep a grown-up nearby",
+      "Cut twelve equal lengths of round reed or thin willow",
+      "Keep three dry and soak the rest in warm water for five, fifteen and thirty minutes",
+      "Bend each piece around the same jar and record whether it cracked, kinked or bent cleanly"
+     ]
+    },
+    {
+     "name": "Show the result",
+     "do": [
+      "Tape the samples to a board in order, with the soak time written under each",
+      "Leave a soaked piece bent overnight and see what shape it keeps when dry",
+      "Explain to the family why the material is soaked before weaving and what happens when it is woven dry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-head-2"
+     ]
+    },
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-010-2",
+   "name": "Braided Key Fob Orders",
+   "summary": "A learner learns a four-strand round braid and a three-strand plait, then takes orders from family and friends for key fobs and zip pulls. Each order is braided, finished at both ends so it cannot unravel, and delivered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the braids",
+     "do": [
+      "Learn the three-strand plait and the four-strand round braid from someone who knows them or from a library book",
+      "Braid a practice length of each in cord or leather lace",
+      "Finish both ends with a tight wrapped binding or a knot and tug to test them"
+     ]
+    },
+    {
+     "name": "Take orders",
+     "do": [
+      "Show your samples to family and friends and write down who wants what color and length",
+      "With a parent's okay, agree a fair price for each one with the person ordering it before you start"
+     ]
+    },
+    {
+     "name": "Braid and deliver",
+     "do": [
+      "Braid the orders over several sittings, storing your cord neatly in between",
+      "Check every braid is even and both ends are finished before it leaves your hands",
+      "Deliver each one and show a parent your order list with every line ticked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-hands-2",
+      "heritage-crafts-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-010-3",
+   "name": "Three Crafts Field Trip",
+   "summary": "A learner visits a craft fair, a museum or a living-history site looking for three heritage crafts and the natural material each one starts from. At the end they have a field page for each craft with a sketch, the materials and one thing they learned from a person there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find three crafts",
+     "do": [
+      "Go with a parent to a place where traditional crafts are shown or demonstrated",
+      "Find three crafts, such as basketry, chair seating, wood carving or leatherwork",
+      "Sketch one piece from each craft"
+     ]
+    },
+    {
+     "name": "Trace the materials",
+     "do": [
+      "Write down the natural material each craft uses and what plant or animal it comes from",
+      "Ask a maker or guide how the material is prepared before work starts"
+     ]
+    },
+    {
+     "name": "Share the pages",
+     "do": [
+      "Finish one field page per craft with the sketch, the material and what you were told",
+      "Name the three crafts and their materials to the family without looking at your pages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-005-4",
+   "name": "Weave a Little Each Day",
+   "summary": "For two weeks a child weaves a small card-strip sample on most days, trying a new over-under pattern each time. At the end they have a sample book of patterns and can show where each strip goes over and under.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get set up",
+     "do": [
+      "Help a grown-up cut a stack of card strips in two colors",
+      "Weave one plain over-one-under-one sample and glue its ends"
+     ]
+    },
+    {
+     "name": "Weave most days",
+     "do": [
+      "Weave one small sample on most days for two weeks",
+      "Try a new pattern each time, such as over two under two, or a stripe of one color",
+      "Lift each sample to check it holds together before gluing it into your book"
+     ]
+    },
+    {
+     "name": "Show the book",
+     "do": [
+      "Show the family your sample book",
+      "Point to one strip in each sample and say where it goes over and where it goes under"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-head-1",
+      "heritage-crafts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 5,
+     "can_dos": [
+      "fiber-arts-05-head-1",
+      "fiber-arts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-head-2",
+      "paper-crafts-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-010-4",
+   "name": "Round Basket Over Three Sittings",
+   "summary": "A learner weaves a small round basket on a pre-drilled wooden base with soaked round reed over three or more sittings, keeping the reed damp or stored between them. A basket maker or a grown-up who weaves signs it off when the stakes stand upright and the border is finished.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the basket",
+     "do": [
+      "Soak the round reed in warm water until it bends without cracking",
+      "Push the stakes into the holes of the pre-drilled base with an adult showing you the first one",
+      "Weave the first rows, keeping every stake upright"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Weave a few rows in each sitting, then wrap the basket in a damp towel or let it dry and re-soak it next time",
+      "Trim the reed ends with side cutters, cutting away from your hands, with an adult nearby",
+      "Keep a note of what you did each sitting"
+     ]
+    },
+    {
+     "name": "Finish and show",
+     "do": [
+      "Soak the stakes and weave a simple border",
+      "Show the basket to a basket maker or a grown-up who weaves and point out the upright stakes and the finished border",
+      "Tell them how many sittings it took and how you kept the reed ready between them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-hands-1",
+      "heritage-crafts-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "basketry",
+     "rung": "a-reed-basket",
+     "can_dos": [
+      "basketry-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-070-6",
+   "name": "Object Archive and Voice Study",
+   "summary": "Write a documented study of one craft tradition that rests on an object, an archive record and a living maker's account.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Ask one narrow question, such as why a rim style vanished in one county",
+      "List what the published sources already claim",
+      "Get consent forms ready before any interview"
+     ]
+    },
+    {
+     "name": "Gather three kinds of proof",
+     "do": [
+      "Measure and draw at least three objects with their accession numbers",
+      "Read census, shop or guild records",
+      "Record a maker or descendant and let them correct the log"
+     ]
+    },
+    {
+     "name": "Weigh and write",
+     "do": [
+      "Set out where the sources disagree",
+      "Cite every maker and collection in one standard style",
+      "Include a map or drawing",
+      "Have a folklorist or curator review it before you give copies to the family and a local archive"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 70,
+     "can_dos": [
+      "heritage-crafts-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-070-7",
+   "name": "Jury Packet and Consistent Line",
+   "summary": "Assemble a body of related work and submit it to a juried guild or show against its written standards.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read the standards",
+     "do": [
+      "Get the guild's criteria on design, technique, materials and finish",
+      "Study accepted work in person",
+      "Choose five to ten finished pieces with one clear voice"
+     ]
+    },
+    {
+     "name": "Edit hard",
+     "do": [
+      "Inspect joints, rims, backs and undersides in raking light",
+      "Reject any piece you would explain away",
+      "Photograph each on a plain gray ground with one detail view"
+     ]
+    },
+    {
+     "name": "Write and submit",
+     "do": [
+      "Describe process, tradition and what is your own design",
+      "List any machine step honestly",
+      "Send the packet on time"
+     ]
+    },
+    {
+     "name": "Use the verdict",
+     "do": [
+      "Record juror comments word for word",
+      "Group them by design and workmanship",
+      "Write a remake plan for one piece that answers them and have a standing guild member approve it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 70,
+     "can_dos": [
+      "heritage-crafts-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-070-8",
+   "name": "Reversible Seat Repair Dossier",
+   "summary": "Reseat or mend one historic craft object with owner consent, leaving a record that lets a future conservator see and undo what you did.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Examine first",
+     "do": [
+      "Photograph all sides",
+      "Identify original material, old repairs, maker's marks and insect damage",
+      "Stop and refer it to a conservator if it is rare, painted, badly broken or tied to a museum or Tribal community"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Give the owner two options, from cleaning only to replacing the woven seat",
+      "Explain what each costs in original material",
+      "Get the choice in writing and keep removed cane or splint in a labeled bag"
+     ]
+    },
+    {
+     "name": "Repair and mark",
+     "do": [
+      "Match material, strand width and pattern",
+      "Use no nails or permanent glue",
+      "Date the new work on a hidden tag"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Write materials, method and what stays original",
+      "Have an experienced restorer check that the new work can be told apart on close inspection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 70,
+     "can_dos": [
+      "heritage-crafts-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-070-9",
+   "name": "First Fair Protege Season",
+   "summary": "Mentor a younger or newer maker through a season that ends with their own booth, entry or first sale.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Agree on goals, meeting times and credit for shared designs",
+      "If the maker is a minor, have a parent agree to everything and keep meetings where the parent or host staff can see"
+     ]
+    },
+    {
+     "name": "Critique well",
+     "do": [
+      "Every two weeks look at one new piece together",
+      "Ask what they would change, then name one strength and one fault in the making",
+      "Never fix the piece yourself"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Help them price, label and set out a mock table at home",
+      "Let them answer the hard customer questions",
+      "Review sales and comments afterward and have them write the plan for the next event"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 70,
+     "can_dos": [
+      "heritage-crafts-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-070-10",
+   "name": "Rush or Cane Pattern Identification Walk",
+   "summary": "Survey the woven seats in one historic house or antique shop and write a condition and origin note for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Arrange the visit with staff",
+      "Make a sheet for pattern, material, frame style, wear and earlier repairs",
+      "Learn to tell hand-caned holes from the groove of pressed machine cane, and twisted rush from paper fiber"
+     ]
+    },
+    {
+     "name": "Survey",
+     "do": [
+      "Look underneath without tipping or sitting on anything",
+      "Have staff handle the chairs",
+      "Photograph with permission and count strands across one opening"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Sort the seats into sound, watch and refer to a conservator",
+      "Give reasons for each",
+      "Compare three of your calls with the curator's or dealer's opinion and explain any difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 70,
+     "can_dos": [
+      "heritage-crafts-70-hands-2",
+      "heritage-crafts-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-080-6",
+   "name": "Biography of One Craft Object",
+   "summary": "Write the life story of a single handmade object and use it to teach how things carry identity in a community.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the object",
+     "do": [
+      "Use a described method such as Jules Prown's description, deduction and speculation",
+      "Record material, wear, repairs and marks before reading any label"
+     ]
+    },
+    {
+     "name": "Follow its life",
+     "do": [
+      "Trace making, use, sale, inheritance and display",
+      "Interview someone who lived with it",
+      "Note how its meaning shifted with each owner"
+     ]
+    },
+    {
+     "name": "Teach through it",
+     "do": [
+      "Write 1,500 words that connect it to one idea in folklore studies, such as performance or invented tradition",
+      "Lead a one-hour discussion with the object or photographs and have a folklorist question your weakest inference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 80,
+     "can_dos": [
+      "heritage-crafts-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-080-7",
+   "name": "Machine Pattern Correction Sheet",
+   "summary": "Correct three computer- or AI-made patterns in your craft and defend each correction to another teacher.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get one AI-suggested pattern, one laser or printed version and one digital draft for forms you know well",
+      "Credit how each was produced"
+     ]
+    },
+    {
+     "name": "Test on paper and in scale",
+     "do": [
+      "Count spokes, crossings or stitches",
+      "Look for a weave that cannot lock, grain running the wrong way, an impossible rim or a borrowed sacred motif",
+      "Mock up the doubtful section in paper strips or waste reed"
+     ]
+    },
+    {
+     "name": "Rule on it",
+     "do": [
+      "Mark each fault as structural, stylistic or cultural",
+      "Redraw what can be fixed",
+      "Explain to the second teacher what you would accept as honest new work and what breaks faith with the tradition"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 80,
+     "can_dos": [
+      "heritage-crafts-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-080-10",
+   "name": "Three Makers Archive Deposit",
+   "summary": "Document at least three makers of one tradition and deposit the collection where their families and researchers can find it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree before recording",
+     "do": [
+      "Contact the archive for its file, metadata and release requirements",
+      "Explain to each maker who could hear it",
+      "Offer limits on access and the right to withdraw a passage"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Make an uncompressed audio interview away from the bench and photograph a set of part-finished stages laid out on a table",
+      "Ask the same six core questions",
+      "Write field notes the same day"
+     ]
+    },
+    {
+     "name": "Process",
+     "do": [
+      "Index recordings by time",
+      "Describe each photo with person, place, process and local terms",
+      "Let the makers correct names and spellings"
+     ]
+    },
+    {
+     "name": "Deposit and return",
+     "do": [
+      "Transfer files, logs and releases together",
+      "Confirm the archive can open them",
+      "Give each maker copies and hold a listening session for the community"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 80,
+     "can_dos": [
+      "heritage-crafts-80-hands-2",
+      "heritage-crafts-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-080-11",
+   "name": "Community Display Agreement",
+   "summary": "Work with the community behind a craft to decide what may be shown, how it is credited and what stays out of public view.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Ask the community who has authority to speak on this",
+      "Bring a list of proposed objects, photographs and words",
+      "Pay or credit people as they request"
+     ]
+    },
+    {
+     "name": "Decide together",
+     "do": [
+      "Go item by item through show, show with changes and do not show",
+      "Record restricted seasons, designs, names and photography rules",
+      "Accept a no without asking for the secret behind it"
+     ]
+    },
+    {
+     "name": "Carry it out",
+     "do": [
+      "Write the agreement in plain words with a review date",
+      "Build the display or program exactly to it",
+      "Walk the community's representatives through before opening and fix what they mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 80,
+     "can_dos": [
+      "heritage-crafts-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-090-6",
+   "name": "Red List Style Craft Assessment",
+   "summary": "Assess how endangered one craft is with counted evidence and publish a plan to keep it alive.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define the craft",
+     "do": [
+      "Write what skills count as the core and which related trades do not",
+      "Read how the Heritage Crafts Red List sets categories such as critically endangered, endangered and viable"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Estimate working makers, their ages, current trainees, material and tool suppliers and buyers",
+      "Show where each number came from and how sure you are",
+      "Interview at least five people from different links in the chain"
+     ]
+    },
+    {
+     "name": "Judge and propose",
+     "do": [
+      "Assign a category and give the strongest argument for a different one",
+      "Name the single point most likely to fail, such as one last supplier",
+      "Write three actions with a lead, cost range and measure"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Send the draft to the makers you counted",
+      "Correct it",
+      "Present it to a heritage body or guild"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 90,
+     "can_dos": [
+      "heritage-crafts-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-090-8",
+   "name": "Festival Demonstration Area Plan",
+   "summary": "Plan and direct a public demonstration area for several traditional makers, then report what it did for them and their visitors.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose with a purpose",
+     "do": [
+      "Write one curatorial idea",
+      "Select makers with a folklorist and community advisers",
+      "Set fair fees, travel, shade, breaks and photo terms in writing"
+     ]
+    },
+    {
+     "name": "Plan the ground",
+     "do": [
+      "Draw booths, sight lines and accessible paths",
+      "Have makers show stages that need no blade, such as weaving, caning and finishing, with carved stages on film",
+      "Agree weather calls with the festival's safety lead",
+      "Write introductions each maker has approved"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "Count visitors at set times",
+      "Interview twenty about what they understood",
+      "Ask makers about pay, respect and contacts gained",
+      "Give the organizers three changes backed by those figures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 90,
+     "can_dos": [
+      "heritage-crafts-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-090-10",
+   "name": "Apprenticeship Program Evaluation Visit",
+   "summary": "Visit a folk arts apprenticeship program, interview its people away from the workbench and write an evaluation its managers can act on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read its aims, awards and past reports",
+      "Agree with staff on questions and confidentiality",
+      "Pick measures such as completion, continued practice after two years and new students taught"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Meet the coordinator, two masters and two apprentices in an office or by the display room",
+      "Ask what the money paid for and what almost made them quit",
+      "Request the records behind any success claim"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Separate evidence from opinion",
+      "Name who the program does not reach",
+      "Give three recommendations in order of cost",
+      "Read the draft with the coordinator and correct errors of fact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 90,
+     "can_dos": [
+      "heritage-crafts-90-hands-2",
+      "heritage-crafts-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-090-11",
+   "name": "Tradition Succession Meeting",
+   "summary": "Bring a craft's makers, families and suppliers to one table and leave with a written plan for who will carry each skill forward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map what could be lost",
+     "do": [
+      "List tools, patterns, material sources, stories and techniques with who holds each now",
+      "Mark any held by only one person"
+     ]
+    },
+    {
+     "name": "Convene",
+     "do": [
+      "Invite makers, relatives, a supplier and possible learners",
+      "Let elders speak first",
+      "Ask what should be passed on, to whom and what should end with its holder"
+     ]
+    },
+    {
+     "name": "Assign and check",
+     "do": [
+      "Match each at-risk skill to a learner, a recording or a supplier agreement",
+      "Set dates and names",
+      "Meet again six months later to see which transfers really happened and publish only what the group allows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 90,
+     "can_dos": [
+      "heritage-crafts-90-head-1",
+      "heritage-crafts-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-100-6",
+   "name": "Tradition History Defense",
+   "summary": "Defend a documented account of your tradition before folklorists, curators or a graduate committee, with makers from the tradition in the room.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build the account",
+     "do": [
+      "State a thesis about how makers, materials and meaning changed",
+      "Cover sources in objects, archives, fieldwork and earlier scholarship",
+      "Say where your own place in the tradition shapes your view"
+     ]
+    },
+    {
+     "name": "Seek trouble early",
+     "do": [
+      "Give chapters to a historian, a maker and a community elder",
+      "List every claim they dispute",
+      "Answer with evidence or withdraw it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present for thirty minutes with objects or images",
+      "Answer questions on method, gaps and consent",
+      "Complete the revisions and deposit the final account where the community can use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 100,
+     "can_dos": [
+      "heritage-crafts-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-100-7",
+   "name": "Position Paper on Machine Craft",
+   "summary": "Publish a signed statement of where you stand on machines, digital fabrication, AI and mass imports, then hold your own shop to it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Audit your shop",
+     "do": [
+      "List every powered, digital or bought-in step in five recent pieces",
+      "State what each does to labor, surface, price and meaning"
+     ]
+    },
+    {
+     "name": "Argue it",
+     "do": [
+      "Draw your line and give the reason, not the feeling",
+      "Answer the strongest case against you, such as access for makers with injured hands",
+      "Use evidence from your tradition's own history of tool change"
+     ]
+    },
+    {
+     "name": "Apply it",
+     "do": [
+      "Rewrite your labels, price sheet and class descriptions to match",
+      "Have a maker who disagrees reply in print",
+      "Revisit the paper after a year and note what practice made you change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 100,
+     "can_dos": [
+      "heritage-crafts-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-100-9",
+   "name": "Master Artist Letter Exchange",
+   "summary": "Guide an apprentice through the last year before independent practice by a monthly exchange of written critique, photographs and bench decisions.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the final standard",
+     "do": [
+      "Define independence as choosing material, solving a failed piece, pricing fairly and teaching a basic skill without you",
+      "Have the apprentice rate each one honestly"
+     ]
+    },
+    {
+     "name": "Exchange",
+     "do": [
+      "Each month the apprentice sends one piece in photographs with its worst fault circled",
+      "Reply with questions before advice",
+      "Ask for the decision they made and the one they rejected"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Stop approving work after the ninth month and only ask what they decided",
+      "Visit an exhibit of their finished pieces",
+      "Write a letter naming what they can now teach and invite another master to confirm it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 100,
+     "can_dos": [
+      "heritage-crafts-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-100-10",
+   "name": "Keeping Rights With the Community",
+   "summary": "Set the terms for how your patterns, recordings and stories pass on, so credit and control stay with the community they came from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List what you hold, such as patterns, interviews, ceremonial forms and family stories",
+      "Mark each as your own design, shared tradition or community-owned"
+     ]
+    },
+    {
+     "name": "Return the decision",
+     "do": [
+      "Take the list to the people with authority",
+      "Ask what may be taught, sold, archived or closed",
+      "Learn about tools such as Traditional Knowledge Labels and have an attorney draft any gift or license"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Transfer restricted items to the community's chosen keepers",
+      "Write credit lines students must use",
+      "Tell one origin story in a class with permission and have a community member confirm it was told rightly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 100,
+     "can_dos": [
+      "heritage-crafts-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heritage-crafts-100-11",
+   "name": "Masterwork Jury and Reasons Statement",
+   "summary": "Serve as a juror for a traditional craft exhibition and write reasons for every decision that a rejected maker could learn from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set criteria",
+     "do": [
+      "Agree with fellow jurors on workmanship, material, form, tradition and honest description",
+      "Declare conflicts and leave the room for any student or relative",
+      "Score three practice pieces together to align your eyes"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "View work first without names",
+      "Inspect undersides and joins",
+      "Note where innovation strengthens the form and where a machine step went undisclosed",
+      "Discuss any piece with widely split scores"
+     ]
+    },
+    {
+     "name": "Give reasons",
+     "do": [
+      "Write three sentences for each entry with one fault the maker can fix",
+      "Check that no comment attacks taste or background",
+      "Publish an essay on what the accepted group shows about the craft today"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heritage-crafts",
+     "rung": 100,
+     "can_dos": [
+      "heritage-crafts-100-hands-1",
+      "heritage-crafts-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,9 @@
 # Changelog — Pet Care
 
+## 1.0.2 (24 Dec 2026)
+
+- Counts toward Veterinary Nursing and Technology rung 20, now drafted: that rung's can-dos restate this ladder's week in charge, health watching, safe lifting and welfare rungs (rungs 4 and 5). `veterinary-technology` added to `counts_toward` and `feeds`, and one scope sentence names the three field rungs this ladder counts toward. No can-do changed.
+
 ## 1.0.1 (19 Dec 2026)
 
 - Dead link replaced: Washington State University Extension's 4-H Pets project page, which no longer opens, is replaced by University of Missouri Extension's page for the same project, Pets 1 to 3. For Pets 1 to 3 that page does not name feeding or observing behavior, so the source line no longer does (nutrition appears only under its separate guinea pig project). No can-do changed.

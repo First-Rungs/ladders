@@ -1,0 +1,713 @@
+{
+ "ladder": "bugling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bugling-the-open-notes-1",
+   "name": "Mealtime Bugler",
+   "summary": "For two weeks the learner is the one who calls the family to the evening meal with a short bugle call played from memory. It ends with a call the learner can play cleanly with a steady beat and a practice log that says what got better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick and learn the call",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose one short, simple call from a bugle call book or from a player who can teach it by ear",
+      "Clap its rhythm while tapping a steady beat with your foot",
+      "Play it slowly from the page until you can play it without looking"
+     ]
+    },
+    {
+     "name": "Practice with a plan",
+     "do": [
+      "Write a four-step plan: lip buzzing, long notes, the hard spot, the whole call",
+      "Follow the plan on your own each day before the meal",
+      "Write one line in a log each day about what got better"
+     ]
+    },
+    {
+     "name": "Sound the call",
+     "do": [
+      "Agree with the family where you will stand and when the call is sounded",
+      "Play the call from memory each evening for two weeks, keeping the beat steady",
+      "On the last evening, play it for the family and read out the best line from your log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "the-open-notes",
+     "can_dos": [
+      "bugling-2-hands-2",
+      "bugling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-the-open-notes-2",
+   "name": "Open Note Wall Chart",
+   "summary": "The learner makes a wall chart of the bugle's open notes on a hand-drawn staff, plus a set of rhythm cards with dotted notes, triplets and rests. It ends with the chart on the wall and the learner counting a written call out loud from it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Keep a grown-up nearby",
+      "Rule a large five-line staff on poster paper",
+      "Draw each open note in its place from lowest to highest and write its name underneath",
+      "Add a short note in your own words saying that lips and air change the note, not keys"
+     ]
+    },
+    {
+     "name": "Make rhythm cards",
+     "do": [
+      "Make one card each for a long note, a short note, a dotted note, a triplet and a rest",
+      "Write under each card how many beats it lasts",
+      "Shuffle the cards into a row and clap the rhythm while counting out loud"
+     ]
+    },
+    {
+     "name": "Count a real call",
+     "do": [
+      "Copy the first line of a written bugle call onto paper",
+      "Name every note in it using your chart",
+      "Count and clap the line for someone, then explain why a bugle only needs these few notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "the-open-notes",
+     "can_dos": [
+      "bugling-2-head-1",
+      "bugling-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-the-open-notes-3",
+   "name": "Call and Answer Weekend",
+   "summary": "In one weekend the learner and a partner build a set of musical conversations: the partner plays or sings a short call and the learner makes up an answer on the open notes in the same beat. It ends with five call-and-answer pairs performed back to back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the beat",
+     "do": [
+      "Keep a grown-up nearby",
+      "Ask a partner to tap a slow, steady beat and tap along with them",
+      "Have the partner play, sing or clap a four-beat call and echo it straight back on your horn",
+      "Echo five different calls without losing the beat"
+     ]
+    },
+    {
+     "name": "Invent answers",
+     "do": [
+      "Answer each call with four beats of your own that are different from the call",
+      "Try an answer that goes up when the call went down, and one that ends on the lowest open note",
+      "Pick your five favorite pairs and give each one a name"
+     ]
+    },
+    {
+     "name": "Perform the pairs",
+     "do": [
+      "Play all five pairs with your partner in a row while someone else keeps the beat",
+      "Swap roles for one pair so you play the call and your partner answers",
+      "Say which answer fits its call best and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "the-open-notes",
+     "can_dos": [
+      "bugling-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-the-open-notes-4",
+   "name": "Open Notes Across a Field",
+   "summary": "The learner takes the horn to a big open space and plays the open notes up and down, tongued and slurred, while a helper walks further away and signals what they can hear. It ends with a distance record for each note and a clean run of the open notes played outdoors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up at home",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Play each open note in order going up, starting each one cleanly with the tongue",
+      "Play the same notes coming down",
+      "Slur from one open note to the next in a single breath, changing only your lips and air"
+     ]
+    },
+    {
+     "name": "Test the distance",
+     "do": [
+      "Go to an open field or quiet hillside at a time that will not disturb neighbors",
+      "Agree arm signals with your helper for heard it clearly and could not hear it",
+      "Play each open note while the helper walks away, and write down how far each one carried"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the full run",
+     "do": [
+      "Play the open notes up and down tongued, then up and down slurred, for your helper",
+      "Explain what you changed in your lips and air to reach the higher notes",
+      "Empty the water, wipe the horn and case it before the walk home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "the-open-notes",
+     "can_dos": [
+      "bugling-2-hands-1",
+      "bugling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-learning-the-calls-1",
+   "name": "Calls of a Camp Day",
+   "summary": "The family visits a living-history fort, a museum day or a historical reenactment where bugle or trumpet calls are sounded, and the learner works out what each call told people to do. At home the learner makes a camp-day timetable of a set of standard calls with their meanings and plays each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read up first",
+     "do": [
+      "Read a library book or museum page about why armies and camps used bugle calls instead of shouting",
+      "List six standard calls, such as the waking call, the meal call, assembly and Taps, and guess when each is sounded"
+     ]
+    },
+    {
+     "name": "Visit and listen",
+     "do": [
+      "Go to a living-history site or event where calls are sounded, staying with your family behind the visitor line, well away from horses and any firing, and a few steps back from the bugler",
+      "Note each call you hear, what time it was sounded and what people did next",
+      "If it is offered, ask a staff member one question about the calls, with a parent beside you"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make and play the timetable",
+     "do": [
+      "Make a camp-day timetable with each call's name, time and meaning",
+      "Play each call in order for your family and have them act out what it means",
+      "Explain why a call carries further and clearer than a voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "learning-the-calls",
+     "can_dos": [
+      "bugling-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-learning-the-calls-2",
+   "name": "A Call a Week by Ear",
+   "summary": "For four weeks the learner learns one new call a week by ear from a reference recording by a skilled bugler, never looking at the notes. Each week ends with the learner recording their own version, comparing it with the reference, naming one thing to fix and fixing it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick and listen",
+     "do": [
+      "Choose four short standard calls you have not learned yet and find a reference recording of each by a skilled bugler",
+      "Listen to the first call three times, then sing it before you play it"
+     ]
+    },
+    {
+     "name": "Copy it by ear",
+     "do": [
+      "Play the call back a phrase at a time until the notes and rhythm match the recording",
+      "Practice a few minutes most days, resting your lips as soon as they tire",
+      "Move on to the next call each week, even if the last one is not perfect"
+     ]
+    },
+    {
+     "name": "Record, compare, fix",
+     "do": [
+      "At the end of each week, record yourself and play it straight after the reference",
+      "Write one thing to fix, such as a late note or a cracked top note, and work on it",
+      "Record again and play both recordings for a parent, saying what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "learning-the-calls",
+     "can_dos": [
+      "bugling-3-hands-1",
+      "bugling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-learning-the-calls-3",
+   "name": "Two-Part Fanfare",
+   "summary": "The learner and a second player, such as a sibling, parent or friend from band, learn a two-part bugle fanfare or a call played as a round, each holding their own part. It ends with the piece played through for the family without either player losing their place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Choose a short two-part fanfare or a call that works as a round, from a book of bugle music or a teacher",
+      "Learn your own part alone until you can play it with a steady beat"
+     ]
+    },
+    {
+     "name": "Fit the parts together",
+     "do": [
+      "Play together very slowly with someone tapping the beat, standing side by side rather than facing each other's bells",
+      "Keep going if the other player slips, and find your place again by counting",
+      "Swap parts once, then go back to your own"
+     ]
+    },
+    {
+     "name": "Play it for the family",
+     "do": [
+      "Play the piece through for the family at the agreed speed",
+      "Say where it was hardest to hold your part and what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "learning-the-calls",
+     "can_dos": [
+      "bugling-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-learning-the-calls-4",
+   "name": "Unseen Call Sign-off",
+   "summary": "A teacher, band director or experienced bugler gives the learner the written music of a call the learner has never heard. The learner counts it through and plays it at a steady tempo with only a few slips, then is trusted to learn new calls from the page alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice reading",
+     "do": [
+      "Once a week, copy out a call you don't know, name every note and clap the rhythm before playing it",
+      "Play it slowly from the page at a steady beat, keeping going past mistakes"
+     ]
+    },
+    {
+     "name": "Set the check",
+     "do": [
+      "Ask a teacher, band director or experienced bugler to choose a call the learner has not heard",
+      "Arrange the check at a lesson, a band room or at home, with a parent present"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play the unseen call",
+     "do": [
+      "Take one minute to count and clap the call silently",
+      "Play it at a steady tempo from start to finish without stopping",
+      "Hear the mentor's notes on any slips and agree which calls you will learn from the page next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "learning-the-calls",
+     "can_dos": [
+      "bugling-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-first-sounds-5",
+   "name": "Air First, Then Buzz",
+   "summary": "Build a steady buzz in ten short sessions, moving from breath to lips to mouthpiece to one long note.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Breathe tall",
+     "do": [
+      "Sit or stand with loose shoulders",
+      "Breathe in for four counts and blow a strip of paper away for eight"
+     ]
+    },
+    {
+     "name": "Buzz",
+     "do": [
+      "Hold firm corners and flat cheeks in a mirror",
+      "Buzz lips for four counts, then the mouthpiece until it hums one pitch"
+     ]
+    },
+    {
+     "name": "Add the bugle",
+     "do": [
+      "Play the low note softly and hold it",
+      "Count how long it stays level before it wobbles"
+     ]
+    },
+    {
+     "name": "Rest",
+     "do": [
+      "Put it down for as long as you played and stop when the lips tire",
+      "Write the best count each day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "first-sounds",
+     "can_dos": [
+      "bugling-1-hands-1",
+      "bugling-1-hands-2",
+      "bugling-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-first-sounds-6",
+   "name": "Hose, Funnel and Valves",
+   "summary": "Make a garden-hose horn and use it to explain what the parts of a bugle do and what valves add to a trumpet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cut and clean",
+     "do": [
+      "Cut about four feet of new hose, smooth the end and wash it",
+      "Keep it for one player only"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Push a clean mouthpiece in one end and a funnel in the other",
+      "Name mouthpiece, tubing and bell as you go"
+     ]
+    },
+    {
+     "name": "Find its notes",
+     "do": [
+      "Buzz low, then tighter for the next note up",
+      "Notice the gaps you cannot fill"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Use a longer hose to show what pressing a valve does",
+      "Say why a trumpet with no valves pressed can play a bugle call"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "first-sounds",
+     "can_dos": [
+      "bugling-1-head-1",
+      "bugling-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-learning-the-calls-5",
+   "name": "Reveille at Half Speed",
+   "summary": "Prepare one fast call from its written music, starting at half speed, and match a skilled bugler's recording.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read it",
+     "do": [
+      "Write G, C, E and G over the notes",
+      "Clap the rhythm and find where the pattern repeats"
+     ]
+    },
+    {
+     "name": "Build speed",
+     "do": [
+      "Set a metronome at half the marked tempo",
+      "Add four beats a minute only after three clean runs"
+     ]
+    },
+    {
+     "name": "Record and compare",
+     "do": [
+      "Listen to yours and the reference one after the other",
+      "Name one fix, such as a late tongue or a split top note"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Play it once from memory for a teacher",
+      "Tell them what the call told a camp to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "learning-the-calls",
+     "can_dos": [
+      "bugling-3-hands-1",
+      "bugling-3-hands-2",
+      "bugling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-sounding-for-others-7",
+   "name": "Camp Clock, Seven Calls",
+   "summary": "Serve as bugler for a camp or club for at least three days and have every agreed call sounded within one minute of its time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the list",
+     "do": [
+      "With the adult in charge, choose calls such as Reveille, Assembly, Mess and Taps",
+      "Fix times, places and who may change them"
+     ]
+    },
+    {
+     "name": "Teach the camp",
+     "do": [
+      "Play each call at the first gathering and say what people should do",
+      "Ask them to name it back"
+     ]
+    },
+    {
+     "name": "Sound them",
+     "do": [
+      "Warm up quietly out of earshot, watch the clock and play",
+      "Write the time and whether people moved"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Note which call was ignored or missed",
+      "Give the leader the log and one change for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "sounding-for-others",
+     "can_dos": [
+      "bugling-4-hands-1",
+      "bugling-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-sounding-for-others-8",
+   "name": "Fifty Paces in the Open Air",
+   "summary": "Train a steady, clear tone outdoors at a distance, using long tones and slow calls rather than Taps itself.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick a place",
+     "do": [
+      "With permission and an adult near, stand in an open space with a listener fifty paces off",
+      "Note wind and echo"
+     ]
+    },
+    {
+     "name": "Play long tones",
+     "do": [
+      "Hold each open note for eight counts",
+      "Aim over the listener's head and add air, not mouthpiece pressure"
+     ]
+    },
+    {
+     "name": "Take the report",
+     "do": [
+      "Have the listener mark notes as clear, thin or wobbly",
+      "Try facing across the wind and into it"
+     ]
+    },
+    {
+     "name": "Test nerves",
+     "do": [
+      "Walk, stand still for two minutes in silence, then play one slow call from memory",
+      "Go on through any slip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "sounding-for-others",
+     "can_dos": [
+      "bugling-4-hands-2",
+      "bugling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-sounding-for-others-9",
+   "name": "Bugler's Ceremony Sheet",
+   "summary": "Plan a sounding for a real or practice ceremony so completely that a stand-in could do it from your page.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent, meet the person in charge",
+      "Settle the calls, the order, the exact cue and who gives it"
+     ]
+    },
+    {
+     "name": "Walk the ground",
+     "do": [
+      "Mark where you stand, about how far from the people and what is behind you",
+      "Plan for rain, wind and a missed cue"
+     ]
+    },
+    {
+     "name": "List it",
+     "do": [
+      "Write clothing, arrival time, warm-up place, how you stand before and after and when you leave",
+      "Add a phone number for the adult only"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run it once with the cue and no playing",
+      "Have the person in charge sign the sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "sounding-for-others",
+     "can_dos": [
+      "bugling-4-hands-3",
+      "bugling-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-sounding-for-others-10",
+   "name": "Last Note, Then Silence",
+   "summary": "Show a teacher or ceremony leader that you are ready to be trusted with Taps for people who are grieving.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it cold",
+     "do": [
+      "Play the phrases separately for tone, then the whole call from memory",
+      "Keep the pulse slow and the long notes full"
+     ]
+    },
+    {
+     "name": "Prepare the slip",
+     "do": [
+      "Practice going on after a cracked note without a face or a restart",
+      "Do it ten times"
+     ]
+    },
+    {
+     "name": "Sound it once",
+     "do": [
+      "Stand at attention at a distance, play on the cue and lower the instrument",
+      "Stay still until released"
+     ]
+    },
+    {
+     "name": "Ask for judgment",
+     "do": [
+      "Have them rate tempo, tone and bearing",
+      "Accept \"not yet\" and set the next date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "sounding-for-others",
+     "can_dos": [
+      "bugling-4-hands-2",
+      "bugling-4-head-1",
+      "bugling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bugling-sounding-for-others-11",
+   "name": "Live Bugler for the Asking",
+   "summary": "Offer live bugle calls to a school, veterans' or community event and carry one through from request to thank-you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the offer",
+     "do": [
+      "Contact a group the family knows and go to every meeting and event",
+      "Share only a first name and a parent's contact"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Learn what the day means to them and which calls fit",
+      "Say no to Taps where it would be only decoration"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Arrive an hour early, check the place and the cue, and warm up far away",
+      "Sound the calls and hold your silence"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Ask the organizer what people heard and felt",
+      "Write what you would do differently and thank them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bugling",
+     "rung": "sounding-for-others",
+     "can_dos": [
+      "bugling-4-hands-3",
+      "bugling-4-heart-1",
+      "bugling-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

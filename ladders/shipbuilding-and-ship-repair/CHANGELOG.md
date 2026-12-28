@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (25 Dec 2026)
+- Scope: laminating and repairing composite hulls and decks as a trade belong to the new Composites Fabrication field ladder. No can-do changed.
+
 ## 1.0.0
 - First draft, written on the master scale: 100 means a master shipwright or ship superintendent from long yard practice, or a naval architect with master's-degree depth (for example the University of Michigan's graduate programs in naval architecture and marine engineering, kept as a label) and real yard experience, who takes charge of a whole block, conversion or docking, solves hard structural problems and trains apprentices to journeyworker. Running a whole yard division and senior class surveying sit beyond 100.
 - Fifteen rungs, 66 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15, 25 and 35. Rung titles: 0 Knows what ships are and how they are made; 5 Builds model hulls that float upright; 10 Visits ships and yards as a guest and names their parts; 15 Shapes wood with hand tools in a boat shop under an adult; 20 Reads boat plans and lofts a small hull; 25 Builds a small boat with a team in a youth boatbuilding program; 30 Knows shipyard hazards and the rules that control them; 35 Makes first welds and cuts beside a qualified welding instructor; 40 Builds a stiffened panel and reads ship structural drawings; 50 Starts in a shipyard as an apprentice or trainee; 60 Fits and erects hull structure as an apprentice; 70 Repairs ships in dry dock and fits outfitting; 80 Works as a journeyworker shipfitter or shipwright; 90 Leads a crew on the way to master; 100 Master shipwright or ship superintendent.

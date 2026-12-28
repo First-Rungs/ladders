@@ -1,0 +1,502 @@
+{
+ "ladder": "german",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-german-000-1",
+   "name": "Lantern Walk With a Song",
+   "summary": "The learner makes a paper lantern with a battery light and learns a short German lantern song for an evening walk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Use a light whose battery cover screws shut",
+      "Decorate a paper lantern",
+      "Put a battery light inside"
+     ]
+    },
+    {
+     "name": "Learn the song",
+     "do": [
+      "Learn the first two lines",
+      "Find out what they mean"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Go out at dusk together",
+      "Sing as you go"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-010-1",
+   "name": "Build a Long Word",
+   "summary": "The learner discovers how German joins small words into long ones and makes a chain of word puzzles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find some",
+     "do": [
+      "Collect five joined words with a speaker or dictionary",
+      "Cut each into its parts"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Work out the meaning from the pieces",
+      "Check it"
+     ]
+    },
+    {
+     "name": "Make a puzzle",
+     "do": [
+      "Write parts on cards",
+      "Have someone rebuild the words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-020-1",
+   "name": "Coffee Table Hour",
+   "summary": "The learner hosts the family for afternoon cake in the German way and speaks the serving phrases.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Help make or choose a cake",
+      "Learn the words for plate, fork, milk and more"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Ask each person what they'd like in German",
+      "Say the usual wish before eating"
+     ]
+    },
+    {
+     "name": "Chat",
+     "do": [
+      "Ask everyone one easy question",
+      "Thank them for coming"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-030-1",
+   "name": "Train Trip Planner",
+   "summary": "The learner plans a rail trip between three German-speaking cities, reading a real timetable and explaining it in German.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find departure, arrival, platform and change on a timetable",
+      "Learn the words"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose connections with enough time",
+      "Write the route"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a listener the plan in German",
+      "Answer \"what if you miss it?\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-040-1",
+   "name": "Tidy Up the Sentence Puzzle",
+   "summary": "The student masters where the verb goes in German by fixing scrambled sentences and explaining the rule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Copy twenty real sentences from a book",
+      "Cut them up"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Put them in order",
+      "Mark the verb in each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain the pattern to another learner",
+      "Make five new ones together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-050-1",
+   "name": "Sort It Like a German City",
+   "summary": "The student studies recycling rules from a German city in the original and redesigns the household's sorting with them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find an official guide",
+      "List what goes where and why"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Make bins and labels in German",
+      "Explain them to the family"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Weigh the trash for two weeks",
+      "Report the change in German"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-000-2",
+   "name": "Rooster Says Kikeriki",
+   "summary": "Learn four German animal sounds by making toy animals talk to a family that knows different ones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use large toy or picture animals with no small parts",
+      "Listen to a native speaker say Hund, Katze, Hahn and Kuh"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Make the dog say \"wau wau\", cat \"miau\", rooster \"kikeriki\" and cow \"muh\"",
+      "Copy one sound at a time"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Hide the animals behind a blanket",
+      "Make one sound",
+      "Let your child bring out the match or point"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Line them up",
+      "Choose one animal's German name or sound for a grown-up",
+      "Say how that animal sounds in your home language"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-020-2",
+   "name": "Der, Die, Das Doorway Hunt",
+   "summary": "Learn twenty useful German nouns with their article by sorting real objects through three colored doorways.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Draw objects from kitchen and school",
+      "Look up article and plural before adding any word",
+      "Write der blue, die red and das green or another set you keep"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Say \"der Löffel, die Löffel\" as the drawing goes through its doorway",
+      "Use \"ein Löffel\" and \"ich sehe den Löffel\" for five"
+     ]
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Play three times a week",
+      "Put a drawing behind your back",
+      "Say article and plural before looking"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a German speaker choose twelve",
+      "Get ten articles and nine plurals",
+      "Explain why all their plurals take die even when the colors differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-030-2",
+   "name": "Move the Chair, Change the Ending",
+   "summary": "Use a dollhouse or room drawing to feel when German two-way prepositions ask for where or where to.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose in, an, auf, unter, neben and zwischen",
+      "Draw a room with table, chair, box and a paper cat"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Say \"Ich stelle den Stuhl neben den Tisch\" while it moves",
+      "Then \"Der Stuhl steht neben dem Tisch\" once it stays still"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Do eight pairs with an arrow or dot",
+      "Ask wohin for the arrow and wo for the dot",
+      "Change noun gender in two of them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a partner give three pictures and three commands",
+      "Say or do each with the right ending",
+      "Tell which verb made the question clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-080-1",
+   "name": "Break the Noun Mountain",
+   "summary": "Rewrite a dense German public or academic page from heavy noun style into clear verbs, then put back only the nouns that carry precision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take 250 words from a legal public notice or academic article",
+      "Copy its source",
+      "Mark ung nouns, genitives and light verbs such as durchführen"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Turn six noun phrases into clauses with a clear actor",
+      "Move one key verb nearer its subject",
+      "Keep a passive where the actor truly does not matter"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Let a German speaker find the meaning in thirty seconds",
+      "Check that no condition, limit or term was lost"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Write a second version for a specialist and a simpler one for the public",
+      "Explain which five nouns came back and why they are not decoration"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-090-1",
+   "name": "Protocol of a Difficult Meeting",
+   "summary": "Take German meeting minutes that separate decision, disagreement, action and open question without writing a transcript.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask what kind of Protokoll the organization uses",
+      "Get people, purpose, agenda and rules for recording",
+      "Practice with a mock meeting if papers are private"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Mark only decisions, reasons, owner, date and what was agreed to be open",
+      "Do not turn a loud remark into a decision"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use indirect speech where needed",
+      "Choose a clear passive only when an actor is agreed",
+      "Keep Sie or du outside the record's facts"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the chair and one critic correct facts within two days",
+      "Get approval before sending",
+      "Read one action aloud and see if a new employee knows exactly what to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-german-100-1",
+   "name": "Hold the Verb Until the Turn",
+   "summary": "Train German-to-English interpreting to begin before the final verb without promising an action the speaker never says.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "With a trainer, choose thirty sentences with a late verb, negation or separable prefix",
+      "Mark the clue, possible meanings and true ending"
+     ]
+    },
+    {
+     "name": "Start",
+     "do": [
+      "Practice safe openings such as \"on this issue\" or \"the group has now\"",
+      "Wait where three endings remain possible",
+      "Train numbers separately"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Do two short speeches each day at slower, normal and fast speed",
+      "Record the word that made you wait, commit or repair"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Interpret three unseen speeches",
+      "Have a German-English professional score changes to the final verb and how often a clean repair was needed",
+      "Reduce that number without cutting facts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "german",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

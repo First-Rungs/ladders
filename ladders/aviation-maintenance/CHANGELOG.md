@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (25 Dec 2026)
+
+- Scope: names Composites Fabrication for making and repairing composite parts as a trade; airworthiness and signing for work on certificated aircraft stay here. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 
 - Text fix: the source title "Child labor provisions for nonagricultural occupations (Fact Sheet #43)" is shown whole again (the file format had cut the text off at "#"). No can-do changed.

@@ -1,0 +1,306 @@
+id: actuarial-science
+name: Actuarial Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: actuarial-science
+summary: >
+  Measuring and managing the money side of uncertain events: from saying how
+  likely something is and saving for surprises, through pricing a game of
+  chance, building small insurance models and passing the first professional
+  exams, to valuing insurance, pensions and financial risks, setting the
+  assumptions behind them and explaining their uncertainty at the depth of a
+  master's degree in actuarial science with the associate-level exams of the
+  Society of Actuaries complete.
+why_it_matters: >
+  Insurance, pensions, health plans and many public programs keep their
+  promises only if someone works out what those promises will cost and how
+  much could go wrong. Software and AI tools now run standard calculations and
+  fit models in seconds, so the actuaries who climb are the ones who choose
+  the method, check the data and the output, judge the assumptions and explain
+  honestly to decision makers how uncertain the answer is.
+who_masters:
+  summary: >
+    People who master actuarial science tend to keep asking why a number came
+    out as it did until they could explain it to someone else, and to make
+    sound calls when the data cannot settle a question. They set themselves a
+    high bar through years of professional exams, think through what could go
+    wrong before they sign off, and report results honestly even when the
+    news is unwelcome. The work is orderly and investigative at once, with a
+    business side, and it rewards independence and the sense of a job done
+    well. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner checks a simulated average against the worked-out expected value, at rung 70 traces a result in someone else's workbook back to its inputs, and at rung 100 asks where standard methods fail for a new kind of risk."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 40 the learner shows the users of a model every assumption it makes, at rung 80 decides which loss development factors to override when the data is thin, and at rung 100 gives decision makers an honest range instead of a single number."
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: "At rung 60 the learner keeps a months-long study plan for a professional exam and returns after a failed sitting, and from rung 70 to rung 100 works through the Society of Actuaries' exams toward associateship."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner keeps a line of a budget back for surprises, at rung 50 reports a bad-year figure beside the average, and at rung 90 stress-tests a portfolio before anyone relies on it."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 10 the learner records results as they came out, at rung 70 raises a data problem with a supervisor even when it delays the work, and at rung 100 holds to an honest estimate when pressed for a more convenient one."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-2011.00, 13-2053.00, 13-2054.00, 15-2041.00, 15-2031.00, 13-2051.00]
+workforce_entry:
+  rung: 70
+  roles: ["actuarial intern", "actuarial assistant", "actuarial analyst"]
+  basis:
+    method: job-data
+    note: "Rung 70 is a final-year student or new graduate in actuarial science, mathematics or statistics with one or two professional exams passed, the profile employers hire as interns and entry analysts. O*NET places actuaries in Job Zone Four (most hold a bachelor's degree) and lists actuarial analyst among reported titles; the joint SOA and CAS career site describes internships, which may be paid, working beside experienced actuaries as experience employers look for when hiring into full-time entry roles."
+    sources:
+      - title: "Actuaries (15-2011.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/15-2011.00
+      - title: "Actuarial Internships"
+        publisher: "Be An Actuary (Society of Actuaries and Casualty Actuarial Society)"
+        url: https://www.beanactuary.org/jobs-and-internships/actuarial-internships/
+scope: >
+  Actuarial science: probability and statistics for risk, the mathematics of
+  interest and cash flows, survival models and life tables, life insurance,
+  annuities and pensions, health insurance, property and casualty insurance
+  (claim frequency and severity, deductibles and limits, credibility,
+  ratemaking and loss reserving), predictive analytics and generalized linear
+  models, stochastic modelling, asset-liability management, enterprise risk
+  management and capital, model governance, professional standards (the
+  Actuarial Standards of Practice and the Code of Professional Conduct),
+  fairness in risk classification, and communicating uncertainty. The bottom
+  rungs use dice, spinners, pooling games with tokens and budgets built from
+  made-up or published prices; the middle rungs use AP Statistics and AP
+  Calculus, published life tables and public risk data, and the Actuarial
+  Foundation's Modeling the Future Challenge; the top rungs follow the
+  Society of Actuaries (SOA) and Casualty Actuarial Society (CAS) exam
+  pathways, the Institute and Faculty of Actuaries (IFoA) qualification and
+  master's programs in actuarial science. No rung asks for a family's or a
+  child's own financial or health figures to be shared.
+  Automation check: software and AI tools now run standard interest
+  calculations, chain-ladder reserving triangles, rating spreadsheets and
+  model fitting routinely, so no can-do asks only for running them. AI
+  appears as checking an AI tool's model or code against a hand calculation
+  (50), checking a pricing or reserving workbook someone else or an AI tool
+  built (70), directing a chain-ladder calculation and judging its factors
+  (80), validating models on unseen data and testing them for unfair
+  treatment (90) and directing automated modelling tools and deciding when
+  their output may be used (100).
+  Neighbouring ladders: Statistics owns the science of learning from data in
+  general and its own master's; this ladder asks for statistics as an actuary
+  uses it. Mathematics owns proof and probability theory for their own sake.
+  Insurance and Risk owns claims, underwriting, insurance operations and risk
+  management without advanced mathematics; this ladder owns pricing,
+  reserving and valuation with it. Finance and Investing owns investment
+  analysis, portfolios and advising investors; Data Science and Analytics owns
+  data pipelines and production machine learning; Economics owns the economy
+  as a whole; Personal Finance owns a household's own money; Accounting owns
+  recording and auditing the books. No skill ladder counts toward a rung yet;
+  Data and Statistics Basics and Budgeting support the lower rungs.
+  Safety: no Safety Gate. Parent notes reuse existing wording word for word:
+  a survey of people outside the family (30, the Statistics rung 20 note), AI
+  tools (50, the Computer Science rung 30 note) and real data about people
+  from an organization (70, 80 and 90, the Statistics rung 80 note).
+  Placement: actuarial work in the United States has no state license; the
+  profession's credentials are the SOA and CAS associateships and
+  fellowships, and the American Academy of Actuaries' qualification standards
+  for signing statements of actuarial opinion. AP Statistics and the Modeling
+  the Future Challenge sit at 50; AP Calculus BC and SOA Exam FM (CAS Exam 2)
+  at 60; SOA Exam P (CAS Exam 1, as the Statistics ladder places it) and a
+  bachelor's degree from an actuarial program on the SOA's UCAP list at 70,
+  the first job; SOA FAM and SRM, the three VEE subjects, the PAF and ASF
+  modules and CAS MAS-I at 80; SOA ALTAM or ASTAM, PA and ATPA, CAS MAS-II and
+  the IFoA Core Principles subjects at 90; and 100 is a highly capable
+  graduate of a master's program in actuarial science (the University of
+  Waterloo's Master of Actuarial Science as one example) who holds or has
+  completed the requirements for the SOA's ASA, with CAS Exam 5 and the IFoA
+  Core Practices subjects beside it. The CAS's ACAS, which adds Exam 6 and
+  the CAS's own courses, is mapped at 100 as the far edge of the rung. The
+  ASA needs no work experience, so it sits at 100 as the CFA Program Level III
+  does on Finance and Investing; credentials that need years of work sit
+  past 100.
+  Beyond 100 (a note, not a rung): the IFoA's Associate (24 months of
+  recorded work experience) and Fellow; the SOA's FSA and the CAS's FCAS,
+  usually several years after associateship; the CERA risk credential;
+  meeting the Academy's qualification standards to sign statements of
+  actuarial opinion (an associateship or fellowship, three years of
+  responsible actuarial experience and yearly continuing education);
+  appointed or chief actuary roles; and doctoral research and teaching.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [mathematics, statistics, insurance-and-risk, finance-and-investing, budgeting, statistics-basics]
+  feeds: [data-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: AP Statistics, score of 4 or 5
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-statistics
+    note: About this rung, as the Statistics ladder places it. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Modeling the Future Challenge, semifinalist or finalist
+    issuer: The Actuarial Foundation
+    rung: 50
+    url: https://actuarialfoundation.org/modeling-the-future-challenge/
+    note: About this rung for high school teams (a scenario round, then a mentored risk-modelling project with a written report). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP Calculus BC, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-calculus-bc
+    note: About this rung, as the Mathematics ladder places it. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Exam FM (Financial Mathematics), also CAS Exam 2
+    issuer: Society of Actuaries
+    rung: 60
+    url: https://www.soa.org/education/exam-req/edu-exam-fm-detail/
+    note: About this rung; often the first professional exam a student passes, since it needs calculus but not calculus-based probability. Proposal until a maintainer confirms.
+  - credential: Exam P (Probability), also CAS Exam 1
+    issuer: Society of Actuaries
+    rung: 70
+    url: https://www.soa.org/education/exam-req/edu-exam-p-detail/
+    note: About this rung, where the Statistics ladder also places it. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in actuarial science, mathematics or statistics from a program on the SOA's UCAP list
+    issuer: Accredited universities (SOA list of Universities and Colleges with Actuarial Programs)
+    rung: 70
+    url: https://www.soa.org/education/resources/actuarial-colleges/apply-for-the-ucap-list/
+    note: About this rung with one or two exams passed; the link gives the SOA's curriculum tiers (UCAP-IC, UCAP-AC and Centers of Actuarial Excellence). Proposal until a maintainer confirms.
+  - credential: VEE (Validation by Educational Experience) in Mathematical Statistics, Economics, and Accounting and Finance
+    issuer: Society of Actuaries
+    rung: 80
+    url: https://www.soa.org/education/exam-req/edu-vee/
+    note: About this rung once all three are credited, usually through approved college courses. Proposal until a maintainer confirms.
+  - credential: Exam FAM (Fundamentals of Actuarial Mathematics)
+    issuer: Society of Actuaries
+    rung: 80
+    url: https://www.soa.org/education/exam-req/edu-exam-fam/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Exam SRM (Statistics for Risk Modeling)
+    issuer: Society of Actuaries
+    rung: 80
+    url: https://www.soa.org/education/exam-req/edu-exam-srm-detail/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Pre-Actuarial Foundations (PAF) and Actuarial Science Foundations (ASF) modules
+    issuer: Society of Actuaries
+    rung: 80
+    url: https://www.soa.org/education/exam-req/edu-exam-paf/
+    note: About this rung; take-home e-learning modules on the ASA pathway. Proposal until a maintainer confirms.
+  - credential: Exam MAS-I (Modern Actuarial Statistics I)
+    issuer: Casualty Actuarial Society
+    rung: 80
+    url: https://www.casact.org/exam/exam-mas-i-modern-actuarial-statistics-i
+    note: About this rung on the property and casualty path. Proposal until a maintainer confirms.
+  - credential: Exam ALTAM (Advanced Long-Term Actuarial Mathematics) or ASTAM (Advanced Short-Term Actuarial Mathematics)
+    issuer: Society of Actuaries
+    rung: 90
+    url: https://www.soa.org/education/exam-req/edu-exam-altam/
+    note: About this rung; written-answer exams. ASTAM is at https://www.soa.org/education/exam-req/edu-exam-astam/. Proposal until a maintainer confirms.
+  - credential: Exam PA (Predictive Analytics) and the ATPA assessment (Advanced Topics in Predictive Analytics)
+    issuer: Society of Actuaries
+    rung: 90
+    url: https://www.soa.org/education/exam-req/edu-exam-pa-detail/
+    note: About this rung; a written project report on a business problem. Proposal until a maintainer confirms.
+  - credential: Exam MAS-II (Modern Actuarial Statistics II)
+    issuer: Casualty Actuarial Society
+    rung: 90
+    url: https://www.casact.org/exam/exam-mas-ii-modern-actuarial-statistics-ii
+    note: About this rung on the property and casualty path. Proposal until a maintainer confirms.
+  - credential: IFoA Core Principles subjects (CS1, CS2, CM1, CM2, CB1, CB2), by exam or university exemption
+    issuer: Institute and Faculty of Actuaries
+    rung: 90
+    url: https://actuaries.org.uk/media/3cjn1uqy/qualification-handbook-2025-2026.pdf
+    note: About this rung; accredited university programs can give exemptions. Proposal until a maintainer confirms.
+  - credential: Exam 5 (Basic Techniques for Ratemaking and Estimating Claim Liabilities)
+    issuer: Casualty Actuarial Society
+    rung: 100
+    url: https://www.casact.org/exam/exam-5-basic-techniques-ratemaking-and-estimating-claim-liabilities
+    note: About this rung on the property and casualty path. Proposal until a maintainer confirms.
+  - credential: IFoA Core Practices subjects (CP1, CP2, CP3), by exam or university exemption
+    issuer: Institute and Faculty of Actuaries
+    rung: 100
+    url: https://actuaries.org.uk/media/3cjn1uqy/qualification-handbook-2025-2026.pdf
+    note: About this rung; the Associate title also needs CB3, the professional skills courses and 24 months of recorded work experience, so it usually comes past 100. Proposal until a maintainer confirms.
+  - credential: Associate of the Society of Actuaries (ASA)
+    issuer: Society of Actuaries
+    rung: 100
+    url: https://www.soa.org/education/exam-req/edu-asa-req/
+    note: About this rung; the exams, VEE, modules, ATPA, the FAP e-learning course and the Associateship Professionalism Course, with no work experience required. Proposal until a maintainer confirms.
+  - credential: Associate of the Casualty Actuarial Society (ACAS)
+    issuer: Casualty Actuarial Society
+    rung: 100
+    url: https://www.casact.org/newsletter/article/acas-requirement-changes-what-you-need-know-about-pcpa
+    note: About the far edge of this rung; it adds Exam 6 and the CAS's own courses to Exam 5, so many reach it a year or two later. Proposal until a maintainer confirms.
+  - credential: Master's degree in actuarial science (example, University of Waterloo Master of Actuarial Science)
+    issuer: Accredited universities (example, University of Waterloo)
+    rung: 100
+    url: https://uwaterloo.ca/statistics-and-actuarial-science/programs/graduate-programs/master-actuarial-science/mactsc-accreditation-pathways
+    note: About this rung; the program reports that qualified graduates can be exempted from most associate-level IFoA and SOA exams. One example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: ASA requirements
+    publisher: Society of Actuaries
+    url: https://www.soa.org/education/exam-req/edu-asa-req/
+    used_for: rungs 60 to 100 (the components of the ASA pathway, read 28 Dec 2026); summarized, never copied
+  - title: ASA pathway changes and transition information
+    publisher: Society of Actuaries
+    url: https://www.soa.org/education/general-info/asa-changes-transition/
+    used_for: rungs 80 to 100 (FAM, ALTAM and ASTAM replacing LTAM and STAM; ATPA; the PAF and ASF modules)
+  - title: Fellowship (FSA) pathway
+    publisher: Society of Actuaries
+    url: https://www.soa.org/education/fsa/
+    used_for: placing the FSA past 100
+  - title: "ACAS requirement changes: what you need to know about PCPA"
+    publisher: Casualty Actuarial Society (Future Fellows, March 2025)
+    url: https://www.casact.org/newsletter/article/acas-requirement-changes-what-you-need-know-about-pcpa
+    used_for: rungs 80 to 100 (the ACAS exams, VEE and courses)
+  - title: CAS announces 2026 exam schedule
+    publisher: Casualty Actuarial Society
+    url: https://www.casact.org/article/cas-announces-2026-exam-schedule
+    used_for: confirming the CAS exams offered in 2026 (MAS-I, MAS-II, 5, 6, 7, 8, 9)
+  - title: Qualification handbook 2025 to 2026
+    publisher: Institute and Faculty of Actuaries
+    url: https://actuaries.org.uk/media/3cjn1uqy/qualification-handbook-2025-2026.pdf
+    used_for: rungs 90 and 100 and the beyond-100 note (Core Principles, Core Practices, the professional skills courses and 24 or 36 months of recorded experience for Associate and Fellow)
+  - title: Master of Actuarial Science, accreditation pathways
+    publisher: University of Waterloo, Department of Statistics and Actuarial Science
+    url: https://uwaterloo.ca/statistics-and-actuarial-science/programs/graduate-programs/master-actuarial-science/mactsc-accreditation-pathways
+    used_for: one worked example, not the standard, of how far a master's graduate stands on the exam pathways (rung 100)
+  - title: Apply for the UCAP list, and Centers of Actuarial Excellence program overview
+    publisher: Society of Actuaries
+    url: https://www.soa.org/education/resources/actuarial-colleges/apply-for-the-ucap-list/
+    used_for: rung 70 (what an actuarial bachelor's program covers) and the CAE as a sign of a leading program
+  - title: U.S. Qualification Standards (2021)
+    publisher: American Academy of Actuaries
+    url: https://actuary.org/wp-content/uploads/2025/05/USQS_2021.pdf
+    used_for: the beyond-100 note (signing statements of actuarial opinion needs a credential, three years of responsible experience and yearly continuing education)
+  - title: Actuarial Standards of Practice
+    publisher: Actuarial Standards Board
+    url: https://www.actuarialstandardsboard.org/standards-of-practice/
+    used_for: rungs 80 to 100 (data quality, credibility, risk classification, modeling and actuarial communications, cited by name and linked; no wording reused)
+  - title: About the Code of Professional Conduct
+    publisher: Society of Actuaries
+    url: https://www.soa.org/about/governance/about-code-of-professional-conduct/
+    used_for: rungs 70 and 100 (professional integrity and communication)
+  - title: Actuaries, 15-2011.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/15-2011.00
+    used_for: workforce_entry (Job Zone Four; reported titles), who_masters and the catalog rows
+  - title: Be An Actuary (high school, college and internship pages)
+    publisher: Society of Actuaries and Casualty Actuarial Society
+    url: https://www.beanactuary.org/
+    used_for: rungs 40 to 70 (school subjects, internships and the path into the profession) and workforce_entry
+  - title: Modeling the Future Challenge
+    publisher: The Actuarial Foundation
+    url: https://actuarialfoundation.org/modeling-the-future-challenge/
+    used_for: rung 50 (a high school risk-modelling competition with a scenario round and a mentored project)
+  - title: Statistics and Computer Science ladders (parent notes)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/statistics/
+    used_for: the parent notes reused word for word (Statistics rungs 20 and 80, Computer Science rung 30)
+license: CC-BY-4.0

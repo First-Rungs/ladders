@@ -1,0 +1,1503 @@
+{
+ "ladder": "shipbuilding-and-ship-repair",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-3",
+   "name": "A Boat Every Week",
+   "summary": "For a few weeks the learner picks one new kind of boat each week, finds it in a library book, and adds a drawing to a big fleet chart on the wall. By the end the chart shows at least five kinds and what each does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the fleet chart",
+     "do": [
+      "Tape a big sheet of paper to the wall and write My Fleet at the top",
+      "Borrow a library book about ships and boats with a grown-up"
+     ]
+    },
+    {
+     "name": "Add a boat each week",
+     "do": [
+      "Each week, pick a new kind of boat from the book",
+      "Draw it on the chart and, with help, write one line about the job it does",
+      "Keep going until there are at least five boats on the chart"
+     ]
+    },
+    {
+     "name": "Show your fleet",
+     "do": [
+      "Stand by the chart and name five kinds of boats for the family",
+      "Say what each one is built to do and which one you would most like to ride"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-4",
+   "name": "Build a Ship in Blocks",
+   "summary": "The learner builds a cardboard ship the way a real shipyard does: flat sheets cut into plates, plates taped into big blocks, and the blocks joined into one ship. At the end the learner explains to the family how ships are made and mended in a yard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See how a yard builds",
+     "do": [
+      "Look at pictures of a shipyard in a library book with a grown-up",
+      "Find the flat steel plates and the big pieces they are joined into"
+     ]
+    },
+    {
+     "name": "Make the plates and blocks",
+     "do": [
+      "Cut flat plates from a cereal box with child scissors, with a grown-up helping on the hard cuts",
+      "Tape the plates into three or four box-shaped blocks"
+     ]
+    },
+    {
+     "name": "Join the ship and tell the story",
+     "do": [
+      "Tape the blocks together into one long ship",
+      "Tell the family how a real ship is built in a yard from steel plate in big pieces",
+      "Say where an old ship goes when it needs fixing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-2",
+   "name": "Why Steel Ships Float",
+   "summary": "The learner squeezes a sheet of foil into a ball that sinks, then shapes the same foil into a boat that floats, and marks how far the water rises. They finish by explaining to the family why a heavy steel ship floats and what makes it sink.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ball versus boat",
+     "do": [
+      "With a grown-up nearby, squeeze one sheet of foil into a tight ball and drop it in a clear container of water",
+      "Shape a second, same-size sheet into a boat and float it",
+      "Say what was different when the metal was the same"
+     ]
+    },
+    {
+     "name": "Watch the water move",
+     "do": [
+      "Mark the water level on the container with tape",
+      "Float the foil boat, add a few coins, and mark the new level each time",
+      "Notice that more weight in the boat pushes the water higher"
+     ]
+    },
+    {
+     "name": "Explain it to the family",
+     "do": [
+      "Use the foil boat to show that a ship floats by pushing aside water as heavy as itself",
+      "Poke a small hole in the boat and show how water getting in makes it sink"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-head-1"
+     ]
+    },
+    {
+     "ladder": "marine-engineering",
+     "rung": 10,
+     "can_dos": [
+      "marine-engineering-10-head-1",
+      "marine-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-010-2",
+   "name": "Slice a Ship in Half",
+   "summary": "The learner studies cross-section drawings of steel ships, then draws one from memory and labels the keel, frames, shell plating, double bottom, deck, bulkhead and a tank. They explain each part to a family member.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the slice",
+     "do": [
+      "Find a cross-section of a steel ship in a library book about ships",
+      "Copy it carefully and label every part you can find"
+     ]
+    },
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Make a card for each part: keel, frames, shell plating, double bottom, deck, bulkhead, tank",
+      "Write on the back of each card what that part does",
+      "Quiz yourself until you know all seven"
+     ]
+    },
+    {
+     "name": "Draw it from memory",
+     "do": [
+      "Draw a ship's cross-section without looking at the book",
+      "Label all seven parts and explain them to a family member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 10,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-7",
+   "name": "Five Ships, Five Jobs",
+   "summary": "Make a five-page picture book of ships that says the one job each was built to do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Look in library books with a parent for a tug, a ferry, a container ship, a fishing boat and a navy ship",
+      "Find the part that does its job, such as a ramp or a stack of boxes"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one page for each ship",
+      "Draw that part extra large",
+      "Have someone write your sentence under it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Cover the words",
+      "Let a family member point to a ship",
+      "Say its name and its job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-9",
+   "name": "Cardboard Shipyard Gate to Sea",
+   "summary": "Run a pretend shipyard where plates become blocks, blocks become a ship, and an old ship comes back for repair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Mark a plate pile, a joining shop, a dock and the sea with tape on the floor",
+      "Give family members a job at each place"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Cut plates from cardboard with school scissors",
+      "Tape them into three blocks",
+      "Join the blocks in the dock to make one ship"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Tear a small hole in the side",
+      "Bring the ship back to the dock",
+      "Cover the hole with a new plate and check it all the way around"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Lead a visitor through the yard",
+      "Say what happens at each stop and why old ships come back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-2",
+      "shipbuilding-and-ship-repair-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-6",
+   "name": "Flat Bottom Against V Bottom",
+   "summary": "Build two hulls from the same amount of card with different bottoms and find which carries more and which tips first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Cut two equal sheets of milk-carton card",
+      "Fold one into a flat bottom and one into a V",
+      "Seal the seams with waterproof tape"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Float each in a tub",
+      "Add equal weights along the centerline",
+      "Then move one weight to the edge until it tips"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Make a table with bottom shape, load carried and load that tipped it",
+      "Write down the test that went wrong too"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Change one thing, such as width",
+      "Test again",
+      "Tell someone whether the change helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-hands-1",
+      "shipbuilding-and-ship-repair-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-7",
+   "name": "Bow to Rudder Tape Labels",
+   "summary": "Label a toy boat or a model with seven hull parts and pass a pointing quiz in any order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find the bow, stern, keel, deck, sides, waterline and rudder in a picture with an adult",
+      "Touch each one on your boat"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Make seven small tape flags with a word or a picture",
+      "Stick the keel flag underneath",
+      "Stick the waterline flag where the water came to"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Close your eyes while a partner takes off three flags",
+      "Put them back",
+      "Name all seven while the boat faces the other way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-8",
+   "name": "Weigh the Water It Pushes",
+   "summary": "Catch and weigh the water a loaded hull pushes aside and compare it with the weight of the hull.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a bowl on a tray and fill it to the very brim",
+      "Weigh the empty tray first",
+      "Weigh the hull with its cargo in grams"
+     ]
+    },
+    {
+     "name": "Float",
+     "do": [
+      "Lower the hull in gently",
+      "Let the water spill over",
+      "Keep every drop of the spill in the tray"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Weigh the spilled water",
+      "Set it beside the hull's weight",
+      "Repeat twice and see if they stay within about ten percent"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Push the hull under to let water in",
+      "Tell a parent why a steel ship floats and a steel bolt sinks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-9",
+   "name": "Ballast Low, Ballast High",
+   "summary": "Find how the height of a load changes a hull by testing one weight at four levels over two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a foam or carton hull with a cardboard mast",
+      "Mark four heights on the mast",
+      "Tape a wrapped roll of coins at the lowest"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Tip the hull to the same angle against a card gauge",
+      "Let go",
+      "Count the rocks before it stands up or falls over"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write every result, even a surprise",
+      "Do three tries at each height",
+      "Circle the first height where it would not stand up"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Get your tippy hull upright without taking any weight away",
+      "Show what you moved and why it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-hands-1",
+      "shipbuilding-and-ship-repair-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-020-7",
+   "name": "Read Three Views Aloud",
+   "summary": "Take an unfamiliar lines plan and describe the hull from it well enough for a listener to model it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Choose a classic small-boat plan",
+      "Color stations red, waterlines blue and buttocks green in all three views",
+      "Note which lines are straight in which view"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Say where the hull is fullest",
+      "Find whether the bow is hollow or full",
+      "Point to where a buttock runs flat near the stern"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Describe the boat to a partner who shapes it in clay without seeing the plan",
+      "Cut the clay at midships",
+      "Compare it with the body plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 20,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-020-11",
+   "name": "Mold Patterns for the Boat Shop",
+   "summary": "Turn one lofted hull into a labeled set of mold patterns that a youth boat shop can build from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet the shop's instructor with your loft",
+      "Learn the plank thickness",
+      "Agree which side of each station line the mold will stand"
+     ]
+    },
+    {
+     "name": "Deduct",
+     "do": [
+      "Take the plank thickness off square to the surface and not flat across",
+      "Mark sheer, centerline and load waterline",
+      "Redraw the corrected shape"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Trace onto thick card or thin plywood",
+      "Cut the card with scissors and leave plywood for the instructor's saw",
+      "Label station number and face"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Flip each pattern to prove both halves match",
+      "Bend a batten over the set",
+      "Have the instructor accept or return each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 20,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-20-hands-1",
+      "shipbuilding-and-ship-repair-20-head-1",
+      "shipbuilding-and-ship-repair-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-030-8",
+   "name": "Hot-Work Permit From Memory",
+   "summary": "Write a complete hot-work permit and fire-watch plan for a made-up repair and have a trained person find the holes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the shipyard fire rules",
+      "List what a permit settles, such as place, time, tests, combustibles and extinguishers",
+      "Find how long the watch stays after work stops"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Plan a bracket weld on a bulkhead",
+      "Draw what is behind, above and below it",
+      "Name the fire watch, their only duty and how they raise the alarm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a welder, firefighter or shop teacher to attack the plan",
+      "Change what they break",
+      "Explain why paint on the other side matters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 30,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-30-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-7",
+   "name": "Estimate, Then Eat the Difference",
+   "summary": "Estimate the labor and material for one steel repair package, then account for every gap when the job is finished.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take off",
+     "do": [
+      "Measure plate, stiffener, weld length, staging, cleaning, tests and disposal from the specification and survey",
+      "Add waste and cutting loss",
+      "List what is not included"
+     ]
+    },
+    {
+     "name": "Price the hours",
+     "do": [
+      "Use your yard's own rates by thickness, position and access",
+      "Raise them for tanks, overhead and old steel",
+      "Give low, likely and high hours"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Walk the owner's representative through your assumptions",
+      "Separate fixed work from open items",
+      "Have a senior estimator challenge it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put actual hours beside each line at the end",
+      "Explain every gap over ten percent",
+      "Correct the rates for the next estimate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-9",
+   "name": "Ten Toolbox Talks Worth Hearing",
+   "summary": "Give ten short talks built on that day's real job and test each one by what the crew does an hour later.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Walk the work first",
+      "Choose one hazard with a photo, part or tag from the site",
+      "Write one action you want to see"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Keep it under seven minutes",
+      "Ask a worker to explain the control",
+      "Invite one disagreement and settle it at the job"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Return within an hour",
+      "Count who does the action",
+      "Correct the first unsafe act privately, at once and by its name, even with a senior worker"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Note which talk changed nothing",
+      "Change its place, words or control",
+      "Let a crew member lead the tenth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-100-9",
+   "name": "Overrule the Nesting Robot",
+   "summary": "Judge a software or AI production plan against drawings, rules and yard limits and defend where people must overrule it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose a real nest, weld plan or block sequence made by software",
+      "Write checks for grade, rolling direction, marking, lead-ins, distortion and lifting",
+      "Run them without knowing its claimed savings"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Find three assumptions the program made about the yard",
+      "Ask cutters, fitters and planners to break it",
+      "Price the scrap and rework, not just plate used"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Accept, change or refuse each part with a reason",
+      "Set what needs a person's approval",
+      "Keep the version history"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run a small trial",
+      "Compare fit-up time and scrap with the old way",
+      "Write the limits for its use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 100,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-10",
+   "name": "Old Ferry's Big Fix Day",
+   "summary": "You make a cardboard ferry that is old and rusty, bring it into a pillow shipyard and fix it up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the ferry",
+     "do": [
+      "Draw windows, a door and a big ramp on a large box with your child",
+      "Tape on orange paper patches for rust"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Bring it in",
+     "do": [
+      "Push the ferry between two rows of pillows",
+      "Say \"stop\" and wait behind a yarn line until the grown-up says the yard is ready"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Pull off the rust patches and put on new gray paper plates with tape",
+      "Paint with a dry brush and rub the hull clean with a cloth"
+     ]
+    },
+    {
+     "name": "Send it out",
+     "do": [
+      "Ask a toy captain if everything works",
+      "Tell someone why the ferry came to the yard and did not just get thrown away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-2",
+      "shipbuilding-and-ship-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-000-11",
+   "name": "Little Tugs, Big Ship",
+   "summary": "Your family becomes a slow container ship and its busy tugs, and finds out why big ships need help to turn.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Be the big ship",
+     "do": [
+      "Three people hold hands in a long line and shuffle slowly forward",
+      "Try to turn between two chairs without help"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Be a tug",
+     "do": [
+      "Put one flat hand on the front person's side and gently push",
+      "Move to the back of the line and push the other way"
+     ]
+    },
+    {
+     "name": "Swap jobs",
+     "do": [
+      "Take turns being a ferry that goes back and forth, a fishing boat that stops and a tug that helps",
+      "Make up one sound for each"
+     ]
+    },
+    {
+     "name": "Tell the jobs",
+     "do": [
+      "Say what each ship is built to do",
+      "Draw the one you liked best with its work going on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 0,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-005-11",
+   "name": "Load Line for a Toy Freighter",
+   "summary": "You give a recycled-tray freighter its own load line and use it to decide when the cargo must stop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the mark",
+     "do": [
+      "Find a picture of the Plimsoll mark, the circle with a line through it on a ship's side",
+      "Tell someone why sailors wanted a limit owners could not argue with"
+     ]
+    },
+    {
+     "name": "Set the light line",
+     "do": [
+      "Float the tray in a dishpan with an adult nearby and mark the waterline at bow, stern and both sides",
+      "Mark a second line halfway up as your limit"
+     ]
+    },
+    {
+     "name": "Load it",
+     "do": [
+      "Add coins evenly until the water reaches the limit, and weigh them on a kitchen scale",
+      "Move the same coins to one end and see which mark goes under first"
+     ]
+    },
+    {
+     "name": "Write the rule",
+     "do": [
+      "Make a cargo card with the weight allowed and where it must sit",
+      "Name bow, stern, deck, sides and waterline as you hand it to the next captain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 5,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-05-head-1",
+      "shipbuilding-and-ship-repair-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-010-9",
+   "name": "Why the Titanic's Walls Failed",
+   "summary": "You build two cutaway card ships, one with bulkheads that stop too low, and show how water climbed from one compartment to the next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the facts",
+     "do": [
+      "Read how the iceberg opened six forward compartments of a ship meant to stay afloat with its first four flooded",
+      "Copy the simple side view with its sixteen compartments"
+     ]
+    },
+    {
+     "name": "Build the pair",
+     "do": [
+      "Cut two long card hulls with slots",
+      "Fit short bulkheads in one and full-height ones in the other, and make blue card slices for the water"
+     ]
+    },
+    {
+     "name": "Run the flood",
+     "do": [
+      "Add water slices to the front six and tip the ship nose down a little",
+      "Slide new slices over the short walls and ask what stops them on the tall ones"
+     ]
+    },
+    {
+     "name": "Tell it straight",
+     "do": [
+      "Explain what a watertight bulkhead can do and what it cannot",
+      "Point out the keel, frames, shell and deck on your model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 10,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-10-head-2",
+      "shipbuilding-and-ship-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-010-11",
+   "name": "Model Hall Guest Badge",
+   "summary": "You visit an indoor collection of ship models, follow every house rule and come home with two answers from the staff.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Find a museum, library or school with ship models on display",
+      "Learn its rules on touching, photos and bags before you go"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look inside",
+     "do": [
+      "Find one cutaway model and sketch its keel, frames, double bottom, deck and a tank",
+      "Count its watertight bulkheads"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Write two questions a label does not answer, such as who built the model and what the yard used it for",
+      "Wait until the guide is free, with your parent beside you"
+     ]
+    },
+    {
+     "name": "Close the visit",
+     "do": [
+      "Say thank you and read back one answer to be sure you heard it",
+      "Add both answers to your sketch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 10,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-10-heart-1",
+      "shipbuilding-and-ship-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-010-12",
+   "name": "Damage Control Dice",
+   "summary": "You invent a dice game in which a ten-compartment ship takes on water and the crew must decide which doors to shut.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the ship",
+     "do": [
+      "Make a long side view with ten compartments, a double bottom and doors between them",
+      "Give the ship enough lift for any two flooded compartments but not three side by side"
+     ]
+    },
+    {
+     "name": "Write the rules",
+     "do": [
+      "Roll once for where the hole is and once for how many doors were left open",
+      "Let players shut one door each turn"
+     ]
+    },
+    {
+     "name": "Play three rounds",
+     "do": [
+      "Start with all the doors shut, then with half open, then with one bulkhead leaking",
+      "Write down who stayed afloat each time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Name the lesson",
+     "do": [
+      "Tell the losing captain which door mattered most",
+      "Explain why one flooded compartment did not sink the ship"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 10,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-010-13",
+   "name": "Living Room Launch Guide",
+   "summary": "You guide your family through a couch-cushion launching event, with rules, a safe viewing line and time for questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Make a hull from cushions with a paper bow",
+      "Lay a string line where guests must stop and pick a spot for the launch"
+     ]
+    },
+    {
+     "name": "Write the guide's talk",
+     "do": [
+      "Choose three rules and give the reason for each",
+      "Add two facts about the keel or the bulkheads"
+     ]
+    },
+    {
+     "name": "Run the tour",
+     "do": [
+      "Welcome everyone and wait for quiet before the rules",
+      "Have one guest step over the line on purpose, and stop the tour kindly until they are back"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Trade places",
+     "do": [
+      "Follow someone else's rules as a guest",
+      "Ask two questions that start with \"how\" or \"why\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 10,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-030-11",
+   "name": "Second Person Into the Tank",
+   "summary": "You take apart one official report in which a rescuer died after a first worker collapsed, and find the moment each life could have been kept.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose a report",
+     "do": [
+      "Pick a published government investigation of a tank or hold death with a parent or mentor",
+      "Read it once without notes, because it is hard reading"
+     ]
+    },
+    {
+     "name": "Build the timeline",
+     "do": [
+      "Write who knew what, minute by minute",
+      "Mark where the air should have been tested, the space posted and the call made"
+     ]
+    },
+    {
+     "name": "Test the instinct",
+     "do": [
+      "Say why running in feels right and why the same air takes the second person",
+      "Write what the attendant should do with voice, phone and rescue team"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Tell the story to your family or class in five minutes with no names",
+      "End with the one sentence you want them to remember at a hatch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 30,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-30-head-2",
+      "shipbuilding-and-ship-repair-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-030-12",
+   "name": "Paper Yard, One Control Each",
+   "summary": "You draw a cutaway shipyard full of trouble and prove you can name a real control for every hazard on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the yard",
+     "do": [
+      "Sketch a dry dock with a ship, a tank, staging, a crane, a paint shed and a welder on deck",
+      "Number at least eight hazards, including bad air, noise and an open hole"
+     ]
+    },
+    {
+     "name": "Choose controls",
+     "do": [
+      "For each one, try to remove the hazard first, then guard it, then set a rule, and only then add gear",
+      "Write the best control you can defend"
+     ]
+    },
+    {
+     "name": "Look for clashes",
+     "do": [
+      "Find two jobs that must not happen near each other, such as painting and welding",
+      "Move one on your drawing"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Walk an adult through the map in five minutes",
+      "Let them add a ninth hazard and give a control on the spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 30,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-30-head-1",
+      "shipbuilding-and-ship-repair-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-12",
+   "name": "One Crane, Three Hulls",
+   "summary": "You plan three weeks of hook time for three jobs that all want the same crane on the same mornings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the lifts",
+     "do": [
+      "Build a list of thirty lifts with weight, radius, time, crew and the work each one unlocks",
+      "Mark which can move and which cannot"
+     ]
+    },
+    {
+     "name": "Draw the demand",
+     "do": [
+      "Stack hours per shift on a bar chart",
+      "Circle every shift that asks for more than the crane can give after wind and maintenance time"
+     ]
+    },
+    {
+     "name": "Level it",
+     "do": [
+      "Slide the lifts with slack, pre-join small pieces and move two to a mobile crane",
+      "Keep painting and hot work out from under the hook"
+     ]
+    },
+    {
+     "name": "Sell it",
+     "do": [
+      "Present to a lifting manager or mentor",
+      "Show which job pays a day so another saves four, and what you will do if one windy day wipes out a shift"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-13",
+   "name": "Correcting the Best Welder",
+   "summary": "You rehearse stopping an unsafe act by someone older, better and prouder than you, until you can do it in three calm sentences.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write six scenes",
+     "do": [
+      "Include a missing screen, a harness left hanging on the rail, an expired test and a joke that shuts a new worker up",
+      "Make the person skilled and well liked"
+     ]
+    },
+    {
+     "name": "Find the sentences",
+     "do": [
+      "Say what you see, what it could do and what happens now",
+      "Take out \"always,\" \"never\" and sarcasm"
+     ]
+    },
+    {
+     "name": "Act them",
+     "do": [
+      "Rehearse with a mentor who argues back, goes silent or laughs",
+      "Do one scene every other day for two weeks"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Record two and listen for the moment your voice rises",
+      "Agree with your mentor how you will follow up with the worker the next day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-14",
+   "name": "Twelve Cards, Three Expired",
+   "summary": "You assign a night shift from a stack of qualification records in which some tickets have run out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the board",
+     "do": [
+      "Make twelve anonymous worker cards with weld positions, entrant training, rigging, fire watch and expiry dates",
+      "List nine jobs with what each one requires"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Fill the critical jobs first and leave no single person holding two that overlap",
+      "Mark each place where only one worker is qualified"
+     ]
+    },
+    {
+     "name": "Handle the gaps",
+     "do": [
+      "Reschedule, borrow or split a job instead of stretching an expired card",
+      "Write the training needed so the hole is gone next month"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a mentor who works where and why",
+      "Answer the worker who asks \"I did this last week, why not tonight\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-090-15",
+   "name": "Arrival Meeting Table Read",
+   "summary": "You chair a practice arrival conference for a docking, with people playing the owner, surveyor, chemist and dock master.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write a one-page agenda with safety rules, gas-freeing, docking time, work list, inspections and changes",
+      "Send each player a hidden worry"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Start and end on time and make each party state what they need and by when",
+      "Stop any two jobs that collide"
+     ]
+    },
+    {
+     "name": "Record decisions",
+     "do": [
+      "Write owner, action and date for each point, not a summary of talk",
+      "Read back the three most costly promises"
+     ]
+    },
+    {
+     "name": "Take the critique",
+     "do": [
+      "Ask each player if their worry came out",
+      "Have an experienced superintendent say which open item would have hurt you by day three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 90,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-90-hands-1",
+      "shipbuilding-and-ship-repair-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-100-12",
+   "name": "Hatch Corner Retrial",
+   "summary": "You reopen the case of the welded wartime ships that broke in two and teach what each cause contributed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the record",
+     "do": [
+      "Use official and technical sources on the Schenectady and the Liberty ship fractures",
+      "Note temperature, hatch corners, weld starts, steel toughness and loading"
+     ]
+    },
+    {
+     "name": "Weigh the causes",
+     "do": [
+      "Build a table of what each theory explains and what it fails to explain",
+      "Show why a riveted seam could stop a crack that a welded deck carried on"
+     ]
+    },
+    {
+     "name": "Test the fixes",
+     "do": [
+      "Match rounded corners, crack arrestor strips and better steel to the cause each one treats",
+      "Say which would have helped most for the least"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Give the case to apprentices or young engineers as an unsolved problem",
+      "Let them argue for forty minutes before you open the report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 100,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-100-14",
+   "name": "Doubler Plate on Trial",
+   "summary": "You examine a repair that a computer tool suggested, a doubler welded over cracked plate, and give a written ruling.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the case",
+     "do": [
+      "Feed an invented crack in a deck or shell to a design tool or ask an engineer for a draft fix",
+      "Save its reasons as well as its sketch"
+     ]
+    },
+    {
+     "name": "Cross-examine",
+     "do": [
+      "Ask what happens to the crack underneath, to water between the plates and to stress at the doubler's ends",
+      "Compare it with what class allows as temporary and as permanent"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Accept, accept for a voyage with conditions or reject",
+      "Give the clause, the load and the inspection behind each point"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Put your ruling before a surveyor or naval architect",
+      "Record where the tool was right and where a person had to look at the ship"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 100,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-100-15",
+   "name": "Near Misses per Thousand Hours",
+   "summary": "You study a season of your crew's own reports to learn if people are truly speaking up or only falling silent.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the measure",
+     "do": [
+      "Work from existing records with names removed",
+      "Count near-miss reports for each 1,000 hours beside injuries and stopped jobs"
+     ]
+    },
+    {
+     "name": "Read it right",
+     "do": [
+      "Treat a sudden drop in reports as a question, not a victory",
+      "Compare shifts, trades and new workers with old"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Pick ten reports and trace what was fixed, how fast and if the reporter was told",
+      "Publish that answer time to the crew"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Alter how reports are received and follow the numbers for eight weeks",
+      "Have an apprentice explain to a mentor what happens when they report something"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 100,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-shipbuilding-and-ship-repair-100-16",
+   "name": "Section Modulus After Rust",
+   "summary": "You check by hand if a wasted deck stiffener still does its job, then draft the repair you would send to class.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Model the section",
+     "do": [
+      "Take a stiffener with its strip of attached plate as built",
+      "Find area, neutral axis, moment of inertia and section modulus"
+     ]
+    },
+    {
+     "name": "Waste it",
+     "do": [
+      "Subtract the measured loss from web, flange and plate and calculate again",
+      "Compare the drop with the renewal limits in the governing rules"
+     ]
+    },
+    {
+     "name": "Choose a fix",
+     "do": [
+      "Compare a full renewal, a part crop and added steel for strength, access and end connections",
+      "Draw the one you would send, with material, welds and tests"
+     ]
+    },
+    {
+     "name": "Have it reviewed",
+     "do": [
+      "Ask a naval architect to check the arithmetic and the assumptions",
+      "Mark clearly that class approval comes before any steel is cut"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "shipbuilding-and-ship-repair",
+     "rung": 100,
+     "can_dos": [
+      "shipbuilding-and-ship-repair-100-hands-2",
+      "shipbuilding-and-ship-repair-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

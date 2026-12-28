@@ -1,0 +1,373 @@
+{
+ "ladder": "sewing-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sewing-basics-needle-and-button-6",
+   "name": "Ten Needles, Ten Knots",
+   "summary": "Try several ways to thread a needle and choose one you can do without rushing or losing a sharp point.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Put a pincushion in the center and count one needle in",
+      "Sit where nobody will bump your elbow"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Cut thread at a slant, use a threader and hold the needle over dark paper",
+      "Keep thread and needle out of your mouth"
+     ]
+    },
+    {
+     "name": "Tie",
+     "do": [
+      "Roll a small loop off one finger and pull it into a knot",
+      "Trim the tail to a quarter inch"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do ten calm tries over two weeks",
+      "Have a grown-up count the needle back every time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "needle-and-button",
+     "can_dos": [
+      "sewing-basics-1-hands-1",
+      "sewing-basics-1-heart-1",
+      "sewing-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-hand-sewing-6",
+   "name": "Drawstring Pouch With Quiet Seams",
+   "summary": "Hand-sew a small drawstring pouch strong enough to carry marbles and clean enough to turn inside out proudly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw two equal rectangles with a seam allowance and folded casing",
+      "Match needle and thread to the cotton"
+     ]
+    },
+    {
+     "name": "Sew",
+     "do": [
+      "Use small backstitches down the sides and across the bottom",
+      "Leave the casing ends open"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Fold raw edges inside and hem the casing",
+      "Thread two cords from opposite sides"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Turn it out and close it over a handful of marbles",
+      "Have an adult look for gaps, loose thread and hidden needles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-hands-1",
+      "sewing-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-hand-sewing-7",
+   "name": "Coat Button on a Matchstick",
+   "summary": "Sew a flat button onto thick cloth with the right thread shank and show why it closes without pulling.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Put a flat and a metal-loop button through the same coat buttonhole",
+      "Mark where each needs space"
+     ]
+    },
+    {
+     "name": "Sew",
+     "do": [
+      "Lay a clean matchstick between button and cloth while stitching",
+      "Keep the needle clear of your holding finger"
+     ]
+    },
+    {
+     "name": "Wrap",
+     "do": [
+      "Remove the stick, lift the button and wind thread around the stitches",
+      "Finish on the inside"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Button and unbutton it twenty times",
+      "Have a sewer check the shank, knot and flat cloth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-hands-3",
+      "sewing-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-hand-sewing-8",
+   "name": "Three Hems Nobody Notices",
+   "summary": "Sew blind, catch and slip stitches on fabric samples, then use the right one to repair a relative's fallen hem.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Fold three strips the same way",
+      "Keep tiny stitches just inside the edge and catch only a thread or two outside"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look from two feet away and stretch each gently",
+      "Write the best use for woven, knit and lined cloth"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Ask the owner about date and finished length",
+      "Hand-sew the opening without changing the hem"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Inspect after wearing",
+      "Note any thread that shows and finish by the day you promised"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-hands-2",
+      "sewing-basics-2-head-1",
+      "sewing-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-mend-and-alter-6",
+   "name": "Repair, Rework or Rag",
+   "summary": "Write honest repair estimates for ten worn garments and help their owner decide which deserve time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Check fiber, wear around the damage, stress points and the hidden side",
+      "Include one item not worth saving"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Choose patch, darn, seam, hem or replacement part",
+      "Estimate supplies, minutes and what will still show"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Let the owner judge sentimental value",
+      "Do not cut anything before they agree"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Repair one approved item later by hand, with no machine or iron",
+      "Put actual time beside the estimate and explain the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "mend-and-alter",
+     "can_dos": [
+      "sewing-basics-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-mend-and-alter-7",
+   "name": "Patch Through Ten Washes",
+   "summary": "Patch one knee or elbow by hand and prove that it stays flat through ten ordinary washes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Match patch fiber and stretch to the garment",
+      "Round its corners and make it reach past weak cloth"
+     ]
+    },
+    {
+     "name": "Baste",
+     "do": [
+      "Place the patch without pulling the garment",
+      "Test by bending the knee or elbow before permanent stitches"
+     ]
+    },
+    {
+     "name": "Sew",
+     "do": [
+      "Use close, small stitches around sound fabric",
+      "Catch frayed threads instead of leaving a hole beneath"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Photograph after washes one, five and ten",
+      "Repair any lifting edge and explain why it moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "mend-and-alter",
+     "can_dos": [
+      "sewing-basics-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-mend-and-alter-9",
+   "name": "Side Seam in Removable Thread",
+   "summary": "Use basting to test a side-seam change and show how far the old garment allows it to move.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Turn it inside out and measure old seam allowances and holes",
+      "Mark the narrowest place"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Draw where fabric comes in or goes out",
+      "Keep the change smooth at the end instead of making a point"
+     ]
+    },
+    {
+     "name": "Baste",
+     "do": [
+      "Use contrasting thread that comes out easily",
+      "Have the wearer sit, reach and lift one leg"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare before and after photographs",
+      "Have a mentor inspect the balance before anyone makes a permanent seam"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "mend-and-alter",
+     "can_dos": [
+      "sewing-basics-5-hands-3",
+      "sewing-basics-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sewing-basics-mend-and-alter-10",
+   "name": "Teach One Button, Hands Off",
+   "summary": "Teach a beginner to sew on a useful button while they, not you, hold the needle.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring a large-eye needle, contrasting practice thread, button and scrap",
+      "Have an adult count sharp items in and out"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Make one slow example",
+      "Pause to explain matching the hole, leaving space and tying off"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Keep your own needle in your own sample",
+      "Ask what the learner sees before correcting them"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let them test it with a buttonhole ten times",
+      "Write which instruction they needed twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sewing-basics",
+     "rung": "mend-and-alter",
+     "can_dos": [
+      "sewing-basics-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

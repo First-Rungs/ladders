@@ -1,0 +1,369 @@
+{
+ "ladder": "collecting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-collecting-care-and-identification-1",
+   "name": "App Versus the Catalog",
+   "summary": "The learner asks a phone identification or price app about ten items from their collection, then checks every answer against a printed catalog, field guide or an experienced collector. It ends with a check sheet showing where the app was right, wrong or unsure.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick and ask",
+     "do": [
+      "Choose ten items, including two you think are hard to identify",
+      "With a parent, use an identification or price app the parent has chosen, on the parent's device, and write down what it says for each item",
+      "Note whether the app said how sure it was"
+     ]
+    },
+    {
+     "name": "Check it the collector's way",
+     "do": [
+      "Look up each item in a library catalog, field guide or coin or stamp guide by its marks, such as date, mint mark, perforations or watermark",
+      "Ask an experienced collector about any item you still cannot pin down",
+      "Write the catalog's answer beside the app's"
+     ]
+    },
+    {
+     "name": "Report the check",
+     "do": [
+      "Make a check sheet with three columns: app right, app wrong, app unsure",
+      "Show a mentor two items where the app was wrong and the mark that proves it",
+      "Say in one sentence when you would and would not trust the app"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "care-and-identification",
+     "can_dos": [
+      "collecting-2-head-3",
+      "collecting-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-care-and-identification-2",
+   "name": "Condition Check With a Collector",
+   "summary": "The learner grades the condition of five items in the hobby's own words, then takes them, with a parent, to an experienced collector at a club meeting or show and compares grades. It ends with the collector's notes and the learner's own grading sheet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the words",
+     "do": [
+      "From a library guide, learn the condition words for your kind of item, such as wear, luster and grades for coins or centering, gum, thins and tears for stamps",
+      "Find out why a cleaned or polished coin is worth less than one left alone, and write the reason in your own words"
+     ]
+    },
+    {
+     "name": "Grade five items",
+     "do": [
+      "Grade five items in good light with a magnifier, handling them by the edges or with tongs",
+      "Write the grade and the reason for each one",
+      "Mark any item you are unsure how to care for as hands off: no polishing, rubbing, taping or gluing"
+     ]
+    },
+    {
+     "name": "Compare with a collector",
+     "do": [
+      "With a parent beside you, ask an experienced collector at a club meeting or show to grade the same five",
+      "Note where your grades differ and why",
+      "Ask the collector how to care for your hands-off item and write down the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "care-and-identification",
+     "can_dos": [
+      "collecting-2-head-2",
+      "collecting-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-records-and-research-1",
+   "name": "Number Every Piece",
+   "summary": "The learner gives every item in the collection its own catalog number and a full record, on cards or in a spreadsheet, then proves the system works by finding any item a family member names. It ends with a complete catalog and a find-it test passed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Why numbers",
+     "do": [
+      "Find out how a museum or a big collector numbers each item, and explain why a number beats a description",
+      "Choose your own numbering pattern, such as the year, then a running number"
+     ]
+    },
+    {
+     "name": "Design the record",
+     "do": [
+      "Make a record card or spreadsheet row with these fields: number, what it is, material, size, date, where, when and from whom you got it, condition, price paid and story",
+      "Test the design on three items and fix any field that did not fit"
+     ]
+    },
+    {
+     "name": "Number and record",
+     "do": [
+      "Give every item its number, written on its holder, sleeve or tag, never on the item itself",
+      "Fill in a record for every item",
+      "Write unknown in any field you cannot fill yet"
+     ]
+    },
+    {
+     "name": "Find-it test",
+     "do": [
+      "Ask a family member to name ten items at random from the records",
+      "Find each item from its record and time yourself",
+      "Show a mentor the catalog and fix anything the test showed up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "records-and-research",
+     "can_dos": [
+      "collecting-3-head-1",
+      "collecting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-records-and-research-2",
+   "name": "Same-Week Records Habit",
+   "summary": "For a whole season, every new item gets its full record the same week it arrives, and any guess is marked as a guess. It ends with a season of records with no gaps and a short note on what stayed unknown.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose one short weekly slot for records",
+      "Make an inbox tray where new items wait until they are recorded"
+     ]
+    },
+    {
+     "name": "Every week",
+     "do": [
+      "Record every item in the tray with its number and full details",
+      "Where a date, maker or history cannot be found, write I don't know yet instead of guessing",
+      "Where you do guess, write guess beside it and say why"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "At the end of the season, count how many records are complete and how many say unknown",
+      "Show a mentor three unknowns and what you would need to find each answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "records-and-research",
+     "can_dos": [
+      "collecting-3-hands-1",
+      "collecting-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-records-and-research-3",
+   "name": "One Item, Whole Story",
+   "summary": "The learner picks one item and researches it in depth: what is on it, what it shows, who made or issued it, when and why, and how it came to them. It ends with a one-page item history that marks each source as primary or secondary and checks every online fact in a second source.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "List everything you can see on the item before guessing anything",
+      "Then write what you think it shows",
+      "Then write what you still want to know"
+     ]
+    },
+    {
+     "name": "Research it",
+     "do": [
+      "Use library books, a catalog and, with a parent, trusted websites to find who made or issued it, when and why",
+      "Ask the person you got it from what they know of its history",
+      "Check every fact from a search engine or AI summary in a second source, and cross out any fact that fails"
+     ]
+    },
+    {
+     "name": "Sort the sources",
+     "do": [
+      "List every source and mark it primary, such as the item itself, a letter or a newspaper from its time, or secondary, such as a catalog or book written later",
+      "Mark which facts rest on only one source"
+     ]
+    },
+    {
+     "name": "Write and share",
+     "do": [
+      "Write a paragraph on the maker, the date, its use, the history around it and how it came to you",
+      "Mark guesses as guesses and unknowns as unknown",
+      "Read it to a mentor and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "records-and-research",
+     "can_dos": [
+      "collecting-3-hands-2",
+      "collecting-3-head-1",
+      "collecting-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "research-and-citation",
+     "rung": "a-research-project",
+     "can_dos": [
+      "research-and-citation-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-records-and-research-4",
+   "name": "Catalog a Relative's Box",
+   "summary": "The learner catalogs a box of keepsakes for a grandparent or another relative who wants it done, such as old postcards, coins or badges, giving each piece a number and a record. It ends with a catalog the owner keeps, with their memories written into the records.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask a relative whether they have a box they would like catalogd, and agree how the items will be handled and where they stay",
+      "Agree the fields the record will have"
+     ]
+    },
+    {
+     "name": "Number and record",
+     "do": [
+      "Handle each piece with clean, dry hands over a soft surface",
+      "Give each piece a number on its sleeve or tag, never on the piece",
+      "Fill in what it is, material, size, date and condition, writing unknown where you cannot tell"
+     ]
+    },
+    {
+     "name": "Collect the stories",
+     "do": [
+      "Sit with the relative and ask where each piece came from and when",
+      "Write their words into the story field and mark anything they are unsure of"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the relative the finished catalog and show them how to find any piece from it",
+      "Ask whether anything needs correcting and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "records-and-research",
+     "can_dos": [
+      "collecting-3-hands-1",
+      "collecting-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-records-and-research-5",
+   "name": "Dates in Two Sources",
+   "summary": "The learner builds a timeline of one part of the collection, such as the stamps of one country or the coins of one design, checking every date in at least two sources, and talks a mentor through it. It ends with a wall timeline the mentor has checked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and date",
+     "do": [
+      "Pick ten or more items that belong to one story, such as one country's stamps or one coin design",
+      "Find each item's date in two separate sources and note both",
+      "Where two sources disagree, write both dates and say which you trust more and why"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Lay the items or pictures of them along a timeline on a long strip of paper",
+      "Add three events from the history of the time that explain changes you can see"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Walk a mentor through the timeline and show your two sources for any date they pick",
+      "Fix anything the mentor finds and mark the timeline checked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "records-and-research",
+     "can_dos": [
+      "collecting-3-hands-3",
+      "collecting-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-collecting-care-and-identification-3",
+   "name": "The Soft Plastic Rescue",
+   "summary": "Find coins stored in harmful soft plastic and move them to inert holders without touching a face or cleaning a single one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With an adult, lay a soft towel on a table",
+      "Wash and dry your hands",
+      "Hold every coin by its edge"
+     ]
+    },
+    {
+     "name": "Sort holders",
+     "do": [
+      "Check the maker's label for PVC-free, Mylar or polypropylene",
+      "Suspect soft, shiny, smelly pages and any green sticky film"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Slide each coin into a new holder that fits",
+      "Do not wipe or rinse anything",
+      "Set green or sticky coins apart"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write date, mint mark, old holder and condition on the holder, not the coin",
+      "Ask an experienced collector about the set-aside ones before doing more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "collecting",
+     "rung": "care-and-identification",
+     "can_dos": [
+      "collecting-2-hands-1",
+      "collecting-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

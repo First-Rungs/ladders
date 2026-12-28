@@ -1,0 +1,179 @@
+{
+ "ladder": "oral-history",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-oral-history-first-questions-1",
+   "name": "Question Flip Cards",
+   "summary": "The learner makes a deck of cards with a yes-or-no question on one side and the same question turned into a story question on the other, then tests them at the dinner table. At the end there is a deck of twelve cards and the learner's pick of the five that got the best stories.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the deck",
+     "do": [
+      "Ask a grown-up one yes-or-no question and one story question and notice which answer is longer",
+      "Write twelve yes-or-no questions about growing up, one on each card",
+      "Turn each card over and rewrite the question so it starts with tell me about, what was, or how did"
+     ]
+    },
+    {
+     "name": "Test it at dinner",
+     "do": [
+      "Ask the family both sides of four cards at a meal",
+      "Mark each card with how long the answer was: a word, a sentence or a story",
+      "Fix any story side that still got a one-word answer"
+     ]
+    },
+    {
+     "name": "Pick the best five",
+     "do": [
+      "Choose the five story questions you would ask an older relative",
+      "Have a grown-up read you five new questions and sort them into yes-or-no and open",
+      "Turn one of their yes-or-no questions into a story question on the spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-history",
+     "rung": "first-questions",
+     "can_dos": [
+      "oral-history-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-history-first-questions-3",
+   "name": "Three Voices in One Afternoon",
+   "summary": "At a family gathering the learner records three older relatives answering the same single story question, each in a short recording of its own. At the end there are three clearly labeled files and a list that says who is on each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose one open question everyone can answer, such as tell me about the home you grew up in",
+      "Check the phone or recorder has power and space",
+      "Find a quiet corner away from the kitchen and the music"
+     ]
+    },
+    {
+     "name": "Record three short stories",
+     "do": [
+      "Ask each relative for permission before you press record",
+      "Start each recording with who is talking, the date and the place",
+      "Ask your question, listen to the end, and say thank you before you stop the recording"
+     ]
+    },
+    {
+     "name": "Label and list them",
+     "do": [
+      "Rename each file with the person, the date and the place",
+      "Write a list of the three files and one line about each story",
+      "Show a grown-up the list and play the opening of each file to prove the labels match",
+      "Keep the files where a parent says, and share them only with the people a parent agrees"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-history",
+     "rung": "first-questions",
+     "can_dos": [
+      "oral-history-1-hands-1",
+      "oral-history-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-history-listening-interview-1",
+   "name": "Life Map Before the Interview",
+   "summary": "Before any recording, the learner finds out about the narrator's life and times from family photos, papers and a talk with another relative, and draws it as a life map. At the end there is a life map and a one-page interview outline with topics, open questions and follow-ups ready.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the clues",
+     "do": [
+      "Look through family photos and papers about the narrator with a grown-up and note places, jobs and people",
+      "Ask another relative what they remember about the narrator's younger years",
+      "Find out one thing about what daily life was like where and when the narrator grew up"
+     ]
+    },
+    {
+     "name": "Draw the life map",
+     "do": [
+      "Draw a line of the narrator's life with the places, moves and big changes you found",
+      "Mark the gaps where you know nothing with a question mark",
+      "Circle the three parts you most want to hear about"
+     ]
+    },
+    {
+     "name": "Write the outline",
+     "do": [
+      "Write four or five topics in the order you will ask them, easy ones first",
+      "Under each topic write two open questions and one follow-up",
+      "Walk a grown-up through the map and outline and explain why you chose those topics"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-history",
+     "rung": "listening-interview",
+     "can_dos": [
+      "oral-history-2-head-1"
+     ]
+    },
+    {
+     "ladder": "family-history",
+     "rung": 30,
+     "can_dos": [
+      "family-history-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-history-listening-interview-2",
+   "name": "Find the Quietest Room",
+   "summary": "In one afternoon the learner records the same short test in every room that could host an interview, listens back, and works out where and how the sound is clearest. At the end there is a setup card showing the room, the seats and where the recorder goes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test every room",
+     "do": [
+      "Sit silently in each room for one minute and list every noise, such as a fridge, a fan, a road or a ticking clock",
+      "Record the same twenty-second test with a helper in at least three rooms",
+      "Listen back with headphones or with the sound turned up and rank the rooms"
+     ]
+    },
+    {
+     "name": "Test the recorder's place",
+     "do": [
+      "In the best room, record with the recorder close, at arm's length and across the room",
+      "Try it on a hard table and on a folded towel and hear the difference",
+      "Find out what happens to the sound when someone taps the table or rustles paper"
+     ]
+    },
+    {
+     "name": "Write the setup card",
+     "do": [
+      "Draw the room with both chairs and the recorder's place marked",
+      "List what to switch off or close before recording",
+      "Set the room up from your card and play a grown-up a one-minute test with clear sound"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-history",
+     "rung": "listening-interview",
+     "can_dos": [
+      "oral-history-2-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

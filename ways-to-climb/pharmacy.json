@@ -1,0 +1,1224 @@
+{
+ "ladder": "pharmacy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-pharmacy-000-1",
+   "name": "My Medicine Grown-Ups Poster",
+   "summary": "The learner draws the trusted adults who are allowed to give them medicine and makes a poster with the rule, medicine only comes from these grown-ups. It ends with the poster on the wall and the learner saying the rule in their own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the grown-ups",
+     "do": [
+      "Ask a parent which grown-ups are allowed to give you medicine",
+      "Draw each of those grown-ups on a big piece of paper",
+      "Tell a parent the rule so they can write it across the top, or write it yourself"
+     ]
+    },
+    {
+     "name": "Hang it and say it",
+     "do": [
+      "Choose a spot with a parent and hang the poster",
+      "Point to each grown-up and say their name",
+      "Say the rule to someone in the family without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 0,
+     "can_dos": [
+      "pharmacy-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-000-4",
+   "name": "Pharmacy Counter Visit",
+   "summary": "The learner goes along with a parent on an ordinary trip to a pharmacy and watches from the customer side how medicine is handed from the pharmacist to the grown-up, never to the learner. It ends with a drawing of the visit and one question asked and answered.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Visit and watch",
+     "do": [
+      "Before you go, choose one question, such as who is allowed to give medicine to children",
+      "Stay beside your parent and keep your hands to yourself in the shop",
+      "Watch who the pharmacist hands the medicine to",
+      "If the pharmacist has a moment, ask your question"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "At home, draw the pharmacist, your parent and you",
+      "Tell someone who gets medicine from the pharmacist and who gives it to you at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 0,
+     "can_dos": [
+      "pharmacy-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-000-5",
+   "name": "Three Rules Medicine Chant",
+   "summary": "The learner and a grown-up make up a chant or song with actions for three medicine rules: only from my grown-ups, never touch or taste what I find, tell fast if a little one gets into it. It ends with a performance for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the chant",
+     "do": [
+      "Say the three rules with a grown-up",
+      "Pick a tune you know or a clapping beat and fit the rules to it",
+      "Make up an action for each rule"
+     ]
+    },
+    {
+     "name": "Perform it",
+     "do": [
+      "Practice the chant three times",
+      "Perform it for the family and teach them the actions",
+      "Afterwards, answer the question, who gives you medicine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 0,
+     "can_dos": [
+      "pharmacy-00-head-1",
+      "pharmacy-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-010-4",
+   "name": "Giant Pretend Label",
+   "summary": "The learner designs a poster-sized label for a made-up, pretend medicine, laid out like a real one with the active ingredient, the dose, the directions and the warnings each in its own color. It ends with a giant label the learner uses to quiz the family on where to find each part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the layout",
+     "do": [
+      "Ask a parent for a photo or printout of a medicine label to study",
+      "Mark the four parts in four colors on the printout",
+      "Notice the order they come in"
+     ]
+    },
+    {
+     "name": "Draw the giant label",
+     "do": [
+      "Invent a silly pretend product and a made-up ingredient, and write clearly that it is pretend",
+      "Lay out the four parts on a big sheet in the same order as the real label, each in its color",
+      "Write a pretend line for each part"
+     ]
+    },
+    {
+     "name": "Quiz the family",
+     "do": [
+      "Ask each person to find one of the four parts on your giant label",
+      "Explain what each part tells the adult who gives the medicine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 10,
+     "can_dos": [
+      "pharmacy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-010-5",
+   "name": "Ask the Pharmacist Trip",
+   "summary": "The learner visits a pharmacy with a parent at a quiet time and asks the pharmacist three prepared questions about labels, measuring devices and storing medicines at home. It ends with a page of answers shared with the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write three questions, such as what active ingredient means, why the measuring device matters, and where medicines should be kept at home",
+      "Practice asking them clearly with a parent"
+     ]
+    },
+    {
+     "name": "Visit and ask",
+     "do": [
+      "Go with a parent at a quiet time and ask whether the pharmacist has a few minutes",
+      "Ask your questions and write down the answers",
+      "Thank the pharmacist"
+     ]
+    },
+    {
+     "name": "Share the answers",
+     "do": [
+      "Write the three answers neatly on one page",
+      "Read the page to your family and say which answer surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 10,
+     "can_dos": [
+      "pharmacy-10-head-1",
+      "pharmacy-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-020-3",
+   "name": "How Medicines Work Comic",
+   "summary": "The learner reads up on how two common kinds of medicine work, pain relievers and antibiotics, and draws a comic that explains each in simple terms, including why antibiotics do nothing for a cold. It ends with a finished comic the learner talks through for the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read up",
+     "do": [
+      "Find a library book for young readers about how medicines work",
+      "Write in your own words how a pain reliever quiets pain signals and how an antibiotic stops bacteria",
+      "Find out what causes a cold and why an antibiotic cannot work on it"
+     ]
+    },
+    {
+     "name": "Draw the comic",
+     "do": [
+      "Plan six to eight panels: two for pain relievers, three for antibiotics, and the rest for colds",
+      "Draw and caption each panel",
+      "Add a last line saying this explains how medicines work, and that what anyone should take is for a doctor or pharmacist to say"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Ask a parent to read the comic and mark anything unclear",
+      "Fix it, then talk the family through the comic",
+      "Answer the question, why do antibiotics not treat colds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 20,
+     "can_dos": [
+      "pharmacy-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-020-4",
+   "name": "Privacy Promise Card",
+   "summary": "The learner learns why a person's medicine information is private, works through tricky what-would-you-do moments with a parent, and writes their own privacy promise. It ends with a signed promise card and a passed set of three surprise scenarios.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what is private",
+     "do": [
+      "Talk with a parent about what counts as medicine information: what someone takes, why, and when",
+      "List three ways it could hurt someone if that got around",
+      "List who is allowed to know in your family, and who decides"
+     ]
+    },
+    {
+     "name": "Work through tricky moments",
+     "do": [
+      "Talk through what to do if a friend asks what a pill box on your counter is for",
+      "Talk through what to do if you see a relative's prescription bag at a family meal",
+      "Talk through the one exception: if you are worried about someone, you tell a trusted adult straight away and the adult decides what to do"
+     ]
+    },
+    {
+     "name": "Promise and prove it",
+     "do": [
+      "Write your privacy promise in three sentences and sign it",
+      "Answer three surprise scenarios from a parent without giving anything away",
+      "Keep the card where you will see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 20,
+     "can_dos": [
+      "pharmacy-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-020-5",
+   "name": "Pharmacist Interview Report",
+   "summary": "The learner arranges, with a parent, a short interview with a pharmacist and asks how pain relievers and antibiotics differ, why antibiotics are not given for colds, and what happens to medicines after take-back. It ends with a one-page report in the learner's own words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange and prepare",
+     "do": [
+      "With a parent, ask at a local pharmacy when a pharmacist could spare ten minutes",
+      "Write five questions that cover how the two kinds of medicine work and what happens to returned medicines",
+      "Read a library book section on the topic first so your questions go deeper"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Arrive on time with your parent and ask your questions",
+      "Take notes, and ask one follow-up question",
+      "Thank the pharmacist"
+     ]
+    },
+    {
+     "name": "Write the report",
+     "do": [
+      "Write one page that explains what you learned in simple terms",
+      "Read it to your family and answer their questions, saying so when you do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 20,
+     "can_dos": [
+      "pharmacy-20-head-1",
+      "pharmacy-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-000-6",
+   "name": "Freeze and Fetch Found-It Game",
+   "summary": "Practice the three moves for a found pill, which are stop, hands behind your back and get a grown-up, until you do them without a reminder.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw big pill shapes on paper cards larger than your hand",
+      "Never use real pills or candy",
+      "Tape one low on a wall while nobody looks"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "When you spot a card, freeze",
+      "Put your hands behind your back",
+      "Call your grown-up and point"
+     ]
+    },
+    {
+     "name": "Add a baby",
+     "do": [
+      "Pretend a doll has a card near its mouth",
+      "Call loudly right away",
+      "Say that telling is helping and nobody is in trouble"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 0,
+     "can_dos": [
+      "pharmacy-00-hands-1",
+      "pharmacy-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-010-6",
+   "name": "Water in the Dosing Syringe",
+   "summary": "Hit five different doses of colored water exactly with an oral syringe and show a parent why a kitchen spoon misses.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Bring a clean, empty oral syringe and a dosing cup, with the small tip cap thrown away",
+      "Color plain water",
+      "Keep all real medicine out of the room"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Draw water up past the line and push back to it",
+      "Tap up any bubble",
+      "Read at eye level where the plunger's flat edge meets the mark"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Fill three kitchen spoons and empty each into the syringe",
+      "Write how many milliliters each held",
+      "Have the parent call out a dose from a sample label and check your last one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 10,
+     "can_dos": [
+      "pharmacy-10-hands-1",
+      "pharmacy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-020-6",
+   "name": "One Page for the Emergency Room",
+   "summary": "Write a current medicine list that a nurse could use in one minute, and set the habit that keeps it true.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Sit with the person or a parent while they read out each label",
+      "Include over-the-counter products, vitamins, inhalers, patches and drops",
+      "Never change or stop anything yourself"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put name, strength, dose, time, reason and prescriber in columns",
+      "Put allergies and what happened at the top",
+      "Date the page"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask the pharmacist, with the person's permission, to compare it with their record",
+      "Agree on who holds a copy",
+      "Shred the old page at every change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 20,
+     "can_dos": [
+      "pharmacy-20-hands-1",
+      "pharmacy-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-020-7",
+   "name": "Same Ingredient, Two Boxes",
+   "summary": "Find the hidden doubles among cold, flu and pain products from their labels alone and explain why taking two could be too much.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Have a parent print or photograph six Drug Facts panels",
+      "Keep the products themselves closed or at the store",
+      "Highlight each active ingredient"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Draw a line between boxes that share acetaminophen or an anti-inflammatory",
+      "Write what each ingredient does for pain, fever or swelling",
+      "Look for the liver or stomach warning"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell the family which pairs should never be taken together without asking a pharmacist",
+      "Show why no box says it cures a cold",
+      "Add why an antibiotic would not either, since a virus causes it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 20,
+     "can_dos": [
+      "pharmacy-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-050-7",
+   "name": "Reject Code Triage Hour",
+   "summary": "Clear an hour of rejected claims by finding the real cause and telling each patient something true and useful.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Group refill too soon, prior authorization, not covered, quantity limit and coordination of benefits",
+      "Put anyone nearly out of medicine first"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Check the entered days' supply and insurance data first",
+      "Send clinical changes to the pharmacist",
+      "Write call time, name and next step"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Tell each patient what happens next and when",
+      "Count how many came from an entry error",
+      "Correct the step that caused the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 50,
+     "can_dos": [
+      "pharmacy-50-hands-1",
+      "pharmacy-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-050-8",
+   "name": "Challenge the Counting Robot",
+   "summary": "Test an automated counter or dispenser every day with known challenges and stop it the moment it fails.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Read the maker's cleaning, calibration and test instructions",
+      "Agree with the pharmacist on the count, broken tablet and wrong-barcode tests",
+      "Write the stop limit"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a hand-counted lot at open",
+      "Check that the cell label, drug code and drug image agree after every refill",
+      "Have a second person confirm the refill"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Lock it out of use after a failed test",
+      "Find which fills since the last good test need rechecking",
+      "Log cause and restart approval by the pharmacist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 50,
+     "can_dos": [
+      "pharmacy-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-050-9",
+   "name": "Five Quiet Words for Cost",
+   "summary": "Build a respectful way to help a patient who cannot pay before they walk away without the medicine.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List routes your pharmacy allows, such as a generic, assistance program or a call to the prescriber",
+      "Ask the pharmacist which decisions are theirs",
+      "Learn what sharing you need consent for"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Lower your voice and say many people ask about this",
+      "Offer two real options",
+      "Never say it is not important to take"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Log how many left without a needed medicine, with no names",
+      "Review them with the pharmacist",
+      "Change the point where you first mention the price"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 50,
+     "can_dos": [
+      "pharmacy-50-heart-1",
+      "pharmacy-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-050-10",
+   "name": "Monday Rush Flow Map",
+   "summary": "Map a busy shift from drop-off to pickup and remove one delay without removing a check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Time twenty prescriptions through entry, claim, fill, verification and pickup",
+      "Mark the waiting apart from the work",
+      "Count interruptions at the filling bench"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Test one thing, such as a separate problem basket or a floating role",
+      "Keep the pharmacist's verification space clear",
+      "Try it for five like shifts"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at wait, near misses and overtime together",
+      "Undo it if near misses rise",
+      "Write the new shift roles with the team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 50,
+     "can_dos": [
+      "pharmacy-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-050-11",
+   "name": "Certification Study Table",
+   "summary": "Lead a season of weekly study for trainees on law, calculations and dispensing, and prove they can use it at the bench.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Use the current national exam outline",
+      "Give a first quiz",
+      "Put controlled substance schedules, refills and transfers in the first month"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Open with a made-up prescription that has three faults",
+      "Let trainees explain the fix",
+      "Have a pharmacist answer the clinical questions"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Quiz again at the end",
+      "Watch each trainee do one inventory or claim task",
+      "Rewrite the lesson for the item most missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 50,
+     "can_dos": [
+      "pharmacy-50-head-1",
+      "pharmacy-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-080-7",
+   "name": "Refusal Call for a Dangerous Pair",
+   "summary": "Rehearse and then document a refusal to dispense so the patient leaves with respect, a reason and a next step.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a made-up opioid and sedative case",
+      "List the red flags, the innocent explanations and the monitoring record",
+      "Write what must be verified"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Call a colleague acting as a rushed prescriber",
+      "State the concern, evidence and alternative",
+      "Tell the patient privately without accusing them"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have a senior pharmacist look for a plan against withdrawal, pain and overdose",
+      "Add naloxone where fitting",
+      "Write the note you would sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 80,
+     "can_dos": [
+      "pharmacy-80-heart-1",
+      "pharmacy-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-080-10",
+   "name": "Counseling Audit by Teach-Back",
+   "summary": "Audit your own counseling on high-risk medicines and raise the share of patients who can repeat the key points.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take three drugs, such as warfarin, methotrexate and insulin",
+      "Write the two facts a patient must not leave without",
+      "Get approval for a no-names audit"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Ask each for use, schedule and danger sign in their words",
+      "Mark right, partly or missed",
+      "Use a qualified interpreter when needed"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Change the order, handout or time you take",
+      "Measure thirty more",
+      "Share the wording that worked with the team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 80,
+     "can_dos": [
+      "pharmacy-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-080-11",
+   "name": "Transitions Desk With a Hospital",
+   "summary": "Spend a day where patients leave the hospital and fix one point where their medicine list goes wrong before it reaches you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get both employers' approval and privacy terms",
+      "Choose a unit",
+      "Ask its pharmacist for common errors such as weekly methotrexate entered as daily"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Trace five closed cases from home list to discharge order to first fill",
+      "Mark every omission, duplicate and changed dose",
+      "Note who knew"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Agree on one shared message with stop, start and change reasons",
+      "Test it on ten discharges",
+      "Count calls and corrections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 80,
+     "can_dos": [
+      "pharmacy-80-hands-2",
+      "pharmacy-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-090-6",
+   "name": "Number Needed to Treat Journal Club",
+   "summary": "Lead a journal club on one drug trial and end with a decision about a real type of patient, not a grade for the paper.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Appraise",
+     "do": [
+      "Check randomization, blinding, dropouts and the main outcome",
+      "Compute absolute risk reduction and number needed to treat",
+      "Look for a composite result driven by its mildest part"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Compare trial patients with yours by age, kidney function and other drugs",
+      "Put harms on the same time scale",
+      "Read the protocol for changed outcomes"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Ask the group to vote use, avoid or ask the patient",
+      "Have a methods-minded peer attack your view",
+      "Write what new trial would change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 90,
+     "can_dos": [
+      "pharmacy-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-090-9",
+   "name": "Entrustment Decision for a Resident",
+   "summary": "Decide from direct observation whether a resident may round, counsel or dose with less supervision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the task and what each level of trust looks like",
+      "Include when they must call",
+      "Share it before the first observation"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch three cases of rising difficulty",
+      "Write words and actions",
+      "Ask the nurse and physician one specific question each"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare with a second preceptor before you talk to the resident",
+      "Name the level given and its limit",
+      "Set the next task and date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 90,
+     "can_dos": [
+      "pharmacy-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-090-10",
+   "name": "Error Review From the Shelf Forward",
+   "summary": "Lead a no-blame review of one medication error and leave behind a change stronger than a reminder.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make sure the patient has been told and cared for",
+      "Collect the timeline, label, order screens and staffing",
+      "Support the staff involved"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk the path at the real place",
+      "Ask what made the action seem right",
+      "Separate the last act from the conditions before it"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rank fixes from forcing function down to training",
+      "Assign an owner",
+      "Test it for a month and tell the staff and family what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 90,
+     "can_dos": [
+      "pharmacy-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-090-11",
+   "name": "One-Minute Preceptor on Rounds",
+   "summary": "Use a five-step teaching method on one learner a day and find out whether your questions build judgment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Get a commitment, probe for evidence, teach one rule, reinforce what was right and correct the mistake",
+      "Put the steps on a card"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Wait five seconds after you ask",
+      "Keep the lesson to the case",
+      "Have the learner name what would change the plan"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let a colleague count who talks and for how long",
+      "Ask the learner for the rule a week later",
+      "Fix the step you skip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 90,
+     "can_dos": [
+      "pharmacy-90-hands-2",
+      "pharmacy-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-6",
+   "name": "Barcode Workaround Hunt",
+   "summary": "Watch how medicines really move on a hospital's night and weekend shifts and redesign the step that makes good staff bypass the scanner.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Get unit leaders' agreement and promise no blame",
+      "Follow pharmacy, nursing and delivery",
+      "Log each workaround and the reason it saves someone"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Compare your findings with published bar code research",
+      "Test a fix with the people who found it",
+      "Check that it does not move the risk elsewhere"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare scan rate, wrong-drug catches and delay for eight weeks",
+      "Keep watching in person after the graph turns good"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-heart-1",
+      "pharmacy-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-7",
+   "name": "Clinical Service Business Case",
+   "summary": "Design a new pharmacist service around a proven harm and win approval with staffing and safety numbers that hold up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Use local admissions, bleeding, infection or adherence data",
+      "Read the best trials and what they left out",
+      "Ask patients and prescribers"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Write who is served, authority, visit time, handoffs and coverage for leave",
+      "Set measures for benefit, harm and equity",
+      "Include a stop rule"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show costs under low and high demand",
+      "Have a finance lead and a skeptical physician test it",
+      "Launch only the size you can staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-hands-1",
+      "pharmacy-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-8",
+   "name": "Residency Learning Experience Rebuild",
+   "summary": "Rebuild one residency rotation so each day moves a resident toward independent practice you can observe.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Compare activities with the current accreditation goals",
+      "Remove tasks that only fill service gaps",
+      "Order cases from modeled to coached to facilitated"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Set orientation, midpoint and final evaluations with named examples",
+      "Train preceptors to score the same recorded case",
+      "Protect rest and duty hours"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Look at what graduates can do unassisted",
+      "Ask those who struggled",
+      "Change one activity each cycle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-hands-1",
+      "pharmacy-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-9",
+   "name": "AI Order Check in Silent Mode",
+   "summary": "Judge an AI tool for prescription checking in silent mode before it is allowed to touch one patient's care.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "State intended use, who acts and what it may never decide",
+      "Write pass limits for missed harm and false alerts",
+      "Get privacy and ethics approval"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run it beside pharmacists without showing them its answers",
+      "Include pediatric, kidney and rare drug cases",
+      "Compare results by patient group"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Count how often a pharmacist would have been misled",
+      "Require a named owner, change log and off switch",
+      "Approve, restrict or refuse in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-head-1",
+      "pharmacy-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-10",
+   "name": "Specialist Board Case Exchange",
+   "summary": "Lead a monthly exchange where pharmacists training for a specialty defend hard cases to people from other hospitals.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Strip every patient detail",
+      "Choose cases where guidelines conflict or run out",
+      "Pair each with one study and one ethical question"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have the learner commit before discussion",
+      "Invite a physician or nurse to disagree",
+      "Write where evidence stops and judgment starts"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Hand the lead to a newer specialist by midyear",
+      "Check decisions on a repeat case",
+      "Publish the anonymous case notes for other programs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pharmacy-100-11",
+   "name": "Preventable Harm Dashboard Review",
+   "summary": "Lead a quarterly review of medication harm that changes one system each time and checks the last change first.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Pair voluntary reports with trigger review, such as naloxone or glucose rescue",
+      "Explain why more reports can mean better honesty",
+      "Adjust for doses given"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Rank by severity and reach",
+      "Draw the failure path before you choose a fix",
+      "Invite the unit that lives with it"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Use standard concentrations, limits or removal before more training",
+      "Name an owner",
+      "Retire any alert that nobody can act on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pharmacy",
+     "rung": 100,
+     "can_dos": [
+      "pharmacy-100-head-1",
+      "pharmacy-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

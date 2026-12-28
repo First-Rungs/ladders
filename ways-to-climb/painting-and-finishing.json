@@ -1,0 +1,1524 @@
+{
+ "ladder": "painting-and-finishing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-painting-and-finishing-000-1",
+   "name": "My Painting Station Box",
+   "summary": "The learner puts together their own painting station in a box: a table cover, a water jar, a brush, a rag and paper. They use it to set up, paint a picture and wash the brush, and the box is ready for next time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the station box",
+     "do": [
+      "With a grown-up, find a box and gather a table cover such as old newspaper or a wipe-clean cloth, a water jar, a brush, a rag and paper",
+      "Decorate the box so everyone knows it is your painting station",
+      "Pack everything inside with the table cover on top, because it comes out first"
+     ]
+    },
+    {
+     "name": "Set up and paint",
+     "do": [
+      "Take out the cover first and spread it over the table before anything else",
+      "Set out the paper, water jar and washable paint",
+      "Paint a picture on the paper"
+     ]
+    },
+    {
+     "name": "Wash up and pack away",
+     "do": [
+      "Swish the brush in water and rinse it at the sink until the water runs clear",
+      "Lay the brush flat to dry and wipe up any drips",
+      "Fold the cover, pack the box and show a grown-up the clean brush and the clean table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1",
+      "painting-and-finishing-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "watercolor",
+     "rung": "water-and-washes",
+     "can_dos": [
+      "watercolor-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-000-2",
+   "name": "The Crusty Brush Test",
+   "summary": "The learner paints with two old brushes, washes one and leaves the other dirty overnight on purpose. Next day they feel the difference, try to paint with both and can say exactly why brushes get cleaned.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Paint and set the test",
+     "do": [
+      "Ask a grown-up for two old brushes that nobody minds losing",
+      "Cover the table and paint a patch of color with each brush",
+      "Wash one brush until the water runs clear and leave the other full of paint on a saucer",
+      "Guess what each brush will be like tomorrow"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Next day, feel both brushes and bend the hairs gently",
+      "Try to paint a line with each one and look at the two lines",
+      "Tell a grown-up why brushes are cleaned after painting, using what you saw",
+      "Draw a clean-brush picture and a crusty-brush picture to keep by the paints"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-000-3",
+   "name": "Set Up and Clean Up",
+   "summary": "The learner shows, on three separate painting days, that they cover the table without being asked, paint on paper and wash the brush properly afterwards. A grown-up initials a card each time, and after three days the learner is trusted to get the paints out on their own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree what counts",
+     "do": [
+      "Agree together what counts as a good painting day: table covered before painting without a reminder, and brush washed after",
+      "Make a card with three boxes",
+      "Choose where the family's brushes and table cover are kept so the learner can reach them"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Three painting days",
+     "do": [
+      "On each painting day, cover the table before you open the paint, without anyone asking",
+      "Paint your picture on paper",
+      "Wash the brush until the water runs clear, lay it flat to dry and ask the grown-up to initial the card"
+     ]
+    },
+    {
+     "name": "Set up on your own",
+     "do": [
+      "Show the card with three initialed days to a grown-up",
+      "Tell them why you clean a brush after painting",
+      "From now on, get the cover and brushes out yourself, and choose where they will live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1",
+      "painting-and-finishing-00-heart-1",
+      "painting-and-finishing-00-head-1"
+     ]
+    },
+    {
+     "ladder": "watercolor",
+     "rung": "water-and-washes",
+     "can_dos": [
+      "watercolor-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-000-4",
+   "name": "Painted Cards for Neighbors",
+   "summary": "The learner paints a small stack of cheerful cards on paper for neighbors, relatives or someone who could use a smile, washing the brush between colors and at the end. Then they deliver the cards with a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the cards",
+     "do": [
+      "With a grown-up, choose four people who would enjoy a painted card",
+      "Fold four pieces of thick paper into cards",
+      "Cover the table and set out paint, water and a brush"
+     ]
+    },
+    {
+     "name": "Paint and wash",
+     "do": [
+      "Paint the front of each card, rinsing the brush in water before each new color",
+      "Leave the cards flat to dry",
+      "Wash the brush until the water runs clear and tidy the table"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Add your name or a drawing inside each dry card",
+      "Deliver the cards with a grown-up",
+      "Show a grown-up your clean, dry brush ready for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-000-5",
+   "name": "Paint Outside Picnic",
+   "summary": "The family takes paper, brushes and washable paint to a garden or nearby park. The learner covers the table or the ground first, paints something they can see and brings home a painting and a clean brush.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack the paint bag",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pack paper, a brush, washable paint, a bottle of water, an empty jar, a rag and a cover such as old newspaper",
+      "Add a bag for carrying wet and dirty things home",
+      "Carry the paint bag yourself"
+     ]
+    },
+    {
+     "name": "Cover and paint",
+     "do": [
+      "At the park or garden, spread the cover over the table or ground before you open the paint",
+      "Choose a tree, a flower or a view and paint it on your paper",
+      "Leave the painting flat to dry in a safe spot"
+     ]
+    },
+    {
+     "name": "Clean up and carry home",
+     "do": [
+      "Rinse the brush in the jar and wipe it on the rag, and carry the painty water home instead of tipping it out",
+      "Check the spot for drips and litter and pack up the cover",
+      "At home, finish washing the brush at the sink and show your painting to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 0,
+     "can_dos": [
+      "painting-and-finishing-00-hands-1",
+      "painting-and-finishing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-010-1",
+   "name": "Paint a Wooden Treasure Box",
+   "summary": "The learner paints a new, unpainted wooden craft piece, such as a small box, a stool or a birdhouse, with water-based paint in thin even coats, waiting for each coat to dry. They end with a smooth finished piece and a clean work area.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Protect and prepare",
+     "do": [
+      "Cover the table and floor under your work area and put on old clothes",
+      "Rub the piece lightly with fine sandpaper and wipe off the dust",
+      "Read the paint label for the drying time and write it on a note"
+     ]
+    },
+    {
+     "name": "Paint thin coats",
+     "do": [
+      "Brush on a thin, even first coat, following the grain and catching any drips",
+      "Wait the full drying time on the label before touching it",
+      "Add a second thin coat, and a third if the wood still shows through"
+     ]
+    },
+    {
+     "name": "Clean up and show",
+     "do": [
+      "Wash the brushes the way the label says and close the paint lid firmly",
+      "Fold up the covers and check the table and floor for drips",
+      "Show the finished piece to a grown-up and point out where the coats are even"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 10,
+     "can_dos": [
+      "painting-and-finishing-10-hands-1",
+      "painting-and-finishing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-010-2",
+   "name": "Thick Versus Thin Showdown",
+   "summary": "Over a weekend the learner paints two matching scrap boards with water-based paint: one with a single thick coat and one with three thin coats left to dry in between. They compare drips, drying time, smoothness and toughness, then explain which wins and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up and paint",
+     "do": [
+      "Keep a grown-up nearby",
+      "Cover your work area and label two matching scrap boards thick and thin",
+      "Stand the boards upright and paint one with a single heavy coat",
+      "Paint the other with a thin coat, wait the drying time on the label and repeat until it has three coats",
+      "Write down how long each board takes to feel dry"
+     ]
+    },
+    {
+     "name": "Test and explain",
+     "do": [
+      "Look for drips, runs and wrinkles on each board and count them",
+      "Press a fingernail gently into each finish the next day and see which marks more easily",
+      "Show both boards to your family and explain why thin coats with drying time give a better finish",
+      "Wash the brushes and clear the work area"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 10,
+     "can_dos": [
+      "painting-and-finishing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-010-3",
+   "name": "Paint Aisle Label Hunt",
+   "summary": "On a trip to a hardware or paint shop with a grown-up, the learner reads the labels on three different cans of paint to find the drying time, the wait before a second coat and how to clean up. They leave with a comparison chart and can pick the right paint for a craft job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "With a grown-up, look at one paint can at home with the lid kept shut and find where the drying time and clean-up are printed",
+      "Make a chart with columns for paint, dry to touch, time before the next coat and clean-up",
+      "Think of a craft job you would like to paint"
+     ]
+    },
+    {
+     "name": "Hunt the labels",
+     "do": [
+      "In the paint aisle, choose three different cans and read each label without opening anything",
+      "Fill in your chart for each one",
+      "Find which ones clean up with water and which need something else"
+     ]
+    },
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Pick the paint that suits your craft job and say why",
+      "Tell the grown-up how long you would wait between coats and how you would clean your brush",
+      "Show the chart to someone at home and explain how to read a paint label"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 10,
+     "can_dos": [
+      "painting-and-finishing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-010-4",
+   "name": "Brighten the Shared Planters",
+   "summary": "With the owner's permission, the learner paints a few plain wooden planters, plant markers or signs for a shared garden, a school or a neighbor, using water-based outdoor paint in thin coats. They protect the ground, follow the label and leave the place cleaner than they found it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with the owner",
+     "do": [
+      "With a grown-up, ask the person in charge which new or bare wooden items you may paint and in what colors",
+      "Read the label on the water-based outdoor paint for drying time and clean-up",
+      "Pick a dry day and list what to bring"
+     ]
+    },
+    {
+     "name": "Protect and paint",
+     "do": [
+      "Brush off dirt, let the items dry and lay a sheet under them to protect the ground and plants",
+      "Paint a thin, even first coat and wait the drying time on the label",
+      "Add a second thin coat and check for missed spots and drips"
+     ]
+    },
+    {
+     "name": "Clean up and hand back",
+     "do": [
+      "Wash the brushes the way the label says, away from the garden beds, and pack up every cover",
+      "Put the items back once they are dry",
+      "Show the finished work to the person in charge and ask if anything needs touching up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 10,
+     "can_dos": [
+      "painting-and-finishing-10-hands-1",
+      "painting-and-finishing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-010-5",
+   "name": "The Small Paint Job Shop",
+   "summary": "The learner takes one real paint job order from a family member, such as a set of plant pots, a small shelf or a wooden crate, and does it to an agreed standard with water-based paint. The agreed price is paid only when the coats are even, dry and the clean-up is done.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Keep a grown-up nearby",
+      "Ask a family member for one small item they would like painted and what color",
+      "Agree the standard: surfaces protected, even coats, no drips, everything cleaned up",
+      "Agree up front a fair price for the work, and a finish day that leaves time for every coat to dry"
+     ]
+    },
+    {
+     "name": "Do the job",
+     "do": [
+      "Protect the work area and get the item clean and dry",
+      "Paint thin, even coats, waiting the full drying time between them even if you want to finish sooner",
+      "Wash the brushes, close the paint and clear the work area"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Check the item against the agreed standard yourself and fix anything you find",
+      "Hand it to your customer and explain why you used thin coats instead of one thick one",
+      "Get paid the agreed price once the standard is met, or fix what they point out first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 10,
+     "can_dos": [
+      "painting-and-finishing-10-hands-1",
+      "painting-and-finishing-10-heart-1",
+      "painting-and-finishing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-050-8",
+   "name": "Half-Drop Match on a Practice Wall",
+   "summary": "Hang four strips of patterned wallcovering around one inside corner with seams that disappear at arm's length.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Read the label for repeat, straight or half-drop match and paste method",
+      "Work out strip length plus trim",
+      "Decide where the kill point falls"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Size or prime a practice panel no taller than you can reach from the floor",
+      "Strike a true plumb line",
+      "Check that every roll has the same run number"
+     ]
+    },
+    {
+     "name": "Hang",
+     "do": [
+      "Paste and book for the stated time",
+      "Match at eye level first",
+      "Smooth from the center",
+      "Split the strip at the corner and plumb again"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Sponge off the paste",
+      "Have a journey-level hanger check match, seams, bubbles and blade cuts in the wall",
+      "Add up the waste"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 50,
+     "can_dos": [
+      "painting-and-finishing-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-050-9",
+   "name": "Estimate, Then the Truth",
+   "summary": "Estimate materials and hours for a small job, record what it really took and correct your own production rates.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take off",
+     "do": [
+      "Measure walls, ceilings, trim and doors separately",
+      "Subtract large openings only",
+      "List preparation as its own line"
+     ]
+    },
+    {
+     "name": "Estimate",
+     "do": [
+      "Divide area by spread rate for each coat and add waste",
+      "Set hours by task from published or company rates",
+      "Include setup, drying, moving and cleanup"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Log real gallons and hours by task from the crew's daily sheets at the office",
+      "Note causes such as a deep color needing a third coat"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Show percent error by line",
+      "Rewrite the rate that missed most",
+      "Have an estimator read both versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 50,
+     "can_dos": [
+      "painting-and-finishing-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-050-10",
+   "name": "Raking Light Redo",
+   "summary": "Finish one low wall or set of doors that you can reach from the floor in a community building, inspect it harder than the client will and redo what falls short.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Settle the finish standard, hours and product with the building manager",
+      "Confirm the age and lead status of old paint",
+      "Close the area to visitors"
+     ]
+    },
+    {
+     "name": "Paint",
+     "do": [
+      "Make a small approved sample first",
+      "Finish the whole surface to it"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Hold a light flat to the wall and mark each holiday, lap and roller ridge with painter's tape",
+      "Judge again from the agreed distance"
+     ]
+    },
+    {
+     "name": "Redo",
+     "do": [
+      "Sand and recoat from corner to corner instead of dabbing",
+      "Invite the manager to choose where to look",
+      "Record what the redo cost you in hours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 50,
+     "can_dos": [
+      "painting-and-finishing-50-heart-1",
+      "painting-and-finishing-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-070-6",
+   "name": "Paint Sequence Around Five Trades",
+   "summary": "Plan the painting of an occupied two-floor renovation around drywall, flooring, electrical, cabinets and the people still working inside.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List what must be true before each coat, such as heat on, dust work finished and lights working",
+      "Mark cure times that block other trades"
+     ]
+    },
+    {
+     "name": "Sequence",
+     "do": [
+      "Order prime, ceilings, first coat, trim, final coat and punch list",
+      "Put odor and noise into empty hours",
+      "Leave a clean route to exits"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Slip the drywall by four days",
+      "Move crew instead of squeezing drying time",
+      "Price the overtime you refuse to hide"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Walk it with a superintendent and an occupant",
+      "Have both name one thing you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 70,
+     "can_dos": [
+      "painting-and-finishing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-070-7",
+   "name": "Apprentice Teach-Back Session",
+   "summary": "Teach one apprentice to cut in and roll a wall to standard by showing, then having them teach it back to you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Break the task into six steps",
+      "Write the key point and the reason for each",
+      "Set up a clean new practice panel with proper light"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do it once at normal speed in silence, once slowly with the reasons",
+      "Keep your hands off their brush"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Have the apprentice explain while doing",
+      "Correct one thing at a time",
+      "Ask them to find the lap mark before you do"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Check three later panels without warning",
+      "Write what your teaching left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 70,
+     "can_dos": [
+      "painting-and-finishing-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-070-8",
+   "name": "Ready for the Next Task Rubric",
+   "summary": "Write a skill rubric for one apprentice step and use it with another journey-level painter until both of you reach the same judgment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose a step, such as brushing a paneled door or patching drywall",
+      "List what quality, speed, safety and care look like at not yet, nearly and ready"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Judge ten sample panels and two short work videos apart",
+      "Compare",
+      "Rewrite any line where you differ"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Assess an apprentice on shop panels",
+      "Give the result the same day with one next practice",
+      "Record it for the training committee"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check a month later whether \"ready\" was true",
+      "Tell the apprentice if you were wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 70,
+     "can_dos": [
+      "painting-and-finishing-70-hands-2",
+      "painting-and-finishing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-070-9",
+   "name": "Punch List Before Anyone Else",
+   "summary": "Inspect your own finished rooms before the client does, week after week, and drive the number of faults down by removing causes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "Take completed, cleared rooms in order",
+      "View walls from the agreed distance and light",
+      "Mark each fault by type and by the step that caused it"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Correct them before you report the room done",
+      "Include the closet and the top edge of the door that nobody checks"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Count faults per room",
+      "Attack the commonest cause with a changed tool, order or check"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Ask the client's inspector for their list",
+      "Compare",
+      "Share your worst week with the crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 70,
+     "can_dos": [
+      "painting-and-finishing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-070-10",
+   "name": "People Who Live With the Paint",
+   "summary": "Interview the people who use a building about to be painted and write an occupant plan that protects their air, sleep and work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Go with the building manager",
+      "Find air intakes, bedrooms, clinics, kitchens and night shifts",
+      "Note who has asthma or a similar concern only if they offer it"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn quiet hours, worship or exam times, pets and languages",
+      "Ask what the last contractor did badly"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose low-emission products, ventilation, hours and drying time",
+      "Write plain notices with dates and a person to call",
+      "Get the manager's decision on moving anyone at risk"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Visit after the first area",
+      "Change the plan on what people actually smelled and heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 70,
+     "can_dos": [
+      "painting-and-finishing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-080-6",
+   "name": "Coating Failure Atlas",
+   "summary": "Compile a reference of fifteen coating failures with photographs, likely causes, look-alikes and the test that tells them apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Include blistering, amine blush, alligatoring, chalking, efflorescence, intercoat delamination, flash rust and mud cracking",
+      "Use your own or properly credited pictures"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Separate substrate, preparation, material, application and service causes",
+      "List two look-alikes for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Add the evidence needed, such as pH paper on blister liquid, a tape test, moisture readings or laboratory analysis",
+      "Say what each cannot prove"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a certified inspector try it on ten mystery pictures",
+      "Revise entries that led them wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 80,
+     "can_dos": [
+      "painting-and-finishing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-080-7",
+   "name": "Five Layers in a Paint Chip",
+   "summary": "Find the cause of one coating failure from a lead-free paint chip, the job records and a process that could prove you wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get the specification, daily logs and weather",
+      "Draw the coating system as intended",
+      "Write three possible causes before looking closer"
+     ]
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Use a sample tested free of lead",
+      "View its edge under a microscope",
+      "Count and measure layers",
+      "Find on which face the break happened and what is stuck to it"
+     ]
+    },
+    {
+     "name": "Rule out",
+     "do": [
+      "Match each cause to evidence for and against",
+      "Ask a laboratory for one test if it would decide the matter"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the cause, your confidence and what remains unknown",
+      "Have a senior inspector argue for another cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 80,
+     "can_dos": [
+      "painting-and-finishing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-080-8",
+   "name": "Twelve Panels, One Inspection Report",
+   "summary": "Inspect twelve cured sample panels against a written specification and issue a report a contractor and owner could both rely on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the specification for method, frequency and acceptance",
+      "Check gauge calibration",
+      "Make a form with no blank left unexplained"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Record film thickness, adhesion where allowed, color, gloss and visible defects",
+      "Number each panel and photograph it with a scale"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark accept, reject or outside the specification's words",
+      "Do not invent a rule to fill a gap"
+     ]
+    },
+    {
+     "name": "Issue",
+     "do": [
+      "Write facts first and opinion apart",
+      "Have a certified inspector repeat three panels and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 80,
+     "can_dos": [
+      "painting-and-finishing-80-hands-1",
+      "painting-and-finishing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-080-9",
+   "name": "Robot, Airless or Roller",
+   "summary": "Decide with numbers whether a painting robot fits three real job types, and write where you would not use one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get trial data for wall area per hour, setup, masking, touch-up, operator time and transport",
+      "Doubt figures from an empty warehouse"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Compare total cost for a tower of repeated rooms, a historic lobby and a school corridor",
+      "Vary downtime and labor cost"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "List film quality, overspray, edges, people nearby and who can stop the machine",
+      "Ask painters what the vendor's film left out"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Choose use, trial or reject for each",
+      "Set the result that would change your mind",
+      "Defend it to an owner and a foreman"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 80,
+     "can_dos": [
+      "painting-and-finishing-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-080-11",
+   "name": "The Finding That Costs the Contractor",
+   "summary": "Rehearse and write the report of a failed coating when your own side will pay for the repair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use an old case with names removed",
+      "Include thin film, a missed dew point reading and a friendly superintendent asking for \"a word changed\""
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State what was measured, where and with what gauge",
+      "Name the missing reading as missing",
+      "Give no blame and no comfort"
+     ]
+    },
+    {
+     "name": "Face it",
+     "do": [
+      "Have someone play the contractor and offer reasons, pressure and friendship",
+      "Correct a proven fact, never a tone that hides one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Give the report to an experienced inspector",
+      "Ask what an owner might misunderstand",
+      "Rewrite that line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 80,
+     "can_dos": [
+      "painting-and-finishing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-090-7",
+   "name": "Foremen's Monday Numbers",
+   "summary": "Lead several crews through their foremen with one weekly page that shows each job's safety, quality, hours and earned progress.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose six numbers foremen can check themselves",
+      "Define percent complete by finished area, not money spent"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have each foreman speak first",
+      "Ask what will go wrong next",
+      "Settle labor swaps in the room"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Meet foremen at the office or a finished area",
+      "Inspect one completed room together",
+      "Praise the crew through its foreman"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare the forecast with final cost after ten jobs",
+      "Drop the number nobody used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 90,
+     "can_dos": [
+      "painting-and-finishing-90-hands-1",
+      "painting-and-finishing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-090-8",
+   "name": "Foreman, Estimator, Inspector Pathways",
+   "summary": "Build three career paths for experienced painters, with real tasks and evidence of readiness at each step.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Interview strong people in each job",
+      "List what is learned on site, in class and by certificate",
+      "Include reading, math and language support"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Give each path four work samples, such as a full takeoff, a crew plan and an inspection report",
+      "Name who coaches and who judges"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Invite applications openly",
+      "Pay for learning time",
+      "Start one painter on each path"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "After a season, compare evidence with the job",
+      "Ask who never applied and why",
+      "Fix that barrier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 90,
+     "can_dos": [
+      "painting-and-finishing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-090-9",
+   "name": "Shadow Bid Bench",
+   "summary": "Train a painter to estimate by having them bid past jobs blind and compare their numbers with yours and with what the job cost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take six finished jobs from simple to awkward",
+      "Remove prices and results",
+      "Include one with a hidden access problem"
+     ]
+    },
+    {
+     "name": "Bid",
+     "do": [
+      "Have the learner take off, price and list exclusions",
+      "Do the same yourself without looking"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open the actual cost together",
+      "Ask how each of you saw the risk",
+      "Correct your own rate where the learner was closer"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Let them bid one small live job with your signature",
+      "Track it to the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 90,
+     "can_dos": [
+      "painting-and-finishing-90-hands-2",
+      "painting-and-finishing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-090-10",
+   "name": "New Foreman, First Hard Season",
+   "summary": "Mentor a new foreman through a season of late trades, weak painters and angry clients while leaving the decisions theirs.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Ask what they miss about being one of the crew",
+      "Agree on a weekly half hour and when they must call you at once, such as an injury"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice telling a friend their work must be redone",
+      "Look over next week's plan",
+      "Ask one question instead of giving three answers"
+     ]
+    },
+    {
+     "name": "Stand back",
+     "do": [
+      "Let a small mistake cost a little",
+      "Step in for safety, law or cruelty"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have the foreman write advice for the next one",
+      "Ask the crew what changed",
+      "Name what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 90,
+     "can_dos": [
+      "painting-and-finishing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-090-11",
+   "name": "Apprenticeship Program Under Audit",
+   "summary": "Audit a painter training program as an outside reviewer would and give its leaders a costed plan for the next year.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Compare the standards, at least 2,000 work hours and recommended 144 yearly classroom hours with the records",
+      "Confirm instructor ratios and wage steps"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Trace six learners from entry to now",
+      "Find who left and why",
+      "Test whether signed skills can still be shown on a panel"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Work out cost per completer",
+      "Compare it with hiring and turnover",
+      "Put safety training beyond any cut"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give three findings, an owner and a date for each",
+      "Have the training committee answer in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 90,
+     "can_dos": [
+      "painting-and-finishing-90-head-1",
+      "painting-and-finishing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-100-6",
+   "name": "Three-Part Specification, No Loopholes",
+   "summary": "Write a complete painting specification section and have a contractor, an inspector and an architect try to misunderstand it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Use general, products and execution parts",
+      "Define surfaces, preparation grade, film thickness, mockup and environmental limits",
+      "Make every \"smooth\" or \"proper\" measurable"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Check drawings and finish schedule",
+      "Remove conflicting standards",
+      "State which rule wins",
+      "Cite current editions only"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Have three readers price or inspect from it alone",
+      "Collect each assumption they made"
+     ]
+    },
+    {
+     "name": "Reissue",
+     "do": [
+      "Close the gaps without adding padding",
+      "Include a table of tests, frequency and who pays for a failure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 100,
+     "can_dos": [
+      "painting-and-finishing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-100-8",
+   "name": "Inspectors Who Agree",
+   "summary": "Train a group of instructors and inspectors until they give the same panel the same result, and prove it with a blind test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Have ten people grade twelve panels twice without names",
+      "Measure agreement with themselves, each other and the reference"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Work on the panels that split them",
+      "Return to the written definition",
+      "Show how light, distance and tool pressure change a verdict"
+     ]
+    },
+    {
+     "name": "Retest",
+     "do": [
+      "Use new panels in random order",
+      "Report both improvement and remaining disagreement"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Give the panel set, key and lesson plan to one trainee",
+      "Watch them train the next group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 100,
+     "can_dos": [
+      "painting-and-finishing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-100-9",
+   "name": "Painters' Comment on a Standard",
+   "summary": "Lead a formal public comment on a proposed standard or rule from the people who breathe the dust and fumes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Compare the draft with the present rule",
+      "Mark exposure limits, ventilation, isocyanates, silica or lead",
+      "Learn how the comment process works"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hear apprentices, painters, occupants and small employers",
+      "Ask what the draft would change on an ordinary Tuesday",
+      "Protect anyone afraid to be named"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Propose exact replacement words with evidence and cost",
+      "State where evidence is thin",
+      "Include an objection from the other side"
+     ]
+    },
+    {
+     "name": "File",
+     "do": [
+      "Submit it on time",
+      "Share the answer with everyone who spoke",
+      "Follow what the committee did with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 100,
+     "can_dos": [
+      "painting-and-finishing-100-heart-1",
+      "painting-and-finishing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-100-10",
+   "name": "Robot Spray Clause Set",
+   "summary": "Draft the clauses that govern automated spraying near people and improve them through repeated tabletop failures.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "List what the machine senses, how it stops and who is in charge",
+      "Read the maker's limits",
+      "Interview an operator"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Cover the exclusion area, ventilation, stop control, trained operator, manual touch-up, exposure records and proof of film quality",
+      "Protect the painter's right to stop it"
+     ]
+    },
+    {
+     "name": "Fail it",
+     "do": [
+      "Run ten tabletop events, such as a lost sensor, a tenant opening a door and a wrong product",
+      "Change the clause, not the story"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a safety professional, painter and owner approve the final set",
+      "List what a real trial must still show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 100,
+     "can_dos": [
+      "painting-and-finishing-100-heart-1",
+      "painting-and-finishing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-painting-and-finishing-100-11",
+   "name": "One Clause Through the Coatings Committee",
+   "summary": "Attend a coatings standards committee through one revision and contribute a change you can support with data.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the membership, voting and conflict-of-interest rules",
+      "Read the last two ballots",
+      "Choose one clause that causes trouble in the field"
+     ]
+    },
+    {
+     "name": "Attend",
+     "do": [
+      "Listen for whose problem each phrase solves",
+      "Ask for the data behind one number",
+      "Note where makers, owners and painters differ"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Submit one worded change with test results and a reason",
+      "Answer every negative vote on its merits"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Teach your region's instructors what changed and why",
+      "Tell them what you failed to persuade the committee to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "painting-and-finishing",
+     "rung": 100,
+     "can_dos": [
+      "painting-and-finishing-100-head-1",
+      "painting-and-finishing-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

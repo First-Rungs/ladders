@@ -1,0 +1,906 @@
+{
+ "ladder": "baking-and-pastry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-baking-and-pastry-000-1",
+   "name": "Draw the Kitchen Safety Map",
+   "summary": "With the oven off, the learner tours the kitchen with a grown-up and draws a map that marks the oven door, hot trays, mixer beaters and bread knife, coloring the grown-ups-only ones red. They finish with a hand-washing sign for the sink and a map on the fridge they can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tour the kitchen with the oven off",
+     "do": [
+      "Walk the kitchen with a grown-up and point to the oven door, the baking trays, the mixer beaters and the bread knife",
+      "Ask which of these get hot, which are sharp and which can catch fingers",
+      "Decide with your grown-up which ones only a grown-up handles"
+     ]
+    },
+    {
+     "name": "Draw the safety map",
+     "do": [
+      "Draw the kitchen from above on a big sheet of paper",
+      "Draw each hot or sharp thing in its place and color the grown-ups-only ones red",
+      "Add a green spot where you stand to help, away from the oven"
+     ]
+    },
+    {
+     "name": "Show the map and the hand-washing sign",
+     "do": [
+      "Make a sign for the sink that says wash before dough and wash again after eggs",
+      "Wash your hands in front of the family the way the sign says, with soap for as long as it takes to sing a short song",
+      "Point to each red thing on the map and tell the family who handles it and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-head-1",
+      "baking-and-pastry-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-000-3",
+   "name": "Visit a Real Bakery",
+   "summary": "The family visits a nearby bakery or a bakery counter in a food shop and the learner asks a baker two prepared questions about hot and sharp things and about tasting raw dough. At home they show where the same dangers are in their own kitchen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready for the visit",
+     "do": [
+      "With a grown-up, find a nearby bakery or a shop with a bakery counter and ask if a baker has a minute for a child's questions",
+      "Practice two questions: what in your kitchen is hot or sharp, and why don't bakers eat raw dough"
+     ]
+    },
+    {
+     "name": "Visit and ask",
+     "do": [
+      "Stay on the customer side of the counter with your grown-up, watch the bakers and point out the ovens, trays, mixers and knives you can see",
+      "Ask your two questions politely and listen to the answers",
+      "Say thank you and, if the family wants, buy one cooled treat to share"
+     ]
+    },
+    {
+     "name": "Show it at home",
+     "do": [
+      "Point to the oven door, hot trays, mixer beaters and bread knife in your own kitchen and say which ones only a grown-up handles",
+      "Tell the family in your own words why raw dough and batter are not for tasting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-head-1",
+      "baking-and-pastry-00-head-2"
+     ]
+    },
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-head-1"
+     ]
+    },
+    {
+     "ladder": "cookie-baking",
+     "rung": "first-batch",
+     "can_dos": [
+      "cookie-baking-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-010-1",
+   "name": "Saturday Parfait Bar",
+   "summary": "The learner reads a parfait recipe, sets out every ingredient and tool, and builds a parfait bar for a family breakfast on their own. The kitchen ends as clean as it started.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and plan",
+     "do": [
+      "Read a simple parfait recipe all the way through before touching anything",
+      "Write a list of every ingredient and tool, and how many people you are making it for",
+      "Check the fridge and cupboard and tell a grown-up anything that is missing"
+     ]
+    },
+    {
+     "name": "Set out and build",
+     "do": [
+      "Set out every ingredient and tool on the counter before you start",
+      "Fill small bowls with yogurt, soft fruit you cut with a table knife, and a crunchy topping",
+      "Layer a sample parfait so the family can see how to build theirs"
+     ]
+    },
+    {
+     "name": "Serve and clean up",
+     "do": [
+      "Invite the family to build their parfaits from your bar",
+      "Wash the bowls, wipe the bench and sweep any spills from the floor before anyone asks",
+      "Show your grown-up the clean kitchen and the empty recipe checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 10,
+     "can_dos": [
+      "baking-and-pastry-10-head-1",
+      "baking-and-pastry-10-hands-3",
+      "baking-and-pastry-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "cooking-basics",
+     "rung": "first-recipe",
+     "can_dos": [
+      "cooking-basics-1-hands-2",
+      "cooking-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-010-5",
+   "name": "Trail Energy Bites",
+   "summary": "The learner makes rolled energy bites from a recipe on their own and packs them as the snack for a family walk on a nearby trail. At the halfway point everyone rates them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Read an energy bite recipe all the way through and check nobody walking has a nut or seed allergy",
+      "Set out every ingredient and tool before you start"
+     ]
+    },
+    {
+     "name": "Make the bites",
+     "do": [
+      "Measure the oats by spooning and leveling, and the liquids at eye level",
+      "Mix everything, chill it if the recipe says, and roll it into even balls",
+      "Pack the bites in a box and clean the bench and bowls"
+     ]
+    },
+    {
+     "name": "Share on the trail",
+     "do": [
+      "Carry the snack box in your own pack on a family walk on a nearby trail",
+      "Hand them out at the halfway point and ask everyone to rate them",
+      "Tell the family which step of the recipe you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 10,
+     "can_dos": [
+      "baking-and-pastry-10-hands-3",
+      "baking-and-pastry-10-head-1",
+      "baking-and-pastry-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-000-6",
+   "name": "Soap Before, Soap After Eggs",
+   "summary": "Become the family's hand checker and wash with soap before every bake and again each time an egg is cracked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the wash",
+     "do": [
+      "Wet, soap and rub backs, thumbs and between fingers while you sing a twenty-second song",
+      "Rinse and dry on a clean towel"
+     ]
+    },
+    {
+     "name": "Wash after eggs",
+     "do": [
+      "Help drop a shell in the bin",
+      "Go straight to the sink before you touch a spoon, your face or the flour"
+     ]
+    },
+    {
+     "name": "Check the bakers",
+     "do": [
+      "Ask every helper to show clean hands before they touch dough",
+      "Remind them when the egg comes out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-000-7",
+   "name": "Pour, Stir and Stamp Helper",
+   "summary": "Take the no-heat jobs in a family bake each week, from pouring measured cups to stamping out dough shapes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set a cool spot",
+     "do": [
+      "Put the bowl on a damp towel far from the oven, mixer and knives",
+      "Measure each ingredient into a small cup"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Do your jobs",
+     "do": [
+      "Pour in one cup at a time",
+      "Stir slowly to the bottom of the bowl",
+      "Press a cutter straight down and lift"
+     ]
+    },
+    {
+     "name": "Point to the hot things",
+     "do": [
+      "Stay on your spot when the oven door opens",
+      "Point to what only a grown-up touches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-hands-2",
+      "baking-and-pastry-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-000-8",
+   "name": "Stop Sign for Raw Dough",
+   "summary": "Make a stop sign for the mixing bowl and teach everyone in the house why nobody tastes until it is baked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the sign",
+     "do": [
+      "Color a red stop sign and a green go sign",
+      "Stand them where the family bakes"
+     ]
+    },
+    {
+     "name": "Learn the reason",
+     "do": [
+      "Ask an adult about germs in raw egg and raw flour",
+      "Say back what the hot oven does to them"
+     ]
+    },
+    {
+     "name": "Turn the sign",
+     "do": [
+      "Keep red up while there is batter",
+      "Flip it to green only when a grown-up says the bake is cooked and cool"
+     ]
+    },
+    {
+     "name": "Teach a guest",
+     "do": [
+      "Tell one visitor why licking the spoon can make a tummy sick",
+      "Offer them a berry while they wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-000-9",
+   "name": "Wait, Smell, Taste, Tell",
+   "summary": "Wait for each family bake to cool, then say one true thing about it, such as crunchy, chewy, sweet or warm.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cool it out of reach",
+     "do": [
+      "Put the hot tray high and well back",
+      "Break off a small piece and check that it is cool all the way through"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Wait well",
+     "do": [
+      "Sit far from the tray",
+      "Sing two songs or set out napkins until it is ready"
+     ]
+    },
+    {
+     "name": "Taste and tell",
+     "do": [
+      "Smell it, take a small bite sitting down and say one word about it",
+      "Choose a sticker for soft or crunchy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 0,
+     "can_dos": [
+      "baking-and-pastry-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-010-6",
+   "name": "Overnight Icebox Cake",
+   "summary": "Make a layered icebox cake from a recipe on your own, chill it overnight, and cut a slice with clean, soft layers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read it twice",
+     "do": [
+      "List each ingredient and tool and set them all out",
+      "Find the step where it needs hours in the fridge"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Line the dish with paper that hangs over the edge",
+      "Spread cream and cookies in even layers right into the corners"
+     ]
+    },
+    {
+     "name": "Chill and clean",
+     "do": [
+      "Cover it and write the time it went in",
+      "Wash bowls, bench and floor before you sit down"
+     ]
+    },
+    {
+     "name": "Cut it",
+     "do": [
+      "Lift it out by the paper the next day",
+      "Look at the slice and write if the cookies are cakey, crisp or soggy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 10,
+     "can_dos": [
+      "baking-and-pastry-10-hands-3",
+      "baking-and-pastry-10-head-1",
+      "baking-and-pastry-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-010-7",
+   "name": "Ten Eggs, No Shell",
+   "summary": "Crack ten eggs over several bakes until you can open each one cleanly into its own small bowl.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Tap flat",
+     "do": [
+      "Tap the egg on the counter, not the bowl's edge",
+      "Open it with your thumbs over a small bowl"
+     ]
+    },
+    {
+     "name": "Fish and check",
+     "do": [
+      "Scoop out any bit of shell with a bigger piece of shell",
+      "Look and smell before it joins the others"
+     ]
+    },
+    {
+     "name": "Measure what you get",
+     "do": [
+      "Pour beaten egg into a clear liquid cup and read it at eye level",
+      "Compare small and large eggs"
+     ]
+    },
+    {
+     "name": "Keep score",
+     "do": [
+      "Write clean, shell or broken yolk for each one",
+      "Wash your hands and the bench with soap every time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 10,
+     "can_dos": [
+      "baking-and-pastry-10-hands-2",
+      "baking-and-pastry-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-7",
+   "name": "Four Points Off the Waste",
+   "summary": "Read the department's cost and waste figures for a season, cut waste in one real place, and show that quality did not drop.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get the true number",
+     "do": [
+      "Weigh trim, rejects, unsold and spoiled separately for two weeks",
+      "Compare theoretical with actual ingredient cost"
+     ]
+    },
+    {
+     "name": "Choose the leak",
+     "do": [
+      "Rank by dollars and not by weight",
+      "Trace the top one to batch size, portioning, forecast or storage"
+     ]
+    },
+    {
+     "name": "Change and watch",
+     "do": [
+      "Run the fix on one shift first",
+      "Hold blind tastings of old and new every two weeks"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Show waste, cost and customer returns before and after",
+      "Reverse any saving that customers could taste"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-11",
+   "name": "Bakers Who Now Teach",
+   "summary": "Grow at least two bakers over several years until they are teaching the craft to others in their own right.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "See the person",
+     "do": [
+      "Ask each one what kind of baker they want to become",
+      "Map their skills against each station and name the gap that holds them back"
+     ]
+    },
+    {
+     "name": "Give real work",
+     "do": [
+      "Hand over a product line, then a new hire, then a class",
+      "Let them make a costly choice and own the result"
+     ]
+    },
+    {
+     "name": "Open doors",
+     "do": [
+      "Send them to work a stage with a specialist, enter them in a competition or have them teach at a school",
+      "Share the credit by name"
+     ]
+    },
+    {
+     "name": "Watch the next link",
+     "do": [
+      "Observe a lesson they give and coach the teaching instead of the baking",
+      "Ask their learner what they can now do alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-020-10",
+   "name": "Fizz Race for Two Powders",
+   "summary": "You test baking soda and baking powder in small cups and use what you see to explain why a muffin recipe picks one, the other or both.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put half a teaspoon of soda in three cups and the same of baking powder in three more",
+      "Add a card under each with water, vinegar or warm tap water"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Pour two tablespoons into each and time how long it bubbles",
+      "Draw how high the foam climbs"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Say which powder needs an acid and which one brings its own",
+      "Look for buttermilk, yogurt, honey or lemon in two muffin recipes and match them"
+     ]
+    },
+    {
+     "name": "Explain eggs too",
+     "do": [
+      "Ask an adult what eggs do that bubbles cannot, such as hold the walls up",
+      "Tell the story of one muffin from wet batter to set crumb, and rinse the cups down the sink"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 20,
+     "can_dos": [
+      "baking-and-pastry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-020-11",
+   "name": "Muffin Tunnel Inspector",
+   "summary": "You look inside bakes that are already cool and name what happened to them from the crumb alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the evidence",
+     "do": [
+      "Buy or save three kinds of muffin or quick bread, and check them for allergies first",
+      "Cut each cool one in half from top to bottom for your child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look closely",
+     "do": [
+      "Draw the holes, the top, the color of the bottom and any gummy line",
+      "Press the crumb and see if it springs back"
+     ]
+    },
+    {
+     "name": "Name the cause",
+     "do": [
+      "Match tall tunnels and a pointed top with too much stirring, a sunken wet middle with too little baking, and a pale top with a cool oven",
+      "Ask what else could cause the same look"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give each one a repair, such as fold only until the flour is gone",
+      "Let an adult choose one you have not seen and hear your verdict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 20,
+     "can_dos": [
+      "baking-and-pastry-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-020-13",
+   "name": "Slow Oven, Butter Like an Egg",
+   "summary": "You rescue a vague old family recipe by turning its odd words into measurements someone could follow today.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the card",
+     "do": [
+      "Ask a relative for a cookie, cake or quick bread recipe with missing steps",
+      "Copy it exactly, mistakes and all"
+     ]
+    },
+    {
+     "name": "Hunt the meanings",
+     "do": [
+      "Look up phrases such as \"slow oven,\" \"butter the size of an egg\" and \"bake until done\"",
+      "Ask the relative what it looked, felt and smelled like"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Give amounts, pan, rack, temperature range and three signs that it is done",
+      "Mark each guess with a question mark"
+     ]
+    },
+    {
+     "name": "Give it back",
+     "do": [
+      "Read it aloud to the relative and change what is wrong",
+      "Keep the old words beside the new ones and list what to try first when you bake it with an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 20,
+     "can_dos": [
+      "baking-and-pastry-20-hands-1",
+      "baking-and-pastry-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-020-14",
+   "name": "Say More Than Yummy",
+   "summary": "You practice tasting words with bought cookies and crackers until you can say what you like, what you would change and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the bites",
+     "do": [
+      "Pick small samples that suit everyone's allergies and age",
+      "Break them up and hide the packets"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Use your senses",
+     "do": [
+      "Listen to the snap, look at the color, smell it and then chew slowly",
+      "Choose words such as crisp, sandy, chewy, toasty, flat or too sweet"
+     ]
+    },
+    {
+     "name": "Say one change",
+     "do": [
+      "Finish \"I would keep the\" and \"next time I would\"",
+      "Have someone disagree politely and find what each of you tasted"
+     ]
+    },
+    {
+     "name": "Keep the list",
+     "do": [
+      "Add three new words a week to a paper cookie on the wall",
+      "Use six of them the next time somebody asks what you think of their bake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 20,
+     "can_dos": [
+      "baking-and-pastry-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-12",
+   "name": "Stars, Puzzles and Quiet Earners",
+   "summary": "You sort a dessert menu by how often each item sells and what it truly earns, and decide what stays.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the numbers",
+     "do": [
+      "Take eight weeks of sales and the plate cost of every dessert",
+      "Find what each contributes after ingredients"
+     ]
+    },
+    {
+     "name": "Make the grid",
+     "do": [
+      "Split items by popular or not and high or low contribution",
+      "Add minutes of labor, waste and shelf life, which the usual grid leaves out"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep, reprice, rework, move on the menu or retire each one",
+      "Predict what guests will order instead of the one you drop"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Agree with the chef what to change first and the number that will show it worked",
+      "Come back in a month with the result, good or bad"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-head-1",
+      "baking-and-pastry-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-13",
+   "name": "Par Levels With Reasons",
+   "summary": "You write the ordering guide that lets someone else run your pastry stores without guessing or overbuying.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study use",
+     "do": [
+      "Take six weeks of orders, sales and waste",
+      "Work out daily use, lead time and shelf life for forty items"
+     ]
+    },
+    {
+     "name": "Set the pars",
+     "do": [
+      "Write use times lead time plus a cushion, and give the reason for each cushion",
+      "Mark what doubles for holidays and what must never be frozen"
+     ]
+    },
+    {
+     "name": "Add the judgment",
+     "do": [
+      "Note which substitute works, which supplier runs late and who may approve a costly buy",
+      "Put the allergens next to every substitute"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a cook place next week's order from the guide while you watch without speaking",
+      "Compare with yours line by line and fix the reasons, not only the numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-14",
+   "name": "Judge a Recorded Showpiece Final",
+   "summary": "You score a filmed chocolate or sugar competition with its published criteria and compare your eye with the panel's.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the rules",
+     "do": [
+      "Choose a past contest with footage and a score sheet",
+      "Learn height, permitted supports, time, theme, technique and tasting weight"
+     ]
+    },
+    {
+     "name": "Score cold",
+     "do": [
+      "Judge at least four pieces before looking up the result",
+      "Write the evidence for each mark, such as clean joints, thin pulled ribbon or visible repairs"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find where you and the panel part ways",
+      "Separate what film hides, such as shine and taste, from what you missed"
+     ]
+    },
+    {
+     "name": "Apply it",
+     "do": [
+      "Sketch a piece you could enter with its load path, hours and three risks",
+      "Have a past competitor mark the first joint they would expect to fail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-baking-and-pastry-100-15",
+   "name": "Lesson for the Next Trainer",
+   "summary": "You help a cook you trained to write and teach their own class, so the craft moves on without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the teacher",
+     "do": [
+      "Pick someone skilled who has never taught",
+      "Agree one technique, one class and how much you will stay out of the way"
+     ]
+    },
+    {
+     "name": "Coach the plan",
+     "do": [
+      "Ask what the learner will do alone at the end",
+      "Have them cut half the content and add practice, a common fault and a check"
+     ]
+    },
+    {
+     "name": "Watch it happen",
+     "do": [
+      "Sit at the back with your notes face down until it is over",
+      "Ask what they saw in the learners before giving your view"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Have them teach it again with their own changes and train a second helper",
+      "Keep a chart of who taught whom and what each added to the method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "baking-and-pastry",
+     "rung": 100,
+     "can_dos": [
+      "baking-and-pastry-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

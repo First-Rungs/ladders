@@ -72,7 +72,7 @@ ironworking-structural,Structural Ironworking,covered,ironworking,direct,,,,,NAB
 irrigation,Irrigation Technology,covered,landscaping;horticulture-and-gardening,direct,,,,,ABC;HBI
 landscaping,Landscaping and Grounds,covered,landscaping;horticulture-and-gardening,direct,,,,,JC;HBI;ABC
 lineworker,Electrical Lineworker,covered,power-line-work,direct,,,,,JC;NABTU;ABC
-locksmithing,Locksmithing and Security Hardware,planned,,none,locksmithing,,,,LT
+locksmithing,Locksmithing and Security Hardware,covered,locksmithing,direct,,,,LT
 machining,Machining and CNC,covered,machining;3d-fabrication,direct,,,,,JC;LT;UTI;HBI;ABC
 manufacturing-technology,Manufacturing Technology,covered,manufacturing-technology,direct,,,,,JC;UTI;ABC
 marine-technology,Marine Technology (Outboard and Boat Engines),covered,small-engine-repair;automotive-technology;seamanship-and-boating,direct,,,,,UTI
@@ -88,7 +88,7 @@ motorcycle-technology,Motorcycle and Powersports Technology,covered,small-engine
 nail-technology,Nail Technology,covered,esthetics-and-nail-technology;cosmetology;nail-art,direct,,,,,LT
 nascar-and-high-performance,High-Performance Engine and Motorsports Technology,covered,automotive-technology,direct,,,,,UTI
 network-administration,Network Administration,covered,it-and-networking,direct,,,,,JC;LT
-nuclear-technology,Nuclear Technology,planned,,none,nuclear-engineering,,,,NABTU
+nuclear-technology,Nuclear Technology,covered,nuclear-engineering,direct,,,nuclear technology associate degree at rung 60,,NABTU
 nursing-assistant,Nursing Assistant,covered,medical-assisting;nursing,direct,,,,,JC;LT
 oil-and-gas-technology,Oil and Gas Field Technology,covered,mining-and-extraction,direct,,,,,UTI;ABC;LT
 optician,Optician and Optical Technology,covered,optometry-and-vision-care;dental-and-optical-technology,direct,,,,,JC
@@ -98,7 +98,7 @@ painting-and-decorating,Painting and Decorating,covered,painting-and-finishing,d
 patient-care-technology,Patient Care Technician,covered,medical-assisting;nursing,direct,,,,,LT
 pharmacy-technician,Pharmacy Technician,covered,pharmacy,direct,,,,,JC;LT
 phlebotomy,Phlebotomy and Clinical Lab Support,covered,medical-laboratory-science;medical-assisting,direct,,,,,LT
-pile-driving-and-diving,Pile Driving and Commercial Diving,planned,,none,scuba-and-diving,,,,NABTU
+pile-driving-and-diving,Pile Driving and Commercial Diving,covered,scuba-and-diving,partial,,,commercial diving at 70 to 100; pile driving belongs to construction,,NABTU
 pipe-welding,Pipe Welding,covered,welding;plumbing,direct,,,,,TWS;NABTU;ABC
 pipefitting,Pipefitting,covered,plumbing,direct,,,,,NABTU;ABC
 pipeline-construction,Pipeline Construction,covered,general-construction;welding;plumbing,direct,,,,,NABTU;ABC
@@ -140,7 +140,7 @@ tool-and-die,Tool and Die Making,covered,machining,direct,,,,,ABC;LT
 tower-crane-operation,Tower Crane Operation,covered,heavy-equipment-operation,direct,,,,,NABTU
 trade-show-and-stage-carpentry,Stagecraft and Exhibit Installation,covered,technical-theater,direct,,,,,NABTU
 tunnel-and-mining-work,Tunneling and Mine Construction,covered,general-construction,direct,,,,,NABTU
-upholstery,Upholstery,planned,tailoring-and-sewing,partial,upholstery,,,,HBI;JC
+upholstery,Upholstery,covered,upholstery;tailoring-and-sewing,direct,,,first job at rung 50; journey-level at 70,,HBI;JC
 urban-forestry,Urban Forestry and Arboriculture,covered,forestry,direct,,,,,JC;ABC
 visual-communications,Visual Communications and Graphic Design,covered,graphic-design,direct,,,,,JC
 wallcovering,Wallcovering Installation,covered,painting-and-finishing,direct,,,,,NABTU
@@ -149,4 +149,4 @@ waterproofing,Waterproofing,covered,roofing,direct,,,,,NABTU
 weatherization,Weatherization and Energy Efficiency,covered,energy-systems,partial,,,,,HBI;ABC;JC
 welding,Welding,covered,welding,direct,,,,,JC;UTI;LT;TWS;NABTU;HBI;ABC
 welding-inspection,Welding Inspection and NDT,covered,quality-and-inspection;welding,direct,,,NDT: inspection methods beyond welding,,TWS;ABC
-wind-turbine-technology,Wind Turbine Technology,planned,electrical-trade,partial,wind-turbine-technology,,,,UTI;ABC
+wind-turbine-technology,Wind Turbine Technology,covered,wind-turbine-technology;electrical-trade,direct,,,,,UTI;ABC

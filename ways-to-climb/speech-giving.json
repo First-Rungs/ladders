@@ -1,0 +1,537 @@
+{
+ "ladder": "speech-giving",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-5",
+   "name": "One Strength, One Change",
+   "summary": "The speaker learns to give feedback another person can really use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and tell",
+     "do": [
+      "Hear three short speeches",
+      "Give one exact strength and one change"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out which note helped",
+      "Watch one of your own the same way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-heart-1",
+      "speech-giving-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-first-words-1",
+   "name": "All About Me Talk",
+   "summary": "The learner plans a one-minute talk introducing themselves, with a beginning, a middle and an end, and gives it standing up to a small group they know, like relatives, a club or their class. At the end the learner has given a real talk and listened kindly to someone else's.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the talk",
+     "do": [
+      "Choose a first line that says your name and one fun fact",
+      "Pick two things for the middle, like a favorite thing and something you are learning",
+      "Choose a last line that tells people you are done, like a thank-you"
+     ]
+    },
+    {
+     "name": "Practice at home",
+     "do": [
+      "Say the talk standing up to one family member three times",
+      "Ask them if you had a clear beginning, middle and end",
+      "Practice taking one slow breath before you start, for when you feel nervous"
+     ]
+    },
+    {
+     "name": "Give the talk",
+     "do": [
+      "Stand in front of the group and give your talk, even if you feel nervous",
+      "Sit quietly and listen while someone else gives a talk",
+      "Tell that person one thing you liked about their talk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "first-words",
+     "can_dos": [
+      "speech-giving-1-hands-1",
+      "speech-giving-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-first-words-2",
+   "name": "Speaker Spotter Field Trip",
+   "summary": "The learner goes to hear live speakers, like a library talk, a school assembly or a community meeting, and counts what makes each one easy or hard to follow. At the end there is a spotter sheet and a child who can explain volume, pace, eye contact and standing still.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the spotter sheet",
+     "do": [
+      "Write the four things to spot: loud enough, slow enough, looks at people, stands still",
+      "Draw a box next to each one for a tick or a cross"
+     ]
+    },
+    {
+     "name": "Spot live speakers",
+     "do": [
+      "Go with a parent to hear a speaker at a library talk, a school event or a community meeting",
+      "Fill in the spotter sheet while you listen",
+      "Do the same for a second speaker on a different day"
+     ]
+    },
+    {
+     "name": "Teach it back",
+     "do": [
+      "Tell your family which speaker was easier to follow and why",
+      "Act out each of the four things the wrong way and then the right way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "first-words",
+     "can_dos": [
+      "speech-giving-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-first-words-3",
+   "name": "Back of the Room Game Night",
+   "summary": "One evening the family turns the biggest room in the house into a stage, and everyone gives a 30-second talk while a listener at the far wall holds up a card whenever they can't hear. At the end the learner has been heard clearly at the back of the room and has cheered on everyone else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the stage",
+     "do": [
+      "Pick the longest room and mark a speaker spot at one end",
+      "Make two cards for the back listener: louder and slower",
+      "Write topic slips, like best snack or a place I love, and put them in a bowl"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Pull a topic and give a 30-second talk to the back wall",
+      "Look up at the listeners for most of your talk instead of at the floor",
+      "Take a turn as the back listener and hold up a card only when it's needed"
+     ]
+    },
+    {
+     "name": "Last round, heard at the back",
+     "do": [
+      "Give one more talk with no cards held up at all",
+      "Clap for every speaker and name one thing each did well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "first-words",
+     "can_dos": [
+      "speech-giving-1-hands-2",
+      "speech-giving-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "public-speaking",
+     "rung": 20,
+     "can_dos": [
+      "public-speaking-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-first-words-4",
+   "name": "Dinner Table One Minute",
+   "summary": "For a few weeks the learner stands up at one family dinner a week and gives a one-minute talk about a favorite thing from that week, with a family listener checking volume and eye contact. At the end there is a chart showing the learner's talks getting clearer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the habit",
+     "do": [
+      "Pick one dinner a week for the learner's one-minute talk",
+      "Make a chart with columns for heard at the far end, slow enough, and looked up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Talk every week",
+     "do": [
+      "Pick a favorite thing from your week and plan a start, a middle and an end",
+      "Stand at your place and give the talk loudly and slowly",
+      "Ask the listener to fill in the chart and say one thing to try next week"
+     ]
+    },
+    {
+     "name": "Give the finale",
+     "do": [
+      "Invite a relative or family friend to the last dinner",
+      "Give your best talk of the weeks to everyone at the table",
+      "Show the chart and point to what got better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "first-words",
+     "can_dos": [
+      "speech-giving-1-hands-1",
+      "speech-giving-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-persuade-and-answer-2",
+   "name": "Make the Case for a Cause",
+   "summary": "The learner gives a persuasive talk to a group they belong to, such as a club, class or team, asking them to join a real effort like a food drive or a park clean-up, then takes questions. At the end the group has heard the case and the learner knows how many signed up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and check",
+     "do": [
+      "Pick a real effort your family or group is already part of and ask the group's adult leader for a few minutes at a meeting",
+      "Write down how an informative talk about the cause would differ from a persuasive one"
+     ]
+    },
+    {
+     "name": "Shape the case",
+     "do": [
+      "List what this audience cares about and pick reasons and examples that fit them",
+      "Write an opening, two or three reasons with evidence, and a close that asks people to sign up",
+      "Practice it aloud to your family and ask which reason was strongest"
+     ]
+    },
+    {
+     "name": "Give it and take questions",
+     "do": [
+      "Give the talk at the meeting with a sign-up sheet ready",
+      "Take questions and answer briefly, saying so when you don't know",
+      "Count the sign-ups and tell the leader what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "persuade-and-answer",
+     "can_dos": [
+      "speech-giving-3-hands-1",
+      "speech-giving-3-head-1",
+      "speech-giving-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-persuade-and-answer-3",
+   "name": "Pause and Punch Drill",
+   "summary": "For a few weeks the learner practices one persuasive speech twice a week, marking where to pause, slow down, look up and gesture, and records it on a family device to watch back. At the end there is a marked-up script, a nerves plan and a last recording that shows each mark used on purpose.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark the script",
+     "do": [
+      "Take a short persuasive speech you wrote and underline your three main points",
+      "Mark a pause before each main point and one place for a gesture that fits it",
+      "Write a nerves plan: one breathing step, a first line by heart and one rehearsal you always do"
+     ]
+    },
+    {
+     "name": "Drill twice a week",
+     "do": [
+      "Practice standing up, using every mark, twice a week for at least three weeks",
+      "Record one run each week on a family device and keep it in the family's private files",
+      "Watch it back and note one place where your voice or eyes did not match the mark"
+     ]
+    },
+    {
+     "name": "Final run",
+     "do": [
+      "Use your nerves plan, then give the speech to the family or a few guests",
+      "Ask them where the pauses and gestures made a point stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "persuade-and-answer",
+     "can_dos": [
+      "speech-giving-3-hands-2",
+      "speech-giving-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-6",
+   "name": "One Minute From a Hat",
+   "summary": "Give fifteen impromptu one-minute speeches over three weeks, each with a point, a reason, an example and the point again.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fill the hat",
+     "do": [
+      "Have others write forty topics, silly and serious",
+      "Draw one",
+      "Take thirty seconds to think and write at most three words"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Say the point in the first sentence",
+      "Give a reason and one real example",
+      "Land on the point and stop"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record time, filler words and whether you stopped or faded",
+      "Pick one thing to beat the next day"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Draw a new topic in front of a mentor",
+      "Have them say your point back",
+      "Finish between 45 and 75 seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-7",
+   "name": "Sixty Seconds Before the Guest",
+   "summary": "Introduce a real speaker at a school, club or library so the audience knows why this person, on this topic, today.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the event host's agreement",
+      "Ask the speaker how to say their name, which facts matter and what to leave out",
+      "Let a teacher or parent handle contact"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use about 120 words",
+      "Give topic, two reasons they can speak to it and why this audience should care",
+      "Save the name for last"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Test the microphone height with the adult host",
+      "Say the name ten times",
+      "Cut jokes at the guest's expense"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Lead the applause, wait to shake hands if offered, and step away from the light",
+      "Ask the host what the speaker had to correct, aiming for nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-head-1",
+      "speech-giving-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-8",
+   "name": "Speech Doctor's Red Pencil",
+   "summary": "Edit a speech written by an AI tool or another person for one named audience and make every cut answer to that room.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Know the room",
+     "do": [
+      "Write who is there, why they came, how long they have sat and what they already know",
+      "Circle the one thing they need from this speech"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Read the draft aloud",
+      "Put K for keep, X for cut and C for change",
+      "Hunt long sentences, empty praise and any fact with no source"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Swap one general claim for a true story from the occasion",
+      "Write the first and last lines to be heard and not read",
+      "Cut a fifth"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read both to a listener who fits the audience",
+      "Have them say what they remember an hour later",
+      "Give the writer one strength and one change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-head-2",
+      "speech-giving-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-9",
+   "name": "Thank You, By Name and Deed",
+   "summary": "Thank a real group of volunteers aloud at their event in two minutes, with one true detail for each person or team.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With the coordinator, get the correct names and one thing each did",
+      "Ask who would hate to be singled out"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Open with what would not exist without them",
+      "Group deeds and not titles",
+      "Tell one thirty-second story",
+      "Close with thanks and stop"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read the list to the coordinator",
+      "Mark hard names by sound",
+      "Cut \"last but not least\""
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Look at each person as you name them, with the coordinator beside you",
+      "Ask later whether anyone was missed and put that right the same day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-hands-2",
+      "speech-giving-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-giving-off-the-cuff-and-occasions-10",
+   "name": "Toast That Ends on Time",
+   "summary": "Write and give a ninety-second family toast that is about the guest of honor and not about you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Dig",
+     "do": [
+      "Ask two people for a small true moment that shows the person's character",
+      "Drop anything that would embarrass them or needs explaining"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Say who you are in half a line",
+      "Tell the moment",
+      "Name the quality it shows",
+      "Make a wish and lift the glass"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Rehearse standing with a glass of water",
+      "Hold it still",
+      "Learn the last line by heart"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Wait for quiet",
+      "Look at the guest at the end",
+      "Have a listener count the sentences starting with \"I\" and keep it to three or fewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-giving",
+     "rung": "off-the-cuff-and-occasions",
+     "can_dos": [
+      "speech-giving-4-head-1",
+      "speech-giving-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

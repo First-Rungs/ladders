@@ -1,0 +1,2357 @@
+{
+ "ladder": "meteorology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-meteorology-000-1",
+   "name": "Window Weather Report",
+   "summary": "Every morning for a week the learner looks out of the same window, says what the weather is like right now and sticks a picture symbol on a chart. At the end of the week the chart shows seven days of weather in the learner's own symbols.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw a chart with a box for each of seven days",
+      "Draw small picture symbols for sunny, cloudy, rainy, windy, snowy, foggy and stormy",
+      "Choose the weather window and hang the chart beside it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Give the morning report",
+     "do": [
+      "Look out of the window each morning and say what the weather is like right now",
+      "Pick the symbol that fits and put it in the day's box",
+      "Step outside with a grown-up to check if you were right"
+     ]
+    },
+    {
+     "name": "Read the week back",
+     "do": [
+      "Point to each day on the finished chart and name its weather",
+      "Tell someone in the family today's weather without any help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-head-1",
+      "meteorology-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-000-2",
+   "name": "Weather Paper Doll",
+   "summary": "A learner makes a paper doll of themselves with a set of paper clothes for every kind of weather: a coat, a sun hat, rain boots, a scarf. Each morning they dress the doll for the day, then choose their own clothes to match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the doll and clothes",
+     "do": [
+      "Draw yourself on card and have a grown-up cut the doll out",
+      "Draw and color a coat, a sun hat, rain boots, a scarf and gloves, and shorts",
+      "Say which weather each piece of clothing is for"
+     ]
+    },
+    {
+     "name": "Dress for the day",
+     "do": [
+      "Each morning for five days, check the weather and dress the doll for it",
+      "Pick your own clothes to match the doll",
+      "Change the doll if the weather changes during the day"
+     ]
+    },
+    {
+     "name": "Show your choices",
+     "do": [
+      "Have a grown-up name three kinds of weather and dress the doll for each",
+      "Choose your own outfit for today's weather with no help and say why you picked it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "fashion-design",
+     "rung": 5,
+     "can_dos": [
+      "fashion-design-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-000-3",
+   "name": "Three Weather Walks",
+   "summary": "A learner and a grown-up take the same short walk on three days with three different kinds of weather, such as sunny, windy and drizzly. The learner chooses what to wear each time and brings home one drawing from each walk.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the walks",
+     "do": [
+      "Choose a short walk near home that you can do again and again",
+      "Agree the rule: you walk in sun, wind, cloud, drizzle or snow, but never when there is thunder, a storm or very hot or very cold weather"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Walk in three kinds of weather",
+     "do": [
+      "Before each walk, say what the weather is and choose clothes that fit it",
+      "On the walk, say what you can see, hear and feel that tells you the weather",
+      "Notice one thing that is different from the last walk"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw one picture from each walk and have a grown-up write the weather word under it",
+      "Show the three pictures and name the weather and what you wore for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-head-1",
+      "meteorology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-000-4",
+   "name": "Thunder Means Indoors",
+   "summary": "A learner learns the family's thunder rule and practices it as a game: when a grown-up drums pretend thunder, the learner stops playing and goes indoors with them. They also learn to tell a grown-up when the sky looks dark and stormy.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Say the rule together: when we hear thunder, we go indoors with a grown-up",
+      "Look at pictures of dark storm clouds in a library book and talk about what they look like",
+      "Pick the door you will go in by from the garden or play space"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the thunder game",
+     "do": [
+      "Play outside while a grown-up secretly gets ready to drum on a pot",
+      "When you hear the pretend thunder, stop, take the grown-up's hand and go indoors",
+      "Play three rounds, and practice saying 'the sky looks dark and stormy'"
+     ]
+    },
+    {
+     "name": "Show you know it",
+     "do": [
+      "Tell someone in the family the thunder rule in your own words",
+      "Show them what you do, from the first rumble to being indoors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-000-5",
+   "name": "Weather Charades Night",
+   "summary": "In one evening the family makes a set of weather picture cards and plays charades with them: one person acts out sunny, windy, foggy or stormy and the others guess. The learner finishes knowing the name and the symbol for each kind of weather.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw one card each for sunny, cloudy, rainy, windy, snowy, foggy and stormy",
+      "Say the weather word out loud as each card is finished"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play charades",
+     "do": [
+      "Pick a card and act out that weather without saying its name",
+      "Guess the weather when others act",
+      "Play until every card has been used twice"
+     ]
+    },
+    {
+     "name": "Name the weather",
+     "do": [
+      "Name all seven kinds of weather as a grown-up holds up the cards",
+      "Look outside, say what the weather is right now, and pick its card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-head-1",
+      "meteorology-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-1",
+   "name": "Sun Spot Shade Spot",
+   "summary": "On a sunny day a child tests what sunlight does by putting matching things in the sun and in the shade: ice cubes, cups of water, a patch of ground to feel. Their before-and-after drawings show that the sun warms the ground, water and air, and shade keeps things cooler.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Find a sunny spot and a shady spot close together outdoors",
+      "Put an ice cube on a plate and a cup of cool water in each spot",
+      "Guess which ice cube will melt first and draw your guess",
+      "Agree with a grown-up: never look at the sun, and come into the shade for water while you wait"
+     ]
+    },
+    {
+     "name": "Check what changed",
+     "do": [
+      "Watch the ice cubes and note which melts first",
+      "After an hour, dip a finger in each cup and say which water is warmer",
+      "Lay your palm on the ground in each spot and feel the air in each, and say which is warmer"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw what happened in the sun and in the shade, side by side",
+      "Tell a mentor what sunlight did to the ground, the water and the air, and what shade did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-2",
+   "name": "Two Week Weather Count",
+   "summary": "A learner records the weather at the same time every day for two weeks with a word or a symbol, then counts up which kind came most often. The finished record has a count and a simple bar chart made by the learner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the record",
+     "do": [
+      "Rule a page with fourteen boxes, one for each day",
+      "Choose your words or symbols for each kind of weather and draw a key",
+      "Pick the time of day you will always look"
+     ]
+    },
+    {
+     "name": "Record every day",
+     "do": [
+      "Look outside at your chosen time and record the weather in that day's box",
+      "Add a second symbol if the weather changes a lot later in the day",
+      "Keep going for fourteen days, catching up honestly if you miss one by leaving it blank"
+     ]
+    },
+    {
+     "name": "Count it up",
+     "do": [
+      "Count how many days there were of each kind of weather",
+      "Color a bar chart with one bar for each kind",
+      "Show the chart to a mentor and say which weather came most often and which came least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-3",
+   "name": "Make a Windsock",
+   "summary": "A learner makes a windsock from paper or light cloth and streamers and hangs it where the wind can reach it. They use it to say which way the wind is blowing and whether it is calm, breezy or strong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Roll stiff paper or light cloth into a tube and tape or staple it",
+      "Fix long streamers to one end and three strings to the other",
+      "Tie the strings together to one long string for hanging"
+     ]
+    },
+    {
+     "name": "Hang and watch",
+     "do": [
+      "With a grown-up, hang it at a height you can reach from the ground, in an open spot away from walls",
+      "Watch it at three different times, from a window when the wind is very strong or there is thunder, and see which way the streamers point",
+      "Decide each time whether the wind is calm, breezy or strong"
+     ]
+    },
+    {
+     "name": "Report the wind",
+     "do": [
+      "Take a mentor to the windsock and show which way the wind is blowing from and to",
+      "Say whether it is calm, breezy or strong right now and how the windsock tells you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-4",
+   "name": "Family Storm Drill",
+   "summary": "In one afternoon the family chooses its storm shelter spot at home and runs a practice drill until everyone can do it calmly. The learner can show where to go, what to do, and stays with the group until a grown-up says the drill is over.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the spot",
+     "do": [
+      "Walk the home together and let a grown-up choose the safest shelter spot, low down and away from windows",
+      "Agree the signal that starts the drill and the words that end it",
+      "Talk through what each person does when the signal comes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the drill",
+     "do": [
+      "When you hear the signal, walk straight to the shelter spot",
+      "Crouch down and cover your head the way you were shown",
+      "Stay with the group, quiet and still, until a grown-up says it is over"
+     ]
+    },
+    {
+     "name": "Do it again and show it",
+     "do": [
+      "Say one thing that would make the drill go better and run it a second time",
+      "Show a relative or visitor where your family goes in a storm and what you do there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-5",
+   "name": "Forecast Messenger",
+   "summary": "For a week a child listens to tomorrow's weather forecast with a grown-up each evening and carries the news to the family and to one neighbor or relative, along with one thing to get ready. They end the week able to say what a forecast is for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Become the messenger",
+     "do": [
+      "Listen to a weather forecast together on the radio, television or the national weather service",
+      "Talk about how people use it to get ready, especially for storms",
+      "With a parent, ask one relative or a neighbor the family knows well if they would like your forecast message each day"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Carry the message",
+     "do": [
+      "Each evening, listen for tomorrow's weather and say it back in your own words",
+      "Tell your family one thing to get ready, such as umbrellas, sun hats or bringing things indoors",
+      "Give the same message to them by a phone call with a parent beside you, or by a note the parent delivers"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count how many days the forecast turned out right",
+      "Explain to a mentor what a forecast tells people and why it matters most before a storm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-010-1",
+   "name": "Shade Thermometer Log",
+   "summary": "A learner sets an outdoor thermometer in the shade and reads it to the nearest degree at the same time every day for two weeks. They end with a clean log, and can show why a thermometer in the sun gives the wrong answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the thermometer",
+     "do": [
+      "Work out what each small mark on the thermometer's scale is worth",
+      "Practice reading it to the nearest degree indoors, with your eye level with the top of the liquid or the pointer",
+      "Find a spot outdoors that stays in the shade all day, about chest height and off the ground"
+     ]
+    },
+    {
+     "name": "Keep the log",
+     "do": [
+      "Pick one time of day and read the thermometer at that time every day for fourteen days",
+      "Write each reading with its unit in a table",
+      "One sunny day, move the thermometer into the sun for ten minutes and write down the difference",
+      "Skip the reading if thunder can be heard or a warning is out, and write 'skipped: storm' in the table"
+     ]
+    },
+    {
+     "name": "Show a reading",
+     "do": [
+      "Read the thermometer in front of a mentor to the nearest degree",
+      "Show your log and name the warmest and coolest days",
+      "Explain why the thermometer is kept in the shade and read at the same time each day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 10,
+     "can_dos": [
+      "meteorology-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "weather-observing",
+     "rung": "sky-sun-and-wind",
+     "can_dos": [
+      "weather-observing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-010-2",
+   "name": "Cloud Spotter Outings",
+   "summary": "A learner goes out to an open place with a wide view of the sky on several days and hunts for the three basic clouds: puffy cumulus, flat gray stratus and wispy cirrus. They come back with their own cloud card of photos or sketches, one for each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the three clouds",
+     "do": [
+      "Find cumulus, stratus and cirrus in a library book about clouds",
+      "Write three words that describe each one"
+     ]
+    },
+    {
+     "name": "Go spotting",
+     "do": [
+      "With a parent, check the forecast, then go to a hill, field or open park on at least three days with no storms forecast",
+      "Photograph or sketch the clouds without ever looking straight at the sun",
+      "Name each cloud you record, and keep going until you have all three",
+      "If you hear thunder, leave the open ground at once for a building or a hard-topped car, because no place outside is safe"
+     ]
+    },
+    {
+     "name": "Make the cloud card",
+     "do": [
+      "Put your best picture of each cloud on one card with its name",
+      "Have a mentor show you six cloud photos you have not seen, and sort them into cumulus, stratus and cirrus"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 10,
+     "can_dos": [
+      "meteorology-10-hands-3"
+     ]
+    },
+    {
+     "ladder": "weather-observing",
+     "rung": "sky-sun-and-wind",
+     "can_dos": [
+      "weather-observing-1-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-010-3",
+   "name": "Water Cycle Window Jar",
+   "summary": "A learner builds a sealed jar model on a sunny windowsill that shows water evaporating, forming a mist of droplets and running back down. Beside it they make a four-part seasons wheel showing how the weather where they live usually changes through the year.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build and watch the jar",
+     "do": [
+      "Pour a little water into a clear jar, mark the water level and seal the lid",
+      "Stand it on a sunny windowsill and look at it morning and afternoon for three days",
+      "Sketch where the droplets form and where they run"
+     ]
+    },
+    {
+     "name": "Draw the cycle and the seasons",
+     "do": [
+      "Draw the real water cycle with arrows: evaporating, forming clouds, falling as rain or snow",
+      "With a parent, ask two older relatives or neighbors the family knows what the weather here is usually like in each season",
+      "Make a wheel with four parts and draw the usual weather for each season where you live"
+     ]
+    },
+    {
+     "name": "Explain both",
+     "do": [
+      "Use the jar to explain the water cycle to a mentor, naming each step",
+      "Turn the seasons wheel and describe how your weather usually changes through the year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 10,
+     "can_dos": [
+      "meteorology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-010-4",
+   "name": "Thunder Rule Teachers",
+   "summary": "A learner learns why no place outdoors is safe in a thunderstorm, then teaches the rule 'when thunder roars, go indoors' to a team, a club or the younger children in the family. They leave behind a poster they made that says the rule and the reason.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the why",
+     "do": [
+      "Read about lightning in a library book and find out how far from a storm it can strike",
+      "List the outdoor places people wrongly think are safe, such as under a tree or a play shelter",
+      "Write the rule and the reason in two sentences of your own"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Design a poster with the rule in big letters and the reason underneath",
+      "Add a drawing of where to go: inside a building, or a car with a hard roof",
+      "Practice a two-minute talk to go with it"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "With a parent, arrange to teach the younger children in your family, or a team or club during its own session with its leader there",
+      "Give your talk and answer their questions",
+      "Ask two listeners to say the rule back, and leave the poster where the group will see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 10,
+     "can_dos": [
+      "meteorology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-010-5",
+   "name": "Morning Rain Gauge Season",
+   "summary": "A learner sets up a simple rain gauge in an open spot away from buildings and trees and reads it every morning after rain for a season, emptying it each time. The family ends with a season's rain log and a child who knows how much rain a real downpour brings.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "With a parent, find an open spot away from buildings, trees and fences, that you can reach from the ground",
+      "Fix a straight-sided gauge or a marked clear jar level, so it cannot tip or blow over",
+      "Rule a log with columns for the date, the amount and what kind of rain it was"
+     ]
+    },
+    {
+     "name": "Read it every morning after rain",
+     "do": [
+      "Read the water level with your eye level with the water, and write it down with its unit",
+      "Empty the gauge and set it back for the next reading",
+      "Skip the reading while there is thunder or a warning, or if the way to the gauge is flooded, and read it later"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Add up the rain for each week and circle the wettest day",
+      "Take a mentor to the gauge, read it in front of them, and explain why it stands away from buildings and trees"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 10,
+     "can_dos": [
+      "meteorology-10-hands-2",
+      "meteorology-10-head-1"
+     ]
+    },
+    {
+     "ladder": "weather-observing",
+     "rung": "instruments-and-a-weather-record",
+     "can_dos": [
+      "weather-observing-2-hands-1",
+      "weather-observing-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "agricultural-and-biosystems-engineering",
+     "rung": 5,
+     "can_dos": [
+      "agricultural-and-biosystems-engineering-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-005-6",
+   "name": "Bear Dressed for Tomorrow",
+   "summary": "Listen to tomorrow's forecast each evening, dress a teddy bear for it, and check in the morning whether the bear got it right.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hear tomorrow's forecast with a grown-up",
+      "Say hot, cold, wet, windy or snowy",
+      "Ask \"Is a storm coming that we should get ready for?\""
+     ]
+    },
+    {
+     "name": "Dress",
+     "do": [
+      "Put a hat, coat, boots or sunglasses on the bear",
+      "Draw the weather sign beside its chair",
+      "Say why it needs each thing"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look out of the window in the morning",
+      "Put a smile on the chart if the bear was ready and a wavy line if it was not",
+      "Do it for ten days"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Find which weather came most and how many smiles the bear got",
+      "Tell your family how a forecast helped someone get ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 5,
+     "can_dos": [
+      "meteorology-05-head-2",
+      "meteorology-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-015-6",
+   "name": "Watch or Warning Relay",
+   "summary": "Train your family to tell a severe weather watch from a warning in one second and do the right thing for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "With a parent, find the National Weather Service meanings",
+      "Write \"watch: be ready, it could happen\" and \"warning: act now, it is happening or about to\"",
+      "List which hazards your area gets"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Draw one card for each hazard with watch on one side and warning on the other",
+      "Write your home's action on both, such as \"shoes and flashlight ready\" or \"tornado: lowest inside room, flash flood: higher ground, never the basement\""
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Call cards at odd moments for a week",
+      "Time everyone to the shelter spot",
+      "Include one at bedtime with warning of the drill"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Write how warnings reach you if the power or a phone is off",
+      "Check the emergency kit against the list",
+      "Have each person explain the difference without the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 15,
+     "can_dos": [
+      "meteorology-15-head-2",
+      "meteorology-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-015-8",
+   "name": "Jar Barometer on Trial",
+   "summary": "Build a jar barometer, compare it with an official station for two weeks and prove what it measures besides air pressure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "With an adult, stretch a cut balloon over a wide jar and seal it with a rubber band",
+      "Tape a straw flat on top as a pointer",
+      "Stand a ruler behind it",
+      "Keep balloon scraps away from little children"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Set it indoors away from sun, heaters and doors",
+      "Mark the pointer at the same two times each day",
+      "Write the room temperature beside it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Copy the official pressure for the same hour",
+      "Graph both",
+      "Find days when a warmer room moved the pointer and pressure did not"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what a barometer, hygrometer and anemometer each measure and their units",
+      "Show a parent whether rising pressure pushed your pointer up or down and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 15,
+     "can_dos": [
+      "meteorology-15-head-1",
+      "meteorology-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-030-6",
+   "name": "Is It Weird or Is It Weather",
+   "summary": "Use thirty-year normals to decide whether last month was odd for your town and explain what one month can and cannot say about climate.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Find your station's monthly normals and last month's daily record from an official climate source",
+      "Write the years the normals cover"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a climate graph with bars for precipitation and a line for temperature",
+      "Put last month's point on it",
+      "Work out the difference"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at the same month in the past thirty years",
+      "Mark the warmest and coldest",
+      "Say how many were farther from normal than last month"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw how greenhouse gases absorb and send back heat from the ground",
+      "Tell a parent the difference between weather and climate with your two graphs",
+      "Say what evidence a climate claim would need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 30,
+     "can_dos": [
+      "meteorology-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-030-7",
+   "name": "Forecast Fade Countdown",
+   "summary": "Track what forecasters say about one Saturday from seven days away to the morning itself, and measure how the uncertainty shrinks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Name a target day",
+      "From seven days out copy the high, low, rain chance and wind at the same hour daily",
+      "Repeat for three Saturdays"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Put lead time on the bottom and size of the miss up the side",
+      "Add each Saturday in another color",
+      "Circle where the forecast changed most"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "List what fed it, surface stations, balloons, radar, satellites and models",
+      "Say why a tiny error in the start grows with time"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Write how far ahead you would trust it for a picnic, and for which part, temperature or rain",
+      "Have your family use your rule on the fourth Saturday"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 30,
+     "can_dos": [
+      "meteorology-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-030-8",
+   "name": "Isobars by Pencil",
+   "summary": "Hand-analyze a station map until a high, a low and a likely front stand out, then compare it with the official one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plot",
+     "do": [
+      "From a list of at least fifteen stations, write pressure, temperature, dew point and wind on a blank map with standard station symbols",
+      "Check decimals twice"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch isobars every four millibars in light pencil",
+      "Keep each line between higher and lower values",
+      "Never let two cross",
+      "Label the centers H and L"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look for a sharp change in temperature or dew point, a wind shift and a kink in the isobars",
+      "Mark a likely front with the correct symbols on the side it moves toward"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay the official analysis beside it",
+      "Circle your largest difference",
+      "Find the station that would have warned you and explain it to a parent or teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 30,
+     "can_dos": [
+      "meteorology-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-030-9",
+   "name": "Thirty Days Against the Airport",
+   "summary": "Compare a month of your own weather observations with the nearest official station and explain every steady difference.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "With an adult, place the thermometer in shade and open air about head height, away from walls, pavement and vents",
+      "Choose one reading time",
+      "Stay indoors when thunder can be heard and log a gap"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write temperature, rain and wind daily",
+      "Copy the official value for the same time",
+      "Keep missing days blank"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Graph both",
+      "Find the average difference",
+      "Swap in a second thermometer side by side for a day to learn how much is the instrument"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Sort differences into siting, timing, distance and error",
+      "Move or shade the thermometer for three days to test one idea",
+      "Show a teacher the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 30,
+     "can_dos": [
+      "meteorology-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-030-10",
+   "name": "Weather Rumor Desk",
+   "summary": "Check ten weather or climate claims for your family or class and publish a one-page answer that people can trace.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With a parent, gather claims from posts, chatbots and sayings, such as \"heat lightning is harmless\" or \"a snowstorm disproves warming\"",
+      "Copy the exact words without the sender's name"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look for the evidence at the National Weather Service, NOAA or NASA",
+      "Write page title and date",
+      "Separate true, false, half true and not yet known"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the fact first, the claim second and the reason last",
+      "Use one sentence on how sure scientists are"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have a parent or teacher check it",
+      "Post it on the refrigerator or class wall",
+      "Correct it openly if someone finds a better source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 30,
+     "can_dos": [
+      "meteorology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-040-7",
+   "name": "Birth and Death of Two Storms",
+   "summary": "Teach a younger class the life of a thunderstorm and of a mid-latitude cyclone with two flip books that show why each one dies.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "List cumulus, mature and dissipating stages for a simple thunderstorm",
+      "List the wave, open warm sector, occlusion and decay for the larger storm",
+      "Add scale and lifetime"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make twelve pages for each",
+      "Put updraft and downdraft arrows, fronts, rain and the source of energy on every page",
+      "Have a teacher correct them"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let the class sort shuffled pages",
+      "Ask what would happen if you added wind shear or took away moisture",
+      "Explain why cold outflow can cut off a simple storm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three students to tell which storm uses temperature contrast and which uses rising warm moist air",
+      "Fix the page they misread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 40,
+     "can_dos": [
+      "meteorology-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-040-8",
+   "name": "Five-Day Forecast Ledger",
+   "summary": "Issue your own forecast every day for ten days, up to five days ahead, and score it against climate and against persistence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Read observations, surface and upper maps and at least two models before the official forecast",
+      "Write high, low, rain chance and wind"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Then read the local forecast discussion",
+      "Change your numbers only with a reason",
+      "Lock them at the same hour"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Find average temperature error by lead time and the Brier score for rain chance",
+      "Do the same for the thirty-year normal and for \"same as today\""
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Find your bias and your worst day",
+      "Name the map feature you missed",
+      "Show a mentor whether you beat the simple methods and at which lead time you stopped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 40,
+     "can_dos": [
+      "meteorology-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-040-9",
+   "name": "Troughs at 500 Millibars",
+   "summary": "Read an upper-air map cold and connect its troughs, ridges and jet stream to the weather on the ground.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "On a 500 millibar map draw trough and ridge lines",
+      "Explain why low heights mean colder air below",
+      "Find the short waves inside the long ones"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Put the jet from a 300 or 250 millibar map on top",
+      "Mark its fastest streak",
+      "Show where air spreads apart ahead of the trough"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Place the likely surface low, rain area and direction of movement with the surface map hidden",
+      "Write your confidence"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Uncover the surface map",
+      "Explain any difference",
+      "Have a teacher or forecaster hand you a second map and do it aloud in five minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 40,
+     "can_dos": [
+      "meteorology-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-040-10",
+   "name": "Four Ingredients, One Bust",
+   "summary": "Compare a day that brought severe storms with one that was forecast and failed, and find which ingredient was missing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a mentor, pick two past days with archived maps, soundings and storm reports",
+      "Read nothing about the results until you have made a call"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Write surface dew point for moisture and lapse rate or CAPE for instability",
+      "Find the front or boundary for lift",
+      "Work out the wind change through the lowest six kilometers for shear"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rate each strong, enough or lacking",
+      "Predict storm type and hour",
+      "Look for a warm layer that could cap everything"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Open the reports",
+      "Name the ingredient that decided each day",
+      "Write what an honest forecaster should have said that morning",
+      "Have the mentor challenge your cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 40,
+     "can_dos": [
+      "meteorology-40-head-2",
+      "meteorology-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-6",
+   "name": "Earth's Budget on One Page",
+   "summary": "Calculate Earth's temperature without a greenhouse effect, add one layer of air and explain what the simple model leaves out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Balance",
+     "do": [
+      "Set absorbed sunlight equal to heat sent out",
+      "Use the solar constant, reflectivity near 0.3 and the Stefan-Boltzmann law",
+      "Show why sunlight is divided by four and get about 255 kelvin"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Put in a one-layer atmosphere that absorbs heat radiation",
+      "Solve again",
+      "Explain why the surface comes out warmer than the real average"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Say how water vapor strengthens warming and how clouds both cool and warm",
+      "Sketch how uneven heating drives the Hadley cells and jets"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a physics teacher change reflectivity by 0.01 and ask for the new answer",
+      "Keep units through every line",
+      "Name two missing processes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-7",
+   "name": "Forecast by Spreadsheet Grid",
+   "summary": "Build a tiny numerical weather model that carries a warm patch along a row of boxes and watch how it goes wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make fifty grid boxes with a starting temperature",
+      "Move the patch with a steady wind by a finite difference",
+      "Choose box size and time step and write both units"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Make the time step too large until the numbers explode",
+      "Find the limit from wind, step and spacing",
+      "Make boxes too wide and see the patch smear"
+     ]
+    },
+    {
+     "name": "Ensemble",
+     "do": [
+      "Run twenty copies with small changes in the start and wind",
+      "Plot the spread by time",
+      "Say why the average can look like no single forecast"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Match each part to a real model, grid, observations, physics and steps",
+      "Have a teacher ask why finer is not always better",
+      "Answer from your own plots"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-8",
+   "name": "Sounding a Day on Skew-T",
+   "summary": "Read one balloon sounding a day for six weeks until freezing level, cloud base and stability come from the plot without a guide.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Trace each family of lines in a different color, temperature, dew point, dry and moist adiabats, mixing ratio and pressure",
+      "Find the freezing level first every time"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Lift the surface parcel",
+      "Mark cloud base, level of free convection and equilibrium level",
+      "Note a cap, dry layer or wind turning with height"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Write storms, rain, snow, sleet, freezing rain or none before you check",
+      "For winter cases compare the depth of warm and cold layers"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Score hits by type",
+      "Review your worst three",
+      "Have a teacher or forecaster give you three unlabeled plots to read aloud and defend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-9",
+   "name": "City Nights, Country Nights",
+   "summary": "Carry out an original urban heat island study from existing station data, with a written method, uncertainty and limits.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write a question that could come out no, such as whether the night difference grows on calm clear nights",
+      "Choose paired stations with similar height and distance from water"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Study each station's site history and missing days",
+      "Choose night hours and seasons before you see the result",
+      "Keep every exclusion in a log"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare differences by wind and cloud groups",
+      "Show all points, an average and a range from resampling",
+      "Try a second station pair"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Make a poster with question, method, one main graph and what you cannot claim",
+      "Answer a teacher's challenge about siting",
+      "Share data and steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-10",
+   "name": "What We Know, How Sure",
+   "summary": "Give a class, club or congregation a talk on how the climate is changing that keeps evidence, confidence and choices apart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use NOAA, NASA or IPCC summaries",
+      "Write three observed changes with period and source",
+      "Copy their exact confidence words and learn what they mean"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Show the warming and one fingerprint of its cause, such as a cooling stratosphere above a warming surface",
+      "Add one open question, such as cloud response or local rainfall"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Rehearse with a doubtful person and an alarmed one",
+      "Restate each fairly",
+      "Correct any line that dismisses or overstates"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Speak for fifteen minutes",
+      "Separate what science finds from what people should do",
+      "Answer one question with \"I don't know\" and send the source later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-heart-1",
+      "meteorology-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-050-11",
+   "name": "Lake Breeze Forecast for a Sail Class",
+   "summary": "Prepare a week of shore-based sea or lake breeze outlooks from data for an instructor who already makes every safety decision.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Use past station records to find breeze days by wind shift, cooling and dew point rise",
+      "Compare land and water temperature and the background wind",
+      "Write the usual hour"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Make a simple forecast rule from half the days and test it on the rest",
+      "Count hits, misses and false alarms"
+     ]
+    },
+    {
+     "name": "Issue",
+     "do": [
+      "From home, send the instructor time, direction, strength and doubt the evening before",
+      "State that official marine forecasts, warnings and the instructor's judgment come first"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check each from station data",
+      "Report the score",
+      "Explain one day when the larger wind beat the breeze",
+      "Have a teacher check whether your claim outran your sample"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 50,
+     "can_dos": [
+      "meteorology-50-hands-1",
+      "meteorology-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-060-6",
+   "name": "Parcel From First Principles",
+   "summary": "Derive the hydrostatic equation and the dry adiabatic lapse rate, then use them to recover the heights in a real sounding.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Derive",
+     "do": [
+      "Balance forces on a thin slab of air",
+      "Bring in the ideal gas law",
+      "Combine the first law with hydrostatic balance to get gravity over specific heat, about 9.8 kelvin per kilometer"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Integrate layer by layer with virtual temperature to find the height of the 500 hectopascal surface from a sounding",
+      "Compare with the reported height within a stated error"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Get potential temperature",
+      "Say why it is kept in dry motion and not in cloud",
+      "Show stability from its slope"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Work it at a board for an instructor",
+      "Check units at every line",
+      "Answer what fails in a violent updraft where hydrostatic balance does not hold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 60,
+     "can_dos": [
+      "meteorology-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-060-7",
+   "name": "Coriolis by Map and Ruler",
+   "summary": "Compute the geostrophic wind from a height map at six stations and explain why the balloon measured something else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "On a 500 hectopascal map measure contour spacing across the flow",
+      "Convert to meters with the map scale at that latitude",
+      "Work out the Coriolis parameter"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Get speed and direction",
+      "Keep low heights on the left in the Northern Hemisphere",
+      "Repeat for tight, wide and curved flow"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set beside the observed wind",
+      "Explain departures with curvature, acceleration and measuring error",
+      "Do one surface case where friction turns the wind toward low pressure"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draw the force arrows for each case",
+      "Have an instructor hide the labels and ask which way air would turn if friction vanished"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 60,
+     "can_dos": [
+      "meteorology-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-060-8",
+   "name": "Units Travel With the Data",
+   "summary": "Write a program that turns raw surface and sounding files into a clear case map and a set of derived values another student can regenerate.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Load",
+     "do": [
+      "Read station, sounding and gridded data",
+      "Attach units on entry",
+      "Flag impossible values and missing times",
+      "Keep the raw files untouched"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Get dew point, potential temperature, mixing ratio and temperature advection with a tested library such as MetPy",
+      "Write one of them yourself and compare"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Choose map projection, contour interval and a color scale readable by color-blind users",
+      "Label valid time, level, unit and source",
+      "Avoid interpolating where there are no data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a classmate run it from a clean folder with one command",
+      "Match your figure",
+      "Fix whatever depended on your computer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 60,
+     "can_dos": [
+      "meteorology-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-060-9",
+   "name": "Machine Said Minus Four Kelvin",
+   "summary": "Audit ten AI-made pieces of weather code, plots or explanations and correct each one with a known value, unit or physical limit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "With your instructor's permission, ask a tool for tasks such as wet-bulb temperature, CAPE and divergence on a latitude grid",
+      "Save prompts and output"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try saturation, zero wind, the pole and a missing value",
+      "Compare with a textbook example",
+      "Look for Celsius in a formula that needs kelvin, a sign flipped for downward motion and invented functions"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Write the error, how you caught it and the smallest fix",
+      "Note one that looked right on the map and was wrong"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give a peer your five-test checklist and two faulty scripts",
+      "See whether they catch both",
+      "Add the test that was missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 60,
+     "can_dos": [
+      "meteorology-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-060-10",
+   "name": "Storm Case in Shared Code",
+   "summary": "Build an open teaching notebook on one past storm that lets newer students compute the physics themselves.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a storm with free surface, sounding and reanalysis data",
+      "Write three questions, such as why the wind crossed the isobars or where air was forced to rise"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Explain each formula beside its code",
+      "Let students change one input",
+      "Put checks that stop when units or ranges are wrong"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Watch three students use it without help",
+      "Mark where they click past the physics",
+      "Replace an automatic answer with a prediction they must write"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Give data source, license, version and references",
+      "Have an instructor check the science",
+      "Answer the first two problems users report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 60,
+     "can_dos": [
+      "meteorology-60-hands-1",
+      "meteorology-60-head-1",
+      "meteorology-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-6",
+   "name": "Runway Brief at Six",
+   "summary": "Prepare and give ten practice briefings for a real kind of user, such as an airport, a school district or a public event, built around the decisions they face.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Interview the user about thresholds, lead time and cost of a false alarm",
+      "Write a table that ties wind, ceiling, visibility, heat, ice or lightning to action"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Lead with impact, time and confidence",
+      "Give the most likely and the reasonable worst case",
+      "Finish in three minutes",
+      "Make clear when it is training and not an official forecast"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have a senior forecaster ask about model conflict, timing and \"yes or no?\"",
+      "Keep the uncertainty and still help the person choose"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Score threshold events and timing",
+      "Ask the user what decision your words suggested",
+      "Rewrite the phrase that misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-hands-1",
+      "meteorology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-7",
+   "name": "Radiation, Drops and Dynamics Oral",
+   "summary": "Explain one storm for an hour from its large-scale setting down to its raindrops and the instruments that saw it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a well-observed event",
+      "Gather maps, soundings, radar, satellite and surface data",
+      "Write the energy source and the main forcing"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Link vertical motion to cooling, droplet growth, ice processes, rainfall and heat released",
+      "Use radiation to explain the satellite's cloud-top temperature"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Do three checks by hand, such as precipitable water, terminal speed or thermal wind",
+      "Compare with data",
+      "Name the largest uncertainty"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face faculty from two different areas",
+      "Let them remove one ingredient",
+      "Answer from the physics and return in a week with one corrected weak link"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-8",
+   "name": "Two Physics Schemes, One Flood",
+   "summary": "Run or analyze a model twice with one change in its physics and find by proper verification whether either forecast is better.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose several rain cases, domain, resolution, starting data and spin-up",
+      "Change only one scheme",
+      "Write scores and thresholds before running"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Test on a short case",
+      "Archive the settings and logs",
+      "Check mass, water and wild values",
+      "Use existing output if computing time is short"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Match observations and grid fairly",
+      "Use bias, root mean square error, probability of detection, false alarm ratio and a neighborhood score",
+      "Show the sampling uncertainty"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Map where each fails",
+      "Avoid choosing the prettier picture",
+      "Have a modeler reproduce one case",
+      "State what would be needed before operational use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-9",
+   "name": "Capstone With a Forecast User",
+   "summary": "Complete a senior project that answers a weather question an outside user really has and present it at a meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "With an adviser and a user, such as a road crew office or a clinic, write a question, data plan and result that could be used",
+      "Settle privacy and limits"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Build a baseline before anything complex",
+      "Separate years for developing and checking",
+      "Study costly misses as well as the average"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Write the thesis and a two-page user guide",
+      "Say when not to use it",
+      "Have the user try three cases without your help"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Submit to a department or professional meeting",
+      "Answer methods and usefulness questions",
+      "Archive code and results and give each contributor credit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-hands-3",
+      "meteorology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-10",
+   "name": "Calm Words for a Loud Storm",
+   "summary": "Write a set of plain, tested public messages for a high-impact storm that lead people to act without hype.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "With an emergency manager or forecast office trainer, list decisions at five days, two days, twelve hours and warning time",
+      "Use training examples marked clearly as not real"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what, where, when, how bad, what to do and how sure",
+      "Put action before science",
+      "Make versions for voice, text, large print and a second language checked by a fluent speaker"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask ten varied people what they would do and when",
+      "Find who could not act and why",
+      "Remove words such as \"monster\""
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Compare with official conduct and warning guidance",
+      "Have the trainer approve the set for exercises",
+      "Keep a log of every phrase misunderstood"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-heart-1",
+      "meteorology-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-080-11",
+   "name": "Night Shift at the Forecast Desk",
+   "summary": "Observe a shift at a forecast office, airline weather desk or broadcast center and follow one decision from observation to public words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get permission through a school or professional contact",
+      "Learn access and quiet rules",
+      "Study the day's setup and make your own forecast first"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Note when forecasters agree, change a model value or call a user",
+      "Ask what evidence moved them",
+      "Stay out of the way when warnings are issued"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your forecast, theirs and the outcome together",
+      "Mark one difference in physics and one in communication"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write a two-page case without confidential details",
+      "Have a forecaster correct it",
+      "Adopt one habit in your next five briefs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 80,
+     "can_dos": [
+      "meteorology-80-heart-1",
+      "meteorology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-6",
+   "name": "Equation Club by the Sea Breeze",
+   "summary": "Meet weekly for a term to carry the graduate equations through one familiar circulation until each term has a size and a meaning.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose the sea breeze, a mountain wave or a convective cell",
+      "List the governing equations and assumptions",
+      "Assign each member a derivation"
+     ]
+    },
+    {
+     "name": "Scale",
+     "do": [
+      "Put real numbers in every term",
+      "Decide what may be dropped and what the dropping forbids",
+      "Compare linear theory with observations or a simple model"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Match each month's math with one founding paper and one recent paper",
+      "Rebuild a figure",
+      "Find where they define the same symbol differently"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Finish with a board talk",
+      "Have a professor pick any term and ask what happens if it doubles",
+      "Put corrected derivations in a shared set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-7",
+   "name": "Question That Could Fail",
+   "summary": "Write a graduate research proposal whose main idea could be proved wrong and get it approved by an adviser or committee.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Narrow",
+     "do": [
+      "Write the known, the gap and the prediction in three sentences",
+      "Name the paper that comes nearest to having done it"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give data, model or theory, sample, resolution and analysis",
+      "Do a pilot on a few cases",
+      "Show the smallest signal you could detect"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Write alternatives, null results, computing, storage, authorship and data-sharing plans",
+      "Choose a fallback question that uses the same data"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let each committee member attack one assumption",
+      "Answer in a change table",
+      "Get written approval and a date for the first stop-or-go decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-8",
+   "name": "Map Room Recitation",
+   "summary": "Teach a weather analysis lab or recitation for a term and prove that students learned to reason from data rather than copy software.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With the course leader, write what students must be able to do",
+      "Make a hand-analysis task and a grading guide",
+      "Grade samples together until scores agree"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students predict before they plot",
+      "Ask \"which observation supports that?\"",
+      "Rotate who speaks",
+      "Give disabled students equal ways into maps and color"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Return work within a week with one priority and one example",
+      "Keep grades private",
+      "Hold help time before the big assignment"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Give a fresh map at the start and end",
+      "Compare reasoning on the same guide",
+      "Have the leader observe once",
+      "Hand the next teacher a corrected lesson set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-9",
+   "name": "Forecast Team Without a Hero",
+   "summary": "Lead undergraduates through a season of team forecasting in which every voice is recorded before the strongest one speaks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Rotate lead, analyst, skeptic and verifier",
+      "Have each person enter probabilities alone",
+      "Then discuss evidence for no more than twenty minutes"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask the quietest member first",
+      "Separate a good forecast with a bad result from a lucky one",
+      "Teach one weak skill a week"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Compare individual, team average, climate and model baselines",
+      "Plot reliability with sample sizes",
+      "Watch whether discussion improves or only adds confidence"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Let students lead the last month",
+      "Give each written feedback",
+      "Report to the adviser what your own habits did to the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-hands-2",
+      "meteorology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-10",
+   "name": "Reviewer Two Rewritten",
+   "summary": "Give a paper a hard, fair review and revise your own work after an equally hard one, with a mentor judging both.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Review",
+     "do": [
+      "With an editor's or mentor's permission, state the paper's claim better than its abstract",
+      "Check data independence, statistics, physics and figures",
+      "Keep its contents confidential"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Number major points with the evidence and a possible remedy",
+      "Put matters of taste last",
+      "Remove any sentence you would not say to the author's face"
+     ]
+    },
+    {
+     "name": "Receive",
+     "do": [
+      "Ask a peer for the same treatment",
+      "Wait a day",
+      "Answer each point with a change or a reason"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have the mentor mark fairness and depth",
+      "Show one criticism that improved your study and one you declined with proof"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-heart-1",
+      "meteorology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meteorology-090-11",
+   "name": "Data Rescue in the Weather Archive",
+   "summary": "Visit an archive or station record room, recover a short run of old observations and judge whether modern research can use it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With the archivist and adviser, choose logs, learn handling and copying rules",
+      "Read how instruments and observing times changed"
+     ]
+    },
+    {
+     "name": "Recover",
+     "do": [
+      "Transcribe a sample twice by different people",
+      "Keep original units and marginal notes",
+      "Log unreadable values without guessing"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Convert units and time",
+      "Compare neighbors and pressure tides or seasonal patterns",
+      "Look for a move, broken gauge or habit such as rounding to fives"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Return a documented file with images as permitted",
+      "Propose one research question it can answer and one it cannot",
+      "Have a data specialist check the error estimate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meteorology",
+     "rung": 90,
+     "can_dos": [
+      "meteorology-90-head-1",
+      "meteorology-90-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

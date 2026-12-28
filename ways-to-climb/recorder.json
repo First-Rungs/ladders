@@ -1,0 +1,789 @@
+{
+ "ladder": "recorder",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-recorder-first-tunes-4",
+   "name": "One Breath, Four Bars",
+   "summary": "The player learns to finish a phrase on a single easy breath.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Breathe and play",
+     "do": [
+      "Fill low and blow softly",
+      "Add one bar at a time"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Listen for squeaks at the end",
+      "Do it three days in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "first-tunes",
+     "can_dos": [
+      "recorder-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-holding-and-first-notes-1",
+   "name": "Meet Your Recorder",
+   "summary": "The learner finds out how a recorder makes its sound and draws a big labeled picture of their own instrument. At the end the learner uses the picture to explain to the family where the sound starts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the parts",
+     "do": [
+      "With a mentor or a beginner recorder book, find the head joint, windway, window, edge, finger holes and thumb hole",
+      "Count the holes on the front and find the one at the back",
+      "Touch each part and say its name without looking at the book"
+     ]
+    },
+    {
+     "name": "Test where the sound starts",
+     "do": [
+      "Blow gently and hold a thin strip of paper near the window to see the air come out",
+      "Blow softly, then hard, and say what happens to the sound",
+      "Say in your own words how the breath goes down the windway and splits on the edge"
+     ]
+    },
+    {
+     "name": "Draw it and explain it",
+     "do": [
+      "Draw your recorder large on a sheet of paper and label all six parts",
+      "Add an arrow showing the path of your breath",
+      "Use the drawing to explain to the family how the sound starts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "holding-and-first-notes",
+     "can_dos": [
+      "recorder-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-holding-and-first-notes-2",
+   "name": "B A G Without Squeaks",
+   "summary": "The learner learns to stand or sit tall, hold the recorder with the left hand on top, and cover the holes so B, A and G each come out clear. It ends with a squeak-free check in front of a mentor.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the hold right",
+     "do": [
+      "Stand or sit tall the way your teacher or a beginner book shows",
+      "Put the left hand on top with the left thumb on the back hole and the right thumb behind the recorder",
+      "Press down, then look for the ring marks on your finger pads to check the holes were covered"
+     ]
+    },
+    {
+     "name": "Make each note clear",
+     "do": [
+      "Play B with a gentle breath until it sounds clear five times in a row",
+      "Add a finger for A, then another for G, checking each hole is fully covered",
+      "When a note squeaks or hisses, check for a leaky finger or too much breath and try again"
+     ]
+    },
+    {
+     "name": "Pass the squeak-free check",
+     "do": [
+      "Show a mentor your posture and your hold before you play",
+      "Play B, A and G as long, steady notes, three times each, with no squeak or hiss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "holding-and-first-notes",
+     "can_dos": [
+      "recorder-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-holding-and-first-notes-3",
+   "name": "The Soft Doo Weekend",
+   "summary": "Over one weekend the learner learns to start every note with the tongue and to keep B, A and G on a steady beat while someone claps. The weekend ends with a clap-along challenge with the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Breath and tongue",
+     "do": [
+      "Blow on your hand as if fogging a window softly, then use the same gentle breath on the recorder",
+      "Say 'doo doo doo doo' without the recorder, then play it on the note B",
+      "Play four notes that each start cleanly with the tongue, not with a puff"
+     ]
+    },
+    {
+     "name": "Play on the beat",
+     "do": [
+      "Ask a mentor to clap a slow, steady beat",
+      "Play one B on every clap for eight claps, then do the same on A and on G",
+      "Change note every four claps without losing the beat"
+     ]
+    },
+    {
+     "name": "The clap-along challenge",
+     "do": [
+      "Make up a pattern of B, A and G that lasts sixteen claps and write the letters down",
+      "Play it for the family while they clap or count, and stay with them to the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "holding-and-first-notes",
+     "can_dos": [
+      "recorder-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-holding-and-first-notes-4",
+   "name": "Five Minute Practice Pact",
+   "summary": "The learner and a parent agree on a few minutes of recorder most days and a care routine for afterwards. By the end the learner has a filled-in practice chart and can show the whole wipe, dry and put-away routine.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Agree on a practice time of about five minutes and a reminder, such as right after a meal",
+      "Make a chart with a box to tick for each day",
+      "Put your name on your recorder and its case, and agree that nobody else plays it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Learn the care routine",
+     "do": [
+      "After playing, wipe the mouthpiece and dry the inside with the cleaning rod and a soft cloth",
+      "Put the recorder back in its case and the case back in its own spot",
+      "Say why a recorder is not shared from mouth to mouth",
+      "Never lend your recorder or blow anyone else's, even to show them"
+     ]
+    },
+    {
+     "name": "Keep it and show it",
+     "do": [
+      "Practice and tick the chart on at least four days a week for three weeks",
+      "Show a mentor the chart and do the whole care routine in front of them without being told the steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "holding-and-first-notes",
+     "can_dos": [
+      "recorder-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-holding-and-first-notes-5",
+   "name": "Notes in the Open Air",
+   "summary": "The family takes the recorder to a quiet outdoor spot, and the learner plays B, A and G in time with a walking beat. The learner comes home having played a steady three-note walking tune outdoors and cared for the recorder afterwards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play long notes outdoors",
+     "do": [
+      "Choose a quiet outdoor spot where the sound will not bother anyone, and carry the recorder there in its case",
+      "Stand tall, check the left hand is on top, and play B, A and G as long, gentle notes",
+      "Notice that blowing harder outdoors makes a squeak, not a louder note"
+     ]
+    },
+    {
+     "name": "Play to a walking beat",
+     "do": [
+      "Stand still and ask a mentor to walk slowly on the spot so their steps make a steady beat",
+      "Tongue one note on each step for eight steps on B, then on A, then on G",
+      "Play a three-note pattern you choose for sixteen steps without losing the beat"
+     ]
+    },
+    {
+     "name": "Care for it and tell about it",
+     "do": [
+      "Wipe and dry the recorder before it goes back in its case",
+      "At home, play the walking pattern again for someone who was not there while they tap the beat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "holding-and-first-notes",
+     "can_dos": [
+      "recorder-1-hands-1",
+      "recorder-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-first-tunes-1",
+   "name": "Echo Game Weekend",
+   "summary": "The learner spends a weekend on copycat games: clapping written rhythms while counting aloud, and playing back short patterns right after a mentor plays them. It ends with a ten-round echo game where someone counts how many came back right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clap and count",
+     "do": [
+      "Make six two-bar rhythm cards using whole, half and quarter notes and quarter rests",
+      "Clap each card while counting the beats out loud, staying silent on the rests",
+      "Let someone pick a card you have not seen first and clap it on the second try"
+     ]
+    },
+    {
+     "name": "Echo the patterns",
+     "do": [
+      "Ask a mentor to play or sing two notes from B, A, G, C and D, on their own instrument or with their voice",
+      "Play the same two notes back straight away on your own recorder",
+      "Move up to three-note patterns once two notes are easy"
+     ]
+    },
+    {
+     "name": "The ten-round echo game",
+     "do": [
+      "Play ten echo rounds in a row while someone counts how many you played back right",
+      "Get at least seven right on the first try",
+      "Swap over: clap a rhythm card for the family to echo and tell them if they got it right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "first-tunes",
+     "can_dos": [
+      "recorder-2-hands-2",
+      "recorder-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-first-tunes-2",
+   "name": "A Tune as a Gift",
+   "summary": "The learner learns one simple folk or nursery tune by heart, with tidy breaths at the ends of the phrases, and plays it as a gift for someone who would enjoy it. The learner ends by playing it from memory, in person, for that person, with a parent there.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the tune and the person",
+     "do": [
+      "Pick someone who would enjoy a tune, such as a grandparent or a neighbor your family knows",
+      "With a mentor, choose a short folk or nursery tune that uses B, A, G and the high C and D",
+      "Mark where each four-bar phrase ends"
+     ]
+    },
+    {
+     "name": "Learn it phrase by phrase",
+     "do": [
+      "Play the first phrase on one gentle breath, without blowing harder at the end",
+      "Take one quick breath at the end of the phrase and go straight on",
+      "Add a phrase a day until you can play the whole tune without the page"
+     ]
+    },
+    {
+     "name": "Give the tune",
+     "do": [
+      "Play the tune from memory for the family while someone taps the beat",
+      "Play it from memory for the person, with a parent there, when they visit your home or at a family gathering",
+      "Ask them which tune they would like to hear next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "first-tunes",
+     "can_dos": [
+      "recorder-2-hands-1",
+      "recorder-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-first-tunes-3",
+   "name": "The Listening Chair",
+   "summary": "Once a week the learner sits down and listens to a short recorder piece all the way through, then says one thing they heard. Over the weeks the learner fills a listening notebook and uses it to agree with a mentor on the next tune to learn.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Pick a chair, a time each week and a notebook",
+      "Find four short recordings of recorder solos or recorder groups, such as ones a library lends",
+      "Agree on the rule that nobody stops the piece or talks until it ends"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen and notice",
+     "do": [
+      "Listen to one whole piece each week without stopping it",
+      "Write or draw one thing you heard, such as a tune you knew or a change from smooth notes to short ones",
+      "On one week, listen to two short pieces and say which is louder, which is faster and which is higher"
+     ]
+    },
+    {
+     "name": "Choose the next tune",
+     "do": [
+      "Read your notebook back to a mentor and say which piece you liked best and why",
+      "Agree together on the next tune you will learn and write it on the last page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "first-tunes",
+     "can_dos": [
+      "recorder-2-heart-1",
+      "recorder-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-full-octave-and-the-staff-3",
+   "name": "Low C Clear and Even",
+   "summary": "The learner plays the full octave from low C to the C above, up and down, with every low note clear, and plays F sharp and B flat inside a tune. A mentor listens and signs it off once it is clean.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Seal the low notes",
+     "do": [
+      "Play low D and low C slowly, checking for leaks with a mirror or by feel",
+      "Use a softer breath on the low notes until they stop cracking"
+     ]
+    },
+    {
+     "name": "Scale and the extra notes",
+     "do": [
+      "Play the octave up and down at a steady beat with no cracked note",
+      "Learn the fingerings for F sharp and B flat from a chart and check each one by ear",
+      "Play a tune that uses F sharp and one that uses B flat"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Play the octave up and down and both tunes for a mentor",
+      "If a note cracks, find the cause and play it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "full-octave-and-the-staff",
+     "can_dos": [
+      "recorder-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-full-octave-and-the-staff-4",
+   "name": "Sight Read a Folk Tune Book",
+   "summary": "The learner makes a small booklet of short folk tunes they have never played, copied from a library music book or an out-of-copyright collection a parent has checked, and reads each one from the page at a steady tempo. The booklet ends with notes on how each first read went.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the tunes",
+     "do": [
+      "Borrow a library book of folk tunes for recorder, or let a parent pick an out-of-copyright collection online",
+      "Choose four tunes of eight to sixteen bars that the learner has not heard"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the booklet",
+     "do": [
+      "Copy each tune neatly onto its own page",
+      "Before playing, say the key, find any F sharp or B flat, and clap the rhythm"
+     ]
+    },
+    {
+     "name": "Read them at tempo",
+     "do": [
+      "Set a slow, steady beat and play each tune once through without stopping",
+      "Write how many slips you made on each",
+      "Play the hardest one for the family and say what you would fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "full-octave-and-the-staff",
+     "can_dos": [
+      "recorder-3-hands-2",
+      "recorder-3-head-1"
+     ]
+    },
+    {
+     "ladder": "music-reading",
+     "rung": "sight-reading",
+     "can_dos": [
+      "music-reading-4-head-1",
+      "music-reading-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-full-octave-and-the-staff-5",
+   "name": "Answer Back Story Time",
+   "summary": "The learner plays question-and-answer music with a younger sibling or cousin: the little one claps, sings or taps a short phrase and the learner answers on the recorder with a phrase of their own that ends on a note that sounds finished. It becomes a game the little ones ask for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn question and answer",
+     "do": [
+      "Have a mentor play a short phrase and answer it with a few notes in the same beat",
+      "Try answers that end on G, the home note, and hear how they sound finished"
+     ]
+    },
+    {
+     "name": "Play with the little ones",
+     "do": [
+      "Invite a younger sibling or cousin to clap or sing a short phrase",
+      "Answer each one on your own recorder in the same beat",
+      "Let them choose loud or soft, fast or slow, and answer to match"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Play five question-and-answer rounds for a parent",
+      "Keep your recorder to yourself, and let the little ones use voices, claps or their own instruments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "full-octave-and-the-staff",
+     "can_dos": [
+      "recorder-3-hands-3"
+     ]
+    },
+    {
+     "ladder": "music-performance",
+     "rung": 20,
+     "can_dos": [
+      "music-performance-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-6",
+   "name": "Pinched Thumb, Upper E",
+   "summary": "Make the upper E, F and G on a soprano recorder speak cleanly every time by training the size of the thumb opening.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the leak",
+     "do": [
+      "Play low E, then roll or bend the thumb to open a sliver at the top of its hole",
+      "Keep the breath steady",
+      "Look for the smallest opening that gives the high note"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do ten low-to-high octaves on E, F and G each day",
+      "Write how many speak without a crack or a squeal"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Play D to E and back slowly, since the thumb and fingers change together",
+      "Add upper F and G"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play each octave five times in a row for a teacher",
+      "Check the upper notes against a tuner",
+      "Say what you changed when one failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-7",
+   "name": "Du, Tu and the Slur",
+   "summary": "Play one eight-note phrase slurred, tongued long and tongued short on request, so a listener with closed eyes names each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a phrase in easy notes",
+      "Write it three times with a slur, with plain notes and with staccato dots"
+     ]
+    },
+    {
+     "name": "Set the tongue",
+     "do": [
+      "Use one \"du\" for the whole slur",
+      "Use a soft \"du\" on each long note",
+      "Use a light \"tu\" and leave space for staccato without puffing harder"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Play the three in a mixed order",
+      "Listen for fingers and tongue moving apart",
+      "Slow to where they meet"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a teacher call the style just before you start",
+      "Get nine of ten right by their ear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-8",
+   "name": "The Tuning Ladder Log",
+   "summary": "Tune long A with the head joint every day for two weeks and learn how far your own breath can bend it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Warm up",
+     "do": [
+      "Hold the recorder in your hands for a minute, since a cold one plays flat",
+      "Play A for eight steady beats"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Read the tuner",
+      "Pull the head joint out a little if sharp",
+      "Push it in if flat",
+      "Write the reading and the room's temperature"
+     ]
+    },
+    {
+     "name": "Bend on purpose",
+     "do": [
+      "Blow firmer, then weaker, and record how far the needle moves each way",
+      "Return to the center"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "With the screen hidden, set A by ear against a reference note",
+      "Reveal the tuner",
+      "Show a mentor that you land closer than on day one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-9",
+   "name": "Loud Without Blowing",
+   "summary": "Work out four ways to make a recorder phrase sound louder or softer without changing the breath enough to spoil its pitch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hear the problem",
+     "do": [
+      "Play one note with rising breath beside a tuner",
+      "Write how many cents sharp it goes before it breaks"
+     ]
+    },
+    {
+     "name": "Try tools",
+     "do": [
+      "Use longer notes, shorter notes with space, stronger tonguing, and breath placed at phrase ends",
+      "Record the same eight bars each way"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put slurs, dots, breath marks and dynamics in a folk tune",
+      "Decide where each tool goes"
+     ]
+    },
+    {
+     "name": "Demonstrate",
+     "do": [
+      "Play it plain and then shaped",
+      "Ask a listener to point to the loudest bar",
+      "Explain to them why a trumpet can do it another way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-head-1",
+      "recorder-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-10",
+   "name": "Fingering Chart Under Suspicion",
+   "summary": "Check an app's or chart's fingerings against your own recorder by ear and make a corrected chart for upper notes and F and B flat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Identify",
+     "do": [
+      "Look for Baroque or German marking on your instrument",
+      "Test by playing low F with each fingering and hearing which is in tune"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Copy fingerings for ten notes from a chart",
+      "Play each beside a tuned keyboard or tuner",
+      "Mark in tune, sharp, flat or wrong"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Try one alternate for each bad note",
+      "Write which hand or finger shades the pitch"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Draw the finished chart",
+      "Have a teacher choose three notes to play from it",
+      "Note its maker's name and the chart's source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-heart-1",
+      "recorder-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-recorder-articulation-and-dynamics-11",
+   "name": "Playford Tune for the Hallway Class",
+   "summary": "Record an English country dance tune from Playford's collection at two speeds so a younger class can learn it by ear.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Pick a short tune from The Dancing Master in an easy key",
+      "Mark slurs, short notes and breaths",
+      "Practice the hardest two bars slowly"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Listen to a skilled player's recording",
+      "Name one difference in articulation and one in tuning",
+      "Fix the first"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Tune long A",
+      "Record once slow and once at dance speed, about two steps a bar",
+      "Redo it if a high note cracks"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "With a parent's or teacher's agreement, share only the sound file with the class teacher",
+      "Ask which bar the learners stumble on",
+      "Make a slow loop of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "recorder",
+     "rung": "articulation-and-dynamics",
+     "can_dos": [
+      "recorder-4-hands-1",
+      "recorder-4-hands-2",
+      "recorder-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

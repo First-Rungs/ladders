@@ -1,0 +1,2515 @@
+{
+ "ladder": "international-relations",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-international-relations-000-5",
+   "name": "Say Hello, Share the Toy",
+   "summary": "The learner learns a new hello and uses it when taking turns.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and play",
+     "do": [
+      "Hear the word from a person, book or song",
+      "Say it as you hand over a toy"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show someone else",
+      "Point to a place it's spoken"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 0,
+     "can_dos": [
+      "international-relations-00-heart-1",
+      "international-relations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-5",
+   "name": "Same Need, Different Way",
+   "summary": "The learner compares how families in two places meet the same everyday need.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Pick breakfast, bedtime or getting to school",
+      "Use a good book or a person who knows"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show both",
+      "Say what is alike before what is different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-head-2",
+      "international-relations-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-010-4",
+   "name": "Capital Card Swap",
+   "summary": "The learner makes cards that match countries, capitals and leaders' titles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and play",
+     "do": [
+      "Choose ten countries on different continents",
+      "Match them",
+      "Point to each on a map"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what an ambassador does",
+      "Check that every title is current"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 10,
+     "can_dos": [
+      "international-relations-10-head-2",
+      "international-relations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-010-5",
+   "name": "Their Side First",
+   "summary": "The learner practices giving someone else's view before their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and say",
+     "do": [
+      "Hear the whole story without speaking",
+      "Retell it until they agree"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give your view",
+      "Name one thing you both want"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 10,
+     "can_dos": [
+      "international-relations-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-015-5",
+   "name": "Agency Helper Profile",
+   "summary": "The learner explains what one United Nations agency does for children.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Find an agency with a parent on its official page",
+      "Name its job, one place and one hard problem"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Share it in two minutes",
+      "Answer one question you had to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 15,
+     "can_dos": [
+      "international-relations-15-head-2",
+      "international-relations-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-000-1",
+   "name": "Find Us on the Globe",
+   "summary": "With a grown-up, the learner finds their own country on a globe or world map, then picks one other country, perhaps where a relative lives or a favorite fruit comes from. They make a placemat map with both countries colored in to use at meals.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find home",
+     "do": [
+      "Look at a globe or world map with a grown-up and find the land and the sea",
+      "Find your own country and put a finger on it"
+     ]
+    },
+    {
+     "name": "Pick one more country",
+     "do": [
+      "Choose one other country, such as where a relative lives or where a fruit you like grows",
+      "Find it on the map and say its name"
+     ]
+    },
+    {
+     "name": "Make the placemat",
+     "do": [
+      "Color your country and the other country on a printed or traced world map",
+      "At a meal, point to both countries and name them for your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 0,
+     "can_dos": [
+      "international-relations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-000-2",
+   "name": "Hello Song Week",
+   "summary": "The learner learns to say hello in one new language from a song, a library picture book or a person they know who speaks it, and uses it to greet the family every morning for a week. At the end the whole house is saying it back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the hello",
+     "do": [
+      "With a grown-up, pick a language from a song, a library book or someone you know who speaks it",
+      "Listen to the hello several times and say it the same way"
+     ]
+    },
+    {
+     "name": "Greet every morning",
+     "do": [
+      "Say the new hello to each person at breakfast every day for a week",
+      "Each evening, tell a grown-up who you greeted with it that day"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach the hello to one family member until they can say it back",
+      "Say which language it is and where you learned it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 0,
+     "can_dos": [
+      "international-relations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-000-3",
+   "name": "World Ball at the Park",
+   "summary": "The learner takes a ball with a world map on it, or a ball with country stickers, to a nearby park and plays a toss game with another child. Whoever catches it waits for their turn to find their own country or name the one under their thumb, and nobody grabs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the turn rule",
+     "do": [
+      "Practice at home with a grown-up: only the person holding the ball talks, then they pass it",
+      "Practice finding your own country on the ball"
+     ]
+    },
+    {
+     "name": "Play at the park",
+     "do": [
+      "Play the toss game with another child while a grown-up watches",
+      "Wait for the ball to come to you instead of grabbing it",
+      "When you catch it, point to your country or say the name of another one"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "Tell your grown-up one time you waited your turn",
+      "Name one new country you heard during the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 0,
+     "can_dos": [
+      "international-relations-00-heart-1",
+      "international-relations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-000-4",
+   "name": "Many-Hellos Welcome Sign",
+   "summary": "The learner makes a welcome sign for the front door, a classroom or a club room that says hello in a few languages, including one they can say out loud themselves. They hang it up and greet visitors with the hello they learned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather hellos",
+     "do": [
+      "With a grown-up, find hello in three or four languages from books, songs or people you know",
+      "Pick one to learn by heart and say it out loud"
+     ]
+    },
+    {
+     "name": "Make the sign",
+     "do": [
+      "Draw a big welcome sign with each hello written by you or a grown-up",
+      "Decorate it and hang it where visitors will see it"
+     ]
+    },
+    {
+     "name": "Greet visitors",
+     "do": [
+      "Greet three visitors your family has invited, or classmates, with the hello you learned",
+      "Tell one of them which language it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 0,
+     "can_dos": [
+      "international-relations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-1",
+   "name": "Our Next-Door Country Map",
+   "summary": "The learner draws a big map of their own country, one neighboring country and the nearest ocean, then adds a drawing of one food, language or custom from each side of the border. At the end they can find all three on any map and say one way life is different next door.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the three places",
+     "do": [
+      "On an atlas or wall map, find your country, a country that touches it and the nearest ocean",
+      "Find the same three on a different map or globe"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Trace or draw the two countries and the ocean on a big sheet and label them",
+      "Read a library book about the neighboring country with a grown-up"
+     ]
+    },
+    {
+     "name": "Add the differences",
+     "do": [
+      "Draw one food, word or custom from each country on its side of the map",
+      "Show the map to a family member and explain one way life is different next door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-head-1",
+      "international-relations-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-3",
+   "name": "Polite Question Notebook",
+   "summary": "For a few weeks, each time the learner meets a food, festival or custom that is new to them, at school, at a friend's house or in a book, they ask one polite question about it and write the answer in a small notebook. At the end the notebook holds a collection of real answers and no jokes at anyone's expense.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice the questions",
+     "do": [
+      "With a grown-up, make a list of kind ways to ask, such as what is it called and when do you have it",
+      "Talk about why laughing at a food or custom hurts people's feelings"
+     ]
+    },
+    {
+     "name": "Ask and write",
+     "do": [
+      "When you meet something new, ask one polite question about it",
+      "Write or draw what you learned in your notebook the same day",
+      "Fill at least four pages over the weeks"
+     ]
+    },
+    {
+     "name": "Share the notebook",
+     "do": [
+      "Read two pages to your family",
+      "Explain one custom from another country and how it is different from yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-heart-1",
+      "international-relations-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-4",
+   "name": "The Talk-It-Out Spot",
+   "summary": "The learner sets up a talk-it-out spot at home, such as two cushions on the floor, and learns three steps for a quarrel: each person says what happened, each says what they want, and together they pick a fix. They use it on real quarrels with an adult nearby until they can do it three times.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Practice the three steps with a grown-up using a made-up quarrel between two toys",
+      "Make a small card with the three steps drawn on it"
+     ]
+    },
+    {
+     "name": "Set up the spot",
+     "do": [
+      "Choose a quiet place and set out two cushions or chairs",
+      "Put the step card where both people can see it"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Next time you quarrel with a sibling or friend, ask them to come to the spot with an adult nearby",
+      "Talk it through all three steps and agree a fix",
+      "Do it three times and tell a grown-up which fix worked best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-010-2",
+   "name": "Ambassador for a Day",
+   "summary": "The learner learns the capital of their country, the title of its leader and what an ambassador does, then plays ambassador at home: a family member runs a made-up country in another room, and the learner carries a message from their own country and answers questions about it. At the end they can explain the job in their own words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the facts",
+     "do": [
+      "Find your country's capital on a map and write its name",
+      "Find out the title of your country's leader, such as president or prime minister"
+     ]
+    },
+    {
+     "name": "Learn the job",
+     "do": [
+      "Read a library book or article with a parent about what an ambassador does",
+      "Write three things an ambassador does for their country"
+     ]
+    },
+    {
+     "name": "Play the visit",
+     "do": [
+      "Write a short, friendly message from your country to the made-up country",
+      "Deliver it to the family member playing that country's leader and answer their questions about your capital and leader",
+      "Afterwards, explain to them who an ambassador speaks for and where they work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 10,
+     "can_dos": [
+      "international-relations-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-010-3",
+   "name": "World News Pin Map",
+   "summary": "Once a week for a season, the learner and a parent find one news story about another country, the learner tells the family what happened, where and who was involved, and pins a note on a wall map. At the end the map shows a season of the world's news the learner can talk through.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Hang a world map and choose news sources suitable for children",
+      "Agree on one evening a week for the story"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find and tell the story",
+     "do": [
+      "Each week, find a story about another country with your parent",
+      "Write what happened, where and who was involved on a small card",
+      "Tell it to the family at dinner and pin the card on the country"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After the season, count the countries on your map",
+      "Pick your three most interesting stories and retell them to a grown-up from your cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 10,
+     "can_dos": [
+      "international-relations-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-6",
+   "name": "My Country Neighbor Ocean Puzzle",
+   "summary": "Make a big floor puzzle of your country, one neighbor and one ocean, and put it together while saying each name.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace the map",
+     "do": [
+      "Draw the three shapes large on cardboard, with help from an atlas",
+      "Cut them into pieces bigger than a fist"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Color",
+     "do": [
+      "Paint the ocean blue and give each country its own color",
+      "Draw a house where you live"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put the pieces together on the floor",
+      "Walk your fingers from home over the border and then into the ocean"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Mix the pieces up and build it again",
+      "Point to all three on a real globe with no hints"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-005-7",
+   "name": "Breakfast in Another Language",
+   "summary": "Visit a family or relative you already know who grew up in another country, and learn how morning starts there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Ask the family for a good time and check food allergies",
+      "Practice one kind question, such as \"how do you eat this\""
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Learn to say good morning in their language",
+      "Watch how breakfast is set out and what people do first"
+     ]
+    },
+    {
+     "name": "Taste or look",
+     "do": [
+      "Try a small bite if you wish, or say \"no, thank you\" kindly",
+      "Ask before you touch anything new"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell someone at home one word, one food and one custom you learned",
+      "Say thank you to the family in their language"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 5,
+     "can_dos": [
+      "international-relations-05-head-2",
+      "international-relations-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-015-6",
+   "name": "Trade Swap With Two Islands",
+   "summary": "Play two islands with different goods for ten rounds, half of them alone and half trading, and show with numbers why countries trade.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give one island plenty of paper fish and little wood, and the other the reverse",
+      "Write what each needs every round"
+     ]
+    },
+    {
+     "name": "Play apart",
+     "do": [
+      "Make do with only your own goods for five rounds",
+      "Count what runs short and what goes to waste"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Agree on a swap rate and play five more",
+      "Then have a storm cut the route for a round and see what happens"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare the two counts",
+      "Explain two reasons to trade and one risk of needing a partner for everything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 15,
+     "can_dos": [
+      "international-relations-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-015-7",
+   "name": "Banana to Bowl Route Map",
+   "summary": "Find where three things in your kitchen or closet were made and draw the likely journey of one of them to your door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Read the \"made in\" or \"product of\" line on three items",
+      "Notice when a label says packed in one place and grown in another"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put a dot on a world map for each",
+      "Measure the distance home with string and the map scale"
+     ]
+    },
+    {
+     "name": "Draw the route",
+     "do": [
+      "Choose farm or factory, port, ship or plane, warehouse and shop",
+      "Look up which sea or canal it would likely cross and mark guesses with a dotted line"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell the journey to your family",
+      "Say which parts you know from the label and which you worked out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 15,
+     "can_dos": [
+      "international-relations-15-hands-1",
+      "international-relations-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-015-8",
+   "name": "Culture Share Fact Check",
+   "summary": "Give a five-minute talk about one custom from another culture after checking it with a person, a book and a video.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick something people still do, such as the Japanese tea gathering or Day of the Dead",
+      "Write what you think you know"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare three sources and mark where they disagree",
+      "Ask someone from that culture whom your family knows what outsiders get wrong"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Say \"many families\" and not \"they all\"",
+      "Use the real names of things, and do not wear or copy anything sacred"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Talk to your class, club or family and take questions",
+      "Correct one thing you said if you learn it was off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 15,
+     "can_dos": [
+      "international-relations-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-015-9",
+   "name": "Ten Helpers of the UN",
+   "summary": "Learn one United Nations body or agency a day for ten days, until you can match each to a problem it works on for children.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write one card a day, such as UNICEF, the World Health Organization or the UN refugee agency",
+      "Draw a picture clue on the back"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Write ten problems, such as \"a new vaccine is needed in many places\"",
+      "Pair them with cards and say why"
+     ]
+    },
+    {
+     "name": "Find the limit",
+     "do": [
+      "Ask an adult to help you learn why the UN cannot make laws for your town",
+      "Write it in your own words"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have someone read the problems in a new order",
+      "Name the helper for at least eight and tell one thing it does for children"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 15,
+     "can_dos": [
+      "international-relations-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-6",
+   "name": "Six Week Story Timeline",
+   "summary": "Follow one international story for six weeks in two reliable outlets from different countries and keep a dated, sourced timeline.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a story that moves, such as a river dispute or a peace talk",
+      "Pick two outlets known for correcting mistakes, based in different countries"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Add entries twice a week with date, event, outlet and headline",
+      "Mark each as reported fact, claim or opinion"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Once a week lay both versions side by side",
+      "Note what one left out, such as a number or a voice"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain the story to a parent in three minutes from the timeline",
+      "Name one early report that later changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-7",
+   "name": "Where the Agency Stops",
+   "summary": "Draw a \"can, can ask, cannot\" chart for one UN body and test it on a real event.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the job",
+     "do": [
+      "Choose a body such as UNICEF, the UN refugee agency or the organ with five permanent members",
+      "Read its own description of its powers"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put ten actions in the columns, such as send food, enter without the government's yes, order a ceasefire or tax a country",
+      "Mark the line in the source that settles each one"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Take one real crisis and mark what the body did, what it needed permission for and what it did not do",
+      "Find where a veto or missing money stopped it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a teacher name an action not on your chart",
+      "Place it and give the reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-8",
+   "name": "One Goal Many Neighbors",
+   "summary": "Take one Sustainable Development Goal and show, with a real shared river, sea or disease, why no country can meet it alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Read the short text of the goal and two of its targets",
+      "Put them in words a ten-year-old would use"
+     ]
+    },
+    {
+     "name": "Find the link",
+     "do": [
+      "Choose a case, such as the Mekong, the ozone layer or polio",
+      "Draw arrows for what crosses each border"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Write what three countries must each do and what happens if one does not",
+      "Find one number that tracks progress"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the drawing to a class or family",
+      "Answer \"why should we pay for someone else's part\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-9",
+   "name": "Water for Two Villages Talks",
+   "summary": "Negotiate a pretend water deal against a friend, using needs and trades instead of splitting everything in half.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the secret cards",
+     "do": [
+      "Give each side one thing it must have, one thing it wants and one thing it could easily give up",
+      "Make one of the needs different from what the other side will guess"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write your need and your best move if talks fail",
+      "Guess the other side's need"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask two questions before you offer anything",
+      "Propose a trade such as \"you get the dry season water and we get the road repairs\""
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Write the deal and compare the secret cards",
+      "See whether each side got its must-have, then play again with the roles switched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-10",
+   "name": "Three Things I Had Wrong",
+   "summary": "Write down what you believe about one country, check it over three weeks and correct at least three ideas with evidence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Guess first",
+     "do": [
+      "Write ten beliefs about homes, food, weather, school and jobs",
+      "Rate how sure you are of each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Use an atlas, official statistics and something made by people from there, such as a film or a local newspaper in English",
+      "Note who made each one"
+     ]
+    },
+    {
+     "name": "Trace the mistake",
+     "do": [
+      "Ask where each wrong idea came from, such as one movie or one news photo",
+      "Write what that source left out"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell someone your before and after for three ideas",
+      "Say how sure you are now and what you still do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-025-11",
+   "name": "Consulate or World Affairs Day",
+   "summary": "Go to a public open day, exhibit or talk at a consulate, university or cultural center and bring back two answered questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Pick an event open to the public and go together",
+      "Read the host country's place on the map and one thing in the news about it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Prepare one question about what the office does all day and one about a goal it shares with your country",
+      "Write the answers down"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Look at how the country presents itself",
+      "Note one topic nobody mentioned"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell your family what the office can and cannot do for a traveler or a citizen",
+      "Check one claim you heard in a second source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 25,
+     "can_dos": [
+      "international-relations-25-head-1",
+      "international-relations-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-030-6",
+   "name": "One Page Position Paper",
+   "summary": "Research an assigned country's stand on a world issue from its own statements and fit it on one sourced page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Go to the source",
+     "do": [
+      "Find its General Assembly speeches, foreign ministry page and past votes",
+      "Note the date of each statement"
+     ]
+    },
+    {
+     "name": "Read between",
+     "do": [
+      "List its neighbors, trade and past treaties that explain the stand",
+      "Mark where its votes and speeches do not match"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the issue, what the country has done and what it proposes, in three short parts",
+      "Cite each claim and leave \"I think\" out"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a teacher cover the country's name and guess it from the page",
+      "Fix any line that sounds like you and not the country"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 30,
+     "can_dos": [
+      "international-relations-30-hands-1",
+      "international-relations-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-030-7",
+   "name": "Sixty Second Floor Speech",
+   "summary": "Practice an opening speech in role until you can give it in one minute from a note card and answer a question it invites.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Open with a fact or a story",
+      "State the country's stand and end with one proposal delegates can join"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Time ten runs",
+      "Mark breaths, slow the numbers and look up at the end of each sentence"
+     ]
+    },
+    {
+     "name": "Take questions",
+     "do": [
+      "Have someone ask the awkward one about the country's record",
+      "Answer truthfully in the country's voice and yield on time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give the speech to a small group and take two questions",
+      "Then step out of role and say in a sentence what you believe yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 30,
+     "can_dos": [
+      "international-relations-30-hands-2",
+      "international-relations-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-030-8",
+   "name": "Treaty From Table to Law",
+   "summary": "Follow one real treaty from first talks to entry into force and draw where it could have died at each step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take the Ottawa landmine treaty, the Montreal Protocol or the Paris Agreement",
+      "Find the signing date and the date it took effect"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Mark talks, adopted text, signature, ratification at home and the number of ratifications needed",
+      "Note any reservations"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set it next to one General Assembly resolution",
+      "Write what each can require of a country and what it can only urge"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain to a parent why a country can sign and still not be bound",
+      "Name one country that did just that"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 30,
+     "can_dos": [
+      "international-relations-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-030-10",
+   "name": "Second Chair for a New Delegate",
+   "summary": "Prepare a first-time delegate for a school or club conference from placard to closing motion.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Ask what worries them most",
+      "Explain moderated and unmoderated debate, motions, points and working papers in ten minutes"
+     ]
+    },
+    {
+     "name": "Work together",
+     "do": [
+      "Show them how to find an official statement and let them write the paper",
+      "Ask questions in the margin and do not rewrite it"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run a mock committee with four friends",
+      "Practice a motion, a yield and a polite no to a bloc that asks too much"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "With the adviser present, watch their first speech from the back",
+      "Ask them afterward which help mattered and what they had to learn alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 30,
+     "can_dos": [
+      "international-relations-30-hands-1",
+      "international-relations-30-hands-2",
+      "international-relations-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-6",
+   "name": "Three Lenses One Event",
+   "summary": "Explain the end of the Cold War three times, as a realist, a liberal and a constructivist would, with evidence each would choose.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the lenses",
+     "do": [
+      "Write one sentence on what each thinks drives states, such as power, institutions and trade, or ideas and identity",
+      "Note one scholar for each, such as Waltz, Keohane or Wendt"
+     ]
+    },
+    {
+     "name": "Sort evidence",
+     "do": [
+      "Gather ten facts, such as Soviet spending, the Helsinki Accords and Gorbachev's \"new thinking\"",
+      "Give each to the lens that would use it first"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make three one-paragraph explanations",
+      "Mark the fact that each has trouble with"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give the paragraphs unlabeled to a teacher",
+      "Have them name the lens and tell you which you made too weak"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-7",
+   "name": "Peace Agreement From Causes to Aftermath",
+   "summary": "Trace one settled war from its causes to ten years after the agreement, using at least three primary sources.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a case with open records, such as Dayton, the Good Friday Agreement or Camp David",
+      "Read the agreement itself and not only about it"
+     ]
+    },
+    {
+     "name": "Build the timeline",
+     "do": [
+      "Separate long-term causes, triggers and turning points",
+      "Tie each to a source and mark it primary or secondary"
+     ]
+    },
+    {
+     "name": "Weigh the sources",
+     "do": [
+      "Compare a leader's memoir with a newspaper of the day",
+      "Write who wanted to be seen how"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain which clause mattered most and which was never carried out",
+      "Answer whether the outcome dealt with the first cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-8",
+   "name": "Who Made This Number",
+   "summary": "Take apart one chart a week on trade, aid, migration or arms spending and write what it shows, hides and rests on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the frame",
+     "do": [
+      "Write the unit, years, source and whether it is a total, a share or per person",
+      "Check whether the axis starts at zero"
+     ]
+    },
+    {
+     "name": "Turn it around",
+     "do": [
+      "Redraw it per person or adjusted for inflation",
+      "See whether the ranking of countries changes"
+     ]
+    },
+    {
+     "name": "Ask who counted",
+     "do": [
+      "Find how the producer defines the thing, such as \"migrant\" and \"refugee\" or \"aid\" and \"loan\"",
+      "Note who is missing"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain one chart to a friend in two true sentences that point different ways",
+      "Say which one you would put in a headline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-9",
+   "name": "Viral Claim Desk",
+   "summary": "Be the family or club fact desk for two weeks and return a short, sourced verdict on every foreign news claim people send you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take requests",
+     "do": [
+      "Collect at least six claims from people you know",
+      "Write the exact words, the date and where they saw it"
+     ]
+    },
+    {
+     "name": "Leave the page",
+     "do": [
+      "Open other tabs to see what reliable outlets and people in that country say",
+      "Run a reverse image search and check the place, season and signs"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write true, false, missing context or not yet known",
+      "Give two links and say how sure you are"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell each person kindly what you found",
+      "Go back to one \"not yet known\" after a week and update it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-10",
+   "name": "Steelman Debate Sign-Off",
+   "summary": "Draw a view on an international question you dislike and state it so well that someone who holds it says \"yes, that is it\".",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Have a mentor assign the side, such as for or against sanctions, foreign bases or open borders",
+      "Write your own view first and put it away"
+     ]
+    },
+    {
+     "name": "Read its best friends",
+     "do": [
+      "Use two serious writers who hold it",
+      "List the values and facts it rests on, not the ones its critics give"
+     ]
+    },
+    {
+     "name": "State it",
+     "do": [
+      "Speak for three minutes with no wink and no weak example",
+      "Answer two objections as a supporter would"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have someone who holds the view score you",
+      "Fix what they say you missed and tell them one point that moved you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-heart-1",
+      "international-relations-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-040-11",
+   "name": "Archive or Monument Reading Day",
+   "summary": "Go to an archive, war memorial or history museum and test one familiar story about a war against an original document.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Go with an adult if you are under 18",
+      "Write the story as most people tell it and ask the staff ahead for a letter, map or order that touches it"
+     ]
+    },
+    {
+     "name": "Read the original",
+     "do": [
+      "Note the date, writer, audience and what the writer could not have known",
+      "Copy one line exactly"
+     ]
+    },
+    {
+     "name": "Read the monument",
+     "do": [
+      "Ask who paid for it, when and whose names are missing",
+      "Compare its words with those of the document"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Rewrite the familiar story in five sentences",
+      "Mark what the document confirmed, changed or left open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 40,
+     "can_dos": [
+      "international-relations-40-head-2",
+      "international-relations-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-6",
+   "name": "Method Match Clinic",
+   "summary": "Match six research questions to methods and defend each choice to a researcher who offers a cheaper one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write six questions, such as why one ceasefire held or whether aid changes trust",
+      "Say whether each asks how many, why or how"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Choose process tracing, paired comparison, survey or panel data",
+      "Name the evidence that would prove you wrong"
+     ]
+    },
+    {
+     "name": "Look for traps",
+     "do": [
+      "Check for picking cases by their outcome, small samples and mixing up cause and correlation",
+      "Write what each design cannot say"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend two choices in depth",
+      "Change one after hearing the researcher and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-7",
+   "name": "Three Doors One Decision",
+   "summary": "Trace how one emergency was handled by a foreign ministry, an international organization and a relief group, and where each waited on another.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take an earthquake, epidemic or evacuation with published after-action reports",
+      "List dates for warning, decision, money and arrival"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Mark who could decide, who paid and who had access",
+      "Add host-government consent and donor rules"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask someone who has worked in one of the three what the report leaves out",
+      "Get their yes on how you use it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the chart to a supervisor",
+      "Name the one dependency that cost the most days and a change that could shorten it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-8",
+   "name": "Light Edit Policy Brief",
+   "summary": "Write a policy brief that a supervisor sends on with only light edits, and learn from every mark they make.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask who will read it, what they must decide and what has already been tried",
+      "Read two past briefs for house style"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the judgment first and the evidence second",
+      "Keep to the length and date each fact"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Trace each number to its first source",
+      "Have a colleague read only the headings and tell you the argument"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Count the supervisor's changes and sort them into fact, logic and style",
+      "Bring the count down on the next brief"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-9",
+   "name": "Morning Press Summary",
+   "summary": "Produce a daily half-page summary of the local-language press for three weeks, to a standard your supervisor accepts without checking.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose sources",
+     "do": [
+      "Cover state, private and opposition outlets",
+      "Note owner and slant in a standing key"
+     ]
+    },
+    {
+     "name": "Select",
+     "do": [
+      "Pick five items by what your office works on",
+      "Separate what was reported from what the paper wants readers to think"
+     ]
+    },
+    {
+     "name": "Translate with care",
+     "do": [
+      "Keep loaded words in the original with a gloss",
+      "Mark any passage you are unsure of"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a native speaker check three days against the articles",
+      "Log errors of meaning and of tone, and fix the pattern"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-10",
+   "name": "Need to Know Drill",
+   "summary": "Practice twelve awkward requests for sensitive information until you can decline each one politely and record it by the rules.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Read the employer's handling policy",
+      "List the markings, storage, travel and personal phone rules that apply to you"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague play a friendly journalist, a former boss, a curious relative and a partner agency",
+      "Decline without hinting"
+     ]
+    },
+    {
+     "name": "Look at your trail",
+     "do": [
+      "Check your desk, screen, calendar and social posts for what they give away",
+      "Fix three"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk the security or records officer through two cases",
+      "Report any slip at once in the way the policy says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-070-11",
+   "name": "Public Hearing Cable",
+   "summary": "Attend a public hearing, open briefing or annual meeting of an international body and write the note your office would want.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the agenda and the last meeting's record",
+      "Mark the two items where members disagree"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note who speaks first, who speaks for a group and what is said in the corridor openly",
+      "Quote exactly and mark paraphrase"
+     ]
+    },
+    {
+     "name": "Write the same day",
+     "do": [
+      "Give what was decided, what was put off and what to watch",
+      "Keep opinion in its own paragraph"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare with the official record when it is out",
+      "Explain one difference to your supervisor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 70,
+     "can_dos": [
+      "international-relations-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-080-6",
+   "name": "Key Judgments Page",
+   "summary": "Write a two-page assessment of a developing situation with key judgments, confidence levels and signs that would change your mind.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask one question",
+     "do": [
+      "Set the time frame and what the reader must decide",
+      "List three rival explanations"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Line the evidence up against each explanation and look for what rules one out",
+      "Mark single-source and secondhand reports"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Give likelihood in fixed words with a number range and give confidence separately",
+      "State the key assumption"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a colleague argue the rival case",
+      "Log the forecast and score it when the date arrives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 80,
+     "can_dos": [
+      "international-relations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-080-7",
+   "name": "Border Crisis Tabletop",
+   "summary": "Design and run a half-day crisis simulation for a class, ministry course or relief team, with a debrief longer than the last round.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the aim",
+     "do": [
+      "Write what players should learn to do",
+      "Choose a fictional place with real pressures"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write role briefs with public goals, private limits and one wrong belief each",
+      "Prepare timed updates and a map"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Keep the clock and answer only what the role would know",
+      "Stop any play that turns personal"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Debrief on decisions, information and feelings",
+      "Have three players name what they will do differently at work, and change one brief"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 80,
+     "can_dos": [
+      "international-relations-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-080-8",
+   "name": "Machine Translation Error Log",
+   "summary": "Check AI-drafted summaries of foreign sources against the originals each week and publish an error log your office learns from.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Take ten items a week across languages and topics",
+      "Read the original first so the draft does not steer you"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Look for dropped negatives, wrong subjects, softened threats, idioms and made-up quotations",
+      "Note whose voice the summary left out"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Fix before use and grade each error by the harm it could do",
+      "Tell users about any that already went out"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Chart errors by language and type",
+      "Recommend where the tool may help, where it needs a second reader and where it may not be used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 80,
+     "can_dos": [
+      "international-relations-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-080-9",
+   "name": "Delegation Book and Record",
+   "summary": "Prepare a delegation for one meeting and write the record that both sides would recognize as true.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the book",
+     "do": [
+      "Put in aims, the other side's aims, biographies, red lines and three points for each topic",
+      "Keep it short enough to read in the car"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Play the other side for your principal",
+      "Add the question they stumbled on"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write who said what on each point during the meeting",
+      "Read agreed actions back before people stand up"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Circulate the record within a day marked by the rules",
+      "Check each action with its owner and correct any wording the other side disputes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 80,
+     "can_dos": [
+      "international-relations-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-080-10",
+   "name": "Unwelcome News Briefing",
+   "summary": "Deliver an assessment that a favored policy is not working, first to a skeptical mentor and then in the form your office would use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prove it",
+     "do": [
+      "Gather the policy's own goals and measures",
+      "Show what the evidence says and where it is thin"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Put the conclusion in the first sentence",
+      "Cut \"somewhat\" and \"arguably\" if they are there only for comfort"
+     ]
+    },
+    {
+     "name": "Hold steady",
+     "do": [
+      "Let the mentor push with rank, charm and impatience",
+      "Change your view for a fact and for nothing else"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask the mentor to repeat your main point and confidence level",
+      "Write what you would do if told to leave it out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 80,
+     "can_dos": [
+      "international-relations-80-heart-1",
+      "international-relations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-6",
+   "name": "Regional Forecast With Odds",
+   "summary": "Write a deep regional brief that forecasts how one policy change would move politics, trade and security, with odds and dates.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ground it",
+     "do": [
+      "Cover elites, budget, trade routes, armed forces and the history people there argue from",
+      "Use local sources and two languages where you can"
+     ]
+    },
+    {
+     "name": "Trace effects",
+     "do": [
+      "Follow the change through first, second and third steps",
+      "Mark where another power could reverse it"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Give at least eight dated, checkable predictions with a percent for each",
+      "Name the three uncertainties that matter most"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend it to a regional specialist",
+      "Score the predictions with a Brier score when they fall due and write what you overrated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-7",
+   "name": "Clause Stress Table",
+   "summary": "Draft agreement text and test each clause against every party's interests, law and ability to carry it out before anyone sees it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List interests",
+     "do": [
+      "Write each party's must-have, legal limit and audience at home",
+      "Check constitutions, prior treaties and sanctions in force"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write plain operative duties with who, what, by when and how verified",
+      "Use brackets for open points and one term for one thing"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Ask how each party could obey the words and break the purpose",
+      "Repair vague triggers, missing definitions and silent annexes"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk a treaty lawyer and someone playing each party through the table",
+      "Count the brackets left and say what trade would close each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-8",
+   "name": "Four Minute Principal Brief",
+   "summary": "Brief a senior colleague on a new, complex question every week in four minutes, then take ten minutes of hard questions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Cut to the decision",
+     "do": [
+      "Open with what must be decided and by when",
+      "Give three options with the risk of each and your pick"
+     ]
+    },
+    {
+     "name": "Prepare the back pocket",
+     "do": [
+      "Write the fifteen questions you hope not to hear",
+      "Carry one map or number for each main point"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Use no slides",
+      "Say \"we do not know\" and what would tell you"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the listener write the options and risks from memory",
+      "Close the gap between their note and yours the next week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-9",
+   "name": "No Unverified Output Gate",
+   "summary": "Set up a team's checks on AI monitoring and analysis tools so that nothing machine-made reaches a decision-maker unread by a person.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map the flow",
+     "do": [
+      "Trace how a machine alert or summary travels to the final page",
+      "Mark each point where nobody looks at the original"
+     ]
+    },
+    {
+     "name": "Set gates",
+     "do": [
+      "Require a source link, a second reader for key claims and a label on machine-made text",
+      "Bar sensitive material from tools not cleared for it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Slip in planted errors, such as a false quotation, a doctored picture and a mistranslated threat",
+      "Tell the team beforehand that tests will come"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report the share caught and how fast",
+      "Tighten the weakest gate and brief leaders on what the tools still miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-10",
+   "name": "Same Words to Both Rooms",
+   "summary": "Shuttle between two parties in a simulated dispute and be judged by both on even treatment, accuracy and kept confidences.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Tell each side the same ground rules",
+      "Agree on what may be carried across and what stays in the room"
+     ]
+    },
+    {
+     "name": "Shuttle",
+     "do": [
+      "Hold three rounds",
+      "Restate each side's view until they say it is right, and ask leave before passing on an offer"
+     ]
+    },
+    {
+     "name": "Watch yourself",
+     "do": [
+      "Keep a private log of time, tone and favors given to each",
+      "Correct any tilt in the next round"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the two sides compare what you told them",
+      "Accept their joint judgment and name one confidence you nearly broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-heart-1",
+      "international-relations-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-090-11",
+   "name": "Track Two Listening Visit",
+   "summary": "Join an organized dialogue or civil society forum on a region you follow and bring back what officials are not hearing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Go through a recognized host with your employer's permission, and only where travel advice allows",
+      "Learn who funds it and who stayed away"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Meet people from different sides on equal terms",
+      "Tell each who you are and how notes will be used"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare what you heard with official statements and data",
+      "Protect names by agreed rules such as Chatham House"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Write a two-page note with three missed concerns",
+      "Have a participant from each side confirm that you described them accurately"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 90,
+     "can_dos": [
+      "international-relations-90-head-1",
+      "international-relations-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-100-7",
+   "name": "Capstone Method Defense",
+   "summary": "Defend a capstone or thesis on an international question before a committee, with a method that could have proved you wrong.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "State the question, rival explanations and what evidence would sink your own",
+      "File the case selection and coding rules before you look at results"
+     ]
+    },
+    {
+     "name": "Do the work",
+     "do": [
+      "Get ethics approval for interviews",
+      "Keep a trail from each claim to its document, data row or transcript"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "State confidence finding by finding",
+      "Run a second test or a harder case"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Answer the committee without stretching",
+      "Hand over data and notes so that another scholar can check a main result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 100,
+     "can_dos": [
+      "international-relations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-100-8",
+   "name": "Will This Agreement Hold",
+   "summary": "Write a judgment on a proposed policy or peace text that says clause by clause where it will hold, where it will fail and for whom.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather five eyes",
+     "do": [
+      "Test it as a security planner, an economist, a lawyer, a historian and someone raised in that culture",
+      "Note where they clash"
+     ]
+    },
+    {
+     "name": "Look at spoilers",
+     "do": [
+      "Name who loses, what they can do and in which week",
+      "Check money, monitors and the first ninety days"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use three past agreements that resemble it and one that does not",
+      "Weigh effects on civilians in each area"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give a decision-maker the three clauses to change before signing",
+      "Set out what you expect at six months and check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 100,
+     "can_dos": [
+      "international-relations-100-head-2",
+      "international-relations-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-100-9",
+   "name": "Mediation From First Call",
+   "summary": "Carry one real dialogue among several parties, as lead or team member, from preparation to agreement and a year of follow-up.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Map parties, mandate, venue and who speaks for those harmed",
+      "Agree with the host institution on security, confidentiality and when to stop"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Hold separate talks before a joint one",
+      "Set an agenda that all can say yes to and start where a small promise can be kept"
+     ]
+    },
+    {
+     "name": "Bring to text",
+     "do": [
+      "Work from interests to options to language",
+      "Settle monitoring and a way to handle the first breach"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Review at three, six and twelve months with the parties",
+      "Write what held, what broke and what you would do before the first meeting next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 100,
+     "can_dos": [
+      "international-relations-100-hands-1",
+      "international-relations-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-100-10",
+   "name": "Five Cultures One Result",
+   "summary": "Lead a team from several countries and at least two working languages through an international project to a measured result.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start well",
+     "do": [
+      "Ask how each member shows disagreement, sets deadlines and takes credit",
+      "Write shared working rules in both languages"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Agree on the problem with those who live with it",
+      "Set a baseline, a budget and a result that an outsider could measure"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Rotate meeting times and languages",
+      "Send decisions in writing the same day and check understanding with a question, not a nod"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish results against the baseline, misses included",
+      "Have each member rate how decisions were made"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 100,
+     "can_dos": [
+      "international-relations-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-international-relations-100-12",
+   "name": "Desk of Junior Peacebuilders",
+   "summary": "Develop three junior colleagues over a year until each briefs, drafts and sits at the table in their own right.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Watch each write, speak and listen",
+      "Agree on one skill for each quarter"
+     ]
+    },
+    {
+     "name": "Give real chances",
+     "do": [
+      "Let them open a meeting, hold the pen on a clause and brief your superior",
+      "Sit where you cannot rescue them quickly"
+     ]
+    },
+    {
+     "name": "Correct well",
+     "do": [
+      "Mark a draft for judgment before grammar",
+      "Share a mistake of yours that resembles theirs"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare a first and last memo with each",
+      "Put their names on the work and have the people they briefed say what they relied on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "international-relations",
+     "rung": 100,
+     "can_dos": [
+      "international-relations-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

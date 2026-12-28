@@ -1,0 +1,723 @@
+{
+ "ladder": "materials-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-materials-engineering-010-4",
+   "name": "Surprise Result Page",
+   "summary": "The tester looks for a result that proves their guess wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess and test",
+     "do": [
+      "Rank four fabrics or papers for one job",
+      "Treat each the same",
+      "Repeat three times"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Circle the surprise",
+      "Say what you now think"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 10,
+     "can_dos": [
+      "materials-engineering-10-heart-1",
+      "materials-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-000-3",
+   "name": "Material of the day",
+   "summary": "Every day for two weeks the learner picks one thing at home, says what it is made of and why, such as a metal spoon that does not melt in hot soup. At the end there is a wall list of fourteen things and their materials.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the wall list",
+     "do": [
+      "Put a big sheet on the wall with three columns: the thing, its material, why",
+      "Choose the first thing at breakfast and fill in its row with a parent's help"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Add one new thing every day for two weeks",
+      "Try to find at least one thing made of each: wood, metal, plastic, glass, fabric and clay"
+     ]
+    },
+    {
+     "name": "Show the list",
+     "do": [
+      "Read the list to the family",
+      "Pick one thing and say what would go wrong if it were made of something else, such as a paper coat in the rain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-000-4",
+   "name": "Stop, hands back, tell",
+   "summary": "The learner learns a three-step rule for anything broken, sharp or hot (stop, hands back, tell an adult) by sorting picture cards, then shows over two weeks that they use it for real. From then on a parent trusts them to follow it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Say the rule with a parent: stop, hands back, tell an adult",
+      "Sort picture cards or drawings into safe to touch and stop and tell, such as a broken glass, a hot pan, a knife and a teddy"
+     ]
+    },
+    {
+     "name": "Show it for real",
+     "do": [
+      "For two weeks, whenever you see something broken, sharp or hot, stop, keep your hands back and tell an adult",
+      "Talk with a parent about each time and agree that the rule is now yours to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-000-5",
+   "name": "Why the spoon is metal",
+   "summary": "The learner makes a small picture book of six everyday things, each page showing what the thing is made of and why that material is right for it. At the end the book is read to a younger child or a grandparent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and find out",
+     "do": [
+      "Pick six things, such as a spoon, a window, a coat, a mug, a chair and a ball",
+      "Say or find out what each is made of, with a parent's help or a library book about materials"
+     ]
+    },
+    {
+     "name": "Make the pages",
+     "do": [
+      "Draw one thing per page and write or tell a parent the material and the reason",
+      "Staple or tie the pages into a book with a cover"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "Read the book to a younger child, a grandparent or the family",
+      "Answer one question about why something is made the way it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-010-1",
+   "name": "A fair test every week",
+   "summary": "For three weeks the learner runs one fair test each week in a lab notebook, such as which paper towel soaks up most water, which fabric keeps an ice cube from melting longest, or which tape holds most weight. Each test changes only one thing, and each page records at least one surprise.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Make a page layout: question, my guess, what I change, what I keep the same, results, surprise",
+      "Choose three questions, each comparing three or more materials"
+     ]
+    },
+    {
+     "name": "Run the three tests",
+     "do": [
+      "Run one test each week, changing only the material and keeping amounts, sizes and times the same",
+      "Repeat each test at least twice and write every result down",
+      "Write down any result that surprised you, even when it shows your guess was wrong"
+     ]
+    },
+    {
+     "name": "Show the notebook",
+     "do": [
+      "Show a parent the three pages and point to what you kept the same in each",
+      "Read out your biggest surprise and what you think explains it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 10,
+     "can_dos": [
+      "materials-engineering-10-hands-1",
+      "materials-engineering-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-010-3",
+   "name": "Test it for a neighbor",
+   "summary": "The learner asks a grandparent or neighbor about a real choice between materials, such as which cloth makes the best dish rag or which bag carries most without tearing, and runs a fair test of three options for them. At the end the person gets a one-page answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the question",
+     "do": [
+      "With a parent, ask a grandparent or neighbor if there is a material choice they would like tested",
+      "Agree on three options to compare and what counts as best"
+     ]
+    },
+    {
+     "name": "Run the fair test",
+     "do": [
+      "Write down what you will keep the same, such as the amount of water or the weight in the bag",
+      "Test all three options the same way, twice each, and record the results"
+     ]
+    },
+    {
+     "name": "Hand over the answer",
+     "do": [
+      "Make a one-page sheet with a simple table and your recommendation",
+      "Give it to the person and explain how you kept the test fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 10,
+     "can_dos": [
+      "materials-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-020-1",
+   "name": "Papier-mâché against plain paper",
+   "summary": "The learner makes matching strips of plain layered paper and of paper reinforced with string or straws, using flour-and-water paste, and load-tests both. At the end there is a results table showing what the reinforcement changed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the samples",
+     "do": [
+      "Mix flour-and-water paste and make three strips of layered paper the same size",
+      "Make three more strips the same way but with string or straws laid between the layers",
+      "Let all six dry fully"
+     ]
+    },
+    {
+     "name": "Test them",
+     "do": [
+      "Bridge each strip between two stacks of books and load the middle with coins until it bends a set amount or breaks",
+      "Record the load for each strip in a table"
+     ]
+    },
+    {
+     "name": "Explain the composite",
+     "do": [
+      "Show a parent or mentor the table and the broken strips",
+      "Explain what the string or straws did, and name one real thing built the same way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 20,
+     "can_dos": [
+      "materials-engineering-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-020-3",
+   "name": "Pick the material for a fix",
+   "summary": "A family member has a real small need, such as a phone stand, a drawer liner or a lunch box divider. The learner lists what the product needs, tests two candidate materials against those needs, and makes the one that wins.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask a family member what small thing they need and agree what it must do",
+      "Write the needs as a list, such as stiff enough to hold a phone, light, washable"
+     ]
+    },
+    {
+     "name": "Test two candidates",
+     "do": [
+      "Pick two materials you have, such as thick card and a plastic tub lid",
+      "Test each against the list, such as bending it, loading it and wiping it with water",
+      "Record the results in a table"
+     ]
+    },
+    {
+     "name": "Make it and explain",
+     "do": [
+      "Make the product from the winning material, cutting with scissors and asking an adult to cut anything hard or thick",
+      "Hand it over and explain the choice using words such as stiffness, strength and density"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 20,
+     "can_dos": [
+      "materials-engineering-20-hands-2",
+      "materials-engineering-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-020-5",
+   "name": "Share and compare results",
+   "summary": "The learner presents one of their material tests to a class, club or family group, invites others to share what they found, and writes down where results differed. A mentor watches and, from then on, trusts the learner to run and report material tests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one of your tests and make a short chart of the results",
+      "Practice explaining it using property words such as strength or stiffness"
+     ]
+    },
+    {
+     "name": "Present and listen",
+     "do": [
+      "Present to a class, club or family group with a mentor watching",
+      "Ask the others if anyone has found something different and listen without arguing",
+      "Write down each difference and one reason it might have happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 20,
+     "can_dos": [
+      "materials-engineering-20-heart-1",
+      "materials-engineering-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-000-6",
+   "name": "Pillowcase Material Twins",
+   "summary": "Reach into a pillowcase, feel a big household thing without looking and find another thing in the room made of the same stuff.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill",
+     "do": [
+      "Choose six smooth things larger than your child's fist, such as a wooden spoon, a metal ladle, a plastic cup, a wool hat, a sponge and a cardboard tube",
+      "Leave out glass, magnets, cords and anything small, sharp or heavy",
+      "Stay beside the bag"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Put in one hand",
+      "Say if it is cold, warm, hard, soft or bendy",
+      "Guess wood, metal, plastic or cloth, then pull it out"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Walk with your grown-up to find its twin, such as a wooden spoon and a wooden chair",
+      "Put your hand on both",
+      "Say the name of the stuff"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Hold up the hat and the spoon",
+      "Say why a hat is not made of wood",
+      "Put everything back where it lives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-head-1",
+      "materials-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-020-6",
+   "name": "Strong Is Not Stiff Lineup",
+   "summary": "Build a line of everyday materials that proves strength, stiffness, hardness, toughness and density are five different things.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With an adult, gather clean samples of similar size, such as a wood strip, a plastic ruler, a rubber eraser, a cork, foam and a steel spoon",
+      "Leave out glass and anything that could shatter"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Press a finger on the end of each strip laid over the table edge for stiffness",
+      "Rub pairs together gently to see which one marks the other for hardness",
+      "Weigh each and find its volume for density"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put the same samples in order five times, using a data table from a library book for strength and toughness",
+      "Find one that is high in one list and low in another"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give your family the definition of each word with one high and one low example",
+      "Answer \"Why is a nylon rope strong but floppy?\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 20,
+     "can_dos": [
+      "materials-engineering-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-020-7",
+   "name": "Four Families at the Hardware Store",
+   "summary": "Hunt through a hardware store with a parent for the four material families and defend each choice by the job it does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a page with metals, polymers, ceramics and glasses, and composites",
+      "Write what each is usually good and poor at",
+      "Ask your parent to come along"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Find four products for each family, such as copper pipe, vinyl siding, floor tile and plywood",
+      "Read the labels",
+      "Look only at blades, glass and chemicals, never handle them"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "For each family pick one product and say what would go wrong if it came from another family",
+      "Mark two that mix families, such as reinforced hose"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have a friend or your parent sort your sixteen products without seeing your answers",
+      "Talk through every difference",
+      "Change your page when their evidence is better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 20,
+     "can_dos": [
+      "materials-engineering-20-head-2",
+      "materials-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-100-6",
+   "name": "Coating Trade-Off for the Hot End",
+   "summary": "Write a trade-off study across at least two material families for a demanding part, such as a coated turbine blade, that a design team can decide from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Link",
+     "do": [
+      "Map how processing sets structure, structure sets properties and properties set life",
+      "For a thermal barrier, include the ceramic top coat, bond coat, grown oxide and superalloy beneath"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set conduction, expansion mismatch, sintering, creep, attack by melted dust and repair against each other",
+      "Show at least one gain that worsens another"
+     ]
+    },
+    {
+     "name": "Quantify",
+     "do": [
+      "Draw the non-dominated options with uncertainty",
+      "Mark which data come from coupons and which from service",
+      "Name the failure mode that would come first"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Brief the designers in ten minutes",
+      "Let them change a weight or limit",
+      "State which option you would refuse at any score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 100,
+     "can_dos": [
+      "materials-engineering-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-100-8",
+   "name": "Gate for Machine-Made Materials",
+   "summary": "Write the checks a team must pass before an AI-suggested material gets a day in the laboratory.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Study twenty past suggestions, some that failed",
+      "Sort causes into bad training data, unstable phases, impossible synthesis, wrong structure, toxicity and simple duplicates of known materials"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Require a novelty search, stability against competing phases and a stated uncertainty",
+      "Add a synthesis route and a hazard check",
+      "Name one person who can say no"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run a hidden mix of good, bad and invented entries through it",
+      "Count false passes and good ideas lost",
+      "Time the work"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Train the team on the misses",
+      "Have an outside expert approve the gate",
+      "Set when to retest it as models and data change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 100,
+     "can_dos": [
+      "materials-engineering-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-100-9",
+   "name": "Cradle to Disposal Signature",
+   "summary": "Judge whether you would sign for a material after following it from mine or refinery to disposal, and say no where you must.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Map raw materials, processing, worker exposure, use, wear, fire, repair, recycling and waste",
+      "Name restricted or high-concern substances under the rules where it will be sold"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare with two alternatives by the same functional unit, not per pound",
+      "Show where data are missing or paid for by the seller"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write sign, sign with conditions or refuse",
+      "Put each condition where production and the customer will meet it",
+      "State what would reverse your decision"
+     ]
+    },
+    {
+     "name": "Face them",
+     "do": [
+      "Defend it before a product leader and a health and safety specialist",
+      "Record pressure to soften it",
+      "Keep the signed page with the specification"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 100,
+     "can_dos": [
+      "materials-engineering-100-heart-1",
+      "materials-engineering-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-100-10",
+   "name": "Evidence File for an Implant",
+   "summary": "Lead the desk review that decides whether the evidence for an implant material is strong enough to go to regulators or needs more work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Require",
+     "do": [
+      "With clinical, regulatory and design staff, list needs for strength, fatigue life, corrosion, wear debris, imaging, sterilizing and response of the body",
+      "Name the current standard for each"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Trace every claim to test method, lot, surface finish and sample count",
+      "Check that tested pieces match the finished device after cleaning and sterilizing"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have a surgeon, a toxicologist and a fatigue specialist each argue for the weakest claim",
+      "Separate missing tests from results you dislike"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write go, repeat or stop with reasons",
+      "Set the remaining tests in order",
+      "Obtain approval from the people legally responsible, and claim nothing about patients the data do not show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 100,
+     "can_dos": [
+      "materials-engineering-100-hands-1",
+      "materials-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-materials-engineering-100-11",
+   "name": "Negative Ballot, Better Method",
+   "summary": "Help improve a published test standard by proving where its wording lets two good laboratories get different answers.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Join a standards committee through your employer or institution",
+      "Collect cases where labs disagree",
+      "Trace each to a sentence, a tolerance or a missing step"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Propose a round robin with coded samples and trained labs",
+      "Compute repeatability within labs and reproducibility between them",
+      "Publish outliers and their causes"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft the smallest change that fixes it",
+      "If you vote no on a draft, give the technical reason and replacement text",
+      "Answer others' negatives with data"
+     ]
+    },
+    {
+     "name": "Pass on",
+     "do": [
+      "Bring a newer engineer into the committee and let them present a part",
+      "Follow the item to its published revision",
+      "Teach users what changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "materials-engineering",
+     "rung": 100,
+     "can_dos": [
+      "materials-engineering-100-hands-2",
+      "materials-engineering-100-head-2",
+      "materials-engineering-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

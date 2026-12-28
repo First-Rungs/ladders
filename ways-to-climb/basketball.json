@@ -1,0 +1,1596 @@
+{
+ "ladder": "basketball",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-basketball-070-5",
+   "name": "Film Study Partner",
+   "summary": "The player studies game film each week with a teammate or coach.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch and plan",
+     "do": [
+      "Find two times the other team changed its defense",
+      "Agree what you'll say and do next time"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Use it in practice",
+      "Check the film again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 70,
+     "can_dos": [
+      "basketball-70-head-1",
+      "basketball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-000-6",
+   "name": "Popcorn Bounces With One Hand",
+   "summary": "Grow a one-hand bounce from two in a row to eight, then catch the ball in two hands every time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a junior ball your child can hold on one palm with help, size 3 or 4",
+      "Clear a flat floor or driveway spot away from cars",
+      "Tie their court shoes with them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Stand with feet apart and knees soft",
+      "Push the ball down with your finger pads, not a slap",
+      "Let it come up only to your belly button"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Bounce twice and catch",
+      "Add one bounce when three tries in a row work",
+      "Change hands and start small again"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do eight bounces and a two-hand catch for your family",
+      "Tell them which hand is still learning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 0,
+     "can_dos": [
+      "basketball-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-000-7",
+   "name": "Up to the Rim",
+   "summary": "Throw the ball up from close in until it touches the rim or backboard five times in ten tries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lower it",
+     "do": [
+      "Set an adjustable hoop near its lowest height, or use a sturdy bin on a table",
+      "Check that the base is weighted",
+      "Stand by the pole"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Throw",
+     "do": [
+      "Stand two big steps from the basket",
+      "Bend your knees and push up with both hands",
+      "Look at the front of the rim the whole time"
+     ]
+    },
+    {
+     "name": "Keep the hoop rule",
+     "do": [
+      "Let the ball fall by itself",
+      "Keep your hands off the net, rim and pole",
+      "Tell your parent why a pulled hoop can tip"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Take ten throws",
+      "Put a block in a cup for each one that hits rim or board",
+      "Take one step back when you reach five"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 0,
+     "can_dos": [
+      "basketball-00-hands-2",
+      "basketball-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-000-8",
+   "name": "Whistle Freeze With a Ball",
+   "summary": "Play a family freeze game until you can tuck the ball and stand still before the whistle sound ends.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Give each person a ball and a floor spot two arm-lengths apart",
+      "Choose one whistle blower",
+      "Bounce on go"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Catch the ball when you hear the whistle",
+      "Tuck it on your hip",
+      "Look at the blower with quiet feet"
+     ]
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Play with short and long waits",
+      "Take a turn as the blower",
+      "Line up behind a tape mark between rounds without touching the person ahead"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Do six freezes in a row with no extra bounce",
+      "Put all the balls away with the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 0,
+     "can_dos": [
+      "basketball-00-heart-1",
+      "basketball-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-000-9",
+   "name": "My First Gym Session",
+   "summary": "Go to one beginner session or open gym and stay with the group from the first drill to the last.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Choose a session for your child's age with lowered hoops",
+      "Meet the coach together",
+      "Stay where your child can see you"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Put court shoes, a water bottle and clothes you can jump in into a bag",
+      "Double-knot both laces",
+      "Tell your parent why socks slide on a gym floor"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Hold your ball still when the coach talks",
+      "Wait behind the line for your shot",
+      "Try every drill once, even a hard one"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Tell your parent one thing you did at the hoop",
+      "Show them the freeze the coach used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 0,
+     "can_dos": [
+      "basketball-00-heart-1",
+      "basketball-00-head-1",
+      "basketball-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-005-6",
+   "name": "Court Lines Sidewalk Map",
+   "summary": "Chalk a small basketball court with every main line and use it to call in or out for your family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Visit a real court with an adult",
+      "Walk along the sideline and baseline",
+      "Find the free-throw line and center circle"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Chalk a rectangle on a car-free driveway or playground",
+      "Add the center line, center circle, lane and free-throw line",
+      "Mark where the basket goes"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Let someone roll or bounce a ball near the edge",
+      "Say in or out",
+      "Remember that touching the line means out"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Ask a family member to point to six parts",
+      "Fix any they miss by walking there together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 5,
+     "can_dos": [
+      "basketball-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-005-7",
+   "name": "Down Right, Back Left",
+   "summary": "Walk the full court dribbling with your right hand and come back with your left, reaching both ends in control.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Dribble on the spot with each hand",
+      "Keep the ball beside your foot, not in front of your toes",
+      "Bounce it no higher than your waist"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Go to the free-throw line and back",
+      "Then go to half court",
+      "Then go all the way"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "Have an adult hold up fingers at the far end",
+      "Call the number while you dribble"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk down with one hand and back with the other",
+      "Do it three times without losing the ball"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 5,
+     "can_dos": [
+      "basketball-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-005-9",
+   "name": "Two-Hand Pass Ladder",
+   "summary": "Work with a partner to make and catch twenty chest passes without a drop, moving back one step at a time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set hands",
+     "do": [
+      "Hold the ball at your chest with thumbs behind it",
+      "Step toward your partner",
+      "Push until your thumbs point down"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Show both hands as a target",
+      "Reach toward the ball",
+      "Pull it in to your chest"
+     ]
+    },
+    {
+     "name": "Climb",
+     "do": [
+      "Start four steps apart",
+      "Step back after five clean catches",
+      "Come closer again if the ball gets there on a loop"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Make twenty in a row from a distance you choose",
+      "Tell your partner one thing they did that made the ball easy to catch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 5,
+     "can_dos": [
+      "basketball-05-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-005-10",
+   "name": "Sideline Drink Whistle",
+   "summary": "Run the water breaks at family or team play and practice speaking up early about how your body feels.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "With an adult, name how too hot feels, such as dizzy, sick, headachy or very thirsty",
+      "Practice saying, Coach, I feel dizzy"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Put every bottle in the shade",
+      "Ask an adult to set a timer for about fifteen minutes",
+      "Call water when it rings"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Take a drink yourself first",
+      "Ask each player, how do you feel",
+      "Get the adult right away if someone feels sick or hurt"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run three play times with no missed break",
+      "Act out telling a coach your ankle hurts in the middle of a game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 5,
+     "can_dos": [
+      "basketball-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-005-11",
+   "name": "Mini Three on Three",
+   "summary": "Play a short three-on-three game on a low hoop where every player must touch the ball before a shot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make teams",
+     "do": [
+      "Gather six people of mixed ages",
+      "Choose a half court and a lowered basket",
+      "Agree on the out lines"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Pass with two hands to an open teammate",
+      "Move close before you shoot",
+      "Hand the ball over when it goes out"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Play to five baskets",
+      "Switch one player from each team",
+      "Play again"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Name one pass you caught and one shot you took",
+      "Show the line that caused the most out calls"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 5,
+     "can_dos": [
+      "basketball-05-hands-2",
+      "basketball-05-hands-3",
+      "basketball-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-015-6",
+   "name": "Same Routine Fifty Free Throws",
+   "summary": "Build a free-throw routine you never change and chart fifty shots a week for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Put your shooting-side foot near the middle of the line",
+      "Choose a set number of dribbles and one breath",
+      "Have the coach check your grip, elbow and follow-through"
+     ]
+    },
+    {
+     "name": "Shoot",
+     "do": [
+      "Use the line distance and ball size your program uses",
+      "Take shots in pairs, the way they come in a game",
+      "Hold your follow-through until the ball hits something"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Write makes out of ten and whether misses went short, long, left or right",
+      "Look at the misses every second week with your coach"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone watch twenty shots and count any broken routine",
+      "Reach twenty matching routines, whatever the score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 15,
+     "can_dos": [
+      "basketball-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-015-8",
+   "name": "When in Doubt Card",
+   "summary": "Make a one-page sideline card on concussion and heat illness signs and teach it to your team and their parents.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a parent, use the current head-injury handout your league gives and a health agency's heat page",
+      "Copy the danger signs that mean call 911"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put headache, dizziness, confusion and being slow to answer in the head box",
+      "Put cramps, nausea, faintness and confusion in the heat box",
+      "Add, stop and tell an adult"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask the coach for five minutes",
+      "Act out a player who says I am fine after a head knock",
+      "Have a teammate choose the right move"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask three teammates what sit them out means",
+      "Give the coach a copy for the team bag"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 15,
+     "can_dos": [
+      "basketball-15-head-1",
+      "basketball-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-015-9",
+   "name": "Change Speed Past a Shadow",
+   "summary": "Beat a walking defender with a slow-to-fast change or a crossover while your body shields the ball.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Dribble with the hand farther from the defender",
+      "Keep your other arm bent and still, never pushing",
+      "Stay low as you slow down"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Jog three dribbles, then burst for two",
+      "Cross the ball below your knees in front of you",
+      "Step past the defender's hip"
+     ]
+    },
+    {
+     "name": "Add a shadow",
+     "do": [
+      "Ask a partner to slide with you but not steal",
+      "Start from the wing",
+      "Finish past the free-throw line"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get by in seven of ten turns with no lost ball",
+      "Tell your coach what made the defender lean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 15,
+     "can_dos": [
+      "basketball-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-015-10",
+   "name": "Give It and Go",
+   "summary": "Run the give-and-go with two teammates and show a coach that you cut hard after every pass.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pass",
+     "do": [
+      "Hit a moving teammate with a chest pass ahead of their hands",
+      "Throw a bounce pass that lands about two thirds of the way there",
+      "Step into both"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Take one step away from the basket",
+      "Push off and cut in front of the defender",
+      "Show a hand where you want the ball"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Play the wing-to-top version from both sides",
+      "Fill the empty spot when you do not get the ball",
+      "Add a third passer"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Finish eight of ten give-and-gos without a dropped pass or traveling",
+      "Let the coach call any cut that was a jog"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 15,
+     "can_dos": [
+      "basketball-15-hands-3",
+      "basketball-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-015-11",
+   "name": "Read a Game From the Bleachers",
+   "summary": "Watch one full high school or college game and chart spacing, cuts and how each team handles a hurt player.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Choose a local game and sit high enough to see all ten players",
+      "Bring paper and a clipboard"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Pick one team for a quarter",
+      "Mark each trip as spread or bunched",
+      "Write what happened at the end of it"
+     ]
+    },
+    {
+     "name": "Watch one player",
+     "do": [
+      "Follow a wing without the ball for five minutes",
+      "Count the cuts made after a pass",
+      "Note where they go when the post has the ball"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare points from spread and bunched trips",
+      "Tell your coach one spacing idea to try",
+      "Say how staff checked any player who went down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 15,
+     "can_dos": [
+      "basketball-15-head-2",
+      "basketball-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-070-6",
+   "name": "Timeout Change in Twenty Seconds",
+   "summary": "Spot a defensive change during live play and explain the answer to four teammates before the timeout ends.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Train the eye",
+     "do": [
+      "Watch ten defensive changes on film with the sound off",
+      "Name each within two possessions, such as man to 2-3, switch to drop, or box-and-one",
+      "Write the first clue"
+     ]
+    },
+    {
+     "name": "Build answers",
+     "do": [
+      "With the staff, match one set to each change",
+      "Choose who flashes, who screens and where the ball starts",
+      "Learn the call for each"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "In scrimmage let the coaches change defense without telling you",
+      "Huddle the group and give problem, answer and first pass in twenty seconds",
+      "Run it at once"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get six of eight right",
+      "Ask the least experienced teammate to repeat the plan",
+      "Use it in a game and bring the clip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 70,
+     "can_dos": [
+      "basketball-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-070-7",
+   "name": "First Pro Season Survival Plan",
+   "summary": "Get through a first season in a developmental, minor or overseas league, or its college lead-year equal, with a plan reviewed every month.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the league calendar, roster rules and travel",
+      "Set up housing, health cover, banking and tax advice before you leave",
+      "Learn the coach's terms in the team's own language"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Ask a veteran how pay, treatment and practice habits really work there",
+      "Fix sleep and food for the travel days",
+      "Find one person outside the team to talk to"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Study the league's rule differences, such as a 40-minute game or goaltending on the rim",
+      "Choose one skill that keeps you on the floor",
+      "Get extra work without breaking recovery"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Each month write minutes, health, money and mood",
+      "Settle one problem before it grows",
+      "Finish with a coach's written evaluation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 70,
+     "can_dos": [
+      "basketball-70-hands-1",
+      "basketball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-070-9",
+   "name": "Contract Clause Morning",
+   "summary": "Read a real or model player contract with a qualified adviser and leave with every clause you could not explain marked and answered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read alone first",
+     "do": [
+      "Mark term, guarantee, buyout, bonuses, injury, image rights, housing and termination",
+      "Write what you think each one costs or gives you",
+      "List words you do not know"
+     ]
+    },
+    {
+     "name": "Take advice",
+     "do": [
+      "Meet a sports lawyer or players' association adviser who does not earn from the deal",
+      "Ask how the agent is licensed and paid",
+      "Ask what happens if you are hurt or unpaid"
+     ]
+    },
+    {
+     "name": "Test the offer",
+     "do": [
+      "Add up the worst case after fees, tax and travel",
+      "Confirm any promise is in the written text",
+      "Ask what your eligibility rules say before you sign anything"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain the deal to a family member in five minutes",
+      "Name two changes you asked for and the reason for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 70,
+     "can_dos": [
+      "basketball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-070-10",
+   "name": "Thirty Days of Clean Posts",
+   "summary": "Audit your public accounts and run a month of posts that meet your league, team and sponsor rules.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Audit",
+     "do": [
+      "Read the current policies on media, gambling, endorsements and disclosure",
+      "Review five years of your own posts",
+      "Remove private details such as home, travel times and family schools"
+     ]
+    },
+    {
+     "name": "Set rules",
+     "do": [
+      "Write what you never post, such as injuries, team business and betting talk",
+      "Keep a one-hour wait after any loss",
+      "Turn on two-step sign-in and choose who else may post"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Post on a plan for thirty days",
+      "Label paid posts the way the law and team ask",
+      "Send abuse or betting threats to the team without answering"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Go through the month with the team's media officer",
+      "Fix one habit",
+      "Write the rule you would hand a rookie"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 70,
+     "can_dos": [
+      "basketball-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-080-6",
+   "name": "Shot Quality Against Shot Result",
+   "summary": "Use tracking and shot data to change one part of your own shot diet and test whether the change was real.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "With the team's analyst, sort your last two hundred shots by spot, defender distance, dribbles, shot clock and touch time",
+      "Set expected effective field goal percentage beside the actual"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Find where makes hide a poor shot and misses hide a good one",
+      "Note samples too small to trust",
+      "Ask what tracking cannot see, such as a late or low pass"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Drop one shot type and add one",
+      "Tell the coaches what must change around you",
+      "Keep it for twenty games"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare shot quality first and percentage second",
+      "Write what else changed, such as teammates",
+      "Tell the analyst where the model misled you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 80,
+     "can_dos": [
+      "basketball-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-080-7",
+   "name": "Rotation Season Ledger",
+   "summary": "Stay in a top league's rotation for a full season by managing the few things that keep you on the floor.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree with the head coach on three keepers, such as switch defense, corner shooting and no blown coverages",
+      "Ask the performance staff for your load and recovery targets",
+      "Write them on one page"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Review your last game's defensive possessions before each practice",
+      "Log treatment, sleep and strength work through travel",
+      "Have a fifteen-minute routine for nights you play little"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "When minutes fall for three games ask why in private",
+      "Bring your own clips",
+      "Offer one change"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Total games available, minutes and coverage errors",
+      "Review with staff which keeper mattered most to the next contract"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 80,
+     "can_dos": [
+      "basketball-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-080-8",
+   "name": "Rookie's First Eighty Mornings",
+   "summary": "Take on one rookie or college player for a season and teach preparation, recovery and conduct by doing it beside them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Ask what they want before you advise",
+      "Share your game-day clock from wake-up to warm-up",
+      "Introduce them to the staff they will need and not only the players"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do early work together once a week",
+      "Explain how you read a scouting page",
+      "Talk openly about money requests, nights out and bad shooting runs"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Ask them to run their own day by midseason",
+      "Let them present one opponent to you",
+      "Answer with questions"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask a coach what the rookie now does without prompting",
+      "Ask the rookie what you did that was no use",
+      "Keep one contact point after the season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 80,
+     "can_dos": [
+      "basketball-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-080-10",
+   "name": "Integrity Hotline Rehearsal",
+   "summary": "Practice reporting a betting approach, a doping offer and a safeguarding worry through your league's real channels.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the league's current integrity and safeguarding rules",
+      "Find the deadline for reporting an approach",
+      "Save the official reporting route yourself"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "With the team's compliance officer, talk through a friend asking who is injured, a stranger offering a pill, and a coach messaging a teen",
+      "Say who you call and what you keep as evidence"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Write what you must not do, such as investigate, warn the person or post about it",
+      "Learn how the reporter is protected"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer three new cases from the officer without notes",
+      "Explain to a rookie why sharing injury news can break the rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 80,
+     "can_dos": [
+      "basketball-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-080-11",
+   "name": "Defensive Tape Swap",
+   "summary": "Trade film sessions with a player at another position and rebuild one shared coverage on the practice floor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trade",
+     "do": [
+      "Each bring eight clips where a guard and a big were both involved",
+      "Watch the other's clips first",
+      "Write what you could not see from your own spot"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Agree on the depth of the drop, the angle over the screen and the word that calls a switch",
+      "Use tracking distances to test your memory",
+      "Ask an assistant coach to settle differences"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Run it live for ten minutes after three practices",
+      "Add a shooter in the weak-side corner",
+      "Keep the same call when tired"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare points allowed per screen for ten games before and after",
+      "Say how many screens that is and whether it is enough to trust"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 80,
+     "can_dos": [
+      "basketball-80-head-1",
+      "basketball-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-090-6",
+   "name": "Last Two Minutes Film Room",
+   "summary": "Lead teammates through an opponent's late-game habits and leave with three calls the group can use that night.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With the video staff, pull every possession from their last ten games within five points in the final two minutes",
+      "Tag ball handler, action, side and shot clock",
+      "Note after-timeout plays apart"
+     ]
+    },
+    {
+     "name": "Boil down",
+     "do": [
+      "Find the first and second choice, and the pass they do not want to make",
+      "Reject any pattern seen only once or twice",
+      "Choose three calls"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Run fifteen minutes with teammates standing on a taped half court",
+      "Ask the defender in each clip what they saw",
+      "Let someone disagree and test it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "After the game show which call held",
+      "Own the one that did not",
+      "File the notes for the next meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 90,
+     "can_dos": [
+      "basketball-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-090-7",
+   "name": "Closing Five Contract With Myself",
+   "summary": "Earn and keep a place at tip-off or in the final minutes by training the closing skills under fatigue all season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name them",
+     "do": [
+      "Use staff data to find why closing groups with you win or lose",
+      "Pick two skills, such as free throws at a high heart rate and switching onto a guard",
+      "Set a level for each"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Do them after practice, never fresh",
+      "Use game rules, one shot and run",
+      "Have a coach add noise and wrong information"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Keep plus-minus with its sample size beside film grades of each closing possession",
+      "Review with an assistant every ten games"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring the coach the season's closing possessions",
+      "Say where someone else should be on the floor and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 90,
+     "can_dos": [
+      "basketball-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-090-8",
+   "name": "FIBA Rules Two-Week Switch",
+   "summary": "Prepare for national-team duty, five-on-five or 3x3, by changing your habits to the international rules before camp opens.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Read the current FIBA rules beside your league's",
+      "Mark game length, foul limit, timeouts, the ball on the rim, lane defense and ball size",
+      "Add the 3x3 shot clock and clearing rule if it applies"
+     ]
+    },
+    {
+     "name": "Retrain",
+     "do": [
+      "Play three controlled scrimmages under those rules with a trained official",
+      "Practice tapping a ball off the rim once it has touched",
+      "Learn to live without a defensive three-second call if the rules lack one"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree insurance, rest and medical notes between club and federation",
+      "Learn five teammates' favorite spots from film",
+      "Know the doping-control steps and your whereabouts duty"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the official test you on ten scenes",
+      "Finish a scrimmage with no rule mistakes",
+      "Tell the national coach your clearest role"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 90,
+     "can_dos": [
+      "basketball-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-090-11",
+   "name": "Preseason Terminology Handover",
+   "summary": "Write the short playbook of words, signals and late-game rules that new teammates need in their first week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "List every defensive call, hand signal and set name in use",
+      "Mark the ones two people explain in two ways",
+      "Settle each with the coaches"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Keep it to four pages with one diagram per call",
+      "Add rules for two-for-one, fouling up three and saving timeouts",
+      "Include terms in the languages of your locker room"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand it to a new teammate the night before practice",
+      "Count missed calls the next day",
+      "Rewrite the worst line"
+     ]
+    },
+    {
+     "name": "Leave it",
+     "do": [
+      "Give it to the assistant who updates it",
+      "Name the person who owns the next version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 90,
+     "can_dos": [
+      "basketball-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-100-6",
+   "name": "Why We Lost Game Six",
+   "summary": "Write and present a full account of one top-level game: matchups hunted, coverages broken, choices made late and what the data hid.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Chart every half-court possession by action, coverage, matchup and result",
+      "Mark each time a defender was hunted on a switch",
+      "Pull the tracking and shot data"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Split process from luck by comparing shot quality with makes",
+      "Find the coverage that failed twice in the same way",
+      "List late choices with what was known at the time"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write three causes in order with clips",
+      "Include one mistake of your own",
+      "Give the strongest case against your first cause"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show it to coaches and two teammates",
+      "Change it when they prove a point",
+      "Turn it into one practice block"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 100,
+     "can_dos": [
+      "basketball-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-100-7",
+   "name": "Carry the Load Year Two",
+   "summary": "Run a two-season plan that keeps you able to take major minutes and late possessions for club and country.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Put both calendars on one sheet",
+      "Set full rest weeks with club, federation and medical staff",
+      "Choose which skill replaces the athletic edge you will lose"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Track availability, minutes, usage and late-game shot quality",
+      "Do strength work in season as well as summer",
+      "Change the plan on data and how you feel together"
+     ]
+    },
+    {
+     "name": "Reinvent",
+     "do": [
+      "Add one weapon a summer, such as a left-shoulder post turn or an off-ball screen game",
+      "Use it in low-stakes minutes first",
+      "Keep it only if opponents react"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Compare two seasons with staff",
+      "Name what you gave up to stay available",
+      "Share the plan with a younger star"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 100,
+     "can_dos": [
+      "basketball-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-100-9",
+   "name": "The Clip They Show Children",
+   "summary": "Play a stretch of games as if one clip from each will be shown to a youth team, then let youth coaches choose what to show.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write your standards for whistles, contact, talking to officials and leaving the floor",
+      "Ask a trusted teammate to call out every slip",
+      "Ask an official what they notice in you"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Raise your hand and move on after each foul",
+      "Stay on your feet through contact you can play through",
+      "Report any head knock to medical staff yourself"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have two youth coaches pick clips from ten games without your help",
+      "Watch the bad ones too",
+      "Say in public what you got wrong in one"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Cut the honest set into five minutes with the coaches",
+      "Let them use it with their own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 100,
+     "can_dos": [
+      "basketball-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-100-10",
+   "name": "Next Head Coach's Film Lab",
+   "summary": "Teach a small group of young coaches or retiring players to break down pick-and-roll defense to a professional standard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Grade one game yourself with an experienced assistant",
+      "Write the grading key for ball defender, big, tagger and corner",
+      "Agree on what counts as a breakdown"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have each person grade the same twenty possessions alone",
+      "Compare and argue the gaps",
+      "Repeat until most grades match"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give each one a live opponent to scout",
+      "Let them present to real players",
+      "Ask players what they would use"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Match their final twenty grades to the assistant's",
+      "Say who is ready to scout alone and what the others need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 100,
+     "can_dos": [
+      "basketball-100-head-1",
+      "basketball-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-100-11",
+   "name": "Youth Game Rule Change Case",
+   "summary": "Build and argue one change that would make youth basketball healthier, from evidence to a real decision by a league or federation.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one change, such as basket height by age, games per day limits or head-injury cover at tournaments",
+      "Read the current guidelines",
+      "Find who has the power to decide"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Talk with youth coaches, officials, a sports doctor and families",
+      "Collect data on injuries, dropout or playing time",
+      "Write down what does not support you"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Draft the wording, cost and a one-season trial",
+      "Answer the best objection",
+      "Put your own time or name to the trial"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Present it to the deciding body",
+      "Help run the trial",
+      "Publish the result even if it fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball",
+     "rung": 100,
+     "can_dos": [
+      "basketball-100-heart-1",
+      "basketball-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

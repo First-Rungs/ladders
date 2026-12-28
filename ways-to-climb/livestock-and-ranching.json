@@ -1,0 +1,260 @@
+{
+ "ladder": "livestock-and-ranching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-livestock-and-ranching-100-6",
+   "name": "Edge of the Map Paper",
+   "summary": "Write a critical review of one narrow question in animal science that ends in a testable study, not a summary.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search it properly",
+     "do": [
+      "Write the question and inclusion rules first",
+      "Log every database and term",
+      "Pull methods, animals per treatment, effect sizes and funding into one table"
+     ]
+    },
+    {
+     "name": "Judge it",
+     "do": [
+      "Grade each study for randomization, blinding, correct experimental unit and power",
+      "Explain why good studies disagree",
+      "Mark what no one has measured"
+     ]
+    },
+    {
+     "name": "Design the next one",
+     "do": [
+      "State the hypothesis, treatments, sample size and stopping rules",
+      "Put it through a statistician and an animal care committee member",
+      "Submit the review to a journal or producer research group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-head-1",
+      "livestock-and-ranching-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-livestock-and-ranching-100-7",
+   "name": "Long Trial, Short Story",
+   "summary": "Carry one original trial from an approved protocol to a paper that both scientists and producers can use.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Approve it",
+     "do": [
+      "Register the hypothesis and main outcome before the first animal enters",
+      "Get animal care committee approval",
+      "Pilot the measurement until two observers agree"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Keep raw data untouched and dated",
+      "Report every exclusion",
+      "Hold a midpoint welfare review that has the power to stop the study"
+     ]
+    },
+    {
+     "name": "Tell it twice",
+     "do": [
+      "Write the full paper with data shared",
+      "Write one page for producers with the size of the effect and its cost",
+      "Answer reviewers point by point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-livestock-and-ranching-100-8",
+   "name": "Overrule the Algorithm Log",
+   "summary": "Keep a season's log of every time you overrule precision tools and learn whether your eye or the system was right.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Decide which alerts and feeding or grazing decisions count",
+      "Write your reason and confidence before you know the result",
+      "Have staff do the same"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Check each case at a fixed time against health, gain or forage",
+      "Count when the tool was right, when you were and when neither was",
+      "Look for your own pattern of error"
+     ]
+    },
+    {
+     "name": "Rewrite the practice",
+     "do": [
+      "Change one threshold and one habit",
+      "Brief the vendor with evidence",
+      "Teach the crew the three signs that always beat the screen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-livestock-and-ranching-100-10",
+   "name": "Grass, Cattle and Profit, Ten Years",
+   "summary": "Open a decade of land, herd and money records to an outside panel and let them judge whether all three improved.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assemble it",
+     "do": [
+      "Line up fixed photo points, ground cover, soil carbon or infiltration, death loss, lameness, weaning rate and return on assets for the same years",
+      "Mark the droughts"
+     ]
+    },
+    {
+     "name": "Invite judges",
+     "do": [
+      "Ask a range scientist, a veterinarian and a lender to walk the place and read the files",
+      "Give them the bad years first",
+      "Leave the room while they confer"
+     ]
+    },
+    {
+     "name": "Answer them",
+     "do": [
+      "Publish their findings with your reply",
+      "Name the gain that cost one of the other two",
+      "Set the measure you want beaten in the next ten years"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-livestock-and-ranching-100-12",
+   "name": "Referee a Grazing Paper",
+   "summary": "You write a full peer review of a grazing or welfare study and then turn it into a page a producer can use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read three times",
+     "do": [
+      "Read for the claim, then the methods, then the tables",
+      "Check whether pastures, herds or animals were the true replicates"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Rework one key number from the data given",
+      "List what a different year, soil or stocking rate could change"
+     ]
+    },
+    {
+     "name": "Write the review",
+     "do": [
+      "Separate fatal problems from fixable ones, with page and reason",
+      "Praise what was done well and declare any conflict"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write what a rancher might try, on how much ground and what would show failure",
+      "Have an active researcher mark your review for fairness"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-livestock-and-ranching-100-13",
+   "name": "Thirty Years of Ear Tags",
+   "summary": "You rescue a long-running herd's paper records, build a clean data set and publish what it can and cannot tell science.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Secure it",
+     "do": [
+      "Get the owner's written terms for use, privacy and credit",
+      "Scan every book before anyone sorts it"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Match animals across changed tags and handwriting",
+      "Keep a log of each correction so it can be undone"
+     ]
+    },
+    {
+     "name": "Ask one real question",
+     "do": [
+      "Use it for something short trials cannot show, such as cow longevity or a slow shift in calving date",
+      "Account for changes in sires, land and management"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Publish the data, the code list and a paper or note with the limits first",
+      "Return a plain summary to the family whose work it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "livestock-and-ranching",
+     "rung": 100,
+     "can_dos": [
+      "livestock-and-ranching-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}
