@@ -1,0 +1,197 @@
+// Accepted changes → the pull request that carries them (docs/PORTAL.md section 8). Given one ladder and its accepted
+// proposals, this works out the exact new text of each file, the version bump, the changelog entry and the pull request's
+// title and description. It only reads and computes: it never writes a file and never calls GitHub. A person merges.
+//
+// Files are edited in place, so the difference is only the lines that change: everything else keeps its formatting.
+// Files starting with "_" are not Vercel functions. Apache-2.0.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import YAML from 'yaml';
+import { isKnownLadder } from './_guard.js';
+import { credentialCards, nextId, rungKey, rungNumber, rungProblems } from '../site/portal/rules.js';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const one = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
+const scalar = (v) => YAML.stringify(typeof v === 'string' ? one(v) : v, { lineWidth: 0 }).trim();
+
+// ---------- editing YAML in place ----------
+// `src` is a YAML text. Each function returns the new text and touches only the lines it names.
+function setScalar(src, keys, value) {
+  const node = YAML.parseDocument(src).getIn(keys, true);
+  if (!node?.range) throw new Error(`no ${keys.join('.')}`);
+  return src.slice(0, node.range[0]) + scalar(value) + (/\n\s*$/.test(src.slice(node.range[0], node.range[1])) ? '\n' : '') + src.slice(node.range[1]);
+}
+const lineStart = (src, at) => src.lastIndexOf('\n', at - 1) + 1;
+// The [from, to) of each item of a block list, in whole lines.
+function itemLines(src, key) {
+  const seq = YAML.parseDocument(src).get(key, true);
+  const starts = (seq?.items || []).map((it) => lineStart(src, it.range[0]));
+  if (!starts.length) return [];
+  let end = seq.items.at(-1).range[1]; if (src[end - 1] !== '\n') { const n = src.indexOf('\n', end); end = n < 0 ? src.length : n + 1; }
+  return starts.map((s, i) => [s, starts[i + 1] ?? end]);
+}
+function removeItem(src, key, i) {
+  const items = itemLines(src, key), [a, b] = items[i];
+  const out = src.slice(0, a) + src.slice(b);
+  return items.length > 1 ? out : out.replace(new RegExp(`^${key}:[ \\t]*$`, 'm'), `${key}: []`);
+}
+// Adds an item after item `after`, or at the end.
+function addItem(src, key, obj, after = Infinity) {
+  const items = itemLines(src, key);
+  const text = (pad) => Object.entries(obj).filter(([, v]) => v !== undefined && v !== '').map(([k, v], i) => `${pad}${i ? '  ' : '- '}${k}: ${scalar(v)}\n`).join('');
+  if (!items.length) {
+    if (new RegExp(`^${key}:.*$`, 'm').test(src)) return src.replace(new RegExp(`^${key}:.*$\\n?`, 'm'), () => `${key}:\n${text('')}`);
+    return `${src.replace(/\n?$/, '\n')}${key}:\n${text('')}`;
+  }
+  const [a, b] = items[Math.min(after, items.length - 1)];
+  return src.slice(0, b) + text(/^[ ]*/.exec(src.slice(a))[0]) + src.slice(b);
+}
+
+// ---------- one rung file: YAML front matter and prose ----------
+function split(text) { const m = /^---\n([\s\S]*?\n)---\n?([\s\S]*)$/.exec(text); if (!m) throw new Error('no front matter'); return { fm: m[1], body: m[2] }; }
+const join = ({ fm, body }) => `---\n${fm}---\n${body}`;
+const mention = (id) => new RegExp(`^- \`${id}\`:.*\\n?`, 'gm');
+// Adds "- `id`: text" as the last such line of a section, when the page has that section.
+function addMention(body, heading, id, text) {
+  const m = new RegExp(`^## ${heading}\\n`, 'm').exec(body); if (!m) return body;
+  const from = m.index + m[0].length, next = body.slice(from).search(/^## /m), end = next < 0 ? body.length : from + next;
+  const section = body.slice(from, end), lines = [...section.matchAll(/^- `[^`]+`:.*\n?/gm)], last = lines.at(-1);
+  const at = last ? last.index + last[0].length : section.replace(/\s+$/, '').length;
+  const before = section.slice(0, at), line = `- \`${id}\`: ${one(text)}\n`;
+  return body.slice(0, from) + before + (last ? (before.endsWith('\n') ? '' : '\n') : before ? '\n\n' : '\n') + line + section.slice(at).replace(last ? /^$/ : /^\n?/, '') + body.slice(end);
+}
+
+// ---------- a ladder's files ----------
+export function readFiles(id, root = ROOT) {
+  if (!isKnownLadder(id)) return null;
+  const dir = path.join(root, 'ladders', id), files = new Map();
+  const add = (rel) => { const f = path.join(dir, rel); if (fs.existsSync(f)) files.set(`ladders/${id}/${rel}`, fs.readFileSync(f, 'utf8')); };
+  ['ladder.yaml', 'CHANGELOG.md', 'rescale-map.csv'].forEach(add);
+  if (!files.size) return null;
+  if (fs.existsSync(path.join(dir, 'rungs'))) for (const f of fs.readdirSync(path.join(dir, 'rungs')).sort()) if (f.endsWith('.md')) add(`rungs/${f}`);
+  return files;
+}
+const docOf = (id, files) => ({
+  ladder: YAML.parse(files.get(`ladders/${id}/ladder.yaml`)),
+  rungs: [...files].filter(([f]) => f.includes('/rungs/')).map(([file, t]) => ({ file, ...YAML.parse(split(t).fm) })),
+});
+
+const BUMP = { change: 0, add: 1, remove: 2, move: 2 };
+const bumped = (v, level) => { const [a, b, c] = v.split('.').map(Number); return level === 2 ? `${a + 1}.0.0` : level === 1 ? `${a}.${b + 1}.0` : `${a}.${b}.${c + 1}`; };
+const csv = (s) => (/[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
+const day = (now) => new Date(now).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).replace('Sept', 'Sep');
+const LEVEL = { contributor: 'a Contributor', reviewer: 'a verified Reviewer', maintainer: 'a Ladder Maintainer' };
+
+// Applies one proposal to `files`. Returns { line } for the changelog, or throws with a reason a person can read.
+function applyOne(id, files, p, renamed) {
+  const d = docOf(id, files), { ladder, rungs } = d, head = `ladders/${id}/ladder.yaml`;
+  const kind = p.verdict === 'add' ? p.add?.kind : p.kind;
+  const at = (k) => { const r = rungs.find((x) => rungKey(ladder, x) === String(k)); if (!r) throw new Error('That rung is not on this ladder.'); return r; };
+  const name = (r) => `rung ${ladder.size === 'skill' ? r.order : r.rung}`;
+  const edit = (file, fn) => { const x = split(files.get(file)); fn(x); files.set(file, join(x)); };
+  if (kind === 'can-do') {
+    const taken = new Set([...rungs.flatMap((r) => (r.can_dos || []).map((c) => c.id)), ...(files.get(`ladders/${id}/rescale-map.csv`) || '').split(/[\n,]/), ...renamed.keys(), ...renamed.values()]);
+    const insert = (r, c, safety = []) => edit(r.file, (x) => {
+      const last = (r.can_dos || []).map((o) => o.facet).lastIndexOf(c.facet);
+      x.fm = addItem(x.fm, 'can_dos', { id: c.id, facet: c.facet, text: c.text, mentor_check: c.mentor_check }, last < 0 ? Infinity : last);
+      x.body = addMention(x.body, 'How a mentor checks it', c.id, c.mentor_check);
+      for (const s of safety) { x.fm = addItem(x.fm, 'safety', { can_do: c.id, why: s.why, tier: s.tier }); x.body = addMention(x.body, 'Safety', c.id, s.why); }
+    });
+    if (p.verdict === 'add') { const r = at(p.add.rung), c = { ...p.add, id: nextId(ladder, r, p.add.facet, taken) }; insert(r, c); return { line: `Added \`${c.id}\` at ${name(r)}.` }; }
+    const r = rungs.find((x) => (x.can_dos || []).some((c) => c.id === p.id)); if (!r) throw new Error('That can-do is no longer on this ladder.');
+    const i = r.can_dos.findIndex((c) => c.id === p.id), c = r.can_dos[i], own = (r.safety || []).map((s, n) => ({ ...s, n })).filter((s) => s.can_do === p.id);
+    if (p.verdict === 'change') {
+      if (!p.edit) throw new Error('This suggestion has no new wording yet. Write it first.');
+      const m = /^safety\.(\d+)$/.exec(p.edit.part), was = m ? own[m[1]]?.why : c[p.edit.part];
+      if (was === undefined || !['text', 'mentor_check'].includes(p.edit.part) && !m) throw new Error('That part of the can-do does not exist.');
+      edit(r.file, (x) => {
+        x.fm = setScalar(x.fm, m ? ['safety', own[m[1]].n, 'why'] : ['can_dos', i, p.edit.part], p.edit.after);
+        const old = `- \`${p.id}\`: ${one(was)}\n`, fresh = `- \`${p.id}\`: ${one(p.edit.after)}\n`;
+        if (p.edit.part !== 'text') x.body = x.body.includes(old) ? x.body.replace(old, () => fresh) : x.body;
+      });
+      return { line: `Reworded ${m ? 'a safety line on ' : p.edit.part === 'mentor_check' ? 'how a mentor checks ' : ''}\`${p.id}\` (${name(r)}).` };
+    }
+    const to = p.verdict === 'move' ? at(p.to_rung) : null;
+    if (to === r) throw new Error('It is already on that rung.');
+    edit(r.file, (x) => { x.fm = removeItem(x.fm, 'can_dos', i); for (const s of [...own].reverse()) x.fm = removeItem(x.fm, 'safety', s.n); x.body = x.body.replace(mention(p.id), ''); });
+    if (!to) { renamed.set(p.id, 'retired'); return { line: `Retired \`${p.id}\` (${name(r)}).` }; }
+    const fresh = nextId(ladder, to, c.facet, taken);
+    insert(to, { ...c, id: fresh }, own); renamed.set(p.id, fresh);
+    return { line: `Moved \`${p.id}\` from ${name(r)} to ${name(to)}, where it is \`${fresh}\`${own.length ? ', with its safety lines' : ''}.` };
+  }
+  if (kind !== 'credential') throw new Error('Ways to climb and routines are private drafts, so their changes go to the private repository.');
+  let src = files.get(head);
+  if (p.verdict === 'add') {
+    const r = at(p.add.rung);
+    src = addItem(src, 'credential_crosswalk', { credential: p.add.name, issuer: p.add.issuer, rung: rungNumber(ladder, r), url: p.add.url, note: 'Proposal until the issuer or a maintainer confirms. Readiness, not requirement.' });
+    files.set(head, src); return { line: `Mapped ${p.add.name} (${p.add.issuer}) at ${name(r)}.` };
+  }
+  const i = credentialCards(ladder, rungs).findIndex((c) => c.id === p.id); if (i < 0) throw new Error('That credential is no longer on this ladder.');
+  const c = ladder.credential_crosswalk[i], home = rungs.find((r) => rungNumber(ladder, r) === Number(c.rung));
+  // The rung page lists its credentials too: keep the two in step.
+  const n = (home?.credentials || []).findIndex((x) => x.credential === c.credential);
+  if (p.verdict === 'remove') { files.set(head, removeItem(src, 'credential_crosswalk', i)); if (n >= 0) edit(home.file, (x) => { x.fm = removeItem(x.fm, 'credentials', n); }); return { line: `Removed the mapping of ${c.credential} (${c.issuer}) from rung ${c.rung}.` }; }
+  if (p.verdict === 'move') {
+    const to = at(p.to_rung); files.set(head, setScalar(src, ['credential_crosswalk', i, 'rung'], rungNumber(ladder, to)));
+    if (n >= 0) { const x = home.credentials[n]; edit(home.file, (y) => { y.fm = removeItem(y.fm, 'credentials', n); }); edit(to.file, (y) => { y.fm = addItem(y.fm, 'credentials', { credential: x.credential, issuer: x.issuer, url: x.url }); }); }
+    return { line: `Moved the mapping of ${c.credential} (${c.issuer}) from rung ${c.rung} to ${name(to)}.` };
+  }
+  if (!p.edit) throw new Error('This suggestion has no new wording yet. Write it first.');
+  const key = p.edit.part === 'name' ? 'credential' : p.edit.part;
+  if (!['credential', 'issuer', 'url', 'note'].includes(key)) throw new Error('That part of the credential does not exist.');
+  files.set(head, key in c ? setScalar(src, ['credential_crosswalk', i, key], p.edit.after) : withKey(src, i, key, p.edit.after));
+  if (n >= 0 && key !== 'note' && key in home.credentials[n]) edit(home.file, (x) => { x.fm = setScalar(x.fm, ['credentials', n, key], p.edit.after); });
+  return { line: `Corrected the ${{ credential: 'name', issuer: 'issuer', url: 'link', note: 'note' }[key]} of ${key === 'credential' ? p.edit.after : c.credential} (rung ${c.rung}).` };
+}
+// Adds a key to one crosswalk item that does not have it yet.
+function withKey(src, i, key, value) { const [a, b] = itemLines(src, 'credential_crosswalk')[i], pad = /^[ ]*/.exec(src.slice(a))[0]; return `${src.slice(0, b)}${pad}  ${key}: ${scalar(value)}\n${src.slice(b)}`; }
+
+// The changed lines of one file, for a person to read: [{ was, now }] around what differs.
+export function linesChanged(before, after) {
+  const a = before.split('\n'), b = after.split('\n'), out = [], left = new Map();
+  for (const l of b) left.set(l, (left.get(l) || 0) + 1);
+  for (const l of a) { if (left.get(l)) left.set(l, left.get(l) - 1); else if (l.trim()) out.push({ was: l }); }
+  const had = new Map(); for (const l of a) had.set(l, (had.get(l) || 0) + 1);
+  for (const l of b) { if (had.get(l)) had.set(l, had.get(l) - 1); else if (l.trim()) out.push({ now: l }); }
+  return out;
+}
+
+// Prepares the pull request for one ladder. `proposals` are the accepted ones, in the order they were accepted.
+// Returns { branch, title, body, files: [{ path, before, after, lines }], version, problems, left_out } or { error }.
+export function prepareChange(ladderId, proposals, { now = Date.now(), root = ROOT } = {}) {
+  const original = readFiles(ladderId, root); if (!original) return { error: 'No such ladder.' };
+  let files = new Map(original); const lines = [], done = [], left_out = [], renamed = new Map(); let level = -1;
+  for (const p of proposals) {
+    const attempt = new Map(files);
+    try {
+      const { line } = applyOne(ladderId, attempt, p, renamed);
+      files = attempt; lines.push(line); done.push(p);
+      level = Math.max(level, (p.verdict === 'add' ? p.add.kind : p.kind) === 'can-do' ? BUMP[p.verdict] : 0);
+    } catch (e) { left_out.push({ pid: p.pid, why: e.message }); }
+  }
+  if (!done.length) return { error: left_out[0]?.why || 'There is nothing to prepare.', left_out };
+  const head = `ladders/${ladderId}/ladder.yaml`, log = `ladders/${ladderId}/CHANGELOG.md`, map = `ladders/${ladderId}/rescale-map.csv`;
+  const old = YAML.parse(original.get(head)), version = bumped(old.version, level);
+  files.set(head, setScalar(files.get(head), ['version'], version));
+  // A new major version says where every earlier can-do went, so that nobody's record is lost (docs/FEED.md).
+  if (level === 2) {
+    const ids = docOf(ladderId, original).rungs.flatMap((r) => (r.can_dos || []).map((c) => c.id));
+    files.set(map, `old_id,new_id,wording\n${ids.map((x) => [x, renamed.get(x) || x, renamed.get(x) === 'retired' ? 'retired' : renamed.has(x) ? 'unchanged (moved to another rung)' : 'unchanged'].map(csv).join(',')).join('\n')}\n`);
+  }
+  const entry = `## ${version} (${day(now)})\n${lines.map((l) => `- ${l}`).join('\n')}\n- Suggested in the review portal and accepted by a person.\n\n`;
+  const was = files.get(log) || '# Changelog\n\n';
+  files.set(log, /^## /m.test(was) ? was.replace(/^## /m, () => `${entry}## `) : `${was.trimEnd()}\n\n${entry}`);
+  const bump = ['Patch: wording and notes only. If the meaning changes, say so here before merging.', 'Minor: a new can-do.', 'Major: a can-do ID is retired or moved. `rescale-map.csv` says where each one went.'][level];
+  const reason = (p) => (p.note ? ` Reason: ${one(p.note)}` : '');
+  const who = (p) => `Suggested by ${p.credit && p.by ? `${one(p.by)}, ` : ''}${LEVEL[p.level] || LEVEL.contributor}.`;
+  const doc = docOf(ladderId, files), wasDoc = new Set(rungProblems(docOf(ladderId, original)));
+  return {
+    branch: `portal/${ladderId}-${version}`, title: `${old.name} ${version}: ${done.length === 1 ? lines[0].replace(/\.$/, '') : `${done.length} changes from its reviewers`}`,
+    body: [`## Which ladder and rungs\n${old.name} (\`${ladderId}\`). Status stays ${String(old.status).replace(/^./, (c) => c.toUpperCase())}.`, `## What changed\n${lines.map((l) => `- ${l}`).join('\n')}`,
+      `## Why\n${done.map((p, i) => `- ${lines[i]}${reason(p)} ${who(p)}`).join('\n')}`, `## Version bump\n${old.version} to ${version}. ${bump}`,
+      `## Checklist\n- [ ] \`npm run check\` passes${done.some((p) => (p.add?.kind || p.kind) === 'credential') ? '\n- [ ] The Credentials paragraph on the rung page still reads right' : ''}\n- [ ] A person has read every line and merges this`].join('\n\n'),
+    version, left_out, problems: rungProblems(doc).filter((x) => !wasDoc.has(x)),
+    files: [...files].filter(([f, t]) => original.get(f) !== t).map(([f, t]) => ({ path: f, isNew: !original.has(f), before: original.get(f) || '', after: t, lines: linesChanged(original.get(f) || '', t) })),
+  };
+}

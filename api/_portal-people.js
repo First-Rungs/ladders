@@ -1,7 +1,8 @@
 // Signing in to the review portal by email link (docs/PORTAL.md, docs/PEOPLE.md): no accounts, no passwords.
 // The profile a reviewer gives waits in the private people store until the link in the email is used by someone who
 // says they are 18 or older; then it joins the person with that address, and a session link token is issued.
-// Verified standing is never set here: only a person looking at the evidence sets `portal.verified_fields`.
+// Joining never grants verified standing. Only setVerified() does, called by the Lead Maintainer (api/portal.js) or the
+// maintainer tool (tools/people.mjs) after a person has looked at the evidence.
 // Used only in live mode (api/_portal.js). Files starting with "_" are not Vercel functions. Apache-2.0.
 import { SITE, EMAIL, normEmail, newId, emailKey, isDisposable, signToken, verifyToken, PER_EMAIL_PER_DAY } from './_people.js';
 import { isKnownLadder } from './_guard.js';
@@ -73,4 +74,33 @@ export async function personOf(store, session, now = Date.now()) {
   if (!t) return null;
   const person = (await store.read()).people[t.u];
   return person && !person.revoked ? person : null;
+}
+
+// ---------- verified standing ----------
+// `lead` is set by hand in the private store, never by a form.
+export const isLead = (person) => person?.lead === true && !person.revoked;
+// People who chose a field and are not verified in it yet, oldest first. Never their email address.
+export function waitingToVerify(state) {
+  return Object.values(state.people).filter((p) => !p.revoked && p.portal)
+    .flatMap((p) => p.portal.fields.filter((f) => !(p.portal.verified_fields || []).includes(f) && !(p.portal.checks || []).some((c) => c.field === f))
+      .map((field) => ({ id: p.id, name: p.name, field, expertise: p.portal.expertise || '', evidence: p.portal.evidence || '', interests: p.portal.interests || '', since: p.portal.agreed_at })))
+    .sort((a, b) => String(a.since).localeCompare(String(b.since)));
+}
+// Marks one person verified in one field, or not. `looked` says that whoever decided has opened the public record.
+// Every decision is kept with who made it and when. Nobody verifies themselves.
+export async function setVerified(store, { id, field, verified, looked, by }, now = Date.now()) {
+  if (!isKnownLadder(field)) return { error: 'No such field.' };
+  if (verified && looked !== true) return { error: 'Look at the public record first.' };
+  if (id === by) return { error: 'Nobody can verify themselves.' };
+  let error = 'No such person.';
+  await store.update((s) => {
+    const p = Object.hasOwn(s.people, id) ? s.people[id] : null;
+    if (!p || p.revoked || !p.portal) return false;
+    if (verified && !p.portal.fields.includes(field)) { error = 'That person did not choose this field.'; return false; }
+    error = '';
+    const set = new Set(p.portal.verified_fields || []); if (verified) set.add(field); else set.delete(field);
+    p.portal.verified_fields = [...set].sort();
+    p.portal.checks = [...(p.portal.checks || []), { field, verified, by, at: new Date(now).toISOString() }];
+  });
+  return error ? { error } : { ok: true };
 }

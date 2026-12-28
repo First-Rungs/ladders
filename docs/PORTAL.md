@@ -1,8 +1,23 @@
-# The review portal: experts review their own field on a phone (Draft v0.1)
+# The mentor app: check a learner, and improve the ladder (Draft v0.2)
 
-**Status: Draft v0.1.** The full scope of the portal, written before the first build. Nothing in it is switched on: the page is built only into previews, production leaves it out (`site/portal.json`), and nothing on the site links to it. What exists and what is missing is in [PORTAL-GAPS.md](PORTAL-GAPS.md). Items marked **(to rule)** wait on the Lead Maintainer.
+**Status: Draft v0.2.** The first version was a review portal. This one puts a second job beside it, so that using a ladder and improving it feed each other. Nothing in it is switched on: the page is built only into previews, production leaves it out (`site/portal.json`), and nothing on the site links to it. What exists and what is missing is in [PORTAL-GAPS.md](PORTAL-GAPS.md). Items marked **(to rule)** wait on the Lead Maintainer.
 
 It builds on the earlier proposal `docs/REVIEW-APP.md` (pull request 1012, not merged) and replaces it where the two differ. Like that proposal, it adds no new role: [MAINTAINERS.md](MAINTAINERS.md) and [GOVERNANCE.md](../GOVERNANCE.md) already hold the ones it needs.
+
+## Two jobs, one home screen
+
+1. **Check.** A parent sends a mentor a link from the family's own app. The mentor answers "Yes" or "Not yet" to one can-do at a time, signs, and sends the result back with one tap. It uses the protocol in [MENTOR-CHECKS.md](MENTOR-CHECKS.md).
+2. **Improve.** A mentor reviews the can-dos, ways to climb, credentials and routines of their own field, and suggests changes. That is the rest of this document.
+
+After each answer in a check, the mentor is asked "Was this can-do clear and at the right level?" One tap answers it. A can-do they flag comes first when they open Improve, and its Ladder Maintainer sees the count. The answer names the can-do and says nothing about the learner.
+
+### Rules for Check
+
+- First Rungs receives nothing. The request arrives in the part of the link that browsers never send to a server. The mentor's key and answers stay in their browser, and the result leaves as a link to the family's app.
+- The mentor sees the nickname and the can-dos the parent chose, and nothing else. The app finds no mentors and carries no messages.
+- No sign-in. The mentor says they are 18 or older and know the field. Above rung 30 they also say they are not the learner's parent or caregiver.
+- Every can-do with a Safety Gate asks for the gate to be confirmed, on every check and for both answers.
+- The parent accepts or refuses the result in their own app. Once it has arrived, the mentor's phone forgets it. A request that expires is forgotten too.
 
 ## Why
 
@@ -13,6 +28,8 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 ## Words
 
 - **Ways to climb** are the activities that build a rung's can-dos. The unratified ones are private drafts.
+- **A routine** is something the learner repeats. First Rungs has none yet. **Proposed (to rule):** a routine is not a new type. It is a way to climb of the type Practice with three more lines: how often, how long each time, and until when. It keeps the same safety block, and the last line says what the learner can do when the routine has done its work, so that it ends. There are no streaks, points or reminders.
+- **A credential** is one line of a ladder's `credential_crosswalk`: an outside credential, who issues it, the rung it fits and its link.
 - **Learner** or **young person** in the portal's own text ([brand/VOICE.md](../brand/VOICE.md)).
 - **Draft · Under review · Expert reviewed** are the only statuses.
 - **Sign-off**: a verified person's "Looks right" on one version of one card.
@@ -28,10 +45,10 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 | **Ladder Maintainer** | Added by vote (GOVERNANCE.md) | A sign-off, and they decide suggested changes in their field |
 | **Lead Maintainer** | Jordan Clive | Sees who is waiting. Does not outrank a field's Ladder Maintainers on their ladders |
 
-- A way to climb with a moderate or high hazard is approved only by a verified Reviewer or a Ladder Maintainer. So is a can-do with a Safety Gate.
+- A way to climb or a routine with a moderate or high hazard is approved only by a verified Reviewer or a Ladder Maintainer. So is a can-do with a Safety Gate, and a credential that a Safety Gate asks for.
 - Anything unclear counts as a hazard: a missing safety block, an unknown hazard word, or a safety flag.
 - A safety block that is missing a required line cannot be signed off by anyone.
-- Choosing a field never verifies a person in it. Only a person who has looked at the evidence does.
+- Choosing a field never verifies a person in it. Only a person who has looked at the evidence does, and the app asks them to say so. Every decision is kept with who made it and when. Nobody verifies themselves.
 - Changing a ladder's own status still takes two Ladder Maintainers. Sign-offs inform that decision and never make it.
 
 ### 2. Getting in
@@ -44,8 +61,11 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 - One at a time, phone first, about 30 seconds each.
 - **A can-do** shows Head, Hands or Heart, its wording, "How a mentor checks it", its rung, and its Safety Gate or note.
 - **A way to climb** shows its rung, type, steps, the can-dos it builds, and its full safety block.
+- **A credential** asks three things: is it the right one, is it at the right rung, and does its link work?
+- **A routine** shows what a way to climb shows, and its three lines.
 - Three answers: **Looks right · Needs a change · Not my area**.
-- "Needs a change" keeps the review form's own answers: change or remove, and pitched too low, about right or too high.
+- "Needs a change" asks which: change the wording, fix the link (credentials), move it to another rung, or remove it.
+- "Something is missing" adds a can-do, a way to climb, a credential or a routine, and asks whether a learner could be badly hurt doing it. Anything but a plain "no" counts as a hazard.
 
 ### 4. Needs a change
 
@@ -76,7 +96,14 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 ### 8. The Ladder Maintainer's view
 
-Suggested edits in their fields, accept or decline, a pull request made from the accepted ones, and the sign-offs so far. People merge; the portal never does.
+- Suggestions for their field, each with before, after and the mentor's reason. They accept it, edit it first, or decline it with a reply. A decline needs a reply.
+- A field with no Ladder Maintainer yet sends its suggestions to the Lead Maintainer.
+- Nobody accepts their own suggestion. A maintainer with an interest in one passes it on.
+- Rewording or removing a Safety Gate goes to the Lead Maintainer, after the Ladder Maintainer has seen it.
+- The Lead Maintainer cannot accept a change that carries a hazard on the word of someone who is not verified. They verify the person first, or the field's Ladder Maintainer passes it on.
+- Accepted changes become one pull request per ladder: the new text of each file with only the changed lines different, the version, the changelog entry and the reasons. Wording is a patch, a new can-do is a minor version, and a retired or moved can-do is a major version with a `rescale-map.csv`, so that no family's record is lost. People merge; the app never does.
+- If a change would leave a rung with too few or too many can-dos, or without Head, Hands or Heart, the app says so before it is accepted.
+- The mentor sees what happened to each suggestion: waiting, accepted, in the ladder, or not accepted, with the reply.
 
 ### 9. The Lead Maintainer's view
 
@@ -110,6 +137,10 @@ Every rule that can be checked is a test, not a sentence.
 | Queue order, own fields only, never the same version twice | `tests/portal.test.mjs` |
 | No sign-off on a moderate, high or unclear hazard without verification; none on an incomplete safety block | `tests/portal.test.mjs`, and through the server in `tests/portal-api.test.mjs` |
 | The version changes with anything a reviewer judges, and an edit ends the sign-off | `tests/portal.test.mjs` |
+| Who may accept what; hazards and Safety Gates | `tests/portal.test.mjs` |
+| Every kind of accepted change makes files that pass `npm run check`, and only the changed lines differ | `tests/portal-change.test.mjs` |
+| A check goes out and comes back, and a changed, repeated or unconfirmed one is refused | `tests/portal-check.test.mjs` |
+| Only the Lead Maintainer verifies a person, after looking, and never themselves | `tests/portal-api.test.mjs` |
 | Nothing private reaches a public issue | `tests/portal-api.test.mjs` |
 | A preview never reaches GitHub and never sends an email, whatever keys it holds | `tests/portal-api.test.mjs` |
 | Production leaves the portal out, and no page links to it | `tests/portal-build.test.mjs` |

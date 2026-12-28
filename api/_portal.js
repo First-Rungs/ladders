@@ -15,7 +15,7 @@ import YAML from 'yaml';
 import reviewHandler from './review.js';
 import { peopleEnabled } from './_people.js';
 import { isKnownLadder } from './_guard.js';
-import { canDoCards, wayCard, versionOf, shortVersion, outcomeOf, checkEdit, needsVerified, partsOf, VERDICTS, PITCHES, MAX_NOTE } from '../site/portal/rules.js';
+import { canDoCards, credentialCards, wayCard, isWay, versionOf, shortVersion, outcomeOf, checkEdit, needsVerified, partsOf, checkAddition, rungKey, VERDICTS, PITCHES, MAX_NOTE } from '../site/portal/rules.js';
 
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -42,7 +42,7 @@ export function loadLadder(id) {
   return ladderCache.get(id);
 }
 let samples = null;
-const sampleWays = () => (samples ||= JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'portal', 'samples.json'), 'utf8')).ways);
+const sampleWays = () => (samples ||= JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'portal', 'samples.json'), 'utf8'))).ways.concat(samples.routines);
 
 // Ways to climb: the marked samples in demo mode. Live reading of the private drafts is not built yet
 // (docs/PORTAL-GAPS.md), so live mode finds none.
@@ -50,8 +50,9 @@ export function findCard({ kind, ladder, id }, mode) {
   const L = loadLadder(ladder);
   if (!L) return null;
   if (kind === 'can-do') return canDoCards(L.ladder, L.rungs).find((c) => c.id === id) || null;
-  if (kind === 'way' && mode === 'demo') {
-    const w = sampleWays().find((x) => x.id === id && x.ladder === ladder);
+  if (kind === 'credential') return credentialCards(L.ladder, L.rungs).find((c) => c.id === id) || null;
+  if ((kind === 'way' || kind === 'routine') && mode === 'demo') {
+    const w = sampleWays().find((x) => x.id === id && x.ladder === ladder && Boolean(x.repeat) === (kind === 'routine'));
     return w ? wayCard(w, L.ladder, L.rungs) : null;
   }
   return null;
@@ -79,11 +80,23 @@ export async function checkAnswer(raw, { mode, levelOf, now = Date.now() }) {
   let edit = null;
   if (raw.edit) { const r = checkEdit(card, raw.edit); if (r.error) return { ok: false, reason: 'bad-edit', error: r.error }; edit = r.edit; }
   if (raw.verdict === 'change' && !note && !edit) return { ok: false, reason: 'no-note' };
-  const level = levelOf(loadLadder(card.ladder).ladder);
+  // A move names another rung of the same ladder.
+  const L = loadLadder(card.ladder), to_rung = raw.verdict === 'move' ? String(raw.to_rung ?? '') : null;
+  if (to_rung !== null && (to_rung === card.rung || !L.rungs.some((r) => rungKey(L.ladder, r) === to_rung))) return { ok: false, reason: 'bad-rung' };
+  const level = levelOf(L.ladder);
   return { ok: true, card, record: {
     id: card.id, kind: card.kind, ladder: card.ladder, rung: card.rung, version, level, verdict: raw.verdict, ...outcomeOf(card, level, raw.verdict),
-    pitch: PITCHES.includes(raw.pitch) ? raw.pitch : null, note, edit, at: new Date(now).toISOString(),
+    pitch: PITCHES.includes(raw.pitch) ? raw.pitch : null, note, edit, ...(to_rung !== null ? { to_rung } : {}), at: new Date(now).toISOString(),
   } };
+}
+
+// A suggestion for something the ladder does not have yet. Returns { ok, record } or { ok: false, reason, error }.
+export function checkMissing(raw, { levelOf, now = Date.now() }) {
+  const L = loadLadder(String(raw?.ladder)); if (!L) return { ok: false, reason: 'unknown-card' };
+  const { add, error } = checkAddition(raw.add, L.rungs.map((r) => rungKey(L.ladder, r)));
+  if (error) return { ok: false, reason: 'bad-addition', error };
+  const note = clean(raw.note, MAX_NOTE); if (!note) return { ok: false, reason: 'no-note', error: 'Say why it is needed.' };
+  return { ok: true, record: { verdict: 'add', outcome: 'change', ladder: L.ladder.id, rung: add.rung, add, note, level: levelOf(L.ladder), at: new Date(now).toISOString() } };
 }
 
 // ---------- the demo store: this function's memory, nothing else ----------
@@ -145,7 +158,7 @@ const signOffLine = ({ card, record }) => `${card.id} · ${OUTCOME_WORDS[record.
 const PITCH_WORDS = { easy: 'pitched too low', right: 'about right', hard: 'pitched too high' };
 const changeText = ({ record }) => [
   record.edit?.touches_safety ? 'This touches a safety line. Removing or weakening a Safety Gate needs the steering group.' : '',
-  record.pitch ? `For this rung: ${PITCH_WORDS[record.pitch]}.` : '', record.note, record.edit ? `${record.edit.label}, proposed: ${record.edit.after}` : '',
+  record.verdict === 'move' ? `Move it to rung ${record.to_rung}.` : '', record.pitch ? `For this rung: ${PITCH_WORDS[record.pitch]}.` : '', record.note, record.edit ? `${record.edit.label}, proposed: ${record.edit.after}` : '',
 ].filter(Boolean).join('\n');
 
 // Runs api/review.js itself, so the portal's reviews get the same checks, limits, labels, private contact note and thanks.
@@ -161,7 +174,7 @@ export function reviewBody(ladder, items, person, elapsedSeconds) {
     const key = x.card.rung;
     if (!rungs.has(key)) rungs.set(key, { label: x.card.rung_label.split(':')[0], title: x.card.rung_title, canDos: [] });
     const r = rungs.get(key);
-    r.canDos.push({ id: x.card.id, text: x.card.text, verdict: x.record.verdict === 'right' ? 'keep' : x.record.verdict, note: x.record.verdict === 'right' ? '' : changeText(x) });
+    r.canDos.push({ id: x.card.id, text: x.card.text, verdict: { right: 'keep', move: 'change' }[x.record.verdict] || x.record.verdict, note: x.record.verdict === 'right' ? '' : changeText(x) });
   }
   const interests = oneLine(person.portal?.interests);
   return {

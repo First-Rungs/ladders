@@ -2291,8 +2291,8 @@ self.addEventListener('fetch', (e) => {
 `);
 }
 
-// ---------- /portal/: the review portal (docs/PORTAL.md) ----------
-// Experts review their own field, one card at a time. Unlisted, noindex, no analytics, no third-party requests.
+// ---------- /portal/: the mentor app (docs/PORTAL.md) ----------
+// Two jobs: check a learner's can-dos when a parent asks, and improve the ladder of one's own field. Unlisted, noindex, no analytics, no third-party requests.
 // site/portal.json gates production: until the maintainer's go-ahead it is built only locally and into previews,
 // where it is a demo: sample ways to climb, a demo sign-in, and answers that never reach GitHub (api/portal.js).
 const PORTAL_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'portal.json'), 'utf8')).publish === true;
@@ -2301,11 +2301,14 @@ if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const dir = path.join(out, 'portal');
   fs.mkdirSync(dir, { recursive: true });
   const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`portal.js: missing ${marker}`); return src.replace(marker, () => value); };
-  let js = fs.readFileSync(path.join(here, 'portal', 'portal.js'), 'utf8');
+  let js = fs.readFileSync(path.join(here, 'portal', 'core.js'), 'utf8');
   js = fill(js, '/*@DEMO*/true', String(demo));
-  js = fill(js, '/*@ICONS*/{}', JSON.stringify(Object.fromEntries(['can-dos', 'evidence', 'ladder-field', 'mentor-check'].map((n) => [n, ui(n, 20)]))));
-  fs.writeFileSync(path.join(dir, 'portal.js'), js);
-  fs.copyFileSync(path.join(here, 'portal', 'rules.js'), path.join(dir, 'rules.js'));
+  js = fill(js, '/*@ICONS*/{}', JSON.stringify(Object.fromEntries(['chevron-right', 'contribute', 'evidence', 'external-link', 'facet-head', 'facet-hands', 'facet-heart', 'ladder-field', 'mentor-check', 'safety', 'safety-gate', 'star'].map((n) => [n, ui(n, 20)]))));
+  fs.writeFileSync(path.join(dir, 'core.js'), js);
+  // The protocol and the key store are the First Rungs app's own. The stand-in family app, the made-up maintainers'
+  // screens and the samples are for previews only.
+  for (const f of ['portal.js', 'rules.js', 'check.js', 'improve.js', ...(demo ? ['family.js', 'decide.js'] : [])]) fs.copyFileSync(path.join(here, 'portal', f), path.join(dir, f));
+  for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(dir, f));
   if (demo) fs.copyFileSync(path.join(here, 'portal', 'samples.json'), path.join(dir, 'samples.json'));
   // Each authored field with the ladders a reviewer of it sees: the field ladder and the skill ladders that count toward it.
   const reviewable = ladders.filter((l) => l.kind !== 'reference');
@@ -2313,20 +2316,20 @@ if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
     id: f.id, name: f.name, family: f.family, ladders: [f.id, ...reviewable.filter((l) => l.size === 'skill' && (l.counts_toward || []).some((c) => c.ladder === f.id)).map((l) => l.id)],
   }))));
   const WHITE = await homeScreenIcons(dir);
-  const title = 'First Rungs review portal', desc = 'Experts review their own field, one card at a time.';
+  const title = 'First Rungs mentor app', desc = "Check a learner's can-dos when a parent asks, and help improve the ladder in your field.";
   fs.writeFileSync(path.join(dir, 'manifest.webmanifest'), JSON.stringify({
-    name: title, short_name: 'Review portal', description: desc, id: '/portal/', start_url: '/portal/', scope: '/portal/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
+    name: title, short_name: 'Mentor app', description: desc, id: '/portal/', start_url: '/portal/', scope: '/portal/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
     icons: [{ src: '/portal/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/portal/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
   }, null, 2));
   const css = applyPlaceholders(fs.readFileSync(path.join(here, 'portal', 'portal.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
   write('portal', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${ownFilesOnly()}">
 <title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark"><meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${desc}">${SOCIAL_MARK}
-<link rel="manifest" href="/portal/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/portal/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Review portal">
+<link rel="manifest" href="/portal/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/portal/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mentor app">
 <script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}">${CSS_LINK}<style>${css}</style></head><body class="portal"><a class="skip" href="#portal">Skip to content</a>
-<header class="site phead"><div class="wrap"><a class="brand" href="/portal/#/">${MARK}first rungs</a>${THEME_TOGGLE}</div></header>
-<main><div class="wrap"><div class="col" id="portal"><h1>Review portal</h1><p class="lede">Loading your cards.</p><noscript><p>The review portal needs JavaScript.</p></noscript></div></div></main>
-<nav class="tabs" id="tabs" aria-label="Portal" hidden></nav><div class="flash" id="flash" role="status" hidden></div>
+<header class="site phead"><div class="wrap"><a class="brand" href="/portal/#/">${MARK}first rungs</a>${THEME_TOGGLE}</div></header><div class="who" id="who" hidden></div>
+<main><div class="wrap"><div class="col" id="portal"><h1>Mentor app</h1><p class="lede">Loading.</p><noscript><p>The mentor app needs JavaScript.</p></noscript></div></div></main>
+<nav class="tabs" id="tabs" aria-label="Mentor app" hidden></nav><div class="flash" id="flash" role="status" hidden></div>
 <script>${THEME_JS}</script><script type="module" src="/portal/portal.js"></script></body></html>`);
 }
 

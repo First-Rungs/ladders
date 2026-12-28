@@ -13,6 +13,8 @@ import { fileURLToPath } from 'node:url';
 
 export const DEFAULT_KB = 40;
 export const MAX_INLINE_KB = 8;
+// The mentor app is a whole app in one page, with its own screens; no other page uses these rules (docs/PORTAL.md).
+export const INLINE_KB = { 'portal/index.html': 11 };
 // Gzipped KB by page. These list every ladder or career, so they grow with the standard.
 export const LIMITS = {
   'index.html': 40, // was 140 before the home search rows moved to /search/ladders.json (site/ladder-search.mjs)
@@ -37,7 +39,8 @@ export function pageProblems(rel, html, version) {
     const want = `/css/site.css?v=${version}`;
     if (links.length !== 1 || links[0] !== want) out.push(`links ${links.length ? links.join(', ') : 'no shared stylesheet'}; expected ${want} once`);
     const inline = kb([...html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].reduce((n, m) => n + Buffer.byteLength(m[1]), 0));
-    if (inline > MAX_INLINE_KB && !UNLIMITED.has(rel)) out.push(`${inline.toFixed(1)} KB of CSS inside the page (limit ${MAX_INLINE_KB} KB): put shared rules in site/styles.css`);
+    const most = INLINE_KB[rel] ?? MAX_INLINE_KB;
+    if (inline > most && !UNLIMITED.has(rel)) out.push(`${inline.toFixed(1)} KB of CSS inside the page (limit ${most} KB): put shared rules in site/styles.css`);
   }
   const size = kb(zlib.gzipSync(html).length);
   const limit = LIMITS[rel] ?? DEFAULT_KB;

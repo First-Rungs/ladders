@@ -179,11 +179,11 @@ export async function verifyParentCheck(pc, learnerId, ladder) {
 }
 
 // ---------- Mentor Check requests and records ----------
-export async function makeRequest({ family, learner, ladderEntry, canDoIds, link }) {
+export async function makeRequest({ family, learner, ladderEntry, canDoIds, link, app = APP }) {
   const t = now();
   return sign({
     protocol: P.mentor, type: 'mentor-check-request', request_id: uuid(),
-    issuer_app: { ...APP, public_key: family.jwk }, ladder: ladderRef(ladderEntry), can_do_ids: canDoIds, kid_nickname: learner.nickname,
+    issuer_app: { ...app, public_key: family.jwk }, ladder: ladderRef(ladderEntry), can_do_ids: canDoIds, kid_nickname: learner.nickname,
     created_at: t, expires_at: plusDays(t, 14), return: { methods: ['qr', 'link', 'file'], link },
   }, family.privateKey, t);
 }

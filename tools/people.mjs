@@ -22,6 +22,10 @@
 //     Marks a verified person as a maintainer of a ladder in the public file.
 //     Set by a maintainer to match ladder.yaml; never taken from a typed name.
 //
+//   node tools/people.mjs set-verified <person id> <field ladder id> [--remove]
+//     Marks a person as a verified Reviewer in one field of the review portal, after
+//     someone has looked at their public professional record (docs/MAINTAINERS.md, Criteria 1).
+//
 // Env: GITHUB_TOKEN (intake repo: Issues read, Contents read/write), INTAKE_REPO,
 // PEOPLE_SECRET and PEOPLE_ENABLED=1 for migrate --write. Apache-2.0.
 import fs from 'node:fs';
@@ -29,6 +33,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { publicExport, recordPending, emptyState, emailKey } from '../api/_people.js';
 import { githubStore, memoryStore } from '../api/_people-store.js';
+import { setVerified } from '../api/_portal-people.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const OUT = path.join('community', 'form-contributions.json');
@@ -157,7 +162,11 @@ async function main() {
     });
     return console.log(found ? `${args[0]} updated. Run export to update the public file.` : 'No such person.');
   }
-  console.log('Usage: node tools/people.mjs export | migrate [--write | --send [--limit n]] | revoke <issue> | revoke-person <id> | set-maintainer <id> <ladder> [--remove]');
+  if (cmd === 'set-verified' && /^p_[a-z0-9]+$/.test(args[0] || '') && ladderIds().has(args[1])) {
+    const { error } = await setVerified(githubStore(), { id: args[0], field: args[1], verified: !args.includes('--remove'), looked: true, by: 'tool' });
+    return console.log(error || `${args[0]} updated.`);
+  }
+  console.log('Usage: node tools/people.mjs export | migrate [--write | --send [--limit n]] | revoke <issue> | revoke-person <id> | set-maintainer <id> <ladder> [--remove] | set-verified <id> <field> [--remove]');
   process.exitCode = 1;
 }
 

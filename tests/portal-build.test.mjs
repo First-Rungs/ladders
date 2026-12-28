@@ -16,8 +16,8 @@ const preview = build('preview');
 const read = (f) => fs.readFileSync(path.join(preview, 'portal', f), 'utf8');
 
 test('the preview carries the portal as a demo, installable to the home screen', () => {
-  assert.match(read('portal.js'), /const DEMO = true;/);
-  assert.doesNotMatch(read('portal.js'), /\/\*@/);
+  assert.match(read('core.js'), /const DEMO = true;/);
+  for (const f of ['core.js', 'portal.js', 'check.js', 'improve.js', 'family.js', 'decide.js', 'rules.js', 'protocol.js', 'store.js']) assert.doesNotMatch(read(f), /\/\*@(?:DEMO|ICONS)/, f);
   const m = JSON.parse(read('manifest.webmanifest'));
   assert.equal(m.display, 'standalone'); assert.equal(m.start_url, '/portal/');
   for (const i of m.icons) assert.ok(fs.existsSync(path.join(preview, i.src)), i.src);

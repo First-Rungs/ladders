@@ -5,11 +5,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import handler from '../api/portal.js';
 import * as P from '../api/_portal.js';
-import { checkProfile, startJoin, finishJoin, personOf } from '../api/_portal-people.js';
+import { checkProfile, startJoin, finishJoin, personOf, isLead, waitingToVerify, setVerified } from '../api/_portal-people.js';
 import { memoryStore, _setStore } from '../api/_people-store.js';
-import { publicExport } from '../api/_people.js';
+import { publicExport, signToken } from '../api/_people.js';
 import { _resetVisitors } from '../api/_guard.js';
-import { versionOf, canDoCards } from '../site/portal/rules.js';
+import { versionOf, canDoCards, credentialCards } from '../site/portal/rules.js';
 
 const LIVE = { VERCEL_ENV: 'production', PORTAL_LIVE: '1', PEOPLE_ENABLED: '1', PEOPLE_SECRET: 'x'.repeat(32), GITHUB_TOKEN: 't' };
 const KEYS = [...Object.keys(LIVE), 'RESEND_API_KEY', 'THANKS_FROM', 'ANTHROPIC_API_KEY'];
@@ -161,4 +161,41 @@ test('the server reads the same cards, at the same versions, as the published fe
     for (const c of canDoCards(doc.ladder, doc.rungs)) { assert.equal(await versionOf(mine.get(c.id)), await versionOf(c), c.id); n++; }
   }
   assert.ok(n > 100);
+});
+
+test('credentials and routines are answered too, and a move names a real rung', async () => {
+  const L = P.loadLadder('skiing-field'), cred = { kind: 'credential', ladder: 'skiing-field', id: credentialCards(L.ladder, L.rungs)[0].id }, routine = { kind: 'routine', ladder: 'skiing-field', id: 'sample-routine-skiing-field-020-1' };
+  assert.equal(P.findCard(routine, 'demo').kind, 'routine'); assert.equal(P.findCard({ ...routine, kind: 'way' }, 'demo'), null); assert.equal(P.findCard(routine, 'live'), null);
+  const r = await post({ action: 'answers', demo: { level: 'reviewer' }, answers: [await ans(cred), await ans(routine), await ans(cred, { verdict: 'move', to_rung: '50', note: 'Too early.' }), await ans(cred, { verdict: 'move', to_rung: '51', note: 'x' })] });
+  assert.deepEqual(r.results.map((x) => x.outcome || x.reason), ['sign-off', 'sign-off', 'change', 'bad-rung']);
+});
+test('a missing item is checked by the server, kept in the demo store, and refused elsewhere', async () => {
+  const body = { action: 'missing', ladder: 'skiing', add: { kind: 'can-do', rung: P.loadLadder('skiing').rungs[0].slug, facet: 'head', text: 'Can say thanks', mentor_check: 'Listen.', risk: 'no' }, note: 'It matters.' };
+  assert.equal((await post(body)).ok, true); assert.equal(P.demoStore.all().length, 1);
+  assert.equal((await post({ ...body, note: '' })).code, 400); assert.equal((await post({ ...body, ladder: '../api' })).code, 400); assert.equal((await post({ ...body, add: { ...body.add, rung: 'nope' } })).code, 400);
+  assert.equal(calls.length, 0);
+});
+test('preparing a pull request is for previews only, and calls nothing', async () => {
+  const p = { pid: 'a', verdict: 'change', kind: 'can-do', id: CD.id, edit: { part: 'text', after: 'Can ride a lift.' }, note: 'Shorter.' };
+  const r = await post({ action: 'prepare', ladder: 'skiing', proposals: [p] });
+  assert.equal(r.ok, true); assert.ok(r.files.every((f) => !('after' in f))); assert.equal(calls.length, 0);
+  assert.equal((await post({ action: 'prepare', ladder: '../api', proposals: [p] })).code, 400);
+});
+test('verifying a person: only the Lead, only after looking, never oneself, and never an address on the page', async () => {
+  env(LIVE);
+  const store = memoryStore(); await store.update((s) => { const p = (id, o) => { s.people[id] = { id, name: id, email: `${id}@example.org`, portal: { fields: ['welding'], verified_fields: [], evidence: 'https://example.org/r', agreed_at: '2026-01-01' }, ...o }; }; p('lead', { lead: true }); p('rosa'); p('gone', { revoked: true }); });
+  const say = (o) => setVerified(store, { id: 'rosa', field: 'welding', verified: true, looked: true, by: 'lead', ...o });
+  assert.ok((await say({ looked: false })).error); assert.ok((await say({ id: 'lead' })).error); assert.ok((await say({ id: 'gone' })).error); assert.ok((await say({ id: '__proto__' })).error); assert.ok((await say({ field: 'cycling' })).error); assert.ok((await say({ field: 'nope' })).error);
+  assert.deepEqual(waitingToVerify(store._peek()).map((x) => x.id).sort(), ['lead', 'rosa']); assert.ok(!JSON.stringify(waitingToVerify(store._peek())).includes('@'));
+  assert.deepEqual(await say(), { ok: true });
+  assert.equal(P.levelFor(store._peek().people.rosa, { id: 'welding' }), 'reviewer'); assert.equal(store._peek().people.rosa.portal.checks[0].by, 'lead');
+  await say({ verified: false }); assert.equal(P.levelFor(store._peek().people.rosa, { id: 'welding' }), 'contributor');
+  assert.equal(isLead({ lead: 'yes' }), false); assert.equal(isLead({ lead: true, revoked: true }), false);
+  _setStore(store);
+  const session = (id) => signToken({ p: 's', u: id, x: Date.now() + 1e6 });
+  assert.equal((await post({ action: 'people', session: session('rosa') })).code, 403); assert.equal((await post({ action: 'verify', session: session('rosa'), id: 'rosa', field: 'welding', verified: true, looked: true })).code, 403);
+  assert.equal((await post({ action: 'people' })).code, 401); assert.equal((await post({ action: 'people', session: session('lead') })).people.length, 1);
+  assert.equal((await post({ action: 'verify', session: session('lead'), id: 'rosa', field: 'welding', verified: true, looked: true })).ok, true);
+  env({}); assert.equal((await post({ action: 'people' })).code, 400, 'a preview has no real people');
+  _setStore(null);
 });
