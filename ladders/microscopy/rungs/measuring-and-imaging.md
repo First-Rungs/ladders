@@ -32,6 +32,8 @@ next:
   rung: 40
 - ladder: botany-and-plant-science
   rung: 40
+- ladder: microbiology
+  rung: 20
 safety:
 - can_do: microscopy-5-hands-2
   why: Stained or lab specimens stay behind the lab Safety Gate (Lab Safety and Technique rung 5) and in the lab, with a qualified science teacher in the room. Phones used at the bench stay out of stains and are wiped down after use. Images of people, or of samples from the learner's own body, are not shared publicly.
@@ -59,6 +61,8 @@ ways_to_learn:
 ## Summary
 
 The learner measures and records what they see like a scientist. They calibrate an eyepiece scale, measure cells in micrometres, photograph slides with an accurate scale bar and present an honest set of plant, animal and protist cells. They know what light microscopes cannot show and check AI identifications and counts instead of trusting them.
+
+Finishing this ladder also counts toward Microbiology rung 20 (Sees microbes under a microscope). Met: `microbiology-20-head-2` (rung 5 head-1), `microbiology-20-hands-1` (rung 2 hands-1, rung 3 hands-1 and hands-3) and `microbiology-20-heart-1` (rung 5 heart-1 and rung 3 hands-2). Not met: `microbiology-20-head-1` (how microbes cause illness and how hygiene, cooking, clean water and vaccines stop them) and `microbiology-20-hands-2` (a fair test with yeast), which are learned on that rung.
 
 ## What it looks like
 

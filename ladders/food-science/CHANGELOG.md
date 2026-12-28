@@ -1,5 +1,9 @@
 # Changelog — Food Science
 
+## 1.0.3 — 27 Dec 2026
+
+- Scope: names the new Microbiology field ladder (`microbiology`) among the neighbours; microbes as a science, in food and beyond, belong there; food microbiology for products and safety stays here. No can-do changed.
+
 ## 1.0.2 — 21 Dec 2026
 
 - Lists Food Processing (`food-processing`) in `feeds`: running and improving a food plant is its own field. No can-do changed.
