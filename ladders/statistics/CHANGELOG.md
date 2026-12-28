@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (28 Dec 2026)
+- Scope names the new Actuarial Science field ladder (`actuarial-science`) beside Economics as a field that applies these methods, and `feeds` lists it. No can-do changed.
+
 ## 1.0.1 (20 Dec 2026)
 - Lists Public Health (`public-health`) in `feeds`, since its scope sends epidemiology to its own field. No can-do changed.
 
