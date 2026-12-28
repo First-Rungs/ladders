@@ -1,5 +1,8 @@
 # Changelog — Entrepreneurship
 
+## 1.0.3 — 28 Dec 2026
+- Credential mapping: Kauffman FastTrac moves from rung 60 to 50, because it ends with a tested plan. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 — 20 Dec 2026
 - Dead link replaced: the source for Future Business Leaders of America's high school competitive events now opens its current page, which lists Entrepreneurship and Business Plan. No can-do changed.
 

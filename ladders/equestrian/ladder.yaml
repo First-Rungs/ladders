@@ -3,7 +3,7 @@ name: Equestrian
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: equestrian
 summary: >
   Caring for, handling, riding and training horses: from staying safe near a
@@ -167,6 +167,11 @@ credential_crosswalk:
     rung: 60
     url: https://bhs.org.uk/careers-recreational-awards/become-a-coach
     note: International reference. About this rung. Proposal until a maintainer confirms.
+  - credential: USPC A certification
+    issuer: United States Pony Clubs
+    rung: 60
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: The top national riding level of US Pony Clubs. About this rung for riding and schooling green horses; the teaching can-do needs its own evidence. Proposal until a maintainer confirms.
   - credential: USHJA Credentialed Instructor
     issuer: United States Hunter Jumper Association
     rung: 70
@@ -182,11 +187,6 @@ credential_crosswalk:
     rung: 70
     url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
     note: The national horse management top level; requires H-B. About this rung for horse care and management. Proposal until a maintainer confirms.
-  - credential: USPC A certification
-    issuer: United States Pony Clubs
-    rung: 80
-    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
-    note: The top national riding level of US Pony Clubs. About this rung for riding and training; the business and staff can-dos need their own evidence. Proposal until a maintainer confirms.
   - credential: BHS Stage 4 Senior Coach
     issuer: The British Horse Society
     rung: 80
@@ -221,7 +221,7 @@ sources:
   - title: Chart of learning (certification levels)
     publisher: United States Pony Clubs
     url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
-    used_for: mapping the USPC levels (D-1 to C-2 local, C-3, B and A riding and H-B and H-A horse management national) across rungs 10 to 80; cited, never copied
+    used_for: mapping the USPC levels (D-1 to C-2 local, C-3, B and A riding and H-B and H-A horse management national) across rungs 10 to 70; cited, never copied
   - title: CHA certifications
     publisher: Certified Horsemanship Association
     url: https://cha.horse/cha-certifications-2/

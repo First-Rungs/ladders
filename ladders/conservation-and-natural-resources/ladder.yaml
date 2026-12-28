@@ -3,7 +3,7 @@ name: Conservation and Natural Resources
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.4
 icon: conservation-and-natural-resources
 summary: >
   Caring for and managing soil, water, rangeland, fish and wildlife so they
@@ -168,6 +168,11 @@ credential_crosswalk:
     rung: 80
     url: https://www.onetonline.org/link/summary/33-3031.00
     note: About this rung for the conservation knowledge, public contact and ethics can-dos; the academy's law enforcement, firearms and defensive training are outside this ladder. Requirements differ by state. Proposal until a maintainer confirms.
+  - credential: Certified Professional in Rangeland Management (CPRM)
+    issuer: Society for Range Management
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/3503-B
+    note: About this rung. O*NET lists more than two years of education after high school, more than two years of work, an exam and renewal every two years with continuing education; that is short of rung 100's research master's. The Society for Range Management page does not state its education and experience rules, so a maintainer should check them before promotion. Proposal until the issuer or a maintainer confirms.
   - credential: Master of Science in Natural Resources (example, University of Wisconsin-Stevens Point)
     issuer: Accredited universities (example, University of Wisconsin-Stevens Point)
     rung: 100
@@ -183,11 +188,6 @@ credential_crosswalk:
     rung: 100
     url: https://soils.org/certifications/become-certified
     note: At or beyond this rung. It asks for set soils and supporting coursework, the fundamentals exam and five years of experience after a bachelor's or three after a master's or doctorate, so most holders are past 100. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Professional in Rangeland Management (CPRM)
-    issuer: Society for Range Management
-    rung: 100
-    url: https://www.onetonline.org/link/certinfo/3503-B
-    note: At or beyond this rung, beside the other full professional certifications. O*NET lists more than two years of education after high school, more than two years of work, an exam and renewal every two years with continuing education; the Society for Range Management page does not state its education and experience rules, so a maintainer should confirm them before promotion. Proposal until the issuer or a maintainer confirms.
 sources:
   - title: MS in Natural Resources, learning outcomes
     publisher: University of Wisconsin-Stevens Point
@@ -212,7 +212,7 @@ sources:
   - title: Certified Professional in Rangeland Management (CPRM) listing
     publisher: O*NET (US Department of Labor), for the Society for Range Management
     url: https://www.onetonline.org/link/certinfo/3503-B
-    used_for: placing CPRM at or beyond 100 (education, experience, exam, renewal)
+    used_for: placing CPRM at 90 (education, experience, exam, renewal)
   - title: Certified Professional in Rangeland Management
     publisher: Society for Range Management
     url: https://rangelands.org/certified-professional-in-rangeland-management-cprm

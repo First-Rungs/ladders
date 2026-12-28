@@ -3,7 +3,7 @@ name: Environmental Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: environmental-engineering
 summary: >
   Designing the systems that keep water, air and land clean and safe for
@@ -132,16 +132,16 @@ credential_crosswalk:
     rung: 20
     url: https://www.scouting.org/merit-badges/soil-and-water-conservation/
     note: About rungs 20 to 30 (soil, erosion, watersheds and water pollution). Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: About this rung. It covers engineering in general, not environmental engineering, so it sits lower here than on Civil Engineering and Mechanical Engineering. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Environmental Science merit badge
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/environmental-science/
     note: About this rung, where Environmental Science also places it. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Engineering merit badge
-    issuer: Scouting America
-    rung: 30
-    url: https://www.scouting.org/merit-badges/engineering/
-    note: About this rung, as in Civil Engineering and Mechanical Engineering. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: President's Environmental Youth Award (regional winner)
     issuer: US Environmental Protection Agency
     rung: 40
