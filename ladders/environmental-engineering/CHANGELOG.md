@@ -1,5 +1,8 @@
 # Changelog — Environmental Engineering
 
+## 1.0.1 (28 Dec 2026)
+- Credential mapping: the Engineering merit badge moves from rung 30 to 20, because it covers engineering in general. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (22 Dec 2026)
 
 - First draft of the Environmental Engineering field ladder (queue C35, coverage gap rank 8), Technology, twelve rungs (0 to 100 by tens, plus 25 for the first reagent kits, water sampling with a group and treatment plant tours), 59 can-dos. Drinking water, wastewater, stormwater and watersheds, air quality and air pollution control, solid and hazardous waste, site assessment and remediation, and environmental and occupational health, designed for public health, sustainability and resilience. Status draft until environmental engineers review it.

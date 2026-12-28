@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 — 28 Dec 2026
+- Credential mapping: the USPC A certification moves from rung 80 to 60, because it tests riding and schooling, not coaching advanced riders or running a stable. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 — 19 Dec 2026
 - Dead link replaced: US Equestrian's article on helmets for young riders, which is gone, is replaced by its video with a neurosurgeon on concussion and helmets. The video's page does not cover safety standards, which the ladder takes from another source; the title says that a helmet maker sponsored the video. No can-do changed.
 

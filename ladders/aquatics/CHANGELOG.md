@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (28 Dec 2026)
+- Credential mappings: the Mile Swim award moves from rung 40 to 30, and First Aid, CPR and AED Instructor is taken off this ladder, because it covers teaching first aid. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

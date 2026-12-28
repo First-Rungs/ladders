@@ -3,7 +3,7 @@ name: Coaching
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: coaching
 summary: >
   Helping other people learn and grow in a sport: from showing a younger child
@@ -104,11 +104,6 @@ credential_crosswalk:
     rung: 20
     url: https://www.redcross.org/take-a-class/first-aid
     note: About this rung. Proposal until a maintainer confirms.
-  - credential: NFHS Coach Level 1 (Fundamentals of Coaching, concussion, sudden cardiac arrest and abuse-prevention courses)
-    issuer: National Federation of State High School Associations (NFHS)
-    rung: 40
-    url: https://nfhslearn.com/credentials/nfhs_coach_level_1
-    note: About this rung. Proposal until the issuer or a maintainer confirms.
   - credential: U.S. Soccer grassroots coaching licences
     issuer: U.S. Soccer
     rung: 40
@@ -139,6 +134,11 @@ credential_crosswalk:
     rung: 50
     url: https://www.usaswimming.org/coaches-leaders
     note: About this rung; one sport's example. Proposal until the issuer or a maintainer confirms.
+  - credential: NFHS Coach Level 1 (Fundamentals of Coaching, concussion, sudden cardiac arrest and abuse-prevention courses)
+    issuer: National Federation of State High School Associations (NFHS)
+    rung: 50
+    url: https://nfhslearn.com/credentials/nfhs_coach_level_1
+    note: About this rung, where a can-do names it. Proposal until the issuer or a maintainer confirms.
   - credential: NFHS Coach Level 3 (sportsmanship, strength and conditioning, teaching behaviour, parents, and bullying and hazing courses)
     issuer: National Federation of State High School Associations (NFHS)
     rung: 60
@@ -183,7 +183,7 @@ sources:
   - title: NFHS unveils new national coaching credentials
     publisher: National Federation of State High School Associations
     url: https://nfhs.org/stories/nfhs-unveils-new-national-coaching-credentials
-    used_for: rungs 40 to 60 (the three levels of the NFHS national coaching credential and their courses)
+    used_for: rungs 50 and 60 (the three levels of the NFHS national coaching credential and their courses)
   - title: Coaching trends, State of Play 2025
     publisher: Aspen Institute Project Play
     url: https://projectplay.org/state-of-play-2025/coaching-trends
