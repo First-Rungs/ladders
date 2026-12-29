@@ -84,7 +84,7 @@
   {
    "id": "fr-cryptography-and-codes-secret-alphabets-1",
    "name": "Secret Kindness Mail",
-   "summary": "The learner learns the pigpen secret alphabet and uses it for good: a week of kind secret notes delivered to people at home and next door, each with a key card so the reader can work it out. Replies come back in cipher and stay private.",
+   "summary": "The learner learns the pigpen secret alphabet and uses it for good: a week of kind secret notes delivered to people at home and next door, each with a key card so the reader can work it out. Replies come back in cipher and stay private, though a parent can always read them.",
    "time": "a week or two",
    "steps": [
     {
@@ -101,15 +101,15 @@
      "do": [
       "Choose four people, at home or a neighbor your parent agrees to, and think of one true kind thing about each",
       "Write each kind message in pigpen and decode it yourself to check for mistakes",
-      "Deliver each note with a key card and an invitation to write back in cipher"
+      "With a parent beside you for any neighbor, deliver each note with a key card and an invitation to write back in cipher"
      ]
     },
     {
      "name": "Read replies and keep the promise",
      "do": [
       "Decode any reply you get, in front of a parent, without the key card if you can",
-      "Keep each reply private unless the writer says you may share it",
-      "Tell a parent the two rules of a good code user: keep a friend's message private, and never use a code to hide something that could hurt someone"
+      "Keep each reply private from everyone but a parent, unless the writer says you may share it",
+      "Tell a parent the two rules of a good code user: keep a friend's message private from everyone but a parent, and never use a code to hide something that could hurt someone"
      ]
     }
    ],

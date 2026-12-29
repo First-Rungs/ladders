@@ -293,14 +293,14 @@
      "name": "Agree the job",
      "do": [
       "With a parent, agree with the stall owner what goes on the menu and any pay, set at what the menu is worth to them",
-      "Ask which photos you may use and who took them"
+      "Ask which photos you may use and who took them, and if there is food, which allergens are in each item"
      ]
     },
     {
      "name": "Build the menu page",
      "do": [
       "Write the page in HTML with a heading, a short welcome paragraph, a list of items and an image",
-      "Add a credit for each photo"
+      "Add a credit for each photo, and if there is food, list the allergens the owner gave you and add the line: Allergies? Ask before you buy"
      ]
     },
     {
@@ -313,7 +313,7 @@
     {
      "name": "Deliver it",
      "do": [
-      "Show the finished page to the stall owner on a tablet or as a printout and make one change they ask for",
+      "Show the finished page to the stall owner on a tablet or as a printout, have them check any allergens and fix what is wrong, then make one change they ask for",
       "Collect any pay you agreed and write down what the job took"
      ]
     }

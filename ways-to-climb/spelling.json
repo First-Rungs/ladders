@@ -701,7 +701,7 @@
     {
      "name": "Finish properly",
      "do": [
-      "When two are left, have the last speller also spell one more word to win",
+      "When two are left, if one spells correctly and the other misses, the correct speller wins",
       "If both miss in a round, both stay in"
      ]
     },
@@ -926,9 +926,9 @@
     {
      "name": "Set it up",
      "do": [
-      "With a parent, get last season's rules",
+      "With a parent, get your own bee's current rules",
       "Use fifty unseen words",
-      "Have someone outside the family pronounce from a dictionary's marks"
+      "Have a grown-up your parent knows from outside the family pronounce from a dictionary's marks"
      ]
     },
     {
@@ -941,10 +941,10 @@
     {
      "name": "Speak",
      "do": [
-      "Spell ten aloud under the time limit",
+      "Spell ten aloud, using your bee's time limit if it has one",
       "Ask every question the rules allow",
       "Keep your hands still",
-      "Stop when the bell rings"
+      "If your bee uses a bell, learn what it means, usually a misspelled word"
      ]
     },
     {

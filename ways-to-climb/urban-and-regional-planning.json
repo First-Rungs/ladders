@@ -92,7 +92,7 @@
     {
      "name": "Walk",
      "do": [
-      "Hold hands",
+      "Hold your parent's hand",
       "Choose three things that never move, such as a red door, a bridge and a big tree",
       "Stop at each street and say its sign with your parent"
      ]
@@ -108,7 +108,7 @@
     {
      "name": "Test",
      "do": [
-      "Walk again with the map in your hands",
+      "Walk again with the map, holding your parent's hand, and give them the map before you cross each street",
       "Point to each landmark before you reach it",
       "Draw in anything you missed"
      ]
@@ -1255,7 +1255,7 @@
     {
      "name": "Look past dots",
      "do": [
-      "Compare lanes, speed, lighting and crossing distance on the worst streets",
+      "Compare lanes, speed, lighting and crossing distance on the worst streets, using aerial images and road data and never measuring in the road",
       "Find similar streets with no crash yet"
      ]
     },

@@ -954,7 +954,7 @@
     {
      "name": "Run",
      "do": [
-      "Record the first answer and its stated confidence",
+      "If you are under 18, check the age rules for both tools with a parent and get their okay. If you are too young for one, the parent runs it. Record the first answer and its stated confidence",
       "Ask ten paleontology questions, such as why pterosaurs are not dinosaurs"
      ]
     },

@@ -12,7 +12,7 @@
      "name": "Build the ship",
      "do": [
       "Look at pictures of cargo ships in a library book",
-      "Turn a big box into a ship with a pointed front and a cabin at the back",
+      "Have a grown-up do all the cutting and keep the blade out of reach as you turn a big box into a ship with a pointed front and a cabin at the back",
       "Draw windows, a name and an anchor"
      ]
     },
@@ -561,7 +561,7 @@
      "name": "Calculate",
      "do": [
       "Find the sinkage, trim and new GM by the lost buoyancy method",
-      "Add the free surface of a half-filled space",
+      "Add the free surface of any half-filled tanks elsewhere on the ship",
       "Check the drafts against the lowest openings"
      ]
     },
@@ -570,7 +570,7 @@
      "do": [
       "Compare pumping, counterflooding and shifting weight",
       "Show one choice that makes the list worse",
-      "Mark the point where the crew must muster to leave"
+      "Put the general alarm, muster and distress call first, then mark when the master would order everyone off"
      ]
     },
     {
@@ -578,7 +578,7 @@
      "do": [
       "Run the same case in stability software",
       "Explain the difference to a naval architect, chief mate or instructor",
-      "Write a one-page damage card for the bridge"
+      "Write a one-page practice damage card, marked not for use on a real ship"
      ]
     }
    ],

@@ -534,14 +534,14 @@
      "name": "Agree",
      "do": [
       "Settle the finish standard, hours and product with the building manager",
-      "Confirm the age and lead status of old paint",
+      "Get written proof from the manager that the old paint has no lead, and pick another spot if it has lead or nobody knows",
       "Close the area to visitors"
      ]
     },
     {
      "name": "Paint",
      "do": [
-      "Make a small approved sample first",
+      "Open the windows, then make a small approved sample first",
       "Finish the whole surface to it"
      ]
     },
@@ -555,7 +555,7 @@
     {
      "name": "Redo",
      "do": [
-      "Sand and recoat from corner to corner instead of dabbing",
+      "With windows open and a dust mask and eye protection on, sand and recoat from corner to corner instead of dabbing",
       "Invite the manager to choose where to look",
       "Record what the redo cost you in hours"
      ]
@@ -770,15 +770,15 @@
     {
      "name": "Walk",
      "do": [
-      "Go with the building manager",
+      "Go with the building manager, and ask for written proof of whether the old paint has lead",
       "Find air intakes, bedrooms, clinics, kitchens and night shifts",
-      "Note who has asthma or a similar concern only if they offer it"
+      "Note who has asthma or a similar concern only if they offer it and agree to you telling the manager"
      ]
     },
     {
      "name": "Ask",
      "do": [
-      "Learn quiet hours, worship or exam times, pets and languages",
+      "Talk with people in shared spaces, not their rooms, and learn quiet hours, worship or exam times, pets and languages",
       "Ask what the last contractor did badly"
      ]
     },
@@ -787,13 +787,13 @@
      "do": [
       "Choose low-emission products, ventilation, hours and drying time",
       "Write plain notices with dates and a person to call",
-      "Get the manager's decision on moving anyone at risk"
+      "Get the manager's decision on moving anyone at risk. If the old paint has lead or nobody knows, only a lead-safe certified crew may disturb it, with others kept out until it is cleaned and checked"
      ]
     },
     {
      "name": "Return",
      "do": [
-      "Visit after the first area",
+      "Visit with the manager after the first area is done",
       "Change the plan on what people actually smelled and heard"
      ]
     }

@@ -341,7 +341,7 @@
      "name": "Set up",
      "do": [
       "Tape down picture cards of cup, napkin, soft fruit and cracker in order",
-      "Cut round fruit such as grapes lengthwise into quarters",
+      "Cut round fruit such as grapes lengthwise into quarters, then cut all the fruit into pieces no bigger than half an inch",
       "Put each part in its own big bowl"
      ],
      "who": "parent"
@@ -349,7 +349,7 @@
     {
      "name": "Run the line",
      "do": [
-      "Slide one tray along",
+      "With a grown-up beside you, slide one tray along and save the eating for the table",
       "Put on the part each picture shows",
       "Stop at the last picture and look for an empty spot"
      ]
@@ -357,7 +357,7 @@
     {
      "name": "Close the line",
      "do": [
-      "Carry one tray at a time to the table",
+      "Carry one tray at a time to the table, where a grown-up sits with you while you eat",
       "Put the bowls and cards back where they live",
       "Say what happens if the napkin goes on last"
      ]
@@ -765,14 +765,14 @@
      "do": [
       "Have the team lead check daily, the supervisor weekly and the manager monthly",
       "Ask why the standard is hard to follow",
-      "Fix small things on the spot"
+      "Have trained workers fix small things with the machine off and locked out. If a guard or emergency stop fails, have the operator stop the job and get the supervisor"
      ]
     },
     {
      "name": "Learn",
      "do": [
       "Chart the misses",
-      "Drop checks that never fail",
+      "Drop checks that never fail, but keep every one that guards against an injury",
       "Add the one behind your last escape"
      ]
     }
@@ -923,14 +923,14 @@
     {
      "name": "Measure today",
      "do": [
-      "Record cycle, defects, injuries and job rotation",
+      "With the site's permission and from a safe spot staff choose, record cycle times, defects, injuries (no names) and job rotation",
       "Ask operators which part should be taken away and which needs their judgment"
      ]
     },
     {
      "name": "Trial",
      "do": [
-      "Build a better fixture, a lift assist and a robot test with real part variation",
+      "Plan a fixture, lift assist and robot test with real part variation. A trained integrator and lift operator check risks, set guards, test stops and run it. Everyone else stays clear of the robot and load",
       "Test vision or AI on known bad parts",
       "Count recovery time as well as speed"
      ]
@@ -1181,14 +1181,14 @@
      "name": "Run",
      "do": [
       "Give paid hours, a mentor and a real project each term",
-      "Use the plant's machines out of production",
+      "Use machines out of production, with a qualified technician there the whole time. They lock out all power and check that nothing can move or shock before anyone reaches in, and do any live electrical work",
       "Assess by performance with a second judge"
      ]
     },
     {
      "name": "Check",
      "do": [
-      "Report who applies, finishes and moves up by shift and group",
+      "Report how many apply, finish and move up by shift and group, with no names",
       "Ask those who left why",
       "Fix one barrier a year"
      ]
@@ -1388,7 +1388,7 @@
      "name": "Pilot",
      "do": [
       "Write the prediction and failure limit first",
-      "Run with matched shifts and include setup and training time",
+      "Before any run, have a qualified safety engineer check the risks, guards and emergency stops and sign off. Then use trained operators on matched shifts, let anyone stop the run, and count setup and training time",
       "Have someone outside the project analyze it"
      ]
     },

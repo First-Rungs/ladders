@@ -11,14 +11,14 @@
     {
      "name": "Walk and tell",
      "do": [
-      "Look with an adult for heat, cords and blocked ways out",
-      "Say exactly what and where"
+      "Look with an adult for heat, cords and blocked ways out, and point without touching",
+      "Tell the adult exactly what and where, so they can make it safe right away"
      ]
     },
     {
      "name": "Return",
      "do": [
-      "Check in two weeks",
+      "Check again with an adult in two weeks to see that it stayed fixed",
       "Thank whoever fixed it"
      ]
     }
@@ -301,14 +301,14 @@
      "name": "Make the sheet",
      "do": [
       "List each sleeping room and its window",
-      "Add boxes for opens fully, stays up, screen comes off, bar releases from inside and floor level"
+      "Add boxes for opens fully, stays up, screen comes off, bar releases from inside, opening height and width, sill height and floor level"
      ]
     },
     {
      "name": "Watch the test",
      "do": [
-      "Have the adult open each one while you stand back and time it",
-      "Mark stuck, painted shut or blocked by furniture"
+      "Have the adult open each one while you stand back and time it, then have them measure the clear opening and the sill height",
+      "Mark stuck, painted shut, blocked by furniture, or too small or too high for the local building code, which the adult looks up"
      ]
     },
     {
@@ -322,7 +322,7 @@
      "name": "Report",
      "do": [
       "Put the results on your floor plan",
-      "Give the adults a repair list in order and check again when it is done"
+      "Give the adults a repair list in order and watch them test each window again when it is done"
      ]
     }
    ],

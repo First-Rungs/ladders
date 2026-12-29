@@ -1150,7 +1150,7 @@
   {
    "id": "fr-accounting-030-8",
    "name": "Divide by Nine Error Hunt",
-   "summary": "Track down five faults in a trial balance using the clues hidden in the size of the difference.",
+   "summary": "Track down five faults, each in its own trial balance, using the clues hidden in the size of the difference.",
    "time": "a weekend",
    "steps": [
     {
@@ -1164,7 +1164,7 @@
      "name": "Plant",
      "do": [
       "Hide a transposition, a one-sided posting, a wrong-side posting, a skipped account and an entry in the wrong account of the same type",
-      "Keep the answers sealed"
+      "Put each fault in its own copy of the books, and keep the answers sealed"
      ],
      "who": "parent"
     },

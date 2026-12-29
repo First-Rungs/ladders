@@ -189,8 +189,8 @@
      "name": "Track one kind of card in a game",
      "do": [
       "Play a simple draw-and-discard card game with a family member, just for fun with nothing at stake",
-      "Pick one kind of card to track, such as aces, and count each one you see played or discarded",
-      "At three moments in the game, say how many are still unseen and how many cards are left in the draw pile"
+      "Pick one kind of card to track, such as aces, and count each one you see in your own hand, played or discarded",
+      "At three moments in the game, say how many are still unseen and how many cards are unseen in all, counting the draw pile and the other player's hidden cards"
      ],
      "who": "family"
     },
@@ -198,7 +198,7 @@
      "name": "Pass the table test",
      "do": [
       "Play three more games and, before your draw, say the card you want and its chance as a fraction",
-      "Ask the other player to check your count against the pile at the end of one game",
+      "Ask the other player to check your count against the pile and their hidden cards at the end of one game",
       "Show them one moment where the count changed what you chose to do"
      ]
     }

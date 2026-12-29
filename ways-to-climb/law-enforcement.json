@@ -44,14 +44,14 @@
      "name": "Find and match",
      "do": [
       "Look up local city, county and state agencies with a parent",
-      "Sort ten problems into emergency, non-emergency and not police"
+      "With a parent, sort ten problems into emergency, non-emergency and not police"
      ]
     },
     {
      "name": "Make",
      "do": [
       "Write a small card for the family",
-      "Check the numbers"
+      "Check the numbers with a parent on each agency's own website, and don't call 911 to test it"
      ]
     }
    ],
@@ -169,8 +169,8 @@
      "name": "Point them out for real",
      "do": [
       "On your next real shopping trip, hold your parent's hand and point to the counter where a worker stands",
-      "Point to one other safe adult you could go to",
-      "Tell your parent the stop, look and go rule in your own words"
+      "Point to one other safe adult you could ask for help",
+      "Tell your parent the stop, stay, call and ask rule in your own words"
      ],
      "who": "family"
     }
@@ -1027,51 +1027,6 @@
      "can_dos": [
       "law-enforcement-20-head-2",
       "law-enforcement-20-hands-1"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fr-law-enforcement-070-6",
-   "name": "Because, With a Case Behind It",
-   "summary": "Take ten of your own finished reports and rewrite the reasons for each stop, search and arrest so they would survive a suppression hearing.",
-   "time": "a few weeks",
-   "steps": [
-    {
-     "name": "Choose",
-     "do": [
-      "With a supervisor's agreement, pull ten closed reports of different kinds",
-      "Keep them on agency systems"
-     ]
-    },
-    {
-     "name": "Test",
-     "do": [
-      "Mark the facts known at the moment of each decision",
-      "Name the standard, such as reasonable suspicion, probable cause, consent or exigency"
-     ]
-    },
-    {
-     "name": "Rewrite",
-     "do": [
-      "Replace stock phrases such as \"furtive movement\" with what was seen",
-      "Note any stop you could not defend"
-     ]
-    },
-    {
-     "name": "Review",
-     "do": [
-      "Have a prosecutor or legal adviser grade the set",
-      "Learn the two cases they say you should have known"
-     ]
-    }
-   ],
-   "helps": [
-    {
-     "ladder": "law-enforcement",
-     "rung": 70,
-     "can_dos": [
-      "law-enforcement-70-head-1"
      ]
     }
    ]

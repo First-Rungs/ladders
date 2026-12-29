@@ -347,8 +347,8 @@
      "name": "Ask and make",
      "do": [
       "Choose a place with a parent",
-      "Ask if they would like them",
-      "Write and staple three short books"
+      "Ask with a parent if they would like them",
+      "Write three short books, each on one folded sheet with no staples"
      ]
     },
     {
@@ -361,8 +361,8 @@
     {
      "name": "Give",
      "do": [
-      "Deliver the books",
-      "Say who made them"
+      "Deliver the books with a parent",
+      "Say who made them, first name only"
      ]
     }
    ],

@@ -11,7 +11,7 @@
     {
      "name": "Offer and wait",
      "do": [
-      "Pass each dish",
+      "Pass each cool, light dish while a grown-up passes anything hot or heavy",
       "Ask if anyone needs water",
       "Start when the last person has food"
      ]
@@ -52,7 +52,7 @@
     {
      "name": "Clear",
      "do": [
-      "Carry a few things at a time",
+      "Carry a few things at a time, and leave knives and glasses for a grown-up",
       "Reset for the next meal"
      ]
     }
@@ -330,7 +330,7 @@
     {
      "name": "Pass",
      "do": [
-      "Hold a dish with both hands until the next person says \"I have it\"",
+      "Leave hot or heavy dishes to a grown-up, and hold any other dish with both hands until the next person says \"I have it\"",
       "Turn the spoon handle toward them",
       "Serve yourself last"
      ]
@@ -1068,7 +1068,7 @@
      "name": "Change",
      "do": [
       "Edit one screen, menu name or staff handoff",
-      "Set a rule that any severe allergy goes to a trained person"
+      "Set a rule that any allergy goes to a trained person"
      ]
     },
     {
@@ -1327,8 +1327,8 @@
     {
      "name": "Set the test",
      "do": [
-      "Cap covers",
-      "Assign guests a walk-in, late party, allergy, split check, spilled drink and access need",
+      "Cap covers, and before each service ask every guest about real allergies and tell the whole team",
+      "Assign guests a walk-in, late party, pretend allergy (only for a guest who has none), split check, spilled drink and access need",
       "Tell only managers which faults are planted"
      ]
     },

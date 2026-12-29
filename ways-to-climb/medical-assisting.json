@@ -473,7 +473,7 @@
      "name": "Agree the rules",
      "do": [
       "Talk about what health news in the family is private and who may know it",
-      "Agree that each person decides who hears about their own health"
+      "Agree that each person decides who hears about their own health, but if anyone is hurt or may be in danger, the learner calls 911 or tells a trusted grown-up right away what they know"
      ],
      "who": "family"
     },
@@ -487,7 +487,7 @@
     {
      "name": "Keep it and look back",
      "do": [
-      "Keep the family's private health news private for four weeks",
+      "Keep the family's private health news private for four weeks, unless someone may be in danger or you are worried and need to tell a trusted grown-up",
       "Each week, tell a parent about any time it was hard, without repeating the news to anyone else",
       "At the end, explain to a mentor why health information belongs to the person it is about"
      ]
@@ -835,19 +835,19 @@
    "id": "fr-medical-assisting-060-8",
    "name": "Teach Back Inhaler Station",
    "summary": "You use a placebo inhaler to teach a patient volunteer the steps and prove they can do them without your prompts.",
-   "time": "a week or two",
+   "time": "a few weeks",
    "steps": [
     {
      "name": "Learn",
      "do": [
       "Read the device instructions",
-      "Check shaking, priming, breath timing, spacer use and counter for that exact model"
+      "Check shaking, priming, breath timing, spacer use and counter for that exact model with a clinician"
      ]
     },
     {
      "name": "Teach",
      "do": [
-      "Ask what the person already does",
+      "With the clinician there, give the person their own new placebo inhaler and spacer, never shared, and ask what they already do",
       "Show two or three steps and let them practice",
       "Avoid asking only \"do you understand?\""
      ]
@@ -856,14 +856,14 @@
      "name": "Check",
      "do": [
       "Hide the instructions",
-      "Have them show and explain when to call for help",
-      "Correct one step without taking the device"
+      "With the clinician watching, have them show the steps and explain when to call for help",
+      "Correct one step without taking the device, then have the clinician label the placebo and keep it between visits so nobody mistakes it for real medicine"
      ]
     },
     {
      "name": "Follow",
      "do": [
-      "Repeat in two weeks",
+      "Repeat in two weeks with the clinician there, using the person's own placebo inhaler and spacer",
       "Compare missed steps and change the picture sheet with a clinician"
      ]
     }
@@ -894,8 +894,8 @@
     {
      "name": "Set",
      "do": [
-      "Check package, sterility indicator and patient side in the right order",
-      "Separate clean, sterile and dirty paths"
+      "Use dummy blades and needles, and have the supervising clinician handle any real ones",
+      "Check package, sterility indicator and patient side in the right order, and separate clean, sterile and dirty paths"
      ]
     },
     {
@@ -909,7 +909,7 @@
      "name": "Pass",
      "do": [
       "Defend every item and count to the supervising clinician",
-      "Take down the field and return unused stock by policy"
+      "Take down the field with the clinician, who handles any real sharps, and return only unopened, unexpired stock by policy"
      ]
     }
    ],
@@ -1021,7 +1021,7 @@
   {
    "id": "fr-medical-assisting-070-6",
    "name": "Vaccine Cold Chain Mock Audit",
-   "summary": "You audit a clinic's vaccine storage from receipt to use and correct one place where the temperature record could mislead.",
+   "summary": "You audit a clinic's vaccine storage from receipt to use and help the vaccine coordinator correct one place where the temperature record could mislead.",
    "time": "a week or two",
    "steps": [
     {
@@ -1034,14 +1034,14 @@
     {
      "name": "Inspect",
      "do": [
-      "Check data logger date, calibration, daily minimum and maximum readings, spacing, expiration and separate vaccine storage",
-      "Do not use questionable stock"
+      "With the vaccine coordinator, check the date and calibration of the data logger or other temperature monitor, daily minimum and maximum readings, spacing, expiration and separate vaccine storage",
+      "Tell the vaccine coordinator right away about any questionable stock, and leave moving it or deciding on it to them"
      ]
     },
     {
      "name": "Work an alarm",
      "do": [
-      "Trace a door left open through quarantine, record, manufacturer call and final decision",
+      "On paper, trace a made-up case of a door left open through quarantine, record, manufacturer call and final decision",
       "Never guess by touch"
      ]
     },
@@ -1049,7 +1049,7 @@
      "name": "Report",
      "do": [
       "Show the vaccine coordinator pass, urgent and repair items",
-      "Repeat the log test after the change"
+      "Repeat the log test after the coordinator makes the change"
      ]
     }
    ],
