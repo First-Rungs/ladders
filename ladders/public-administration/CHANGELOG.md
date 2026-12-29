@@ -1,5 +1,9 @@
 # Changelog — Public Administration
 
+## 1.0.2 — 28 Dec 2026
+
+- Dead link removed: the Presidential Management Fellows Program is no longer a way to learn on rung 100, because the program has closed. No can-do changed.
+
 ## 1.0.1 — 28 Dec 2026
 
 - Credential mapping: the Presidential Management Fellows Program is removed from rung 100, because the program has closed. No can-do changed.
