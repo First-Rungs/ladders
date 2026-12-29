@@ -3,7 +3,7 @@ name: Landscape Design Basics
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: landscaping
 summary: >
   Designing one small planting bed for a real client and building it: from
@@ -38,9 +38,11 @@ scope: >
   applying any fertilizer, pesticide or herbicide; grading and drainage
   work beyond noting it. An adult places the 811 call-before-you-dig
   request and checks the marks before any digging. Licensed site design,
-  grading, stormwater and construction documents belong to Landscape
-  Architecture (a field ladder in the catalog, not yet written); room and
-  building design to Room Design, Floor Plan Drawing and Architecture.
+  grading, stormwater and construction documents belong to the Landscape
+  Architecture field ladder; this ladder also counts toward its rung 20,
+  because rungs 1 to 4 here meet every can-do of its rungs 0 to 20 (rung 5
+  is not needed there). Room and building design belong to Room Design,
+  Floor Plan Drawing and Architecture.
 rungs:
   - slug: reading-a-site
     name: Reading a Site
@@ -55,13 +57,15 @@ rungs:
 counts_toward:
   - ladder: landscaping
     rung: 20
+  - ladder: landscape-architecture
+    rung: 20
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [lawn-care, composting]
-  feeds: [landscaping]
+  feeds: [landscaping, landscape-architecture]
 entry_prerequisites:
   - ladder: landscaping
     rung: 10

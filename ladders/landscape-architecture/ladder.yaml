@@ -1,0 +1,271 @@
+id: landscape-architecture
+name: Landscape Architecture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: landscape-architecture
+summary: >
+  Planning and designing outdoor places for people and the living world:
+  from mapping a yard or schoolyard and designing a small planting bed for a
+  neighbour, through redesigning a public entrance, designing a small public
+  space with a team and an accredited degree, to construction documents,
+  licensure and leading the design of parks, streets, waterfronts and
+  regions at the depth of a master's degree in landscape architecture.
+why_it_matters: >
+  Parks, streets, schoolyards, campuses and restored land shape how people
+  move, meet, cool off and stay safe from floods, for generations. Software
+  now draws plans, renders images, suggests plants and runs grading and
+  stormwater numbers, so the people who climb are the ones who can read a
+  real site, judge what those tools produce against the land, the law and
+  the people who will use it, and take responsibility for what gets built.
+who_masters:
+  summary: >
+    People who master landscape architecture tend to try several ideas for a
+    place before settling on one, dig into how a site's land, water, plants
+    and people work, and check measurements, levels and drawings with care.
+    They keep going when a project's facts are still arriving, and stand
+    behind the work they seal because the public uses it. The work mixes
+    investigation, hands-on drawing and site work and orderly documents, and
+    it rewards achievement, independence and good working conditions. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner checks an AI tool's layout against their own plan, at rung 40 develops several concept options with a team before choosing one, and at rung 100 leads a public landscape whose performance is measured after opening."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner finds out who designed a landmark landscape and what problem it solved, at rung 50 traces a historical idea into a current project, and at rung 100 builds on landscape architecture research in a defended thesis."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner measures an outdoor area and draws it to scale, at rung 60 sets spot elevations so water runs away from buildings, and at rung 70 prepares construction documents a contractor can price and build."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 40 the learner designs from users' ideas and shows why some could not be used, at rung 80 resolves conflicts between consultants' drawings, and at rung 90 weighs flood protection, habitat, recreation and cost when no option meets every goal."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 60 the learner records supervised experience honestly and says when a task is beyond their training, at rung 70 raises an unsafe or unlawful request, and at rung 80 seals only work they directed and checked."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-1012.00, 19-3051.00, 17-1011.00, 17-3011.00, 19-1031.00, 15-1299.02]
+workforce_entry:
+  rung: 60
+  roles: ["landscape designer", "landscape architectural designer", "junior landscape architect"]
+  basis:
+    method: job-data
+    note: "Rung 60 is a graduate of an accredited bachelor's program in landscape architecture, or a learner who has finished a landscape technician apprenticeship, doing supervised design and drafting work under a licensed landscape architect. O*NET places landscape architects in Job Zone Four (most hold a bachelor's degree), and the U.S. path to a license runs through an accredited degree, then supervised experience and the L.A.R.E., so the first paid design role starts here and the license is rung 80."
+    sources:
+      - title: "Landscape Architects (17-1012.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-1012.00
+      - title: "Getting Licensed"
+        publisher: "American Society of Landscape Architects"
+        url: https://www.asla.org/become-a-la/getting-licensed
+      - title: "Landscape Architecture, Bachelor of Landscape Architecture (catalog)"
+        publisher: "Iowa State University"
+        url: https://catalog.iastate.edu/collegeofdesign/landscapearchitecture/
+scope: >
+  Landscape architecture: the planning, design and stewardship of outdoor
+  places, from a single garden bed to parks, streets, plazas, campuses,
+  waterfronts, restored land and regions. Strands run through the rungs:
+  reading and analysing a site (sun, slope, soil, water, plants, wildlife,
+  people and history), drawing and modelling by hand and with CAD, GIS and
+  3D tools, plants and ecology, grading, drainage and stormwater, design
+  process and principles, people and communities (engagement, accessibility
+  and fair access to good places), landscape history and theory, materials,
+  construction documents and construction observation, codes, licensure and
+  professional ethics, and leading projects, teams and practice. The bottom
+  rungs use home yards, schoolyards and parks a family can visit; the middle
+  rungs use the Landscape Architecture merit badge, ASLA's activity books and
+  team projects with professional mentors such as the ACE Mentor Program;
+  the top rungs follow programs accredited by the Landscape Architectural
+  Accreditation Board (LAAB), the L.A.R.E. administered by CLARB and state
+  licensure, the Landscape Institute's Pathway to Chartership in the United
+  Kingdom, listing as a Landschaftsarchitekt with a German state chamber of
+  architects, and master's programs in landscape architecture.
+  Automation check: software now renders images, proposes layouts and
+  planting lists, drafts plans and runs grading, quantity and stormwater
+  calculations, so no can-do from rung 60 up asks only for doing that work
+  by hand. Tools appear as checking an AI tool's plants and layout against
+  the site (20), directing image generators, generative layouts and
+  automated grading and take-offs and correcting their errors (70), and
+  setting how a team may use AI and automated tools and how their output is
+  checked before drawings are sealed (90). Hand drawing and hand
+  calculation below 70 are learning steps.
+  Neighbouring ladders: Landscaping and Grounds owns installing and keeping
+  landscapes as a trade (planting crews, mowers and power equipment,
+  hardscape installation, irrigation service and grounds programs);
+  Horticulture and Gardening owns growing plants; Architecture owns the
+  design of buildings; Urban and Regional Planning owns land-use policy,
+  zoning and plans for whole communities, while this ladder designs the
+  physical places inside them; Civil Engineering owns roads, pipes and
+  structures beyond a site's own grading and drainage; GIS and Mapping owns
+  GIS as a whole field; Conservation and Natural Resources owns managing
+  land for its resources. Landscape Design Basics, a skill ladder, counts
+  toward rung 20 (its rungs 1 to 4 meet every can-do of rungs 0 to 20 here).
+  Safety: no new Safety Gate. Site visits and measuring reuse the
+  Architecture rung 25 and Landscape Design Basics rung 2 parent notes;
+  clients reuse the Landscape Design Basics rung 4 note; models reuse the
+  Architecture rung 20 craft-knife gate; team fieldwork, surveys, software
+  accounts, GIS accounts and online portfolios reuse notes from GIS and
+  Mapping rung 20, Urban and Regional Planning rungs 30 and 40, Engineering
+  Design Process rung 3, Illustration rung 60 and Computer Science rung 30;
+  supervised fieldwork for an employer (60) reuses the Urban and Regional
+  Planning rung 50 gate, and construction site visits (70) reuse the
+  Architecture rung 70 gate. Learners never run powered equipment or apply
+  any product on this ladder; building and keeping landscapes is
+  Landscaping and Grounds, under its gates.
+  Placement: the Landscape Architecture merit badge at 30; the ACE Mentor
+  Program at 40; an LAAB-accredited bachelor's degree, or England's landscape
+  technician apprenticeship with Landscape Institute technician membership,
+  at 60, the first job; a state license after the L.A.R.E., chartered
+  membership of the Landscape Institute (or England's chartered landscape
+  professional apprenticeship), and listing with a German state chamber of
+  architects at 80, the base license; the SITES AP at 90; and 100 is a
+  highly capable graduate of a master's program in landscape architecture
+  who leads the design of significant public landscapes.
+  Beyond 100 (a note, not a rung): leading a design firm or a city's or
+  agency's landscape program, election as a Fellow of ASLA or the Landscape
+  Institute, doctoral research and teaching, and shaping the standards and
+  law of the profession.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [landscape-design-basics, landscaping, horticulture-and-gardening, gis-and-mapping]
+  feeds: [urban-and-regional-planning, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Landscape Architecture merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    note: About this rung (a visit to a finished landscape project, local plants and how each would be used, a measured drawing of a public building's entrance with its drainage and a redesign, careers). Landscaping and Grounds places it at 40 for its design can-dos and Landscape Design Basics at its rung 4. Cited only, never copied; scouting.org refuses some automated requests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ACE Mentor Program completion
+    issuer: ACE Mentor Program of America
+    rung: 40
+    url: https://www.acementor.org/
+    note: About this rung for a team design project with professional mentors, where the team includes the site and landscape. Architecture places it at 30 for building design; the landscape can-dos here (contours, ecology, user input) need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor of Landscape Architecture from an LAAB-accredited program (example, Iowa State University BLA)
+    issuer: Accredited universities (accreditation by the Landscape Architectural Accreditation Board; example, Iowa State University)
+    rung: 60
+    url: https://catalog.iastate.edu/collegeofdesign/landscapearchitecture/
+    note: About this rung for knowledge depth, as Architecture places an accredited professional degree at 60; the supervised work can-dos need their own evidence. Most U.S. licensing boards require an accredited degree. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: Landscape technician apprenticeship (England, ST0741, Level 3), with Technician membership of the Landscape Institute
+    issuer: Skills England (standard) and the Landscape Institute (membership)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0741-v1-1
+    note: About this rung on completion; a two-year apprenticeship supporting landscape professionals in design, planning and management, aligned with the Landscape Institute's technician grade. Proposal until a maintainer confirms.
+  - credential: Professional landscape architect license (after the L.A.R.E. and supervised experience)
+    issuer: State landscape architecture licensing boards, with the L.A.R.E. administered by CLARB
+    rung: 80
+    url: https://www.asla.org/become-a-la/getting-licensed
+    note: The base license, after an accredited degree in most states, supervised experience and every section of the L.A.R.E. Every U.S. state and the District of Columbia requires a license to practise; requirements differ by state. CLARB's pages refuse automated requests, so ASLA's summary is linked. Proposal until a maintainer confirms.
+  - credential: Chartered Member of the Landscape Institute (CMLI), through the Pathway to Chartership
+    issuer: Landscape Institute (United Kingdom)
+    rung: 80
+    url: https://landscapeinstitute.org/membership/become-a-member/pathway-to-chartership/
+    note: About this rung, the UK's professional standard, reached after supervised practice and an oral examination; the Institute reports that a recent graduate takes about two and a half years on average. Proposal until the issuer or a maintainer confirms.
+  - credential: Chartered landscape professional degree apprenticeship (England, ST0742, Level 7)
+    issuer: Skills England, aligned with Chartered membership of the Landscape Institute
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0742-v1-1
+    note: About this rung on completion (a five-year degree apprenticeship with landscape design, landscape and parks management and landscape planning options). Skills England says the standard retires from 10 February 2027 for new starts; current apprentices can finish. Proposal until a maintainer confirms.
+  - credential: Listing as Landschaftsarchitekt or Landschaftsarchitektin with a German state chamber of architects (example, Architektenkammer Nordrhein-Westfalen)
+    issuer: State chambers of architects in Germany (example, Architektenkammer Nordrhein-Westfalen)
+    rung: 80
+    url: https://www.aknw.de/fileadmin/user_upload/Praxishinweise/PH3_Eintragungsvoraussetzungen_Landschaftsarchitekten_Stand-Okt-2024_01.pdf
+    note: About this rung, the protected professional title; in North Rhine-Westphalia it needs at least four years of study in the field, two years of documented practice across design, construction drawings, tendering and site supervision, and further training in costs, contracts and building law. Rules differ by state. Proposal until a maintainer confirms.
+  - credential: SITES AP (Sustainable SITES Initiative Accredited Professional)
+    issuer: Green Business Certification Inc. (GBCI)
+    rung: 90
+    url: https://www.sustainablesites.org/
+    note: About this rung for leading a project through sustainable site certification; a specialty credential beside the license, not a test of leadership. Eligibility was not confirmed. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master of Landscape Architecture from an LAAB-accredited program (example, University of California, Berkeley MLA)
+    issuer: Accredited universities (example, University of California, Berkeley)
+    rung: 100
+    url: https://ced.berkeley.edu/land/degrees-admissions/master-of-landscape-architecture
+    note: About this rung for knowledge depth; rung 100 also needs the leadership of significant public landscapes on its page. Example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Landscape Architects (17-1012.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-1012.00
+    used_for: workforce_entry (Job Zone Four), the strands of the ladder (client work, site analysis, plans and specifications, inspecting work), who_masters and the catalog rows
+  - title: landscape architect (2162.1) and landscape designer (2162.1.1)
+    publisher: ESCO, European Commission
+    url: https://esco.ec.europa.eu/en/classification/occupation?uri=http://data.europa.eu/esco/occupation/52207284-2681-40d3-a317-ec81ca1b3e41
+    used_for: rungs 60 to 100 (site analysis, landscape schemes, zoning and regulations, ecology, design project management, cost-benefit reports); summarized, never copied
+  - title: Getting Licensed
+    publisher: American Society of Landscape Architects
+    url: https://www.asla.org/become-a-la/getting-licensed
+    used_for: rungs 60 to 80 (accredited degree, supervised experience, the L.A.R.E. and state licensure in every state)
+  - title: The examination process (L.A.R.E.)
+    publisher: Council of Landscape Architectural Registration Boards (CLARB)
+    url: https://www.clarb.org/exam/examination-process/
+    used_for: rungs 70 and 80 (a four-section computerized exam that accredited graduates can start soon after graduating in most jurisdictions); clarb.org refuses automated requests, so it was read through a fetching tool
+  - title: About the L.A.R.E. (section titles)
+    publisher: Oregon State Landscape Architect Board
+    url: https://www.oregon.gov/landarch/Exams/Pages/AboutExams.aspx
+    used_for: rungs 60 to 80 (the four sections, namely construction documentation and administration; inventory, analysis and project management; planning and design; grading, drainage and stormwater management)
+  - title: Your Path to Landscape Architecture
+    publisher: American Society of Landscape Architects
+    url: https://www.asla.org/become-a-la/your-path
+    used_for: the scope (parks, streets, campuses, neighbourhoods, waterfronts and restored landscapes; design joined with ecology and people)
+  - title: Landscape Architecture, Bachelor of Landscape Architecture (catalog)
+    publisher: Iowa State University
+    url: https://catalog.iastate.edu/collegeofdesign/landscapearchitecture/
+    used_for: rungs 50 and 60 (a five-year LAAB-accredited professional degree with site and ecological design studios, planting design, landscape history, construction documents and a fourth-year internship)
+  - title: Master of Landscape Architecture
+    publisher: University of California, Berkeley, College of Environmental Design
+    url: https://ced.berkeley.edu/land/degrees-admissions/master-of-landscape-architecture
+    used_for: rungs 90 and 100 (studio and fieldwork from gardens to wilderness, social and ecological science applied to design, environmental planning, and research)
+  - title: Pathway to Chartership
+    publisher: Landscape Institute
+    url: https://landscapeinstitute.org/membership/become-a-member/pathway-to-chartership/
+    used_for: placing chartered membership at 80 (open to associate members after study, supervised practice and an oral examination)
+  - title: Chartered landscape professional (ST0742) and Landscape technician (ST0741)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0742-v1-1
+    used_for: placing England's two landscape apprenticeships at 60 and 80
+  - title: "Praxishinweis: Eintragungsvoraussetzungen, Liste der Landschaftsarchitektinnen und Landschaftsarchitekten"
+    publisher: Architektenkammer Nordrhein-Westfalen
+    url: https://www.aknw.de/fileadmin/user_upload/Praxishinweise/PH3_Eintragungsvoraussetzungen_Landschaftsarchitekten_Stand-Okt-2024_01.pdf
+    used_for: placing the German chamber listing at 80 (study length, two years of documented practice, further training)
+  - title: Landscape Architecture merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    used_for: placing rung 30 (topics only; no requirement text reused)
+  - title: Career Discovery and Activity Sketch Books
+    publisher: American Society of Landscape Architects
+    url: https://www.asla.org/become-a-la/career-discovery
+    used_for: rungs 0 to 40 (ASLA's resources for children and teens, namely activity books, Schoolyards in Bloom, YOUR LAND magazine, a multimedia library)
+  - title: ACE Mentor Program
+    publisher: ACE Mentor Program of America
+    url: https://www.acementor.org/
+    used_for: rung 40 (high school teams designing a project with architects, engineers and builders)
+  - title: Sustainable SITES Initiative
+    publisher: Green Business Certification Inc.
+    url: https://www.sustainablesites.org/
+    used_for: rungs 80 and 90 (sustainable site certification and the SITES AP)
+  - title: Green infrastructure
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/green-infrastructure
+    used_for: rungs 40 and 70 (rain gardens, bioretention, permeable paving and green roofs)
+  - title: National Stormwater Calculator
+    publisher: US Environmental Protection Agency
+    url: https://swcweb.epa.gov/stormwatercalculator/
+    used_for: rung 70 (sizing green infrastructure with a calculator and checking the result)
+  - title: What's Out There (places)
+    publisher: The Cultural Landscape Foundation
+    url: https://www.tclf.org/places
+    used_for: rungs 30 and 50 (designed landscapes, their designers and their history)
+  - title: Landscape Design Basics skill ladder; Architecture, Urban and Regional Planning, GIS and Mapping, Engineering Design Process, Illustration and Computer Science ladders (parent notes and gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/landscape-design-basics/
+    used_for: the counts_toward placement at rung 20 and the safety wording reused word for word on rungs 10 to 70
+license: CC-BY-4.0

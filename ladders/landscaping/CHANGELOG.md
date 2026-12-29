@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 — 29 Dec 2026
+- Landscape Architecture is now drafted as a field ladder: the scope describes it as planning and designing outdoor places through to licensed site design, and `feeds` lists it. No can-do changed.
+
 ## 1.0.2 — 19 Dec 2026
 - Dead link replaced: the Texas 4-H page for Junior Master Gardener, which is gone, is replaced by Mississippi State University Extension's guidelines for volunteer leaders, which set out how a young person becomes certified. No placement changed. No can-do changed.
 
