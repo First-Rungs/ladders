@@ -1,0 +1,289 @@
+id: e-commerce
+name: E-commerce
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: e-commerce
+summary: >
+  Selling goods and services online as a business: from comparing online
+  shops with a parent and pricing something the learner makes, through
+  honest listings, a first online store and a shop run for a whole season,
+  to growing a store with fair tests and data, managing an online channel's
+  profit and partners, and leading an online business's commerce strategy
+  at the depth of a master's degree in e-commerce or digital business.
+why_it_matters: >
+  A large and growing share of what people buy is now bought online, and
+  every business that sells this way depends on someone who can make the
+  store, the money, the delivery and the customer's trust work together.
+  Software now writes product copy, bids for ads, recommends products,
+  sets prices and answers buyers, so the people who climb are the ones who
+  decide what those systems should do, test whether they work and stay
+  honest with the customer.
+who_masters:
+  summary: >
+    People who master e-commerce tend to try a new idea, test it and keep
+    what works, and to start on the next useful job before anyone asks.
+    They change plans calmly when platforms, costs or buyers change, keep
+    every promise a store makes, and stay honest with customers when a trick
+    would sell more. The work is mostly persuading and organizing, with a
+    steady stream of numbers to check, and it rewards achievement,
+    independence and good working conditions. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 40 the learner changes one thing on a product page and compares the results, at rung 60 runs a fair A/B test with a decision rule set in advance, and at rung 80 runs a program of experiments and records what the team learned."
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: "At rung 20 the learner works out every cost before taking a single order, at rung 50 spots that free delivery on single items loses money and changes it, and at rung 70 catches an automated tool's mistake before a customer does."
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: "At rung 60 the learner replans reorders when a supplier's lead time changes, at rung 80 moves stock away from a partner that misses its service levels, and at rung 90 leads a move to a new platform with a plan to roll back."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 20 the learner tells a customer early when an order will be late, at rung 30 ships what sells on time and with tracking, and at rung 50 keeps every delivery promise through a whole season."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 10 the learner puts a product's flaw on its card, at rung 40 refuses fake reviews and false scarcity, and at rung 100 keeps the business's standards for honest selling when they cost sales."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-1199.06, 13-1161.01, 11-2021.00, 11-3071.04, 15-2051.01, 11-1021.00]
+workforce_entry:
+  rung: 70
+  roles: ["e-commerce coordinator", "e-commerce assistant", "online marketplace specialist"]
+  basis:
+    method: job-data
+    note: "Rung 70 is a final-year student or new graduate of a business, marketing or information systems program with an e-commerce focus, or an apprentice early in the field's registered apprenticeship, doing supervised work on a real employer's store. O*NET places online merchants in Job Zone Four (most hold a bachelor's degree), and the U.S. Department of Labor recognizes E-Commerce Specialist as a competency-based apprenticeable occupation with a four-year term, so the first paid role starts here and owning a channel's results is rung 80."
+    sources:
+      - title: "Online Merchants (13-1199.06)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/13-1199.06
+      - title: "Bulletin 2003-17, New Apprenticeable Occupation: E-Commerce Specialist (archived copy)"
+        publisher: "U.S. Department of Labor, Office of Apprenticeship (archived by the University of North Texas Libraries)"
+        url: https://webarchive.library.unt.edu/web/20081004184937id_/http://www.doleta.gov/oa/bul03/Microsoft%20Word%20-%20Bul2003-17%20E-Commerce%20Spec.pdf
+scope: >
+  E-commerce: selling goods and services online as a business. Strands run
+  through the rungs: product pages and listings, pricing and the profit on
+  each order, online payments and their security, storefronts on
+  marketplaces and on a business's own site, bringing buyers to a store
+  (search, marketplace ranking, email, social posts and paid ads, as far as
+  an online seller uses them), analytics and fair experiments, stock,
+  delivery and returns, customer service and trust, the law of online
+  selling (delivery promises, honest claims and reviews, returns, sales tax
+  across states and countries, privacy, children's privacy, accessibility
+  and payment security), platforms, channels and partners, and leading an
+  online business's strategy, money and teams. The bottom rungs use play
+  shops, product cards and orders from people the family knows; the middle
+  rungs use listings and stores a parent holds, school stores, practice
+  firms such as Virtual Enterprises International and DECA's online
+  simulations; the top rungs follow the ESCO eBusiness manager profile,
+  O*NET's online merchants, the U.S. Department of Labor's E-Commerce
+  Specialist apprenticeship and master's programs in electronic commerce
+  and digital business.
+  Automation check: software now drafts product copy and images, bids for
+  ads, recommends products, sets prices, forecasts stock and answers buyers,
+  so no can-do from rung 50 up asks only for doing that work by hand. Tools
+  appear as checking every claim in AI-drafted listings (50), directing ad
+  bidding, recommendations and an AI service assistant and correcting their
+  errors (70), running experiments that test what the tools change (80),
+  and setting what automated and AI systems may do on their own, how they
+  are tested for errors and unfair outcomes, and how they are switched off
+  (90). Hand-built pages and reports below 50 are learning steps.
+  Neighbouring ladders: Marketing owns brand, research and campaigns as a
+  whole field; this ladder takes from it only what an online seller needs to
+  bring buyers to a store. Sales owns selling person to person and sales
+  careers; Entrepreneurship and Starting a Small Business own creating and
+  running a venture of any kind; this ladder owns the online store itself,
+  its numbers and its operation, whether in a new venture or a large
+  company. Web Development owns building the software of a store; UX and UI
+  Design owns research and interface design; Graphic Design and Photography
+  own the craft of product images and layout; Supply Chain and Logistics
+  owns warehouses, transport and supply chain design, while this ladder
+  covers choosing and managing the fulfilment an online store needs; Retail
+  and Customer Service owns serving customers in stores and contact centres;
+  Accounting owns the books and financial statements beyond a store's own
+  profit and loss. No skill ladder counts toward a rung yet; Starting a
+  Small Business and Selling support the lower rungs.
+  Safety: no new Safety Gate. Orders from people the family knows (20)
+  reuse the Selling rung 1 parent note. Selling online to buyers the
+  learner does not know (30, 40 and 50) reuses the Sales rung 25 Safety Gate (a
+  parent holds every account and approves each listing and message; buyers
+  are met only in a public place with a parent) and its parent note on
+  shipping only after a parent confirms payment. A first online store (40)
+  also carries the Starting a Small Business rung 4 parent note on online
+  selling and payments; AI tools (50) reuse the Computer Science rung 30 note;
+  customers' data (60) reuses the Web Development rung 60 note; supervised
+  paid work (70) reuses the Sales rung 25 gate on youth employment rules and
+  the Marketing rung 60 note on customers' data inside an organization.
+  Placement: the Salesmanship merit badge at 20, as Sales places it; the
+  Entrepreneurship merit badge at 30 and the American Business merit badge
+  and JA Company Program at 40, as Entrepreneurship places them; DECA's
+  Virtual Business Challenge-Retail at 40 and Retail Merchandising Series at
+  50; the Google Digital Marketing & E-commerce Certificate and Google
+  Analytics Certification at 60; a bachelor's degree with an e-commerce
+  focus at 70, the first job; the AMA PCM Digital Marketing certification at
+  80, as Marketing places it, with completion of the E-Commerce Specialist
+  apprenticeship; the CIPP/US at 90; and 100 is a highly capable graduate of
+  a master's program in electronic commerce or digital business who runs an
+  online business's commerce strategy and profit and loss.
+  Beyond 100 (a note, not a rung): leading digital commerce for a large or
+  global company as a chief digital or e-commerce officer, building and
+  selling several online businesses, doctoral research and teaching in
+  electronic commerce, and shaping the standards and law of online selling.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [marketing, sales, entrepreneurship, starting-a-small-business, selling]
+  feeds: [supply-chain-and-logistics, management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Salesmanship merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/salesmanship
+    note: About this rung, as the Sales ladder places it. Cited only, never copied; scouting.org refuses some automated requests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Entrepreneurship merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    note: About this rung, as the Entrepreneurship ladder places it. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: American Business merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/american-business
+    note: About this rung, as the Entrepreneurship and Accounting ladders place it. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: JA Company Program
+    issuer: Junior Achievement USA
+    rung: 40
+    url: https://jausa.ja.org/programs/ja-company-program
+    note: About this rung, as the Entrepreneurship ladder places it; the online store needs its own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: DECA Virtual Business Challenge-Retail (competed)
+    issuer: DECA Inc.
+    rung: 40
+    url: https://www.deca.org/compete
+    note: About this rung for running a simulated store; competing, not placing, is the marker. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: DECA Retail Merchandising Series (competed)
+    issuer: DECA Inc.
+    rung: 50
+    url: https://deca.org/compete/retail-merchandising-series
+    note: About this rung, beside Marketing's placement of DECA marketing series events at 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Google Digital Marketing & E-commerce Professional Certificate
+    issuer: Google (on Coursera)
+    rung: 60
+    url: https://grow.google/certificates/digital-marketing-ecommerce/
+    note: About this rung for knowledge of online stores, marketing channels and analytics; the tests and dashboard need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Google Analytics Certification
+    issuer: Google (Skillshop)
+    rung: 60
+    url: https://skillshop.withgoogle.com/
+    note: About this rung for reading a store's analytics. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in business, marketing or information systems with an e-commerce or digital commerce focus (example, Miami University B.S. in Commerce, Digital Commerce major)
+    issuer: Accredited universities (example, Miami University)
+    rung: 70
+    url: https://programs.miamioh.edu/program/digital-commerce-bs/
+    note: About this rung for knowledge depth, as Marketing places a marketing bachelor's; rung 70 also asks for supervised work on a real store. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: AMA PCM Digital Marketing certification
+    issuer: American Marketing Association
+    rung: 80
+    url: https://www.ama.org/pcm/
+    note: About this rung, as the Marketing ladder places it. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Apprenticeship completion, E-Commerce Specialist (RAPIDS 1054)
+    issuer: U.S. Department of Labor, Office of Apprenticeship, with a registered sponsor
+    rung: 80
+    url: https://www.apprenticeship.gov/
+    note: About this rung on completion of the competency-based program; an apprentice starts at about rung 70, the first job. Proposal until a maintainer confirms.
+  - credential: Certified Information Privacy Professional/United States (CIPP/US)
+    issuer: International Association of Privacy Professionals (IAPP)
+    rung: 90
+    url: https://iapp.org/certify/cippus/
+    note: About this rung for the privacy side of a compliance program. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in e-commerce, electronic commerce or digital business, or an MBA with an e-commerce concentration (examples, Newcastle University MSc Electronic Commerce and California State University, San Bernardino MS in Logistics and E-Commerce)
+    issuer: Accredited universities (examples, Newcastle University and California State University, San Bernardino)
+    rung: 100
+    url: https://catalog.csusb.edu/colleges-schools-departments/business-public-administration/information-decision-sciences/logistics-e-commerce-ms/
+    note: About this rung for knowledge depth; rung 100 also needs the strategy, profit and loss and standards on its page. Examples, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: eBusiness manager (occupation 2431.10.2)
+    publisher: ESCO, European Commission
+    url: https://esco.ec.europa.eu/en/classification/occupation?uri=http://data.europa.eu/esco/occupation/586fe133-1987-41f4-b89a-f39d4bc58e1e
+    used_for: defining rungs 80 to 100 (online sales strategy, business intelligence, budgets, key performance indicators, digital marketing, e-commerce systems); summarized, never copied
+  - title: Online Merchants, 13-1199.06
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/13-1199.06
+    used_for: workforce_entry (Job Zone Four), the strands of the ladder (strategy, buying, stock, marketing, fulfilment, records), who_masters and the catalog rows
+  - title: "Bulletin 2003-17, New Apprenticeable Occupation: E-Commerce Specialist (archived copy)"
+    publisher: U.S. Department of Labor, Office of Apprenticeship (archived by the University of North Texas Libraries)
+    url: https://webarchive.library.unt.edu/web/20081004184937id_/http://www.doleta.gov/oa/bul03/Microsoft%20Word%20-%20Bul2003-17%20E-Commerce%20Spec.pdf
+    used_for: workforce_entry and rungs 70 and 80 (a competency-based apprenticeship of four yearly stages covering storefronts, payment gateways, catalogs, security and site testing); dated 2003, so its technology is read as history, not copied
+  - title: Electronic Commerce MSc
+    publisher: Newcastle University Business School
+    url: https://www.ncl.ac.uk/postgraduate/degrees/5491f/
+    used_for: one example of rung 100 (technologies, business planning, data analytics, online selling strategy, digital marketing, business processes and service management, applied to real cases; the page notes the programme is suspended for 2027 entry)
+  - title: MS in Logistics and E-Commerce
+    publisher: California State University, San Bernardino
+    url: https://catalog.csusb.edu/colleges-schools-departments/business-public-administration/information-decision-sciences/logistics-e-commerce-ms/
+    used_for: one example of rungs 90 and 100 (data-driven decisions, supply chain, warehouse and distribution, e-commerce and its technologies, and a culminating project)
+  - title: Digital Commerce, B.S. in Commerce
+    publisher: Miami University
+    url: https://programs.miamioh.edu/program/digital-commerce-bs/
+    used_for: placing rung 70 (an undergraduate program in digital commerce, analytics and online operations with a senior practicum)
+  - title: Business Guide to the FTC's Mail, Internet, or Telephone Order Merchandise Rule
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule
+    used_for: rungs 40 and 70 (delivery promises); ftc.gov refuses automated requests, so the page was confirmed by search
+  - title: Truth in advertising
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/truth-advertising
+    used_for: rungs 40, 70 and 100 (honest claims, reviews and endorsements)
+  - title: PCI Data Security Standard
+    publisher: PCI Security Standards Council
+    url: https://www.pcisecuritystandards.org/standards/pci-dss/
+    used_for: rungs 60 and 90 (payment card security)
+  - title: Web Content Accessibility Guidelines (WCAG) overview
+    publisher: W3C Web Accessibility Initiative
+    url: https://www.w3.org/WAI/standards-guidelines/wcag/
+    used_for: rungs 70 and 90 (accessible stores)
+  - title: Streamlined Sales Tax Governing Board
+    publisher: Streamlined Sales Tax Governing Board
+    url: https://www.streamlinedsalestax.org/
+    used_for: rung 70 (sales tax collection by remote sellers across states)
+  - title: Data protection in the EU
+    publisher: European Commission
+    url: https://commission.europa.eu/law/law-topic/data-protection_en
+    used_for: rung 90 (the GDPR in an e-commerce compliance program)
+  - title: Trustworthy Online Controlled Experiments (Ron Kohavi, Diane Tang and Ya Xu)
+    publisher: Cambridge University Press (record on Open Library)
+    url: https://openlibrary.org/works/OL20746121W
+    used_for: rungs 60 and 80 (fair online experiments, guardrail measures and checks for broken randomisation)
+  - title: E-commerce usability research
+    publisher: Baymard Institute
+    url: https://baymard.com/research
+    used_for: rungs 40 and 50 (product page and checkout design)
+  - title: DECA competitive events
+    publisher: DECA Inc.
+    url: https://www.deca.org/compete
+    used_for: placing rungs 40 and 50 (Virtual Business Challenge-Retail and Retail Merchandising Series; read 29 Dec 2026)
+  - title: FBLA high school competitive events
+    publisher: Future Business Leaders of America
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: calibrating rungs 40 and 50 (Introduction to Retail & Merchandising, Retail Management and Website Design events; FBLA no longer lists an e-business event)
+  - title: Virtual Enterprises International
+    publisher: Virtual Enterprises International
+    url: https://veinternational.org/
+    used_for: rungs 40 and 50 (school practice firms that run their own online stores)
+  - title: Salesmanship, Entrepreneurship and American Business merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/entrepreneurship
+    used_for: placing rungs 20 to 40 (topics only; no requirement text reused)
+  - title: Sales, Selling, Starting a Small Business, Computer Science, Marketing and Web Development ladders (parent notes and gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/sales/
+    used_for: the Sales rung 25 gates and parent note, the Selling rung 1 note, the Starting a Small Business rung 4 note, the Computer Science rung 30 note, the Marketing rung 60 note and the Web Development rung 60 note, reused word for word
+license: CC-BY-4.0

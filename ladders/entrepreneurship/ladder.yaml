@@ -3,7 +3,7 @@ name: Entrepreneurship
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.4
 icon: entrepreneurship
 summary: >
   Starting and growing ventures that people pay for: from spotting a need and
@@ -48,8 +48,9 @@ scope: >
   and books, legal setup, hiring and leading a team, raising money, growing,
   and ending or handing over a venture well. Social ventures that sell what
   they make count. Household money (earning, saving, budgeting, investing) is
-  the Personal Finance ladder. Marketing, sales, accounting, management and
-  leadership as whole fields are their own ladders; this ladder asks for only
+  the Personal Finance ladder. Marketing, sales, e-commerce, accounting,
+  management and leadership as whole fields are their own ladders; this
+  ladder asks for only
   what a founder needs of each. Skill ladders such as Starting a Small
   Business, Selling, Bookkeeping and Inventing count toward rungs here. Risky
   work a venture does (cooking, tools, driving, outdoor work) belongs to that
@@ -66,7 +67,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [personal-finance, leadership, public-speaking, writing]
-  feeds: [management, marketing, sales, accounting]
+  feeds: [management, marketing, sales, accounting, e-commerce]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
