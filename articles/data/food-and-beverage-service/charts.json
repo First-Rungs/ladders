@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. BLS wage figures for waiters and waitresses include tips. Source: BLS Employment Projections Table 1.2, median annual wage 2025 (released 27 Aug 2026)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "employers", "data": "employers.csv", "title": "Where food and beverage serving and related workers work, 2025", "format": "share", "note": "Share of jobs by employer for fast food and counter workers, hosts, dining room and cafeteria attendants and bartender helpers, and nonrestaurant food servers (BLS's group; waiters and bartenders are counted on their own pages). Source: BLS Occupational Outlook Handbook, Food and Beverage Serving and Related Workers, Work Environment (modified 27 Aug 2026)."}
+]
