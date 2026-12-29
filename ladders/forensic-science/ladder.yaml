@@ -3,7 +3,7 @@ name: Forensic Science
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: forensic-science
 summary: >
   Applying chemistry, biology, physics and careful reasoning to questions that
@@ -102,7 +102,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [chemistry, biology]
-  feeds: []
+  feeds: [digital-forensics]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

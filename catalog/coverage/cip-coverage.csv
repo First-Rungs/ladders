@@ -1184,7 +1184,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0113,Corrections Administration.,25-1111;33-1011,criminal-justice-and-corrections;law-enforcement;counseling-and-social-work,direct,criminal-justice-and-corrections,,
 43.0114,Law Enforcement Investigation and Interviewing.,25-1111;33-3021;33-3051,law-enforcement,direct,law-enforcement,,
 43.0115,Law Enforcement Record-Keeping and Evidence Management.,11-9199;25-1111;33-1012;33-3021;33-3051;33-9021,law-enforcement,direct,law-enforcement,,
-43.0116,Cyber/Computer Forensics and Counterterrorism.,,digital-forensics;cybersecurity,direct,cybersecurity,,
+43.0116,Cyber/Computer Forensics and Counterterrorism.,,digital-forensics;cybersecurity,direct,digital-forensics,,
 43.0117,Financial Forensics and Fraud Investigation.,,accounting;forensic-science;law-enforcement,partial,accounting,,Fraud examination touches accounting and investigation
 43.0118,Law Enforcement Intelligence Analysis.,,law-enforcement;data-science,direct,law-enforcement,,
 43.0119,Critical Incident Response/Special Police Operations.,11-9161;25-1111;33-1012;33-3051,law-enforcement;emergency-management,direct,law-enforcement,,
@@ -1207,7 +1207,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0399,"Homeland Security, Other.",25-1111;33-1091;33-1099,emergency-management,partial,emergency-management,,Homeland security catch-all; reaches beyond emergency management
 43.0401,"Security Science and Technology, General.",25-1111;33-1012;33-1091;33-1099,security-management;occupational-safety;law-enforcement;emergency-management,direct,security-management,,
 43.0402,Criminalistics and Criminal Science.,19-4092;19-4099;25-1111;33-3021;33-3051,forensic-science,direct,forensic-science,,
-43.0403,Cyber/Computer Forensics and Counterterrorism.,15-1212;15-1299;25-1111;33-3021;33-9021,digital-forensics;cybersecurity,direct,cybersecurity,,
+43.0403,Cyber/Computer Forensics and Counterterrorism.,15-1212;15-1299;25-1111;33-3021;33-9021,digital-forensics;cybersecurity,direct,digital-forensics,,
 43.0404,Cybersecurity Defense Strategy/Policy.,11-9199;25-1111;33-1012;33-1099;55-1017;55-3018,cybersecurity;civics-and-government;military-service,partial,cybersecurity,,Policy and strategy emphasis beyond technical cybersecurity
 43.0405,Financial Forensics and Fraud Investigation.,13-2011;13-2061;25-1111;33-3021;33-9021,accounting;forensic-science;law-enforcement,partial,accounting,,Fraud examination touches accounting and investigation
 43.0406,Forensic Science and Technology.,19-4092;19-4099;25-1111,forensic-science,direct,forensic-science,,
