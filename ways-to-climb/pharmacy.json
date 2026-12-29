@@ -724,47 +724,6 @@
    ]
   },
   {
-   "id": "fr-pharmacy-080-10",
-   "name": "Counseling Audit by Teach-Back",
-   "summary": "Audit your own counseling on high-risk medicines and raise the share of patients who can repeat the key points.",
-   "time": "a few weeks",
-   "steps": [
-    {
-     "name": "Choose",
-     "do": [
-      "Take three drugs, such as warfarin, methotrexate and insulin",
-      "Write the two facts a patient must not leave without",
-      "Get approval for a no-names audit"
-     ]
-    },
-    {
-     "name": "Measure",
-     "do": [
-      "Ask each for use, schedule and danger sign in their words",
-      "Mark right, partly or missed",
-      "Use a qualified interpreter when needed"
-     ]
-    },
-    {
-     "name": "Improve",
-     "do": [
-      "Change the order, handout or time you take",
-      "Measure thirty more",
-      "Share the wording that worked with the team"
-     ]
-    }
-   ],
-   "helps": [
-    {
-     "ladder": "pharmacy",
-     "rung": 80,
-     "can_dos": [
-      "pharmacy-80-hands-1"
-     ]
-    }
-   ]
-  },
-  {
    "id": "fr-pharmacy-080-11",
    "name": "Transitions Desk With a Hospital",
    "summary": "Spend a day where patients leave the hospital and fix one point where their medicine list goes wrong before it reaches you.",
@@ -966,47 +925,6 @@
      "can_dos": [
       "pharmacy-90-hands-2",
       "pharmacy-90-head-1"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fr-pharmacy-100-6",
-   "name": "Barcode Workaround Hunt",
-   "summary": "Watch how medicines really move on a hospital's night and weekend shifts and redesign the step that makes good staff bypass the scanner.",
-   "time": "a season",
-   "steps": [
-    {
-     "name": "Watch",
-     "do": [
-      "Get unit leaders' agreement and promise no blame",
-      "Follow pharmacy, nursing and delivery",
-      "Log each workaround and the reason it saves someone"
-     ]
-    },
-    {
-     "name": "Redesign",
-     "do": [
-      "Compare your findings with published bar code research",
-      "Test a fix with the people who found it",
-      "Check that it does not move the risk elsewhere"
-     ]
-    },
-    {
-     "name": "Prove",
-     "do": [
-      "Compare scan rate, wrong-drug catches and delay for eight weeks",
-      "Keep watching in person after the graph turns good"
-     ]
-    }
-   ],
-   "helps": [
-    {
-     "ladder": "pharmacy",
-     "rung": 100,
-     "can_dos": [
-      "pharmacy-100-heart-1",
-      "pharmacy-100-head-1"
      ]
     }
    ]

@@ -437,7 +437,7 @@
     {
      "name": "Run the hunt",
      "do": [
-      "Hand players the rules card and let them play from start to finish",
+      "Hand players the rules card and let them play from start to finish, with a grown-up watching any young children",
       "Explain afterwards why your hunt counts as a game and not just a walk"
      ]
     }
@@ -1738,9 +1738,9 @@
     {
      "name": "Watch",
      "do": [
-      "Let them use their own setup",
-      "Record where play stops, not how kind they are",
-      "Check caption size, speaker names, remapping, hold or toggle, contrast and flashing"
+      "Before anyone plays, run the build through a flashing-check tool, fix what fails and have the producer confirm it is done",
+      "Tell testers about any flashing left so they can say no, then let them use their own setup and record where play stops, not how kind they are",
+      "Check caption size, speaker names, remapping, hold or toggle, and contrast"
      ]
     },
     {
@@ -1823,7 +1823,7 @@
    "id": "fr-game-development-070-11",
    "name": "Day One Patch Drill",
    "summary": "Rehearse the bad launch four times with your team until a broken release can be spotted, judged and rolled back without panic.",
-   "time": "a week or two",
+   "time": "a few weeks",
    "steps": [
     {
      "name": "Write",

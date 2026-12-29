@@ -38,7 +38,7 @@
   {
    "id": "fr-it-and-networking-000-2",
    "name": "Bedtime for the Devices",
-   "summary": "For two weeks the learner is in charge of putting the family tablet to bed: closing the apps, shutting it down properly and plugging it in at the charging spot. In the morning they turn it on and check it is charged.",
+   "summary": "For two weeks the learner is in charge of putting the family tablet to bed: charging it while a grown-up is awake and nearby, then closing the apps, shutting it down properly and unplugging it for the night. In the morning they turn it on and check it is charged.",
    "time": "a week or two",
    "steps": [
     {
@@ -51,16 +51,16 @@
     {
      "name": "Make the charging spot",
      "do": [
-      "Choose a safe place away from water and food with a grown-up",
+      "With a grown-up, choose a hard, flat place away from water, food, beds, blankets and pillows",
       "Make a little sign that says Device Bed"
      ]
     },
     {
      "name": "Put it to bed",
      "do": [
-      "Every evening for two weeks, close the apps, shut it down and connect the cable to the tablet, with a grown-up doing the wall plug",
-      "Every morning, turn it on and check the battery is full",
-      "On the last night, do it all by yourself while a grown-up watches"
+      "Every evening for two weeks, connect the cable to the tablet while a grown-up is awake and nearby, with the grown-up doing the wall plug. At bedtime, close the apps, shut it down and unplug it together",
+      "Every morning, turn it on and check how full the battery is",
+      "On the last night, do every step yourself while a grown-up watches and does the wall plug"
      ]
     }
    ],
@@ -452,7 +452,7 @@
      "name": "Make tags",
      "do": [
       "Draw each device on a paper tag",
-      "Have your grown-up tape it on"
+      "Have your grown-up check that the charger's label matches what the device needs, then tape the tag on. Set aside any they are not sure about"
      ]
     },
     {
@@ -1089,14 +1089,14 @@
     {
      "name": "Arrange it",
      "do": [
-      "Get the technician's and school's agreement and a parent's if you are a minor",
+      "Get a yes from the technician and the school or office. If you are under 18, get a parent's yes too, and have a parent or a second staff member they approve stay with you the whole time",
       "Promise in writing to keep what you see private"
      ]
     },
     {
      "name": "Follow one request",
      "do": [
-      "Trace it from ticket to group, license, shared drive and device",
+      "Ask the technician for a practice request, or one with names and private details hidden, and trace it from ticket to group, license, shared drive and device",
       "Note each approval and wait"
      ]
     },
@@ -1110,7 +1110,7 @@
     {
      "name": "Draw it",
      "do": [
-      "Make a one-page flow",
+      "Make a one-page flow with no real names, passwords or security details",
       "Have the technician correct it and point to the step that fails most"
      ]
     }
@@ -1360,8 +1360,8 @@
     {
      "name": "Take them in",
      "do": [
-      "Record serial number and donor's consent to erase",
-      "Set aside swollen batteries and damaged power leads for the adult in charge"
+      "Once the adult in charge has checked a computer, and before it is plugged in, record its serial number and the donor's consent to erase",
+      "If you see a swollen battery or a damaged power lead, don't touch it or plug it in. Move away and get the adult in charge"
      ]
     },
     {
@@ -1369,7 +1369,7 @@
      "do": [
       "Use the drive's own secure erase or encryption reset",
       "Record the method and check that nothing can be read",
-      "Pull drives that fail for destruction"
+      "If a drive fails, have the adult in charge unplug the computer and take the drive out for destruction"
      ]
     },
     {

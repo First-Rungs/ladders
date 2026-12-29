@@ -535,7 +535,7 @@
     {
      "name": "Build",
      "do": [
-      "Check the battery pack is out and the transistor matches its data sheet",
+      "Use only AA alkaline batteries, 6 volts or less in all, never lithium, and check the pack is out and the transistor matches its data sheet",
       "Watch the first connection"
      ],
      "who": "parent"

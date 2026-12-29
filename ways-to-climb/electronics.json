@@ -19,13 +19,13 @@
      "name": "Practice the right move",
      "do": [
       "Practice handing a paper circle that stands for a coin battery straight to a grown-up",
-      "Practice walking away and telling a grown-up when you see a cord with its wires showing"
+      "Practice walking away and telling a grown-up when you see a drawing of a cord with its wires showing"
      ]
     },
     {
      "name": "Show the three tests",
      "do": [
-      "In front of a grown-up, show what you do when you find a coin battery, a broken cord and an opened-up toy",
+      "In front of a grown-up, show what you do when you find a paper coin battery, a drawing of a broken cord and a drawing of an opened-up toy",
       "Have your grown-up sign the power-safe sheet once all three are right"
      ]
     }
@@ -44,21 +44,21 @@
   {
    "id": "fr-electronics-005-2",
    "name": "The Broken Circuit Mystery",
-   "summary": "A grown-up secretly breaks a working kit circuit in a different way each round: a loose snap, a flat battery, a battery the wrong way round, a switch left open. The learner hunts down each fault by checking one thing at a time, and ends the weekend with a fault-finding checklist they wrote.",
+   "summary": "A grown-up secretly breaks a working kit circuit in a different way each round: a loose snap, a battery problem, a switch left open. The learner hunts down each fault by checking one thing at a time, and ends the weekend with a fault-finding checklist they wrote.",
    "time": "a weekend",
    "steps": [
     {
      "name": "Set up the mystery",
      "do": [
       "Have the learner build a working light circuit and then leave the room",
-      "Break it one way, using only a loose snap, a flat battery, a flipped battery or an open switch"
+      "Break it one way, using only a loose snap, a flat battery, a flipped battery or an open switch; if the kit takes more than one battery, take one out instead of using a flat or flipped one"
      ],
      "who": "parent"
     },
     {
      "name": "Solve four rounds",
      "do": [
-      "Check each connection, then the switch, then the battery, one at a time",
+      "Check each connection, then the switch, then the battery, one at a time; if anything is hot or leaking, don't touch it and get a grown-up",
       "Say what was wrong and fix it before the next round",
       "Keep a count of how many checks each round took"
      ]
@@ -211,15 +211,15 @@
      "do": [
       "Point to things that light up, beep or spin",
       "Look for a cord without touching it",
-      "Look for a little battery door"
+      "Look for a little battery door, but leave it shut"
      ]
     },
     {
      "name": "Say it",
      "do": [
       "Say \"wall\" when there is a cord to an outlet",
-      "Say \"battery\" when there is none",
-      "Ask a grown-up about ones that use both, such as a phone"
+      "Say \"battery\" when a grown-up tells you it runs on batteries",
+      "Ask a grown-up about ones that use both, such as a phone, or show no cord, such as a ceiling light"
      ]
     },
     {
@@ -227,7 +227,7 @@
      "do": [
       "Draw one wall machine with a long tail",
       "Draw one battery machine with a little door",
-      "Point to which kind is for learning"
+      "Say the rule: cords, outlets and battery doors are for grown-ups"
      ]
     }
    ],

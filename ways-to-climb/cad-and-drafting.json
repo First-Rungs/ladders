@@ -183,7 +183,7 @@
     {
      "name": "Find and ask",
      "do": [
-      "Ask a parent to help reach a drafter or designer",
+      "Ask a parent to help reach a drafter or designer and stay with you for the whole talk",
       "Learn what they draw, how they trained and what changes"
      ]
     },
@@ -483,7 +483,7 @@
     {
      "name": "Test and give",
      "do": [
-      "Sit with a younger sibling or cousin, or a neighbor's child with their grown-up in the room, while they build from the cards",
+      "With a grown-up in the room, sit with a younger sibling, cousin or neighbor's child who is 4 or older while they build from the cards",
       "Fix any card that confused them",
       "Give them the finished set to keep"
      ]
@@ -786,7 +786,7 @@
     {
      "name": "Take the order",
      "do": [
-      "Ask what it must fit and how hard it is pushed, and turn down any part for a stove, heater, electrical device or vehicle",
+      "Ask what it must fit and how hard it is pushed, and turn down any part for a stove, heater, gas valve, electrical device or vehicle, anything that holds a person up, baby gear, or a medicine or cleaner bottle",
       "Measure the shaft or hole in three places"
      ]
     },
@@ -1011,14 +1011,14 @@
   {
    "id": "fr-cad-and-drafting-030-7",
    "name": "Balloon the Flashlight",
-   "summary": "You take apart a small unlit battery flashlight, model its parts and make an exploded drawing with balloons and a parts list.",
+   "summary": "You take apart a small unlit AA or AAA flashlight, model its parts and make an exploded drawing with balloons and a parts list.",
    "time": "a few weeks",
    "steps": [
     {
      "name": "Take apart",
      "do": [
-      "Remove the batteries first and leave the lamp unit whole",
-      "Lay the parts in order and photograph them"
+      "Pick a flashlight with AA or AAA batteries that lift out, not button cells or a built-in rechargeable pack. Remove the batteries first and leave the lamp unit whole",
+      "Lay the parts in order, out of reach of little children, and photograph them"
      ]
     },
     {
@@ -1056,7 +1056,7 @@
   {
    "id": "fr-cad-and-drafting-030-8",
    "name": "Rev A to Rev C",
-   "summary": "You carry one drawing through three controlled changes so anyone can tell what changed, where, when and why.",
+   "summary": "You carry one drawing through two controlled changes so anyone can tell what changed, where, when and why.",
    "time": "a few weeks",
    "steps": [
     {

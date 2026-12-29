@@ -91,14 +91,14 @@
     {
      "name": "Present",
      "do": [
-      "Require a riser sketch, building history, readings and what has already been tried",
-      "Separate seen facts from beliefs"
+      "Take only cases that can wait. Suspected sewer gas: everyone gets out, then calls 911. Suspected cross-connection: everyone stops using the water, and the plumber calls the water supplier right away",
+      "Ask for a riser sketch, building history, readings and what has been tried, then separate seen facts from beliefs"
      ]
     },
     {
      "name": "Reason",
      "do": [
-      "List at least three causes, such as a hidden cross-connection, blocked vent or trapped air in a test",
+      "List at least three causes, such as a blocked vent, a worn valve or trapped air in a test. If a cross-connection or sewer gas looks possible, stop and follow the clinic's first step right away",
       "Choose the cheapest test that rules one out, such as isolation, dye or smoke"
      ]
     },

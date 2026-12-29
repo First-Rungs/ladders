@@ -1021,27 +1021,27 @@
      "name": "Describe",
      "do": [
       "Choose an error such as a wrong valve or skipped check",
-      "Sort the cases into slips, lapses, mistakes and violations"
+      "Sort the cases into slips, lapses, mistakes and violations, leaving out names"
      ]
     },
     {
      "name": "Find the trap",
      "do": [
-      "Review rosters, overtime, handovers, labels and alarm load with workers",
+      "With the manager's okay, review rosters, overtime, handovers, labels and alarm load with workers",
       "Read what fatigue research says about long and night shifts"
      ]
     },
     {
      "name": "Redesign",
      "do": [
-      "Choose a control such as a shape-coded fitting, an interlock or a changed shift pattern",
+      "Choose a control to mock up, such as a shape-coded fitting, an interlock or a changed shift pattern",
       "Reject any fix that begins with \"remind\""
      ]
     },
     {
      "name": "Show",
      "do": [
-      "Test the design in a mock-up or trial with six users",
+      "Test the design with six users in a mock-up, away from live equipment and real shifts",
       "Report error counts and the new trap you may have created"
      ]
     }

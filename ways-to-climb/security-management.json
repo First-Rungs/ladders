@@ -702,7 +702,7 @@
     {
      "name": "Find the source",
      "do": [
-      "Look for your state's licensing agency and its officer handbook",
+      "Look for your state's licensing agency and any officer handbook or rules, or try your city's licensing office if your state has none",
       "Avoid advice from forums and films"
      ]
     },
@@ -1476,8 +1476,8 @@
     {
      "name": "Sort",
      "do": [
-      "Label each alert real, nuisance, fault, user error or unknown",
-      "Note place, hour and weather"
+      "With the building manager's permission, label each alert real, nuisance, fault, user error or unknown",
+      "Note place, hour and weather, leave out names and faces, and share the records only with people the manager approves"
      ]
     },
     {
@@ -1497,7 +1497,7 @@
     {
      "name": "Test",
      "do": [
-      "Have the technician trigger real-type tests at a planned time",
+      "Have the technician warn the monitoring center, officers and anyone in the building, run the planned tests, then tell them all when it is back to normal. If any other alarm sounds, get out and call 911",
       "Compare misses as well as false alarms for the next month"
      ]
     }
@@ -2012,7 +2012,7 @@
   {
    "id": "fr-security-management-080-8",
    "name": "Threat Team Case Conference",
-   "summary": "You serve on a multidisciplinary threat assessment team and work four closed or fictional cases to a management plan.",
+   "summary": "You serve on a multidisciplinary threat assessment team and work four cases to a management plan, either fictional or closed ones with names and identifying details already removed by the team lead.",
    "time": "a few weeks",
    "steps": [
     {

@@ -11,7 +11,7 @@
     {
      "name": "Clear the floor",
      "do": [
-      "Move furniture back",
+      "Have a parent move the furniture back while you stay clear",
       "Check the floor for toys"
      ]
     },
@@ -846,7 +846,7 @@
      "name": "Prepare",
      "do": [
       "Make a skills video with the coach",
-      "Write to programs yourself"
+      "Write to programs yourself, with a parent checking and copied on every message"
      ]
     }
    ],

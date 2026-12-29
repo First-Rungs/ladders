@@ -1037,7 +1037,7 @@
     {
      "name": "Write yours",
      "do": [
-      "Say how to reach you, what may be tested and when you will answer",
+      "With a grown-up, set up an email address just for this that they read too, and list it. Say what may be tested and when you will answer. Keep your name, phone and home address off the page and file",
       "Add a security.txt file in the place the standard names"
      ]
     },
@@ -1115,13 +1115,13 @@
   {
    "id": "fr-software-development-070-7",
    "name": "Expand and Contract Release",
-   "summary": "Rename or split a column in a live system through the expand and contract pattern, with every step able to roll back.",
+   "summary": "Rename or split a column in a live system through the expand and contract pattern, with every step able to roll back until the old column is dropped.",
    "time": "a few weeks",
    "steps": [
     {
      "name": "Plan the steps",
      "do": [
-      "Add the new column, write to both, backfill, switch reads and then drop the old one",
+      "Add the new column, write to both, backfill, switch reads, stop writing to the old one, make a backup and test that it restores, and then drop the old one",
       "Put each step in its own release"
      ]
     },
@@ -1143,7 +1143,7 @@
      "name": "Show",
      "do": [
       "Finish in production with the error rate flat",
-      "Give the reviewer the pipeline runs and the rollback command for each step"
+      "Give the reviewer the pipeline runs and the rollback command for each step before the drop, plus how to restore the backup after it"
      ]
     }
    ],

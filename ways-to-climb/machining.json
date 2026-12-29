@@ -243,23 +243,23 @@
     {
      "name": "Test",
      "do": [
-      "Seed errors, such as a wrong alloy, old revision, dirty probe and impossible date",
+      "With the lead machinist, seed errors in simulation only, never on a live machine or job, such as a wrong alloy, old revision, dirty probe reading and impossible date",
       "Record which were caught and by whom",
-      "Include normal days, not just demonstrations"
+      "Include simulated normal days, not just demonstrations"
      ]
     },
     {
      "name": "Set",
      "do": [
-      "Give each system an owner, version control, stop rule and review date",
-      "Teach operators how to overrule it"
+      "With the shop manager's approval, give each system an owner, version control, stop rule and review date",
+      "With the lead machinist, teach operators how to overrule it without bypassing a guard or interlock"
      ]
     },
     {
      "name": "Prove",
      "do": [
       "Compare scrap, crashes, late orders and overrides for a season",
-      "Take back one power that was not earned"
+      "Ask the shop manager to take back one power that was not earned"
      ]
     }
    ],
@@ -333,15 +333,15 @@
      "do": [
       "Rank losses over a year by harm and cost",
       "Define one measure that cannot be gamed",
-      "Choose a similar cell to stay unchanged at first"
+      "Choose a similar cell to stay unchanged at first, but fix any known danger in both cells right away"
      ]
     },
     {
      "name": "Change",
      "do": [
-      "Let the people doing the work test two fixes",
+      "Let the people doing the work test two fixes the shop's safety lead has checked",
       "Run the best long enough to cover shifts and materials",
-      "Record side effects"
+      "Record side effects, and if a fix prevents injuries, use it in both cells right away"
      ]
     },
     {
