@@ -1,5 +1,9 @@
 # Changelog — Editing and Publishing
 
+## 1.0.2 (28 Dec 2026)
+
+- Credential mapping: a bachelor's degree with a publishing internship moves from rung 80 to 60, the rung of a first editorial job. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (28 Dec 2026)
 
 - Scope: writing manuals and documentation now points to the new Technical Writing field ladder (`technical-writing`) instead of "a later Technical Writing ladder". No can-do changed.

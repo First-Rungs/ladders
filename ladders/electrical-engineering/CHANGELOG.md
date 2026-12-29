@@ -1,5 +1,9 @@
 # Changelog — Electrical Engineering
 
+## 1.0.4 — 28 Dec 2026
+
+- Credential mapping: the Electricity merit badge moves from rung 30 to 15, because it asks for an electromagnet or simple motor and reading a meter and bill, not a project designed from requirements. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.3 — 27 Dec 2026
 - Scope: designing computer hardware (digital logic, processors, embedded systems and chips) now points to the new Computer Hardware Engineering field ladder (`computer-hardware-engineering`). No can-do changed.
 

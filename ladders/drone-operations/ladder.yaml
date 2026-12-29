@@ -3,7 +3,7 @@ name: Drone Operations
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Flying small uncrewed aircraft safely, lawfully and usefully, from a first
   indoor hover to leading a drone program as chief pilot: flying skill,
@@ -88,16 +88,16 @@ credential_crosswalk:
     rung: 50
     url: https://www.faa.gov/uas/commercial_operators
     note: Calibration, the working credential that anchors the middle of this ladder; RC Aviation maps it at 60 for rules knowledge only. The FAA sets a minimum age. Proposal until a maintainer confirms.
+  - credential: ASPRS certification, UAS specialty (Technologist level)
+    issuer: American Society for Photogrammetry and Remote Sensing
+    rung: 60
+    url: https://www.asprs.org/certification
+    note: "About this rung for the mapping strand (checking the accuracy of a map). Rung 80 is leading a drone program, which it does not cover. It requires years of professional experience, so it is readiness only. Proposal until the issuer or a maintainer confirms."
   - credential: Uncrewed Aircraft Systems Flight and Operations bachelor's degree
     issuer: Kansas State University Salina (one example of university UAS programs)
     rung: 70
     url: https://www.salina.k-state.edu/academics/degree-options/uas-flight/
     note: About this rung (crewed operations, beyond-visual-line-of-sight work, payloads, instructing). Proposal until a maintainer confirms.
-  - credential: ASPRS certification, UAS specialty (Technologist level)
-    issuer: American Society for Photogrammetry and Remote Sensing
-    rung: 80
-    url: https://www.asprs.org/certification
-    note: About this rung for the mapping strand; it requires years of professional experience, so it is readiness only. Proposal until the issuer or a maintainer confirms.
   - credential: Master's degree in uncrewed systems (for example, M.S. in Uncrewed Systems)
     issuer: Embry-Riddle Aeronautical University (one example of many accredited programs)
     rung: 100

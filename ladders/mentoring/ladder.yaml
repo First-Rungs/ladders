@@ -3,7 +3,7 @@ name: Mentoring
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: mentoring
 summary: >
   Helping another person grow through a lasting relationship: from learning
@@ -101,9 +101,9 @@ credential_crosswalk:
     note: About this rung. Proposal until a maintainer confirms.
   - credential: EIA Foundation or Practitioner (mentor or coach)
     issuer: EMCC Global
-    rung: 80
+    rung: 60
     url: https://emccglobal.org/home/accreditation/eia/
-    note: About this rung (Foundation from one year and 50 client hours; Practitioner from three years and 100 hours, with supervision). Proposal until the issuer or a maintainer confirms.
+    note: "About this rung (Foundation from one year and 50 client hours; Practitioner from three years and 100 hours, with supervision); rung 80 asks for designing and running a whole mentoring program. Proposal until the issuer or a maintainer confirms."
   - credential: EIA Senior Practitioner (mentor or coach)
     issuer: EMCC Global
     rung: 90
@@ -131,7 +131,7 @@ sources:
   - title: EMCC Global Individual Accreditation (EIA)
     publisher: EMCC Global
     url: https://emccglobal.org/home/accreditation/eia/
-    used_for: defining rungs 80 to 100 (Foundation, Practitioner, Senior Practitioner and Master Practitioner levels)
+    used_for: rungs 60 to 100 (Foundation, Practitioner, Senior Practitioner and Master Practitioner levels)
   - title: Becoming a Better Mentor
     publisher: MENTOR
     url: https://mentoring.org/resource/becoming-a-better-mentor/

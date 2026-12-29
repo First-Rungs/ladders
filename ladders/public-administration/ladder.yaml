@@ -3,7 +3,7 @@ name: Public Administration
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: public-administration
 summary: >
   Running public organizations and the services they provide: from noticing
@@ -129,11 +129,6 @@ credential_crosswalk:
     rung: 100
     url: https://www.naspaa.org/
     note: The depth marker for rung 100; NASPAA's universal required competencies (leading and managing in public governance, taking part in the policy process, analysis and evidence-based decisions, a public service perspective, and communicating with a diverse public) frame the rung. The rung also asks for real practice. Proposal until a maintainer confirms.
-  - credential: Presidential Management Fellows Program
-    issuer: U.S. Office of Personnel Management
-    rung: 100
-    url: https://www.pmf.gov/
-    note: A two-year federal fellowship for recent advanced-degree graduates; selection sits about rung 100. Proposal until a maintainer confirms.
   - credential: Local Government Management Fellowship
     issuer: ICMA
     rung: 100

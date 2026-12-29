@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (28 Dec 2026)
+
+- Credential mapping: Wwise Fundamentals certification moves from rung 70 to 60, where putting sounds into a game is a can-do; rung 70 asks nothing about games. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable early-career producer or engineer can do at the end of a strong master's program in sound recording, music technology or music production (McGill, NYU Steinhardt, Berklee): lead complete professional records, soundtracks or live productions, advance practice in the field, direct and judge machine-made work and teach others.
 - Fifteen rungs (0 to 100 by tens, plus finer rungs 5, 15 and 25 on the climb most learners make, and a Safety Gate at 35), 74 can-dos across six strands (listening and acoustics, recording and signal flow, editing, mixing and mastering, live sound, sound for picture and games). Rung titles: 0 Notices and names sounds; 5 Records a sound and plays it back; 10 Makes a short sound piece from loops and recordings; 15 Records a clean voice and edits out mistakes; 20 Records and mixes several tracks; 25 Connects a microphone and headphones and follows the signal; 30 Produces a finished song or audio piece; 35 Live sound Safety Gate: first small PA; 40 Runs sound for small events and records ensembles; 50 Engineers a full production at high school depth; 60 Ready for first work as an assistant engineer; 70 Trains in depth in recording, live sound or sound for media; 80 Leads projects as an engineer; 90 Works at master's depth in production and engineering; 100 Produces and engineers at master level.

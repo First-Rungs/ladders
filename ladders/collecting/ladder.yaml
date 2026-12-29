@@ -3,7 +3,7 @@ name: Collecting
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Building a collection on purpose and looking after it: choosing a focus such
   as coins, stamps, cards, postcards or natural objects, handling and storing
@@ -74,16 +74,16 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+  - credential: Coin Collecting merit badge
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/merit-badges/coin-collecting/
+    note: "About this rung (coin terms, storage and sets of coins). It asks for less than the top rung, which is a public exhibit, fakes and trading. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: Collections merit badge
     issuer: Scouting America
     rung: 4
     url: https://www.scouting.org/merit-badges/collections/
     note: About the top rung, which Museum Curation and Conservation also places at its rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Coin Collecting merit badge
-    issuer: Scouting America
-    rung: 4
-    url: https://www.scouting.org/merit-badges/coin-collecting/
-    note: About the top rung for a coin collector. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Stamp Collecting merit badge
     issuer: Scouting America
     rung: 4
@@ -101,7 +101,7 @@ sources:
   - title: Collections, Coin Collecting and Stamp Collecting merit badges
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/collections/
-    used_for: youth scope (a focus, care and storage, identification, records, an exhibit); cited, their titles not used as ours; mapped at rung 4
+    used_for: youth scope (a focus, care and storage, identification, records, an exhibit); cited, their titles not used as ours; Coin Collecting mapped at rung 2, the other two at rung 4
   - title: Introduction to Stamp Collecting
     publisher: Smithsonian National Postal Museum
     url: https://postalmuseum.si.edu/introduction-to-stamp-collecting

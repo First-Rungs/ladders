@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (28 Dec 2026)
+
+- Credential mapping: ASPRS certification, UAS specialty (Technologist level), moves from rung 80 to 60, because it covers mapping with drones and rung 80 is leading a drone program. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 - Dead link replaced: Embry-Riddle's M.S. in Uncrewed Systems now points to its current page. No can-do changed.
 

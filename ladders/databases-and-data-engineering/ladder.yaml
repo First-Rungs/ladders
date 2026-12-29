@@ -3,7 +3,7 @@ name: Databases and Data Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: databases-and-data-engineering
 summary: >
   Designing, building and running the systems that store data and move it to
@@ -108,9 +108,9 @@ external_standard: null
 credential_crosswalk:
   - credential: CompTIA Tech+
     issuer: CompTIA
-    rung: 30
+    rung: 20
     url: https://www.comptia.org/en-us/certifications/tech/
-    note: Entry certification with no experience required that covers data and database basics among other technology topics. Supports the head can-dos to about this rung. Proposal until a maintainer confirms.
+    note: "Entry certification with no experience required that covers what tables, keys and queries are, among other technology topics. Supports the head can-dos to about this rung; rung 30 asks for building a database. Proposal until a maintainer confirms."
   - credential: Oracle Database SQL Certified Associate (exam 1Z0-071)
     issuer: Oracle
     rung: 50

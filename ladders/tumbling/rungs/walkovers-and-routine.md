@@ -41,9 +41,6 @@ credentials:
 - credential: Trampoline and Tumbling Development Program, tumbling event, preparatory levels (Levels 1 to 4)
   issuer: USA Gymnastics
   url: https://usagym.org/tt/development/
-- credential: Women's Level 1 or Men's Level 1, floor exercise only
-  issuer: USA Gymnastics
-  url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
 ways_to_learn:
 - kind: program
   title: Trampoline and Tumbling Development Program (USA Gymnastics)
@@ -100,4 +97,3 @@ The next skills, back handsprings, saltos (flips) and twists, are outside this l
 ## Credentials
 
 - USA Gymnastics Trampoline and Tumbling Development Program, tumbling event, preparatory levels (Levels 1 to 4): a learner who finishes this rung is likely ready to work in these levels with a coach. The level content was not read; a proposal until a maintainer confirms it.
-- USA Gymnastics Women's or Men's Level 1, floor exercise only: the floor strand of the level the Gymnastics ladder places at rung 10. Level names are USA Gymnastics' own.

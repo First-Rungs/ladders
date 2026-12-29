@@ -27,7 +27,10 @@ can_dos:
 prerequisites: [{ladder: collecting, rung: focus-and-first-finds}]
 next: [{ladder: collecting, rung: records-and-research}]
 safety: []
-credentials: []
+credentials:
+  - credential: Coin Collecting merit badge
+    issuer: Scouting America
+    url: 'https://www.scouting.org/merit-badges/coin-collecting/'
 ways_to_learn:
   - kind: website
     title: Mint Marks (United States Mint)
@@ -78,4 +81,5 @@ Cleans or polishes coins to make them shine; keeps stamps loose in an envelope o
 None at this rung. Watermark fluids are not needed; a dark tray is enough.
 
 ## Credentials
-None at this rung.
+- Coin Collecting merit badge (Scouting America), about this rung.
+Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.
