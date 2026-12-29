@@ -3,7 +3,7 @@ name: Sociology and Anthropology
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   The study of how people live together, from noticing the customs of one's own
   family to designing, carrying out and defending original research on societies
@@ -80,7 +80,11 @@ scope: >
   and Civics and Government own their own questions; Statistics owns the
   mathematics of inference; the Oral History skill ladder owns recorded life
   stories and their preservation; Counseling and Social Work owns helping people
-  as a practice; Marketing and UX Design own research on customers and products.
+  as a practice; Marketing and UX Design own research on customers and products;
+  Cultural Studies owns area, ethnic, Indigenous, American and cultural studies,
+  which study a community or region across disciplines and from its own voices,
+  while this ladder keeps the scientific study of groups, ethnography as a
+  discipline and survey research.
   Beyond 100 (a note, not a rung): doctoral research and a long-term field site
   of one's own; certification as a sociological practitioner by the Association
   for Applied and Clinical Sociology, which asks for a graduate degree and
@@ -93,7 +97,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [oral-history, statistics-basics]
-  feeds: [public-administration, urban-and-regional-planning, gerontology, ux-design, philosophy-and-religious-studies]
+  feeds: [public-administration, urban-and-regional-planning, gerontology, ux-design, philosophy-and-religious-studies, cultural-studies]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

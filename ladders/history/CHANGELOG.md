@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (29 Dec 2026)
+- Scope: area, ethnic, Indigenous, American and cultural studies belong to the new Cultural Studies field ladder, which uses this ladder's historical method; `feeds` lists it. No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 
