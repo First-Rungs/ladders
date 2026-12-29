@@ -1,5 +1,9 @@
 # Changelog — Databases and Data Engineering
 
+## 1.0.3 (28 Dec 2026)
+
+- Credential mapping: CompTIA Tech+ moves from rung 30 to 20, because data is a small part of an entry exam and rung 30 is building a database. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 (18 Dec 2026)
 - Dead link replaced: the American Statistical Association's Census at School link now points to the program's current address, ww2.amstat.org/censusatschool. No can-do changed.
 

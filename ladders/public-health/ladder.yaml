@@ -3,7 +3,7 @@ name: Public Health
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: public-health
 summary: >
   Protecting and improving the health of whole communities: from teaching a
@@ -107,11 +107,11 @@ scope: >
   ready for community health work; 60 a completed community health worker
   apprentice, research assistant or public health student on a team; 70 a
   public health graduate who can sit the CHES exam (CEPH-accredited
-  bachelor's); 80 foundational applied epidemiology, as the Council of State
+  bachelor's) or a clinical research coordinator, with the CCRC or CCRP
+  after the hours they require; 80 foundational applied epidemiology, as the Council of State
   and Territorial Epidemiologists' 2023 competencies describe it for people
   completing academic programs or early in their careers; 90 leading one
-  part of public health work, the CPH exam on its student pathway and, for
-  research coordinators, the CCRC or CCRP after the hours they require; and
+  part of public health work and the CPH exam on its student pathway; and
   100 is master level, a highly capable practitioner with an MPH from a
   CEPH-accredited school or program (its foundational competencies, applied
   practice experiences and integrative learning experience) or equal depth.
@@ -158,6 +158,11 @@ credential_crosswalk:
     rung: 60
     url: https://www.nbphe.org/certified-in-public-health-essentials/
     note: About this rung; announced for people early in a public health career, open after a year of public health work or a public health degree. Not yet offered when checked (20 Dec 2026). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified in Disease Intervention (CDI)
+    issuer: National Board of Public Health Examiners
+    rung: 60
+    url: https://www.nbphe.org/certified-in-disease-intervention/cdi-eligibility/
+    note: "About this rung, where interviewing for a case investigation or contact tracing is a can-do; asks for at least a year in a role whose main purpose is infectious disease intervention (case interviews, contact tracing, partner services). Proposal until the issuer or a maintainer confirms."
   - credential: Certified Health Education Specialist (CHES)
     issuer: National Commission for Health Education Credentialing (NCHEC)
     rung: 70
@@ -168,26 +173,21 @@ credential_crosswalk:
     rung: 70
     url: https://ceph.org/about/org-info/who-we-accredit/accredited/
     note: About this rung, with a cumulative capstone or applied experience as CEPH's bachelor's criteria require. Proposal until a maintainer confirms.
-  - credential: Certified in Disease Intervention (CDI)
-    issuer: National Board of Public Health Examiners
-    rung: 80
-    url: https://www.nbphe.org/certified-in-disease-intervention/cdi-eligibility/
-    note: About this rung; asks for at least a year in a role whose main purpose is infectious disease intervention (case interviews, contact tracing, partner services). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Clinical Research Coordinator (CCRC)
+    issuer: Association of Clinical Research Professionals (ACRP)
+    rung: 70
+    url: https://acrpnet.org/certification/crc-certification
+    note: "About this rung on the research path, where coordinating study visits is a can-do; asks for 3,000 hours of verifiable clinical research work, part of which an approved education program can replace. Proposal until the issuer or a maintainer confirms."
+  - credential: Certified Clinical Research Professional (CCRP)
+    issuer: Society of Clinical Research Associates (SOCRA)
+    rung: 70
+    url: https://socra.org/?p=2357
+    note: "About this rung on the research path, where coordinating study visits is a can-do; most candidates qualify with two years of full-time clinical research work in the last five years. Proposal until the issuer or a maintainer confirms."
   - credential: Certified in Public Health (CPH), student or alumni pathway
     issuer: National Board of Public Health Examiners
     rung: 90
     url: https://www.nbphe.org/certified-in-public-health/cph-eligibility-requirements/
     note: About this rung; students in CEPH-accredited graduate schools and programs may sit the exam and are provisionally certified until they graduate. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Clinical Research Coordinator (CCRC)
-    issuer: Association of Clinical Research Professionals (ACRP)
-    rung: 90
-    url: https://acrpnet.org/certification/crc-certification
-    note: About this rung on the research path; asks for 3,000 hours of verifiable clinical research work, part of which an approved education program can replace. Proposal until the issuer or a maintainer confirms.
-  - credential: Certified Clinical Research Professional (CCRP)
-    issuer: Society of Clinical Research Associates (SOCRA)
-    rung: 90
-    url: https://socra.org/?p=2357
-    note: About this rung on the research path; most candidates qualify with two years of full-time clinical research work in the last five years. Proposal until the issuer or a maintainer confirms.
   - credential: Master of Public Health (MPH) from a CEPH-accredited school or program
     issuer: Council on Education for Public Health (CEPH), accrediting colleges and universities
     rung: 100
@@ -234,11 +234,11 @@ sources:
   - title: CCRC certification
     publisher: Association of Clinical Research Professionals (ACRP)
     url: https://acrpnet.org/certification/crc-certification
-    used_for: rung 90 (research path)
+    used_for: rung 70 (research path)
   - title: CCRP candidate eligibility
     publisher: Society of Clinical Research Associates (SOCRA)
     url: https://socra.org/?p=2357
-    used_for: rung 90 (research path)
+    used_for: rung 70 (research path)
   - title: Health Education Specialists (21-1091.00); Epidemiologists (19-1041.00); Community Health Workers (21-1094.00); Clinical Research Coordinators (11-9121.01)
     publisher: O*NET OnLine (U.S. Department of Labor)
     url: https://www.onetonline.org/link/summary/19-1041.00

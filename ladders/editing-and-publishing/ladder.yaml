@@ -3,7 +3,7 @@ name: Editing and Publishing
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: editing-and-publishing
 summary: >
   Turning other people's writing into finished books, magazines and digital
@@ -53,7 +53,7 @@ workforce_entry:
   roles: ["editorial assistant", "proofreader", "publishing apprentice"]
   basis:
     method: rung-text
-    note: "Rung 60 holds the supporting work a publisher pays a newcomer to do under an editor: proofreading typeset pages, copyediting short pieces with queries and keeping a title's schedule and records. England's level 4 publishing professional apprenticeship hires school leavers into editorial, production, rights and marketing assistant roles at this point. O*NET places editors and proofreaders in Job Zone Four, where a bachelor's degree is usual, so many US assistant posts are filled at rung 80; apprenticeships, internships and freelance proofreading open earlier."
+    note: "Rung 60 holds the supporting work a publisher pays a newcomer to do under an editor: proofreading typeset pages, copyediting short pieces with queries and keeping a title's schedule and records. England's level 4 publishing professional apprenticeship hires school leavers into editorial, production, rights and marketing assistant roles at this point. O*NET places editors and proofreaders in Job Zone Four, where a bachelor's degree is usual, so many US assistant posts are filled by graduates; apprenticeships, internships and freelance proofreading open earlier."
     sources:
       - title: "Editors (27-3041.00)"
         publisher: "O*NET OnLine (U.S. Department of Labor)"
@@ -101,7 +101,7 @@ scope: >
   Brookes University's MA Publishing Media, Emerson College's graduate
   program in Publishing and Writing) with the practice to lead a list and
   set editorial standards. A bachelor's degree with a publishing internship
-  sits at 80. The Poynter ACES certificates sit at 70, 80 and 90, as on
+  sits at 60. The Poynter ACES certificates sit at 70, 80 and 90, as on
   Writing. Editors Canada certification in one area sits at 100, as on
   Writing, although Editors Canada recommends about five years of editing
   before its exams, so most editors earn it beyond 100. Beyond 100 (a note,
@@ -135,6 +135,11 @@ credential_crosswalk:
     rung: 60
     url: https://skillsengland.education.gov.uk/apprenticeships/st0532-v1-0
     note: "England's level 3 apprenticeship (about eighteen months) for editorial, production, rights, marketing and publicity assistants; retired for new starts from May 2024 and replaced by the level 4 publishing professional apprenticeship. Listed for people who completed it. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Bachelor's degree in English, publishing, journalism or a related field, with a publishing internship"
+    issuer: "Accredited colleges and universities"
+    rung: 60
+    url: https://www.onetonline.org/link/summary/27-3041.00
+    note: "About this rung, being ready for a first editorial job. O*NET places editors and proofreaders in Job Zone Four, where a bachelor's degree is usual. Rung 80 asks for editing and managing whole books, which takes paid experience. Proposal until a maintainer confirms. Readiness, not requirement."
   - credential: "Poynter ACES Introductory Certificate in Editing"
     issuer: "ACES, The Society for Editing, and the Poynter Institute"
     rung: 70
@@ -150,11 +155,6 @@ credential_crosswalk:
     rung: 80
     url: https://aceseditors.org/aces-poynter-certificate-program/
     note: "Deeper courses on grammar, working with writers, ethics, law and technology, with a final assessment. The same rung as on Writing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
-  - credential: "Bachelor's degree in English, publishing, journalism or a related field, with a publishing internship"
-    issuer: "Accredited colleges and universities"
-    rung: 80
-    url: https://www.onetonline.org/link/summary/27-3041.00
-    note: "O*NET places editors and proofreaders in Job Zone Four, where a bachelor's degree is usual. Proposal until a maintainer confirms. Readiness, not requirement."
   - credential: "Intermediate Member"
     issuer: "Chartered Institute of Editing and Proofreading (CIEP)"
     rung: 80

@@ -3,7 +3,7 @@ name: Electrical Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.4
 summary: >
   Designing, analyzing and testing electrical systems that make, move, control
   and use energy and signals, from lighting a first bulb and making an
@@ -113,9 +113,9 @@ external_standard: null
 credential_crosswalk:
   - credential: Electricity merit badge
     issuer: Scouting America
-    rung: 30
+    rung: 15
     url: https://www.scouting.org/merit-badges/electricity/
-    note: About this rung, as Electrical Trade places it (electromagnets, AC and DC, ways electricity is generated, meters and energy bills, hands-on projects, careers). Its home safety inspection, overloads and room wiring plan belong to Electrical Trade. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: "About this rung (electromagnets, AC and DC, ways electricity is generated, meters and energy bills, hands-on projects, careers). Rung 30 asks for a project of the learner's own, designed from requirements. Its home safety inspection, overloads and room wiring plan belong to Electrical Trade. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: FIRST Tech Challenge, team member who wires the robot
     issuer: FIRST
     rung: 40
@@ -155,7 +155,7 @@ sources:
   - title: Electricity merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/electricity/
-    used_for: rungs 0 to 30 (electromagnets, AC and DC, generation, energy bills, hands-on motor and circuit projects) and the rung 30 crosswalk; cited, not copied
+    used_for: rungs 0 to 30 (electromagnets, AC and DC, generation, energy bills, hands-on motor and circuit projects) and the rung 15 crosswalk; cited, not copied
   - title: "EIA Energy Kids"
     publisher: U.S. Energy Information Administration
     url: https://www.eia.gov/kids/

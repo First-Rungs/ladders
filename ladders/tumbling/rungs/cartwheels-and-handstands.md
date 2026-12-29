@@ -44,7 +44,10 @@ safety:
 - can_do: tumbling-2-hands-4
   why: Bridges load the back and shoulders; the coach decides how far to push and stretches are never forced by a parent, a teammate or the learner.
   tier: gate
-credentials: []
+credentials:
+- credential: Women's Level 1 or Men's Level 1, floor exercise only
+  issuer: USA Gymnastics
+  url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
 ways_to_learn:
 - kind: program
   title: Trampoline and Tumbling Development Program (USA Gymnastics)
@@ -99,4 +102,5 @@ Tumbling is learned in a gym or class led by a qualified coach (for a USA Gymnas
 
 ## Credentials
 
-None at this rung.
+- USA Gymnastics Women's or Men's Level 1, floor exercise only: the floor strand of the level the Gymnastics ladder places at rung 10. Level names are USA Gymnastics' own.
+Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.

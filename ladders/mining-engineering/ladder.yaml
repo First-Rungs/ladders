@@ -3,7 +3,7 @@ name: Mining Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: mining-engineering
 summary: >
   Engineering mines across their whole life: from tracing everyday things to
@@ -149,6 +149,11 @@ credential_crosswalk:
     rung: 60
     url: https://www.msha.gov/training-education
     note: Required before work at a US mine, interns included; part of the rung 60 Safety Gate, for adults. Proposal until a maintainer confirms.
+  - credential: Experienced miner status
+    issuer: Mine Safety and Health Administration rules (30 CFR Part 48)
+    rung: 60
+    url: https://www.msha.gov/training-education
+    note: "New miner training (a can-do at this rung) plus at least twelve months of mining experience; it does not show the design work of rung 80. Proposal until a maintainer confirms."
   - credential: Bachelor's degree in mining engineering (ABET-accredited)
     issuer: Accredited universities (accreditation by ABET; SME is the lead society for the mining program criteria)
     rung: 70
@@ -159,11 +164,6 @@ credential_crosswalk:
     rung: 70
     url: https://ncees.org/exams/fe-exam/
     note: About this rung; mining graduates usually take the Other Disciplines exam. The first step toward the Professional Engineer license, which sits beyond 100. Proposal until a maintainer confirms.
-  - credential: Experienced miner status
-    issuer: Mine Safety and Health Administration rules (30 CFR Part 48)
-    rung: 80
-    url: https://www.msha.gov/training-education
-    note: New miner training plus at least twelve months of mining experience; for an engineer it marks a first year or more of work on a mine. Proposal until a maintainer confirms.
   - credential: Mine foreman certificate (underground or surface)
     issuer: State mine safety agencies (example, West Virginia Office of Miners' Health, Safety and Training)
     rung: 90

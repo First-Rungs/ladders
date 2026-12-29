@@ -3,7 +3,7 @@ name: Industrial Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: industrial-engineering
 summary: >
   Designing and improving systems of people, materials, information,
@@ -102,7 +102,7 @@ scope: >
   licensed for most work, so it follows Mechanical and Civil Engineering:
   the ABET-accredited bachelor's degree and the Fundamentals of Engineering
   exam, Industrial and Systems, sit at 70; Green Belt-level project
-  leadership at 70 to 80 and Black Belt-level at 90; and 100 is master
+  leadership at 70 and Black Belt-level at 90; and 100 is master
   level, a highly capable industrial engineer with master's-depth study in
   industrial engineering or operations research who leads the design of
   whole production or service systems. Solvers, simulation and scheduling
@@ -138,6 +138,11 @@ credential_crosswalk:
     rung: 50
     url: https://www.asq.org/cert/six-sigma-yellow-belt
     note: About this rung; no experience or education requirement; supports improvement projects by collecting data. Proposal until the issuer or a maintainer confirms.
+  - credential: CAP-Essentials
+    issuer: Certified Analytics Professional (CAP)
+    rung: 50
+    url: https://www.certifiedanalytics.org/cap-essentials
+    note: "About this rung, as on Data Science and Analytics; an entry exam with no prerequisites on the analytics process from problem framing to deployment. Proposal until the issuer or a maintainer confirms."
   - credential: Industrial Engineering Technician registered apprenticeship (RAPIDS 0259), completion
     issuer: U.S. Department of Labor (Registered Apprenticeship)
     rung: 60
@@ -163,11 +168,6 @@ credential_crosswalk:
     rung: 70
     url: https://www.iise.org/trainingcenter/faq
     note: About this rung; a course with an exam in place of a project, open to students. Proposal until the issuer or a maintainer confirms.
-  - credential: CAP-Essentials
-    issuer: Certified Analytics Professional (CAP)
-    rung: 70
-    url: https://www.certifiedanalytics.org/cap-essentials
-    note: About this rung; an exam with no prerequisites on the analytics process from problem framing to deployment. Proposal until the issuer or a maintainer confirms.
   - credential: Improvement practitioner apprenticeship (Level 4, England), completion
     issuer: Skills England
     rung: 70
@@ -175,9 +175,9 @@ credential_crosswalk:
     note: About this rung for leading improvement projects; it does not give an engineering degree's analytical depth. Proposal until a maintainer confirms.
   - credential: Certified Six Sigma Green Belt (CSSGB)
     issuer: ASQ
-    rung: 80
+    rung: 70
     url: https://www.asq.org/cert/six-sigma-green-belt
-    note: About this rung; ASQ asks for three years of full-time, paid work experience in its body of knowledge, so it follows a few years of practice after the degree at 70 (Manufacturing Technology places it at 70 for production supervisors). Proposal until the issuer or a maintainer confirms.
+    note: "About this rung, where leading a Green Belt-sized project is a can-do, as Manufacturing Technology places it. ASQ asks for three years of full-time, paid work experience in its body of knowledge, so many holders are further on. Proposal until the issuer or a maintainer confirms."
   - credential: Certified in Planning and Inventory Management (CPIM)
     issuer: Association for Supply Chain Management (ASCM)
     rung: 80
@@ -259,7 +259,7 @@ sources:
   - title: Certified Six Sigma Yellow, Green and Black Belt
     publisher: ASQ
     url: https://www.asq.org/cert/six-sigma-black-belt
-    used_for: rungs 50, 80 and 90 (eligibility, none for Yellow Belt; years of experience for Green Belt; completed projects with affidavits for Black Belt)
+    used_for: rungs 50, 70 and 90 (eligibility, none for Yellow Belt; years of experience for Green Belt; completed projects with affidavits for Black Belt)
   - title: IISE Training Center, frequently asked questions (Six Sigma Green and Black Belt)
     publisher: Institute of Industrial and Systems Engineers
     url: https://www.iise.org/trainingcenter/faq
@@ -267,7 +267,7 @@ sources:
   - title: CAP-Essentials, CAP-Pro and CAP-Expert
     publisher: Certified Analytics Professional
     url: https://www.certifiedanalytics.org/
-    used_for: rungs 70 and 80 and the note beyond 100
+    used_for: rungs 50 and 80 and the note beyond 100
   - title: Improvement practitioner (ST0192), Improvement specialist (ST0555) and Improvement leader (ST0556) apprenticeships
     publisher: Skills England
     url: https://skillsengland.education.gov.uk/apprenticeships/st0555-v1-1

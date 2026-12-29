@@ -82,4 +82,4 @@ Walls are thick at the bottom and thin at the top; the rim is uneven or torn; th
 Ceramics and Pottery rung 25 Safety Gate: the wheel comes after that gate's wheel and dust parts, which rung 1 of this ladder meets; kilns stay with a qualified adult at every rung while the learner is a minor, and only ready-made, lead-free glazes an adult has chosen are used. Dust habits (wet cleaning, no sweeping, no dry sanding, a well-fitting N95 or P2 respirator for any task the adult judges dusty) apply at every rung.
 
 ## Credentials
-None at this rung.
+None at this rung. The Pottery merit badge (Scouting America) sits about here for its wheel-thrown piece; it does not ask for trimming, handles or a matched set. A proposal until the issuer or a maintainer confirms. Readiness, not requirement.

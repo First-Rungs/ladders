@@ -1,5 +1,11 @@
 # Changelog — Industrial Engineering
 
+## 1.0.1 — 28 Dec 2026
+
+- Credential mapping: the ASQ Certified Six Sigma Green Belt (CSSGB) moves from rung 80 to 70, where leading a Green Belt-sized project is a can-do.
+- Credential mapping: CAP-Essentials moves from rung 70 to 50, because it is an entry exam with no prerequisites.
+- Both are still proposals until the issuers or a maintainer confirm them. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Industrial Engineering field ladder, rungs 0 to 100 every 10, 50 can-dos. Designing and improving systems of people, materials, information, equipment and money: work methods and measurement, lean improvement, line balancing and layout, planning, scheduling and inventory, engineering economy, quality and statistics, Six Sigma, ergonomics and human factors, validation, optimization and simulation, up to the design of whole production and service systems. 100 is a highly capable industrial engineer with master's-depth study in industrial engineering or operations research who leads the design of whole production or service systems. Status draft until an industrial engineer, an operations research practitioner and an industrial engineering educator review it.

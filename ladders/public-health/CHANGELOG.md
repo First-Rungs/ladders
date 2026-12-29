@@ -1,5 +1,11 @@
 # Changelog — Public Health
 
+## 1.0.2 (28 Dec 2026)
+
+- Credential mapping: the CCRC and the CCRP move from rung 90 to 70, where coordinating study visits is a can-do; rung 90 is leading.
+- Credential mapping: Certified in Disease Intervention (CDI) moves from rung 80 to 60, where interviewing for contact tracing is a can-do.
+- All three are still proposals until the issuers or a maintainer confirm them. No can-do changed.
+
 ## 1.0.1 (27 Dec 2026)
 
 - Scope: the biology of the microbes behind infectious disease now points to the new Microbiology field ladder (`microbiology`). No can-do changed.

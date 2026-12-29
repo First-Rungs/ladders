@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 (28 Dec 2026)
+
+- Credential mapping: Children's Specialist 2 (CS 2) moves from rung 80 to 90, because teaching in the advanced zone is a can-do at rung 90. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 2.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

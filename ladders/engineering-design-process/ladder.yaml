@@ -3,7 +3,7 @@ name: Engineering Design Process
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Running the engineering design process from start to finish: defining a
   problem with the people who have it, setting criteria and constraints,
@@ -81,9 +81,9 @@ external_standard: null
 credential_crosswalk:
   - credential: Engineering merit badge
     issuer: Scouting America
-    rung: 30
+    rung: 4
     url: https://www.scouting.org/merit-badges/engineering/
-    note: Cited as a credential near the top rung (field rung 30), not as this ladder's title; a proposal until the issuer or a maintainer confirms it.
+    note: "About this rung (designing an original item, with building and testing as options). Cited as a credential, not as this ladder's title. Proposal until the issuer or a maintainer confirms it."
 sources:
   - title: Engineering Design Process (steps, from defining the problem to communicating results)
     publisher: Science Buddies
@@ -116,7 +116,7 @@ sources:
   - title: Engineering merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/engineering/
-    used_for: placing a full design project with notes and a presentation near field rung 30; cited as a credential, never as this ladder's title
+    used_for: designing an original item, with building and testing as options (rung 4); cited as a credential, never as this ladder's title
   - title: Mechanical Engineering ladder, rungs 20 to 35; Civil Engineering ladder, rungs 25 to 35
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders

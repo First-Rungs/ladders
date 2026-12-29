@@ -3,7 +3,7 @@ name: Dental, Optical and Prosthetic Technology
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: dental-and-optical-technology
 summary: >
   Making the crowns, bridges, dentures, appliances and eyeglasses that
@@ -102,9 +102,9 @@ credential_crosswalk:
   note: Requires an active basic certification, held through one three-year recertification period unless the candidate has a degree in opticianry; usually earned after several years of experience and further education. Proposal until a maintainer confirms.
 - credential: Additional CDT specialties
   issuer: National Board for Certification in Dental Laboratory Technology
-  rung: 90
+  rung: 80
   url: https://nbccert.org/enhance-your-cdt
-  note: A CDT who passes the written and practical exams of a further specialty; several specialties with lab leadership and teaching point toward rung 100. Proposal until a maintainer confirms.
+  note: "A CDT who passes the written and practical exams of a further specialty, which is what this rung describes; several specialties with lab leadership and teaching point toward rung 100. Proposal until a maintainer confirms."
 - credential: Master CDT
   issuer: National Board for Certification in Dental Laboratory Technology
   rung: 100

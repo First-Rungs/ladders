@@ -3,7 +3,7 @@ name: Wheel Throwing
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Making pots on the potter's wheel, from wedging and centering clay and
   opening a flat floor, through pulling walls into cylinders and bowls, to
@@ -59,9 +59,9 @@ external_standard: null
 credential_crosswalk:
   - credential: Pottery merit badge, Scouts BSA
     issuer: Scouting America
-    rung: 4
+    rung: 2
     url: https://www.scouting.org/merit-badges/pottery
-    note: About the top rung, which Ceramics and Pottery also places at its rung 30 (safe use of tools and materials, pottery terms from greenware to cone, decorated and glazed pieces). The badge does not require the wheel, so it overlaps this ladder rather than matching it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: "About this rung for one simple form thrown on the wheel (it also covers safe use of tools and materials, pottery terms from greenware to cone, and decorated and glazed pieces). It asks for no trimming, handles or matched set, so it sits below the top rung. Ceramics and Pottery places it at its rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: 4-H Ceramics project exhibit with wheel-thrown work, judged at a county fair
     issuer: 4-H (Cooperative Extension; examples, Colorado State University Extension and University of Illinois Extension)
     rung: 4

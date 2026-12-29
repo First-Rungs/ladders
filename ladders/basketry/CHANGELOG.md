@@ -1,5 +1,9 @@
 # Changelog — Basketry
 
+## 1.0.2 (28 Dec 2026)
+
+- Credential mapping: the Basketry merit badge moves from rung 4 to 2, because it does not ask for a written pattern, a handle or a lashed rim. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (19 Dec 2026)
 
 - Dead link replaced: the Dubois County 4-H reed craft rules, which are gone, are replaced by Tipton County's. The source line now says the baskets are suggestions, as the new guidelines do. No can-do changed.
