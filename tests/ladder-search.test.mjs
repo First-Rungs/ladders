@@ -71,21 +71,20 @@ test('the built home page has no hidden rows; the index links built pages and sp
     assert.ok(size === 'field' || size === 'skill');
     assert.ok(name && /^[a-z0-9 ]+$/.test(text), `${id}: text is normalised words`);
   }
-  // Same matches as the rows on /ladders/ (their data-text), for every ladder and a few queries.
+  // /ladders/ rows carry only their ladder id (data-l); the words they match come from the same index.
   const listPage = fs.readFileSync(path.join(dir, 'ladders', 'index.html'), 'utf8');
-  const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-  const old = new Map([...listPage.matchAll(/href="\/ladders\/([a-z0-9-]+)\/" data-text="([^"]*)"/g)].map((m) => [m[1], unesc(m[2])]));
+  assert.ok(/<div id="all-ladders" data-words="\/search\/ladders\.json">/.test(listPage), '/ladders/ points its search at the index');
+  const inIndex = new Set(idx.ladders.map((L) => L[0]));
+  const rowIds = [...listPage.matchAll(/href="\/ladders\/([a-z0-9-]+)\/" data-l="([a-z0-9-]+)"/g)];
+  assert.ok(rowIds.length > ids.length, `rows on /ladders/: ${rowIds.length}`);
+  for (const [, href, id] of rowIds) { assert.equal(href, id, `${id}: data-l matches its link`); assert.ok(inIndex.has(id), `${id} is in the index`); }
+  assert.ok(!/href="\/ladders\/[a-z0-9-]+\/" data-text=/.test(listPage), 'no ladder row repeats its search words in the page');
   const hit = (t, q) => { const s = ` ${t.replace(/[^a-z0-9]+/g, ' ')}`; return q.split(/\s+/).every((w) => s.includes(` ${w.replace(/[^a-z0-9]+/g, '')}`)); };
-  let compared = 0;
-  for (const [id, , text] of idx.ladders) {
-    if (!old.has(id)) continue;
-    compared++;
-    for (const q of ['ski', 'cook', 'robot build', 'art', 'computer-aided', 'first aid']) assert.equal(hit(text, q), hit(old.get(id), q), `${id} "${q}"`);
-  }
-  assert.ok(compared > ids.length * 0.9, `compared ${compared}`);
+  const text = new Map(idx.ladders.map((L) => [L[0], L[2]]));
+  for (const [id, q] of [['skiing', 'ski'], ['culinary-arts', 'cook'], ['robot-building', 'robot build'], ['first-aid', 'first aid']]) if (text.has(id)) assert.ok(hit(text.get(id), q), `${id} "${q}"`);
   const js = [...home.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).find((x) => x.includes("getAttribute('data-src')"));
   assert.ok(js, 'search script');
-  assert.deepEqual([...js.matchAll(/fetch\(([^)]*)\)/g)].map((m) => m[1]), ['src']);
+  assert.deepEqual([...js.matchAll(/fetch\(([^)]*)\)/g)].map((m) => m[1]), ['wsrc', 'src']);
   assert.ok(!/innerHTML|insertAdjacentHTML|document\.write/.test(js), 'rows are built as text, never HTML');
   assert.ok(!/localStorage|sessionStorage|cookie|sendBeacon|plausible/i.test(js), 'nothing typed is kept or counted');
 });

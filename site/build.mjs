@@ -547,10 +547,10 @@ const skillMeta = (s) => { const ct = countsTowardText(s); return ct ? `Counts t
 const zoneLabels = (cls = 'zones') => `<span class="${cls}" aria-hidden="true">${ZONES.map(([k, name, a, b]) => `<span class="z-${k}">${name}<small> ${a}–${b}</small></span>`).join('')}</span>`;
 const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}</span>`; };
 const refAttr = (l) => (l.kind === 'reference' ? ' data-ref' : ''); // the Reference filter on /ladders/ reads this
-const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}" data-kind="skill"${refAttr(s)}${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}${s.kind === 'reference' ? ' · Reference' : ''}</small></span></a>`;
+const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-l="${s.id}" data-kind="skill"${refAttr(s)}${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}${s.kind === 'reference' ? ' · Reference' : ''}</small></span></a>`;
 const fieldCard = (f) => {
   const feeders = feedersOf(f);
-  return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-kind="field"${refAttr(f)} data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
+  return `<a class="fcard" href="/ladders/${f.id}/" data-l="${f.id}" data-kind="field"${refAttr(f)} data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
 <span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span>${rungBar(f)}</a>`;
 };
@@ -584,8 +584,14 @@ const SEARCH_JS = `
     var mode=box.getAttribute('data-search');
     var form=box;
     var main=document.getElementById(box.getAttribute('data-scope')), scope=main;
-    var items=[].slice.call(main.querySelectorAll('[data-text]')), mainItems=items;
-    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll('[data-text]')):[];
+    var ITEM='[data-text],[data-l]', items=[].slice.call(main.querySelectorAll(ITEM)), mainItems=items;
+    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll(ITEM)):[];
+    // /ladders/: rows carry only data-l (the ladder id); the words they match come from /search/ladders.json, fetched once,
+    // on focus or when words are typed (or arrive in ?q=). Without it (no fetch, or it fails) a row matches its own visible text.
+    var wsrc=mode==='all'&&window.fetch&&main.getAttribute('data-words'), W=null, wLoading=false, wFailed=!wsrc;
+    function loadWords(){if(W||wLoading||wFailed)return;wLoading=true;fetch(wsrc).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;var m={};j.ladders.forEach(function(L){m[L[0]]=String(L[2])});W=m;wLoading=false;run()}).catch(function(){wLoading=false;wFailed=true;run()})}
+    function textOf(el){var t=el.getAttribute('data-text');if(t!==null)return t;var id=el.getAttribute('data-l');return W&&Object.prototype.hasOwnProperty.call(W,id)?W[id]:el.textContent.toLowerCase()}
+    if(wsrc) input.addEventListener('focus',loadWords);
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
     // Home page: the result rows come from /search/ladders.json, fetched once, on focus or typing (site/ladder-search.mjs).
@@ -600,10 +606,11 @@ const SEARCH_JS = `
     function run(){
       if(src){var typed=!!input.value.trim();if(typed)load();scope.hidden=true;if(empty)empty.hidden=true;if(status)status.textContent=typed&&failed?'Press Search to see the ladders that match.':'';return}
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
+      if(words.length&&!W&&!wFailed){loadWords();if(status)status.textContent='Searching\u2026';return}
       if(alt){var flat=k==='skill';scope=flat?alt:main;items=flat?altItems:mainItems;alt.hidden=!flat;main.hidden=flat;[].forEach.call(document.querySelectorAll('[data-hide-flat]'),function(e){e.hidden=flat})}
       function box(el){return el.closest('[data-item]')||el}
-      function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
-      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||(k==='reference'?el.hasAttribute('data-ref'):el.getAttribute('data-kind')===k));box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
+      function shown(g){return [].some.call(g.querySelectorAll(ITEM),function(e){return !box(e).hidden})}
+      items.forEach(function(el){var t=' '+textOf(el).replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||(k==='reference'?el.hasAttribute('data-ref'):el.getAttribute('data-kind')===k));box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
       if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)});[].forEach.call(scope.querySelectorAll('details[data-fgroup]'),function(d){d.open=!!filtering&&!d.hidden});[].forEach.call(document.querySelectorAll('.famjump a'),function(a){var t=document.getElementById(a.getAttribute('href').slice(1));a.hidden=!!t&&t.hidden})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
@@ -877,7 +884,7 @@ ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'al
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
 ${RUNG_HITS_HTML}
-<div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
+<div id="all-ladders" data-words="/search/ladders.json">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
 <section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 ${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the <a href="${REPO}/blob/main/catalog/catalog.csv">catalog</a> are coming and not written yet. Requests are anonymous and counted only as totals; they help decide which are written first. To write one, <a href="/contribute/new-ladder/">propose it</a>.</p>` : ''}

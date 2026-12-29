@@ -5,6 +5,8 @@
 // types in the box, so a visit that never searches downloads nothing extra. Matching stays in the browser
 // (SEARCH_JS in site/build.mjs), and the words typed are never stored, sent or counted. Without JavaScript
 // the form still submits to /ladders/?q=, which searches there.
+// /ladders/ uses the same index for its own rows, which carry only their ladder id (data-l): about 130 KB of
+// its 200 KB gzipped was the search words repeated in every row.
 
 // The search matches when every typed word starts a word of the text, so word order and repeats do not
 // matter: each word is kept once, as the browser normalises it (letters and digits only).
