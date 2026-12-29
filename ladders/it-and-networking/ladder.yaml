@@ -3,7 +3,7 @@ name: IT Support and Networking
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Keeping computers, accounts and networks working for the people who rely on them, from looking after one's own device to designing, running and troubleshooting the networks and systems of a large organization at master level.
 why_it_matters: Every school, clinic, shop and family depends on devices and networks that someone has to set up, fix and protect. Routine help-desk answers are now largely automated, so the field rewards people who can diagnose what tools cannot, design systems well and direct the automation itself.
 who_masters:
@@ -40,7 +40,7 @@ workforce_entry:
   basis:
     method: rung-text
     note: "Rung 50, Ready for entry IT support work, is the level of the CompTIA A+ and of diagnosing and escalating problems as a new support hire. Building and running a small network is rung 60."
-scope: Hardware, operating systems, user support, troubleshooting, home and organizational networks, system administration, cloud and network infrastructure, automation and IT operations. Defending against attackers and testing systems for weaknesses belong to Cybersecurity; writing software to Software Development; building a computer from parts is also a skill ladder, Computer Building, which counts toward rung 30 here; everyday personal security habits are Cyber Hygiene.
+scope: Hardware, operating systems, user support, troubleshooting, home and organizational networks, system administration, cloud and network infrastructure, automation and IT operations. Defending against attackers and testing systems for weaknesses belong to Cybersecurity; examining devices and accounts as evidence belongs to Digital Forensics; writing software to Software Development; building a computer from parts is also a skill ladder, Computer Building, which counts toward rung 30 here; everyday personal security habits are Cyber Hygiene.
 rungs:
 - 0
 - 5
@@ -65,6 +65,7 @@ related_ladders:
   - cyber-hygiene
   feeds:
   - cybersecurity
+  - digital-forensics
   - software-development
 entry_prerequisites: []
 external_standard: null
