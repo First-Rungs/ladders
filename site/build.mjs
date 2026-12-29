@@ -587,10 +587,12 @@ const SEARCH_JS = `
     var ITEM='[data-text],[data-l]', items=[].slice.call(main.querySelectorAll(ITEM)), mainItems=items;
     var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll(ITEM)):[];
     // /ladders/: rows carry only data-l (the ladder id); the words they match come from /search/ladders.json, fetched once,
-    // on focus or when words are typed (or arrive in ?q=). Without it (no fetch, or it fails) a row matches its own visible text.
+    // on focus or when words are typed (or arrive in ?q=). Without it (no fetch, or it fails) a row matches its own name and
+    // line as shown (not the whole row, whose "Skill ladder" labels would make "ski" match every skill ladder).
     var wsrc=mode==='all'&&window.fetch&&main.getAttribute('data-words'), W=null, wLoading=false, wFailed=!wsrc;
     function loadWords(){if(W||wLoading||wFailed)return;wLoading=true;fetch(wsrc).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;var m={};j.ladders.forEach(function(L){m[L[0]]=String(L[2])});W=m;wLoading=false;run()}).catch(function(){wLoading=false;wFailed=true;run()})}
-    function textOf(el){var t=el.getAttribute('data-text');if(t!==null)return t;var id=el.getAttribute('data-l');return W&&Object.prototype.hasOwnProperty.call(W,id)?W[id]:el.textContent.toLowerCase()}
+    function shownText(el){var p=el.querySelectorAll(el.classList.contains('fcard')?'.fname,.fline':'b');return (p.length?[].map.call(p,function(e){return e.textContent}).join(' '):el.textContent).toLowerCase()}
+    function textOf(el){var t=el.getAttribute('data-text');if(t!==null)return t;var id=el.getAttribute('data-l');return W&&Object.prototype.hasOwnProperty.call(W,id)?W[id]:shownText(el)}
     if(wsrc) input.addEventListener('focus',loadWords);
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
