@@ -1,5 +1,8 @@
 # Changelog — Oral History
 
+## 1.0.2 — 29 Dec 2026
+- Scope: the new Cultural Studies field ladder follows this ladder's consent rules for every interview; `feeds` lists it. It does not count toward a Cultural Studies rung, because that ladder's rungs also ask for research, analysis and community partnership. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (29 Dec 2026)
+- Scope: the study of the communities and cultures that carry these crafts, without making them, belongs to the new Cultural Studies field ladder; `feeds` lists it. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 - Dead link replaced: the Pennsylvania Council on the Arts apprenticeship page is gone and the state has ended that program's funding, so the example of a state folk arts apprenticeship is now Maryland's Folklife Apprenticeship. Notes on the two apprenticeship credentials follow the new page. No can-do changed.
 

@@ -529,7 +529,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100311,Scottish history,history,direct,history,,
 100312,social history,history,direct,history,,
 100314,humanities,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
-100316,American studies,cultural-studies;history,partial,history,,area studies; no area-specific ladder
+100316,American studies,cultural-studies;history,partial,cultural-studies,,area studies; no area-specific ladder
 100317,British Sign Language studies,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,BSL; ASL ladder is a different language
 100318,English language,linguistics;literature,partial,literature,,English language degree is not EAL
 100319,English literature,literature,direct,literature,,
@@ -547,7 +547,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100331,Russian and East European studies,russian;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
 100332,Spanish language,spanish;literature,direct,spanish,,
 100333,Welsh language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Welsh language
-100335,Welsh studies,cultural-studies;history;literature,partial,history,world-languages,Welsh studies incl. language
+100335,Welsh studies,cultural-studies;history;literature,partial,cultural-studies,world-languages,Welsh studies incl. language
 100337,philosophy,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
 100338,philosophy of science,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
 100339,religious studies,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
@@ -881,7 +881,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101114,classical Arabic,arabic;literature,direct,literature,,
 101115,Sanskrit studies,linguistics;literature,partial,literature,world-languages,Sanskrit
 101117,ancient Hebrew language,linguistics;philosophy-and-religious-studies,partial,,world-languages,ancient Hebrew
-101118,Celtic studies,cultural-studies;history;linguistics,partial,history,world-languages,Celtic studies incl. languages
+101118,Celtic studies,cultural-studies;history;linguistics,partial,cultural-studies,world-languages,Celtic studies incl. languages
 101120,Gaelic language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Gaelic
 101121,Irish language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Irish
 101124,Latin studies,latin-and-classical-greek;history,direct,latin-and-classical-greek,,
@@ -901,18 +901,18 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101142,Portuguese language,portuguese;literature,direct,literature,,
 101143,Brazilian studies,portuguese;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
 101144,Portuguese society and culture,portuguese;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
-101145,Scandinavian studies,cultural-studies;history;linguistics,partial,history,world-languages,Scandinavian studies
+101145,Scandinavian studies,cultural-studies;history;linguistics,partial,cultural-studies,world-languages,Scandinavian studies
 101148,Swedish language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Swedish
 101149,Norwegian language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Norwegian
 101150,Finnish language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Finnish
 101151,Russian studies,russian;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
-101152,Polish studies,cultural-studies;history,partial,history,world-languages,Polish studies
+101152,Polish studies,cultural-studies;history,partial,cultural-studies,world-languages,Polish studies
 101153,Polish language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Polish
 101155,Czech language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Czech
 101157,Russian literature,russian;literature,direct,literature,,
 101158,Russian and East European society and culture,russian;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
-101159,European studies,cultural-studies;history;geography,partial,history,,
-101161,Dutch studies,cultural-studies;history;linguistics,partial,history,world-languages,Dutch studies
+101159,European studies,cultural-studies;history;geography,partial,cultural-studies,,
+101161,Dutch studies,cultural-studies;history;linguistics,partial,cultural-studies,world-languages,Dutch studies
 101163,Welsh literature,literature;linguistics,partial,literature,world-languages,Welsh literature
 101164,Chinese studies,mandarin-chinese;cultural-studies;history,partial,mandarin-chinese,,area studies; language ladder plus culture and history
 101165,Chinese languages,mandarin-chinese;chinese-characters,direct,mandarin-chinese,,
@@ -922,45 +922,45 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101169,Japanese languages,japanese;hiragana-and-katakana,direct,japanese,,
 101170,Japanese literature,japanese;literature,direct,japanese,,
 101171,Japanese society and culture studies,japanese;cultural-studies;history,partial,japanese,,area studies; language ladder plus culture and history
-101172,South Asian studies,cultural-studies;history;geography,partial,history,,
+101172,South Asian studies,cultural-studies;history;geography,partial,cultural-studies,,
 101174,Hindi language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Hindi
 101175,Urdu language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Urdu
 101177,Bengali language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Bengali
-101179,Indian society and culture studies,cultural-studies;history,partial,history,,
-101180,Asian studies,cultural-studies;history;geography,partial,history,,area studies; no language/area ladder
-101184,African studies,cultural-studies;history;geography,partial,history,,area studies; no language/area ladder
+101179,Indian society and culture studies,cultural-studies;history,partial,cultural-studies,,
+101180,Asian studies,cultural-studies;history;geography,partial,cultural-studies,,area studies; no language/area ladder
+101184,African studies,cultural-studies;history;geography,partial,cultural-studies,,area studies; no language/area ladder
 101185,African languages,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,African languages
 101188,African literature,literature,direct,literature,,
-101189,African society and culture studies,cultural-studies;history;geography,partial,history,,area studies; no language/area ladder
-101190,modern Middle Eastern studies,cultural-studies;history,partial,history,,
+101189,African society and culture studies,cultural-studies;history;geography,partial,cultural-studies,,area studies; no language/area ladder
+101190,modern Middle Eastern studies,cultural-studies;history,partial,cultural-studies,,
 101191,modern Middle Eastern languages,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,modern Middle Eastern languages
 101192,Arabic languages,arabic,direct,,,
 101193,Persian languages,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Persian
-101194,Israeli studies,cultural-studies;history,partial,history,world-languages,Israeli studies
-101195,Turkish studies,cultural-studies;history,partial,history,world-languages,Turkish studies
+101194,Israeli studies,cultural-studies;history,partial,cultural-studies,world-languages,Israeli studies
+101195,Turkish studies,cultural-studies;history,partial,cultural-studies,world-languages,Turkish studies
 101196,modern Middle Eastern literature,literature;cultural-studies,partial,literature,world-languages,modern Middle Eastern literature
-101197,modern Middle Eastern society and culture studies,cultural-studies;history,partial,history,,
+101197,modern Middle Eastern society and culture studies,cultural-studies;history,partial,cultural-studies,,
 101198,Arab society and culture studies,arabic;cultural-studies;history,partial,history,,
 101199,Latin American studies,spanish;cultural-studies;history,partial,spanish,,
 101201,Latin American literature,literature;spanish,direct,literature,,
 101202,Latin American society and culture studies,spanish;cultural-studies;history,partial,spanish,,
 101203,North American literature studies,literature,direct,literature,,
-101204,North American society and culture studies,cultural-studies;history;geography,partial,history,,area studies; no language/area ladder
-101205,Canadian studies,cultural-studies;history;geography,partial,history,,
-101206,Australasian studies,cultural-studies;history;geography,partial,history,,
-101207,Caribbean studies,cultural-studies;history;geography,partial,history,,
+101204,North American society and culture studies,cultural-studies;history;geography,partial,cultural-studies,,area studies; no language/area ladder
+101205,Canadian studies,cultural-studies;history;geography,partial,cultural-studies,,
+101206,Australasian studies,cultural-studies;history;geography,partial,cultural-studies,,
+101207,Caribbean studies,cultural-studies;history;geography,partial,cultural-studies,,
 101212,Korean studies,korean;cultural-studies;history,partial,korean,,area studies; language ladder plus culture and history
 101214,cinematics,filmmaking,partial,filmmaking,,film theory/criticism
 101215,food marketing,marketing;food-science,partial,marketing,,
 101218,forensic anthropology,forensic-science;sociology-and-anthropology,partial,forensic-science,,
 101221,enterprise and entrepreneurship,entrepreneurship,direct,entrepreneurship,,
-101233,cultural studies,cultural-studies,direct,,,
+101233,cultural studies,cultural-studies,direct,cultural-studies,,
 101246,professional practice in education,teaching,direct,teaching,,
 101248,French history,history,direct,history,,
 101258,Thai language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Thai
 101261,maritime archaeology,archaeology;history,direct,archaeology,,
 101269,modern Hebrew language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Modern Hebrew
-101271,East Asian studies,cultural-studies;history,partial,history,,East Asian studies; no area ladder
+101271,East Asian studies,cultural-studies;history,partial,cultural-studies,,East Asian studies; no area ladder
 101273,combined studies,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
 101274,general studies,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
 101275,negotiated studies,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
@@ -971,9 +971,9 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101288,international studies,international-relations;civics-and-government;cultural-studies,direct,international-relations,,
 101307,applied social science,sociology-and-anthropology,direct,sociology-and-anthropology,,
 101308,facilities management,management;construction-management,partial,management,,facilities management
-101311,Hungarian studies,cultural-studies;history,partial,history,world-languages,Hungarian studies
-101312,Czech studies,cultural-studies;history,partial,history,world-languages,Czech studies
-101315,Irish studies,cultural-studies;history;literature,partial,history,,
+101311,Hungarian studies,cultural-studies;history,partial,cultural-studies,world-languages,Hungarian studies
+101312,Czech studies,cultural-studies;history,partial,cultural-studies,world-languages,Czech studies
+101315,Irish studies,cultural-studies;history;literature,partial,cultural-studies,,
 101316,interior design and architecture,interior-design;architecture,direct,interior-design,,
 101322,mentorship,teaching,partial,teaching,,
 101323,dispute resolution,mediation;law,direct,law,,
@@ -991,7 +991,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101368,Indonesian language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Indonesian
 101369,Vietnamese language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Vietnamese
 101371,Nepali language,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,Nepali
-101372,South East Asian studies,cultural-studies;history;geography,partial,history,,
+101372,South East Asian studies,cultural-studies;history;geography,partial,cultural-studies,,
 101374,hair services,cosmetology,direct,cosmetology,,
 101394,glaciology and cryospheric systems,earth-science-and-geology;environmental-science,direct,earth-science-and-geology,,
 101401,microeconomics,economics,direct,economics,,
@@ -1081,10 +1081,10 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101497,Gaelic literature,literature;linguistics,partial,literature,world-languages,Gaelic literature
 101498,Scandinavian history,history,direct,history,,
 101499,Russian society and culture,russian;cultural-studies;history,partial,history,,
-101500,Polish society and culture,cultural-studies;history,partial,history,world-languages,Polish society and culture
-101501,Czech society and culture,cultural-studies;history,partial,history,world-languages,Czech society and culture
-101503,Persian society and culture studies,cultural-studies;history,partial,history,world-languages,Persian society and culture
-101504,Turkish society and culture studies,cultural-studies;history,partial,history,world-languages,Turkish society and culture
+101500,Polish society and culture,cultural-studies;history,partial,cultural-studies,world-languages,Polish society and culture
+101501,Czech society and culture,cultural-studies;history,partial,cultural-studies,world-languages,Czech society and culture
+101503,Persian society and culture studies,cultural-studies;history,partial,cultural-studies,world-languages,Persian society and culture
+101504,Turkish society and culture studies,cultural-studies;history,partial,cultural-studies,world-languages,Turkish society and culture
 101505,carpentry and joinery,carpentry;cabinetmaking-and-furniture,direct,carpentry,,
 101506,liberalism,civics-and-government;history,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
 101507,conservatism,civics-and-government;history,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
