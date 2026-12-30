@@ -3,7 +3,7 @@ name: Human Resources
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: human-resources
 summary: >
   Helping an organization find, pay, develop and treat its people fairly: from
@@ -65,7 +65,9 @@ scope: >
   designs people systems and trains their leaders. Neighbours: leading teams
   is Leadership and Management; teaching is Teaching; law as a profession is
   Law; office support is Office Administration; payroll accounting is
-  Accounting. Beyond 100 (a note, not a rung): serving as chief people officer of a large organization, graduate teaching, research and national policy on
+  Accounting; mediating workplace disputes as a neutral is Mediation and
+  Conflict Resolution, while employee relations and workplace
+  investigations stay here. Beyond 100 (a note, not a rung): serving as chief people officer of a large organization, graduate teaching, research and national policy on
   work and employment.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
