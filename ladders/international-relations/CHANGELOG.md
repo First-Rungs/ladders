@@ -1,5 +1,8 @@
 # Changelog — International Relations
 
+## 1.0.2 — 30 Dec 2026
+- Scope names the new Mediation and Conflict Resolution field ladder among the neighbours: it owns mediation as a practice in schools, communities, courts and workplaces, and this ladder keeps peace mediation between countries and armed groups and peace and conflict studies. No can-do, rung or placement changed.
+
 ## 1.0.1 — 20 Dec 2026
 - Dead link replaced in part: under ways to learn on rungs 60 to 80, the United States Institute of Peace's online academy is replaced by the United Nations Institute for Training and Research's free self-paced course on moving from conflict to peace, which covers negotiation and mediation. It is one introductory course, where the old link led to a set of courses. The academy's certificates on rung 70, the academy as a source and the ways to learn on rungs 90 and 100 still link the old address: no other page was found for the first two, and an introductory course does not fit the last two rungs. No can-do or placement changed.
 

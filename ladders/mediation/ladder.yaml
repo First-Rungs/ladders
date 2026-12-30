@@ -1,0 +1,287 @@
+id: mediation
+name: Mediation and Conflict Resolution
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: mediation
+summary: >
+  Helping people in conflict understand each other and reach their own
+  agreements: from naming feelings and working out everyday disagreements,
+  through peer mediation in a school program and facilitating groups, to
+  co-mediating real cases under supervision, mediating on one's own for a
+  court roster or community program, leading complex multiparty mediations
+  and designing systems for handling conflict, at the depth of a master's
+  degree in dispute resolution with supervised practice behind it.
+why_it_matters: >
+  Families, schools, workplaces, neighbourhoods and courts all depend on
+  people who can help others settle disputes fairly without a fight or a
+  lawsuit. AI can now draft agreements, summarize sessions and even suggest
+  settlements, so the people who climb are the ones who can earn the trust
+  of both sides, see when mediation is unsafe, hold a fair process under
+  pressure and judge what the tools produce.
+who_masters:
+  summary: >
+    People who master mediation and conflict resolution tend to notice what
+    each person needs and to stay calm when others are angry. They are
+    straightforward and honest with both sides, steady when a dispute has no
+    clear answer yet, and comfortable working closely with people all day.
+    The work rewards building relationships and helping people reach their
+    own decisions more than winning. Each of these habits is practised on
+    the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: "At rung 0 the learner names how a story character feels, at rung 20 restates each side until the speaker agrees, and at rung 70 notices a frightened party during intake and follows the screening tool."
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: "At rung 0 the learner uses a calm-down step before talking, at rung 40 names what pulls them toward one side, and at rung 70 stays even and respectful with an angry or distrustful party."
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: "At rung 10 the learner says what bothers them with an \"I\" statement, at rung 70 tells parties the limits of confidentiality before they speak, and at rung 80 says plainly when they cannot be impartial and passes a case on."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 30 the learner keeps a session private within the program's rules, at rung 60 corrects every place an AI draft changes what the parties agreed, and at rung 100 follows the field's ethics standards even when it costs them a case."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 20 the learner lets younger children find their own answer, at rung 90 keeps a multiparty process open through an impasse, and at rung 100 leads complex mediations where no one can see the agreement at the start."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [23-1022.00, 13-1075.00, 13-1071.00, 21-1021.00, 11-9151.00, 23-1011.00]
+workforce_entry:
+  rung: 80
+  roles: ["mediation case coordinator", "ADR program coordinator", "staff mediator"]
+  basis:
+    method: job-data
+    note: "Rung 80 is bachelor's-level depth in conflict resolution with real cases mediated alone under a program's supervision, which is what community mediation centers and court ADR offices usually ask of a new case coordinator or staff mediator, and what Florida's court rules ask for county court certification (training, mentorship and a minimum age, with a bachelor's degree for circuit, family and dependency certification). O*NET lists ADR coordinator among the titles of arbitrators, mediators and conciliators and rates the occupation Job Zone Five, so fully independent practice in complex cases is rung 100 and beyond. Volunteer co-mediation as a trainee is rung 70."
+    sources:
+      - title: "Arbitrators, Mediators, and Conciliators (23-1022.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/23-1022.00
+      - title: "Mediator Certification Qualifications and Resources"
+        publisher: "Florida Courts, Dispute Resolution Center"
+        url: https://www.flcourts.gov/Services/alternative-dispute-resolution/mediation/mediator-certification-qualifications-resources
+scope: >
+  Mediation and conflict resolution as one practice field, after CIP
+  30.2801 (Dispute Resolution) and O*NET 23-1022.00 (Arbitrators,
+  Mediators, and Conciliators): understanding conflict and the people in
+  it; listening, reframing and helping people talk; interest-based
+  negotiation as a mediator uses it; facilitating groups and multiparty
+  processes; mediation in its main settings (school and peer, community
+  and neighbour, small claims and other court-connected programs,
+  workplace and organizational, consumer and commercial, and, for adults
+  with the specialized training, family and divorce mediation); intake
+  screening and safety; the ethics and law of mediation; restorative
+  circles and class meetings as schools run them; designing systems for
+  handling conflict in organizations; online dispute resolution; and
+  arbitration as the neighbouring process, known in depth at 100 but not
+  practised as a rung.
+  Safety and screening are part of the standard: mediation is not used
+  where there is abuse, violence, threats or fear of the other person, or
+  only with safeguards a trained program sets after screening; the
+  learner learns this at rungs 10, 30, 50 and 70. No role-play, example or
+  scenario on this ladder is drawn from abuse or violence; children are
+  never asked to settle arguments between adults in the family; and
+  family, divorce, custody, child protection and victim-offender
+  mediation are adult practice under their own training and screening.
+  Neighbouring ladders: Negotiation (a skill ladder) owns negotiating for
+  oneself and feeds this ladder without counting toward a rung, since it
+  does not cover acting as a neutral; Law owns legal advice, representing
+  parties and the law of contracts and courts, and no can-do here gives
+  legal advice; Counseling and Social Work owns counseling and therapy,
+  including family therapy; Human Resources owns employee relations and
+  workplace investigations, and this ladder owns workplace mediation as a
+  neutral; International Relations owns peace mediation between countries
+  and armed groups and peace studies as an academic field; Criminal
+  Justice and Corrections owns the justice system, including victim-
+  offender programs as part of it; Leadership owns leading groups and
+  Debate and Rhetoric owns competitive argument; Civics and Government
+  owns public meetings as part of government.
+  Automation check: AI tools now draft agreements, summarize sessions,
+  schedule cases and, on some platforms, screen cases or propose
+  settlements. No can-do from rung 60 up asks only for that work: tools
+  appear as correcting an AI agreement draft against what the parties said
+  (60), checking scheduling and summary tools against the case file and
+  keeping case details out of unapproved tools (80), and testing online
+  dispute resolution platforms and AI tools for bias and error and setting
+  a program's rules for them (100). Screening, earning both sides' trust,
+  managing a session and judging fairness stay human work.
+  Safety: one new Safety Gate for peer mediation in a school or youth
+  program (30, applied at 40) and one for mediating, facilitating or doing
+  intake on real disputes for a program, court or clients (70, applied at
+  70 to 100), both held for Jordan; volunteering with a mediation program
+  (50) reuses the approved Community Volunteering rung 2 gate; AI tools
+  (60) the Computer Science rung 30 parent note; and a new parent note on
+  everyday disagreements at home (10 and 20).
+  Placement: trained peer mediator in a school or youth program at 30;
+  end of Foundations at 50 with group facilitation and volunteering under
+  a mediation program's staff; an assessed basic mediation course at 60;
+  supervised co-mediation of real cases, CMC Associate Mediator and IMI
+  Qualified at 70; a bachelor's degree, Florida county court
+  certification, CMC registration, the ADR Institute of Canada's Q.Med and
+  Ciarb Associate at 80, the first job; Florida circuit civil or family
+  certification at 90; and 100 is a highly capable graduate of a master's
+  program in dispute resolution or conflict analysis who mediates complex
+  disputes at the level of IMI certification.
+  Beyond 100 (a note, not a rung): serving as an arbitrator in complex or
+  international cases, senior labor and public policy mediation, Fellowship
+  of the Chartered Institute of Arbitrators, leading a court ADR program or
+  a national mediation body, doctoral research and teaching in conflict
+  resolution.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [negotiation, public-speaking, leadership, psychology]
+  feeds: [law, human-resources, counseling-and-social-work, international-relations]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Basic mediation training certificate (example, a community mediation center's assessed basic course)
+    issuer: Community mediation centers and court-approved training providers (example, Creative Response to Conflict)
+    rung: 60
+    url: https://crc-global.org/
+    note: About this rung for an assessed basic course with full role-plays; course length and content vary by state, court and provider, and only an assessed course counts. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: CMC Associate Mediator
+    issuer: Civil Mediation Council (England and Wales)
+    rung: 70
+    url: https://civilmediation.org/
+    note: About this rung; associate mediators have passed a CMC registered training course and are practising on the path to registration (CMC membership rules, amended March 2026). Civil, commercial and workplace mediation only. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: IMI Qualified
+    issuer: International Mediation Institute
+    rung: 70
+    url: https://imimediation.org/practitioners/become-imi-certified/
+    note: About this rung; IMI Qualified follows training on a Certified Mediator Training Program, before the experience certification asks for. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Florida Supreme Court certified county court mediator
+    issuer: Florida Dispute Resolution Center (Florida Supreme Court)
+    rung: 80
+    url: https://www.flcourts.gov/Services/alternative-dispute-resolution/mediation/mediator-certification-qualifications-resources
+    note: About this rung; the court rules combine a certified training program, education and mentorship (observing and conducting supervised mediations) and set a minimum age, so it is open only to adults. An example of a state court roster; other states set their own. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: CMC Registered Mediator
+    issuer: Civil Mediation Council (England and Wales)
+    rung: 80
+    url: https://civilmediation.org/
+    note: About this rung; registration adds observation and experience requirements to associate status. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Qualified Mediator (Q.Med)
+    issuer: ADR Institute of Canada (through its regional affiliates, example ADR Institute of Alberta)
+    rung: 80
+    url: https://www.adralberta.com/med-requirements/
+    note: About this rung; the designation asks for approved mediation training plus wider dispute resolution training, with criteria that vary by affiliate. adric.ca returned a server error to scripts this run, so the Alberta affiliate's requirements page is linked. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in conflict analysis and resolution (example, George Mason University BA)
+    issuer: Universities (example, George Mason University, Jimmy and Rosalynn Carter School for Peace and Conflict Resolution)
+    rung: 80
+    url: https://catalog.gmu.edu/colleges-schools/peace-conflict-resolution/conflict-analysis-resolution-ba/
+    note: About this rung for knowledge depth; the sole mediation and case coordination at this rung need their own evidence. The first job is at this rung. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: Ciarb Associate
+    issuer: Chartered Institute of Arbitrators
+    rung: 80
+    url: https://www.ciarb.org/membership/routes-to-membership/
+    note: About this rung for the knowledge of arbitration and other processes its introduction courses assess; it shows no mediation practice. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Florida Supreme Court certified circuit civil or family mediator
+    issuer: Florida Dispute Resolution Center (Florida Supreme Court)
+    rung: 90
+    url: https://www.flcourts.gov/Services/alternative-dispute-resolution/mediation/mediator-certification-qualifications-resources
+    note: About this rung; these certifications add a bachelor's degree, their own certified training and more mentorship to the county route. Family certification fits the family setting at this rung only with its specialized training and screening. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Master of Dispute Resolution (example, Pepperdine Caruso School of Law, Straus Institute for Dispute Resolution)
+    issuer: Universities (example, Pepperdine University)
+    rung: 100
+    url: https://law.pepperdine.edu/degrees-programs/master-of-dispute-resolution/
+    note: About this rung for knowledge depth (negotiation, mediation and arbitration, with clinics and externships on real cases); rung 100 also needs the independent practice on its page. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: MS in Conflict Analysis and Resolution (example, George Mason University)
+    issuer: Universities (example, George Mason University)
+    rung: 100
+    url: https://catalog.gmu.edu/colleges-schools/peace-conflict-resolution/conflict-analysis-resolution-ms/
+    note: About this rung for conflict analysis, inquiry and program evaluation, facilitation and engaging conflict in practice. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: IMI Certified Mediator
+    issuer: International Mediation Institute (through a Qualifying Assessment Program)
+    rung: 100
+    url: https://imimediation.org/practitioners/become-imi-certified/
+    note: About this rung; certification is for experienced mediators assessed on skills and knowledge after at least 200 hours or 20 mediations. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Ciarb Member (MCIArb)
+    issuer: Chartered Institute of Arbitrators
+    rung: 100
+    url: https://www.ciarb.org/membership/routes-to-membership/
+    note: About this rung for the arbitration knowledge in the head can-do; it shows no mediation practice. Fellowship is beyond 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Chartered Mediator (C.Med)
+    issuer: ADR Institute of Canada (through its regional affiliates, example ADR Institute of Alberta)
+    rung: 100
+    url: https://www.adralberta.com/med-requirements/
+    note: About this rung; it asks for twice the mediation training of the Q.Med and much more dispute resolution training, plus experience that for many mediators comes after 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Master of Dispute Resolution
+    publisher: Pepperdine Caruso School of Law, Straus Institute for Dispute Resolution
+    url: https://law.pepperdine.edu/degrees-programs/master-of-dispute-resolution/
+    used_for: defining rung 100 (negotiation, mediation and arbitration across fields, simulations, clinics and externships on real cases); summarized, never copied
+  - title: "Conflict Analysis and Resolution, MS (catalog)"
+    publisher: George Mason University, Jimmy and Rosalynn Carter School for Peace and Conflict Resolution
+    url: https://catalog.gmu.edu/colleges-schools/peace-conflict-resolution/conflict-analysis-resolution-ms/
+    used_for: rungs 90 and 100 (understanding and engaging conflict, conflict inquiry and program evaluation, facilitation skills)
+  - title: "Conflict Analysis and Resolution, BA (catalog)"
+    publisher: George Mason University
+    url: https://catalog.gmu.edu/colleges-schools/peace-conflict-resolution/conflict-analysis-resolution-ba/
+    used_for: rung 80 (bachelor's depth)
+  - title: Become IMI Certified or Specialised
+    publisher: International Mediation Institute
+    url: https://imimediation.org/practitioners/become-imi-certified/
+    used_for: rungs 70 and 100 (IMI Qualified after training; IMI Certified after assessed experience)
+  - title: Mediator Certification Qualifications and Resources
+    publisher: Florida Courts, Dispute Resolution Center
+    url: https://www.flcourts.gov/Services/alternative-dispute-resolution/mediation/mediator-certification-qualifications-resources
+    used_for: rungs 80 and 90 and workforce_entry (county, circuit and family certification); the rule structure was read in the Dispute Resolution Center's step-by-step guide as hosted by the Ninth Judicial Circuit
+  - title: CMC Individual Membership Rules (amended March 2026)
+    publisher: Civil Mediation Council
+    url: https://civilmediation.org/wp-content/uploads/2026/03/CMC-Individual-Membership-Rules.pdf
+    used_for: rungs 70 and 80 (associate and registered mediators)
+  - title: "Requirements: Qualified Mediator, Chartered Mediator"
+    publisher: ADR Institute of Alberta (ADR Institute of Canada affiliate)
+    url: https://www.adralberta.com/med-requirements/
+    used_for: rungs 80 and 100 (Q.Med and C.Med training requirements)
+  - title: Routes to membership
+    publisher: Chartered Institute of Arbitrators
+    url: https://www.ciarb.org/membership/routes-to-membership/
+    used_for: rungs 80 and 100 (arbitration as the neighbouring process)
+  - title: Model Standards of Conduct for Mediators
+    publisher: American Arbitration Association, American Bar Association Section of Dispute Resolution and Association for Conflict Resolution (text on Mediate.com)
+    url: https://www.mediate.com/model-standards-of-conduct/
+    used_for: rungs 30, 60 and 70 (self-determination, impartiality, conflicts of interest, competence, confidentiality, quality of process); cited, not quoted
+  - title: Model Standards of Practice for Family and Divorce Mediation
+    publisher: Association for Conflict Resolution (with the AFCC and ABA Section of Family Law)
+    url: https://cdn.ymaws.com/acrnet.org/resource/resmgr/docs/model_standards_of_practice_.pdf
+    used_for: the screening rule at rungs 50 and 70 and family mediation as adult practice; cited, not quoted
+  - title: Domestic Violence Screening Protocol for Mediators
+    publisher: Michigan Supreme Court, State Court Administrative Office
+    url: https://www.courts.michigan.gov/Administration/SCAO/Resources/Documents/standards/odr/Domestic%20Violence%20Screening%20Protocol%20for%20Mediators.pdf
+    used_for: rung 70 (what intake screening is and does)
+  - title: Mediation Power Imbalance Toolkit
+    publisher: Resolution Systems Institute
+    url: https://www.aboutrsi.org/mediation-power-imbalance-toolkit
+    used_for: rungs 70 to 100 (safeguards when parties are unequal)
+  - title: "Peer Mediation Best Practices (Recommended Standards for School-Based Peer Mediation Programs, ACR Education Section)"
+    publisher: Conflict Resolution Education Connection
+    url: https://creducation.net/activity/peer-mediation-best-practices/
+    used_for: rungs 20 to 40 (school peer mediation programs)
+  - title: Peer mediation (behaviour support toolkit)
+    publisher: NSW Department of Education
+    url: https://education.nsw.gov.au/schooling/school-community/attendance-behaviour-and-engagement/behaviour-support-toolkit/support-for-teachers/restorative-practices/peer-mediation
+    used_for: rungs 20 to 40 (peer mediation steps and what it does not handle)
+  - title: Creative Response to Conflict
+    publisher: Creative Response to Conflict
+    url: https://crc-global.org/
+    used_for: rungs 20 to 70 (peer mediation and community mediation training)
+  - title: "Arbitrators, Mediators, and Conciliators (23-1022.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/23-1022.00
+    used_for: workforce_entry (Job Zone Five; ADR coordinator among reported titles) and who_masters
+  - title: Beyond Intractability
+    publisher: Conflict Information Consortium, University of Colorado
+    url: https://www.beyondintractability.org/
+    used_for: rungs 40 and 50 (conflict mapping and the family of dispute resolution processes)
+  - title: Community Volunteering and Computer Science ladders (Safety Gate and parent note)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/community-volunteering/
+    used_for: the safety wording reused word for word on rungs 50 and 60
+license: CC-BY-4.0
