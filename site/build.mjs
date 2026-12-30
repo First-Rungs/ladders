@@ -1969,10 +1969,10 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name })).join('')}</ul>` : `<p>The first Ladder Maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
-<p id="disclosure">First Rungs' founder, Jordan Clive, also founded Kapow, a for-profit family app that uses First Rungs. Kapow uses the ladders on the same public terms as any other app and has no say in their content.</p>
+<p id="disclosure">First Rungs' founder, Jordan Clive, also founded Kapow!, a for-profit family app that uses First Rungs. Kapow! uses the ladders on the same public terms as any other app and has no say in their content.</p>
 
 <h2 id="supporters">Supporters</h2>
-<p>Kapow: founding supporter.</p>
+<p>Founding supporter: Kapow!</p>
 <p>Supporters get credit, never a say in what the ladders contain.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 

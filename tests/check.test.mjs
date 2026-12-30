@@ -267,7 +267,9 @@ test('the founding supporter is named only in the ruled places', () => {
   assert.ok(credit, 'README credit line');
   const name = credit[1];
   const host = name.toLowerCase().replace(/[^a-z0-9]/g, '');
-  const re = new RegExp(`${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}|${host}\\.`, 'i');
+  // The name ends in "!" (Jordan, 30 Dec 2026); the scan also finds it written without the mark.
+  const bare = name.replace(/!$/, '');
+  const re = new RegExp(`${bare.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}|${host}\\.`, 'i');
   const skip = new Set(['.git', 'node_modules', 'ops', 'tests', 'dist']);
   const text = /\.(md|mjs|js|json|ya?ml|csv|html|css|svg|txt|xml)$/i;
   const found = {};
@@ -291,7 +293,7 @@ test('the founding supporter is named only in the ruled places', () => {
   delete found['GOVERNANCE.md'];
   assert.deepEqual(Object.keys(found).sort(), ['README.md', 'community/adopters.yaml', 'community/apps.yaml', 'site/build.mjs']);
   assert.equal(found['README.md'].length, 1, 'README: the credit line only');
-  assert.deepEqual(found['site/build.mjs'], [`<p id="disclosure">${disclosure}</p>`, `<p>${name}: founding supporter.</p>`], '/about: the disclosure and the Supporters line only');
+  assert.deepEqual(found['site/build.mjs'], [`<p id="disclosure">${disclosure}</p>`, `<p>Founding supporter: ${name}</p>`], '/about: the disclosure and the Supporters line only');
   for (const f of ['community/adopters.yaml', 'community/apps.yaml']) {
     for (const ln of found[f]) assert.match(ln, /^-?\s*(name|maker|url|tagline|logo):/, `${f}: only in an entry's own name, maker, url, tagline or logo (${ln})`);
   }
