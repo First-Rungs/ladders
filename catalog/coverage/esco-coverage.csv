@@ -890,7 +890,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 480d2853-db07-43d4-847f-7ffdd8d368f5,photojournalist,covered,photography,direct,,,
 48318e0f-b54b-4654-b296-47c8e544da23,edge bander operator,covered,wood-products-manufacturing;cabinetmaking-and-furniture,direct,,,
 484ca14a-8e11-4ae1-ba9c-901cd86df56b,wholesale merchant in pharmaceutical goods,covered,sales,direct,,,trading and merchandising
-4874fa37-0cd1-4a68-aed8-a838851f242d,language engineer,planned,artificial-intelligence;computer-science,partial,linguistics,,
+4874fa37-0cd1-4a68-aed8-a838851f242d,language engineer,covered,linguistics;artificial-intelligence;computer-science,partial,,,"language data, annotation and evaluating language technology across languages at rungs 80 and 90; building and training models belongs to Artificial Intelligence"
 4887c8a5-35d3-44c3-be69-346027e485f0,hospitality entertainment manager,covered,hospitality-management;culinary-arts,direct,,,
 489b9a38-89a2-425c-95b9-79cec66379e1,pedicurist,covered,esthetics-and-nail-technology;cosmetology,direct,,,
 48b336d2-7ffb-49a3-a010-444b68ddd12d,halal butcher,covered,butchery,direct,,,
@@ -906,7 +906,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 497a65bf-04e5-48ed-939e-2a68419f8144,oenologist,covered,fermentation-and-brewing;food-science,direct,,,
 499f80e3-860c-48ef-8286-be929a93e254,sommelier,covered,food-and-beverage-service,direct,,,
 49b21ca8-04be-4912-a2f7-0170550e18fa,bindery operator,covered,printing-and-bookbinding,direct,,,
-49c3db8c-c586-42d1-9726-f65d8303c0b1,lexicographer,planned,writing,partial,linguistics,,
+49c3db8c-c586-42d1-9726-f65d8303c0b1,lexicographer,covered,linguistics;writing,direct,,,dictionary entries from corpus evidence at rungs 30 and 80; junior lexicographer is a first job at 80
 49ca9fe4-4513-4657-b27f-eaad11e6158a,lottery manager,covered,gaming-and-recreation-operations,direct,,,
 49e28648-4fa8-4b36-ac4d-781c108547bf,freight transport dispatcher,covered,supply-chain-and-logistics,direct,,,
 49e4e358-8ba3-4a05-8ef9-abb73156f5f7,chiropractor,covered,complementary-and-integrative-health;medicine,direct,,,
@@ -2077,7 +2077,7 @@ a9a41b21-8dd4-476f-96c7-85733fa63d3b,migrant social worker,covered,counseling-an
 a9b20949-897b-481f-8642-d1f69263baff,industrial maintenance supervisor,covered,industrial-maintenance;mechanical-engineering;electrical-trade,direct,,,
 a9bcc9e0-5be7-47a0-818b-acad10fe90d9,physics technician,covered,physics,direct,,,
 a9c30651-ccbc-4a80-900c-7880615cdf6e,instructional designer,covered,education-administration;teaching,direct,,,
-a9c7a04d-807a-41b5-b441-87c73c73c9c5,linguist,planned,,none,linguistics,,
+a9c7a04d-807a-41b5-b441-87c73c73c9c5,linguist,covered,linguistics,direct,,,first job at 80 (bachelor's with thesis); original analysis of a language at master's depth at 100
 aa0fd823-2f45-41c8-a3c6-97d97885e455,water-based aquaculture worker,covered,fisheries-and-aquaculture;fishing-and-angling,direct,,,
 aa3780b7-3b06-40ae-8764-293fec6819d2,drill press operator,covered,machining,direct,,,
 aa50ae49-1e40-4ba9-959f-22a11ff172b4,recording studio technician,covered,audio-production,direct,,,
@@ -2418,7 +2418,7 @@ c4d6d07a-ae90-40ce-bc5a-c952805a9bf3,audiologist,covered,optometry-and-vision-ca
 c52129d9-4656-4ce8-ba13-8a72a51d5400,product development engineering drafter,covered,cad-and-drafting;industrial-design,direct,,,
 c530b0ee-46f8-40fb-818c-d9b44b891cb9,banking products manager,covered,finance-and-investing;accounting,direct,,,
 c5328083-eda0-4ca8-b9cb-99a46e73a9bc,botanicals specialist,covered,botany-and-plant-science,direct,,,
-c549f0de-c415-428e-865c-973bcd224b39,linguistics lecturer,planned,teaching,partial,linguistics,,
+c549f0de-c415-428e-865c-973bcd224b39,linguistics lecturer,covered,linguistics;teaching,partial,,,college teaching is beyond 100 (graduate study); master's depth at 100
 c56295bb-ef33-4ccd-a929-59e3dd73f876,vineyard cellar master,covered,fermentation-and-brewing;food-science,direct,,,
 c56bb750-db0b-487b-89f4-82dee6dcab09,covid tester,covered,medical-assisting,direct,,,
 c5902c47-0c2e-45aa-94dd-951ad641449c,foundry moulder,covered,metal-production,direct,,,

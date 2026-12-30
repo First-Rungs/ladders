@@ -1,5 +1,9 @@
 # Changelog — Sociology and Anthropology
 
+## 1.0.3 (29 Dec 2026)
+
+- Scope: the study of language as a system now points to the drafted Linguistics field ladder, which applies this ladder's rung 70 fieldwork gate word for word to elicitation and fieldwork with speakers. No can-do changed.
+
 ## 1.0.2 (29 Dec 2026)
 
 - Scope: says where the line with the new Cultural Studies field ladder runs (area, ethnic, Indigenous, American and cultural studies go there; the scientific study of groups, ethnography as a discipline and survey research stay here) and adds it to `feeds`. Cultural Studies applies this ladder's rung 70 fieldwork gate word for word. No can-do changed.

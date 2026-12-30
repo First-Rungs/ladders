@@ -1,0 +1,233 @@
+id: linguistics
+name: Linguistics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: linguistics
+summary: >
+  The scientific study of human language, spoken, signed and written: from
+  noticing patterns in one's own speech and solving puzzles in unfamiliar
+  languages, through describing sounds, words and sentences precisely and
+  running a first study with speakers, to fieldwork, corpus and
+  computational methods, language data and dictionary work, and original
+  analysis of a language at the depth of a master's degree in linguistics
+  or computational linguistics.
+why_it_matters: >
+  Every school, clinic, court, dictionary and language technology depends on
+  knowing how language really works, and thousands of the world's languages
+  are losing their last speakers. AI now transcribes, translates and tags
+  text in seconds and still fails many languages, dialects and speakers, so
+  the people who climb are the ones who can analyze a language from
+  evidence, judge and improve what machines do with it, and work with
+  speakers on their own terms.
+who_masters:
+  summary: >
+    People who master linguistics tend to be drawn to patterns and to keep
+    asking why a language works the way it does. They are careful with
+    detail, at ease with a rule that might break on the next example, and
+    respectful of speakers, whose words they treat as a gift with
+    conditions. The work mixes puzzle-solving and analysis with patient
+    record-keeping and, in fieldwork and language technology, working
+    closely with people. Each of these habits is practised on the rungs,
+    not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner asks why some plurals are irregular, at rung 40 asks how linguists know two languages are related, and at rung 100 completes an analysis that adds to what is known about a language."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 20 the learner drops a puzzle rule that fails on one example and tries another, at rung 60 presents an analysis with the counterexamples considered, and at rung 80 defends a thesis against the strongest one."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 30 the learner checks a phonetic transcription against a reference, at rung 70 measures agreement between annotators and audits machine transcripts, and at rung 80 glosses texts to the Leipzig Glossing Rules."
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: "At rung 0 the learner listens to an unfamiliar accent without laughing, at rung 40 asks a speaker how they want to be credited, and at rung 90 finds where a language technology fails particular speakers."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 30 the learner names the source of every dictionary example, at rung 70 follows speakers' access rules even when they narrow a project, and at rung 100 shares credit with speakers and claims no more than the evidence shows."
+  basis:
+    method: authored
+workforce_entry:
+  rung: 80
+  roles: ["research assistant", "language data specialist", "junior lexicographer"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in linguistics, with a defended thesis, glossed texts, a language data pipeline and dictionary entries, which is what entry roles in language research, language technology data teams and dictionary publishing usually ask for. O*NET places social science research assistants in Job Zone Four (most need a bachelor's degree), and the Linguistic Society of America lists lexicography, language technology and research among the careers a linguistics degree opens. Student lab and field work is rung 70; college teaching and research posts need graduate study, which is rung 100 and beyond."
+    sources:
+      - title: "Social Science Research Assistants (19-4061.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4061.00
+      - title: "Linguistics as a Profession"
+        publisher: "Linguistic Society of America"
+        url: "https://www.lsadc.org/content.asp?contentid=326"
+scope: >
+  Linguistics as one field, after CIP 16.0102 (Linguistics), 30.4701
+  (Linguistics and Anthropology) and 30.4801 (Linguistics and Computer
+  Science): phonetics and phonology, morphology, syntax, semantics and
+  pragmatics; how languages vary and change (sociolinguistics, dialects,
+  historical linguistics and language families); how language is acquired
+  and processed (an overview of psycholinguistics); fieldwork, language
+  documentation and description; corpus and computational methods and the
+  linguistic side of language technology (annotation, grammars, language
+  data and evaluation across languages and varieties); and lexicography.
+  Sign languages are languages in every can-do that speaks of speakers and
+  sounds, with signers and signs in their place. Respect for speakers is
+  part of the standard: every variety is described, never ranked; speakers
+  choose how they are credited and who may hear their words; and
+  communities hold rights over recordings of their languages.
+  Neighbouring ladders: the language ladders (such as Spanish, French,
+  Mandarin Chinese, American Sign Language and English as an Additional
+  Language) own speaking a language, and no rung here asks for fluency;
+  Translation and Interpreting owns carrying meaning between languages as
+  a profession; Speech-Language Pathology owns assessing and treating
+  communication disorders; Artificial Intelligence and Computer Science own
+  building and training language models and software in general;
+  Sociology and Anthropology keeps how people use language in social life
+  as part of the study of groups, and its fieldwork gate governs fieldwork
+  here; Psychology owns cognitive psychology and the experimental study of
+  the mind; Writing, Editing and Publishing and Literature own writing and
+  reading as crafts. The Latin Roots, Logic Puzzles and Word Games skill
+  ladders feed this one without counting toward a rung: none of them meets
+  every can-do of a rung here.
+  Automation check: AI tools now transcribe speech, translate, tag parts of
+  speech, draft dictionary definitions and summarise literature, so no
+  can-do from rung 60 up asks only for that work. Tools appear as testing
+  an AI tool's grammar explanation or translation against a grammar or a
+  speaker (40), checking a tagger's output by hand (60), directing and
+  auditing speech recognition, forced alignment and AI translation of
+  research recordings (70), checking AI-drafted summaries of the
+  scholarship and evaluating a tagger by error type (80), finding where a
+  language technology fails particular speakers and setting a team's rules
+  for what may go into AI tools (90).
+  Safety: no new Safety Gate. Recording a speaker outside the family (40)
+  reuses the approved Broadcasting and Podcasting rung 25 gate; a study with
+  people (50) the approved Psychology rung 25 gate; AI tools (40) the
+  Computer Science rung 30 note; transcription and AI services for
+  recordings (70) the Oral History rung 3 note; and fieldwork, elicitation
+  and experiments for a university, field school, lab or employer (70 to
+  100) apply the Sociology and Anthropology rung 70 gate, which is held for
+  Jordan.
+  Placement: the North American Computational Linguistics Open Competition
+  open round at 40 and invitational round at 50; A-level English Language
+  at 50; a place at the International Linguistics Olympiad and human
+  subjects research training at 60; CoLang at 70; a bachelor's degree in
+  linguistics with a thesis at 80, the first job; and 100 is a highly
+  capable graduate of a master's program in linguistics or computational
+  linguistics who does original analysis of a language.
+  Beyond 100 (a note, not a rung): a doctorate and teaching linguistics at
+  a college, a reference grammar or a major dictionary, long-term
+  partnership with a speech community, leading language technology
+  research or a documentation program, and shaping the field's ethics.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading, latin-roots, logic-puzzles, word-games, english-as-an-additional-language]
+  feeds: [translation-and-interpreting, speech-language-pathology, artificial-intelligence, sociology-and-anthropology, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: North American Computational Linguistics Open Competition (NACLO), open round
+    issuer: NACLO
+    rung: 40
+    url: https://nacloweb.org/
+    note: About this rung for a solid open-round result with written reasoning; the contest is free, for secondary school students and younger, and needs no prior knowledge of linguistics. nacloweb.org showed an error page to scripts this run; university host pages (example, The Ohio State University) describe the rounds. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: North American Computational Linguistics Open Competition (NACLO), invitational round
+    issuer: NACLO
+    rung: 50
+    url: https://nacloweb.org/
+    note: About this rung for an invitation to and a strong result in the second round, which leads to selection for the International Linguistics Olympiad. The study with people at this rung needs its own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: A-level English Language (7702)
+    issuer: AQA
+    rung: 50
+    url: https://www.aqa.org.uk/subjects/english/a-level/english-7702
+    note: About this rung; the course covers language variation and change, children's language development and an independent language investigation. It is limited to English, so the analysis of unfamiliar languages at rungs 20 to 40 needs its own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: International Linguistics Olympiad (IOL), place on a national team
+    issuer: International Linguistics Olympiad
+    rung: 60
+    url: https://ioling.org/
+    note: About this rung for the data-analysis can-do; IOL problems ask secondary school students to analyze unfamiliar languages from data alone. The theory, acoustic and programming can-dos at this rung need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Human subjects research training (example, CITI Program social and behavioral research course)
+    issuer: CITI Program (or an equivalent course required by a university)
+    rung: 60
+    url: https://about.citiprogram.org/
+    note: As Sociology and Anthropology and Cultural Studies place it at 60; the rung adds what communities may hold over recordings of their language. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Institute on Collaborative Language Research (CoLang), workshops and practicum
+    issuer: CoLang (host university varies; 2026, University of Nevada, Reno)
+    rung: 70
+    url: https://www.unr.edu/colang
+    note: About this rung for documentation methods, tools and archiving learned beside community members; the elicitation can-do still follows the rung 70 Safety Gate. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in linguistics with a senior thesis or capstone (judged against the QAA Linguistics subject benchmark statement)
+    issuer: Universities (benchmark, Quality Assurance Agency for Higher Education, United Kingdom)
+    rung: 80
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement-linguistics
+    note: About this rung, as History, Sociology and Anthropology and Cultural Studies place a bachelor's degree with a thesis at 80; the benchmark describes the study of the structure, use and knowledge of spoken, signed and written language. The first job is at this rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in linguistics with a thesis (example, University of Oregon MA in Linguistics)
+    issuer: Universities (example, University of Oregon)
+    rung: 100
+    url: https://catalog.uoregon.edu/arts-sciences/humanities/linguistics/ma-linguistics/
+    note: About this rung for knowledge depth (analyzing an unfamiliar language from data, the core areas in depth, an empirical thesis); rung 100 also needs the shared data, resource and community work on its page. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: Master's degree in computational linguistics (example, University of Washington MS in Computational Linguistics)
+    issuer: Universities (example, University of Washington)
+    rung: 100
+    url: https://www.compling.uw.edu/
+    note: About this rung for the computational path (linguistics joined with natural language processing, an internship or thesis, and the ethics of language technology). Example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: "Linguistics (MA), learning outcomes"
+    publisher: University of Oregon
+    url: https://catalog.uoregon.edu/arts-sciences/humanities/linguistics/ma-linguistics/
+    used_for: defining rung 100 (analyzing an unfamiliar language from data, testing a pattern experimentally, the core areas in depth, an empirical study, patterns across the world's languages); summarized, never copied
+  - title: "Linguistics MA, program learning outcomes"
+    publisher: University of Utah
+    url: https://catalog.utah.edu/programs/LINGMA/program-learning-outcomes-3rDSV
+    used_for: rungs 90 and 100 (evaluating and synthesizing the literature, original thesis research)
+  - title: Master of Science in Computational Linguistics
+    publisher: University of Washington
+    url: https://www.compling.uw.edu/
+    used_for: rungs 80 to 100 (the computational path and the ethics of language technology)
+  - title: "Subject Benchmark Statement: Linguistics"
+    publisher: Quality Assurance Agency for Higher Education (QAA)
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement-linguistics
+    used_for: rungs 60 to 80 (the field's structural, cognitive and social dimensions across spoken, signed and written language)
+  - title: "Linguistics as a Profession"
+    publisher: Linguistic Society of America
+    url: "https://www.lsadc.org/content.asp?contentid=326"
+    used_for: the field's specializations and careers, and workforce_entry
+  - title: LSA Ethics Statement
+    publisher: Linguistic Society of America
+    url: https://www.lsadc.org/lsa_ethics_statement
+    used_for: rungs 60 to 100 (responsibilities to speakers and communities); cited, not quoted
+  - title: "Social Science Research Assistants (19-4061.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-4061.00
+    used_for: workforce_entry (Job Zone Four)
+  - title: Careers for Linguistics Students
+    publisher: The Ohio State University, Department of Linguistics
+    url: https://linguistics.osu.edu/undergrad/careers
+    used_for: rung 80 and the first job (language data, speech technology, lexicography)
+  - title: "NACLO 2027 (host site page)"
+    publisher: The Ohio State University, Department of Linguistics
+    url: https://linguistics.osu.edu/naclo
+    used_for: placing the NACLO open and invitational rounds at 40 and 50
+  - title: International Linguistics Olympiad
+    publisher: International Linguistics Olympiad
+    url: https://ioling.org/
+    used_for: rungs 20 to 60 (problems solved from data alone)
+  - title: CoLang 2026
+    publisher: University of Nevada, Reno
+    url: https://www.unr.edu/colang
+    used_for: rung 70 (documentation training with community members)
+  - title: Career Paths for Linguists
+    publisher: University of Hawaiʻi at Mānoa, Department of Linguistics
+    url: https://manoa.hawaii.edu/linguistics/student-resources/resources-for-current-students/career-paths/career_paths_for_linguists.php
+    used_for: rungs 70 to 90 (documentation and revitalization as career paths)
+  - title: Broadcasting and Podcasting, Psychology, Computer Science, Oral History and Sociology and Anthropology ladders (Safety Gates and parent notes)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/sociology-and-anthropology/
+    used_for: the safety wording reused word for word on rungs 40 to 100
+license: CC-BY-4.0

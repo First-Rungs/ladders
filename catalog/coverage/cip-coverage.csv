@@ -549,7 +549,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1799,"Energy Systems Technologies/Technicians, Other.",17-3029,energy-systems,direct,energy-systems,,
 15.9999,"Engineering/Engineering-Related Technologies/Technicians, Other.",,mechanical-engineering;electrical-engineering;manufacturing-technology;mechatronics,partial,mechanical-engineering,,Catch-all engineering technologies
 16.0101,"Foreign Languages and Literatures, General.",25-1124;25-2031;27-3091,linguistics;translation-and-interpreting;literature,partial,translation-and-interpreting,,General multi-language program; no single-language ladder spans it
-16.0102,Linguistics.,25-1124;27-3091,linguistics,direct,,,
+16.0102,Linguistics.,25-1124;27-3091,linguistics,direct,linguistics,,
 16.0103,Language Interpretation and Translation.,25-1124;27-3091,translation-and-interpreting;linguistics,direct,translation-and-interpreting,,
 16.0104,Comparative Literature.,25-1123,literature;linguistics,direct,literature,,
 16.0105,Applied Linguistics.,25-1124;27-3091,linguistics;english-as-an-additional-language;teaching,direct,english-as-an-additional-language,,
@@ -944,8 +944,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.4401,Geography and Environmental Studies.,11-9121;19-1031;19-2041;19-3092;19-3099;19-4042;25-1053;25-1064,geography;environmental-science;conservation-and-natural-resources,direct,geography,,
 30.4501,History and Language/Literature.,11-9199;19-3093;25-1062;25-1124;25-1125;25-2031;27-3091,history;literature,partial,history,,
 30.4601,History and Political Science.,11-9199;19-3093;19-3094;19-3099;19-4061;25-1065;25-1125,history;civics-and-government,direct,history,,
-30.4701,Linguistics and Anthropology.,11-9199;19-3091;19-3099;25-1061;25-1123;25-1124,linguistics;sociology-and-anthropology,direct,sociology-and-anthropology,,
-30.4801,Linguistics and Computer Science.,15-1252;15-2051;25-1021;25-1123,linguistics;computer-science;artificial-intelligence,direct,computer-science,,
+30.4701,Linguistics and Anthropology.,11-9199;19-3091;19-3099;25-1061;25-1123;25-1124,linguistics;sociology-and-anthropology,direct,linguistics,,
+30.4801,Linguistics and Computer Science.,15-1252;15-2051;25-1021;25-1123,linguistics;computer-science;artificial-intelligence,direct,linguistics,,
 30.4901,Mathematical Economics.,11-9121;15-2021;15-2041;15-2099;19-3011;25-1063,economics;mathematics;statistics,direct,economics,,
 30.5001,Mathematics and Atmospheric/Oceanic Science.,11-9121;15-2021;15-2099;19-2021;25-1022;25-1051,meteorology;oceanography;mathematics,direct,meteorology,,
 30.5101,"Philosophy, Politics, and Economics.",11-9199;19-3011;19-3094;19-3099;25-1063;25-1065;25-1126,economics;philosophy-and-religious-studies;civics-and-government,direct,economics,,
