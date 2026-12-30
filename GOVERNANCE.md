@@ -34,7 +34,7 @@ Emeritus Ladder Maintainers keep their credit and are thanked by name. They no l
 
 ## Conflicts of interest
 
-First Rungs' founder, Jordan Clive, also founded Kapow, a for-profit family app that uses First Rungs. Kapow uses the ladders on the same public terms as any other app and has no say in their content.
+First Rungs' founder, Jordan Clive, also founded Kapow!, a for-profit family app that uses First Rungs. Kapow! uses the ladders on the same public terms as any other app and has no say in their content.
 
 ## Adopters and conflicts of interest
 
