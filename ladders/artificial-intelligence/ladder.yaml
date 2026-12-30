@@ -3,7 +3,7 @@ name: Artificial Intelligence
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: artificial-intelligence
 summary: >
   Understanding, using, building, testing and deploying AI, from noticing the
@@ -61,7 +61,10 @@ scope: >
   ladder; the mathematics and statistics underneath belong to their own
   ladders; data analysis for decisions belongs to Data Science and Analytics;
   physical robots belong to Robotics; securing systems in general belongs to
-  Cybersecurity. Writing with AI help is also covered by the Writing ladder.
+  Cybersecurity. Writing with AI help is also covered by the Writing ladder. The study of
+  language itself, and the linguistic side of language technology (annotation,
+  grammars, language data and evaluation across languages and varieties),
+  belongs to Linguistics; building and training language models stays here.
   Beyond 100 (a note, not a rung): leading AI research that sets a field's
   direction, building and running AI platforms or teams over many years, and
   shaping AI standards, law or policy.

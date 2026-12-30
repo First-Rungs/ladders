@@ -531,7 +531,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100314,humanities,cultural-studies;history;literature,partial,history,,Not a single field; no field ladder by design
 100316,American studies,cultural-studies;history,partial,cultural-studies,,area studies; no area-specific ladder
 100317,British Sign Language studies,linguistics;translation-and-interpreting,partial,translation-and-interpreting,world-languages,BSL; ASL ladder is a different language
-100318,English language,linguistics;literature,partial,literature,,English language degree is not EAL
+100318,English language,linguistics;literature,partial,linguistics,,English language degree is not EAL
 100319,English literature,literature,direct,literature,,
 100320,English studies,literature;linguistics,direct,literature,,
 100321,French language,french;literature,direct,french,,
@@ -541,7 +541,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100325,Spanish studies,spanish;cultural-studies;history,partial,spanish,,area studies; language ladder plus culture and history
 100326,Italian language,italian;literature,direct,italian,,
 100327,Italian studies,italian;cultural-studies;history,partial,italian,,area studies; language ladder plus culture and history
-100328,linguistics,linguistics,direct,,,
+100328,linguistics,linguistics,direct,linguistics,,
 100329,modern languages,translation-and-interpreting;linguistics,partial,translation-and-interpreting,,modern languages; no single language ladder
 100330,Russian languages,russian;literature,direct,literature,,
 100331,Russian and East European studies,russian;cultural-studies;history,partial,history,,area studies; language ladder plus culture and history
@@ -835,12 +835,12 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100926,electronic publishing,editing-and-publishing,direct,editing-and-publishing,,
 100927,online publishing,editing-and-publishing,direct,editing-and-publishing,,
 100962,research skills,research-and-citation;essay-writing,partial,research-and-citation,,study/research skills
-100970,applied linguistics,linguistics,direct,,,
-100971,phonetics and phonology,linguistics,direct,,,
-100972,phonetics,linguistics,direct,,,
-100973,phonology,linguistics,direct,,,
+100970,applied linguistics,linguistics,direct,linguistics,,
+100971,phonetics and phonology,linguistics,direct,linguistics,,
+100972,phonetics,linguistics,direct,linguistics,,
+100973,phonology,linguistics,direct,linguistics,,
 100986,water resource management,environmental-science;conservation-and-natural-resources,direct,environmental-science,,
-101016,sociolinguistics,linguistics,direct,,,
+101016,sociolinguistics,linguistics,direct,linguistics,,
 101035,psycholinguistics,linguistics;psychology,partial,psychology,,
 101037,comparative literary studies,literature;linguistics,direct,literature,,
 101040,risk management,insurance-and-risk;finance-and-investing,direct,insurance-and-risk,,
@@ -1003,7 +1003,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101407,agricultural geography,geography;crop-farming,direct,geography,,
 101408,human demography,sociology-and-anthropology;geography,partial,sociology-and-anthropology,,BROADEN: sociology-and-anthropology to demography and population studies
 101409,shorthand and shorthand transcription,office-administration,direct,office-administration,,
-101410,historical linguistics,linguistics,direct,,,
+101410,historical linguistics,linguistics,direct,linguistics,,
 101412,Scots language,linguistics;literature,partial,literature,world-languages,Scots language
 101413,Irish language literature,literature;linguistics,partial,literature,world-languages,Irish language literature
 101414,Coptic language,linguistics;archaeology,partial,archaeology,world-languages,Coptic
