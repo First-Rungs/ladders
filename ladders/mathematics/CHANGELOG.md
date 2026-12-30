@@ -1,5 +1,9 @@
 # Changelog — Mathematics
 
+## 1.0.2 — 28 Dec 2026
+
+- Scope names the new Actuarial Science field ladder (`actuarial-science`) as a separate ladder, and `feeds` lists it. No can-do changed. The first-job marker (actuarial analyst at 80) is unchanged; see the Actuarial Science dossier.
+
 ## 1.0.1 — 20 Dec 2026
 
 - Dead link replaced in part: the Mathematical Association of America's overview of majors, whose page is gone, is replaced by the association's page for the whole Curriculum Guide, which links the 2015 edition. The new page does not set out the recommendations itself, and the source line says so. No can-do or placement changed.

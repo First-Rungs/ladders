@@ -1,0 +1,908 @@
+{
+ "ladder": "broadcasting-and-podcasting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-broadcasting-and-podcasting-015-5",
+   "name": "Second Take Challenge",
+   "summary": "The host reads the same script until a listener hears a clear difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Record one minute",
+      "Ask for one note"
+     ]
+    },
+    {
+     "name": "Again",
+     "do": [
+      "Change only that thing",
+      "Record again"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Let the listener pick a take without knowing which is new",
+      "Ask why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 15,
+     "can_dos": [
+      "broadcasting-and-podcasting-15-heart-1",
+      "broadcasting-and-podcasting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-015-7",
+   "name": "One Minute for the Ear",
+   "summary": "Write a one-minute script that sounds like talking and read it within three seconds of sixty.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Tell one true story in about 150 words",
+      "Keep one idea to a sentence",
+      "Change numbers and hard names into something easy to say"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Read it out loud, not in your head",
+      "Put a slash where you breathe",
+      "Underline one word to lean on in each sentence"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Record it three times",
+      "Cut words instead of rushing",
+      "Keep your last line slow"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play it once for a listener who has not seen the page",
+      "Ask them to tell you the main point",
+      "Rewrite the line they lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 15,
+     "can_dos": [
+      "broadcasting-and-podcasting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-015-9",
+   "name": "Tower Spotting From the Road",
+   "summary": "Find a broadcast tower from a public place, match it to a station on your radio and draw how its signal reached you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Drive",
+     "do": [
+      "Use the station's public coverage map to choose a tower",
+      "Park where the public can stop",
+      "Stay outside every fence"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Stand beside your parent, away from traffic and with the sun behind you, to use binoculars, and never point them near the sun",
+      "Tell if the whole tower is one tall AM antenna or a pole holding small FM antennas near the top",
+      "Draw the wires that hold it up"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Tune to its frequency in the car",
+      "Note the strength there, halfway home and at home",
+      "Find a hill or building that weakens it"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show voice, microphone, studio, transmitter, antenna, waves and your receiver in order",
+      "Explain what the dial number counts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 15,
+     "can_dos": [
+      "broadcasting-and-podcasting-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-070-6",
+   "name": "Three State Consent Map",
+   "summary": "Write a consent and privacy sheet for a story recorded across three states and have a media lawyer correct it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look up",
+     "do": [
+      "Find each state's recording statute",
+      "Note whether one person or everyone must agree, what counts as private and how phone calls differ",
+      "Copy the citation"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Test a call from an all-party state to a one-party state, a hidden microphone, a public meeting and a hospital corridor",
+      "Choose the stricter rule when unsure"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a one-page sheet with the words to say on tape",
+      "Add when to stop and call a lawyer, such as minors, health facts or a court order"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Take it to the outlet's media lawyer or a legal clinic",
+      "Mark what you had wrong",
+      "Date it for renewal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 70,
+     "can_dos": [
+      "broadcasting-and-podcasting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-070-8",
+   "name": "Pitch to Air",
+   "summary": "Take one reported story from pitch to an editor's yes to air at a public radio station or professional podcast.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pitch",
+     "do": [
+      "Study six pieces the outlet ran",
+      "Write the story in under 200 words with characters, tension, tape you have and why now",
+      "Send it through the outlet's own pitch route"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Agree length, fee and rights in writing",
+      "Get the tape that proves the point",
+      "Tell sources where it will run"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Read the script to the editor with tape played live",
+      "Restructure instead of defending",
+      "Keep every version"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "File split tracks, script, pronunciations, fact list and photos to the spec by the deadline",
+      "Note each change between the first draft and air"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 70,
+     "can_dos": [
+      "broadcasting-and-podcasting-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-070-9",
+   "name": "Transcript Versus Tape",
+   "summary": "Measure how often AI transcripts, noise cleanup and draft show notes are wrong before you trust them in a workflow.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Transcribe ten minutes by hand from three kinds of tape, clean, noisy and strongly accented",
+      "Count wrong, missing and added words per hundred"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Search for the errors that matter, such as names, numbers and a lost \"not\"",
+      "Listen for cleanup that eats a breath or makes a voice sound synthetic"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write what each tool may do",
+      "Add what a person must check against tape",
+      "List what never goes in, such as a confidential source"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run three real pieces under the rule",
+      "Show the editor each caught error",
+      "Add an honest line saying what was AI-assisted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 70,
+     "can_dos": [
+      "broadcasting-and-podcasting-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-070-10",
+   "name": "Four Factor Fair Use Memo",
+   "summary": "Defend or drop a borrowed clip with a one-page fair use memo that an editor can take to a lawyer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "State",
+     "do": [
+      "Identify the clip, owner, length and exact purpose",
+      "Say what you comment on in the clip itself",
+      "Look for a license first"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Write a paragraph on purpose, nature of the work, amount used and market effect",
+      "Give the strongest point against you in each"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Cut the clip to the least that makes the point",
+      "Write a version without it",
+      "Compare what the listener loses"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the editor argue as the owner",
+      "Send it to a media lawyer if the answer is not clear",
+      "Keep the memo with the piece"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 70,
+     "can_dos": [
+      "broadcasting-and-podcasting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-070-11",
+   "name": "Deadline and Disclosure Log",
+   "summary": "Work a season under one outlet's standards and show that your editor heard every problem from you first.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Read the standards guide",
+      "Write its rules on anonymous sources, corrections, gifts and outside work",
+      "List your own ties to people and causes"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record each deadline, risk, mistake and conflict with the time you told the editor",
+      "Aim for minutes, not days"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Send a short note with what happened, what is affected and what you suggest",
+      "Offer a holding version when a fact is not ready"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Sit with the editor each month",
+      "Compare the log with what aired",
+      "Fix the kind of problem that came back twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 70,
+     "can_dos": [
+      "broadcasting-and-podcasting-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-6",
+   "name": "Documentary Family Tree",
+   "summary": "Write and record a critical essay that places your own work in the line of radio documentary, using close listening instead of labels.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Study at least ten works, including \"The Ballad of John Axon\" and \"The Idea of North\"",
+      "Chart narration, scene, music, silence and time for each"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Trace one technique through three makers and decades, such as speech used as music",
+      "Read what critics and subjects said",
+      "Look past the English-language canon"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Put a clip of your own beside two forebears",
+      "Say what you borrowed, changed or misunderstood"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present it to a scholar and a working producer",
+      "Let them name a missing work that weakens your claim",
+      "Revise after hearing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-7",
+   "name": "Five Chairs, Five Episodes",
+   "summary": "Make a five-part narrative series and hold a different production job on each part, with one job fully judged each time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the arc and what each part turns on",
+      "Rotate reporter, writer, sound designer, editor and host",
+      "Give a teammate the final say when it is not your chair"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Keep a decision log for your chair",
+      "Use outside fact checking",
+      "Lock the script before the mix"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have a professional in that job score each part against portfolio work",
+      "Redo the weakest scene",
+      "Keep the before version"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the series with one page on each role",
+      "Show where your judgment changed",
+      "Name the chair you should not hold alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-8",
+   "name": "Weekday Grid for a Real License",
+   "summary": "Rebuild a station's weekday schedule around its audience, budget, federal duties and stated purpose, and price every change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read audience by hour, coverage map, contracts, public file and purpose statement",
+      "Map who can hear the station and does not"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Design clocks for morning, midday, evening and night",
+      "Place local news where listeners change over",
+      "Mark identification, sponsorship and indecency limits"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Work out hours of staff, rights and loss for each move",
+      "Model one conservative and one bold grid",
+      "Run a sample hour past non-listeners"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take it to a program director and engineer",
+      "Say which loyal listeners you would upset",
+      "Show the order and test for each step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-9",
+   "name": "Take It Down, Leave It Up",
+   "summary": "Rule on six requests to remove or change archived episodes and defend a consistent policy before an ethics panel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write six realistic cases, such as a charge later dropped, a guest who was a minor, a wrong fact and a sponsor's regret",
+      "Note law and promises made"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Rank the lightest fix that does justice, such as update, note, name removal, search block or removal",
+      "Set who decides and how fast"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write each answer to the person in plain words",
+      "Keep a private record of the original",
+      "Publish the policy without identifying anyone"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let a lawyer, historian and advocate for the subject question you",
+      "Change the policy if two like cases came out differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-10",
+   "name": "Year of Source Aftercare",
+   "summary": "Stay responsible for the people in a long story for a year and learn what your work did to their lives.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree contact choices, limits and risks before release",
+      "Protect recordings and notes",
+      "Decide who holds them if you leave"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Warn each person before air, trailers and awards",
+      "Play sensitive parts first where fairness allows",
+      "Say plainly that they do not control the edit"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Contact them after a week, three months and a year",
+      "Record harm, correction and good",
+      "Pass serious needs to qualified help"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Write what you would ask or leave out next time",
+      "Let one participant comment if they wish",
+      "Share the lessons with names removed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-090-11",
+   "name": "Listening Room With the Makers",
+   "summary": "Curate and host a public listening evening that teaches an audience to hear structure in radio documentary.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Build an hour from three contrasting works and one of your own",
+      "Get playback permission",
+      "Prepare transcripts and seating for deaf and disabled guests"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Give one listening task before each, such as \"notice who is never named\"",
+      "Dim the lights and play it straight through"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask what they heard before you explain",
+      "Bring in the tradition behind it",
+      "Let them criticize yours first"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Collect one sentence from each guest on what changed in their listening",
+      "Adjust the order",
+      "Give the plan and rights notes to a library"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 90,
+     "can_dos": [
+      "broadcasting-and-podcasting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-100-6",
+   "name": "Synthetic Voice Consent Policy",
+   "summary": "Write and defend a station or company AI policy that settles voices, consent, checking and disclosure in cases people will truly face.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List each tool now in use, from transcripts to translation and voice repair",
+      "Note the data it keeps and who approved it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Divide uses into allowed, needs approval and never",
+      "Require written, specific and limited consent for any cloned voice, including former staff and the dead",
+      "Fix the words listeners will hear"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Judge ten cases, such as one repaired word, a translated guest and a synthetic host",
+      "Let reporters, performers, a lawyer and listeners challenge them"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Train the staff",
+      "Name who can halt a piece",
+      "Publish the policy and a yearly count of exceptions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 100,
+     "can_dos": [
+      "broadcasting-and-podcasting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-100-7",
+   "name": "Season Before an Outside Panel",
+   "summary": "Lead a narrative season or a station's programming year to air and submit it to an outside professional panel.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Lead",
+     "do": [
+      "Write the editorial aim, budget and standard",
+      "Choose the team",
+      "Hold one green-light meeting where stopping is a real option"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Guard the story's spine across every episode",
+      "Give notes at outline, rough and mix",
+      "Let a fact check delay the release"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Hand the panel the work, scripts, corrections and audience evidence",
+      "Ask them to compare it with the field's best, not your last"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Publish what you will change",
+      "Credit each role",
+      "Carry one panel finding into the next season and show the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 100,
+     "can_dos": [
+      "broadcasting-and-podcasting-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-100-8",
+   "name": "Small Station, Full Year",
+   "summary": "Run a small station or series for a full budget year and hand over accounts, compliance and audience in better order.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Reconcile cash, contracts, rights and licenses",
+      "List the renewal, public file, alert test and royalty dates",
+      "Meet the engineer first"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Review money monthly and equipment weekly",
+      "Keep three months' costs visible to the board",
+      "Settle work hours and pay in writing"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Choose one audience not being served",
+      "Make something with them, not only for them",
+      "Measure loyalty as well as reach"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have an outsider audit books and compliance",
+      "Report honest losses",
+      "Write the manual that would let someone else run next month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 100,
+     "can_dos": [
+      "broadcasting-and-podcasting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-100-10",
+   "name": "First Aired Story Mentor",
+   "summary": "Guide one newer producer from an idea to their first aired story without taking the story over.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask what they want to learn",
+      "Set how often you meet and who has the final say",
+      "Share a rough cut of your own early work"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Ask what the story is about at each stage",
+      "Mark at most three things",
+      "Sit in on one interview and speak only afterward"
+     ]
+    },
+    {
+     "name": "Stand by",
+     "do": [
+      "Help them face the hard edit, the legal read and the nervous source",
+      "Step in for harm, not for style"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Listen together at air time",
+      "Make sure the credit is theirs",
+      "Have them mentor you on one thing they now do better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 100,
+     "can_dos": [
+      "broadcasting-and-podcasting-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-broadcasting-and-podcasting-100-11",
+   "name": "Weekly Aircheck With No Excuses",
+   "summary": "Hold a weekly aircheck for a season and raise the sound of a whole station on measures the hosts helped choose.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree with hosts on five things to hear, such as a clear first sentence, fair questions, names, pace and local detail",
+      "Score three sample hours together"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Draw an hour at random",
+      "Hear it as a listener who just tuned in",
+      "Include your own work every fourth week"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Play ninety seconds",
+      "Ask the host what they hear",
+      "Leave with one thing to try and one to keep"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare random hours from the first and last month with labels hidden",
+      "Share the result",
+      "Drop a measure that made people sound the same"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 100,
+     "can_dos": [
+      "broadcasting-and-podcasting-100-hands-1",
+      "broadcasting-and-podcasting-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

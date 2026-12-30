@@ -1,0 +1,831 @@
+{
+ "ladder": "cpr",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cpr-hands-only-cpr-2",
+   "name": "Find the Nearest AED",
+   "summary": "The learner learns where lifesaving machines are in familiar places.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Find the sign at three public places",
+      "Don't open the case"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Mark each one",
+      "Note when the building is open"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell the family",
+      "Make a small map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "hands-only-cpr",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-certified-cpr-aed-3",
+   "name": "AED Readiness Helper",
+   "summary": "With permission, the learner helps a building keep its AED easy to find.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet the person in charge",
+      "Learn what helpers may check"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check signs and the outside status light",
+      "Report problems"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Repeat monthly",
+      "Tell people where it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "certified-cpr-aed",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-basic-life-support-3",
+   "name": "Clear Team Talk",
+   "summary": "The learner makes a guide to clear words during an emergency.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and test",
+     "do": [
+      "Learn phrases from the course",
+      "Add how to confirm an order",
+      "Act out a case with a partner using words only, with no pushing on anyone's chest"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Remove words that confuse",
+      "Share it with your team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "basic-life-support",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-basic-life-support-5",
+   "name": "Watch an Emergency Team Train",
+   "summary": "The learner visits a hospital, ambulance or fire training session.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange and watch",
+     "do": [
+      "Get permission",
+      "Go with a parent, stay in the visitor area and respect privacy rules",
+      "Note how roles and orders are shared"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Bring one habit back",
+      "Explain it to your group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "basic-life-support",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-hands-only-cpr-6",
+   "name": "Hard, Fast, Full Release Poster",
+   "summary": "Make a visual guide to hands-only CPR's rate, depth and full release and correct a set of drawings that show common faults.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "With an adult, use a current official course video",
+      "Write call for help, hard and fast in the center of the chest, at least two inches for an adult and 100 to 120 a minute"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show locked elbows, shoulders above hands and full release",
+      "Put a metronome mark at 110",
+      "Do not press on a real person"
+     ]
+    },
+    {
+     "name": "Find faults",
+     "do": [
+      "Draw or cut out six wrong pictures, such as bent arms, hands too low or leaning",
+      "Write the correction beneath each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Tell an adult what you do first when someone collapses and does not respond",
+      "Have a certified instructor check the guide and practice depth only on a class manikin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "hands-only-cpr",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-certified-cpr-aed-6",
+   "name": "Pads, Water, Patch, Hairy Chest",
+   "summary": "Work through eight AED special cases with a trainer card set and explain what changes before the pads go on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use your current course book and a labeled picture of a trainer AED",
+      "Include wet skin, a medicine patch, an implanted device, a small child and a metal floor"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "For each card say call, compressions, switch on and pad place",
+      "Write what must be moved or dried and what need not delay a shock"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Rehearse \"stand clear\" and looking from head to toe",
+      "Say who resumes compressions and when"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a current instructor score order and pauses",
+      "Repeat the missed cards",
+      "Do the hands-on part only with trainer equipment in class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "certified-cpr-aed",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-basic-life-support-6",
+   "name": "Compression Fraction Stopwatch",
+   "summary": "Measure every pause in recorded training codes and redesign team roles to raise the share of time spent compressing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Use simulation recordings your employer or course permits",
+      "Start one timer for the whole code and one for hands-on-chest time"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Log pauses for rhythm check, breaths, rotation, pads and confusion",
+      "Calculate compression fraction",
+      "Note any pause over ten seconds"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Write who calls the count, who charges or operates, who watches the clock",
+      "Plan how compressors swap by two minutes"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let a certified instructor run the next manikin drill",
+      "Compare fraction before and after",
+      "Keep the change only if ventilation and shock timing also stay correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "basic-life-support",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-hands-only-cpr-7",
+   "name": "One Hundred Ten Beats",
+   "summary": "You train your hands and ears to find the speed of chest compressions by tapping on a table to songs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the range",
+     "do": [
+      "Look up the 100 to 120 a minute that current guidelines give",
+      "Set a metronome to 110 and tap for one minute"
+     ]
+    },
+    {
+     "name": "Test songs",
+     "do": [
+      "Count the beats of ten songs for fifteen seconds and multiply by four",
+      "Keep the ones that land in the range"
+     ]
+    },
+    {
+     "name": "Lose the music",
+     "do": [
+      "Tap in silence for thirty seconds while someone counts",
+      "Work out your rate and whether you rush or drag"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Hit the range five days out of seven",
+      "Say what else good compressions need, which a class with a manikin must teach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "hands-only-cpr",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-hands-only-cpr-8",
+   "name": "Five People Who Froze",
+   "summary": "Your family acts out a collapse in a store in which everyone waits for someone else, then plays it again with one person who begins.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cast it",
+     "do": [
+      "Give each person a secret reason to do nothing, such as fear of hurting, no training or thinking someone else has called",
+      "Use a pillow for the person on the floor"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play it frozen",
+     "do": [
+      "Let one minute pass by the clock",
+      "Hear every reason aloud"
+     ]
+    },
+    {
+     "name": "Play it again",
+     "do": [
+      "Have one person check for a response and point at others by name to call and to fetch the AED",
+      "Count seconds until each job starts"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write what you would say to a frozen crowd in one sentence",
+      "Read what your state's Good Samaritan law is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "hands-only-cpr",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-hands-only-cpr-9",
+   "name": "Gasping Is Not Breathing",
+   "summary": "You make a card set that helps bystanders tell normal breathing from the gasps that can follow a cardiac arrest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Read a heart or resuscitation organization's page on agonal gasps with an adult",
+      "Write how often they come and what they may sound like"
+     ]
+    },
+    {
+     "name": "Make twelve cards",
+     "do": [
+      "Describe a sleeper, a faint, a seizure, a person choking and an unresponsive person who gasps now and then",
+      "Put the first action on the back"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Ask of each whether they respond and whether they breathe normally",
+      "Send no to both straight to call emergency services, start compressions and get the AED"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Try it on two people",
+      "Fix the card that made them wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "hands-only-cpr",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-certified-cpr-aed-7",
+   "name": "Adult, Child, Baby Grid",
+   "summary": "You build a one-page grid of how CPR and AED steps change with age and learn it until you can fill in a blank one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use your course book for compression depth, hands, rate, breaths, ratio and pads",
+      "Add when a lone rescuer calls first and when they give care first"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Circle what never changes",
+      "Write a reason beside each thing that does, such as why breaths matter so much for a child"
+     ]
+    },
+    {
+     "name": "Test yourself",
+     "do": [
+      "Fill a blank grid every third day for three weeks",
+      "Mark the box you miss most"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Answer ten quick cases from someone holding the book",
+      "Ask your instructor about any change since your class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "certified-cpr-aed",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-certified-cpr-aed-8",
+   "name": "What the Rescuer Law Says",
+   "summary": "You read your state's Good Samaritan and AED laws and write a page that would calm a worried volunteer without overpromising.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "Use the state legislature's own text and note the section",
+      "Mark who is covered, for what care and what is left out"
+     ]
+    },
+    {
+     "name": "Work five cases",
+     "do": [
+      "Include a paid lifeguard, a passerby, a refusal, a parent who is absent and an AED with an old battery",
+      "Write probably covered, probably not or ask a lawyer"
+     ]
+    },
+    {
+     "name": "Learn consent",
+     "do": [
+      "Say what you ask an awake adult, and what is implied when no one can answer",
+      "Add how it works for a minor"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Use plain words and one page",
+      "Have your instructor strike any promise the law does not make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "certified-cpr-aed",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-certified-cpr-aed-9",
+   "name": "The Hour After the Ambulance",
+   "summary": "You plan what a lay rescuer needs once the ambulance has gone, whether the person lived or not.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read about rescuer stress and how often CPR does not bring someone back",
+      "Write what is normal in the first days"
+     ]
+    },
+    {
+     "name": "List the first hour",
+     "do": [
+      "Put washing hands, checking for cuts, writing times, restocking the AED and telling who is in charge",
+      "Keep the patient's name private"
+     ]
+    },
+    {
+     "name": "Plan the week",
+     "do": [
+      "Choose two people you would call and the signs that mean seeing a counselor or doctor",
+      "Ask a parent or partner to choose theirs too"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Read it to someone who has given CPR or to your instructor",
+      "Add the thing they wish they had been told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "certified-cpr-aed",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-basic-life-support-7",
+   "name": "Recorder's Two-Minute Sheet",
+   "summary": "You design a recording sheet for a resuscitation team and prove it by filling it in from a recorded simulation.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List what matters",
+     "do": [
+      "Include time found, first compression, rhythm checks, shocks, airway, switches and return of pulse",
+      "Put them in the order a recorder hears them"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Rule it in two-minute blocks with tick boxes",
+      "Leave room for the reason for any pause"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Play a training recording once without stopping",
+      "Compare your times with a second recorder's"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Add up pauses and find the compression fraction",
+      "Take the sheet to your BLS instructor and cut whatever nobody could fill in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "basic-life-support",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-basic-life-support-8",
+   "name": "Floor Plan for a Tight Room",
+   "summary": "You map where each rescuer stands and moves in four awkward places, using paper cutouts at a table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw to scale",
+     "do": [
+      "Make a restroom, an exam room, a stairwell landing and a pool deck",
+      "Cut out patient, bag-mask, AED and four rescuers"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Place compressor, airway, AED and leader",
+      "Decide whether the patient must be moved first and onto what firm surface"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Move the pieces through a two-minute change of compressor",
+      "Aim for a path that nobody crosses and a pause under ten seconds on paper"
+     ]
+    },
+    {
+     "name": "Bring it",
+     "do": [
+      "Show the plan to your team or instructor",
+      "Mark which move they would practice first with a manikin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "basic-life-support",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-cpr-instructor-6",
+   "name": "Same Skill, Same Score",
+   "summary": "You and other instructors score recorded skills tests separately until a learner would pass or fail the same way with any of you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose clips",
+     "do": [
+      "Use training recordings with permission that show shallow depth, slow rate, leaning and a perfect run",
+      "Get the official skills checklist"
+     ]
+    },
+    {
+     "name": "Score alone",
+     "do": [
+      "Watch once and mark each step",
+      "Write what you saw and not how hard they tried"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find every line where you differ",
+      "Go back to the checklist's words and agree on what counts"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Score five new clips and match on at least nine lines in ten",
+      "Have your training center's lead confirm and keep the record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "cpr-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-cpr-instructor-7",
+   "name": "Class Kit From Door to Drawer",
+   "summary": "You write the equipment and cleaning plan for a class of twelve so that no learner waits and no manikin goes out dirty.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Work the numbers",
+     "do": [
+      "Set learners per manikin and per instructor from your program's rules",
+      "Count lungs, valves, pads, wipes and gloves with spares"
+     ]
+    },
+    {
+     "name": "Read the maker's directions",
+     "do": [
+      "Copy cleaning steps, wet time and parts to throw away for each manikin",
+      "Add what changes if a learner is ill"
+     ]
+    },
+    {
+     "name": "Draw the room",
+     "do": [
+      "Place stations, mats, exits and a real AED apart from the trainers",
+      "Leave space for a wheelchair"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have a colleague set up from your page alone",
+      "Time it and fix whatever sent them looking for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "cpr-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-cpr-instructor-8",
+   "name": "Learners Who Cannot Kneel",
+   "summary": "You rework a CPR class plan so that people who are pregnant, use wheelchairs, have arthritis or hear little can all learn something that saves a life.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Read your program's rules on accommodation and what a certificate requires",
+      "Talk with two people who were left out of a past class"
+     ]
+    },
+    {
+     "name": "Rework",
+     "do": [
+      "Plan a table-height manikin, captions, an interpreter's place, slower practice and learning to direct others",
+      "Keep the official standard for the card unchanged"
+     ]
+    },
+    {
+     "name": "Say it plainly",
+     "do": [
+      "Write how you will explain a card or a no-card result with respect",
+      "Offer it privately before class"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Send the plan to an accessibility advocate and your training center",
+      "Change it before you advertise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "cpr-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-cpr-instructor-9",
+   "name": "What They Remember at Ninety Days",
+   "summary": "You find out how much of your class survives three months and change your teaching because of it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design it",
+     "do": [
+      "Choose six points, such as rate, depth, first call and turning the AED on",
+      "Write a short quiz and get your program's yes to contact past learners"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Send it at thirty and ninety days",
+      "Report how many did not answer"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Graph each point and find the steepest fall",
+      "Match it to how many minutes of practice it got in class"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Add a short refresher or move practice earlier",
+      "Run the same quiz on the next group and share the result with other instructors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "cpr-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cpr-cpr-instructor-10",
+   "name": "The Block Nobody Has Taught",
+   "summary": "You find which group near you is least likely to have had CPR training and build an invitation with its own leaders.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Look at the gaps",
+     "do": [
+      "Use public data on bystander CPR and AED places by area, income and language",
+      "Say what the numbers cannot tell you"
+     ]
+    },
+    {
+     "name": "Ask, do not assume",
+     "do": [
+      "Meet leaders of one group and hear what has kept people away, such as cost, hours, fear of police or an instructor's language",
+      "Write it in their words"
+     ]
+    },
+    {
+     "name": "Plan together",
+     "do": [
+      "Choose place, time, interpreter and childcare",
+      "Train or invite an instructor from that group"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Agree what success is before you start",
+      "Report attendance and what changed to the leaders first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cpr",
+     "rung": "cpr-instructor",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

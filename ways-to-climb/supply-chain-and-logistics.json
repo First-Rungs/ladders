@@ -1,0 +1,1948 @@
+{
+ "ladder": "supply-chain-and-logistics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-supply-chain-and-logistics-020-5",
+   "name": "Where Is It Now Updates",
+   "summary": "The organizer keeps people informed about a small shipment or drive.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List and send",
+     "do": [
+      "Write who needs to know what",
+      "Give a short update at each step"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Tell them it arrived",
+      "Say what was late and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 20,
+     "can_dos": [
+      "supply-chain-and-logistics-20-heart-1",
+      "supply-chain-and-logistics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-000-2",
+   "name": "Back Where It Belongs",
+   "summary": "For a few weeks the whole family keeps one pact: whatever you use goes back in its place when you are done, from crayons and tape to towels and the hairbrush. The learner checks three spots each evening and notes on a simple check sheet which spots were right and which needed fixing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Choose three spots to look after, such as the art shelf, the bathroom basket and the shoe rack",
+      "Look at each spot when it is tidy so you know what belongs there",
+      "Make a simple check sheet with a row for each evening"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Put things back",
+     "do": [
+      "Put each thing back in its place as soon as you finish using it",
+      "Each evening, check the three spots with a grown-up and put back anything that has wandered",
+      "With a grown-up, mark on the check sheet which spots were right and which ones you fixed"
+     ]
+    },
+    {
+     "name": "Show the three spots",
+     "do": [
+      "After a few weeks, show a grown-up the three spots with everything in place",
+      "Use something from one spot and put it back while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 0,
+     "can_dos": [
+      "supply-chain-and-logistics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-000-3",
+   "name": "Picture Labels for Shelves",
+   "summary": "The learner draws a picture label for each bin, basket or shelf where their own supplies are kept, such as art things, bath things and snacks, and sticks the labels on. After that, anyone can see where things go, and the learner can put supplies back by matching them to the picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the labels",
+     "do": [
+      "With a grown-up, choose five bins, baskets or shelves that hold things you use",
+      "Draw a picture of what belongs in each one on a card",
+      "Help tape each card where it can be seen"
+     ]
+    },
+    {
+     "name": "Put it back by picture",
+     "do": [
+      "Ask a grown-up to put ten supplies on the table",
+      "Carry each one back to the place with the matching picture",
+      "Tell the grown-up where each kind of supply is kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 0,
+     "can_dos": [
+      "supply-chain-and-logistics-00-head-1",
+      "supply-chain-and-logistics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-000-4",
+   "name": "Run Out Reporter",
+   "summary": "The learner becomes the family's run-out reporter: when something they use is empty or nearly gone, such as toothpaste, their cereal or glue, they tell a parent and stick a picture of it on the family's run-out board. After five true reports they show the board to a parent, and the job of run-out reporter is theirs from then on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready to report",
+     "do": [
+      "Look at a full, a nearly empty and an empty tube or box with a parent and say which is which",
+      "Help make a run-out board on the fridge or a door",
+      "Practice the words: \"We are out of this\" and \"This one is nearly gone\""
+     ]
+    },
+    {
+     "name": "Report five times",
+     "do": [
+      "Tell a parent when something you use has run out or is nearly gone",
+      "Draw it or stick its picture on the run-out board",
+      "Do not throw the empty one away until a parent has seen it"
+     ]
+    },
+    {
+     "name": "Show the board",
+     "do": [
+      "Show a parent the board with five true reports on it",
+      "Say why it helps the family when someone tells before the last bit is gone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 0,
+     "can_dos": [
+      "supply-chain-and-logistics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-000-5",
+   "name": "Grocery Unpacker Job",
+   "summary": "After each shopping trip for a couple of weeks, the learner has a real job: carrying the light, unbreakable things to where they are kept and putting them away. The family agrees the job at the start, and by the last trip the learner does it with no reminders.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Agree which things the learner unpacks: light, unbreakable foods for low shelves, never cleaning products or medicines",
+      "Agree how many shopping trips the job lasts"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Unpack after each trip",
+     "do": [
+      "Take your things out of the bags one at a time",
+      "Put each one where it is kept, asking only if you really do not know",
+      "Hand the empty bags to a grown-up to put away"
+     ]
+    },
+    {
+     "name": "Finish the job",
+     "do": [
+      "On the last trip, unpack your things with no reminders while a parent watches",
+      "Tell your parent where three things are kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 0,
+     "can_dos": [
+      "supply-chain-and-logistics-00-hands-1",
+      "supply-chain-and-logistics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-010-1",
+   "name": "Clipboard Count",
+   "summary": "The learner takes charge of one household area, such as the soap and toothpaste shelf, the snack shelf or the school supplies drawer. They set a lowest level for each item with a parent, count everything onto a count sheet and hand over a list of what has fallen below its level.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the count sheet",
+     "do": [
+      "Choose one area with a parent, never the medicine or cleaning cupboard, and list every kind of item kept there",
+      "Agree a lowest level for each item, such as two tubes of toothpaste",
+      "Draw a count sheet with columns for item, lowest level and count"
+     ]
+    },
+    {
+     "name": "Count and record",
+     "do": [
+      "Count every item in the area and write each count down",
+      "Count again to check, and fix any numbers that do not match",
+      "Circle every item whose count is below its lowest level"
+     ]
+    },
+    {
+     "name": "Hand over the low list",
+     "do": [
+      "Write the circled items as a short list of what to buy",
+      "Give the list to a parent and show how you worked it out from the count sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 10,
+     "can_dos": [
+      "supply-chain-and-logistics-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-010-2",
+   "name": "Oldest in Front Afternoon",
+   "summary": "In one afternoon the learner empties a food cupboard shelf, reads the dates, and puts everything back with the oldest in front and the newest behind. They finish by explaining first in, first out to the family, with a shelf to prove it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort by date",
+     "do": [
+      "Pick a low shelf you can reach from the floor, take everything off with a parent moving any glass jars or heavy cans, and wipe the shelf",
+      "Find the date on each item and group the items that are the same",
+      "Put anything past its date to one side for a parent to decide about"
+     ]
+    },
+    {
+     "name": "Restock and explain",
+     "do": [
+      "Put each group back with the oldest date in front and the newest at the back, with a parent moving the glass jars and heavy cans",
+      "With a parent moving the glass jars and heavy cans, unpack the next groceries the same way, new items going behind the old ones",
+      "Explain to your family what first in, first out means and why it cuts waste, using the shelf"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 10,
+     "can_dos": [
+      "supply-chain-and-logistics-10-head-1",
+      "supply-chain-and-logistics-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-010-3",
+   "name": "Stock Keeper Job",
+   "summary": "The learner takes on a real weekly job: counting one household area on the same day every week, without reminders, and handing a parent the list of what is running low. The family agrees a fair weekly wage at the start, set at what the count is worth to them, and as in any job a week not done on time is not paid.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Agree the area (never medicines or cleaning products), the count day and a fair wage for each week",
+      "Agree that reminders do not count: a week the learner had to be told is unpaid",
+      "The learner sets their own reminder, such as a note on their door"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Count every week",
+     "do": [
+      "Count the area on count day and record it on a new line of your count sheet",
+      "List the items below their lowest level and hand the list to a parent the same day",
+      "Tick the week on the job chart yourself"
+     ]
+    },
+    {
+     "name": "Settle up",
+     "do": [
+      "After six weeks, show the count sheet and the job chart to a parent",
+      "Add up the on-time weeks and the wage owed",
+      "Say what made it easy or hard to remember without being told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 10,
+     "can_dos": [
+      "supply-chain-and-logistics-10-heart-1",
+      "supply-chain-and-logistics-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-010-4",
+   "name": "Behind the Shelves Trip",
+   "summary": "The learner goes to a grocery shop or a community food pantry with a parent to find out how the people there keep the oldest stock moving first. They check dates front to back on a few shelves, ask a worker one question if the moment is right, and report what they found at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Investigate the shelves",
+     "do": [
+      "Choose three kinds of food with dates on them, such as milk, bread and yogurt",
+      "Compare the date on the front item with the one at the back, and write both down",
+      "Put everything back exactly as you found it"
+     ]
+    },
+    {
+     "name": "Ask and report",
+     "do": [
+      "If a worker is not busy, ask politely how they decide what goes in front",
+      "At home, show your notes and explain where the oldest items were and why",
+      "Say one thing your family could copy in your own kitchen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 10,
+     "can_dos": [
+      "supply-chain-and-logistics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-020-1",
+   "name": "Follow One Parcel",
+   "summary": "The learner packs a small parcel for a relative or friend who lives far away, sends it with tracking, and follows every scan until it arrives. They keep the receiver posted along the way and end with a map of the journey and an explanation of how a tracking number works.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Send it with tracking",
+     "do": [
+      "Pack a small parcel, check with a parent that nothing in it is a battery, spray can, liquid or anything that could leak or burn, and write the address label clearly",
+      "Go with a parent to send it and ask for a tracked service",
+      "Keep the receipt and find the tracking number on it"
+     ]
+    },
+    {
+     "name": "Log every scan",
+     "do": [
+      "With a parent, look up the tracking number each day on the carrier's tracking page",
+      "Write down each scan: the time, the place and what happened",
+      "Send the receiver a short message when the parcel leaves, when it is close and when it should arrive"
+     ]
+    },
+    {
+     "name": "Map and explain",
+     "do": [
+      "Draw the journey on a map with a dot for every scan",
+      "Explain to your family how the number on the label was scanned at each stop so sender and receiver could follow it",
+      "Ask the receiver whether your updates matched what really happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 20,
+     "can_dos": [
+      "supply-chain-and-logistics-20-head-1",
+      "supply-chain-and-logistics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-020-2",
+   "name": "The Tracker That Matches",
+   "summary": "For a small real project, such as a family book swap, a hand-me-down clothes sort or packing for a trip, the learner builds a spreadsheet that lists every item, which box it is in and the totals. The test at the end is an open-box count: the totals on the sheet have to match what is in the boxes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the tracker",
+     "do": [
+      "Choose a small real project with at least three boxes of items",
+      "Sketch the columns on paper first: item, kind, how many, which box, who gave it",
+      "Build the sheet in a free spreadsheet tool and add a total for each box and a grand total"
+     ]
+    },
+    {
+     "name": "Keep it true",
+     "do": [
+      "Number each box and enter every item as it goes in",
+      "Change the sheet the same day whenever an item is added, moved or taken out",
+      "Send the family or the givers a short update each week on what has come in and where it is"
+     ]
+    },
+    {
+     "name": "Pass the open-box count",
+     "do": [
+      "Have a family member open each box and count while you read the totals from the sheet",
+      "Find and fix the cause of any difference, then count again",
+      "Show the final sheet and say what you would set up differently next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 20,
+     "can_dos": [
+      "supply-chain-and-logistics-20-hands-1",
+      "supply-chain-and-logistics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-020-4",
+   "name": "Household parcel desk",
+   "summary": "For a few weeks the learner runs the family's parcel desk: every parcel the household sends or expects goes into a log with its tracking number. They check each one with a parent every day and tell the family member where their parcel is and when it should come, before anyone has to ask.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Make a parcel log with columns for who it is for, tracking number, carrier, last scan and expected day",
+      "Ask the family to give you the tracking number of every parcel they send or expect"
+     ]
+    },
+    {
+     "name": "Run the desk",
+     "do": [
+      "Each day, look up every open tracking number with a parent and write the latest scan",
+      "Tell each family member where their parcel is and when it should arrive, and tell them straight away if it is late",
+      "Close each line when a parent has brought the parcel in"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the log to a parent after a few weeks",
+      "Explain how the tracking number is scanned at each stop so both sender and receiver can follow the parcel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 20,
+     "can_dos": [
+      "supply-chain-and-logistics-20-head-1",
+      "supply-chain-and-logistics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-000-6",
+   "name": "The Two-Box Tissue Signal",
+   "summary": "Use a front box, a back box and a bright card to tell your family when it is time to buy more tissues.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put one tissue box in front and one behind it",
+      "Stand a big card with a tissue picture between them",
+      "Keep the shelf low enough for your child to reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Use tissues from the front box only",
+      "When it is empty, bring the bright card to a grown-up and say, \"We opened the last box\""
+     ]
+    },
+    {
+     "name": "Refill",
+     "do": [
+      "Help put the new box at the back and the card in front of it",
+      "Show someone where the tissues live",
+      "Try the same signal for paper towels"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 0,
+     "can_dos": [
+      "supply-chain-and-logistics-00-head-1",
+      "supply-chain-and-logistics-00-heart-1",
+      "supply-chain-and-logistics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-020-6",
+   "name": "Blind Count Drive Check",
+   "summary": "Count a small family donation drive twice without sharing answers and send donors an update that matches every box.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect items from people your family knows",
+      "Choose a list from the group that will receive them",
+      "Give each kind of item its own row in a spreadsheet"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Number the boxes",
+      "Have two people count each one and write their answer without looking at the other sheet",
+      "Add quantities in and quantities packed"
+     ]
+    },
+    {
+     "name": "Reconcile",
+     "do": [
+      "Recount only the boxes that disagree",
+      "Fix the cause, such as six cans in a pack counted as one",
+      "Make shelf, box and spreadsheet totals match"
+     ]
+    },
+    {
+     "name": "Tell donors",
+     "do": [
+      "Send the final count and delivery day together",
+      "Include damaged or unwanted items honestly",
+      "Confirm receipt with the group"
+     ],
+     "who": "parent"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 20,
+     "can_dos": [
+      "supply-chain-and-logistics-20-hands-1",
+      "supply-chain-and-logistics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-050-6",
+   "name": "Reorder Point Calculator",
+   "summary": "Build a one-page reorder calculator for five household or club supplies and test whether it warns you before a shortage.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Record daily use and supplier lead time for at least three weeks",
+      "Include one late delivery",
+      "Choose an acceptable chance of running out"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Multiply average daily use by lead time and add safety stock",
+      "Use the spread in demand and lead time",
+      "Round to the pack size"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Replay a busy week and a late delivery",
+      "Compare warning, order arrival and lowest stock",
+      "Explain why more safety stock is not always the best answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 50,
+     "can_dos": [
+      "supply-chain-and-logistics-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-050-7",
+   "name": "Six Ways to Move a Bicycle",
+   "summary": "Compare parcel, less-than-truckload, truckload, rail, ocean and air for one boxed bicycle and then for a thousand.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Set origin, destination, weight, volume, value and required date",
+      "Calculate dimensional weight and total cubic volume"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use a freight textbook and posted sample rates with a parent",
+      "Mark pickup, terminals, handling and final delivery",
+      "Include damage risk and emissions"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write the best mode for one and for a thousand",
+      "Change the deadline and choose again",
+      "Have a mentor challenge a cost or step you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 50,
+     "can_dos": [
+      "supply-chain-and-logistics-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-050-8",
+   "name": "Ten Shipment Control Tower",
+   "summary": "Track ten real or simulated shipments from booking to proof of delivery and close every exception with a named owner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use shipments from a parent, teacher or supervised workplace with private data covered",
+      "List promised pickup, delivery, carrier, service and document"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Check at set times",
+      "Mark event, not guess",
+      "Find the first missed milestone",
+      "Get two recovery options and their cost before asking for approval"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Match delivered count and condition",
+      "Save proof",
+      "Compare quoted and final charge",
+      "Show which delay you found before the customer did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 50,
+     "can_dos": [
+      "supply-chain-and-logistics-50-hands-1",
+      "supply-chain-and-logistics-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-050-9",
+   "name": "The Late Truck Phone Call",
+   "summary": "Rehearse a delay update that tells the truth, gives a choice and never invents an arrival time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use one late truck, one missed pickup and one damaged item",
+      "Write fact, effect, next check and who owns the fix"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Have a mentor play the customer",
+      "Say what you know and do not know",
+      "Offer the workable options with cost",
+      "Agree when you will speak next"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Send a three-sentence summary to the pretend customer and team",
+      "Have the mentor mark any vague word such as \"soon\"",
+      "Repeat the hardest call"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 50,
+     "can_dos": [
+      "supply-chain-and-logistics-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-050-10",
+   "name": "Care Parcel Lane Plan",
+   "summary": "Coordinate a family or school's donated parcels to an established partner and compare the plan with the final landed cost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Confirm",
+     "do": [
+      "Speak with the receiving group",
+      "Get its item list, address, hours and import rules if any",
+      "Stay the contact for every handover"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Weigh and measure the boxes",
+      "Compare three service quotes by total cost, cutoff, coverage and tracking",
+      "Choose who will act on an exception"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Check labels and packing",
+      "Hand over the boxes with a parent",
+      "Update donors at pickup, delay and receipt"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Match quantity and condition to the receipt",
+      "Explain any gap in time or cost",
+      "Keep recipient details out of the public report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 50,
+     "can_dos": [
+      "supply-chain-and-logistics-50-hands-1",
+      "supply-chain-and-logistics-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-6",
+   "name": "Bullwhip at the Kitchen Table",
+   "summary": "Run a four-stage supply game and show how reasonable orders can grow into a wild swing upstream.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the chain",
+     "do": [
+      "Seat a store, wholesaler, distributor and factory",
+      "Use counters, a two-week delay and customer demand that rises only once",
+      "Allow no sharing at first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Run twenty rounds",
+      "Record inventory, backlog, orders and cost",
+      "Keep everyone else's numbers private until the end"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Plot orders by stage",
+      "Divide each stage's order variance by customer demand variance",
+      "Share demand and play again"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Name how delay, batching, forecasting and fear of shortage changed the pattern",
+      "Show which one your second round reduced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-7",
+   "name": "Forecast Bake-Off",
+   "summary": "Test four forecasts on demand data they have not seen and recommend the simplest one that earns its place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use at least two years of clean public or approved data",
+      "Mark holidays, stockouts and unusual events",
+      "Hold back the last quarter"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Compare last value, seasonal last value, moving average and exponential smoothing",
+      "Choose settings without looking at the held-back data"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Calculate bias and mean absolute error",
+      "Plot misses by date and item",
+      "Explain why percentage error fails when demand is zero"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Choose a method for each demand pattern",
+      "Show the cost of over- and under-forecasting",
+      "Set the signal for changing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-head-1",
+      "supply-chain-and-logistics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-8",
+   "name": "Messy Shipment File Rescue",
+   "summary": "Clean a damaged shipment data set without changing the evidence and use it to answer one decision for a real owner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Protect",
+     "do": [
+      "Keep the raw file",
+      "Get the data definitions and permission",
+      "Write what one row means before you edit"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Find duplicate loads, mixed units, impossible dates, missing costs and changed codes",
+      "Log rule, count and reason",
+      "Ask the owner about anything you cannot know"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Rebuild totals to a trusted control figure",
+      "Compare lane, carrier and delay",
+      "Show the answer with a filter another person can trace"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give one action, expected effect and uncertainty",
+      "Have a colleague reproduce the final number from raw data"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-9",
+   "name": "Cheap Unit, Costly Choice",
+   "summary": "Compare two supply options by total landed and inventory cost and defend the point where the cheaper unit price stops winning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Include unit price, tooling, freight, duty, quality loss, handling, order cost, safety stock and time money is tied up",
+      "Mark who supplied each number"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Find annual total and cost per usable unit",
+      "Change volume, lead time and defect rate",
+      "Add emissions or worker risk separately rather than hiding it in price"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a buyer, finance colleague and operator challenge the case",
+      "Correct double counting",
+      "State the break-even result and one cost still unknown"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-10",
+   "name": "System Says, Shelf Says",
+   "summary": "Audit planning and warehouse-system outputs every week and correct the input or rule that keeps creating nonsense.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Choose ten recommendations across item types",
+      "Compare demand, lead time, pack size, stock and open orders with source records",
+      "Ask authorized floor staff for physical counts"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Mark bad input, old rule, timing or sound result",
+      "Test the fix in a copy",
+      "Check what else that change would affect"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Get the data owner's approval",
+      "Record old value, new value and date",
+      "Watch the item for four weeks"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Count repeat errors and avoided bad orders",
+      "Show one case where the system was right and the person was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-060-11",
+   "name": "The Change That Did Not Help",
+   "summary": "Run an honest before-and-after test for a community supply process and publish the result even if the new way loses.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "With the group's coordinator, choose a paperwork or shelf-count problem",
+      "Define measure, dates and success before the change",
+      "Protect names"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Collect a baseline",
+      "Change one thing, such as order timing",
+      "Keep collecting in the same way",
+      "Record events that could distort the result"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Plot data in time order",
+      "Calculate the difference and its natural variation",
+      "Ask users about extra work or missed items"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write helped, harmed or not clear",
+      "Return to the old way if needed",
+      "Give the coordinator data, limits and one next test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 60,
+     "can_dos": [
+      "supply-chain-and-logistics-60-heart-1",
+      "supply-chain-and-logistics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-070-6",
+   "name": "S&OP Pack Before the Meeting",
+   "summary": "Prepare a sales and operations plan that joins demand, supply, inventory and money in one set of numbers leaders can decide on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Reconcile",
+     "do": [
+      "Compare unconstrained demand, supply capacity, stock and financial plan by product family",
+      "Label assumptions",
+      "Resolve units before opinions"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Build at least two options for one gap, such as overtime, inventory or delayed demand",
+      "Show service, cost, cash and workforce effects"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Move through demand review, supply review and pre-meeting",
+      "Settle low-level issues",
+      "Send leaders only the choices they own"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Publish decision, owner and signal for a change",
+      "Compare plan with actuals next cycle and explain bias by function"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 70,
+     "can_dos": [
+      "supply-chain-and-logistics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-070-8",
+   "name": "Ten-Minute Tier Huddle",
+   "summary": "Lead a daily office huddle for a season that starts with safety and ends with one owner for each problem.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the board",
+     "do": [
+      "Choose safety, quality, service and workload measures",
+      "Define red and green",
+      "Show yesterday, today and the oldest open action"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Stand where everyone can see",
+      "Ask the person closest to the work first",
+      "Keep the meeting to ten minutes",
+      "Move long problem solving afterward"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Close or escalate each item by its date",
+      "Coach the owner in private",
+      "Ask the team monthly which measure helps and remove one that does not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 70,
+     "can_dos": [
+      "supply-chain-and-logistics-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-070-9",
+   "name": "One Shortfall Conversation",
+   "summary": "Coach a team member through a performance gap using observed facts, a fair standard and support they agree will help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Check the goal, training, workload and equipment",
+      "Find three specific examples",
+      "Remove guesses about attitude and private life"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask how they see the work",
+      "State the gap and effect",
+      "Agree on cause, first action and support",
+      "Make clear that rushing or skipping safety is never the answer"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Review agreed work records together in the office",
+      "Recognize progress",
+      "Change the plan if the system caused the gap",
+      "Have an experienced leader review your notes and tone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 70,
+     "can_dos": [
+      "supply-chain-and-logistics-70-hands-2",
+      "supply-chain-and-logistics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-070-10",
+   "name": "Late Trailer, Clear Rule",
+   "summary": "Teach supervisors to protect people when a late load, tired crew and important customer all press for a shortcut.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write three cases on lifting, blocked exits and driver hours",
+      "Include the cost of delay and the person asking for the exception"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Assign one supervisor to push for speed and another to stop the work",
+      "Require a clear stop, notice and alternative",
+      "Bring in the frontline worker's view"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write what can flex, what cannot and who calls the customer",
+      "Ask workers whether they believe leaders will honor it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Review the next deadline exception",
+      "Publish the decision and any cost accepted to keep people from harm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 70,
+     "can_dos": [
+      "supply-chain-and-logistics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-080-6",
+   "name": "Three Suppliers, Whole Cost",
+   "summary": "Run a fair supplier comparison that weighs total cost, quality, delivery, resilience and labor practice before price is negotiated.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Agree on must-haves, weights, evidence and conflicts of interest",
+      "Send all bidders the same specification and questions"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate tooling, freight, duty, quality loss, inventory, change cost and end of term",
+      "Verify references, capacity and key claims"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Change volume, currency and lead time",
+      "See whether the ranking flips",
+      "Name dependence on a single site or subcontractor"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Record reasons for the winner and the others",
+      "Give each bidder useful feedback",
+      "Have finance, quality and legal review the file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 80,
+     "can_dos": [
+      "supply-chain-and-logistics-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-080-8",
+   "name": "Robot Trial on Equal Terms",
+   "summary": "Design a trial that compares an automated or AI process with the current way before anyone is sold on a demonstration.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose one task and result",
+      "Set quality, safety, service, ergonomics and total cost limits",
+      "Include exceptions and downtime, not only clean runs"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use recorded orders in a model or vendor test area",
+      "Match mix, volume and staffing",
+      "Ask workers what the machine will leave them to do"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Calculate payback with integration, support, energy and retraining",
+      "Test loss of power and poor data on paper",
+      "Reject, extend or approve a supervised pilot"
+     ]
+    },
+    {
+     "name": "Set rules",
+     "do": [
+      "Name who can stop it, check it and change it",
+      "Put worker training, privacy and return-to-manual plans in the contract"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 80,
+     "can_dos": [
+      "supply-chain-and-logistics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-080-10",
+   "name": "Carrier Promises Ledger",
+   "summary": "Track the promises your company makes to suppliers and carriers and repair the ones it breaks.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Record payment terms, loading time, forecast notice, dispute response and minimum volume",
+      "Put your obligations beside theirs"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Review on-time payment, driver waiting and late order changes every month",
+      "Ask partners to correct the record"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Apologize, pay what is due and fix the internal cause",
+      "Stop rewarding buyers for savings created by late payment or unfair charges"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Publish progress to partners twice a year",
+      "Ask an independent colleague to test ten disputes for equal treatment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 80,
+     "can_dos": [
+      "supply-chain-and-logistics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-080-11",
+   "name": "Listening Room for Drivers",
+   "summary": "Host a facilitated listening session for drivers and warehouse workers, then change one contract or scheduling practice that harms them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Use a neutral facilitator and paid time",
+      "Hold it in a meeting room away from supervisors",
+      "Promise no answer you cannot keep"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask about waiting, restrooms, late changes, language, safety and respect",
+      "Separate urgent hazards from longer changes",
+      "Protect identities"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Send urgent risks to the responsible lead the same day",
+      "Give each other theme an owner and money",
+      "Let participants choose the first measure of success"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Show what changed, what was refused and why",
+      "Ask whether daily work is better, not whether the meeting was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 80,
+     "can_dos": [
+      "supply-chain-and-logistics-80-heart-1",
+      "supply-chain-and-logistics-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-090-6",
+   "name": "Time to Recover Map",
+   "summary": "Map how long each critical site needs to recover and how long the network can survive without it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Trace a key product to raw materials, sites, tools, transport links and shared suppliers",
+      "Confirm time to recover with evidence, not a hopeful email"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Estimate time to survive from stock, spare capacity and substitutes",
+      "Rank each gap by customer, worker and financial harm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Close one site and one route in a model",
+      "Compare added stock, dual sourcing and flexible design",
+      "Include the new risks each creates"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Fund the smallest set that closes the most important gaps",
+      "Set owners, proof and review dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 90,
+     "can_dos": [
+      "supply-chain-and-logistics-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-090-7",
+   "name": "Blank Map, Real Network",
+   "summary": "Design a multi-site supply network from demand upward and carry one approved change through to stable service.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Rebuild current flows, cost, service, capacity, emissions and constraints",
+      "Settle the data before opening the optimization model"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare current, improved and blank-map networks",
+      "Test demand, fuel, tax and labor scenarios",
+      "Review sites for community harm and disaster exposure"
+     ]
+    },
+    {
+     "name": "Transition",
+     "do": [
+      "Plan inventory, contracts, systems and workers' next jobs",
+      "Release in waves with service limits and return points"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Track the promised and actual result for two seasons",
+      "Disclose where savings moved cost to another party",
+      "Update the model from what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 90,
+     "can_dos": [
+      "supply-chain-and-logistics-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-090-8",
+   "name": "Port Closed Tabletop",
+   "summary": "Lead a three-hour disruption exercise that forces several sites to choose what moves first with incomplete information.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Invent a port, cyber or storm event with timed updates",
+      "Bring stock, contracts, contacts and authority limits",
+      "Do not warn teams of every fault"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Make each site lead state fact, assumption, choice and next review",
+      "Add a wrong report and a worker safety issue",
+      "Record the time each decision takes"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Compare plan with action",
+      "Find the missing data or decision right",
+      "Repair the plan and rerun its weakest ten minutes with backups in charge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 90,
+     "can_dos": [
+      "supply-chain-and-logistics-90-hands-1",
+      "supply-chain-and-logistics-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-090-10",
+   "name": "Neighbors Beside the Truck Route",
+   "summary": "Study a site's effects from a nearby public building, public records and residents' own accounts and change the plan where the harm is real.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Attend a public meeting",
+      "Collect traffic, air, noise and job data",
+      "Watch the route from a library or community room window with a local contact"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask community leaders how to invite people fairly",
+      "Provide language help and payment for time",
+      "Let residents add facts the company missed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Show the effects of route, hours, equipment and location choices",
+      "Separate what the site can control from what it will ask others to do"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Present a dated commitment with money and measures",
+      "Return in six months with results and let residents question them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 90,
+     "can_dos": [
+      "supply-chain-and-logistics-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-090-11",
+   "name": "Cross-Site Manager Exchange",
+   "summary": "Develop supervisors at several sites through paired problem solving, visible practice and promotion into work they can truly lead.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Use a skills matrix for flow, safety, data, coaching and customers",
+      "Gather self-view and team feedback",
+      "Look for good people who were not nominated"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Match a strength at one site with a need at another",
+      "Give each pair one office-based planning or coaching problem",
+      "Let them present one shared solution"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Observe a meeting monthly",
+      "Discuss a decision with evidence",
+      "Have managers teach the method to a third site"
+     ]
+    },
+    {
+     "name": "Promote",
+     "do": [
+      "Open lead assignments fairly",
+      "Compare skills, retention and results by site",
+      "Pass the program to a supervisor who has completed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 90,
+     "can_dos": [
+      "supply-chain-and-logistics-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-6",
+   "name": "Newsvendor in a New Industry",
+   "summary": "Test classic supply chain theory in an industry new to you and prove which assumptions fail before recommending a policy.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Interview three practitioners in health, fashion, food or another new field",
+      "Map perishability, substitution, ethics and lead time"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Use the critical ratio of underage cost to underage plus overage cost",
+      "Estimate demand and lost sales",
+      "Explain each cost, including one money cannot capture"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare the policy with current decisions on held-back data",
+      "Change the assumption that matters most",
+      "Bring in research where the simple model breaks"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Write a graduate-level paper with data, limits and advice",
+      "Have a researcher and practitioner each challenge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-7",
+   "name": "Border to Border Design",
+   "summary": "Lead companies in several countries through the design of one shared supply chain, from agreed purpose to its first stable year.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set customer, worker, cost, emissions and resilience goals",
+      "Name who can decide for each partner",
+      "Disclose limits and conflicts early"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Map trade rules, product flow, information, money and ownership",
+      "Compare options with partners in the room",
+      "Plan language, time zones and failed handovers"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Pilot one lane or product",
+      "Verify customs, quality and labor evidence",
+      "Expand only when all partners meet the release limits"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Compare gains and burdens by partner",
+      "Settle an imbalance",
+      "Publish the first-year result and transfer routine leadership"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-hands-1",
+      "supply-chain-and-logistics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-8",
+   "name": "Planner Academy, Second Class",
+   "summary": "Create an academy for planners and managers and prove it works when its graduates train the second class.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Map real decisions and common failures",
+      "Combine forecasting, flow, contracts, risk and ethics",
+      "Write observable standards before slides"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use messy cases and simulations",
+      "Coach each learner on a decision from work",
+      "Require a clear explanation of what the model leaves out"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Compare a new case before and after",
+      "Observe work three months later",
+      "Include service, safety and fair treatment, not only test scores"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let graduates teach the next class",
+      "Review one lesson and one learner result",
+      "Publish the changed course with their credit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-9",
+   "name": "Worker Voice to Tier Three",
+   "summary": "Trace labor conditions beyond direct suppliers and act on worker evidence before accepting a clean certificate.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Choose one material",
+      "Trace sites and recruiters to at least the third tier where possible",
+      "Rank gaps with the ILO's forced-labor indicators"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Work through independent local worker groups",
+      "Protect speakers from retaliation",
+      "Compare pay, hours, debt and grievance records with what workers say"
+     ]
+    },
+    {
+     "name": "Remedy",
+     "do": [
+      "Follow the OECD due diligence guidance",
+      "Change your own price, deadline or order if it caused harm",
+      "Stay engaged for repair where workers support it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Disclose what is known, unknown and unresolved each season",
+      "Have an independent specialist check the record and your purchasing practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-10",
+   "name": "Three Critics, One Network",
+   "summary": "Defend a multinational network design before three reviewers who each have the power to send it back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a finance critic, a frontline or labor critic and an outside supply chain expert",
+      "Send data, model, assumptions and rejected designs two weeks early"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the decision in fifteen minutes",
+      "Reproduce one result live",
+      "Answer the strongest objection to cost, resilience and fairness before asking for approval"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Rank objections by consequence",
+      "Change the design or publish the reason you did not",
+      "Have each critic state whether their point was fairly answered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-head-1",
+      "supply-chain-and-logistics-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-supply-chain-and-logistics-100-11",
+   "name": "Teaching Case With the Miss",
+   "summary": "Write a supply chain teaching case that includes a costly mistake and lead it with managers at a professional meeting or university.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Get release for facts",
+      "Stop the story at the hard decision",
+      "Include conflicting data, people, contract limits and one tempting shortcut"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Teach it to a small group",
+      "See whether two defensible choices emerge",
+      "Cut any hint that gives away the answer"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Open with a vote",
+      "Ask for calculations and worker effects",
+      "Reveal the result, theory and your own mistake only after debate"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Collect the decision each manager would now change",
+      "Revise the case and teaching note",
+      "Give both to another instructor and watch them teach it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "supply-chain-and-logistics",
+     "rung": 100,
+     "can_dos": [
+      "supply-chain-and-logistics-100-hands-2",
+      "supply-chain-and-logistics-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

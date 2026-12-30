@@ -1,0 +1,2275 @@
+{
+ "ladder": "insurance-and-risk",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-insurance-and-risk-010-4",
+   "name": "Speak Up Safety Week",
+   "summary": "The learner notices and reports one unsafe thing every day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look and say",
+     "do": [
+      "With a grown-up beside you, look at floors, cords, doors and water without touching",
+      "Tell someone who can fix it"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Mark what's fixed",
+      "Ask again about the rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 10,
+     "can_dos": [
+      "insurance-and-risk-10-heart-1",
+      "insurance-and-risk-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-010-5",
+   "name": "Why Pay Before It Happens",
+   "summary": "The learner explains insurance with a jar, tokens and bad-luck cards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give each player tokens",
+      "Everyone pays in a few"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Draw cards for small accidents",
+      "Pay from the jar"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say who paid and who got help",
+      "Tell what empties the jar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 10,
+     "can_dos": [
+      "insurance-and-risk-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-000-2",
+   "name": "Find Every Way Out",
+   "summary": "The learner learns every door that leads outside from their home, one room at a time, and marks each one with a paper arrow. At the end the learner can lead a grown-up from any room to an exit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the exits",
+     "do": [
+      "Walk through home with a grown-up and touch every door that leads outside; the grown-up shows you a second way out of each room",
+      "Count the exits out loud",
+      "Make a paper arrow for each exit and help tape it near the door at your eye height"
+     ]
+    },
+    {
+     "name": "Lead the way",
+     "do": [
+      "Start in your bedroom and lead a grown-up to the nearest exit",
+      "Start in the kitchen and lead a grown-up to a different exit",
+      "Do it again on another day without the grown-up giving hints"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 0,
+     "can_dos": [
+      "insurance-and-risk-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-000-3",
+   "name": "Calm Drill Every Month",
+   "summary": "For one season the family runs a short practice drill each month, and the learner works on staying calm: stop, listen, walk, meet. At the end there is a drill chart with the date of every drill and one thing that went well each time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the calm steps",
+     "do": [
+      "Hear the alarm's test sound once with a grown-up beside you so the sound is not a surprise",
+      "Practice the four steps slowly: stop, listen, walk out, go to the meeting spot",
+      "Draw the four steps on a chart for the wall"
+     ]
+    },
+    {
+     "name": "Drill each month",
+     "do": [
+      "Run one practice drill each month with everyone at home",
+      "Take one slow breath before you start walking",
+      "Write the date on the chart after each drill and say one thing that went well"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "The surprise drill",
+     "do": [
+      "Do one drill in the daytime that a grown-up starts without telling you first",
+      "Walk, do not run, and reach the meeting spot",
+      "Tell the family what to do and where to meet, in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 0,
+     "can_dos": [
+      "insurance-and-risk-00-heart-1",
+      "insurance-and-risk-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-010-1",
+   "name": "The Family Risk Pool Game",
+   "summary": "The learner builds a simple table game where every player puts a few tokens into a shared pot and a paper spinner decides whose pretend bike breaks each round. Nobody wins; the game shows how many small payments cover a few big losses, and at the end there is a playable game and a child who can explain it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel the problem",
+     "do": [
+      "Give each player ten tokens and a paper bike",
+      "Make a paper spinner with six slices and spin it for each player: on the one marked slice, their bike breaks and costs eight tokens to fix",
+      "Write down who was left with almost nothing after three rounds"
+     ]
+    },
+    {
+     "name": "Build the pool game",
+     "do": [
+      "Add a pot to the table and a rule that everyone pays two tokens in each round",
+      "Add the rule that the pot pays for any broken bike",
+      "Write the rules on one card so a new player could follow them"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Play five rounds with the family and count the pot after each round",
+      "Ask what happens if only one person pays in, then try it",
+      "Explain to the family, using the game, how insurance uses money from many people to pay for a few people's losses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 10,
+     "can_dos": [
+      "insurance-and-risk-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-1",
+   "name": "Photograph the Whole House",
+   "summary": "The learner makes the family's home inventory: every room photographed, the main belongings listed, and a copy kept somewhere safe away from home. At the end the family has a complete inventory it could hand to an insurer after a loss.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "List every room and storage space, including the garage, shed and closets",
+      "Agree with a parent what each entry records: item, room, rough age, and any serial number",
+      "Agree the privacy rule: the inventory is shown to nobody outside the family"
+     ]
+    },
+    {
+     "name": "Photograph and list",
+     "do": [
+      "Take wide photos of each wall of each room, then close photos of the valuable items",
+      "Open drawers and cupboards you can reach from the floor and photograph what is inside; a parent opens the garage, shed and high cupboards with you",
+      "Write the list for each room as you go"
+     ]
+    },
+    {
+     "name": "Check and store",
+     "do": [
+      "Have a parent pick one room and check your list against what is really there",
+      "Add anything that was missed",
+      "With a parent, put a locked or password-protected copy somewhere safe away from home and show them where it is and who can reach it"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-hands-1",
+      "insurance-and-risk-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-2",
+   "name": "Read a Sample Policy",
+   "summary": "With a parent, the learner reads a sample insurance policy, either a sample form from a library book or consumer guide or a short made-up policy a parent writes, and finds the premium, the deductible, a limit, an exclusion and how to make a claim. At the end the learner can explain all five words using the pages; no real person's policy is used.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the five words",
+     "do": [
+      "Write your own one-line meaning for premium, deductible, limit, exclusion and claim",
+      "Check your meanings with a parent or a library book about money"
+     ]
+    },
+    {
+     "name": "Find them in the sample policy",
+     "do": [
+      "Sit with a parent and a sample policy for a home, renters or car, or a short made-up one the parent writes",
+      "Find the place that shows each of the five things and mark it with a slip of paper",
+      "Find one thing the policy does not cover that surprised you"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Work a pretend loss: if this broke, what would the family pay and what would the insurer pay?",
+      "Explain the five words to the family using the sample pages",
+      "Say why a family's real policy details stay private, and who should be allowed to see them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-head-1",
+      "insurance-and-risk-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 40,
+     "can_dos": [
+      "personal-finance-40-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-3",
+   "name": "Fix It or Insure It",
+   "summary": "In one weekend the learner takes a single real risk, such as a stolen bike or a cracked phone screen, and works out what it costs to reduce the risk and what it costs to insure it. At the end there is a one-page comparison and a recommendation for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the risk and size it",
+     "do": [
+      "Choose one real thing that could be lost, stolen or broken",
+      "Find out what it would cost to replace",
+      "Guess how likely the loss is in a year and say what your guess is based on"
+     ]
+    },
+    {
+     "name": "Cost both answers",
+     "do": [
+      "Find the cost of reducing the risk, such as a good lock or a strong case",
+      "With a parent, find a published price for insuring something like it for a year, and its deductible, without filling in any quote form or giving anyone your details",
+      "Note what each answer still leaves uncovered"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Put both answers side by side on one page with the numbers",
+      "Present it to the family and say which you would choose, or both, and why; the family makes the real choice",
+      "Answer one hard question from a parent about your numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-4",
+   "name": "Inventory for a Relative",
+   "summary": "The learner makes an empty home inventory kit for a grandparent or another relative who does not have one, a room-by-room list, photo tips and a how-to page, shows how it works using a room at the learner's own home, and hands it over for the relative to fill in. At the end the relative has a kit to make their own inventory, and the learner has never seen or kept any of their details.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer and agree",
+     "do": [
+      "With a parent, explain to the relative what a home inventory is and why it helps after a loss",
+      "Agree that the kit goes to them empty, and that they fill it in and keep it themselves"
+     ]
+    },
+    {
+     "name": "Build the kit",
+     "do": [
+      "Make a room-by-room list with spaces for item, room, rough age and serial number",
+      "Write photo tips: one wide photo of each wall, then close photos of the most valuable things",
+      "Write a how-to page that says to keep a copy safe away from home"
+     ]
+    },
+    {
+     "name": "Show it and hand it over",
+     "do": [
+      "Fill in one page for a room in your own home as the example",
+      "Give the relative the empty kit and walk them through your example",
+      "Tell your parent why you did not ask about what is in their home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-hands-1",
+      "insurance-and-risk-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-5",
+   "name": "The Claim Story Interview",
+   "summary": "With a parent, the learner goes to a free public talk about home insurance or getting ready for disasters, such as one at a library or community center, and afterwards asks the speaker how a claim works from the loss to the payment. At the end there is a made-up claim story that uses the words premium, deductible, limit, exclusion and claim correctly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a parent, find a free public talk on home insurance or disaster readiness",
+      "Write six questions about how a claim works, such as what happens first and who decides what is paid",
+      "Agree with your parent that you ask about the process only, share no details about your family, and buy or sign up for nothing"
+     ]
+    },
+    {
+     "name": "Go and ask",
+     "do": [
+      "Go to the talk with your parent and find the exits other than the door you came in",
+      "Take notes during the talk",
+      "With your parent beside you, ask the speaker two of your questions afterwards"
+     ]
+    },
+    {
+     "name": "Write and check",
+     "do": [
+      "Write a one-page made-up claim story, from the loss to the payment, with made-up names and amounts",
+      "Underline each of the five words where the story shows it",
+      "With a parent, find the same five things in a sample policy and explain how the story would change under it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-000-6",
+   "name": "Crawl Under the Smoke Sheet",
+   "summary": "Practice crawling low to the door under a held-up sheet until you can do it slowly without standing up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Clear the floor from bed to door",
+      "Have two grown-ups hold a sheet at waist height",
+      "Keep it off faces and take it away when play ends"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Crawl",
+     "do": [
+      "Get down on hands and knees",
+      "Keep your head under the sheet",
+      "Follow the wall to the door"
+     ]
+    },
+    {
+     "name": "Do it calm",
+     "do": [
+      "Take one slow breath before you start",
+      "Try it once with the lights low",
+      "Go on to the meeting spot with your grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 0,
+     "can_dos": [
+      "insurance-and-risk-00-hands-1",
+      "insurance-and-risk-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-000-7",
+   "name": "Teddy Stays Outside Too",
+   "summary": "Teach a stuffed toy what to do when the alarm sounds, and show the hard part, which is never going back in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Play a recorded beep quietly",
+      "Ask what Teddy should do",
+      "Put a picture of your real meeting spot on the wall"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Teach Teddy",
+     "do": [
+      "Walk the toy to the door",
+      "Take it to the meeting spot",
+      "Wait there while a grown-up counts everyone"
+     ]
+    },
+    {
+     "name": "The tricky part",
+     "do": [
+      "Pretend a favorite toy was left inside",
+      "Tell Teddy we stay out and tell a grown-up",
+      "Show it again to someone who missed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 0,
+     "can_dos": [
+      "insurance-and-risk-00-head-1",
+      "insurance-and-risk-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-000-8",
+   "name": "Two Ways From My Bed",
+   "summary": "Draw your bedroom with two ways out. Walk the door way to the meeting spot with a grown-up, and just point out the window way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make a box for your room",
+      "Draw the bed, door and window",
+      "Color way one green and way two orange"
+     ]
+    },
+    {
+     "name": "Show the door way",
+     "do": [
+      "Start lying down",
+      "Touch the shut door with the back of your hand",
+      "Say that a hot door stays shut and you use the other way. If it is cool, walk with the grown-up to the meeting spot and say you would stay out and call 911 from there"
+     ]
+    },
+    {
+     "name": "Show the window way",
+     "do": [
+      "Point to the window while the grown-up opens it and then shuts it again",
+      "Say who will help you there",
+      "If it is upstairs, say you would wait there for help and not climb out alone, then practice waving and calling from behind the shut window, with the grown-up beside you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 0,
+     "can_dos": [
+      "insurance-and-risk-00-hands-1",
+      "insurance-and-risk-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-010-6",
+   "name": "Night Path Trip Hunt",
+   "summary": "Find and fix everything that could trip someone walking from bed to bathroom in the dark.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look low",
+     "do": [
+      "Walk the path in daylight with a grown-up",
+      "Get down and look along the floor",
+      "Put a sticky note on each toy, cord, curled rug or slick spot"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Move the toys",
+      "Ask the grown-up to reroute cords and put a gripper under the rug",
+      "Choose a spot for a night light"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Switch off the big light and walk slowly with the grown-up",
+      "Listen for anything you brush",
+      "Look again after three nights"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 10,
+     "can_dos": [
+      "insurance-and-risk-10-hands-2",
+      "insurance-and-risk-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-010-7",
+   "name": "Smoke Alarm Birthday Map",
+   "summary": "Draw where every alarm in your home is and find which ones are too old to trust.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Sketch each floor",
+      "Mark every smoke and carbon monoxide alarm",
+      "Circle a bedroom or level that has none"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Stay on the floor while a parent turns off the breaker for any wired-in alarm and takes each one down from a steady ladder",
+      "Find the date it was made and the replace-by age",
+      "Most smoke alarms are done ten years after that date"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Have the parent put every alarm back up the same day, turn the power back on and press each test button",
+      "List which need a battery or a whole new alarm, and have the parent take care of those right away",
+      "Explain how fewer fires cost everyone in an insurance pool less"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 10,
+     "can_dos": [
+      "insurance-and-risk-10-hands-1",
+      "insurance-and-risk-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-020-6",
+   "name": "Old Couch, New Couch Claim",
+   "summary": "Work a pretend theft or fire claim for ten things you own at both used value and new price, and see what the policy choice changes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Value",
+     "do": [
+      "Choose ten items from the home inventory",
+      "Find today's price for a like new one",
+      "Subtract wear using its age and a fair useful life"
+     ]
+    },
+    {
+     "name": "Claim",
+     "do": [
+      "Add both columns",
+      "Take off a sample deductible once, not ten times",
+      "Find any item with a special limit, such as jewelry"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show a parent the gap between actual cash value and replacement cost",
+      "Say which exclusion could make the answer zero",
+      "Keep the sheet with the private inventory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 20,
+     "can_dos": [
+      "insurance-and-risk-20-head-1",
+      "insurance-and-risk-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-6",
+   "name": "Thousand-Home Loss Simulator",
+   "summary": "Build a spreadsheet of a thousand homes and discover why a big pool can charge a steady premium when one family cannot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set odds",
+     "do": [
+      "Give each home a one in two hundred yearly chance of a large loss and a small chance of a minor one",
+      "Compute expected loss by hand first"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Use random numbers for fifty years",
+      "Chart the average loss per home for pools of ten, one hundred and one thousand",
+      "Mark the worst year"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare the spread of the three charts",
+      "Add expenses and a margin to get a premium",
+      "Say what happens if one storm hits every home at once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-7",
+   "name": "Declarations Page Decoder",
+   "summary": "Find what a sample home policy would pay for three losses and prove each answer with the page and clause.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark up",
+     "do": [
+      "Use a published sample HO-3 form and a made-up declarations page",
+      "Label Coverages A through F",
+      "Circle the deductible and endorsements"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Work out a kitchen fire, a flood from the street and a guest's broken wrist",
+      "Check the insuring agreement, exclusions, conditions and limits in that order"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Write the payment and clause for each",
+      "Have an adult who holds an insurance license or teaches the subject question one",
+      "Rewrite any answer based on a guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-hands-1",
+      "insurance-and-risk-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-8",
+   "name": "25/50/25 Crash Worksheet",
+   "summary": "Work out who pays for a three-car crash under split liability limits and how much is left on the driver.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Say what each number means per person, per crash and for property",
+      "Find your state's minimum",
+      "Separate liability from collision and comprehensive"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Give three people injuries and two cars damage with made-up amounts",
+      "Apply the per-person cap before the per-crash cap",
+      "Subtract from the totals"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run it again at 100/300/100",
+      "Ask a parent for the family's premium difference if they wish to share",
+      "Write what the unpaid amount could mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-head-2",
+      "insurance-and-risk-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-9",
+   "name": "Renters Policy for First Apartments",
+   "summary": "Write a one-page guide for someone moving out for the first time about what a landlord's policy does not cover.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find gaps",
+     "do": [
+      "Read a sample HO-4 form",
+      "List personal property, liability and loss of use",
+      "Note flood, a roommate's things and high-value items"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Tell one kitchen-fire story in plain words",
+      "Show the deductible at work",
+      "Put three questions to ask a licensed agent instead of advice on what to buy"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give it to an older teen or young adult you know",
+      "Ask them what the landlord's policy pays for",
+      "Fix the line they misread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-head-2",
+      "insurance-and-risk-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-10",
+   "name": "Agent Desk Question Hour",
+   "summary": "Visit a licensed agent with a parent and learn how they handle a question they are not allowed or able to answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List the lines on their license, such as property or life",
+      "Write five questions on health, disability and umbrella coverage",
+      "Leave family details off the page"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have them explain the difference between term and whole life in two minutes",
+      "Ask when they send a person to someone else",
+      "Ask what an unlicensed helper may not say"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write your own script for passing on a question",
+      "Practice it with your parent on three tricky ones",
+      "Send a thank-you note with your parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-heart-1",
+      "insurance-and-risk-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-030-11",
+   "name": "Deductible Break-Even Log",
+   "summary": "Compare three deductibles for one coverage and test your choice against a run of made-up years.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Get sample premiums for a low, middle and high deductible",
+      "Divide the extra risk by the yearly saving to find the break-even years",
+      "Note the emergency money each needs"
+     ]
+    },
+    {
+     "name": "Run years",
+     "do": [
+      "Draw one random year a day for three weeks with a stated chance of loss",
+      "Log premium plus out-of-pocket cost for all three",
+      "Keep a running total"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare the totals with expected cost",
+      "Say which you would choose for a family with little savings and why",
+      "Show the point where luck fooled you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 30,
+     "can_dos": [
+      "insurance-and-risk-30-head-1",
+      "insurance-and-risk-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-6",
+   "name": "First Notice, Three Hard Calls",
+   "summary": "Take three practice loss calls and record every fact an adjuster needs without leading or rushing the caller.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List policy, date, time, place, cause, injuries, police or fire report, other parties and temporary repairs",
+      "Put the check that everyone is out of danger first"
+     ]
+    },
+    {
+     "name": "Take calls",
+     "do": [
+      "Have a coworker play a kitchen fire, a crash and a theft",
+      "Let them talk before you ask",
+      "Read the facts back"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have an adjuster open the file from your notes alone",
+      "Count the calls they would have to make again",
+      "Redo the weakest call"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-hands-2",
+      "insurance-and-risk-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-7",
+   "name": "Endorsement Queue Without Rework",
+   "summary": "Process a real queue of policy changes and drive returned items to zero by finding why each came back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check in",
+     "do": [
+      "Match name, policy number, effective date and who may request the change",
+      "Stop if the lender or lienholder is missing",
+      "Ask before backdating anything"
+     ]
+    },
+    {
+     "name": "Process",
+     "do": [
+      "Enter from the source document and not from memory",
+      "Compare the new declarations with the request line by line",
+      "Send notices the change requires"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Log each return by cause",
+      "Add one check to your sheet",
+      "Have the supervisor sample twenty and sign the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-8",
+   "name": "Red Flag or Bad Day",
+   "summary": "Sort twelve made-up claims by fraud indicators and write the referral note a special investigations unit could use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read your state's fraud warning and your office's referral rule",
+      "List indicators for staged crashes, inflated contents and altered receipts",
+      "Write an innocent cause beside each"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Choose handle, ask or refer",
+      "Count facts and not accents, neighborhoods or nerves",
+      "Compare with another trainee"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State what was seen, where and when with no accusation",
+      "Have the investigator mark a word that prejudges",
+      "Correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-head-1",
+      "insurance-and-risk-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-9",
+   "name": "Privacy Counter Role-Play",
+   "summary": "Practice one hard privacy request a day until you can refuse kindly and name the rule or office procedure behind it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write requests from an ex-spouse, a body shop, a landlord, a reporter and a caller who fails verification",
+      "Look up what the Gramm-Leach-Bliley rules and your state notice allow"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Verify before you confirm that a policy exists",
+      "Offer what you can do",
+      "Note the request in the file"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the privacy lead play one unannounced",
+      "Write where you gave a hint by accident",
+      "Repeat that one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-10",
+   "name": "Certificate Is Not Coverage",
+   "summary": "Make a side-by-side sheet that keeps new staff from promising coverage through a certificate of insurance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Lay a sample certificate beside its policy and additional insured endorsement",
+      "Mark what the certificate says it does not change",
+      "List wording that must come from an underwriter"
+     ]
+    },
+    {
+     "name": "Work cases",
+     "do": [
+      "Answer a contractor who wants primary wording, a landlord who wants to be added and a request for a past date",
+      "Send two up to a licensed person"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Put the steps on one page",
+      "Have the supervisor correct it",
+      "Test it on a new processor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-hands-2",
+      "insurance-and-risk-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-040-11",
+   "name": "First Day After the Fire",
+   "summary": "Build a one-page guide that an intake desk can read to a family in the first day after a fire.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find your company's rules for emergency lodging, board-up, drying and receipts",
+      "List local public disaster help lines after checking each",
+      "Ask adjusters what families forget"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Open with: call 911 if anyone is hurt or having trouble breathing, and stay out of the home, even for pets or medicine, until the fire department says it is safe",
+      "Use short lines a shaken person can follow. Put people, medicine, pets and shelter before paperwork, and say to ask a pharmacist right away about replacing any medicine that was in the fire",
+      "Never promise payment"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Read it aloud to a coworker pretending to be on a sidewalk",
+      "Cut what they could not take in",
+      "Have a claims lead approve it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 40,
+     "can_dos": [
+      "insurance-and-risk-40-heart-1",
+      "insurance-and-risk-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-050-7",
+   "name": "Coverage Letter With the Clause Quoted",
+   "summary": "Write a partial denial letter that quotes the policy exactly and tells the person what they can do next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Lay out facts, insuring agreement, exclusion, exception to the exclusion and conditions",
+      "Mark which facts you still lack",
+      "Get authority before you decide"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Open with what is paid",
+      "Quote the exact words and explain them in plain English",
+      "Give the appeal and state regulator language your office must include"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask someone outside insurance to say what is and is not covered",
+      "Have a supervisor compare every quote with the certified policy",
+      "Send only the approved version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 50,
+     "can_dos": [
+      "insurance-and-risk-50-hands-2",
+      "insurance-and-risk-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-050-8",
+   "name": "Fair Claims Clock",
+   "summary": "Run your claims for a season against the state's time limits so no person waits because you forgot.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the rules",
+     "do": [
+      "Look up the days allowed to acknowledge, reply, decide and pay in your state's fair claims rule",
+      "Write whether each is calendar or working days"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Put each date on every new file",
+      "Send a reason in writing when more time is needed",
+      "Review the oldest five every week"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have a peer pull ten files",
+      "Compute the share on time for each step",
+      "Fix the step that slips most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 50,
+     "can_dos": [
+      "insurance-and-risk-50-head-1",
+      "insurance-and-risk-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-050-9",
+   "name": "Recorded Statement Without Leading",
+   "summary": "Take a recorded statement on a disputed crash that gets the facts from memory before it tests them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the intersection",
+      "List facts both sides agree on",
+      "Write open questions for time, speed, signals, view and phone use"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Get consent as your state requires",
+      "Start with tell me what happened",
+      "Go back over gaps and conflicts without arguing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "List the facts for and against each version",
+      "Say what new fact would change your fault split",
+      "Have a senior adjuster mark each leading question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 50,
+     "can_dos": [
+      "insurance-and-risk-50-hands-1",
+      "insurance-and-risk-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-050-10",
+   "name": "Habitational Risk Look-See",
+   "summary": "Inspect one simple property with a senior underwriter and decide whether to accept, change or decline it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the application",
+      "List roof age, wiring, heating, water heater, stairs, dog and pool questions",
+      "Check your own authority letter"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Stay on the ground and in ordinary rooms",
+      "Photograph each condition",
+      "Record construction, occupancy, protection and exposure"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write the hazard and the repair that would remove it",
+      "Rate the risk by the manual",
+      "Have the senior underwriter sign or change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 50,
+     "can_dos": [
+      "insurance-and-risk-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-050-11",
+   "name": "Policy Checkup for Seniors' Homes",
+   "summary": "Offer a plain policy checkup evening through a senior center and leave each person with questions and no sales pitch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Get your employer's and the center's approval",
+      "State that nothing will be sold",
+      "Invite a family member to sit in"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look at dwelling limit, flood, water backup, liability and lapse notices",
+      "Write only questions and page numbers",
+      "Send advice outside your license to the right person"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Give each person their own sheet and keep no copies",
+      "Ask the center what confused people",
+      "Correct your handout"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 50,
+     "can_dos": [
+      "insurance-and-risk-50-head-1",
+      "insurance-and-risk-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-070-6",
+   "name": "Reinsurance Layer Cake",
+   "summary": "Pass one large loss through a quota share and two excess-of-loss layers and show who pays every dollar.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Set the gross loss, retention, quota share percent and layer limits",
+      "Write which contract applies first",
+      "Add a reinstatement premium"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Compute the net after each step",
+      "Repeat for a loss just under and just over a layer",
+      "Test what happens if two policies are one event"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read the loss notice clause for when the reinsurer must be told",
+      "Have a reinsurance accountant reconcile to the cent",
+      "Teach it to one adjuster"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 70,
+     "can_dos": [
+      "insurance-and-risk-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-070-7",
+   "name": "Litigation Plan by Day Sixty",
+   "summary": "Manage one suit with counsel from first pleading to a settle-or-try decision you could defend either way.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Get counsel's view of liability, damages, venue and budget",
+      "List the three facts most likely to move value",
+      "Set dates for each"
+     ]
+    },
+    {
+     "name": "Manage",
+     "do": [
+      "Update the reserve when a fact changes and not at the end",
+      "Answer every demand before its deadline",
+      "Put the insured's personal exposure in writing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Weigh verdict range, cost and odds in a decision tree",
+      "Compare with the last demand",
+      "Record why the insured's interest was given equal weight"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 70,
+     "can_dos": [
+      "insurance-and-risk-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-070-9",
+   "name": "File Review Coaching Hour",
+   "summary": "Coach each member of your team on one file a week and move one measured habit apiece in a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the file before the talk",
+      "Choose one habit such as late contact, thin reserve reasons or unexplained delay",
+      "Bring the page"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask what they saw and what they would do now",
+      "Let them name the fix",
+      "Agree on how the next five files will show it"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Recheck five",
+      "Keep praise and problems equally specific",
+      "Ask each person which of your habits slows them down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 70,
+     "can_dos": [
+      "insurance-and-risk-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-070-10",
+   "name": "Pressure Test for Fairness",
+   "summary": "Find where a cost target is bending decisions and rewrite it so good handling is not punished.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "List each target your team is measured on",
+      "Pull files closed just before month end",
+      "Compare payment, reopened claims and complaints with the rest"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask the team privately what the target makes them do",
+      "Ask complaint staff what they hear",
+      "Keep names out of your notes"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Pair every cost measure with accuracy and time to pay",
+      "Show leadership two files that prove the need",
+      "Report the result to the team even if refused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 70,
+     "can_dos": [
+      "insurance-and-risk-70-heart-1",
+      "insurance-and-risk-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-070-11",
+   "name": "Manuscript Wording Defense",
+   "summary": "Draft one commercial endorsement for an odd risk and defend each word against a coverage lawyer and a broker.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Choose a cyber, pollution or product recall gap",
+      "Compare two published forms",
+      "Find the sentence courts have read against the insurer"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Define every special term",
+      "State the trigger, limit, retention and time",
+      "Check that it does not give back what another exclusion takes away"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the lawyer invent five losses",
+      "Mark where you and the broker expect different answers",
+      "Revise until both agree on four"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 70,
+     "can_dos": [
+      "insurance-and-risk-70-head-1",
+      "insurance-and-risk-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-080-7",
+   "name": "Guideline Rewrite and Leakage Check",
+   "summary": "Rewrite one underwriting or claims guideline, launch it in a unit and measure whether decisions got more alike and more right.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Give ten staff the same five files",
+      "Record the spread of answers",
+      "Find the sentence that caused it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the rule, reason, authority and exception path",
+      "Include one worked example at the edge",
+      "Retire the old memo"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Train with files and not slides",
+      "Audit after sixty days",
+      "Report spread, error rate and complaints next to the baseline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 80,
+     "can_dos": [
+      "insurance-and-risk-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-080-8",
+   "name": "Human Review Rules for a Claims Model",
+   "summary": "Set the rules for one automated decision tool and prove that a person can truly overrule it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "Write its purpose, data, vendor, owner and last test",
+      "Class it by harm if wrong",
+      "Check it against your state's insurance rules on AI use"
+     ]
+    },
+    {
+     "name": "Set rules",
+     "do": [
+      "Ban unattended denials",
+      "State which cases go to a person, what they see and how long they have",
+      "Set fairness checks and a stop limit"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Slip in ten known errors",
+      "Count how many reviewers catch",
+      "Change the screen or workload if they only agree with the machine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 80,
+     "can_dos": [
+      "insurance-and-risk-80-hands-2",
+      "insurance-and-risk-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-080-9",
+   "name": "Captive or Commercial Market",
+   "summary": "Compare keeping, pooling and buying insurance for one organization's yearly losses and recommend a program.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Get ten years of losses",
+      "Trend and develop them to today's cost",
+      "Estimate the average year and the one-in-twenty year"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Price a guaranteed program, a large deductible and a captive with collateral, fees and tax advice",
+      "Show cash flow in a bad year"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "State the retention you chose and the point where it fails",
+      "Have an actuary check the loss picks",
+      "Tell the finance lead what you do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 80,
+     "can_dos": [
+      "insurance-and-risk-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-080-10",
+   "name": "Who Gets Turned Away Walk",
+   "summary": "Spend time with people your guideline declines or surcharges and change one rule that costs them more than the risk supports.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "Map declines and cancellations by reason",
+      "Choose a group with few other insurers",
+      "Go with a community partner who already knows them"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what they were told and what they did next",
+      "Collect no policy details in public",
+      "Note repairs they could make if given time"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Test the rule against loss data",
+      "Propose a repair period, smaller product or clearer notice",
+      "Report back to the partner what changed and what did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 80,
+     "can_dos": [
+      "insurance-and-risk-80-heart-1",
+      "insurance-and-risk-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-080-11",
+   "name": "Quarterly Near-Loss Exchange",
+   "summary": "Run a meeting every quarter where managers bring losses that almost happened and one control is tested before the next.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Ask for events with no blame",
+      "Write each as cause, event and effect in a bow-tie drawing",
+      "Mark which barrier held by luck"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Rank by how bad it could have been and not by cost so far",
+      "Assign one barrier test",
+      "Give it an owner and date"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Open the next meeting with the test result",
+      "Close, fix or accept in writing",
+      "Keep the risk register to match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 80,
+     "can_dos": [
+      "insurance-and-risk-80-head-1",
+      "insurance-and-risk-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-6",
+   "name": "Capital Under a Bad Year",
+   "summary": "Build a stress test that shows how a storm, a reserve shortfall and a market fall would hit capital together.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Choose events with evidence for their size",
+      "Include reinsurance limits and a reinsurer that pays late",
+      "State how the three move together"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare the result with the regulator's risk-based capital levels and your own limit",
+      "Report the loss beyond the one-in-one-hundred point as well as at it"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Write what you would sell, stop or buy at each trigger",
+      "Have the chief actuary attack the weakest link",
+      "Get the board to approve the order of action"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-7",
+   "name": "Combined Ratio Turnaround",
+   "summary": "Lead an operation through its supervisors from an underwriting loss back to its target without slowing honest claims.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Split it",
+     "do": [
+      "Separate loss ratio, claims expense and other expense",
+      "Separate rate, mix, weather and reserve changes",
+      "Agree on one version of the numbers"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give each supervisor one driver they control",
+      "Review weekly at their desk",
+      "Remove an obstacle before asking for more"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare results after normal weather",
+      "Show complaint and payment speed beside the ratio",
+      "Say what came from luck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-8",
+   "name": "Supervisor Bench in Four Cases",
+   "summary": "Assess future supervisors with four realistic cases and give each person a plan built on what they did.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Use an unfair decision by a top performer, a surge after a storm, a privacy slip and a grieving claimant",
+      "Agree on what strong looks like"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Have two assessors score alone",
+      "Note words and actions and not style",
+      "Settle differences with evidence"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Give feedback within a week",
+      "Choose one stretch task with a sponsor",
+      "Reassess the weakest case after a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-9",
+   "name": "First Year With a New Manager",
+   "summary": "Meet a new manager every two weeks for a year and help them through a hard decision, a hard person and a bad result.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Ask what they fear being found out about",
+      "Agree on what stays between you and what cannot",
+      "Choose their first ninety-day goal"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Let them bring one live case",
+      "Ask for two choices before offering yours",
+      "Tell a mistake of your own when it helps"
+     ]
+    },
+    {
+     "name": "Hand off",
+     "do": [
+      "Sit in silently on a meeting they lead",
+      "Review the year's decisions together",
+      "Pair them with someone newer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-heart-1",
+      "insurance-and-risk-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-10",
+   "name": "Storm Surge Claims Rehearsal",
+   "summary": "Run a full-day exercise of your operation on the week after a hurricane or wildfire and fix what breaks first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Estimate claims by day from past events and exposure maps",
+      "Remove one office and a key vendor",
+      "Include staff who lost their own homes"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have supervisors set triage, temporary authority, field safety limits and translators",
+      "Send in a bad rumor",
+      "Time first contact for the worst hit"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Choose three gaps with owners",
+      "Sign vendor backups",
+      "Rerun the weakest hour within a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-hands-1",
+      "insurance-and-risk-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-090-11",
+   "name": "Open the Complaint File",
+   "summary": "Review a year of complaints with a consumer advocate and publish to staff what the operation will change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Remove personal details",
+      "Sort by the decision or silence that caused each",
+      "Find those later overturned"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Let the advocate choose twenty",
+      "Read the letters aloud",
+      "Ask what a tired person would think it meant"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rewrite one letter, one rule and one waiting time",
+      "Have a newer manager lead one of them",
+      "Publish results after a quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 90,
+     "can_dos": [
+      "insurance-and-risk-90-hands-1",
+      "insurance-and-risk-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-6",
+   "name": "Price a Risk Nobody Has Priced",
+   "summary": "Design a method to measure and share a new risk, such as wages lost to heat or satellite debris, where loss history is thin.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Define the peril, trigger, exposure and who carries it today",
+      "Review research from outside insurance",
+      "List what makes it hard to insure"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Combine physical data, expert ranges and similar perils",
+      "Show the full spread",
+      "Test how the price moves when each assumption is wrong"
+     ]
+    },
+    {
+     "name": "Expose it",
+     "do": [
+      "Publish the method to peers with its limits",
+      "Have a skeptic choose the stress case",
+      "State what data must be gathered in the first three years"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-7",
+   "name": "Parametric Trigger Basis Risk Trial",
+   "summary": "Lead the design of a parametric cover for a region and measure how often it would pay the wrong people nothing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose a wind, rain or shaking measure from a trusted station network",
+      "Set trigger, steps and payout speed",
+      "Write who audits the reading"
+     ]
+    },
+    {
+     "name": "Back-test",
+     "do": [
+      "Run thirty or more past years",
+      "Compare payouts with real local losses",
+      "Count misses and false payments"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Sit with farmers, towns or shops who would buy it",
+      "Show the misses first",
+      "Change, pair with other cover or stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-hands-1",
+      "insurance-and-risk-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-8",
+   "name": "Leaders' School of Hard Cases",
+   "summary": "Teach a course for risk leaders built on real failures and require each to defend a decision before practitioners.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write cases on an insurer collapse, a model error, a pool that ran short and a denied group",
+      "Get source documents",
+      "Keep hindsight out of the first reading"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Stop where the leader had to choose",
+      "Make each person commit in writing",
+      "Reveal the next fact and ask what changes"
+     ]
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Have a regulator, claimant advocate and actuary question each leader",
+      "Pass on reasons and not outcome",
+      "Follow up after a year in the job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-9",
+   "name": "Public Risk Pool Charter",
+   "summary": "Design the rules for a risk pool shared by towns, schools or clinics so it is solvent in a bad year and fair in a good one.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Collect losses and worries from the smallest members first",
+      "Name the risks the pool will not take",
+      "Get legal and actuarial advice"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set contributions, retention, reserves, reinsurance, votes and exit terms",
+      "Add loss prevention that small members can use",
+      "Publish claims appeal steps"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run three bad years on paper",
+      "Show when members would owe more",
+      "Set an outside review and end-of-term vote"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-hands-1",
+      "insurance-and-risk-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-10",
+   "name": "Automation With an Appeal Door",
+   "summary": "Redesign an automated claims or underwriting system so every person can learn why, reach a human and be heard in time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Follow one case",
+     "do": [
+      "Trace a wrong denial from data to letter",
+      "Mark each point where nobody could stop it",
+      "Ask affected staff and customers to correct your map"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Require reasons tied to policy words, a named human reviewer and a time limit",
+      "Protect staff time to disagree",
+      "Log every reversal"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare error, reversal rate and wait by group before and after",
+      "Let an outside auditor sample",
+      "Publish what still fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-heart-1",
+      "insurance-and-risk-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-insurance-and-risk-100-11",
+   "name": "Replicate a Risk Study",
+   "summary": "Rebuild one published risk or insurance finding from its data each season and teach what survived.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a claim your field leans on",
+      "Write its method in your own words",
+      "Predict which assumption matters most"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Use the authors' data or a matching set",
+      "Change the period, region or tail model",
+      "Record every choice in a log another person can run"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lead a seminar on what held and what did not",
+      "Send the authors your files with courtesy",
+      "Change one practice or say why none should"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insurance-and-risk",
+     "rung": 100,
+     "can_dos": [
+      "insurance-and-risk-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

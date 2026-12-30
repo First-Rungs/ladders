@@ -1,0 +1,930 @@
+{
+ "ladder": "lifeguarding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-2",
+   "name": "Watch the Water Like a Guard",
+   "summary": "From the deck, the learner studies how lifeguards scan and stay focused.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Do this with a parent beside you",
+      "Get permission from the head guard",
+      "Choose a place out of the way"
+     ]
+    },
+    {
+     "name": "Watch and explain",
+     "do": [
+      "Note scanning, rotations and warnings",
+      "Tell someone why guards can't chat or look at phones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-5",
+   "name": "Pool Safety Lesson for Families",
+   "summary": "The learner teaches young swimmers and parents simple water safety.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and teach",
+     "do": [
+      "Use a trusted safety guide",
+      "Get the pool manager's okay, teach away from the water and have a lifeguard or swim instructor beside you the whole time",
+      "Cover adult watching, life jackets and calling for help"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask each family for one change they'll make",
+      "Share questions with staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-6",
+   "name": "Rescue Skills Gap Chart",
+   "summary": "Turn a certifying agency's published lifeguard prerequisites into a personal gap chart and training plan before you ever register.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a parent, get the current minimum age and swim, tread and object-retrieval tests from an agency that certifies near you",
+      "Copy numbers exactly"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Write what a coach or guard has already seen you do and what you only think you can do",
+      "Mark each ready, close or not started"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Set lesson dates with a certified instructor for each gap",
+      "Put no solo swimming or breath-holding practice in the plan"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the instructor correct it",
+      "Explain in your own words why long underwater breath-holding can make a strong swimmer black out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-certified-pool-lifeguard-6",
+   "name": "Zone Map With No Blind Spots",
+   "summary": "Draw every guard stand's view of your pool and prove on paper which patches of water no one can see.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "With the manager, map the pool to scale while it is closed",
+      "Mark depth, stands, slides, glare at three times of day and columns"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "From each stand, have a second guard move a marker around the deck",
+      "Shade what is blocked",
+      "Time a head-and-eye sweep from bottom to surface"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check your scan and reach times against the current training manual's standard",
+      "Add a roving guard or move a stand where one fails"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Bring two options to the manager",
+      "Have one trialed at the next in-service and record what guards on the stand say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "certified-pool-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-waterfront-and-open-water-lifeguard-6",
+   "name": "Season of Rescues in a Table",
+   "summary": "Analyze past incident reports from an open-water site and redesign flags, zones or staffing around what they show.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Ask the supervisor for reports with names removed",
+      "List time, wind, waves, water level, place, activity and type of assist"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Chart by hour, place and condition",
+      "Compare with estimated attendance so a busy day is not mistaken for a dangerous one"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Map rip, drop-off or offshore-wind patterns",
+      "Write what a guard could have seen five minutes earlier"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Propose one zone, one sign and one staffing shift",
+      "Have the supervisor name the cost and set a date to check the numbers again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "waterfront-and-open-water-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-6",
+   "name": "Passing or Not Passing Video Panel",
+   "summary": "Calibrate a team of instructors by scoring the same recorded skills until your pass and fail decisions agree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get permission for training videos",
+      "Choose eight clips of rescues, backboarding and CPR",
+      "Bring the current skill sheets"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Mark each critical step alone",
+      "Write the second in the clip that decided it",
+      "Give no benefit of the doubt for a missed critical step"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Total agreement",
+      "Argue only from the skill sheet",
+      "List words that instructors read differently"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write how to correct, retest and document a failed skill",
+      "Score four new clips and aim for full agreement on every critical step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-7",
+   "name": "Swim Set Written in Yards",
+   "summary": "You write a four-week swim training plan on paper that builds toward a lifeguard course's entry swim, for a coach to approve.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the target",
+     "do": [
+      "Copy the current entry swim, tread and retrieval rules from the course provider",
+      "Write your last timed swim beside them"
+     ]
+    },
+    {
+     "name": "Build the weeks",
+     "do": [
+      "Use warm-up, main set and easy finish",
+      "Add no more than about a tenth more distance each week"
+     ]
+    },
+    {
+     "name": "Fill the gaps",
+     "do": [
+      "Put breaststroke and front crawl in the ratio the test needs",
+      "Write on every set that a lifeguard must be on duty and watching, and leave underwater practice for when your coach is there too"
+     ]
+    },
+    {
+     "name": "Get it judged",
+     "do": [
+      "Take it to a coach with one question on each week",
+      "Change it and write the signs that would mean resting a day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-8",
+   "name": "The Quiet Minute on Paper",
+   "summary": "You read a description of the instinctive drowning response and draw it as a second-by-second strip that corrects what films show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find an article from a coast guard, health agency or lifeguard course",
+      "List what the mouth, arms, legs and voice do"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make six frames across the first minute",
+      "Put a movie-style drowning underneath with waving and yelling"
+     ]
+    },
+    {
+     "name": "Mark what a guard sees",
+     "do": [
+      "Add the view from a chair with glare and noise",
+      "Circle the first frame in which you would act"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show an instructor or lifeguard the strip",
+      "Answer how a tired swimmer who can still call out is different and who needs help first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-pre-lifeguard-9",
+   "name": "Guard Shift at Our Table",
+   "summary": "You and a parent sit down with a working or former lifeguard you know and find out what a shift is really like before you sign up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write ten questions on boredom, heat, rude patrons, training nights and the hardest day",
+      "Let the guard skip any"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Meet somewhere away from the pool with your parent there",
+      "Ask them to walk through one full hour minute by minute"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put what you imagined beside what they said",
+      "List three habits you would need, such as sleep and keeping your phone away"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Tell your parent if you still want the course and why",
+      "Thank the guard with the answer that changed your mind the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "pre-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-certified-pool-lifeguard-7",
+   "name": "Paint on the Gloves",
+   "summary": "You practice taking off disposable gloves smeared with washable paint until not one dot reaches your skin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put on gloves at a table covered with paper",
+      "Smear them with washable paint to stand in for blood"
+     ]
+    },
+    {
+     "name": "Take them off",
+     "do": [
+      "Pinch the outside at the palm and peel",
+      "Hold it in the other hand, slide a bare finger under the second cuff and turn it over the first"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check wrists, sleeves and the table for dots",
+      "Wash with soap anyway and time twenty seconds"
+     ]
+    },
+    {
+     "name": "Know the rest",
+     "do": [
+      "Read your facility's exposure plan for spills, waste bags and who to tell after a splash",
+      "Do five clean removals and explain the plan to a head guard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "certified-pool-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-certified-pool-lifeguard-8",
+   "name": "Ask It in SAMPLE Order",
+   "summary": "You practice the talking part of a check on a conscious person until a made-up patient's whole story fits in one minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the six",
+     "do": [
+      "Write signs and symptoms, allergies, medicines, past history, last food or drink and events",
+      "Add why each could change what happens next"
+     ]
+    },
+    {
+     "name": "Write patients",
+     "do": [
+      "Make six cards such as a dizzy swimmer, a bee sting and an upset stomach after lunch",
+      "Hide one important fact in each"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Sit at eye level, say your name and ask for a yes",
+      "Write answers while you keep eye contact"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Tell a listener playing the ambulance crew in thirty seconds",
+      "See if they learned the hidden fact, and stay within what your certificate covers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "certified-pool-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-certified-pool-lifeguard-10",
+   "name": "Eight Hours on the Stand Plan",
+   "summary": "You write the food, water, sun and sleep plan that keeps your own eyes sharp through a summer of shifts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the risk",
+     "do": [
+      "Look up signs of heat illness and what lost sleep does to attention",
+      "Note the hottest hours on your schedule"
+     ]
+    },
+    {
+     "name": "Plan the day",
+     "do": [
+      "Set water and snack times on breaks, shade, hat, polarized glasses and sunscreen every two hours",
+      "Add what to do if a relief is late"
+     ]
+    },
+    {
+     "name": "Track two weeks",
+     "do": [
+      "Log sleep, water and how alert you felt each hour, from memory at home",
+      "Find your dull hour"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Change one thing at that hour",
+      "Tell a supervisor the words you will use when you are not fit to guard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "certified-pool-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-certified-pool-lifeguard-11",
+   "name": "Pool Rules Without a Paragraph",
+   "summary": "You redraw a pool's rule sign in pictures so a visitor who reads no English, or is six, can follow it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the rules",
+     "do": [
+      "Choose the six that prevent the worst injuries",
+      "Find the reason for each in the local code or facility plan"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show the right act large and the wrong act small with a slash",
+      "Put depth in feet and meters and use color that works for color-blind swimmers"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Show it for five seconds to eight people, two of them children you know",
+      "Ask what it told them to do"
+     ]
+    },
+    {
+     "name": "Offer it",
+     "do": [
+      "Redraw the worst picture",
+      "Give the set to the manager to check against the wording the code requires"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "certified-pool-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-waterfront-and-open-water-lifeguard-7",
+   "name": "Buoy Numbers Before Breakfast",
+   "summary": "You read a buoy and beach forecast each morning at home, predict the day's hazard, and check it against the posted report.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose a beach",
+     "do": [
+      "Pick one with a nearby buoy and a public surf or beach hazard forecast",
+      "Learn its slope and which way it faces"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write wave height, period, wind direction, tide and water temperature",
+      "Predict rip risk as low, moderate or high"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with the weather service's call",
+      "Look back at your misses and see if swell period, wind or tide explains them"
+     ]
+    },
+    {
+     "name": "Show the pattern",
+     "do": [
+      "Graph three weeks",
+      "Tell an open-water guard your two best warning signs and take their correction for that beach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "waterfront-and-open-water-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-waterfront-and-open-water-lifeguard-8",
+   "name": "Rip Channels in Twenty Photos",
+   "summary": "You mark rip currents, sandbars and calm-looking traps on aerial and shore photos and have an experienced guard check you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the signs",
+     "do": [
+      "Look for a dark gap in the breaking waves, foam moving out, churned color and a notch in the bar",
+      "Draw one from above"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Trace the feeder, neck and head on each photo",
+      "Put a question mark where glare or wind hides it"
+     ]
+    },
+    {
+     "name": "Place people",
+     "do": [
+      "Show where most visitors would choose to swim and why it is often the gap",
+      "Mark your chair, flags and closed zone"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Go through all twenty with the guard",
+      "Explain what a caught swimmer should do and why a guard still watches those who know it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "waterfront-and-open-water-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-waterfront-and-open-water-lifeguard-10",
+   "name": "Rip Talk With a Blue Sheet",
+   "summary": "You build and give a ten-minute indoor talk that teaches children and parents what to do in a rip current.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the props",
+     "do": [
+      "Lay a blue sheet on the floor with paper sandbars and a ribbon for the rip",
+      "Cut out a swimmer and a guard"
+     ]
+    },
+    {
+     "name": "Teach the moves",
+     "do": [
+      "Show swim near a guard, float, signal and go along the beach before coming in",
+      "Have children walk it on the sheet"
+     ]
+    },
+    {
+     "name": "Bust a myth",
+     "do": [
+      "Explain that a rip pulls out and not under",
+      "Ask why people drown trying to help and what to throw"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask three listeners to show you the moves an hour later",
+      "Have a certified open-water guard review the script first and a teacher or parent stay in the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "waterfront-and-open-water-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-waterfront-and-open-water-lifeguard-11",
+   "name": "Surfboat Station Museum Day",
+   "summary": "You visit a lifesaving station museum or a library's local history shelf and trace one rescue tool from then to now.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose a tool",
+     "do": [
+      "Pick the surfboat, line gun, breeches buoy, rescue can or torpedo buoy",
+      "Learn who used it and when"
+     ]
+    },
+    {
+     "name": "Look closely",
+     "do": [
+      "Sketch it from the public side",
+      "Note how many people it needed and what it did in cold or wind"
+     ]
+    },
+    {
+     "name": "Follow the change",
+     "do": [
+      "Find what replaced it and what failure drove the change",
+      "Put four dates on a strip"
+     ]
+    },
+    {
+     "name": "Tell your crew",
+     "do": [
+      "Give a three-minute talk",
+      "End with one part of today's kit that future guards will think is strange"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "waterfront-and-open-water-lifeguard",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-7",
+   "name": "The Question Nobody Missed",
+   "summary": "You study how a practice test's questions performed and rewrite the ones that prove nothing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get answers",
+     "do": [
+      "Use anonymous results from a practice quiz you wrote, never the agency's secure exam",
+      "Work out the share who got each right"
+     ]
+    },
+    {
+     "name": "Compare groups",
+     "do": [
+      "See if strong candidates beat weak ones on each question",
+      "Flag any that all pass or that the best ones miss"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Replace silly wrong choices with mistakes guards really make",
+      "Cut \"all of the above\" and trick negatives"
+     ]
+    },
+    {
+     "name": "Try again",
+     "do": [
+      "Use it with the next group",
+      "Show another instructor three questions that now tell you what to reteach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-8",
+   "name": "Manikin Rota That Never Stops",
+   "summary": "You plan a skills day for twelve candidates so nobody waits more than five minutes and every manikin is cleaned between uses.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Take ratios, manikin types and disinfecting steps from the instructor manual and maker's sheet",
+      "Note contact time for the cleaner"
+     ]
+    },
+    {
+     "name": "Draw stations",
+     "do": [
+      "Give each a skill, a coach and a job for the person waiting, such as counting or checking",
+      "Mark adult, child and infant"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "Move tokens through a clock drawing",
+      "Find the pile-up and split that station"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Lose one manikin and one coach",
+      "Hand your co-instructor a plan that still gives every candidate the required practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-9",
+   "name": "Candidate Who Cannot Hear the Whistle",
+   "summary": "You plan fair changes to a lifeguard course for a deaf or hard-of-hearing candidate without lowering one standard.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read first",
+     "do": [
+      "Find the agency's accommodation policy and the job's real requirements",
+      "Separate \"must respond to a signal\" from \"must hear a whistle\""
+     ]
+    },
+    {
+     "name": "Ask, do not guess",
+     "do": [
+      "Write the questions you would put to the candidate about what works",
+      "Look for accounts by deaf lifeguards"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Choose light, flag or vibrating signals, an interpreter's place on deck and captioned films",
+      "Show how the test result stays the same"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Send the plan to the agency's contact",
+      "Teach your team the two changes that would help every candidate in a noisy pool"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-10",
+   "name": "What Changed Between Two Manuals",
+   "summary": "You compare an old edition of a lifeguard manual with the current one and explain why five steps are no longer taught the same way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find both",
+     "do": [
+      "Borrow an outdated edition from an instructor or library and stamp it \"history only\"",
+      "Mark skills whose order or numbers differ"
+     ]
+    },
+    {
+     "name": "Trace the reason",
+     "do": [
+      "Look for resuscitation guideline updates, studies or injury reports behind each",
+      "Say where you found no reason"
+     ]
+    },
+    {
+     "name": "Build the page",
+     "do": [
+      "Put then, now and why in three columns",
+      "Pick the change that long-serving guards most often forget"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write a five-minute update for returning guards",
+      "Have an instructor trainer confirm every \"now\" against the current standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-lifeguarding-lifeguard-instructor-11",
+   "name": "Ask Before You Tell Cards",
+   "summary": "You practice leading a debrief from recorded drills so that candidates find most of the lessons themselves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Write openers for what happened, what you saw and what you would keep",
+      "Ban \"why didn't you\""
+     ]
+    },
+    {
+     "name": "Watch and lead",
+     "do": [
+      "Use a recorded training drill and a volunteer playing the team",
+      "Speak less than a third of the time"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Have someone time your talking and list who spoke",
+      "Note each lesson the group found before you did"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Repeat weekly with a new clip",
+      "Show an instructor trainer one recording in which you corrected a dangerous error plainly and still let them think"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lifeguarding",
+     "rung": "lifeguard-instructor",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

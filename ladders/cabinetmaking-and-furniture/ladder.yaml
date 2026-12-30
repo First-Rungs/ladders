@@ -3,7 +3,7 @@ name: Cabinetmaking and Furniture
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: cabinetmaking-and-furniture
 summary: >
   Designing, building and finishing furniture and cabinets that are strong,
@@ -57,7 +57,9 @@ scope: >
   refinishing, installing cabinets, estimating, and leading a bench or shop.
   Framing, site carpentry and finish carpentry on buildings belong to
   Carpentry; running a construction company belongs to Construction
-  Management. Woodworking Basics, Woodturning and Wood Carving are skill
+  Management; upholstering seats, sofas and chairs, from webbing and springs
+  to covers, belongs to Upholstery, which repairs frames but leaves the
+  joinery itself here. Woodworking Basics, Woodturning and Wood Carving are skill
   ladders that count toward the lower rungs once drafted. Power tools are
   gated as in Carpentry, at rung 15 (drill/driver and sander) and rung 35
   (blade power tools and the lathe under a qualified adult), with a third
@@ -76,7 +78,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [carpentry]
-  feeds: []
+  feeds: [upholstery]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

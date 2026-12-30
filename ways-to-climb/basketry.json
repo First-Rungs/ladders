@@ -1,0 +1,291 @@
+{
+ "ladder": "basketry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-basketry-first-weaves-1",
+   "name": "Paper Strip Place Mat",
+   "summary": "The learner plaits a place mat from paper strips in two colors, every strip going over one and under the next. At the end there is a flat, tight mat on the family table and a tidy work spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the strips ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Rule and cut twelve strips of stiff paper in each of two colors, all the same width",
+      "Lay out a clear table with a tray for scraps",
+      "Ask the person teaching you to show the over one, under one move on four strips"
+     ]
+    },
+    {
+     "name": "Plait the mat",
+     "do": [
+      "Lay one color side by side and weave the first cross strip over one, under one",
+      "Start the next strip the opposite way, so it goes under where the last went over",
+      "Push each strip snug against the last so there are no gaps",
+      "Check every row with a finger and redo any strip that skips two"
+     ]
+    },
+    {
+     "name": "Finish and show",
+     "do": [
+      "Fold or glue the strip ends so the edge holds",
+      "Put scraps in the bin and tools back before you call it done",
+      "Set the mat at dinner and tell the family who showed you your first weave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-hands-1",
+      "basketry-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 5,
+     "can_dos": [
+      "fiber-arts-05-head-1",
+      "fiber-arts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-head-1",
+      "heritage-crafts-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-crafts",
+     "rung": "cut-weave-and-collage",
+     "can_dos": [
+      "paper-crafts-1-head-2",
+      "paper-crafts-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketry-first-weaves-2",
+   "name": "Basket Material Hunt",
+   "summary": "The learner goes looking for baskets at home, at a market or craft shop and in a museum or library book, and works out what each is made of. It ends with a chart that sorts the materials into grown, gathered and bought.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the materials",
+     "do": [
+      "Find pictures of round reed, flat reed, wood splint, willow, pine needles and grasses in a library book about baskets",
+      "Draw each one on its own card and write its name",
+      "Write on each card whether people grow it, gather it or buy it ready to use"
+     ]
+    },
+    {
+     "name": "Go on the hunt",
+     "do": [
+      "Find every basket in your home and look closely at what each is woven from",
+      "Visit a market, craft shop or local museum with a grown-up and look at the baskets there without picking plants or materials",
+      "Match each basket to one of your cards, and make a new card for any material that is not on your list"
+     ]
+    },
+    {
+     "name": "Sort and tell",
+     "do": [
+      "Lay the cards on a chart with three columns: grown, gathered, bought",
+      "Name each material out loud to a family member and say why it sits in its column",
+      "Point to one basket at home and say what it is made of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketry-first-weaves-4",
+   "name": "Reed Keeper for a Season",
+   "summary": "For a season of weaving sessions the learner is in charge of the reed: soaking it, keeping it damp while working, and coiling and drying it afterwards. It ends with a bundle that is clean and free of mold and a log of every session.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the routine",
+     "do": [
+      "Keep a grown-up nearby",
+      "Coil a bundle of reed into a loose ring and tie it in three places",
+      "Soak it for a few minutes, then wrap it in a damp towel beside your work",
+      "Make a checklist card: soak, keep damp, coil, hang to dry, tidy up"
+     ]
+    },
+    {
+     "name": "Keep it up",
+     "do": [
+      "Run the checklist at every weaving session without being asked",
+      "Hang used reed to dry all the way through before it goes back in the bag or box",
+      "Wipe up water, bin the scraps and put tools away before the session ends",
+      "Write the date and one line in a log after each session"
+     ]
+    },
+    {
+     "name": "Show the bundle",
+     "do": [
+      "Open the stored reed and check it by eye and by smell for dark spots or a musty smell",
+      "Show the bundle and the log to the person who teaches you and say what keeps reed from going moldy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "first-weaves",
+     "can_dos": [
+      "basketry-1-hands-2",
+      "basketry-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketry-a-reed-basket-2",
+   "name": "Basket Parts Field Trip",
+   "summary": "The learner visits a place with handmade baskets, such as a local museum, a craft fair or a market stall, and finds the base, stakes, weavers, upsett, sides and rim on real baskets. It ends with a labeled drawing and a pointing tour of a basket at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Look up the base, stakes, weavers, upsett, sides and rim in a library book about basket weaving",
+      "Write each word on a small card with a one-line meaning in your own words"
+     ]
+    },
+    {
+     "name": "Find them out in the world",
+     "do": [
+      "Visit a place with handmade baskets with a grown-up and pick three stake-and-strand baskets to study",
+      "Find all six parts on each basket by looking, and ask before touching anything",
+      "Sketch the basket you like best from the side and from underneath"
+     ]
+    },
+    {
+     "name": "Label and tour",
+     "do": [
+      "Label all six parts on your sketch",
+      "Pick up a finished basket at home and point to each part for a family member, saying its name",
+      "Show where the upsett is and say what happens to the stakes there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "a-reed-basket",
+     "can_dos": [
+      "basketry-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketry-a-reed-basket-3",
+   "name": "The Odd Stake Puzzle",
+   "summary": "In one sitting the learner weaves round a card disc with an even number of spokes, sees the weave get stuck, and then fixes it two ways. It ends with three sample discs and an explanation of why a base needs an odd number of stakes or a second weaver.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the discs",
+     "do": [
+      "Keep a grown-up nearby",
+      "Cut three stiff card discs and slit the edges: two with eight spokes and one with nine",
+      "Set out yarn or soaked round reed in two colors"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find the problem",
+     "do": [
+      "Weave one strand over one, under one for three rounds on an eight-spoke disc",
+      "Look at where the strand goes on each spoke in round one and round two, and write down what you see",
+      "Count the spokes and work out why the rows stack instead of swapping"
+     ]
+    },
+    {
+     "name": "Fix it and explain",
+     "do": [
+      "Weave three rounds on the nine-spoke disc and check that the rows now alternate",
+      "Weave the other eight-spoke disc with two strands, one chasing the other",
+      "Show the three discs to a family member and explain the two fixes in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "a-reed-basket",
+     "can_dos": [
+      "basketry-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketry-a-reed-basket-5",
+   "name": "Three Hidden Splices",
+   "summary": "Practice joining weavers on a small set of upright stakes until someone running a finger around the wall cannot find the join.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Soak flat or round reed until it bends without cracking",
+      "Fix an odd number of stakes in a foam block",
+      "Clip the first row"
+     ]
+    },
+    {
+     "name": "Splice",
+     "do": [
+      "Overlap the new weaver with the old across two or three stakes",
+      "Tuck both ends behind a stake",
+      "Keep the smoother side of the reed out"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Weave four rows between joins",
+      "Put each in a new place so they do not stack",
+      "Undo any that lifts"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Dry it overnight",
+      "Tug each join",
+      "Have someone search by touch and point",
+      "Reweave the one they find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketry",
+     "rung": "a-reed-basket",
+     "can_dos": [
+      "basketry-2-hands-2",
+      "basketry-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

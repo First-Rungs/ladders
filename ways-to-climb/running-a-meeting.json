@@ -1,0 +1,219 @@
+{
+ "ladder": "running-a-meeting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-running-a-meeting-taking-part-5",
+   "name": "Stay on This Item",
+   "summary": "The member practices useful comments that belong to the topic.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and wait",
+     "do": [
+      "Learn what each agenda item must decide",
+      "Raise a hand",
+      "Speak once when called"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the chair if your point helped",
+      "Save off-topic ideas for later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-a-meeting",
+     "rung": "taking-part",
+     "can_dos": [
+      "running-a-meeting-1-heart-1",
+      "running-a-meeting-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-a-meeting-taking-part-1",
+   "name": "Who Made That Rule",
+   "summary": "The learner investigates how meetings work in a group they belong to, such as a club, team or student government, and finds out where one of its rules came from. At the end there is a pocket card of the group's meeting rules and a child who can explain one of them to the leader.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch a meeting closely",
+     "do": [
+      "Before the meeting starts, find out from the agenda or the leader what it is for and who is chairing",
+      "During the meeting, write down every rule you notice, like raising a hand or who gets to vote",
+      "Write down what the meeting decided before you leave"
+     ]
+    },
+    {
+     "name": "Track down one rule",
+     "do": [
+      "Pick one rule and ask the leader who made it and when",
+      "Ask how the group could change that rule if members wanted to",
+      "Write the answers in a sentence or two"
+     ]
+    },
+    {
+     "name": "Make and share the rules card",
+     "do": [
+      "Make a pocket card with the group's meeting rules in plain words",
+      "Explain your chosen rule to the leader or the family: what it is, who made it and how it could be changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-a-meeting",
+     "rung": "taking-part",
+     "can_dos": [
+      "running-a-meeting-1-head-2",
+      "running-a-meeting-1-head-1"
+     ]
+    },
+    {
+     "ladder": "civics-and-government",
+     "rung": 0,
+     "can_dos": [
+      "civics-and-government-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-a-meeting-taking-part-2",
+   "name": "The Chair's Helper",
+   "summary": "For a month of meetings in their club, team or student government, the learner offers to do one small job for the chair each time, like handing out papers, counting hands or reading a short report aloud. At the end the chair has had a reliable helper and the learner has a record of the jobs done.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer to help",
+     "do": [
+      "Before the next meeting, ask the chair or leader if there is a small job you can do",
+      "Make a job log with the date, the job and how it went"
+     ]
+    },
+    {
+     "name": "Do the jobs and keep your cool",
+     "do": [
+      "Do the job you are given at each meeting for a month, such as handing out papers or counting raised hands",
+      "Wait to be called on before speaking and keep your comments to the item being discussed",
+      "Stay to the end of every meeting, even the slow ones, and note in your log what kept you going"
+     ]
+    },
+    {
+     "name": "Read a report aloud",
+     "do": [
+      "Ask the chair if you can read a short report at a meeting, such as how many people came last time",
+      "Practice reading it aloud at home twice",
+      "Read it to the group clearly when the chair calls on you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-a-meeting",
+     "rung": "taking-part",
+     "can_dos": [
+      "running-a-meeting-1-hands-1",
+      "running-a-meeting-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-a-meeting-taking-part-3",
+   "name": "Family Meeting Night",
+   "summary": "For a month, the family holds a short weekly meeting with one or two real decisions, like a weekend plan or a house rule, where the learner waits to be called on, keeps to the item, votes when the vote is called and goes along with the result. At the end there is a month of short meeting notes and a child who can say how they handled a vote that went the other way.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree with the family on a day, a fifteen-minute limit and who chairs each week",
+      "Help write the one or two decisions for each meeting on a sheet"
+     ]
+    },
+    {
+     "name": "Meet every week",
+     "do": [
+      "Raise your hand and wait to be called on before you speak",
+      "Keep what you say to the item being decided",
+      "Stay until the meeting ends, even when it is slow"
+     ]
+    },
+    {
+     "name": "Vote and go along",
+     "do": [
+      "Vote with a show of hands when the chair calls it",
+      "Write one line each week on what the family decided",
+      "When a vote goes against you, do what the family decided without grumbling and tell the family how that felt at the end of the month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-a-meeting",
+     "rung": "taking-part",
+     "can_dos": [
+      "running-a-meeting-1-hands-2",
+      "running-a-meeting-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-a-meeting-motions-and-votes-5",
+   "name": "Amend the Pancake Motion",
+   "summary": "Practice making, seconding and amending motions at home on silly topics until the order of steps comes without a card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Write the steps: motion, second, chair states it, debate, vote, result",
+      "Write that an amendment is voted on before the main motion"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Move \"that we have pancakes Saturday\"",
+      "Second it",
+      "Move to amend by adding \"with blueberries\"",
+      "Debate the amendment only"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Hold four short rounds over two weeks",
+      "Change chair each time",
+      "Have the chair restate the exact words before each vote"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Run one round with no notes before a mentor",
+      "Include one failed motion for lack of a second",
+      "Have them stop you at any missed step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-a-meeting",
+     "rung": "motions-and-votes",
+     "can_dos": [
+      "running-a-meeting-4-hands-1",
+      "running-a-meeting-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

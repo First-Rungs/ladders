@@ -1,0 +1,2469 @@
+{
+ "ladder": "security-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-security-management-015-4",
+   "name": "Night Light Check",
+   "summary": "With an adult, the learner looks at home after dark to see what light does and doesn't show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and look",
+     "do": [
+      "Go around the outside with an adult",
+      "Stay on your own property",
+      "Check the door, path and house number"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Suggest one change",
+      "Keep weak points inside the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-hands-1",
+      "security-management-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-015-5",
+   "name": "Three Fixes Vote",
+   "summary": "The learner helps the family choose and finish one safety fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and rank",
+     "do": [
+      "Write three problems from your survey",
+      "Score how much each fix helps and how hard it is"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Finish the one an adult approves, with that adult beside you and doing any ladder, wiring or power tool work",
+      "Explain it calmly to younger children"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-hands-2",
+      "security-management-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-000-1",
+   "name": "Find the Helpers Walk",
+   "summary": "The learner and a grown-up visit a building they already know, such as a library, and find the ways out, the help desk and a worker to say hello to. It ends with the learner leading the grown-up to each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look for the ways out",
+     "do": [
+      "Walk into the building holding your grown-up's hand and point to the door you came in by",
+      "Look for the green or red exit signs and point to one more way out"
+     ]
+    },
+    {
+     "name": "Find the helpers",
+     "do": [
+      "Find the help desk or main office with your grown-up",
+      "Say hello to the worker at the desk while your grown-up stands beside you",
+      "Tell your grown-up how you knew that person works here, such as a badge, a uniform or the desk"
+     ]
+    },
+    {
+     "name": "Lead the tour",
+     "do": [
+      "Start at the front door and lead your grown-up to an exit, then to the help desk",
+      "Say who you would go to here if you needed help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 0,
+     "can_dos": [
+      "security-management-00-hands-1",
+      "security-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-000-3",
+   "name": "Tell Me Straight Away Game",
+   "summary": "A grown-up tells short pretend stories with toys, some ordinary and some where something feels wrong, and the learner practices going straight to a trusted adult and telling. It ends with the learner showing the telling steps without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the toy stories",
+     "do": [
+      "Listen while your grown-up acts out six short stories with toys, such as a door left propped open or someone a toy does not know asking it to come along",
+      "Give a thumbs up for okay or a thumbs down for something feels wrong after each story"
+     ]
+    },
+    {
+     "name": "Practice telling",
+     "do": [
+      "Learn the three steps: stop, go to a grown-up you trust, say what you saw",
+      "Act out the three steps with your toy for each thumbs-down story",
+      "Say why telling right away is better than keeping it to yourself"
+     ]
+    },
+    {
+     "name": "Show it without help",
+     "do": [
+      "Hear two new stories on another day and show the three steps on your own",
+      "Tell your grown-up that keeping people safe starts with noticing and telling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 0,
+     "can_dos": [
+      "security-management-00-heart-1",
+      "security-management-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-000-4",
+   "name": "New Place Helper Habit",
+   "summary": "For a few weeks, every time the family walks into a building the learner points out a way out and where a helper would be. A simple tick sheet at home keeps count, and it ends with the learner doing it unasked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Agree the two things to spot in every building: a way out and where a helper works",
+      "Make a tick sheet at home with ten empty boxes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot on ten outings",
+     "do": [
+      "Point to a way out soon after you walk into a shop, a clinic, a school or a hall, staying beside your grown-up",
+      "Point to the desk, office or counter where a worker could help you",
+      "Tick a box on the sheet when you get home"
+     ]
+    },
+    {
+     "name": "Do it unasked",
+     "do": [
+      "On one outing, spot the way out and the help desk before anyone reminds you",
+      "Tell your grown-up which helper you would go to there and how you would find them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 0,
+     "can_dos": [
+      "security-management-00-hands-1",
+      "security-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-000-5",
+   "name": "Thank a Safety Helper",
+   "summary": "The learner learns that keeping people safe comes before keeping things safe, then makes a thank-you card for a worker who helps keep a familiar building safe and hands it over with a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "People first",
+     "do": [
+      "Play a pretend game with your grown-up: a toy house has a problem, and you choose what to look after first, the people or the things",
+      "Say in your own words that people come first, then belongings and places"
+     ]
+    },
+    {
+     "name": "Make the thank-you card",
+     "do": [
+      "Choose a worker who helps keep a place you know safe, such as someone at a front desk or a school office",
+      "Draw them doing their job and add a thank-you message with your grown-up's help"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Go with your grown-up and hand the card to the helper",
+      "Afterwards, tell your grown-up one thing that helper does to keep people safe"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 0,
+     "can_dos": [
+      "security-management-00-head-2",
+      "security-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-010-1",
+   "name": "Toy Town Witness",
+   "summary": "A parent plays out a short scene with toy figures on a table, covers it, and the learner gives a witness report: what happened, where, when and who, with colors, sizes and direction of travel. After several rounds the learner has a set of written reports to compare against the real scene.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the witness questions",
+     "do": [
+      "Write a report card with the questions: what happened, where, when, who, what they wore, how tall, which way they went",
+      "Agree with a parent that I am not sure is always an allowed answer"
+     ]
+    },
+    {
+     "name": "Three scenes, three reports",
+     "do": [
+      "Watch a thirty-second scene a parent plays out with toy figures, vehicles and blocks, then let them cover it",
+      "Write your report from memory using the report card",
+      "Uncover the scene, mark what you got right, wrong or guessed, and repeat with two new scenes"
+     ]
+    },
+    {
+     "name": "Give a spoken report",
+     "do": [
+      "Watch one last toy scene and give your report out loud to someone who did not see it",
+      "Say I am not sure for anything you did not clearly see, and have them rebuild the scene from your words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 10,
+     "can_dos": [
+      "security-management-10-hands-1",
+      "security-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-010-2",
+   "name": "Actions Not Looks Cards",
+   "summary": "The learner makes a deck of sorting cards, half that describe what someone did and half that judge someone by how they look or what group they belong to, and uses the deck to teach the family why a good report describes actions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Talk with a parent about two sentences describing the same made-up moment: one says what happened, one judges the person",
+      "Write down why the first one helps the adult who gets the report and the second one can hurt someone unfairly"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write ten cards that describe actions, such as went out by the side gate carrying a blue box",
+      "Write ten cards that judge instead, such as looked like trouble",
+      "Shuffle them and check with a parent that each card clearly belongs to one pile"
+     ]
+    },
+    {
+     "name": "Teach with it",
+     "do": [
+      "Have the family sort the deck into two piles and explain any card they get wrong",
+      "Rewrite three judging cards as action cards in front of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 10,
+     "can_dos": [
+      "security-management-10-head-1",
+      "security-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-010-3",
+   "name": "The Clear Report Drill",
+   "summary": "The learner practices reporting something unusual to the right adult, starting with where they are and what they saw, and rehearses an emergency call on a phone that is switched off. It ends with a wallet card and a calm report given from memory.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Who gets the report",
+     "do": [
+      "List five made-up things you might notice, such as a broken gate at school or smoke from a bin",
+      "Write beside each the right adult to tell and whether it is a real emergency",
+      "Check your list with a parent"
+     ]
+    },
+    {
+     "name": "Rehearse the report",
+     "do": [
+      "Practice the order with a parent playing the adult: where I am, what I saw, when, what I am not sure about",
+      "Learn your country's emergency number and your home address by heart",
+      "Rehearse an emergency call on a phone that is switched off, with a parent playing the call-taker, and never dial the real number for practice"
+     ]
+    },
+    {
+     "name": "Report from memory",
+     "do": [
+      "Make a small card with the report order, your address and the emergency number",
+      "Give a calm, clear report on a new made-up situation without looking at the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 10,
+     "can_dos": [
+      "security-management-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-010-4",
+   "name": "What Changed Walk",
+   "summary": "The learner and a parent walk a route they know well, around the home, the building or the street, looking for things that are out of place, such as a broken light or a gate left open. The learner writes one clear report and gives it to the adult who can fix it. This walk is about places and things, not people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and notice",
+     "do": [
+      "Walk a familiar route beside a parent, on pavements and paths, looking only at places and things",
+      "Note anything out of place, such as a light that is out, a blocked path, a broken latch or a gate left open",
+      "Write down where and when you saw each one"
+     ]
+    },
+    {
+     "name": "Write and give the report",
+     "do": [
+      "Pick the one that matters most and decide with a parent which adult should hear about it",
+      "Write a short report that starts with where it is, then what you saw and when",
+      "Give the report to that adult with your parent beside you, calmly and in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 10,
+     "can_dos": [
+      "security-management-10-hands-2",
+      "security-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-010-5",
+   "name": "Saw Heard Guessed Notebook",
+   "summary": "For two weeks the learner keeps a three-column notebook about small household mysteries, such as who left the tap running, sorting what they saw themselves, what they only heard and what they guessed. It ends with the learner telling one mystery to the family using only the facts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Rule three columns in a notebook: I saw it, I heard it from someone, I guessed it",
+      "Talk with a parent about how a guess passed along as a fact turns into a rumor"
+     ]
+    },
+    {
+     "name": "Log six small mysteries",
+     "do": [
+      "When something small and harmless happens at home, write what you know in the right columns",
+      "Circle anything you nearly wrote as a fact that was really a guess",
+      "Practice saying I am not sure out loud when a parent asks about a circled line"
+     ]
+    },
+    {
+     "name": "Tell it with facts only",
+     "do": [
+      "Tell the family about one mystery using only the first column",
+      "Say what you are not sure about, and name no one unless you saw it yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 10,
+     "can_dos": [
+      "security-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-015-6",
+   "name": "Sight Lines From the Doorstep",
+   "summary": "You and an adult sketch what can be seen from your own front door and yard and match it to four ideas that discourage crime.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn four words",
+     "do": [
+      "Say seeing, controlled entry, cared for and good repair in your own words",
+      "Find one example of each on a walk around the inside of your home"
+     ]
+    },
+    {
+     "name": "Look both ways",
+     "do": [
+      "Stand inside at each front window with the adult and note what blocks the view",
+      "Stand on your own step and see what a neighbor could notice"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw the entrance with clear views and blocked views",
+      "Mark one sign that people care for the place"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Explain the four ideas to the adult from your sketch",
+      "Give them the page to put away or shred"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-head-1",
+      "security-management-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-015-7",
+   "name": "Classroom Exit Check",
+   "summary": "You and a teacher check one classroom for clear exits, working alarms and tidy valuables and fix one thing before the day ends.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the list",
+     "do": [
+      "Write ten checks, such as door opens fully, exit sign lit, path clear, alarm in place and bags out of the walkway",
+      "Ask the teacher what the school already checks"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Follow the path from the farthest desk to the door",
+      "Mark yes, no or ask"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Clear one blocked path or move one trip hazard with the teacher's yes",
+      "Leave locks, alarms and wiring to staff"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Hand the list to the teacher only",
+      "Come back in a week and see if the fix lasted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-hands-1",
+      "security-management-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-015-8",
+   "name": "Help or Hard Grid",
+   "summary": "You sort six possible home fixes on a two-way grid and carry out the one that helps most for the least work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "With an adult choose six, such as trim a bush, move the spare key, add a light timer, clear a hall, fix a gate latch and post the emergency numbers",
+      "Let the adult cross out any that need tools or a ladder"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Give each a 1 to 5 for how much it helps",
+      "Give another 1 to 5 for how hard it is and say why"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Put sticky notes on a grid with help going up and hard going across",
+      "Look first at the corner with big help and little work"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Finish one the adult agrees to",
+      "Check it after a week and move the notes if you scored it wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-015-9",
+   "name": "Calm Words, Closed Notebook",
+   "summary": "You practice telling a younger family member about home safety without scaring them and learn what never leaves the house.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Make two piles, things a little one can do and things only adults need to know",
+      "Put alarm codes, key spots, travel dates and weak locks in the second"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say one helpful rule in a cheerful way, such as we keep the stairs clear so feet are happy",
+      "Leave out burglars and what-ifs"
+     ]
+    },
+    {
+     "name": "Test yourself",
+     "do": [
+      "Have an adult play a chatty friend who asks where the key is",
+      "Answer kindly without telling"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Teach the little one one job",
+      "Have the adult judge if they looked proud or worried and lock the notes away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 15,
+     "can_dos": [
+      "security-management-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-6",
+   "name": "Eight Jobs, One Stadium",
+   "summary": "You draw a stadium on a busy night and place eight different jobs on it so nobody confuses a guard with a police officer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Look up security officer, crowd staff, screener, loss prevention, investigator, security manager, police officer and emergency manager",
+      "Write one main duty for each"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Put each on the drawing where they would work",
+      "Add the cybersecurity team protecting the ticket system"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Read out six events, such as a lost wallet, a fight, a storm and a hacked gate",
+      "Point to who leads and who helps"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell an adult the difference between keeping watch for an owner and enforcing the law for the public",
+      "Name one job on the drawing you had never heard of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-7",
+   "name": "Risk Sentence for a Lemonade Stand",
+   "summary": "You break one small stand into asset, threat, weakness, likelihood and harm and use the answer to pick two cheap protections.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Name what matters, such as the cash box, the people, the cooler and your good name",
+      "Choose the three that matter most"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Fill in this sentence for each, that something could harm it because of a weak point",
+      "Keep the danger and the weak point apart"
+     ]
+    },
+    {
+     "name": "Rate",
+     "do": [
+      "Score likelihood and harm from 1 to 5 and multiply",
+      "Say why a rare thing can still matter"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick two protections and score again",
+      "Show an adult what risk is left and why you accept it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-8",
+   "name": "What the Badge Does Not Do",
+   "summary": "You make a one-page guide to what private officers in your state may do, with a source beside each line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the source",
+     "do": [
+      "Look for your state's licensing agency and any officer handbook or rules, or try your city's licensing office if your state has none",
+      "Avoid advice from forums and films"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make columns for may, may not and depends for asking, searching, holding and using force",
+      "Leave a gap rather than guess"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put a police officer's powers beside them",
+      "Explain observe and report with one example"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have an adult read each line against its source",
+      "Add the sentence that this is study, not legal advice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-9",
+   "name": "A Career in Five Numbers",
+   "summary": "You use the Occupational Outlook Handbook and your state's license page to present one security career by what the work truly asks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look up",
+     "do": [
+      "Record duties, usual schooling, median pay, number of jobs and expected growth",
+      "Note the year of the figures"
+     ]
+    },
+    {
+     "name": "Add the license",
+     "do": [
+      "Find minimum age, training hours, background check and renewal",
+      "Say who issues it"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Prepare three questions about nights, boredom and hard moments",
+      "Have a parent arrange a talk with someone in the job and stay with you"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the five numbers and one surprise",
+      "Say which part of the work would suit you and which would not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-10",
+   "name": "Too Much Lock on the Library",
+   "summary": "You study one everyday security measure a week and judge if it protects people or wears away their dignity.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick four",
+     "do": [
+      "Try cameras, bag checks, ID checks and locked shelves",
+      "Say what each is meant to stop"
+     ]
+    },
+    {
+     "name": "Look from inside",
+     "do": [
+      "Imagine a parent with a stroller, a teen, a person with a hidden illness and a worker",
+      "Write what each would feel and lose"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Ask if a gentler step would do nearly as well",
+      "Decide who should see the footage and for how long"
+     ]
+    },
+    {
+     "name": "Debate",
+     "do": [
+      "Give your best and worst example at dinner",
+      "Let someone argue against you and change one verdict if they win"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-020-11",
+   "name": "Lobby Watch With a Notebook",
+   "summary": "You visit a museum or public library with a parent and note how staff, layout and signs keep the place calm without a single photo.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose open public areas and ask at the desk if quiet note-taking is fine",
+      "Leave out camera spots, codes and guard timings"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Notice the greeting, the single way in, clear views and well-kept corners",
+      "See who helps a confused visitor"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With your parent ask a staff member what they do most in a day",
+      "Compare it with what you expected"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Sort what you saw into welcome, watch and rules",
+      "Name one thing that made people feel respected and one that did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 20,
+     "can_dos": [
+      "security-management-20-head-1",
+      "security-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-025-6",
+   "name": "Why We Do It That Way",
+   "summary": "You make a three-panel guide to your school's lockdown, shelter and evacuation drills using only what the school has taught you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask a teacher what children are supposed to know and who leads",
+      "Leave rooms, codes and plans off the paper"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Give each drill a panel with its purpose, your job and the adult's job",
+      "Write lock out danger, get away from weather, or leave the building in plain words"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Match five events to the right drill, such as a tornado, a fire alarm and a gas smell",
+      "Say why staying quiet matters in one and moving fast in another"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the teacher correct it",
+      "Explain to a parent why nobody makes up their own plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 25,
+     "can_dos": [
+      "security-management-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-025-7",
+   "name": "The Slow Voice Rehearsal",
+   "summary": "You role-play small friend arguments until you can lower your voice, give space and leave to fetch an adult at the right time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the stance",
+     "do": [
+      "Stand an arm's length and a half away, a little to the side",
+      "Keep hands open and voice slower than theirs"
+     ]
+    },
+    {
+     "name": "Practice lines",
+     "do": [
+      "Say you sound really upset, what happened",
+      "Offer two choices instead of an order"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have a parent act out a lost turn, a joke gone wrong and a shove",
+      "Freeze and step away the moment hands are used"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do one new scene without stopping",
+      "Tell the parent the exact point at which you would go for an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 25,
+     "can_dos": [
+      "security-management-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-025-8",
+   "name": "Report It Like a Map",
+   "summary": "You practice reporting a lost child or item to pretend staff until someone else could find them from your words alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the order",
+     "do": [
+      "Learn what or who, last seen where, when, clothing or color, and which way they were going",
+      "Start with the most useful fact"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Look at a photo of a relative for ten seconds",
+      "Cover it and describe top, bottom, shoes, hair and height beside a doorway"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Go to a parent playing staff and report",
+      "Stay put and answer questions instead of searching alone"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a third person choose the right photo from ten by your report",
+      "Fix the detail that misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 25,
+     "can_dos": [
+      "security-management-25-hands-2",
+      "security-management-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-025-9",
+   "name": "Trust the Odd Feeling",
+   "summary": "Your family writes a short plan for what each of you does when a person or place feels wrong, and rehearses it indoors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk",
+     "do": [
+      "Name places you go without a parent close by",
+      "Say that being rude or wrong is fine when you leave to be safe"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the steps of stop, back away, go to staff or a busy place, and tell",
+      "Decide when to call the emergency number"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Take turns in the living room with a pretend shop and bus stop",
+      "Practice walking away without following or taking a picture"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Say the plan from memory a week later",
+      "Tell each other one worry the drill brought up"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 25,
+     "can_dos": [
+      "security-management-25-head-2",
+      "security-management-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-025-10",
+   "name": "Buddy for the Littlest Class",
+   "summary": "You help a teacher prepare younger students for an evacuation drill and check in with them kindly afterward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask the teacher for the words the school uses",
+      "Practice them without scary stories"
+     ]
+    },
+    {
+     "name": "Before",
+     "do": [
+      "Show the line, the quiet hands and the meeting place on a normal day with the teacher present",
+      "Let one nervous child ask questions"
+     ]
+    },
+    {
+     "name": "During",
+     "do": [
+      "Follow the adult's lead and stay calm beside your buddy",
+      "Never leave the line to fix something"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Ask what was loud or strange",
+      "Tell the teacher who seemed worried and talk with an adult about how it felt for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 25,
+     "can_dos": [
+      "security-management-25-heart-1",
+      "security-management-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-7",
+   "name": "Five Rows That Matter",
+   "summary": "You write a one-page risk assessment for a club event with five risks, a score for each and one named owner for every action.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk it on paper",
+     "do": [
+      "Follow a guest from arrival to going home on the floor plan",
+      "Note where people bunch up, get lost or get hurt"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Rate likelihood and harm from 1 to 5",
+      "Say what in the plan already lowers each"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Write what will be done, by which adult and by when",
+      "Score again for what risk is left"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Ask the organizer to name a risk you missed, such as heat, allergy or an unwelcome visitor",
+      "Fix the row with no owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-8",
+   "name": "Shrink Without a Chase",
+   "summary": "You visit a store by appointment with a parent and learn from a manager how good service and layout prevent loss.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read what shrink means and its main sources, theft by outsiders, theft by staff and errors",
+      "Arrange the talk through the parent"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out how greeting, clear aisles, tagged goods, cash counts and stock checks help",
+      "Ask why staff do not pursue"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch a made-up shop floor with good views and a staffed till",
+      "Do not record the real store's cameras or routines"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Rank five measures by cost to shoppers' comfort and by loss prevented",
+      "Defend your top one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-9",
+   "name": "Ten-Minute Volunteer Briefing",
+   "summary": "You give the event briefing with the adult organizer beside you and prove that each volunteer can say their job back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Put situation, aim, posts, communication and who decides on one card",
+      "Use Incident Command words only where they are clear, such as incident commander and staging area"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Cut it to ten minutes",
+      "Mark exits and the lost-child point on a big map"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give it before the event in a quiet room",
+      "Ask each person to read back one key point"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the organizer ask three volunteers what they would do in a medical emergency",
+      "Rebrief the part they got wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-10",
+   "name": "Rain at Seven, Lights Out at Eight",
+   "summary": "You run a table exercise for your event team with a map, a clock and four problems that arrive on cards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Prepare a storm, a missing child, a power cut and a guest who collapses",
+      "Decide what the plan should trigger for each"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Give people their event roles",
+      "Put exits, posts and phones on the map"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hand out a card every ten minutes",
+      "Write who decided, how long it took and what they assumed"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change three lines of the plan that night",
+      "Show the adult organizer the before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-head-1",
+      "security-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-11",
+   "name": "Four Questions After the Cleanup",
+   "summary": "You lead an after-action talk for a finished club event and give next year's team a plan with real changes in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect logs, headcounts and notes",
+      "Ask quiet helpers for one comment each beforehand"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask what we planned, what happened, why it differed and what we will do",
+      "Keep names of people who slipped out of it"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three changes with an owner and date",
+      "Say what worked and must stay"
+     ]
+    },
+    {
+     "name": "Pass on",
+     "do": [
+      "Put changes straight into the plan",
+      "Give it to the organizer and the next team, not only the notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-040-12",
+   "name": "Just This Once",
+   "summary": "You role-play friends asking you to skip a safety step and show the adult organizer that you hold the plan without a fight.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose steps",
+     "do": [
+      "List five that people skip, such as sign-in, headcount, propped doors, first aid cover and closing time",
+      "Write the reason for each"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say the step, the reason and what you can do instead",
+      "Keep it to two sentences"
+     ]
+    },
+    {
+     "name": "Pressure",
+     "do": [
+      "Have friends try jokes, hurry and hurt feelings",
+      "Bring in the organizer when the request is not yours to grant"
+     ]
+    },
+    {
+     "name": "Raise one",
+     "do": [
+      "Tell the organizer a true concern about the plan",
+      "Accept the answer or ask what would change their mind, without going around them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 40,
+     "can_dos": [
+      "security-management-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-6",
+   "name": "Deter to Recover on One Floor Plan",
+   "summary": "You mark every layer of protection on your site's plan and find where an intruder would be seen too late to stop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get leave",
+     "do": [
+      "Ask the site manager to use a controlled copy",
+      "Return it to locked storage each day"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Color people, procedures and equipment under deter, detect, delay, respond and recover",
+      "Note a layer that depends on one person"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Add delay after the first detection along one route",
+      "Compare it with the measured response time"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the manager the thinnest point and one fix each in people, procedure and equipment",
+      "Ask which fix the present budget could start this month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-7",
+   "name": "Eight-Minute Shift Brief",
+   "summary": "You write and give shift briefings that officers can repeat back, judged by a site manager over two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Cover last shift's events, today's activities, hazards, post assignments and one post order",
+      "Leave out gossip and names not needed"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Deliver it standing in the briefing room",
+      "Ask one officer to read back a change and one to raise a doubt"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Ask at the end of shift what they did not know in time",
+      "Cut what nobody used"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the manager question three officers after a briefing",
+      "Reach full recall of the changed order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-8",
+   "name": "Nuisance Alarm Autopsy",
+   "summary": "You sort a month of alarm and camera alerts by cause and propose changes that cut false ones without hiding real ones.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "With the building manager's permission, label each alert real, nuisance, fault, user error or unknown",
+      "Note place, hour and weather, leave out names and faces, and share the records only with people the manager approves"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Chart the few devices that make most of the noise",
+      "Check whether officers have begun to ignore them"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Ask the technician to tune one zone, move one sensor or retrain one user group",
+      "Keep the old setting on record"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the technician warn the monitoring center, officers and anyone in the building, run the planned tests, then tell them all when it is back to normal. If any other alarm sounds, get out and call 911",
+      "Compare misses as well as false alarms for the next month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-9",
+   "name": "Sixty-Second Scene Handover",
+   "summary": "You drill handing an incident to police, fire or medical leads until the key facts pass in one minute with nothing wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the order",
+     "do": [
+      "Learn what happened, where, who is hurt, hazards, what was done and what is needed",
+      "Know unified command and staging area"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Use written cases in a training room",
+      "Have a colleague interrupt as responders do"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare what they wrote with the case",
+      "Mark facts lost, late or guessed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Invite a responder to hear two handovers",
+      "Change your card to fit what they needed first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-10",
+   "name": "The Error Was Mine",
+   "summary": "You take one real slip on your shift from plain admission to a repaired procedure and share the lesson with other shifts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Say it",
+     "do": [
+      "Report what was missed, when you knew and what risk it left",
+      "Do it before anyone asks"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Look at staffing, layout, wording and fatigue as well as people",
+      "Ask the officer nearest to it what made the slip easy"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Change one line or tool",
+      "Try it for two weeks and check it was done on nights and weekends too"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell the other shift leaders without blaming anyone",
+      "Have the site manager confirm the new step holds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-heart-1",
+      "security-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-060-11",
+   "name": "Coach a New Officer on Paper First",
+   "summary": "You take a new officer through the post orders with desk scenarios and sign off only what they can explain and show.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Break the post into ten tasks",
+      "Say what good looks like for each in one line"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Work through access, logs, radio and alarm cases in the training room",
+      "Ask what would you do before telling"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Let them teach the task back using sample forms",
+      "Correct one thing at a time"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark each task ready, needs practice or not yet",
+      "Give the manager the evidence behind your three hardest marks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 60,
+     "can_dos": [
+      "security-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-6",
+   "name": "Asset, Threat, Weak Point, Rank",
+   "summary": "You complete a full risk assessment of one facility and give its leaders ten ranked fixes with the reasoning in view.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Agree which buildings, hours and functions count",
+      "Interview operations, cleaning, night staff and tenants"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "List assets by what their loss would stop",
+      "Use incident records, crime data and hazards such as flood beside weak points"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Rate likelihood and impact with written definitions",
+      "Mark where the evidence is thin"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Price each fix and the risk left after it",
+      "Have an outside practitioner challenge your top three and the one you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-7",
+   "name": "Law Map for the Guard Desk",
+   "summary": "You build a working law guide for a site program and mark the exact points at which counsel must be called.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find state licensing, use of force, trespass, recording, premises liability and employment rules",
+      "Cite each one"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write what each means at the door, the camera and the interview room",
+      "Give one lawful and one unlawful example"
+     ]
+    },
+    {
+     "name": "Set triggers",
+     "do": [
+      "List events that go to counsel first, such as a detention, a subpoena or a firing over an investigation",
+      "Name who calls"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have counsel correct it",
+      "Test two supervisors on it and rewrite what they misread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-8",
+   "name": "Hours, Posts and Relief Factor",
+   "summary": "You turn post orders into a yearly staffing budget that covers leave, training and breaks without hidden overtime.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "List each post by hours and days",
+      "Ask what happens if it is empty for an hour"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "A post held all day and night takes 168 hours a week",
+      "Work out the relief factor from real paid hours less leave and training"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Price in-house, contract and technology options with the same service level",
+      "Include turnover and supervision"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show finance what each cut removes",
+      "Agree on three measures that would prove the budget too thin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-9",
+   "name": "Contract Guard Scorecard",
+   "summary": "You manage a contract security company for a season with written measures and fix one failing service without blaming the officers.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Check licensing, insurance, training hours and pay in the contract",
+      "Choose measures such as open posts, report quality and turnover"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Audit files and logs in the office each month",
+      "Ask officers privately what they lack"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Go through results with the contractor and agree on a cure date",
+      "Pay attention to causes you create, such as late schedule changes"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare the season with the baseline",
+      "Recommend renew, repair or rebid with evidence a purchasing lead can check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-hands-1",
+      "security-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-10",
+   "name": "Crowd Flow Before the Gates Open",
+   "summary": "You plan entry, movement and exit for a large event on paper with the venue, police, fire and medical leads.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Get approved capacity and exit widths from the venue and fire authority",
+      "Estimate arrivals per quarter hour and lanes needed"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Mark queues, pinch points, two-way flows, accessible routes and responder access",
+      "Say at what density each area is held and by whose order"
+     ]
+    },
+    {
+     "name": "Exercise",
+     "do": [
+      "Run late trains, a storm and an early finish at a table",
+      "Test who may stop the show"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Get written sign-off from each partner",
+      "Leave a one-page trigger list for the control room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-070-11",
+   "name": "Open Office Hour on Security Rules",
+   "summary": "You hold a weekly open hour where people at the site can question any security rule and publish what changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Announce",
+     "do": [
+      "Say that complaints will not be punished and private concerns have another route",
+      "Vary place and time so night staff can come"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write the rule, the burden and who bears it",
+      "Explain the reason, or admit there is none"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Drop or rewrite one weak rule a month",
+      "Tell people when safety limits what you may explain"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Survey trust before and after",
+      "Have a staff representative read the results aloud with you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 70,
+     "can_dos": [
+      "security-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-6",
+   "name": "Detection Before Delay",
+   "summary": "You design a protection system for one building and prove by timeline that response arrives before the task can be finished.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Set the asset, the adversary and the goal from the risk assessment",
+      "Agree what counts as interruption"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Combine barriers, locks, access control, sensors, video, lighting and people",
+      "Keep fire exit and accessibility rules intact"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Count only delay that follows detection",
+      "Compare it with response time and its spread, not its best day"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a design engineer and fire official mark the drawings",
+      "Rework one path where detection comes too late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-7",
+   "name": "How Long Can Payroll Stop",
+   "summary": "You write a continuity plan from a business impact analysis and prove one critical function can run from its backup.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Interview owners of each function",
+      "Set maximum tolerable downtime, recovery time and recovery point with evidence"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Name backup site, suppliers, people and paper methods",
+      "Write the staff and public messages and who approves them"
+     ]
+    },
+    {
+     "name": "Exercise",
+     "do": [
+      "Move one function to backup for half a day at a planned time",
+      "Log what was missing"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Fix gaps with owners and dates",
+      "Have the finance lead confirm the outputs matched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-8",
+   "name": "Threat Team Case Conference",
+   "summary": "You serve on a multidisciplinary threat assessment team and work four cases to a management plan, either fictional or closed ones with names and identifying details already removed by the team lead.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study warning behaviors such as leakage, fixation and last resort language",
+      "Learn why profiles of people fail"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "List facts, source and reliability",
+      "Add protective factors and what the person needs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rate concern with human resources, legal and mental health members",
+      "Choose steps that lower risk without humiliating anyone"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Set a date and signs that would raise or lower concern",
+      "Compare your plan with the actual outcome or an expert's reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-hands-2",
+      "security-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-9",
+   "name": "Error Rate by Group",
+   "summary": "You test a video analytics or risk scoring tool for mistakes that fall unevenly on groups of people before anyone relies on it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Get legal and privacy approval and a consented or licensed test set",
+      "Write what error matters most and to whom"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Measure false matches and misses by group, lighting and camera angle",
+      "Report counts as well as percentages"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Decide what a trained person must confirm before any contact",
+      "Ban uses the test cannot support"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell leaders adopt, limit or reject",
+      "Set the date and sample for the next test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-hands-3",
+      "security-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-10",
+   "name": "Kill the Security Theater",
+   "summary": "You challenge one showy measure with evidence before senior leaders and offer a fairer one that lowers more risk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a measure such as random bag searches or a lobby scanner",
+      "Find the risk it claims to lower"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Work out cost, delay, finds, misses and who is stopped most",
+      "Ask people how it changes their day"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Design an alternative at equal or lower cost",
+      "Say what fear the old measure really answers"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Make the case in ten minutes",
+      "Record the decision and have a senior security leader judge your evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-heart-1",
+      "security-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-080-11",
+   "name": "Continuity Clinic for Local Charities",
+   "summary": "You help three small charities each produce a two-page continuity plan and test it with a phone call exercise.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick groups people depend on, such as a food pantry or a shelter office",
+      "Agree what stays confidential"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Find the one service that cannot stop for a day",
+      "List people, keys, data, suppliers and a second way for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Call the plan's first contact at an agreed time and say the building is closed",
+      "Time how long until service has a new home"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Correct wrong numbers and single points of failure",
+      "Return in three months and see if the plan is still true"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 80,
+     "can_dos": [
+      "security-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-090-7",
+   "name": "Whose Risk Is It",
+   "summary": "You build an enterprise risk register in which leaders, not security, own each risk and sign what they accept.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Learn the organization's goals and stated appetite",
+      "Write risks as events with causes and effects, not as missing cameras"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Give each a business owner who controls the budget",
+      "Offer accept, reduce, transfer or avoid with costs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Bring five to the leadership meeting",
+      "Record who accepted what, until when and on what evidence"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Review after a quarter",
+      "Escalate one acceptance that no longer fits the facts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 90,
+     "can_dos": [
+      "security-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-090-9",
+   "name": "Night Shift to Director Path",
+   "summary": "You build a two-year growth plan for officers and supervisors and fill a leadership post from inside.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Meet each supervisor and a sample of night officers",
+      "Ask what they can do that nobody uses"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Pair skills with real assignments, coaching and paid study",
+      "Open it to part-time and contract staff where terms allow"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Praise reports of faults and near misses",
+      "Deal at once with anyone who punishes one"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Track who applies, advances and leaves",
+      "Have those passed over judge if the choice was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 90,
+     "can_dos": [
+      "security-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-090-10",
+   "name": "Badge Meets Password",
+   "summary": "You join physical, cyber, human resources and safety leaders to close one insider threat gap none of them could close alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Follow one person from hiring to leaving through badges, accounts, keys and server room access",
+      "Mark every handoff"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare badge and account lists for former staff under a privacy lawyer's guidance",
+      "Count hours until each access ended"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set shared triggers and who may see what",
+      "Keep worker rights and due process in the procedure"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run three fictional departures",
+      "Report the longest gap before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 90,
+     "can_dos": [
+      "security-management-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-090-11",
+   "name": "Crisis Team at Hour Thirty",
+   "summary": "You lead a two-day tabletop crisis that tests shift change, fatigue and conflicting facts, and an outside evaluator reports on you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose a scenario that hits two sites and the public",
+      "Write injects that make early decisions wrong"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "State aims, unknowns and next decision time",
+      "Hand over to a deputy partway and stay out"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Log each decision with reason and owner",
+      "Watch who stopped speaking up"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Hear the evaluator before you explain",
+      "Give the board five actions with dates and retest two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 90,
+     "can_dos": [
+      "security-management-90-hands-2",
+      "security-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-090-12",
+   "name": "Peer Review Swap With Another Department",
+   "summary": "You trade offices with another organization's security leader and each review how the other sets policy, measures work and treats staff.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Sign confidentiality terms",
+      "Choose three topics and the documents to be read"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Meet staff at several grades in offices and break rooms",
+      "Compare written policy with what people say happens"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give three strengths, three risks and one practice to copy",
+      "Tell the leader privately before writing"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Adopt one change of your own",
+      "Publish to your team what outsiders saw that you had stopped seeing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 90,
+     "can_dos": [
+      "security-management-90-hands-1",
+      "security-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-security-management-100-6",
+   "name": "Standard on the Workbench",
+   "summary": "You help develop or revise a professional security guideline, bring in people it usually forgets and teach others to use it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Compare one ASIS guideline with failures from three kinds of organization",
+      "Collect evidence and disagreement"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Work through the association's open process",
+      "Write the need, wording and how an auditor could check it, with rights and dignity in the text"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a hospital, a venue and a small employer apply it on paper",
+      "Report cost, confusion and effects on staff and visitors"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lead a session for newer managers with one case where you were wrong",
+      "Leave the cases and comments for the next revision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "security-management",
+     "rung": 100,
+     "can_dos": [
+      "security-management-100-heart-1",
+      "security-management-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

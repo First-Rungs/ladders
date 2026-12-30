@@ -1,0 +1,855 @@
+{
+ "ladder": "dance",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-dance-000-1",
+   "name": "Family Freeze Dance Party",
+   "summary": "The learner helps plan and run one big living-room dance party built around freeze dance, with each dancer on their own spot. It ends with the learner dancing a whole round, freezing every time the music stops and staying in their own space.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the party",
+     "do": [
+      "Help move chairs and toys out of the way",
+      "Help a grown-up mark each dancer's own spot with tape pressed flat on the floor",
+      "Pick three favorite songs"
+     ]
+    },
+    {
+     "name": "Play freeze dance",
+     "do": [
+      "Dance while the music plays and freeze like a statue when it stops",
+      "Stay near your own spot without bumping anyone",
+      "Stop right away when a grown-up says stop"
+     ]
+    },
+    {
+     "name": "Run a round",
+     "do": [
+      "Be the one who stops the music for a round",
+      "Then dance a whole song, freezing every time the music stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 0,
+     "can_dos": [
+      "dance-00-hands-1",
+      "dance-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "groove-and-bounce",
+     "can_dos": [
+      "hip-hop-dance-1-hands-1",
+      "hip-hop-dance-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-000-2",
+   "name": "Copy Me Move Cards",
+   "summary": "The learner draws a set of move cards, like clap, step, turn, hop, sway and freeze, and an adult lines them up into short dances for the learner to copy. It ends with the learner copying a three-move dance an adult shows and naming each move.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw a stick person doing each move, or color the cards while a grown-up draws them: clap, step, turn, hop, sway, freeze",
+      "Say the name of each move as you draw or color it"
+     ]
+    },
+    {
+     "name": "Copy the moves",
+     "do": [
+      "Watch an adult do two cards in a row, then copy them",
+      "Try a new pair every day for a week"
+     ]
+    },
+    {
+     "name": "Show three in a row",
+     "do": [
+      "Watch an adult do three moves, like clap, step, turn, then copy them in order",
+      "Name each move as you do it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 0,
+     "can_dos": [
+      "dance-00-hands-2",
+      "dance-00-head-1"
+     ]
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "groove-and-bounce",
+     "can_dos": [
+      "hip-hop-dance-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-000-3",
+   "name": "Park Moves Spotting Trip",
+   "summary": "At a park or outdoor space, the learner watches how people, birds and animals move, and names the ways, like walk, hop, spin and sway, then tries each one. It ends with the learner watching someone dance at home or at a park and naming the moves they see.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the moves",
+     "do": [
+      "Watch people, birds and dogs at the park and say how each one moves",
+      "Find something that hops, something that sways and something that spins"
+     ]
+    },
+    {
+     "name": "Try them",
+     "do": [
+      "Hop like a bird, sway like a tree, spin like a leaf",
+      "Freeze when a grown-up claps"
+     ]
+    },
+    {
+     "name": "Name the dance moves",
+     "do": [
+      "Watch a grown-up or older child do a short dance",
+      "Call out each move you see, like 'spin', 'hop', 'sway'"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 0,
+     "can_dos": [
+      "dance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-000-4",
+   "name": "Morning Dance Minute",
+   "summary": "For a season, the family starts each morning with one song of dancing, taking turns being the leader everyone copies. It ends with the learner copying a new set of moves on the first try and freezing on cue.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the habit",
+     "do": [
+      "Pick a short morning song with the family",
+      "Draw a family move list with the moves each person likes to lead"
+     ]
+    },
+    {
+     "name": "Follow the leader",
+     "do": [
+      "Copy the moves the leader shows, like clap, step, turn",
+      "Take a turn being the leader yourself once a week"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Copy a new three-move set an adult shows you",
+      "Freeze when the adult pauses the music"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 0,
+     "can_dos": [
+      "dance-00-hands-2",
+      "dance-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-000-5",
+   "name": "Little Dance Show for Neighbors",
+   "summary": "The learner and family put on a short dance show at home or in the yard for grandparents or older neighbors who come over, dancing simple copied moves in their own space. It ends with the learner dancing in the show without bumping anyone and stopping on cue.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the show",
+     "do": [
+      "Invite grandparents or older neighbors over for a short dance show at home or in the yard",
+      "Pick one cheerful song"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Copy the moves an adult shows for the song, like clap, step, turn",
+      "Practice on your own taped spot so you don't bump anyone",
+      "Practice stopping still when the song ends"
+     ]
+    },
+    {
+     "name": "Dance for the guests",
+     "do": [
+      "Dance the song for your guests in your own space",
+      "Take a bow and ask a guest to try one move with you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 0,
+     "can_dos": [
+      "dance-00-heart-1",
+      "dance-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "groove-and-bounce",
+     "can_dos": [
+      "hip-hop-dance-1-hands-2",
+      "hip-hop-dance-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-010-1",
+   "name": "My First Dance Piece",
+   "summary": "The learner makes up a short dance with a starting shape, four or five moves and an ending shape, draws it as a dance map, and practices until it is the same every time. It ends with the learner showing the dance twice the same way for the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the dance",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pick a starting shape and an ending shape, like a star or a ball",
+      "Choose four or five moves to go between them"
+     ]
+    },
+    {
+     "name": "Draw the dance map",
+     "do": [
+      "Draw each shape and move in order as stick figures",
+      "Practice from the map every day for a week"
+     ]
+    },
+    {
+     "name": "Show it twice",
+     "do": [
+      "Perform the dance for the family",
+      "Do it again and let them check it was the same both times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 10,
+     "can_dos": [
+      "dance-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-010-2",
+   "name": "Live Music Listening Trip",
+   "summary": "The learner goes to a free outdoor concert, street musicians or a dance performance and listens for fast and slow, loud and soft, then watches dancers quietly and claps at the end. Back home they show how each kind of music makes them move. It ends with a music-and-move chart and a short show of four moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen live",
+     "do": [
+      "Go with a grown-up, stay beside them and well back from the road and the speakers, and say whether each song is fast or slow and loud or soft",
+      "Watch any dancers quietly and clap at the end"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw four boxes: fast, slow, loud, soft",
+      "In each box draw how that music makes you want to move"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Have an adult play four short pieces of music at home",
+      "Name each one fast or slow, loud or soft, and dance how it makes you feel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 10,
+     "can_dos": [
+      "dance-10-head-1",
+      "dance-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "folk-and-social-dance",
+     "rung": "beat-and-circle",
+     "can_dos": [
+      "folk-and-social-dance-1-head-1",
+      "folk-and-social-dance-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-010-3",
+   "name": "Beat Keeper Season",
+   "summary": "For a season, the learner warms up with an adult and then claps and steps to the beat of one song a day, moving to longer and trickier songs. It ends with the learner warming up and keeping a steady beat for a whole song without losing it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the warm-up",
+     "do": [
+      "With an adult, lift your knees high in place, swing your arms and roll your shoulders",
+      "Say why dancers warm up before they dance"
+     ]
+    },
+    {
+     "name": "Practice the beat",
+     "do": [
+      "After warming up, clap along to one song a day",
+      "Add stepping in place to the beat",
+      "Keep a beat log: write the name of each song you kept the beat to"
+     ]
+    },
+    {
+     "name": "Whole song test",
+     "do": [
+      "Warm up, then clap and step to a whole short song while an adult watches",
+      "Have the adult tap along to check you stay on the beat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 10,
+     "can_dos": [
+      "dance-10-hands-1",
+      "dance-10-heart-2"
+     ]
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "groove-and-bounce",
+     "can_dos": [
+      "hip-hop-dance-1-hands-1",
+      "hip-hop-dance-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-010-4",
+   "name": "Who Leads the Move",
+   "summary": "In one game night, family members take turns doing a move led by one body part, like the elbow, knee or head, and everyone guesses which part leads. It ends with the learner watching a short dance and naming the body part that leads each move.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Write body parts on slips: head, elbow, hand, hip, knee, foot",
+      "Fold them into a bowl"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Take turns pulling a slip and doing a move led by that part, like reaching with your elbow first",
+      "Guess which part leads each other player's move"
+     ]
+    },
+    {
+     "name": "Watch and name",
+     "do": [
+      "Watch an adult or older child do a short dance of four moves",
+      "Name the body part that leads each move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 10,
+     "can_dos": [
+      "dance-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-020-2",
+   "name": "Teach Your Class Dance",
+   "summary": "The learner takes a short dance learned in class and teaches it, count by count, to a younger sibling, cousins or friends, then performs it for them alone. It ends with the learner performing the whole dance from start to finish with no teacher in front.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "Write the class dance in eight-counts, noting the move on each count",
+      "Split it into small chunks to teach"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach one chunk at a time, counting aloud",
+      "Dance it all together with your learners"
+     ]
+    },
+    {
+     "name": "Perform alone",
+     "do": [
+      "Perform the whole dance by yourself from start to finish with nobody in front of you",
+      "Let your learners clap and try it back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 20,
+     "can_dos": [
+      "dance-20-hands-1",
+      "dance-20-head-2"
+     ]
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "basics-on-the-count",
+     "can_dos": [
+      "hip-hop-dance-2-head-2",
+      "hip-hop-dance-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-030-5",
+   "name": "Three Eight-Counts From a Word",
+   "summary": "Turn one word into a 24-count phrase, teach it to a partner, and dance it together with matching counts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "Choose a word such as melt or scatter",
+      "Try it high, low, fast, slow, sharp and smooth"
+     ]
+    },
+    {
+     "name": "Set it",
+     "do": [
+      "Choose three different movements and one still shape",
+      "Fix the counts, facing and pathway for all 24"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show it once, break it into eights and let your partner ask questions",
+      "Dance it together to a steady beat"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask a viewer what they noticed before revealing the word",
+      "Change one movement to make the idea clearer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 30,
+     "can_dos": [
+      "dance-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-030-6",
+   "name": "Spacing Tape Spot Check",
+   "summary": "Hold your place through a group dance with two formation changes and show it to an audience in one unbroken run.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Draw your place and your two neighbors in each formation",
+      "Put low tape marks on a clear floor"
+     ]
+    },
+    {
+     "name": "Rehearse spacing",
+     "do": [
+      "Walk the changes in silence, then to counts, then to music",
+      "Look with your side vision and keep the gap"
+     ]
+    },
+    {
+     "name": "Fix one thing",
+     "do": [
+      "Trade one exact, kind note with a classmate",
+      "Use theirs in the next run"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Dance it for family or class with no marks",
+      "Have the teacher check timing and spacing on film with permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 30,
+     "can_dos": [
+      "dance-30-hands-1",
+      "dance-30-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-030-7",
+   "name": "Ten Minute Dancer's Warm-Up",
+   "summary": "Lead yourself through a full warm-up and cool-down for nine practices, and explain what each part does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Ask your teacher for a pulse raiser, joint circles, small bends and moving stretches",
+      "Put them in order on one card"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Begin slowly and get warm before bigger kicks or jumps",
+      "Finish with easy walking and gentle held stretches"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Write how your body moves before and after",
+      "Stop and tell an adult about sharp pain, and never push someone into a stretch"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Lead the whole thing for your teacher without the card",
+      "Say what changes in space, time and energy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 30,
+     "can_dos": [
+      "dance-30-heart-1",
+      "dance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-7",
+   "name": "Muscle Map of Plié to Jump",
+   "summary": "Draw a labeled sequence of plié, relevé and jump that shows what bends, lengthens, pushes and absorbs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map joints",
+     "do": [
+      "Draw hip, knee, ankle and foot in each phase",
+      "Label flexion, extension and plantar flexion correctly"
+     ]
+    },
+    {
+     "name": "Map muscles",
+     "do": [
+      "Mark the main work of quadriceps, gluteals, hamstrings, calves and deep turnout muscles",
+      "Show where they lengthen under load"
+     ]
+    },
+    {
+     "name": "Follow injury",
+     "do": [
+      "Trace how a sudden rise in jumps can overload shin, Achilles tendon or foot bone",
+      "Name warning signs without diagnosing"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a dance-science teacher or physical therapist correct it",
+      "Explain the final sequence to a class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-8",
+   "name": "Dance Criticism With Fair Criteria",
+   "summary": "Write a 1,000 word analysis of a full dance work that describes before it judges and uses standards from its own tradition.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch twice",
+     "do": [
+      "Record structure, movement, sound and staging",
+      "Separate what you saw from what you guessed"
+     ]
+    },
+    {
+     "name": "Learn its terms",
+     "do": [
+      "Read the program and two sources on genre and culture",
+      "Choose three fair criteria"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Build one interpretation from exact moments",
+      "Judge it without using ballet as the measure for every form"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Have a reader underline claims with no evidence",
+      "Revise or remove each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-9",
+   "name": "Double Turn Consistency Block",
+   "summary": "Raise one advanced sequence from occasional success to eight clean runs out of ten under a teacher's eye.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Have the teacher select a trained turn or quick-foot sequence that links into a familiar jump",
+      "Agree on what counts as clean"
+     ]
+    },
+    {
+     "name": "Break it down",
+     "do": [
+      "Test preparation, supporting-leg line, spot and landing separately",
+      "Film five attempts at the start"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Use short sets with rest and stop when form fades",
+      "Record clean attempts, not total turns"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Complete ten attempts on two different days",
+      "Explain the cue that made the rate rise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-10",
+   "name": "Unknown Style Mock Audition",
+   "summary": "Take a mock audition in a style new to you and show that you can change movement quality after one correction.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find an open class to visit with a parent if you are under 18, or ask a guest teacher",
+      "Arrive early with the right shoes and a warm-up of your own"
+     ]
+    },
+    {
+     "name": "Read the style",
+     "do": [
+      "Watch weight, rhythm, focus and use of the floor before copying steps",
+      "Ask one useful question"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "Dance in small groups, take the correction and show it in the next turn",
+      "Support others and keep your spacing"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Ask what still looked like your home style",
+      "Add practice and rest for it to next week's plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-hands-2",
+      "dance-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-11",
+   "name": "Studio Concert Piece From Cue One",
+   "summary": "Create and stage a five-minute group piece in a studio concert, with written light, costume and sound cues that another person can run.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Shape it",
+     "do": [
+      "State the idea and make a scene chart of dancers, floor paths and music",
+      "Set only skills the dancers have been taught"
+     ]
+    },
+    {
+     "name": "Work with design",
+     "do": [
+      "Ask the adult technician what the light plan allows",
+      "Test costumes for sight, straps and full movement"
+     ]
+    },
+    {
+     "name": "Rehearse the show",
+     "do": [
+      "Write each cue by count or image and run them in order",
+      "Hold a full dress run after the teacher has checked the floor"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the operator a clean cue sheet and the audience program credits",
+      "Review film and list three changes for a second staging"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dance-060-12",
+   "name": "Rest Day Built In",
+   "summary": "Help your class compare training weeks and give each dancer a planning sheet that makes rest visible.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use guidance from a dance medicine organization on sleep, recovery and cross-training",
+      "Ask a health professional which advice suits teens"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Make a one-page week with class, rehearsal, jumps, school, sleep and one full day off",
+      "Leave out weight and diet targets"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Use it yourself for three weeks and change it after teacher advice",
+      "Note energy and soreness"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Guide classmates through their own plans with the teacher present",
+      "Send pain or eating worries to a parent and professional"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dance",
+     "rung": 60,
+     "can_dos": [
+      "dance-60-heart-1",
+      "dance-60-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

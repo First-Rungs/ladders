@@ -1,0 +1,1373 @@
+{
+ "ladder": "soccer",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-soccer-070-5",
+   "name": "Credit in the Interview",
+   "summary": "The player practices answering media questions with honesty and credit for others.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice and review",
+     "do": [
+      "Record answers to five hard questions",
+      "Mark blame, excuses and private team details"
+     ]
+    },
+    {
+     "name": "Again",
+     "do": [
+      "Name teammates and opponents fairly",
+      "Mentor a younger player through it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-000-2",
+   "name": "Build a Box Goal",
+   "summary": "The learner turns a big cardboard box into a small goal for the yard or hallway, then dribbles and kicks a soft ball into it. Along the way they learn why no one climbs on or hangs from a real goal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the goal",
+     "do": [
+      "Stand well back while a grown-up cuts one side of the box open and puts the blade away",
+      "Decorate it and stand it in the yard or a clear hallway"
+     ]
+    },
+    {
+     "name": "Learn the goal rule",
+     "do": [
+      "Look at a real goal with a grown-up and see how big it is, without pushing, pulling or lifting it",
+      "Say the rule back: no one climbs on or hangs from a goal, because it can tip and fall on someone"
+     ]
+    },
+    {
+     "name": "Dribble and score",
+     "do": [
+      "Move the ball around with your feet, stop it when a grown-up calls stop, then kick it into the box goal",
+      "Score five goals while the family watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 0,
+     "can_dos": [
+      "soccer-00-hands-2",
+      "soccer-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-000-3",
+   "name": "Red Light Ball Game",
+   "summary": "The family invents ball games where everyone dribbles around a small square and freezes the ball under a foot when the caller shouts. Children take turns being the caller and lining up for a shot at the goal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Mark a small square with shoes, cones or chalk on grass or a yard",
+      "Each person invents one stop-the-ball game"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the games",
+     "do": [
+      "Dribble inside the square and put your foot on the ball when the caller says stop",
+      "Take a turn as the caller",
+      "Stay with the game until every game has been played"
+     ]
+    },
+    {
+     "name": "Line up and shoot",
+     "do": [
+      "Wait your turn in a line and kick the ball toward a small goal",
+      "Stop and listen every time the caller speaks, from start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 0,
+     "can_dos": [
+      "soccer-00-hands-2",
+      "soccer-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-000-5",
+   "name": "Ball at My Feet Week",
+   "summary": "For a week or two, the learner spends ten minutes a day with a ball at their feet in a small space: tapping it around, stopping it, and kicking it at a target. At the end they show the family what got easier.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the spot",
+     "do": [
+      "Pick a small space in the yard or park for your practice",
+      "Set out a ball and two shoes as a goal"
+     ]
+    },
+    {
+     "name": "Practice every day",
+     "do": [
+      "Tap the ball around the space with both feet for ten minutes",
+      "Stop the ball with the sole of your foot each time a grown-up claps",
+      "Tell a grown-up one thing that went well today"
+     ]
+    },
+    {
+     "name": "Show the family",
+     "do": [
+      "Move the ball around the space, stop it on a clap, and kick it between two shoes as a goal",
+      "Tell the family what got easier over the week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 0,
+     "can_dos": [
+      "soccer-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-005-1",
+   "name": "Both Feet Cone Course",
+   "summary": "The learner designs a dribbling course with cones or bottles: a zigzag, a figure eight and a turn-back gate. They learn to run it with either foot and change direction on a shout, then show it off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the course",
+     "do": [
+      "Draw a course with a zigzag, a figure eight and a gate where you turn back",
+      "Lay it out with cones, bottles or shoes"
+     ]
+    },
+    {
+     "name": "Practice both feet",
+     "do": [
+      "Dribble the course using only your right foot, then only your left",
+      "Keep the ball close enough that you could stop it in one step",
+      "Have someone shout change and turn the other way straight away"
+     ]
+    },
+    {
+     "name": "Run it clean",
+     "do": [
+      "Run the full course using both feet without losing the ball while a grown-up watches",
+      "Change direction on every shout"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 5,
+     "can_dos": [
+      "soccer-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-005-2",
+   "name": "Wall Pass Weeks",
+   "summary": "For a few weeks, the learner passes a ball along the ground against a wall or to a family member and stops it as it comes back. They log how many of twenty pass-and-stops were clean and watch their control improve.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find a passing spot",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find a wall where you are allowed to kick a ball, away from windows, or ask a family member to be your partner",
+      "Make a simple log with a line for each day"
+     ]
+    },
+    {
+     "name": "Pass and stop",
+     "do": [
+      "Pass the ball along the ground with the inside of your foot",
+      "Stop the ball that comes back before passing again",
+      "Write how many of twenty pass-and-stops were clean each day"
+     ]
+    },
+    {
+     "name": "Show a partner",
+     "do": [
+      "Pass back and forth with a family member a few steps away",
+      "Make ten passes in a row they can stop, and stop ten they pass to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 5,
+     "can_dos": [
+      "soccer-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-000-6",
+   "name": "Goal Frame Walk Around",
+   "summary": "You walk a soccer field with a grown-up, learn how a goal is held down, and finish with a drawn \"feet on the grass\" sign for your bag.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Pick a field when no game is on",
+      "Check from the ground that the goal is anchored and leave if it is not"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Follow the frame",
+     "do": [
+      "Point to the posts, the crossbar and the net",
+      "Look for the sandbags, stakes or weights that hold the back bar down",
+      "Keep hands and feet off the frame"
+     ]
+    },
+    {
+     "name": "Tell why",
+     "do": [
+      "Say what could happen to someone if a heavy goal tipped over",
+      "Show where you will wait in line, well away from the posts"
+     ]
+    },
+    {
+     "name": "Make the sign",
+     "do": [
+      "Draw a goal with nobody hanging on it",
+      "Tell your coach or grown-up the rule in your own words before the next session"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 0,
+     "can_dos": [
+      "soccer-00-head-2",
+      "soccer-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-005-6",
+   "name": "Family Three Versus Three",
+   "summary": "You set up a small field and play a full three-against-three game with family or friends, ending with a handshake line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark the field",
+     "do": [
+      "Pace out a field about 30 steps long and 20 steps wide",
+      "Set two cones at each end for small goals and use no goalkeepers"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Know your end",
+     "do": [
+      "Point to the goal your team attacks",
+      "Say how the ball comes back in after it rolls out"
+     ]
+    },
+    {
+     "name": "Play it through",
+     "do": [
+      "Play four short quarters with feet only",
+      "Swap ends at half and point to your new goal",
+      "Drink water at every break"
+     ]
+    },
+    {
+     "name": "Finish like a team",
+     "do": [
+      "Shake hands with every player",
+      "Tell a grown-up one time you passed and one time you tried to score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 5,
+     "can_dos": [
+      "soccer-05-hands-3",
+      "soccer-05-head-1",
+      "soccer-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-070-6",
+   "name": "One Lineup, Three Systems",
+   "summary": "You place the same eleven players in a 4-3-3, a 4-4-2 and a 3-5-2 and write what each one gains and gives away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fix the squad",
+     "do": [
+      "Write each player's strengths, legs and best partner",
+      "Keep the same eleven for every system"
+     ]
+    },
+    {
+     "name": "Draw the matchups",
+     "do": [
+      "Place each system against a 4-3-3",
+      "Mark spare players, free center backs and wide spaces in build-up and in the press"
+     ]
+    },
+    {
+     "name": "Find evidence",
+     "do": [
+      "Take two clips of each system from top matches",
+      "Note what the coach was trying to solve"
+     ]
+    },
+    {
+     "name": "Argue it",
+     "do": [
+      "Tell a coach which you would pick against a team that presses high and against one that sits deep",
+      "Change the plan when they swap a player"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-070-7",
+   "name": "Change Shape at Sixty",
+   "summary": "You solve four live match problems on a tactics board, giving the change, the message and the risk in two minutes each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect usual problems, such as being overrun in midfield or pinned by wing backs",
+      "Write the smallest change that fixes each"
+     ]
+    },
+    {
+     "name": "Face the test",
+     "do": [
+      "Have a coach give the score, minute, bench and problem",
+      "Move the pieces and say who must be told first"
+     ]
+    },
+    {
+     "name": "Give the message",
+     "do": [
+      "Say it in under 15 seconds, as you would across a field",
+      "Name what the opponent will do next"
+     ]
+    },
+    {
+     "name": "Be graded",
+     "do": [
+      "Let the coach play the opponent's reply",
+      "Get their word that at least three of four answers would hold up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-070-8",
+   "name": "Next License Season Dossier",
+   "summary": "You run a competitive youth team's training plan on paper and in review for a season and hand the club a dossier it can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree on the brief",
+     "do": [
+      "Meet the technical director",
+      "Take the club's game model, squad list and fixture calendar",
+      "Read the current standards of the next coaching license"
+     ]
+    },
+    {
+     "name": "Plan in blocks",
+     "do": [
+      "Set a tactical aim, load and match target for each block",
+      "Write three full sessions per block with their progressions"
+     ]
+    },
+    {
+     "name": "Track it",
+     "do": [
+      "Compare planned with actual minutes, attendance and match clips each month",
+      "Write why you changed anything"
+     ]
+    },
+    {
+     "name": "Hand it on",
+     "do": [
+      "Give the director the plan, the changes and four players' development notes with private details removed",
+      "Ask a licensed instructor to judge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-070-9",
+   "name": "Benchmark Against the Camp",
+   "summary": "You compare your game with players in your position at the next level and train the one gap most likely to keep you out.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get real numbers",
+     "do": [
+      "Ask staff for the speed, repeat-sprint and position measures used at that level",
+      "Pick two match actions, such as passes that break a line under pressure"
+     ]
+    },
+    {
+     "name": "Measure yourself",
+     "do": [
+      "Test with the performance staff",
+      "Code three of your matches the same way"
+     ]
+    },
+    {
+     "name": "Close one gap",
+     "do": [
+      "Choose it with your coach",
+      "Add two short extra blocks a week that the staff fit into your load",
+      "Test again every four weeks"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Show the first and latest results with match clips",
+      "Ask your coach whether you would now start ahead of the player you compared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-070-10",
+   "name": "First Year Film Hour",
+   "summary": "You meet a younger teammate every week of the season for a short film session that ends in one thing they will try.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Ask your coach who would gain from it",
+      "Agree on 30 minutes, in the team room, with their clips, and with a staff member in the room if the teammate is under 18"
+     ]
+    },
+    {
+     "name": "Let them talk first",
+     "do": [
+      "Ask what they saw before the ball came",
+      "Hold your view until they finish",
+      "Show one clip of your own mistake"
+     ]
+    },
+    {
+     "name": "Choose one thing",
+     "do": [
+      "Turn it into an action for training",
+      "Watch for it and tell them the same day"
+     ]
+    },
+    {
+     "name": "Show the growth",
+     "do": [
+      "Compare clips from the first and last weeks",
+      "Have the player explain to the coach what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 70,
+     "can_dos": [
+      "soccer-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-6",
+   "name": "Argue With Expected Goals",
+   "summary": "You take one of your matches, lay the expected goals model beside the video and show the staff where it misjudged the chances.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the model",
+     "do": [
+      "Ask the analyst which inputs it uses, such as distance, angle and body part",
+      "Ask whether it sees defenders and the goalkeeper"
+     ]
+    },
+    {
+     "name": "Score them yourself",
+     "do": [
+      "Rate every shot from video before you look",
+      "Compare your ranking with the model's"
+     ]
+    },
+    {
+     "name": "Explain the gaps",
+     "do": [
+      "Take the three largest and name the cause, such as a blocked view or a rushed touch",
+      "Add one dangerous attack that ended without a shot"
+     ]
+    },
+    {
+     "name": "Bring it to staff",
+     "do": [
+      "Say what the figure is good for over a season and poor at for one match",
+      "Agree on one measure of your own game to follow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-7",
+   "name": "Minutes Map for Year One",
+   "summary": "You study who gets minutes at your club and agree with the coach on the clearest path to earning yours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the squad",
+     "do": [
+      "List every player in your position with age, contract status if public and minutes",
+      "Mark congested weeks, cup games and suspensions"
+     ]
+    },
+    {
+     "name": "Know what you signed",
+     "do": [
+      "Go over appearance, loan and option clauses with your players' union or a registered representative",
+      "Write down what each means in practice"
+     ]
+    },
+    {
+     "name": "Ask the coach",
+     "do": [
+      "Find out which two actions decide your place",
+      "Ask what the bench role asks for in the last 20 minutes"
+     ]
+    },
+    {
+     "name": "Review it",
+     "do": [
+      "Log minutes, role and impact each month",
+      "Take the map back to the coach and change the target or raise the question of a loan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-8",
+   "name": "Match Minus One Routine",
+   "summary": "You settle a 48-hour routine around matches with the performance staff and keep it for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Draft with experts",
+     "do": [
+      "Ask the dietitian, physio and coach for their parts",
+      "Write meals, fluids, activation, treatment and bedtime by the hour"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Follow it for home, away and evening kickoffs",
+      "Record sleep hours, body weight before and after, and how the first 15 minutes felt"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Test it in training before a match",
+      "Keep it only if the staff agree and the record supports it"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Go through the season with the staff",
+      "Name the two parts that matter most and drop one that did nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-9",
+   "name": "Nothing Unchecked Goes In",
+   "summary": "You prove to the club doctor that you can check anything you take against the current anti-doping rules before it reaches your mouth. In an emergency, take your prescribed medicine, call 911 and check the rules later.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Find the current Prohibited List and your league's policy",
+      "Learn strict liability, therapeutic use exemptions and whether whereabouts rules apply to you"
+     ]
+    },
+    {
+     "name": "Audit the shelf",
+     "do": [
+      "List every medicine, supplement and drink",
+      "Look for batch testing by an independent certifier",
+      "Set aside any supplement or drink the doctor has not cleared, and ask the doctor before you stop or change any medicine"
+     ]
+    },
+    {
+     "name": "Work the traps",
+     "do": [
+      "Say what you do about a cold remedy abroad, a teammate's powder and a clinic injection",
+      "Say what happens step by step at a doping test"
+     ]
+    },
+    {
+     "name": "Be signed off",
+     "do": [
+      "Let the doctor quiz you",
+      "Save the list and update it whenever something changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-10",
+   "name": "Open Training for Young Fans",
+   "summary": "You host a group of young fans at open training with club staff and leave each of them with a true picture of a professional's day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan with staff",
+     "do": [
+      "Agree on numbers, photo permission and who supervises",
+      "Keep a parent or teacher with every group"
+     ]
+    },
+    {
+     "name": "Show the work",
+     "do": [
+      "Walk them through activation, a rondo and recovery",
+      "Let them time a real passing drill from behind the line"
+     ]
+    },
+    {
+     "name": "Answer straight",
+     "do": [
+      "Take questions on failure, school and injuries",
+      "Speak well of opponents and referees"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Ask staff what the children repeated afterward",
+      "Change one thing you say or do on match day because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-080-11",
+   "name": "Away Trip Recovery Audit",
+   "summary": "You track one away trip door to door and rewrite the travel routine with the club's staff.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Log the trip",
+     "do": [
+      "Note departure, sitting time, meals, fluids, screens and sleep",
+      "Rate your legs on arrival and at warm-up"
+     ]
+    },
+    {
+     "name": "Look for losses",
+     "do": [
+      "Find the longest gap without food after the match and the longest sit without moving",
+      "Ask two older players what they do differently"
+     ]
+    },
+    {
+     "name": "Rewrite it",
+     "do": [
+      "Set post-match food, movement breaks and bedtime with the physio and dietitian",
+      "Pack list and timings on one page"
+     ]
+    },
+    {
+     "name": "Try it again",
+     "do": [
+      "Repeat the log on the next away trip",
+      "Show staff what improved and what the travel plan itself must change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 80,
+     "can_dos": [
+      "soccer-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-6",
+   "name": "Halftime Fix in Ninety Seconds",
+   "summary": "You read a first half as it is played and give the coach and team one adjustment in ninety seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect during play",
+     "do": [
+      "Hold two facts only, such as who is free in build-up and where the ball is lost",
+      "Check them with the nearest teammate at a stoppage"
+     ]
+    },
+    {
+     "name": "Shape the message",
+     "do": [
+      "Say the problem, the change and each player's first action",
+      "Leave out what cannot be fixed today"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Speak after the coach asks and in agreement with them",
+      "Have the two players most affected repeat their part"
+     ]
+    },
+    {
+     "name": "Judge it on video",
+     "do": [
+      "Watch the next 15 minutes with staff",
+      "Mark whether the change happened, whether it worked and how the opponent answered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-7",
+   "name": "Slow It or Speed It",
+   "summary": "You build a study of how good teams manage tempo when leading, level and behind, and turn it into three signals for your own team.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect moments",
+     "do": [
+      "Take six matches with a one-goal margin after minute 70",
+      "Tag restarts, long possessions, fouls and substitutions"
+     ]
+    },
+    {
+     "name": "Measure tempo",
+     "do": [
+      "Count passes per possession and ball-in-play time for each state",
+      "Find where slowing down invited pressure"
+     ]
+    },
+    {
+     "name": "Stay inside the Laws",
+     "do": [
+      "Mark acts a referee would caution as delaying the restart",
+      "Leave them out of your plan"
+     ]
+    },
+    {
+     "name": "Agree on signals",
+     "do": [
+      "Set one word each for keep, go and reset with your midfield partners",
+      "Try them in an eleven-a-side practice and report what broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-8",
+   "name": "Two Camps, One Role Sheet",
+   "summary": "You write a one-page role sheet that lets you switch between your club's system and the national team's in a single training session.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compare the jobs",
+     "do": [
+      "List your starting spots, pressing cue, build-up angle and set-piece roles in both",
+      "Highlight every clash"
+     ]
+    },
+    {
+     "name": "Ask the staff",
+     "do": [
+      "Send questions to the national team coach or analyst before travel",
+      "Watch four clips of the player who last held the role"
+     ]
+    },
+    {
+     "name": "Drill the clashes",
+     "do": [
+      "Walk each difference on the field the day you arrive",
+      "Say the camp's call words aloud"
+     ]
+    },
+    {
+     "name": "Review it",
+     "do": [
+      "Mark which old habit showed up in the match",
+      "Leave the corrected sheet for the next player called in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-9",
+   "name": "Realistic Practice for Elite Players",
+   "summary": "You design a session for elite youth players built from a real match problem and have an advanced-license instructor assess it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start from the match",
+     "do": [
+      "Pick a repeated problem with four clips",
+      "State which players, area and moment it involves"
+     ]
+    },
+    {
+     "name": "Keep it real",
+     "do": [
+      "Use direction, opponents, the true area and transitions",
+      "Set numbers and rest so the intensity matches the aim"
+     ]
+    },
+    {
+     "name": "Plan the coaching",
+     "do": [
+      "Write what you will say to one player, one unit and the whole team",
+      "Choose when to stop play and when to coach through it"
+     ]
+    },
+    {
+     "name": "Be assessed",
+     "do": [
+      "Run it with the academy's staff in charge of the group, or present it on the field with adults",
+      "Rewrite it from the instructor's notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-10",
+   "name": "Head Knock Case for the Squad",
+   "summary": "You lead a squad meeting on head injuries with the team doctor and win agreement on how teammates act when a player wants to stay on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the rules",
+     "do": [
+      "Read the league's concussion protocol and substitution rule",
+      "Ask the doctor which signs teammates notice first"
+     ]
+    },
+    {
+     "name": "Choose a case",
+     "do": [
+      "Use a public match incident",
+      "Freeze it at the point where someone could have stopped play"
+     ]
+    },
+    {
+     "name": "Agree on conduct",
+     "do": [
+      "Have players write who calls the referee, who stays with the player and who keeps others back",
+      "Agree that nobody questions a player who comes off"
+     ]
+    },
+    {
+     "name": "Take it upward",
+     "do": [
+      "Send gaps in the protocol to the players' union representative",
+      "Report the answer to the squad"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-090-11",
+   "name": "Locker Room Listening Rounds",
+   "summary": "You talk privately with every teammate through the season and carry the shared problems to staff until they are answered.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the terms",
+     "do": [
+      "Tell the coach what you are doing and what stays private",
+      "Start with players who are injured, new or out of the side"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what makes training harder than it should be",
+      "Write themes and leave names off"
+     ]
+    },
+    {
+     "name": "Speak up",
+     "do": [
+      "Take one fairness or safety issue at a time to the right person",
+      "Bring facts, a proposal and a date to answer"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Tell the squad what changed and what did not",
+      "Ask two critics at season's end whether speaking to you was worth it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 90,
+     "can_dos": [
+      "soccer-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-6",
+   "name": "Tactical Report on a Final",
+   "summary": "You break down a tournament final or title decider into a 15-minute staff presentation that explains why it was won.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch three times",
+     "do": [
+      "Go through once for the story, once for each team",
+      "Use the wide-angle feed for shape"
+     ]
+    },
+    {
+     "name": "Build the case",
+     "do": [
+      "Show build-up structures, pressing schemes, rest defense and set-piece marking",
+      "Name the two duels that decided it with clips"
+     ]
+    },
+    {
+     "name": "Test the data",
+     "do": [
+      "Set expected goals, field tilt and running figures beside your view",
+      "Say what the tracking showed that you missed and what it could not show"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present to coaches who saw it differently",
+      "Give one idea your team should copy and one it should not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-7",
+   "name": "Set Piece Clinic for Staff",
+   "summary": "You audit your own team's set pieces across ten matches and hand the staff two routines and one defensive repair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Code the ten",
+     "do": [
+      "Record delivery zone, first contact, second ball and shots for and against",
+      "Separate the taker's error from the plan's"
+     ]
+    },
+    {
+     "name": "Find the leak",
+     "do": [
+      "Freeze the frame where the free player got loose",
+      "Trace it to a role, a matchup or a start position"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Draw two routines that use your best runners and a decoy",
+      "Repair one defensive role and write the cue"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Walk both through with the unit",
+      "Compare chances per ten set pieces over the next ten matches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-8",
+   "name": "One Clear Thing Camp",
+   "summary": "You lead a session at an elite youth camp and send every player home with a single specific thing to work on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare with the staff",
+     "do": [
+      "Get the camp's safeguarding rules, player list and theme",
+      "Work beside the camp's screened coaches throughout"
+     ]
+    },
+    {
+     "name": "Watch before talking",
+     "do": [
+      "Plan a position-based game with real opposition",
+      "Give yourself ten minutes to observe and note one habit per player"
+     ]
+    },
+    {
+     "name": "Give the one thing",
+     "do": [
+      "Tell each player the moment, the change and how to train it",
+      "Have them say it back"
+     ]
+    },
+    {
+     "name": "Follow it up",
+     "do": [
+      "Give the head coach the full list",
+      "Ask an advanced-license coach to judge the session and check in a month which advice stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-9",
+   "name": "Available Every Season",
+   "summary": "You study your own availability across seasons with the medical and performance staff and keep the plan that lets you stay a first choice.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build the record",
+     "do": [
+      "List minutes, travel, camps, injuries and form ratings for three seasons",
+      "Mark what came in the four weeks before each absence"
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Ask staff to challenge your explanation",
+      "Separate bad luck from load you could have managed"
+     ]
+    },
+    {
+     "name": "Set the terms",
+     "do": [
+      "Agree on rest windows with club and national team",
+      "Write what you will say when both want the same week"
+     ]
+    },
+    {
+     "name": "Review yearly",
+     "do": [
+      "Compare matches available with matches played",
+      "Change one training habit as your speed and role change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-10",
+   "name": "Referee Marks My Match Day",
+   "summary": "You ask a referee observer to grade your conduct across three matches and correct whatever young players should not copy.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree on the marks",
+     "do": [
+      "List dissent, crowding the referee, simulation, restarts and help for hurt opponents",
+      "Leave your playing form out"
+     ]
+    },
+    {
+     "name": "Be watched",
+     "do": [
+      "Give the observer three full matches, including a loss",
+      "Mark yourself separately"
+     ]
+    },
+    {
+     "name": "Face the clips",
+     "do": [
+      "Compare the two sheets",
+      "Explain nothing until every clip has played"
+     ]
+    },
+    {
+     "name": "Repair it",
+     "do": [
+      "Name one habit to end",
+      "Apologize where it is owed",
+      "Ask for the same review ten matches later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soccer-100-11",
+   "name": "Public Case for Player Welfare",
+   "summary": "You research one player-safety or safeguarding problem in the game and argue for a specific rule change where it can be decided.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose narrowly",
+     "do": [
+      "Take one issue, such as concussion substitutes, recovery days or reporting routes for abuse",
+      "Talk with those it affects and protect their names"
+     ]
+    },
+    {
+     "name": "Know the ground",
+     "do": [
+      "Read the current rule, the medical or legal evidence and the best case against you",
+      "Have an expert check your facts"
+     ]
+    },
+    {
+     "name": "Make the ask",
+     "do": [
+      "Write one page with the change, who decides and what it costs",
+      "Speak through the players' union or league committee"
+     ]
+    },
+    {
+     "name": "Stay with it",
+     "do": [
+      "Answer the objections in public without insult",
+      "Report the vote or reply and what you will do next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soccer",
+     "rung": 100,
+     "can_dos": [
+      "soccer-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

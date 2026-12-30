@@ -1,0 +1,88 @@
+{
+ "ladder": "beekeeping",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-beekeeping-pollinator-patch-5",
+   "name": "What the Bee Row Needs",
+   "summary": "The learner plays plant doctor for a row of bee flowers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and check",
+     "do": [
+      "Go with a grown-up, when few bees are flying; check for sting allergies first",
+      "Learn what plants look like when they lack water, light or food",
+      "Look at ten plants",
+      "Mark each healthy or needs help"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change one thing with an adult",
+      "Check again in a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "beekeeping",
+     "rung": "pollinator-patch",
+     "can_dos": [
+      "beekeeping-2-head-1",
+      "beekeeping-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-beekeeping-pollinator-patch-6",
+   "name": "Saved Seed Sprout Test",
+   "summary": "Test the seed you harvested from your buckwheat or sunflower row and write a packet honest enough for next year.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose twenty dry, full seeds",
+      "Roll them in a damp paper towel inside a labeled bag",
+      "Keep them warm and moist"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Check daily",
+      "Note first sprouts",
+      "After ten days work out the percent that grew, so seventeen of twenty is 85"
+     ]
+    },
+    {
+     "name": "Write the packet",
+     "do": [
+      "Give variety, harvest date, sprout rate, depth, spacing and the days to bloom from your own journal",
+      "Add one thing the row taught you"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Work out how many seeds to sow for ten good plants",
+      "Compare your packet with the one you started from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "beekeeping",
+     "rung": "pollinator-patch",
+     "can_dos": [
+      "beekeeping-2-hands-1",
+      "beekeeping-2-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

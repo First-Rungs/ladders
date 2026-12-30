@@ -1,0 +1,1207 @@
+{
+ "ladder": "general-construction",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-general-construction-000-2",
+   "name": "Block Tower Builders",
+   "summary": "The learner builds small structures from blocks, sticks and cardboard tubes and learns what makes them stand. At the end there is a tower as tall as the learner's knee and a bridge a toy can cross, both standing on their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find what makes it stand",
+     "do": [
+      "Stack blocks as high as you can and watch where the tower starts to lean",
+      "Try a wide bottom and a narrow bottom and see which stands longer",
+      "Build on the floor and then on a cushion and say which is better ground"
+     ]
+    },
+    {
+     "name": "Build a tower and a bridge",
+     "do": [
+      "Build a tower as tall as your knee that stands with your hands off",
+      "Build a bridge between two piles from sticks or card",
+      "Push a toy across the bridge and show a grown-up that both still stand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 0,
+     "can_dos": [
+      "general-construction-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-000-4",
+   "name": "Big Machine Spotter Book",
+   "summary": "For a season the family spots building machines on walks and drives and in library books about building sites. The learner fills a home-made book with a page for each machine and what it does.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the book",
+     "do": [
+      "Look through a library book about building machines with a grown-up",
+      "Fold paper, have a grown-up staple it into a book, then draw a digger on the first page",
+      "Say what a digger does and have a grown-up write it under the picture"
+     ]
+    },
+    {
+     "name": "Spot machines all season",
+     "do": [
+      "Each time you see a new machine from the path or the car window, name it or ask its name",
+      "Add a page with a drawing and what the machine does",
+      "Add a page for a worker too, such as the person who guides the trucks"
+     ]
+    },
+    {
+     "name": "Read the book aloud",
+     "do": [
+      "When the book has six pages, read it to a family member",
+      "On each page, say the machine or worker's name and what they do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 0,
+     "can_dos": [
+      "general-construction-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-000-6",
+   "name": "Wide Feet Bridge Test",
+   "summary": "Build a cardboard and block bridge that stands alone and holds a toy dump truck in the middle.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Put two block towers one shoe apart",
+      "Lay a flat piece of cardboard across",
+      "Push a toy truck to the middle and see it bend"
+     ]
+    },
+    {
+     "name": "Make it stronger",
+     "do": [
+      "Fold a new piece back and forth like a fan",
+      "Put it under the flat piece",
+      "Widen the feet if the towers wobble"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Take your hands away for a slow count of ten",
+      "Drive the truck across",
+      "Tell what an excavator, crane or dump truck would do on a real bridge job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 0,
+     "can_dos": [
+      "general-construction-00-hands-1",
+      "general-construction-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-9",
+   "name": "Lookahead Board at the Gang Box",
+   "summary": "Build a three-week lookahead with your crew and raise the share of promised tasks finished on the promised day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Break the work into crew days",
+      "List material, drawing, access, inspection, labor and equipment each task needs",
+      "Mark the owner of each gap"
+     ]
+    },
+    {
+     "name": "Promise",
+     "do": [
+      "Let the people doing the work say what can be finished",
+      "Make weekly tasks small enough to call done or not done"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Count promises kept",
+      "Write the first real reason for each miss",
+      "Fix the most common reason and not the loudest"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show six weeks of results",
+      "Compare the last two with the first two",
+      "Explain one week when a high score hid idle time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-6",
+   "name": "Critical Path Without Magic",
+   "summary": "Build a site schedule that trades believe, then show what one delay does to finish date, cost and inspections.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask each trade for duration, crew, lead time and what must be done first",
+      "Add permits, submittals, curing and inspections"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Link work by real need",
+      "Keep crews from stacking in one area",
+      "Mark the critical path, float and weather days"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Delay steel two weeks or fail one inspection",
+      "Price extended site costs",
+      "Make a recovery plan and show what it risks"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hold a pull-planning session",
+      "Get the trade leads to agree the next six weeks",
+      "Compare the forecast with reality each week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-8",
+   "name": "Fair Hoist and Deck Time",
+   "summary": "Share crane, hoist, laydown and deck time by a visible rule and check whether every trade is treated by it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "List who asks for what",
+      "Set priority by safety, critical path and access",
+      "Post the cut-off time for requests and the reason for any change"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold a short daily slot meeting",
+      "Let small trades speak first at times",
+      "Refuse private deals",
+      "Write changes where all can see"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare requested, given and used time by trade",
+      "Ask two trades what still feels unfair",
+      "Move wasted slots"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show four weeks of data",
+      "Explain one decision that favored the critical path and how you repaid the trade that waited"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-heart-1",
+      "general-construction-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-9",
+   "name": "Covered Work Hold Points",
+   "summary": "Set up inspections so nothing important is buried, poured over or closed before the right person has accepted it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Read permit, contract and specifications",
+      "Mark hold and witness points for soil, reinforcement, pipe, fireproofing and waterproofing",
+      "Name the inspector"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Do a first-work review with each trade",
+      "Give notice in time",
+      "Check drawings, access and test equipment before the inspector arrives"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Put a visible release on the area",
+      "Keep photos with location and scale",
+      "Stop a pour or closure that lacks it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Audit ten closed areas",
+      "Find each acceptance within five minutes",
+      "Correct the system for any that is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-hands-1",
+      "general-construction-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-11",
+   "name": "Changed Conditions Paper Trail",
+   "summary": "Handle one real or simulated hidden site condition from discovery to fair change in time and cost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Freeze",
+     "do": [
+      "Mark and protect the place",
+      "Compare it with borings, drawings and contract",
+      "Give written notice within the contract's time"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Keep separate labor, equipment and material records",
+      "Take dated photos",
+      "Ask the engineer for direction before permanent work"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Price direct work, delay and savings",
+      "Show the critical path before and after",
+      "Settle facts with affected trades"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Negotiate from the file",
+      "Explain one item you gave up and one you held",
+      "Get signed direction before closing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-head-1",
+      "general-construction-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-090-6",
+   "name": "Haul Diagram for Three Sites",
+   "summary": "Estimate and plan earthwork across several sites by balancing cut, fill, haul and weather instead of pricing each alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Check surfaces and boundaries",
+      "Separate topsoil, rock and unsuitable soil",
+      "Use swell and shrink values from the soil report"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Draw mass-haul or grid volumes",
+      "Compare short haul, export and stockpile",
+      "Match excavator bucket passes and truck cycle times"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Place fleets across the sites",
+      "Add erosion control, permits, rain and compaction tests",
+      "Show the point where renting beats moving"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check volume by a second method",
+      "Defend the bid to a skeptical superintendent",
+      "Compare the first month's real cycles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 90,
+     "can_dos": [
+      "general-construction-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-090-7",
+   "name": "Six Projects, One Safety Fix",
+   "summary": "Find one injury risk shared by several projects, change the work itself and show results without hiding reports.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Read injuries, near misses and exposures by hours worked",
+      "Visit every site",
+      "Choose a shared cause, such as manual pipe handling or vehicle backing"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Let crews and equipment staff design two controls",
+      "Try them on different sites",
+      "Put money and time in the job plan"
+     ]
+    },
+    {
+     "name": "Spread",
+     "do": [
+      "Train foremen",
+      "Remove the old tool or route",
+      "Check use at odd hours and with subcontractors"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare exposure, injury and reporting rates over the season",
+      "Bring one failed site to the review",
+      "Change the standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 90,
+     "can_dos": [
+      "general-construction-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-090-9",
+   "name": "Fleet and Crew Monday Call",
+   "summary": "Run a weekly call that moves crews and equipment across projects by need, cost and readiness instead of by who shouts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Have each site send next three weeks, crew gaps, machine hours and readiness by one deadline",
+      "Mark standby and repairs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rank by critical work, idle cost and travel",
+      "Keep a reserve for failure",
+      "Tell a site why it lost a machine"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Record promised arrival, setup and real use",
+      "Call the crew receiving it",
+      "Correct false urgency in private"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare utilization, waiting, transport and overtime over ten weeks",
+      "Stop the call if it no longer changes a decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 90,
+     "can_dos": [
+      "general-construction-90-hands-1",
+      "general-construction-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-090-10",
+   "name": "Foreman to Superintendent Rotation",
+   "summary": "Develop two foremen into superintendents through planned rotations, real authority and honest review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Look past the loudest foreman",
+      "Compare planning, people, quality and safety from several projects",
+      "Agree on the support each needs"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Give time in estimating, scheduling, inspections and owner meetings",
+      "Have each run a small phase with a mentor nearby"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Let them recover a slipping week and handle an unfair trade request",
+      "Ask for options before advice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hold a panel with trade partners and a safety lead",
+      "Appoint, extend or redirect with reasons",
+      "Check their crews after six months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 90,
+     "can_dos": [
+      "general-construction-90-heart-1",
+      "general-construction-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-6",
+   "name": "Defend the Build Sequence",
+   "summary": "Plan how a large project will be built and defend method, sequence and temporary works before an expert panel.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Develop at least two methods for the hardest part, such as top-down or open cut",
+      "Test logistics, soil, crane, labor and public impact"
+     ]
+    },
+    {
+     "name": "Engineer",
+     "do": [
+      "Identify temporary works that need licensed design",
+      "Check load paths at each stage",
+      "Join cost, schedule and risk in one model"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face structural, safety, trade and owner reviewers",
+      "Show assumptions, range and what could prove you wrong"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Revise after the panel",
+      "Get signed engineering where needed",
+      "Follow the first stage and update the method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-7",
+   "name": "Ten-Year Build Scorecard",
+   "summary": "Direct a construction department for years with one honest view of safety, quality, cost, time and what the public received.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose measures with fixed rules, including serious exposure, rework, final cost, delay, turnover and upkeep after opening",
+      "Write who collects each one and who checks it"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Review trends every quarter",
+      "Visit the worst and the quietest project",
+      "Move people or stop starts before all sites fall behind"
+     ]
+    },
+    {
+     "name": "Open up",
+     "do": [
+      "Publish misses and corrections to staff or governing board",
+      "Have outside auditors test the numbers and interview crews"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare three full years",
+      "Show which gains stayed after a leader changed",
+      "Retire a measure that made people hide truth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-hands-1",
+      "general-construction-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-9",
+   "name": "Refuse the Dangerous Bid",
+   "summary": "Judge a major bid or schedule by whether it can be built without gambling with workers, and carry the decision through.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Open it",
+     "do": [
+      "Ask field leaders to mark hours, staging, heat, night work, fall exposure and trench time that the price ignores",
+      "Study past serious injuries"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Remove risk by design or sequence first",
+      "Price the controls that remain",
+      "Extend the date when the work needs it"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present build, change or decline to owners",
+      "Name the worker risk in plain words",
+      "Put protected safety funds and stop power in the contract"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Revisit the reasoning after award or refusal",
+      "Compare the plan with field exposure",
+      "Tell the company what the choice cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-heart-1",
+      "general-construction-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-10",
+   "name": "Public Works Lessons Exchange",
+   "summary": "Lead an exchange where public builders share one expensive failure each and leave with a tested change in practice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Invite owners, builders, laborers, inspectors and maintainers",
+      "Agree what is confidential",
+      "Start with your own department's failure"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow each case from planning to upkeep",
+      "Separate bad luck from missing checks",
+      "Find causes that cross agencies"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft one specification clause or review step",
+      "Have a contractor and field crew test whether it can be done and checked"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Trial it on two projects",
+      "Share cost, objections and results in public",
+      "Revise the standard or withdraw it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-hands-1",
+      "general-construction-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-12",
+   "name": "Competent, Qualified, In Charge",
+   "summary": "You show on paper that you know what a competent person is, who may be one and what they must look at, for excavations and for scaffolds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the definitions",
+     "do": [
+      "Compare \"competent person\" and \"qualified person\" in the federal construction rules",
+      "Underline the words about authority to correct"
+     ]
+    },
+    {
+     "name": "Build two charts",
+     "do": [
+      "List when inspections are due, such as before each shift and after rain or anything that could change conditions",
+      "Add what is examined and what gets people out"
+     ]
+    },
+    {
+     "name": "Test cases",
+     "do": [
+      "Decide twelve situations, including a trained person with no authority and a boss with no training",
+      "Quote the rule for each"
+     ]
+    },
+    {
+     "name": "Be examined",
+     "do": [
+      "Let a safety professional ask what you would refuse to sign",
+      "Record which training or experience you still lack"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-13",
+   "name": "Twenty Scaffold Photos",
+   "summary": "You train your eye with published photographs of scaffolds, one careful look at a time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find twenty images from official training material, with answers covered",
+      "Make a sheet for base, bracing, planking, access, guardrail, ties and power lines"
+     ]
+    },
+    {
+     "name": "Look in order",
+     "do": [
+      "Go from the ground up every time",
+      "Write what is wrong, what cannot be seen and what you would ask"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose use, fix first or keep off, and who has to do the fixing",
+      "Check against the answer or a scaffold trainer"
+     ]
+    },
+    {
+     "name": "Find your blind spot",
+     "do": [
+      "Plot misses by part after ten and again after twenty",
+      "Tell a mentor what you now look at first and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-14",
+   "name": "Feet per Crew Hour",
+   "summary": "You mine finished daily reports to learn what your kind of crew truly gets done, and use it to plan a day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pull the data",
+     "do": [
+      "Take fifteen old daily reports on pipe, curb or forming",
+      "List people, hours, quantity, weather and delays"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Divide quantity by crew hours for each day",
+      "Separate good days, bad days and days that lost time to material or inspection"
+     ]
+    },
+    {
+     "name": "Plan one day",
+     "do": [
+      "Set tomorrow's quantity from the middle of the range, not the best day",
+      "Place briefing, deliveries, inspection and clean-up on the clock"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show another foreman what cost the most hours",
+      "Say which one delay you would remove first and what it is worth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-15",
+   "name": "Stop-Work Page With Your Name",
+   "summary": "You write the one-page promise that tells your crew when any of them can stop the job and what you will do next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the truth",
+     "do": [
+      "Ask four workers in private why people keep quiet",
+      "Group the reasons into fear, pay, pride and not knowing"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Say who may stop work, the words to use, what happens to their pay and who decides on restart",
+      "Keep it to plain sentences and translate it with a fluent speaker"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Take it to your superintendent and safety lead and settle any clash with company rules",
+      "Refuse any wording that makes the worker prove it first"
+     ]
+    },
+    {
+     "name": "Stand behind it",
+     "do": [
+      "Read it aloud and give one time you should have stopped a job yourself",
+      "Ask a new worker a week later to tell you what it says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-070-16",
+   "name": "Trench Case, Hour by Hour",
+   "summary": "You rebuild one fatal trench collapse from its official report and mark every hour when a crew leader could have changed it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the case",
+     "do": [
+      "Use a published investigation with soil, depth, protection and timeline",
+      "Read the citations as well as the story"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Make a cross-section to scale with spoil pile, equipment, water and the worker's place",
+      "Add the protection that was on site but not used, if any"
+     ]
+    },
+    {
+     "name": "Mark the hours",
+     "do": [
+      "On a timeline, place the inspection, the weather, the schedule pressure and each person who saw it",
+      "Write what a competent person should have done at each"
+     ]
+    },
+    {
+     "name": "Lead the discussion",
+     "do": [
+      "Take a crew through it indoors for twenty minutes",
+      "End with what your own morning inspection will now include"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 70,
+     "can_dos": [
+      "general-construction-70-head-1",
+      "general-construction-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-12",
+   "name": "What Eleven Days Cost",
+   "summary": "You price an eleven-day delay from project papers and show who caused which part of it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the facts",
+     "do": [
+      "Use a past or teaching case with a baseline schedule, updates, daily reports and weather records",
+      "List each event with its dates"
+     ]
+    },
+    {
+     "name": "Test the path",
+     "do": [
+      "Check if each event touched the critical path or only used float",
+      "Separate owner, contractor, subcontractor and nobody's fault, and mark any overlap"
+     ]
+    },
+    {
+     "name": "Price it",
+     "do": [
+      "Add site overhead per day, extended rentals, lost follow-on work and the contract's damages for late finish",
+      "Keep every figure tied to a paper"
+     ]
+    },
+    {
+     "name": "Argue it",
+     "do": [
+      "Present the claim, then the other side's best answer",
+      "Ask an experienced superintendent or scheduler which notice should have been sent on day one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-080-13",
+   "name": "Nobody Owns the Firestopping",
+   "summary": "You build a scope matrix that finds the work every subcontractor thinks belongs to somebody else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the scopes",
+     "do": [
+      "Take twelve trade scopes from a real or sample building",
+      "List shared items such as firestopping, blocking, temporary power, patching, access panels and clean-up"
+     ]
+    },
+    {
+     "name": "Make the grid",
+     "do": [
+      "Mark who supplies, installs, inspects and pays for each",
+      "Circle every blank and every double"
+     ]
+    },
+    {
+     "name": "Settle it",
+     "do": [
+      "Write a clear question or a scope change for each circle before the work is bought",
+      "Put the item in the schedule with the trade it must follow"
+     ]
+    },
+    {
+     "name": "Hold a fair review",
+     "do": [
+      "Sit with three trades, including the smallest, and hear what they are being asked to do for free",
+      "Have a senior superintendent pick five items and trace them to an owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 80,
+     "can_dos": [
+      "general-construction-80-head-1",
+      "general-construction-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-090-13",
+   "name": "Rules for the Layout Robot",
+   "summary": "You write the acceptance procedure for a robot that prints wall lines on a slab from the building model.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map how it fails",
+     "do": [
+      "List a wrong model version, a moved control point, a dirty floor, a lost line of sight and a sloped or cracked slab",
+      "Say how each would look on the floor"
+     ]
+    },
+    {
+     "name": "Set the checks",
+     "do": [
+      "Require two independent control points and hand measurements of chosen walls, openings and one long diagonal",
+      "Give the tolerance and who signs"
+     ]
+    },
+    {
+     "name": "Say when to stop",
+     "do": [
+      "Name the miss that halts printing and the miss that voids everything since the last good check",
+      "Keep the printout, model date and check sheet together"
+     ]
+    },
+    {
+     "name": "Dry-run it",
+     "do": [
+      "Test the procedure on two past layout mistakes at a table with a surveyor and a carpenter",
+      "Issue it with the first three projects that will use it and a date to revise it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 90,
+     "can_dos": [
+      "general-construction-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-12",
+   "name": "Delivery Method on Trial",
+   "summary": "You argue how one large public project should be bought and built, and make each method answer for its weaknesses.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define the job",
+     "do": [
+      "Choose a real or proposed project and list its unknowns, such as ground, traffic, design progress and deadline",
+      "Rank what the owner cannot afford to lose"
+     ]
+    },
+    {
+     "name": "Try three",
+     "do": [
+      "Compare design-bid-build, design-build and construction manager at risk",
+      "Show who carries design errors, price growth and safety planning in each"
+     ]
+    },
+    {
+     "name": "Use evidence",
+     "do": [
+      "Find two finished projects for each method with cost and time results",
+      "Say why they are or are not fair comparisons"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a written recommendation to a panel of an engineer, an owner and a builder",
+      "Change it or hold it under their three hardest questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-general-construction-100-13",
+   "name": "Prequalify the Honest Bidder",
+   "summary": "You design a way to judge contractors on safety that cannot be won by hiding injuries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the numbers",
+     "do": [
+      "Work out an incident rate as cases times 200,000 divided by hours worked",
+      "Explain what an insurance experience modifier shows and how small firms swing"
+     ]
+    },
+    {
+     "name": "Look past them",
+     "do": [
+      "Add proof such as near-miss reports, trench and fall plans, supervisor training and past citations",
+      "Decide what one death or a pattern should do"
+     ]
+    },
+    {
+     "name": "Try to cheat it",
+     "do": [
+      "Ask a contractor and a safety manager how they would game the form",
+      "Close the best three loopholes"
+     ]
+    },
+    {
+     "name": "Put it to work",
+     "do": [
+      "Test it on five anonymous past bidders and compare with how their jobs went",
+      "Present the rule, including when the lowest price must be refused, to the people who approve bids"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "general-construction",
+     "rung": 100,
+     "can_dos": [
+      "general-construction-100-heart-1",
+      "general-construction-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

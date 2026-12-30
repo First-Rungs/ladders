@@ -1,0 +1,1800 @@
+{
+ "ladder": "music-composition",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-music-composition-005-5",
+   "name": "Two Speeds, One Tune",
+   "summary": "The learner makes a tiny tune and tries it another way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and change",
+     "do": [
+      "Sing or play five notes",
+      "Do it again the same",
+      "Go faster, slower, louder or softer"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Say which you like",
+      "Teach it to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-heart-1",
+      "music-composition-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-010-5",
+   "name": "Save It So I Can Play It",
+   "summary": "The composer finds a way to write a piece so it comes back the same tomorrow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and save",
+     "do": [
+      "Create a beginning, middle and end",
+      "Use pictures, a grid or a recording"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play it the next day",
+      "Let someone else try from your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 10,
+     "can_dos": [
+      "music-composition-10-hands-2",
+      "music-composition-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-025-5",
+   "name": "Where Did That Idea Come From",
+   "summary": "The composer checks a new tune for borrowed bits and credits its influences.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace and compare",
+     "do": [
+      "Write what you'd been listening to",
+      "Play it for two people",
+      "Ask what it reminds them of"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rework anything too close",
+      "Write your credits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 25,
+     "can_dos": [
+      "music-composition-25-heart-1",
+      "music-composition-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-000-1",
+   "name": "Kitchen Band Instruments",
+   "summary": "The learner makes a set of instruments from the kitchen, such as a pot drum, a spoon clicker and a sealed rice shaker, then makes up a short pattern and plays it again when asked. A basket of homemade instruments is ready for any family music time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the instruments",
+     "do": [
+      "Tap pots, pans, boxes and spoons to find the sounds you like best",
+      "Have a grown-up make a shaker by putting rice in a plastic container too big to fit in a mouth, taping the lid shut and sweeping up any loose grains",
+      "Put your instruments in a basket, and have a grown-up keep it out of reach and check the shaker's tape each time before you play"
+     ]
+    },
+    {
+     "name": "Make up a pattern",
+     "do": [
+      "Make up a short pattern, such as tap tap shake",
+      "Play it three times in a row the same way"
+     ]
+    },
+    {
+     "name": "Play it on request",
+     "do": [
+      "Play your pattern for a grown-up",
+      "Play it again later in the day when they ask for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 0,
+     "can_dos": [
+      "music-composition-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-000-2",
+   "name": "Picture Book Sound Show",
+   "summary": "Over one weekend the learner picks sounds to go with each page of a favorite picture book, such as soft slow taps for sleeping and loud fast drumming for a storm. The weekend ends with a read-aloud sound show for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match sounds to pages",
+     "do": [
+      "Choose a picture book with lots of feelings or weather in it",
+      "For each page, pick a sound with your voice, your body or an instrument",
+      "Say why the sound fits, such as quiet because the baby is asleep"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a grown-up read the book while you make the sounds",
+      "Change any sound that does not feel right"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Perform the sound show for the family while the book is read",
+      "Tell them which sound you chose for the scariest or happiest page and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 0,
+     "can_dos": [
+      "music-composition-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-000-3",
+   "name": "Spot the Chorus Song Time",
+   "summary": "For a few weeks the family shares a few minutes of songs each day, and the learner jumps, claps or waves a scarf every time a part comes back that they have already heard. By the end they can name the repeating part of a favorite song.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the songs",
+     "do": [
+      "Choose five songs the family enjoys that have a part that comes back",
+      "Pick a daily time for song time, such as after dinner"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play spot the repeat",
+     "do": [
+      "Clap or jump every time a part comes back that you heard before",
+      "Hum or sing the part you think will come back before it arrives"
+     ]
+    },
+    {
+     "name": "Show the repeat",
+     "do": [
+      "Play your favorite song for a grown-up and clap at every repeat",
+      "Sing or hum the part that keeps coming back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 0,
+     "can_dos": [
+      "music-composition-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-000-4",
+   "name": "Listening Walk Sound Swap",
+   "summary": "The family goes on a slow listening walk and notices birds, wind, footsteps and traffic. Back home, each person makes a sound idea inspired by something they heard, and the learner shares theirs and listens to everyone else's.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and listen",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Walk slowly together, holding hands near any road, and stop three times away from the road to close your eyes and listen",
+      "Each person names one sound they heard and whether it felt calm, busy or loud"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make a sound idea",
+     "do": [
+      "Pick your favorite sound from the walk",
+      "Make a sound idea about it with your voice, hands or an instrument"
+     ]
+    },
+    {
+     "name": "Share in a circle",
+     "do": [
+      "Sit in a circle and share your sound idea with the family",
+      "Listen quietly while each other person shares theirs, then say which one you liked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 0,
+     "can_dos": [
+      "music-composition-00-heart-1",
+      "music-composition-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-000-5",
+   "name": "Sound Show for Grandparents",
+   "summary": "The learner makes up a short sound pattern as a hello gift and plays it for a grandparent or an older neighbor, then listens to a song or rhyme the older person shares back. It ends with a little two-way concert.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the hello pattern",
+     "do": [
+      "Make up a short pattern of claps, stamps or taps to say hello",
+      "Practice playing it the same way three times"
+     ]
+    },
+    {
+     "name": "Play the little concert",
+     "do": [
+      "Invite a grandparent or older neighbor over, or call them, with your grown-up beside you, and play your pattern",
+      "Play it again if they ask for more"
+     ]
+    },
+    {
+     "name": "Listen to theirs",
+     "do": [
+      "Ask them to share a song or rhyme they remember",
+      "Listen all the way through, then clap and say one thing you liked about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 0,
+     "can_dos": [
+      "music-composition-00-hands-1",
+      "music-composition-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-005-1",
+   "name": "Silly Words Family Songbook",
+   "summary": "The learner takes tunes everyone knows, like nursery rhymes, and writes new words about family life that fit the beat, such as a song about the dog or about brushing teeth. A small handmade songbook collects the best ones.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clap the beat",
+     "do": [
+      "Pick three tunes everyone in the family knows",
+      "Clap along to each one and count the claps in each line"
+     ]
+    },
+    {
+     "name": "Write new words",
+     "do": [
+      "Write new words for each tune about something in your family",
+      "Sing each line and change words until they fit the claps"
+     ]
+    },
+    {
+     "name": "Sing from the songbook",
+     "do": [
+      "Copy your best songs into a small handmade book with pictures",
+      "Lead the family in singing one from the book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-005-2",
+   "name": "Finished or Not Game",
+   "summary": "A grown-up sings or plays short tunes that sometimes stop in the middle, and the learner calls out finished or not finished. They move from easy known songs to new tunes, and end by making up endings that sound finished.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Step one, known songs",
+     "do": [
+      "Listen as a grown-up sings songs you know and stops either at the end or in the middle",
+      "Call out finished or not finished and get eight out of ten right"
+     ]
+    },
+    {
+     "name": "Step two, new tunes",
+     "do": [
+      "Do the same with short tunes you have never heard",
+      "Say what made each one sound finished or stuck in the middle"
+     ]
+    },
+    {
+     "name": "Make finished endings",
+     "do": [
+      "Listen to a tune that stops in the middle and sing an ending for it",
+      "Have the grown-up tell you if your ending sounds finished, and try again if not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-005-4",
+   "name": "Birthday Tune Gift",
+   "summary": "The learner makes up a brand-new short tune as a gift for someone's birthday or a hard week, checks that it sounds finished, practices it, and sings or plays it to them in person or on a call.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make up the tune",
+     "do": [
+      "Choose a relative, friend or neighbor who would love a song",
+      "Make up a short tune of your own and hum it into a recording so you remember it"
+     ]
+    },
+    {
+     "name": "Make it sound finished",
+     "do": [
+      "Sing it for a family member and ask if the ending sounds finished",
+      "Change the ending until it does, then sing it the same way twice"
+     ]
+    },
+    {
+     "name": "Give the gift",
+     "do": [
+      "Sing or play your tune to the person in person or on a call",
+      "Tell them what the tune is about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-hands-1",
+      "music-composition-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-010-1",
+   "name": "Picture Score Piece",
+   "summary": "The learner composes a short piece on a xylophone, keyboard, drum or voice with a clear beginning, middle and ending, and writes it as a picture score with shapes and colors. A week later they play it again from the score alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Compose the piece",
+     "do": [
+      "Make up a beginning, a middle that sounds different, and an ending",
+      "Play it through three times until it stays the same"
+     ]
+    },
+    {
+     "name": "Draw the picture score",
+     "do": [
+      "Invent symbols for your sounds, such as big dots for loud and small dots for soft",
+      "Draw the whole piece left to right on one sheet with the three parts marked"
+     ]
+    },
+    {
+     "name": "Play it from the score",
+     "do": [
+      "After a week, play the piece for the family using only your score",
+      "Point to the beginning, middle and ending on the score as you play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 10,
+     "can_dos": [
+      "music-composition-10-hands-1",
+      "music-composition-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-010-2",
+   "name": "Same and Different Listening Club",
+   "summary": "Once a week for a season, the family listens to one short piece of music together, and the learner lays out letter cards to map its parts, such as A, B, A. By the end there is a wall chart of the shapes of a dozen pieces.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the club",
+     "do": [
+      "Make cards with the letters A, B and C in different colors",
+      "Choose a weekly listening time with the family"
+     ]
+    },
+    {
+     "name": "Listen and map",
+     "do": [
+      "Each week, lay down a new letter card each time a new part starts and repeat a letter when a part returns",
+      "Copy the pattern onto the wall chart with the piece's description"
+     ]
+    },
+    {
+     "name": "Explain a favorite",
+     "do": [
+      "Pick your favorite piece from the chart",
+      "Play it for a family member and explain where the part returns after a contrasting one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 10,
+     "can_dos": [
+      "music-composition-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-005-6",
+   "name": "Black Key Lullaby",
+   "summary": "Make up a small sleepy tune on the black keys and play it the same way twice for someone at bedtime.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Help your child find a group of two and a group of three black keys",
+      "Lay a strip of colored paper behind those five"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find it",
+     "do": [
+      "Play softly with one finger",
+      "Try going up and coming back",
+      "Choose five to eight notes you like"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Play it again and again",
+      "Hum it while your hands rest",
+      "Have your grown-up point to the paper colors if you lose the way"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Play it twice the same for a sleepy listener or a stuffed animal",
+      "Give it a name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-005-7",
+   "name": "Question Tune, Answer Tune",
+   "summary": "Sing musical answers to a grown-up's musical questions and learn how to make a tune sound as if it has come home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sing a question",
+     "do": [
+      "Sing \"What did you eat today?\" on a short tune that ends up high",
+      "Wait and look at your child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Sing back what you ate",
+      "End on the low home note",
+      "Clap when it sounds all done"
+     ]
+    },
+    {
+     "name": "Trick them",
+     "do": [
+      "Sing an answer that stops in the middle",
+      "Ask your grown-up if it is finished",
+      "Fix the ending"
+     ]
+    },
+    {
+     "name": "Remember one",
+     "do": [
+      "Choose your best answer tune",
+      "Sing it the same way twice at supper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 5,
+     "can_dos": [
+      "music-composition-05-head-1",
+      "music-composition-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-010-6",
+   "name": "Storm, Calm, Storm Again",
+   "summary": "Make a three-part storm piece in which the storm comes back, using your voice, hands and things from the kitchen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the sounds",
+     "do": [
+      "Tap fingers for rain",
+      "Shake a sealed jar of rice for wind",
+      "Thump a pot with a wooden spoon for thunder",
+      "Hum one long note for the calm"
+     ]
+    },
+    {
+     "name": "Build the parts",
+     "do": [
+      "Count eight slow beats of storm",
+      "Make eight beats of calm that feel very different",
+      "Bring the same storm back"
+     ]
+    },
+    {
+     "name": "Give it edges",
+     "do": [
+      "Start with one raindrop",
+      "End with one last far-off thump",
+      "Draw three pictures to show the order"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Perform it from your pictures",
+      "Ask a listener which part came twice and how they could tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 10,
+     "can_dos": [
+      "music-composition-10-hands-1",
+      "music-composition-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-015-7",
+   "name": "Breakfast Talk in Rhythm",
+   "summary": "Catch the rhythm of things people really say, write it in notes and grow three of them into short melodies.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Collect a phrase a day, such as \"Where are my other shoes?\"",
+      "Say it naturally five times",
+      "Tap which words are strong"
+     ]
+    },
+    {
+     "name": "Write the rhythm",
+     "do": [
+      "Put strong words right after the bar line",
+      "Use a pickup note for a weak first word",
+      "Clap what you wrote and see if the words still fit"
+     ]
+    },
+    {
+     "name": "Add pitch",
+     "do": [
+      "Follow the way the voice rises and falls",
+      "Write the notes on a staff",
+      "Keep the rhythm unchanged"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Hand three rhythms to someone who reads music without the words",
+      "Have them clap",
+      "Let your family guess which phrase each one was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 15,
+     "can_dos": [
+      "music-composition-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-015-8",
+   "name": "Silent Composer, Honest Player",
+   "summary": "Hand your written tune to another player, say nothing while they read it, and fix the page until it sounds the way you meant.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare the page",
+     "do": [
+      "Copy your melody neatly",
+      "Check the clef, time signature, bar lines and the beats in every bar",
+      "Add a tempo word"
+     ]
+    },
+    {
+     "name": "Stay silent",
+     "do": [
+      "Give it to a teacher, friend or parent who reads music",
+      "Listen with a pencil",
+      "Circle each spot that differs from what you hear in your head"
+     ]
+    },
+    {
+     "name": "Find the cause",
+     "do": [
+      "Decide if the page was wrong, unclear or right after all",
+      "Fix a stem, a dot, an accidental or a rhythm"
+     ]
+    },
+    {
+     "name": "Test again",
+     "do": [
+      "Give the clean copy to a second reader",
+      "Count what still surprises you",
+      "Stop when the answer is none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 15,
+     "can_dos": [
+      "music-composition-15-heart-1",
+      "music-composition-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-6",
+   "name": "Four Bars Ask, Four Reply",
+   "summary": "Write an eight-bar period in which the second phrase begins like the first and then answers it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the question",
+     "do": [
+      "Compose four bars in one major key",
+      "Build them from a two-bar idea",
+      "Rest on the second or fifth note of the scale so that it hangs open"
+     ]
+    },
+    {
+     "name": "Write the answer",
+     "do": [
+      "Copy the first two bars",
+      "Change the last two so that they step down or up to the home note"
+     ]
+    },
+    {
+     "name": "Try three endings",
+     "do": [
+      "Write one that arrives too soon, one that arrives on a weak beat and one that lands on beat one",
+      "Play all three"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show a teacher where the phrases match and where they split",
+      "Have them hear the question alone and guess what comes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-hands-1",
+      "music-composition-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-7",
+   "name": "Middle Section, New Weather",
+   "summary": "Compose a sixteen- to twenty-four-bar ABA piece whose middle feels like another place and whose return feels earned.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make A",
+     "do": [
+      "Write eight bars with a clear tune and an ending on the home note",
+      "List its rhythm, range, loudness and touch"
+     ]
+    },
+    {
+     "name": "Make B",
+     "do": [
+      "Change at least three things on the list",
+      "Keep one small motive so the piece still belongs together",
+      "End B on a note that pulls back to A"
+     ]
+    },
+    {
+     "name": "Bring A home",
+     "do": [
+      "Write \"D.C. al Fine\" or a varied return",
+      "Add a two-bar ending if it stops too suddenly"
+     ]
+    },
+    {
+     "name": "Pass the ear test",
+     "do": [
+      "Play it for three people who raise a hand when B starts and when A returns",
+      "Revise any seam they missed",
+      "Tell a mentor how it would change as AB"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-hands-1",
+      "music-composition-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-8",
+   "name": "Five Moods, One Melody",
+   "summary": "Mark the same eight-bar melody five ways so that a player turns it into a march, a lullaby, a chase, a lament and a joke.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Copy it",
+     "do": [
+      "Write your melody five times with no markings",
+      "Name the mood at the top of each"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Give each a tempo word with a metronome number",
+      "Add dynamics and slurs or staccato dots",
+      "Place one accent or fermata where it matters"
+     ]
+    },
+    {
+     "name": "Choose the voice",
+     "do": [
+      "Pick an instrument and octave for each, such as low cello for the lament or high piccolo for the joke",
+      "Check the note range in a chart"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Give a player the five pages with the moods folded under",
+      "Have them guess each mood from how it plays",
+      "Remove any marking that did nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-9",
+   "name": "Thirty-Day Tune Sketchbook",
+   "summary": "Catch one musical idea a day for thirty days and use three of the oldest to start a new piece.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a staff notebook or recorder",
+      "Write the date and one word for each idea",
+      "Allow it to be two notes or a door squeak"
+     ]
+    },
+    {
+     "name": "Catch daily",
+     "do": [
+      "Sing, play or notate for five minutes",
+      "Never erase",
+      "Mark a star when something surprises you"
+     ]
+    },
+    {
+     "name": "Go back",
+     "do": [
+      "Read the whole book on days 10 and 20",
+      "Turn an old idea upside down, slow it to half speed or move it to a new key"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose three from the first two weeks",
+      "Join two of them into the opening eight bars of a piece",
+      "Show a teacher the page where each began"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-10",
+   "name": "Commissioned by Grandma",
+   "summary": "Take a small commission from a relative, write a one-page piece to their request and deliver a clean copy they can keep.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask what it is for, how it should feel, who will play it and how long it should be",
+      "Repeat the answers back"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Compose it in AB or ABA form",
+      "Choose a tempo, dynamics and instrument that match two exact words they used"
+     ]
+    },
+    {
+     "name": "Show a sketch",
+     "do": [
+      "Play the first eight bars",
+      "Ask what feels right and what does not",
+      "Change something real"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Write a neat score with title, dedication, composer and date",
+      "Perform it",
+      "Ask which bar sounded most like their request"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-hands-2",
+      "music-composition-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-020-11",
+   "name": "Form Spotting From Row Three",
+   "summary": "Go to a student recital with a parent and map the form of three pieces by ear as they are played.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice first",
+     "do": [
+      "Listen at home to a minuet with its trio",
+      "Raise a finger at each new section",
+      "Write A or B with a tiny drawing of how it sounds"
+     ]
+    },
+    {
+     "name": "Listen live",
+     "do": [
+      "Take a pencil and one card for each piece",
+      "Mark where a phrase seems to ask and where it answers",
+      "Stay quiet until the clapping"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask the teacher or a player afterward to see the score with your parent there",
+      "Correct the letters",
+      "Note the clue that fooled you"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose the form that surprised you",
+      "Write four bars that could open a piece in that form",
+      "Explain AB and ABA to someone who missed the recital"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 20,
+     "can_dos": [
+      "music-composition-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-025-6",
+   "name": "Three Tunes, Same Eight Chords",
+   "summary": "Write three different melodies over one eight-bar chord pattern and prove that the strong beats fit every chord.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the pattern",
+     "do": [
+      "Write I, IV, I, V, I, IV, V, I in a key you choose, one chord a bar in 4/4",
+      "Spell the three notes of each chord above it"
+     ]
+    },
+    {
+     "name": "Write three",
+     "do": [
+      "Make one mostly steps, one with long notes and one full of eighth notes",
+      "Put a chord note on beats 1 and 3"
+     ]
+    },
+    {
+     "name": "Add spice",
+     "do": [
+      "Use passing and neighbor notes on weak beats",
+      "Mark each one",
+      "Try one leaning note on a strong beat that resolves by step"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a teacher play only the chords while you sing or play each tune",
+      "Circle any clash and say whether you meant it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 25,
+     "can_dos": [
+      "music-composition-25-hands-1",
+      "music-composition-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-050-5",
+   "name": "Chorale, Then the Rule Breaker",
+   "summary": "Harmonize a chorale tune in four strict parts, then show where a composer you admire broke the same rules and got away with it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Harmonize",
+     "do": [
+      "Set a public-domain tune for SATB",
+      "Keep every voice in range, with no more than an octave between neighbors above the bass",
+      "Prepare and resolve each seventh"
+     ]
+    },
+    {
+     "name": "Police it",
+     "do": [
+      "Check every pair of voices for parallel fifths and octaves",
+      "Look for crossed voices, doubled leading tones and leaps nobody could sing",
+      "Fix each one"
+     ]
+    },
+    {
+     "name": "Find the outlaw",
+     "do": [
+      "Choose a passage such as Debussy's parallel chords in \"La cathédrale engloutie\"",
+      "Analyze its harmony, form and scoring",
+      "Name the effect gained"
+     ]
+    },
+    {
+     "name": "Defend both",
+     "do": [
+      "Write four bars that break one rule for that reason",
+      "Play them beside your strict version",
+      "Explain the difference to a theory teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 50,
+     "can_dos": [
+      "music-composition-50-head-1",
+      "music-composition-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-050-6",
+   "name": "Set a Poem, Bend No Words",
+   "summary": "Set a public-domain poem for voice and piano so that a stranger hears every word and the sense of every line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Speak it",
+     "do": [
+      "Read the poem aloud ten times",
+      "Mark stresses, breaths, the turn in thought and the most important word in each stanza"
+     ]
+    },
+    {
+     "name": "Draft the rhythm",
+     "do": [
+      "Write the words in rhythm before any pitch",
+      "Put stressed syllables on strong beats or longer notes",
+      "Keep small words such as \"the\" short"
+     ]
+    },
+    {
+     "name": "Give the piano a job",
+     "do": [
+      "Choose a figure that paints the mood and not each noun",
+      "Decide between strophic and through-composed",
+      "Save the highest note for the key word"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a singer perform it for listeners who have not seen the text",
+      "Ask them to write the words they heard",
+      "Rewrite each line they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 50,
+     "can_dos": [
+      "music-composition-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-050-7",
+   "name": "From Reading to Red Pen",
+   "summary": "Arrange a piece for your school ensemble, choir or band, rehearse it, and enter it in a young composer reading or festival.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Clear and plan",
+     "do": [
+      "Choose public-domain music or get written permission",
+      "Ask the director for the real players, ranges and time limit",
+      "Plan the climax and the color of each section"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Give the tune to at least three sections",
+      "Double weak parts",
+      "Write rests so that lips and ears recover",
+      "Proof every transposed part"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Work with the director in the room",
+      "Hear one run before stopping",
+      "Write each problem as notes, balance or page",
+      "Hand out corrected parts"
+     ]
+    },
+    {
+     "name": "Submit and grow",
+     "do": [
+      "Send it in with a parent's agreement if you are a minor",
+      "List each judge's or player's comment",
+      "Begin the next piece by solving the one that came up most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 50,
+     "can_dos": [
+      "music-composition-50-hands-1",
+      "music-composition-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-6",
+   "name": "Fux to Fifth Species",
+   "summary": "Work through all five species of two-voice counterpoint and on to a short tonal invention, correcting your own errors before anyone else does.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Climb the species",
+     "do": [
+      "Write above and below the same cantus firmus",
+      "Do note against note, two to one, four to one, suspensions and then florid lines"
+     ]
+    },
+    {
+     "name": "Check like an editor",
+     "do": [
+      "List the interval under every note",
+      "Hunt for parallel and hidden perfect intervals, unprepared dissonance and lines with no single high point"
+     ]
+    },
+    {
+     "name": "Turn tonal",
+     "do": [
+      "Write a two-voice subject and answer",
+      "Test invertible counterpoint at the octave",
+      "Watch how a fifth becomes a fourth"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Sing one voice while playing the other in two exercises",
+      "Submit an eight- to sixteen-bar invention to your teacher with a list of every rule you bent and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-7",
+   "name": "Webern's Row Cut in Fours",
+   "summary": "Analyze the first movement of Webern's Concerto, Op. 24, and compose a page that uses its method but not its sound.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the row",
+     "do": [
+      "Identify the twelve notes",
+      "Split them into four trichords",
+      "Show that each is a form of the same small cell"
+     ]
+    },
+    {
+     "name": "Map it",
+     "do": [
+      "Build the matrix",
+      "Label row forms through the opening pages",
+      "Note how instrument, register, rhythm and dynamics set off each cell"
+     ]
+    },
+    {
+     "name": "Listen for what matters",
+     "do": [
+      "Mark symmetry, silence and pace by ear",
+      "Write which row relations you can hear and which only the eye finds"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Compose sixteen bars from your own three-note cell for three instruments",
+      "Explain to a seminar which decisions the cell made and which you made"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-8",
+   "name": "Orchestrate Pictures Before Ravel Tells You",
+   "summary": "Score a movement of Mussorgsky's piano suite \"Pictures at an Exhibition\" for full orchestra, then compare your page with Ravel's.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan from the piano",
+     "do": [
+      "Mark foreground, middle and background",
+      "Choose colors for each phrase",
+      "Decide what the sustain pedal must become"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Check each range and dynamic register",
+      "Double for color and not for safety",
+      "Give brass and winds breath",
+      "Keep the bass clear below the staff"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open Ravel's score only when yours is complete",
+      "List five places where his solution differs",
+      "Decide which of yours you would keep"
+     ]
+    },
+    {
+     "name": "Hear it",
+     "do": [
+      "Get a reading or build a careful mockup",
+      "Name each line that disappeared",
+      "Rescore those bars and show both versions to your teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-9",
+   "name": "What the Mockup Hides",
+   "summary": "Take one machine-made mockup or AI orchestration suggestion and list every way it would mislead you about living players.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Render a passage with a low flute solo, fast tremolo, loud brass and a long wind line",
+      "Or ask a tool to orchestrate eight bars of your sketch"
+     ]
+    },
+    {
+     "name": "Hunt the lies",
+     "do": [
+      "Check balance, breath, tuning and register strength",
+      "Check bow direction, mute changes and the time needed to switch instruments"
+     ]
+    },
+    {
+     "name": "Test with people",
+     "do": [
+      "Ask two players to try their hardest bars",
+      "Compare the recording with the mockup",
+      "Write what each player said"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Fix the score and not just the mix",
+      "Make a one-page checklist of mockup traps",
+      "Present before and after versions to your seminar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-10",
+   "name": "Eight Minutes With an Orchestra",
+   "summary": "Get the most out of a short student orchestra reading, from a proofread folder of parts to a revised score within a week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare the folder",
+     "do": [
+      "Proof every part against the score",
+      "Check page turns, cues and transpositions",
+      "Bind it as the librarian asks",
+      "Write the conductor a half-page of priorities"
+     ]
+    },
+    {
+     "name": "Study the risk",
+     "do": [
+      "Mark three passages whose balance you doubt",
+      "Write an alternative scoring in each",
+      "Decide what you will give up if time runs out"
+     ]
+    },
+    {
+     "name": "In the room",
+     "do": [
+      "Sit with the score and a pencil",
+      "Answer questions by bar number",
+      "Speak to the players through the conductor",
+      "Record with permission"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Listen three times for one thing at a time: balance, rhythm and shape",
+      "Change the score",
+      "Send the parts librarian the errata and show your teacher the reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-070-11",
+   "name": "Critique by the Bar Number",
+   "summary": "Give and take composition critique for a term in which no comment is allowed without a bar, a choice and an effect.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Write \"In bar __, the __ makes me hear __\"",
+      "Add one question about intent",
+      "Leave out advice until the composer asks for it"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Study a colleague's score before the session",
+      "Offer three observations, including one thing to protect",
+      "Try their hardest passage at the piano"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Present your own draft",
+      "Write every comment",
+      "Repeat the hardest one back before answering",
+      "Wait two days before changing anything"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "At the end of term match your revisions to the comments that caused them",
+      "Tell each colleague which one changed your piece",
+      "Have the teacher review your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 70,
+     "can_dos": [
+      "music-composition-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-6",
+   "name": "Register a Song With an AI Verse",
+   "summary": "Prepare a truthful copyright registration for one song that contains some AI-made material, ready for an adviser to check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the work",
+     "do": [
+      "Separate the composition from the sound recording",
+      "List each author",
+      "Mark exactly what a tool generated and what you wrote, chose or rearranged"
+     ]
+    },
+    {
+     "name": "Read the rule",
+     "do": [
+      "Get the Copyright Office's current guidance on human authorship and disclosure",
+      "Note what must be disclaimed and why"
+     ]
+    },
+    {
+     "name": "Fill it in",
+     "do": [
+      "Draft the application with title, authors, dates, publication status and deposit copy",
+      "Write the limitation of claim in plain words"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Have a music business teacher or lawyer question each entry",
+      "Explain what registration adds beyond the protection you already had"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-7",
+   "name": "Follow One Dollar of Royalty",
+   "summary": "Trace the income from one co-written song to every person owed and get the split agreement signed on paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the streams",
+     "do": [
+      "Map performance, mechanical, synchronization and sound recording income",
+      "Write who collects each, from a performing rights organization to a distributor"
+     ]
+    },
+    {
+     "name": "Agree on shares",
+     "do": [
+      "Meet your co-writers before release",
+      "Settle the writer and publisher shares",
+      "Write names, identifiers and percentages that add up to 100, with a parent or guardian signing for anyone under 18"
+     ]
+    },
+    {
+     "name": "Run the sums",
+     "do": [
+      "Use a sample statement",
+      "Split one amount among two writers, a publisher and a performer",
+      "Check it to the cent"
+     ]
+    },
+    {
+     "name": "Be examined",
+     "do": [
+      "Have a teacher change one fact, such as a sample or a third writer",
+      "Redo the split",
+      "Explain what happens to money when a work is registered wrongly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-head-1",
+      "music-composition-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-8",
+   "name": "Recital on Your Own Clock",
+   "summary": "Produce a recital of your own works in several settings, from the first player's yes to the archived recording.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Program it",
+     "do": [
+      "Choose works for at least three settings",
+      "Balance length, changeovers and energy",
+      "Keep one short piece that could be dropped"
+     ]
+    },
+    {
+     "name": "Build the calendar",
+     "do": [
+      "Set dates for scores, parts, rehearsals, hall, tuning, lighting, recording and program notes",
+      "Put parts in players' hands at least four weeks ahead"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Hold a tech rehearsal with a stage plot",
+      "Name a stage manager",
+      "Attend rehearsals to answer questions and then trust the players"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Pay or thank everyone as agreed",
+      "File recordings, permissions and final scores",
+      "Compare the calendar with what really happened for your adviser"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-9",
+   "name": "Client Wants It Lighter",
+   "summary": "Deliver a commissioned piece, song or media cue to a real brief and handle two rounds of revision without losing the music.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pin down the brief",
+     "do": [
+      "Write the purpose, length, forces, references, deadline, fee, number of revisions and who owns what",
+      "Have both sides sign, after advice if money is involved and with a parent or guardian signing for anyone under 18"
+     ]
+    },
+    {
+     "name": "Sketch early",
+     "do": [
+      "Send a one-minute sketch with one question",
+      "Translate vague words such as \"lighter\" into tempo, register, density or harmony and check your guess"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Number the versions",
+      "Make the change asked for before arguing",
+      "Offer an alternative when a note would break the piece"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over score, parts, mix or stems in the exact format",
+      "Get written acceptance",
+      "Ask the client what almost made them unhappy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-10",
+   "name": "License Desk for Classmates",
+   "summary": "Run a help desk where fellow student musicians bring one rights problem and leave with the right document and question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect plain samples of a split sheet, mechanical license request, synchronization license and work-for-hire clause",
+      "Mark the word in each that costs people most"
+     ]
+    },
+    {
+     "name": "Learn the limit",
+     "do": [
+      "Ask a music business teacher or lawyer which questions you may answer as a student and which go to a professional",
+      "Post that line on the desk"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Sort each case into composition, recording, performance or picture use",
+      "Show the form",
+      "Let the person fill in their own shares"
+     ]
+    },
+    {
+     "name": "Learn from it",
+     "do": [
+      "Log the problems with no names",
+      "Find the most common mistake",
+      "Turn it into a ten-minute lesson for the department"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-head-1",
+      "music-composition-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-composition-080-11",
+   "name": "Cue a Week, Twelve Weeks",
+   "summary": "Write, produce and deliver one finished minute of music every week for twelve weeks, each to a different brief.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect the briefs",
+     "do": [
+      "Have classmates or a teacher write twelve, such as a tense hallway, a school choir encore or a dance in seven",
+      "Seal them and open one each week"
+     ]
+    },
+    {
+     "name": "Work to the clock",
+     "do": [
+      "Spend an hour on ideas, set the form, then write, mix and deliver by the same time each week",
+      "Send it even when you are not pleased"
+     ]
+    },
+    {
+     "name": "Get one note",
+     "do": [
+      "Ask a listener or teacher for a single change",
+      "Make it within a day",
+      "Record what you misjudged about time"
+     ]
+    },
+    {
+     "name": "Curate",
+     "do": [
+      "Choose the best three",
+      "Expand one into a full piece",
+      "Show your adviser how your hours moved from fixing to composing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-composition",
+     "rung": 80,
+     "can_dos": [
+      "music-composition-80-hands-2",
+      "music-composition-80-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

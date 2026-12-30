@@ -1,0 +1,862 @@
+{
+ "ladder": "civil-air-patrol-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-1",
+   "name": "Visit a Cadet Meeting",
+   "summary": "The learner visits a local cadet program with a parent before joining.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find a meeting",
+      "Write questions about time, cost and safety rules"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Watch a full meeting",
+      "Talk with a cadet and an adult leader"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say what drew you in",
+      "Say what worries you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-2",
+   "name": "Uniform and Drill Basics",
+   "summary": "The new cadet learns to wear the uniform correctly and follow drill commands.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Study the current guide",
+      "Check each part of the uniform",
+      "Work on three commands a week with someone calling them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask a senior cadet to inspect you",
+      "Fix what they find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-3",
+   "name": "First Aerospace Lesson",
+   "summary": "The cadet studies one flight topic and shows it with a simple model.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Choose a topic from the cadet lessons",
+      "Learn five new words"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make a model that shows the idea",
+      "Test it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Teach another cadet",
+      "Answer a question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-4",
+   "name": "Fitness Baseline and Plan",
+   "summary": "The cadet finds a starting point and builds fitness steadily.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure and plan",
+     "do": [
+      "Try the program's fitness activities after warming up",
+      "Write results",
+      "Set three easy practice days a week with a parent"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Measure again after a month",
+      "Keep what worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-5",
+   "name": "First Award Checklist",
+   "summary": "The cadet tracks and finishes each step toward the first milestone award.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Copy the current requirements",
+      "Mark what is done"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Finish one step a week",
+      "Ask for help early"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Meet a leader before the test",
+      "Practice weak topics"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-leadership-phase-1",
+   "name": "Lead a Small Group of Cadets",
+   "summary": "The cadet leads a small group and helps every member improve.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Learn each person's goal",
+      "Agree on standards"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Prepare before every meeting",
+      "Praise good work"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask an officer for feedback",
+      "Change one habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "leadership-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-leadership-phase-2",
+   "name": "Teach a Drill Lesson",
+   "summary": "The cadet teaches one movement so newer cadets can do it well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and teach",
+     "do": [
+      "Break it into parts",
+      "Practice your commands",
+      "Show, practice and correct kindly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Watch the group do it alone",
+      "Write what to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "leadership-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-leadership-phase-4",
+   "name": "Aerospace Project for the Unit",
+   "summary": "The cadet leads a hands-on flight or space project for others.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a project with an adult leader",
+      "Test it first with that leader beside you, with no rocket motors or flames"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Give everyone a real job",
+      "Explain the science"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Record results",
+      "Tell what failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "leadership-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-leadership-phase-5",
+   "name": "Milestone Award Readiness",
+   "summary": "The cadet prepares for the exams and fitness check for the second milestone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Confirm the current requirements",
+      "Find gaps"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Study two topics a week",
+      "Train steadily"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Take a practice test",
+      "Review misses before the real one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "leadership-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-1",
+   "name": "Plan a Unit Activity",
+   "summary": "The cadet officer plans an activity from idea to review.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan and lead",
+     "do": [
+      "Set a purpose, budget and safety plan with an adult leader",
+      "Give jobs to others",
+      "Check progress"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare the plan with what happened",
+      "Write advice for the next leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-2",
+   "name": "Mentor a New Sergeant",
+   "summary": "The cadet officer helps a younger leader grow.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask and coach",
+     "do": [
+      "Learn what they find hard",
+      "Watch them lead",
+      "Give one strength and one fix"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Let them run a meeting",
+      "Talk afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-3",
+   "name": "Officer Briefing Practice",
+   "summary": "The cadet officer practices short, clear briefings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a topic",
+      "State the main point first"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give it in five minutes",
+      "Take questions"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Watch a recording",
+      "Try it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-4",
+   "name": "Explore an Aviation Career",
+   "summary": "The cadet officer meets people in aviation or space work and compares paths.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange and ask",
+     "do": [
+      "Set up two talks through a parent or leader",
+      "Learn about training, cost and an ordinary day"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write a next step for one path",
+      "Thank both people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-5",
+   "name": "Leadership Paper and Talk",
+   "summary": "The cadet officer writes and presents a view on a real leadership problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read three sources",
+      "Include one you disagree with"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a clear claim",
+      "Support it with examples"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Speak to the unit",
+      "Answer hard questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-1",
+   "name": "Lead a Large Event",
+   "summary": "The senior cadet leads other leaders through a camp, course or competition.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Choose a team",
+      "Agree goals, with adult leaders there throughout and in charge of safety"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Meet regularly",
+      "Solve problems without taking over"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give honest results to adult leaders",
+      "Suggest two changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-2",
+   "name": "Prepare for the Highest Award",
+   "summary": "The senior cadet trains for the program's hardest exams and fitness test.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Make a yearlong schedule",
+      "Include rest"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Study and exercise steadily",
+      "Test yourself monthly"
+     ]
+    },
+    {
+     "name": "Attempt",
+     "do": [
+      "When ready, take all four parts, generally on the same day",
+      "Learn from a miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-3",
+   "name": "Fix a Unit Problem",
+   "summary": "The senior cadet studies a problem such as retention and leads a solution.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find and try",
+     "do": [
+      "Ask cadets and leaders",
+      "Look at records with permission",
+      "Test one change for two months"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare results",
+      "Hand over the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-4",
+   "name": "Staff Skills Seminar",
+   "summary": "The senior cadet teaches planning and teamwork to younger leaders.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose three skills",
+      "Write a realistic case"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let small teams solve it",
+      "Ask why they chose that way"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Check in after a month",
+      "Help one leader apply it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-5",
+   "name": "Weekly Leadership Reflection",
+   "summary": "The senior cadet studies their own choices as a leader.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write and ask",
+     "do": [
+      "Record one decision each week",
+      "Get another person's view of it"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Choose one thing to try next week",
+      "Note the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-learning-phase-6",
+   "name": "Seven Minutes on the Cadet Oath",
+   "summary": "Learn the Cadet Oath, the core values and the chain of command well enough to explain each line to your family in your own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Use the current cadet handbook with your parent",
+      "Copy the oath",
+      "Underline words such as \"actively\" and \"obey\" and say what each asks of you"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a chain of command from you to the squadron commander with titles and not private phone numbers",
+      "Say what you would take to each person"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Match each core value to one thing you did at home or school this week",
+      "Name one you fell short on"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Recite from memory, then take five questions from a parent",
+      "Ask a cadet leader at the next meeting to check the chain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "learning-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-leadership-phase-6",
+   "name": "Feedback Notebook for a Flight Sergeant",
+   "summary": "Lead the same small group of cadets through a season by giving each one written, specific feedback tied to a standard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With the squadron's adult leader, agree on who is in your group and what you may write",
+      "Decide where it is kept"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Note one behavior per cadet each meeting, such as \"called the count late on column left\"",
+      "Leave out personality and rumors"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Use praise in public and correction in private within sight of an adult",
+      "Ask the cadet to choose the next step",
+      "Help them practice it"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare early and late notes",
+      "Show the adult leader who improved and which cadet you handled badly at first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "leadership-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-command-phase-6",
+   "name": "Aerospace Current Event Debate",
+   "summary": "Research one real question in air or space policy and run a structured debate that makes cadets argue from sources.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With an adult senior member, pick a question with evidence on both sides, such as whether small drones should fly beyond sight without a waiver",
+      "Write it so either side could win"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Collect two official, one technical and one opposing source",
+      "Write strongest claims and unknowns for both sides"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Brief speaking order and times",
+      "Assign sides by draw",
+      "Stop personal remarks at once",
+      "Have cadets cite who said what"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Poll the room before and after for reasons and not only votes",
+      "Give the senior member a one-page note on what evidence moved people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "command-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-executive-phase-6",
+   "name": "Staff Study on Cadet Retention",
+   "summary": "Produce a commander-ready staff study on why cadets leave or stay, with counts, options and one recommendation.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Get the commander's question and limits",
+      "Ask for attendance numbers without names",
+      "Define what counts as leaving"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Chart retention at three, six and twelve months",
+      "With an adult, survey current members and ask former ones only through their parents"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write three options with cost, staff hours, risk and how you would know they worked",
+      "Include doing nothing"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Give a two-page paper and ten-minute talk",
+      "Answer the commander's hardest objection",
+      "Plan a ninety-day test with a named officer in charge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "executive-phase",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-air-patrol-service-adult-member-service-6",
+   "name": "Cadet Protection Scenario Table",
+   "summary": "Work through eight cadet-supervision situations with another senior member and check each answer against the current regulation.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Complete the required protection training first",
+      "Bring the current rule and reporting contacts, not an old slide"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Take cases such as a cadet asking for a ride alone, a private message at night, rough hazing \"as tradition\" or a bruise a cadet explains away",
+      "Answer alone before you compare"
+     ]
+    },
+    {
+     "name": "Cite",
+     "do": [
+      "Write act now, who is told, what is written and what you must not investigate",
+      "Include the legal duty to report where you live"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Have the unit's responsible officer review the eight",
+      "Fix any that kept a concern inside the unit",
+      "Set your own rule for texts and rides"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-air-patrol-service",
+     "rung": "adult-member-service",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

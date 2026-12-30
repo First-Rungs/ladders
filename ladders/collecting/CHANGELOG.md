@@ -1,5 +1,9 @@
 # Changelog — Collecting
 
+## 1.0.1 (28 Dec 2026)
+
+- Credential mapping: the Coin Collecting merit badge moves from rung 4 to 2, because it asks for coin terms, storage and sets of coins, not an exhibit or trading. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 
 - First version, four named rungs: Focus and First Finds; Care and Identification; Records and Research; and Exhibit and Trade. Drafted with AI by parallel drafting thread 05; status draft until a coin or stamp club leader, a museum educator or a merit badge counselor reviews it.

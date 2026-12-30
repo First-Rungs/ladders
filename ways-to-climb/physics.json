@@ -1,0 +1,337 @@
+{
+ "ladder": "physics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-physics-000-2",
+   "name": "Shadow Puppet Theater",
+   "summary": "The learner makes a sheet-and-flashlight theater and learns to make a toy's shadow grow into a giant and shrink to a mouse by moving it nearer and farther from the light. It ends with a short shadow show for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the theater",
+     "do": [
+      "With a grown-up, hang a pale sheet or tape paper on a wall",
+      "Set a flashlight on a table pointing at it and turn off the room lights"
+     ]
+    },
+    {
+     "name": "Grow and shrink",
+     "do": [
+      "Hold a toy between the flashlight and the wall and watch its shadow",
+      "Move the toy close to the flashlight and see the shadow grow",
+      "Move it close to the wall and see the shadow shrink"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Make up a short story where a toy turns into a giant and back again",
+      "Perform it for the family",
+      "Tell the audience how you made the shadow big and small"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "technical-theater",
+     "rung": 0,
+     "can_dos": [
+      "technical-theater-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-000-4",
+   "name": "Tumble Tower Weeks",
+   "summary": "For a few weeks the learner builds a block tower or ramp most days, and each time it falls they change one thing and try again. A grown-up snaps a photo of each try, and it ends with a photo wall of the tallest and steadiest builds.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start building",
+     "do": [
+      "Pick a spot and a box of blocks for your build corner",
+      "Build the tallest tower you can and count the blocks"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "When it falls, say what you will change: a wider bottom, bigger blocks or slower stacking",
+      "Try again with that one change",
+      "Keep building most days for a few weeks"
+     ]
+    },
+    {
+     "name": "Show the wall",
+     "do": [
+      "Help a grown-up stick the photos up in order",
+      "Show the family your best tower and tell them what change made it stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-010-2",
+   "name": "Build a Box Guitar",
+   "summary": "The learner makes sounds by making things vibrate, a ruler over a table edge and rubber bands, then builds a playable box guitar. It ends with a short tune and a demonstration that stopping the vibration stops the sound.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the vibration",
+     "do": [
+      "Hold a ruler over a table edge, flick it and listen",
+      "Slide it in and out and hear the sound change",
+      "Touch it to stop it and notice the sound stops too"
+     ]
+    },
+    {
+     "name": "Build the guitar",
+     "do": [
+      "With a grown-up, stretch four rubber bands of different thickness around an open box, keeping faces back",
+      "With the grown-up, slide a pencil under the bands as a bridge, still keeping faces back"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Play a short tune for the family, keeping your face back from the bands",
+      "Show that a band you can see shaking is making the sound",
+      "Press a finger on a band to stop it and show the sound stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 10,
+     "can_dos": [
+      "physics-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-010-4",
+   "name": "Side Push Mini Golf",
+   "summary": "The learner learns that a push or a pull changes how something moves, then builds a tabletop mini golf hole where a rolling ball must be pushed from the side to reach the cup. They show they have it by predicting where the ball will go before each side push.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test pushes and pulls",
+     "do": [
+      "Roll a ball and push it gently from the side with a ruler",
+      "Draw arrows showing which way it was going and which way it went after",
+      "Pull a toy car on a string and say how the pull changed its path"
+     ]
+    },
+    {
+     "name": "Build the hole",
+     "do": [
+      "Make a cup from a paper cup on its side at one end of a table",
+      "Set up a starting line where a straight roll misses the cup"
+     ]
+    },
+    {
+     "name": "Pass the challenge",
+     "do": [
+      "Before each roll, say where the side push will send the ball",
+      "Have a family member roll it while you push from the side",
+      "Explain why a push from the side makes the ball turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 10,
+     "can_dos": [
+      "physics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-000-6",
+   "name": "Roll Slide or Stay Board",
+   "summary": "Test five toys on a tilted board and sort them into roll, slide and stay piles after guessing each one first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Prop one end of a wide board on two thick books",
+      "Choose five things bigger than your child's fist, such as a ball, a toy truck, a wooden block, a sock and a beanbag"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Guess and let go",
+     "do": [
+      "Point to roll, slide or stay before each turn",
+      "Set the toy at the top and take your hand away",
+      "Watch where it stops"
+     ]
+    },
+    {
+     "name": "Sort and say",
+     "do": [
+      "Put it in the pile that matches",
+      "Tell your grown-up if you guessed right",
+      "Turn the truck on its side and see if it changes piles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-000-7",
+   "name": "Tiny Push Mighty Push Lane",
+   "summary": "Play a pushing game on a floor lane for a week and show with words or your body what a gentle push and a hard push do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the lane",
+     "do": [
+      "Lay two strips of tape on the floor with a pillow at the far end",
+      "Clear away anything that could be knocked over"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Roll a big ball with one gentle push",
+      "Roll it again with a hard push",
+      "Put a stuffed animal where it stopped each time"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Say or act out faster, slower, farther and stop",
+      "Push so it stops just at the pillow",
+      "Show another person which push you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-000-8",
+   "name": "Ramp Doctor Fix One Thing",
+   "summary": "Rebuild a block ramp that fails, changing only one thing each time, until a toy car makes it all the way down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Lean a flat board or stiff cardboard on a stack of blocks",
+      "Roll a car and watch where it crashes, tips or gets stuck"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Pick the height, the wobbly block or the bump at the bottom",
+      "Fix only that and roll the same car again",
+      "Say \"I'll try again\" when it falls"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Run the car down three times in a row",
+      "Point to the thing that fixed it",
+      "Draw the ramp that worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-heart-1",
+      "physics-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physics-000-9",
+   "name": "Red Dot Leave It Walk",
+   "summary": "Walk through your home with a grown-up and spot the sockets, plugs, magnets and battery things that children leave alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Keep your child at your side for the whole walk",
+      "Keep loose button batteries and small magnets locked away and use a picture of each",
+      "Stick big paper dots near outlets, out of little hands' reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Spot",
+     "do": [
+      "Point from one step back",
+      "Say \"that's a grown-up thing\"",
+      "Put your hands behind your back while your grown-up names it"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Act out finding a tiny shiny battery by calling \"come look\" and not touching",
+      "Tell a stuffed animal which things to leave alone",
+      "Do the walk again and find one your grown-up skipped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physics",
+     "rung": 0,
+     "can_dos": [
+      "physics-00-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

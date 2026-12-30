@@ -1,0 +1,1344 @@
+{
+ "ladder": "forestry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-forestry-030-5",
+   "name": "Four Cuts, Four Futures",
+   "summary": "The learner draws what a forest looks like years after different kinds of cutting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and draw",
+     "do": [
+      "Use a state forestry source",
+      "Show the day after, ten years and forty years"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Say who or what gains from each",
+      "Name one loss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 30,
+     "can_dos": [
+      "forestry-30-head-2",
+      "forestry-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-010-2",
+   "name": "Young Tree Growth Chart",
+   "summary": "For one growing season the learner looks after a young tree, watering and checking it without being reminded and measuring its height and trunk every few weeks. At the end there is a chart of both measurements across the season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a young tree you can reach every week, in a pot, a yard or a shared space where you have permission",
+      "Draw a chart with columns for date, height and distance around the trunk",
+      "Mark the trunk measuring spot with a loose loop of soft string so you measure the same place each time",
+      "Set your own reminder, such as a note on your door, so no one has to remind you"
+     ]
+    },
+    {
+     "name": "Care and measure",
+     "do": [
+      "Check the soil each week and water slowly at the base when it is dry",
+      "Look for trouble each visit: wilting, chewed bark, broken stems, weeds crowding it",
+      "Every three weeks, measure the height from the soil to the top bud and the distance around the trunk, and write both on the chart"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Work out how much the tree grew in height and around the trunk",
+      "Ask a parent to confirm you kept it up without reminders",
+      "Show the chart to the family and tell them what you noticed about when it grew fastest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 10,
+     "can_dos": [
+      "forestry-10-hands-2",
+      "forestry-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-010-5",
+   "name": "Tree Nursery Visit",
+   "summary": "The learner visits a tree nursery or the tree section of a garden center with an adult, asks the staff how they keep young trees alive, and with permission measures the height and trunk of three young trees of different ages. They come home with notes, a measurement chart and a list of what a young tree needs in its first years.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Write three questions, such as how often young trees are watered and how they are kept safe from mowers and animals",
+      "Pack a tape measure, a notebook and water"
+     ]
+    },
+    {
+     "name": "Visit and ask",
+     "do": [
+      "Stay beside the adult in the car park and keep clear of carts, trucks and forklifts",
+      "Ask a staff member your questions and write down the answers",
+      "Look at how the young trees are potted, staked, shaded and watered"
+     ]
+    },
+    {
+     "name": "Measure and explain",
+     "do": [
+      "With permission, measure the height and the distance around the trunk of three young trees of different ages",
+      "Back home, make a chart of your measurements and a list of what a young tree needs",
+      "Explain the list to a grown-up, using what the staff told you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 10,
+     "can_dos": [
+      "forestry-10-head-1",
+      "forestry-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-010-6",
+   "name": "Mulch Ring, Not a Volcano",
+   "summary": "You rescue a young tree in a yard or school ground by giving it a proper mulch ring and a mower-proof edge with an adult.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the owner's permission",
+      "Look for mower scars, a buried trunk, a tight tie and grass right up to the bark"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Pull grass by hand in a circle about three feet wide",
+      "Uncover the flare where the trunk widens into roots"
+     ]
+    },
+    {
+     "name": "Mulch",
+     "do": [
+      "Spread wood chips two to four inches deep",
+      "Leave a bare gap around the trunk so bark stays dry"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Show the owner how to check soil two inches down before watering",
+      "Come back in two weeks and fix what has shifted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 10,
+     "can_dos": [
+      "forestry-10-head-1",
+      "forestry-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-010-7",
+   "name": "Right Tree, Right Spot Survey",
+   "summary": "You choose the best place for one new tree by measuring what it will need in thirty years and defend the spot to an adult.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look it up",
+     "do": [
+      "Find the full height, spread and light needs of one species in a nursery or Extension guide",
+      "Draw its grown crown to scale"
+     ]
+    },
+    {
+     "name": "Survey",
+     "do": [
+      "Measure from walls, wires, paths and other trees",
+      "Watch the spot for sun morning, noon and late"
+     ]
+    },
+    {
+     "name": "Test soil",
+     "do": [
+      "Have an adult call 811 or the local line-locating service and wait for the marks before any digging",
+      "With permission dig a small hole, fill it with water twice and time the second drain"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Reject two spots with a reason each",
+      "Show the winner on a sketch with every measurement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 10,
+     "can_dos": [
+      "forestry-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-020-6",
+   "name": "Match the Ring Strips",
+   "summary": "You make paper strips of tree rings and slide them until they overlap, building a timeline longer than any one tree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Study a slice or a clear photo",
+      "Mark bark, cambium, sapwood, heartwood and the pale and dark part of one year's ring"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Copy the wide and narrow pattern of three cores onto strips",
+      "Start one from a tree cut years earlier"
+     ]
+    },
+    {
+     "name": "Slide",
+     "do": [
+      "Match a run of at least eight rings",
+      "Tape the timeline and date the oldest ring"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare narrow years with a local drought record",
+      "Say why one narrow ring could also come from insects or crowding"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 20,
+     "can_dos": [
+      "forestry-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-020-7",
+   "name": "Burned Field to Tall Forest",
+   "summary": "You visit three places of different ages with an adult and work out the order in which local plants take over cleared land.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask Extension or a park which trees come first near you",
+      "Find an unmown edge, a young thicket and older woods with trails"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Lay a hoop or string circle beside the trail at each",
+      "Count grasses, shrubs, seedlings and big trees"
+     ]
+    },
+    {
+     "name": "Look down",
+     "do": [
+      "See whether the seedlings match the tall trees above",
+      "Guess who takes over next"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draw the place at 1, 10, 40 and 100 years after a fire, storm or harvest",
+      "Write what could reset the clock"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 20,
+     "can_dos": [
+      "forestry-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-020-8",
+   "name": "Forest to Faucet Map",
+   "summary": "You trace your tap water back to its source and mark how much forest stands between the rain and your glass.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "With an adult read your water supplier's yearly report",
+      "Mark the well, river or reservoir on a map"
+     ]
+    },
+    {
+     "name": "Draw the watershed",
+     "do": [
+      "Follow ridges on a topographic map to outline the land that drains there",
+      "Shade forest, farm and pavement"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Pour the same water over a tray of leaves and soil and a tray of bare soil, both tilted",
+      "Compare speed and muddiness"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Name four other things that forest gives, such as wood, wildlife homes, carbon stored and trails",
+      "Explain your map at dinner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 20,
+     "can_dos": [
+      "forestry-20-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-020-9",
+   "name": "Wildfire Cause Poster Test",
+   "summary": "You find the main ways people start wildfires near you and make a poster that changes what campers say they will do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Read your state forestry agency's fire cause numbers",
+      "Pick the top one people control, such as debris burning, campfires or dragging trailer chains"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say one exact action, such as an adult drowning, stirring and feeling the ashes until cold",
+      "Add whom to call"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "With a parent, ask five people your family knows what they would do before and after reading it",
+      "Change words that did not work"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Get permission for a trailhead, school or feed store",
+      "Explain to an adult how you would report smoke, with place, color and direction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 20,
+     "can_dos": [
+      "forestry-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-030-6",
+   "name": "Emerald Borer or Woodpecker Clues",
+   "summary": "You find and identify two kinds of tree damage from a trail and explain how each one robs the tree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Learn D-shaped exit holes, S-shaped galleries, sap wells in rows, cankers, leaf mines and antler rubs",
+      "Note which are only cosmetic"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "On a calm day, walk the trail with an adult or friend and check leaf, twig, branch, trunk and root collar in order, staying well away from dead or dying trees and hanging limbs",
+      "Photograph with a coin for size, or zoom in from the trail if the tree is dead, dying or has hanging limbs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Name the likely cause and one look-alike",
+      "Say whether it cuts food, water or strength"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Send photos to your Extension or forest health office",
+      "Report any listed pest and never move firewood or infested wood"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 30,
+     "can_dos": [
+      "forestry-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-030-7",
+   "name": "Hazard Tree Report From the Path",
+   "summary": "You inspect five trees beside a path from the ground and write one report that an owner could act on the same day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Stand well",
+     "do": [
+      "Keep to the path and out from under dead limbs",
+      "Go on a calm day with an adult or partner"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check crown, limbs, trunk, base and soil for dead tops, cracks, fungus shelves, hollow spots and lifted roots",
+      "Use binoculars"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Weigh how likely it is to fail, what it would hit and how often people are there",
+      "Put one tree first"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give place, photo, fault and target without claiming it will fall",
+      "Call the owner or right office and record what they say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 30,
+     "can_dos": [
+      "forestry-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-030-8",
+   "name": "Logging Hearing at the Table",
+   "summary": "You run a pretend public hearing on one real forest proposal and speak fairly for a side you do not agree with.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get the actual notice, map and two opposing comments",
+      "List timber, wildlife, water and recreation effects"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Give out roles such as logger, hiker, trout biologist, tribal official and nearby homeowner",
+      "Each prepares a best case, not a joke"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Speak three minutes each",
+      "Have others restate the case until the speaker says yes, that is it"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write a compromise with one cost for each side",
+      "Say what you believe and what almost changed your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 30,
+     "can_dos": [
+      "forestry-30-heart-1",
+      "forestry-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-030-9",
+   "name": "Seven Threats, One County",
+   "summary": "You make a threat map for your county's forests and rank seven dangers by harm, speed and what can still be done.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use state forest health maps and reports",
+      "Take wildfire, insects, disease, invasive plants, drought, grazing or deer and clearing for building"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Mark where each is found or likely",
+      "Show where two together are worse"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Give each a score with a written reason",
+      "Put one proven way to reduce it beside each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Show a forester, Extension agent or naturalist",
+      "Change the ranking where they give you better evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 30,
+     "can_dos": [
+      "forestry-30-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-6",
+   "name": "Winter Twig Fifty",
+   "summary": "You learn fifty local trees and shrubs by twig, bud and bark until you name forty-five without a leaf in sight.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With permission take photos or a few pencil-length twigs, touching only plants that an adult who knows poison ivy, poison oak and poison sumac in winter says are safe to touch",
+      "Note opposite or alternate, bud scales, leaf scar, bundle marks and pith"
+     ]
+    },
+    {
+     "name": "Key",
+     "do": [
+      "Work each through a dichotomous winter key",
+      "Set look-alikes such as red and sugar maple side by side"
+     ]
+    },
+    {
+     "name": "Add use",
+     "do": [
+      "Write the main product and value of ten timber species, such as veneer, flooring, pulp or posts",
+      "Handle a wood sample of each you can borrow"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a forester lay out fifty",
+      "Go back outdoors for each one you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-7",
+   "name": "Listen to the Landowner First",
+   "summary": "You interview a woodland owner and give back their goals so well that they correct nothing, before you offer a single idea.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write eight open questions on what they love, worry about, need as income and want to leave behind",
+      "Go with a parent if you are under 18"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Let silences run",
+      "Never answer with what you would do"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Have the owner put five goals in order and explain the top trade-off",
+      "Note any legal or family limit"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Read the page aloud to them",
+      "Give three options in plain words, including doing nothing, with a cost and result for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-heart-1",
+      "forestry-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-8",
+   "name": "Boundary Check Stand Map",
+   "summary": "You map a small woodland into stands from aerial images and find where the app's lines miss the real corners.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Trace changes in crown size, color and texture on two years of images",
+      "Name each stand with type, size and density"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "With the owner, and a parent if you are under 18, go to corners, old fences and stand edges",
+      "Collect points only after the reading settles"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Measure the gap between app line and ground mark",
+      "Keep the survey as the legal line and yours as a sketch"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Add scale, north, date, source and accuracy",
+      "Have a forester find a stand they would split"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-9",
+   "name": "Street Tree Inventory Block Party",
+   "summary": "You organize a group to measure every public tree on ten blocks and give the city data it can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask the city's tree office for its fields and codes",
+      "Train the group on ten trees until species and diameter match"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Work in pairs from sidewalks in daylight with a named adult",
+      "Record species, diameter, condition, planting space and wires"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Remeasure one tree in ten",
+      "Send any urgent hazard to the city the same day"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Find the most common species and genus",
+      "Compare with the 10-20-30 diversity guide and hand over file and map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-10",
+   "name": "Forest Doctor Case Rounds",
+   "summary": "You diagnose ten regional tree health cases from photos and site notes and match each to a treatment a forester might suggest.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use Extension and state cases on pests, disease, drought, deer and planting faults",
+      "Cover the answers"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Ask host, pattern, timing, first symptom and site history",
+      "Name what lab test would settle it"
+     ]
+    },
+    {
+     "name": "Treat",
+     "do": [
+      "Choose thin, salvage, replant, protect, licensed treatment or leave alone",
+      "Give the reason and a cost to nature"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Take your three weakest to a forester",
+      "Write the clue you overlooked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-050-11",
+   "name": "Twenty Acre Stewardship Draft",
+   "summary": "You draft a ten-year stewardship plan for a small woodland with a forester and get the owner to use its first page.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Combine",
+     "do": [
+      "Put owner goals, stand map, inventory, soils, water, wildlife and special places together",
+      "Mark what you do not know"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give each stand one aim and a practice, such as crop tree release or invasive control",
+      "Say who is qualified to do it"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Lay out ten years with costs, help programs and a check date",
+      "Put the most urgent job on page one"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the forester strike anything unsound",
+      "Ask the owner to choose what they will do first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 50,
+     "can_dos": [
+      "forestry-50-hands-1",
+      "forestry-50-head-1",
+      "forestry-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-080-6",
+   "name": "Three Laws, One Harvest",
+   "summary": "You take one proposed harvest through forest practice, water and wildlife law in your state and write its compliance memo.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Get the current rules on notice, buffers, replanting, listed species, burning and road crossings",
+      "Record section and date"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Map where each rule touches the tract",
+      "Mark exemptions and the facts they depend on"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Take two unclear points to the agency",
+      "Keep the answers in writing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Give the client go, change or stop with deadlines",
+      "Have a senior forester or lawyer test the memo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 80,
+     "can_dos": [
+      "forestry-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-080-8",
+   "name": "Capital Gain or Ordinary Income",
+   "summary": "You work five timber tax and market cases and check them with a tax professional who knows forestry.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study basis, depletion, reforestation costs, casualty loss and holding period in current federal guidance",
+      "Add your state's yield or property tax rules"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Split a purchase price among land, timber and buildings",
+      "Figure the gain on a partial sale"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Test selling now or in ten years with growth, price and interest",
+      "Show what the owner keeps after tax"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the professional correct it",
+      "Write the line past which you must send a client to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 80,
+     "can_dos": [
+      "forestry-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-080-9",
+   "name": "Forty Year Plan for One Ownership",
+   "summary": "You write a full management plan for a real ownership in which goals, inventory, prescriptions, schedule and cash flow agree.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Inventory each stand with stated error",
+      "Write desired future conditions the owner understands"
+     ]
+    },
+    {
+     "name": "Prescribe",
+     "do": [
+      "Give each stand a treatment with trigger, residual stocking, regeneration check and fallback",
+      "Leave one area alone and say why"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Balance harvest with growth over the ownership",
+      "Calculate net present value and years with negative cash"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a storm, a pest and a price drop through it",
+      "Have a second licensed forester review before the owner signs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 80,
+     "can_dos": [
+      "forestry-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-080-10",
+   "name": "City Canopy Plan and Budget",
+   "summary": "You turn a street and park tree inventory into a ten-year community plan with planting, care, risk and a budget people can defend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Chart species, size, condition and canopy by neighborhood",
+      "Find who has the least shade"
+     ]
+    },
+    {
+     "name": "Prioritize",
+     "do": [
+      "Put high-risk work first, then young tree training, cyclic pruning and planting",
+      "Match species to soil volume and future climate"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Price each year at three funding levels",
+      "Show what gets worse at the lowest"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take it to residents, public works and utilities",
+      "Record changes and set the yearly measures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 80,
+     "can_dos": [
+      "forestry-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-080-11",
+   "name": "Client Wants the Buffer Cut",
+   "summary": "You rule on six ethics cases from forestry practice before a peer who plays the client, boss or buyer pushing you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the Society of American Foresters code and your license rules",
+      "Mark duties to land, client, public and profession"
+     ]
+    },
+    {
+     "name": "Face it",
+     "do": [
+      "Take cases such as cutting a stream buffer, a hidden buyer's fee, a padded cruise and a colleague's error",
+      "Let your peer add pressure you did not expect"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Say what you will do, disclose and put in writing",
+      "Offer a lawful way to meet the real need"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have a senior forester score reasons and wording",
+      "Change your own contract or disclosure form to match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 80,
+     "can_dos": [
+      "forestry-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-6",
+   "name": "Forest Question Without an Answer",
+   "summary": "You write a review of one open question in forest science that managers and researchers agree is truly unanswered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a sharp question, such as assisted migration of one species or deadwood targets in dry forest",
+      "Set search rules"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Chart studies by forest type, age, scale and length",
+      "Find the places and decades nobody has measured"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Trace the disagreement to data, scale or values",
+      "Write what a manager should do meanwhile"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Get critique from three fields",
+      "Publish it with a study that could settle the point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-7",
+   "name": "Hundred Thousand Acre Defense",
+   "summary": "You develop an integrated plan for a large or complex forest and defend it before professional reviewers over timber, water, wildlife, carbon, fire and people.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Set desired conditions, legal limits and who decides",
+      "Hold workshops and publish what was heard"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Compare at least four alternatives over a rotation or longer",
+      "Include disturbance, climate and price uncertainty"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Show who gains and loses under each",
+      "Choose with stated reasons instead of one hidden score"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer reviewers line by line",
+      "Build in monitoring triggers that force the plan to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-8",
+   "name": "Original Study Foresters Can Use",
+   "summary": "You complete an original forest analysis with field data, maps and projections and turn it into a tool that working foresters try.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Define population, sample, response and causal limits",
+      "Preregister or lodge the analysis plan"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Account for plots close together in space and measured again over time",
+      "Validate on forests left out of the model"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Share code, uncertainty and negative results",
+      "Protect private owners' locations and sacred sites"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Have five foresters use the method on their own stands",
+      "Revise what they misread before final release"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-9",
+   "name": "Overrule Rule for Forest Models",
+   "summary": "You write and test an organization's rule for when models, remote sensing or AI may guide a forest decision and when a person overrules them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Rank decisions by harm and how easily they are reversed",
+      "Name the evidence each needs"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Replay twenty past decisions with the tool",
+      "Compare tool, forester and what truly happened"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Set confidence limits, field checks and who signs",
+      "Require a written reason for both following and overruling"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Review a year of cases",
+      "Tighten the rule where either people or models were too sure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-10",
+   "name": "Letter to the Next Forester",
+   "summary": "You hand a forest's memory to its next steward through walks, records and a letter that explains decisions whose results you will not see.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect plot histories, failed plantings, promises to neighbors and the reason behind odd boundaries",
+      "Mark what was guesswork"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Visit ten places in all seasons with your successor",
+      "Let them read the stand before you tell its story"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State what you hoped each stand would be in 100 years, what might change and when to abandon your plan",
+      "Admit the choices you regret"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have them make three real decisions from the record",
+      "Fill each gap they find and stay a mentor, not a second boss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-heart-1",
+      "forestry-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forestry-100-11",
+   "name": "Long Term Plot Rescue",
+   "summary": "You revive an abandoned research or continuous inventory plot with new foresters so that its old measurements become useful again.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Trace old maps, notebooks and tags",
+      "Relocate corners and document what is uncertain"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Rebuild the original protocol before adding a better one",
+      "Measure overlap trees both ways to link them"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give each new forester part of the analysis",
+      "Have them explain growth, death and missing data to the group"
+     ]
+    },
+    {
+     "name": "Secure",
+     "do": [
+      "Archive data in an open repository with metadata",
+      "Get a named institution to accept the next measurement date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forestry",
+     "rung": 100,
+     "can_dos": [
+      "forestry-100-hands-2",
+      "forestry-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

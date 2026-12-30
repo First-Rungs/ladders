@@ -1,0 +1,86 @@
+{
+ "ladder": "skateboarding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-skateboarding-000-2",
+   "name": "Carpet Board Balance Week",
+   "summary": "For a week or two, the learner spends a few minutes a day standing on a still board, standing in skates, or straddling a small bike on carpet, grass or a mat, and stepping off on purpose. Each session ends with the stop game.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the balance spot",
+     "do": [
+      "Pick a patch of grass, thick carpet or a mat where the wheels cannot roll away",
+      "Have the helmet ready and stay within arm's reach for every session"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Balance every day",
+     "do": [
+      "With your helmet on, stand on the board, in your skates, or over your bike for a slow count of ten",
+      "Step off on purpose, then get back on, five times",
+      "Tick the day on a chart so you can see how often you practiced"
+     ]
+    },
+    {
+     "name": "The stop game",
+     "do": [
+      "While you balance, step off straight away every time a grown-up calls stop",
+      "Get it right every time in front of the family at the end of the week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skateboarding",
+     "rung": 0,
+     "can_dos": [
+      "skateboarding-00-hands-2",
+      "skateboarding-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skateboarding-000-3",
+   "name": "Stop Means Stop Games",
+   "summary": "The family spends an afternoon inventing and playing stop games, like freeze dance and red light green light, first on foot and then standing on wheels on the grass. At the end the learner shows they stop and step off every single time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent the games",
+     "do": [
+      "Each person makes up one game where everyone must freeze when someone calls stop",
+      "Play every game once on foot"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play on wheels",
+     "do": [
+      "Put on your helmet and pads and, with a grown-up within arm's reach, stand on your board, skates or bike on the grass",
+      "Play the best two games, stepping off at once each time a grown-up calls stop"
+     ]
+    },
+    {
+     "name": "Show the stop",
+     "do": [
+      "Stop and step off at once ten calls in a row while the family watches",
+      "Say why stopping at once keeps riders safe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skateboarding",
+     "rung": 0,
+     "can_dos": [
+      "skateboarding-00-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

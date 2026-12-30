@@ -1,0 +1,719 @@
+{
+ "ladder": "emergency-medical-services",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-emergency-medical-services-000-1",
+   "name": "Meet the Ambulance Crew",
+   "summary": "The family goes to a community safety day, fire station open house or school event where an ambulance is on show. The learner comes ready with a question, asks a crew member, listens to the answer and draws what they learned.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Help a grown-up find a nearby open day or event where an ambulance will be shown",
+      "Pick one question to ask, such as 'What is inside the ambulance?' or 'What do you do first when you arrive?'"
+     ]
+    },
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Ask a crew member your question with your grown-up beside you",
+      "Listen to the whole answer and say thank you"
+     ]
+    },
+    {
+     "name": "Draw what you learned",
+     "do": [
+      "Draw the crew and the ambulance at home",
+      "Tell the family what the crew does and the answer you got"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-heart-1",
+      "emergency-medical-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-000-2",
+   "name": "Siren Spotter Season",
+   "summary": "For a season, whenever the family hears a siren or sees flashing lights, the learner says what is coming and watches what the cars and people around them do. At the end there is a spotter chart and a child who can explain why everyone moves out of the way.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the lights and sounds",
+     "do": [
+      "Look at pictures of an ambulance, a fire engine and a police car with their lights on",
+      "Say what lights and a siren mean: someone needs help fast"
+     ]
+    },
+    {
+     "name": "Spot them all season",
+     "do": [
+      "Each time you hear a siren, stay indoors, in the car, or well back from the road with a grown-up, holding hands if you are little. Then guess which kind of vehicle it is and add it to your spotter chart",
+      "Watch what the cars and people near you do and say it out loud"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Count up your chart at the end of the season",
+      "Explain to the family why everyone moves out of the way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-000-3",
+   "name": "The Helpers Who Come",
+   "summary": "The learner makes a set of paper puppets for the people who may come when someone calls for help: a dispatcher, a firefighter, an EMT and a paramedic. At the end they put on a short show where each puppet says what it does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn who comes",
+     "do": [
+      "Read a library book about ambulances and emergency helpers with a grown-up",
+      "Say in one sentence what a dispatcher, a firefighter, an EMT and a paramedic each do"
+     ]
+    },
+    {
+     "name": "Make the puppets",
+     "do": [
+      "Draw and cut out a puppet for each helper and tape it to a stick",
+      "Make a cardboard ambulance for the show"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Act out someone calling for help and each helper arriving in turn",
+      "Have each puppet tell the family what its job is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-000-4",
+   "name": "Show the Stay-Back Spot",
+   "summary": "The learner learns that when someone is hurt and a grown-up is already helping, the best help is giving the helpers room, and practices staying back while keeping a younger sibling or a teddy back too. At the end they show a grown-up, in a surprise practice, that they go straight to the stay-back spot and stay there until called.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn why room helps",
+     "do": [
+      "Talk with a grown-up about why helpers need space to work, and how to get a grown-up or call 911 first if no one is helping yet",
+      "With a grown-up, find a 'stay back spot' in each room, such as a chair or a corner out of the way with a clear path to the door. If there's fire, smoke or other danger, get out instead"
+     ]
+    },
+    {
+     "name": "Practice staying back",
+     "do": [
+      "When a grown-up 'helps' a hurt doll, go to the stay back spot and stay there until called",
+      "Practice holding a younger sibling's hand or a teddy and keeping them back with you"
+     ]
+    },
+    {
+     "name": "Show it in a surprise practice",
+     "do": [
+      "When a grown-up calls a surprise practice, go to your stay-back spot with the teddy or younger child and stay until called",
+      "Tell the grown-up in your own words why helpers need room to work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-000-5",
+   "name": "Thank-You Cards for the Crew",
+   "summary": "The learner makes thank-you cards for the ambulance crew that serves their area, each card showing one thing the crew does. With a grown-up, they drop the cards off at the station and, if a crew member has a moment, ask about their day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "List three things an ambulance crew does with a grown-up's help",
+      "Make a card for each, with a drawing and a thank you"
+     ]
+    },
+    {
+     "name": "Deliver them",
+     "do": [
+      "Go with a grown-up to drop the cards at a nearby ambulance or fire station",
+      "If a crew member has time, ask them one question and listen to the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 0,
+     "can_dos": [
+      "emergency-medical-services-00-head-1",
+      "emergency-medical-services-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-1",
+   "name": "Front Door Guide Drill",
+   "summary": "In a timed afternoon drill, a family member plays someone who is hurt, a grown-up makes the pretend call, and the learner's job is to get the house ready and guide the 'crew' in. At the end the learner can meet the crew at the street, wave them in and lead them to the person, and the family has a written door plan.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the guide job",
+     "do": [
+      "List what helps a crew find the door: house number easy to see from the street, porch light on, door unlocked, pets shut away",
+      "Pick where you will stand to wave: the front step, or the end of the driveway only with a grown-up beside you, never in the road"
+     ]
+    },
+    {
+     "name": "Run the drill",
+     "do": [
+      "When the grown-up says 'go', get the door ready and wait at your spot",
+      "Wave in the 'crew', played by a family member, and lead them straight to the person",
+      "Run it three times, timing each one"
+     ]
+    },
+    {
+     "name": "Write the door plan",
+     "do": [
+      "Write the steps on a card by the front door",
+      "Show the family the plan and your fastest time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-2",
+   "name": "Show the Glove Moves",
+   "summary": "Using hand lotion and glitter as pretend germs, the learner sees how germs spread, then learns to put on and take off gloves without touching the outside and to wash hands well. At the end they show a grown-up the whole glove-off and handwash with no glitter left on their skin.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See how germs spread",
+     "do": [
+      "Put lotion and glitter on one hand, shake hands with a family member and see where it goes",
+      "Explain why nobody touches another person's blood with bare hands"
+     ]
+    },
+    {
+     "name": "Learn the glove moves",
+     "do": [
+      "Put on non-latex gloves, get 'germ' glitter on them, then peel them off without touching the outside",
+      "Wash your hands with soap for at least twenty seconds, backs and nails too, and check for any glitter left"
+     ]
+    },
+    {
+     "name": "Show it clean",
+     "do": [
+      "Do the whole glove-off and handwash in front of a grown-up with no glitter left on your skin",
+      "Put a pair of gloves in the family first aid kit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-head-2"
+     ]
+    },
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-head-1",
+      "allied-health-technology-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-5",
+   "name": "Brave Bag for Little Bumps",
+   "summary": "The learner makes a small 'brave bag' with a soft toy, a little notebook and crayons and a card of kind things to say, for when a sibling or friend gets a small bump or scrape. At the end the bag hangs by the door and the learner has practiced staying with a scared child until an adult comes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the brave bag",
+     "do": [
+      "Fill a small bag with a soft toy, a little notebook and crayons and a picture book",
+      "Write a card of five kind things to say to a scared child"
+     ]
+    },
+    {
+     "name": "Practice staying",
+     "do": [
+      "Act out a small bump with a family member playing the scared child",
+      "Stay with them, use your kind words and wait until the adult arrives",
+      "Hang the bag where everyone can find it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-6",
+   "name": "Danger Spotting Picture Walk",
+   "summary": "You find the hazards in eight pretend rescue scenes and say why a helper must stop before running in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the scenes",
+     "do": [
+      "Draw or print pictures with a busy road, smoke, a wire on the ground, deep water, a barking dog and broken glass",
+      "Leave one with no danger"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Stop and look",
+     "do": [
+      "Hold up a flat hand and say \"stop\"",
+      "Point to the danger before the hurt person"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say \"stay back and get a grown-up\" for each danger",
+      "Tell what could happen to the helper too"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Do the set in a new order",
+      "Find every danger, and say \"all clear, still get a grown-up\" for the picture that has none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-7",
+   "name": "Siren Behind Us Drill",
+   "summary": "You practice what to do on foot and on a bike when an ambulance comes, until you do it every time without a reminder.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark a pretend road",
+     "do": [
+      "Use chalk on a driveway or a quiet path closed to cars",
+      "Stand beside the learner the whole time",
+      "Make the siren sound yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "On foot",
+     "do": [
+      "Stop, step back from the edge and take your grown-up's hand",
+      "Look for a second emergency vehicle before moving on"
+     ]
+    },
+    {
+     "name": "On a bike",
+     "do": [
+      "With your helmet on, slow down and look",
+      "Pull to the side away from the road, stop and put a foot down"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Do five surprise sirens on different days",
+      "Tell why you never follow or race the ambulance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-010-8",
+   "name": "Stay With a Friend Script",
+   "summary": "You practice staying with a friend who has a scraped knee, calling a grown-up and never touching the blood.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Call and stay",
+     "do": [
+      "Tell someone to get a grown-up",
+      "Sit where your friend can see your face",
+      "Say \"I'm staying here with you\""
+     ]
+    },
+    {
+     "name": "Kind words",
+     "do": [
+      "Ask what they want to hold or talk about",
+      "Leave out \"you're fine\" and \"don't cry\""
+     ]
+    },
+    {
+     "name": "Hands off blood",
+     "do": [
+      "Hand your friend a clean cloth to press on by themselves",
+      "Wait for the grown-up with gloves",
+      "Wash with soap after helping"
+     ]
+    },
+    {
+     "name": "Swap parts",
+     "do": [
+      "Play the friend while someone else helps",
+      "Tell them which words made you feel better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 10,
+     "can_dos": [
+      "emergency-medical-services-10-heart-1",
+      "emergency-medical-services-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-6",
+   "name": "EMS Four Levels Chart",
+   "summary": "You chart how an EMR, EMT, advanced EMT and paramedic differ in training, allowed care and license in your own state.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the model",
+     "do": [
+      "Use the current National EMS Scope of Practice Model",
+      "Find one skill that first appears at each level"
+     ]
+    },
+    {
+     "name": "Check your state",
+     "do": [
+      "Look up the course, exam, age and license rules at the state EMS office",
+      "Mark where the state and the model differ"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have someone name a task, such as an IV line",
+      "Point to the lowest level your state allows and show the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-7",
+   "name": "Event Emergency Plan for a Picnic",
+   "summary": "You write a one-page emergency plan for a real family or club outing and have the adult in charge use it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scout the place",
+     "do": [
+      "Find its street address, gate names and the closest point an ambulance can reach",
+      "Check phone signal at the far end"
+     ]
+    },
+    {
+     "name": "Plan care",
+     "do": [
+      "Name the nearest open emergency department and the second choice",
+      "Say who has the kit, AED location and medical information kept by each family"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Pick a caller, a greeter for the crew and an adult for the children",
+      "Put the plan on one page"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Run a two-minute drill at the gate before the outing",
+      "Correct one thing nobody could find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-hands-2",
+      "emergency-medical-services-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-8",
+   "name": "Certificate Skills Refresher Log",
+   "summary": "You keep your CPR and AED skills fresh with a short manikin session every month after your course.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Pass a recognized first aid, CPR and AED course",
+      "File the certificate and write its end date",
+      "Ask a school, library or training center for manikin time with an adult or instructor there"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do two minutes at the rate and depth your course taught",
+      "Have the feedback manikin or a watcher record rate, full recoil and pauses"
+     ]
+    },
+    {
+     "name": "Fix one thing",
+     "do": [
+      "Choose the weakest number for the next session",
+      "Practice turning on the trainer AED and clearing everyone back"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Compare the first and last records with an instructor",
+      "Book your renewal before the date runs out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-hands-1",
+      "emergency-medical-services-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-9",
+   "name": "Noise and Fake Blood Drill",
+   "summary": "You handle a staged scene with stage blood, shouting and a worried bystander, using only what your course taught, while an instructor watches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree first",
+     "do": [
+      "Have a certified instructor plan it with the group",
+      "Pick a stop word",
+      "Let anyone skip the makeup or noise"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Check the scene, call for help out loud and send a named person for the AED",
+      "Give only the care on your certificate, with compressions, breaths and the trainer AED on the manikin and never on the actor"
+     ]
+    },
+    {
+     "name": "Slow yourself",
+     "do": [
+      "Breathe out before you speak",
+      "Give one short instruction at a time"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "Say what your hands and voice did",
+      "Hear one thing the actor needed from you",
+      "Repeat the drill with that one change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-heart-1",
+      "emergency-medical-services-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-10",
+   "name": "Neighborhood Disaster Readiness Interviews",
+   "summary": "You find the two disasters most likely where you live and compare how responders, neighbors and your family prepare for them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the risk",
+     "do": [
+      "Read the county hazard mitigation plan",
+      "Choose two hazards such as flood, wildfire, tornado, winter storm or earthquake"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent if you are under 18, interview someone from emergency management or a fire station",
+      "Ask how long families may need to manage before help arrives"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make three columns for agencies, neighbors and home",
+      "Mark a gap such as oxygen users in a power cut"
+     ]
+    },
+    {
+     "name": "Close one gap",
+     "do": [
+      "Fix something at home, such as an out-of-state contact card",
+      "Tell a neighbor what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-medical-services-030-11",
+   "name": "AED Finder Survey",
+   "summary": "You map the AEDs a group you belong to could reach and give the building managers a list of any that are hard to find or out of date.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask permission",
+     "do": [
+      "With a parent or group leader, contact the managers of a school, worship building or sports hall",
+      "Say you will look and not open or handle any unit"
+     ]
+    },
+    {
+     "name": "Survey",
+     "do": [
+      "Record location, hours it can be reached, ready light and the printed pad date where it shows",
+      "Time a brisk walk there and back from the busiest spot"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Draw a one-page floor map",
+      "Tell the manager about any warning light at once and give the rest as a list"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Check in two weeks what was fixed",
+      "Post the map where your group meets"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-medical-services",
+     "rung": 30,
+     "can_dos": [
+      "emergency-medical-services-30-hands-2",
+      "emergency-medical-services-30-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

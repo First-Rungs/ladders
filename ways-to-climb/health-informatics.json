@@ -1,0 +1,2239 @@
+{
+ "ladder": "health-informatics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-health-informatics-005-4",
+   "name": "One Table for Everything",
+   "summary": "The learner turns a messy pile of facts into a table anyone can use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and build",
+     "do": [
+      "Pick pet, plant or team facts",
+      "Write clear headings",
+      "Put one fact in each box"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three questions",
+      "Fix whatever was slow to find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-hands-1",
+      "health-informatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-005-5",
+   "name": "Two Sorts, One Pile",
+   "summary": "The learner sorts the same cards two ways and says when each is better.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Group by kind",
+      "Then by date or use"
+     ]
+    },
+    {
+     "name": "Search and explain",
+     "do": [
+      "Time finding five cards each way",
+      "Choose the best groups for a clinic, a kitchen and a shop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-4",
+   "name": "Private Talk Practice",
+   "summary": "The learner practices keeping family health facts private without being rude.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort and practice",
+     "do": [
+      "Decide with a parent what stays in the family, and what you always tell a teacher or other grown-up looking after you, like an allergy, a medicine or anything that hurts",
+      "Have a parent ask you five nosy questions, and practice kindly saying it's private"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look with a parent for health facts in your family's shared photos or posts",
+      "Ask a parent to remove any"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-5",
+   "name": "Pretend Patient Form",
+   "summary": "The learner explains a health form using a made-up person.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and mark",
+     "do": [
+      "Create a pretend visit summary with a parent",
+      "Find allergies, medicines and next steps"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what each part is for",
+      "Name who to ask if something looks wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-4",
+   "name": "Clean It Before You Chart It",
+   "summary": "The student cleans a public dataset and keeps a record of every fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Download it",
+      "Save the original"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Find blanks, repeats and odd units",
+      "Write each choice"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Show the trend",
+      "Say what could change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-5",
+   "name": "The Careful Sentence",
+   "summary": "The student rewrites overblown health claims until the data supports them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and rewrite",
+     "do": [
+      "Collect five claims with numbers",
+      "Use count, rate, place and limits"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone say what each now means",
+      "Fix what's still too strong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-heart-1",
+      "health-informatics-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-1",
+   "name": "My Sleep Week Chart",
+   "summary": "A learner keeps a log of how many hours they slept each night for one week, with a parent's help reading the clock. At the end there is a finished chart on the fridge that the learner filled in every morning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw seven boxes, one for each day, and write the day names with help",
+      "Decide with a parent how you will count the hours from bedtime to wake-up",
+      "Hang the chart where you will see it at breakfast"
+     ]
+    },
+    {
+     "name": "Keep the log",
+     "do": [
+      "Write last night's hours in the box every morning for seven days",
+      "Leave a box empty and mark it with a question mark if you forgot, instead of guessing"
+     ]
+    },
+    {
+     "name": "Read your week",
+     "do": [
+      "Find your longest and shortest night on the chart",
+      "Tell the family one thing the chart shows that you did not know before"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-005-3",
+   "name": "The No Questions Label Test",
+   "summary": "A learner takes over one messy shelf or box at home, sorts it, and labels everything so clearly that someone else can use it without asking a single question. They pass when three different people find what they need from the labels and a written index alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort and label",
+     "do": [
+      "Choose a shelf, drawer or box the family shares, such as craft supplies or seed packets",
+      "Sort what is there into groups and name each group",
+      "Write each label slowly in your neatest writing, with words spelled out in full"
+     ]
+    },
+    {
+     "name": "Write the index",
+     "do": [
+      "Make a one-page table with headings that says which group lives where",
+      "Rewrite any line you would not be able to read from an arm's length away"
+     ]
+    },
+    {
+     "name": "Pass the test",
+     "do": [
+      "Ask three people to each find one thing using only the labels and the index",
+      "Stay silent while they look, and note anything they had to ask",
+      "Fix the labels that caused a question and test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-heart-1",
+      "health-informatics-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-2",
+   "name": "Active Minutes Line Chart",
+   "summary": "A learner counts their own active minutes every day for two weeks and turns the numbers into a line chart with a title and labeled axes. The chart stays at home, because it is their own health information.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the numbers",
+     "do": [
+      "Decide what counts as an active minute and write the rule at the top of your log",
+      "Write down the total each evening for fourteen days",
+      "Mark any day you missed instead of making up a number"
+     ]
+    },
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Draw two axes on squared paper and label one with days and one with minutes",
+      "Choose a scale that fits your biggest number, then plot the points and join them",
+      "Give the chart a title that says what it shows and when"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Show the chart to the family and point out the highest day, the lowest day and any pattern",
+      "Decide together where the chart is kept and who may see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-hands-1",
+      "health-informatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-4",
+   "name": "Library Doctor Book Hunt",
+   "summary": "A learner and a parent go to the library and find a picture book about a visit to the doctor or nurse. At home the learner draws the note the doctor in the story would write and says who would read it later.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the book",
+     "do": [
+      "Go to the library with a parent and ask the librarian for a picture book about a doctor or nurse visit",
+      "Read it together and point to every time someone writes something down"
+     ]
+    },
+    {
+     "name": "Draw the note",
+     "do": [
+      "Draw or write the note the doctor in the story would make",
+      "Tell a parent who would read that note later and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-5",
+   "name": "Family Water Bottle Log",
+   "summary": "For one week a child keeps the family's water log, counting how many bottles or glasses each person who agrees to join drinks each day. The log stays on the fridge for the family only, because each person's numbers are theirs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Ask each family member if they want to be in the log, and leave out anyone who says no",
+      "Draw a chart with a row for each person and a box for each day"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Each evening ask each person their count and write it in, with a parent's help",
+      "Leave a box blank if you missed someone, instead of guessing"
+     ]
+    },
+    {
+     "name": "Read the week",
+     "do": [
+      "Show the family the finished week",
+      "Say why the log stays at home and is not shown to friends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-hands-1",
+      "health-informatics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-3",
+   "name": "Blank Allergy Cards for the Family",
+   "summary": "A learner designs a blank wallet card with spaces for allergies, medicines and who to call, explains each space to the family, and hands out copies for each person to fill in themselves. The learner never needs to see what anyone writes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design it",
+     "do": [
+      "Look at a made-up visit summary with a parent and list its main parts",
+      "Draw a blank card with labeled spaces for allergies, medicines and who to call"
+     ]
+    },
+    {
+     "name": "Hand it out",
+     "do": [
+      "Explain each space to the family",
+      "Give each person a blank copy to fill in privately"
+     ]
+    },
+    {
+     "name": "Keep it private",
+     "do": [
+      "Explain why the cards stay in wallets and bags, not online or in photos",
+      "Ask each person if the card is clear and fix one thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-head-1",
+      "health-informatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-6",
+   "name": "Teddy's Checkup Card",
+   "summary": "Give a stuffed animal a pretend checkup and make a picture card the next doctor could use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fold a card into four boxes with a picture for name, what hurts, what we did and what is next",
+      "Play the first doctor yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fill in",
+     "do": [
+      "Draw Teddy's sore paw",
+      "Draw the bandage",
+      "Put the date on with help"
+     ]
+    },
+    {
+     "name": "Pass on",
+     "do": [
+      "Hand the card to a new doctor who was not there",
+      "See if they can tell what happened from the card alone",
+      "Add whatever they had to ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-7",
+   "name": "Whose Card Is It",
+   "summary": "Play a sharing game with pretend health cards until you ask the owner before you show one to anybody.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make a card for each stuffed animal with a silly illness",
+      "Seat the owners in a row",
+      "Explain that parents and doctors may look because they help"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Pick up a card",
+      "Ask its owner \"Is it okay to show this?\"",
+      "Act out both a yes and a no and put the card face down after a no"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say whose card it is each time",
+      "Name one grown-up you can always tell when your own body hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-000-8",
+   "name": "Dot-a-Day Tooth Record",
+   "summary": "Put one dot on a chart after every brushing for a week and use it to answer a question memory cannot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw seven columns with a sun and a moon in each",
+      "Hang it by the sink with a crayon",
+      "Let your child make the marks"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Add a dot as soon as you finish",
+      "Leave the box empty if you missed",
+      "Do not fill in guesses later"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Count the dots and the empty boxes",
+      "Tell whether mornings or nights got missed more",
+      "Show how writing it down helped you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 0,
+     "can_dos": [
+      "health-informatics-00-hands-1",
+      "health-informatics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-005-6",
+   "name": "Clinic Shelf Sorting Race",
+   "summary": "Sort the home first aid shelf into named groups so anyone can find a bandage in ten seconds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Take out every medicine, sharp tool and ointment and lock them away",
+      "Give your child only bandages, gauze, tape, wraps and empty boxes"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Choose groups such as cover it, wrap it and hold it on",
+      "Make a picture and word label for each",
+      "Decide what to do with one thing that fits two groups"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Call out an item and time a family member finding it",
+      "Rename a group if they looked in the wrong place",
+      "Make a table of group, item and how many"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-hands-1",
+      "health-informatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-005-7",
+   "name": "Coat Hook Codes",
+   "summary": "Invent a short code for every coat, hat and bag in the house and prove a stranger to it can use your key.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Choose what the parts of the code stand for, such as kind, owner and color",
+      "Keep each code to four signs",
+      "Write the key neatly"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Code twenty items",
+      "Find two different things that got the same code",
+      "Add one sign to split them"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand the key and five codes to someone with no hints",
+      "Count how many they find",
+      "Fix any code that sent them wrong and explain why groups come before codes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-head-1",
+      "health-informatics-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-005-8",
+   "name": "Nurse's Handwriting Check",
+   "summary": "Write a neat table of ten pretend visits and pass a check in which someone copies it with no wrong number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rule",
+     "do": [
+      "Make columns with headings for date, name, reason and temperature",
+      "Write one kind of thing in each column",
+      "Put units in the heading"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Print each row",
+      "Cross a slash or line through zeros and sevens so they cannot be mixed up",
+      "Fix errors with one line and never scribble"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have someone copy the table from across the desk",
+      "Circle anything they misread",
+      "Rewrite only those and test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 5,
+     "can_dos": [
+      "health-informatics-05-heart-1",
+      "health-informatics-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-6",
+   "name": "After-Visit Summary Decoder",
+   "summary": "Mark up a made-up visit summary until you can find any part a nurse would ask about in five seconds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use a blank or invented summary from a parent",
+      "Box allergies, medicines, problems, vital signs and next steps in different colors",
+      "Look up three hard words"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Write what the patient must do, by when and who to call",
+      "Find one thing the form does not say clearly"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have an adult call out ten items such as \"How often is the medicine?\"",
+      "Point to each",
+      "Explain why the allergy box is near the top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-010-7",
+   "name": "Pulse After Stairs Graph",
+   "summary": "Record your pulse before and after a climb for ten days and turn it into a labeled line chart that stays at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find the pulse at your wrist with two fingers",
+      "Count for thirty seconds and double it to get beats per minute",
+      "Practice until two counts in a row are within four beats, then have a parent count at your other wrist at the same time to check"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Ask a parent if stairs are okay for you, and have them check with your doctor first if you have a heart or breathing problem. Walk with a parent nearby, hold the rail and keep the stairs clear",
+      "Write your pulse at rest, right after one minute on the stairs and two minutes later. Stop and tell a parent if you're dizzy, your chest hurts or it's hard to breathe. They call 911 if you faint or it's bad or lasts"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Put days across the bottom and beats up the side",
+      "Use a different line for each kind of count",
+      "Add a title that says the counts are estimates, and tell your family what changed without posting it anywhere"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 10,
+     "can_dos": [
+      "health-informatics-10-hands-1",
+      "health-informatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-015-6",
+   "name": "Pounds or Kilograms Trap",
+   "summary": "Plant twelve errors in a pretend clinic sheet and build checks that catch them before a person does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Enter thirty made-up patients with height, weight, temperature and visit date",
+      "Hide wrong units, swapped digits, blanks and a date in the future"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Sort each column and look at both ends",
+      "Add a rule that flags a weight or temperature outside a sensible range",
+      "Filter for blanks"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Hand it to a partner and see what they find",
+      "Note which error passed every rule",
+      "Say why only a second look at the source would catch it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 15,
+     "can_dos": [
+      "health-informatics-15-head-1",
+      "health-informatics-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-015-7",
+   "name": "Double Entry Duel",
+   "summary": "Type the same fifty paper records as a partner, compare the two sheets cell by cell and work out your real error rate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Enter",
+     "do": [
+      "Make up fifty paper cards",
+      "Each person types them alone",
+      "Do not talk or fix the other's sheet"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use a formula that shows where cells differ",
+      "Go back to the card, not to memory, to settle each one"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Divide errors by cells typed",
+      "Own your mistakes first",
+      "Name the kind you make most and try ten more cards with one new habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 15,
+     "can_dos": [
+      "health-informatics-15-head-1",
+      "health-informatics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-015-8",
+   "name": "Family Step Log, Cleaned",
+   "summary": "Gather three weeks of daily step counts from willing family members and turn a messy sheet into one honest chart.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Agree with each person what is recorded and who sees it",
+      "Use first initials",
+      "Type numbers the same day"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Pick one date format",
+      "Mark missing days as blank and not zero",
+      "Note the day somebody forgot the counter"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Compare averages with and without the blanks counted as zero",
+      "Choose the fair one",
+      "Show the family and let anyone take their row out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 15,
+     "can_dos": [
+      "health-informatics-15-hands-1",
+      "health-informatics-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-015-9",
+   "name": "Filter Finds the Answer",
+   "summary": "Answer twenty questions from a public nutrition or health table using only sort and filter, and get faster each day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Have an adult help you download a public table with at least 200 rows",
+      "Freeze the headings",
+      "Keep one untouched copy"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Answer four questions a day, such as which five foods have most fiber in a serving",
+      "Write the steps you clicked"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let someone write five new questions",
+      "Answer them live",
+      "Check one by hand to be sure the filter was not left on from before"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 15,
+     "can_dos": [
+      "health-informatics-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-015-10",
+   "name": "The I Typed It Wrong Note",
+   "summary": "Keep records for a family or club event, such as a water station, and publish your own corrections as soon as you find them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask the adult in charge what must be counted",
+      "Make a sheet with date, item, count and who entered it",
+      "Keep out names and health details"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Enter counts as they happen",
+      "Compare the sheet with the paper at each break",
+      "Write \"corrected from, to, when\" and never quietly change a number"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell the adult about each mistake within the day",
+      "Give the final sheet and its correction list",
+      "Say which check found the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 15,
+     "can_dos": [
+      "health-informatics-15-heart-1",
+      "health-informatics-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-020-8",
+   "name": "Same Sickness, Many Names",
+   "summary": "Prove why codes matter by counting one illness across a stack of made-up notes that each call it something else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make forty short notes in which heart attack, MI, coronary and myocardial infarction are mixed with other problems",
+      "Include a \"no heart attack\" note"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Have three people count by searching for one word",
+      "Then give each note a code and count again"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Chart the four answers",
+      "Tell why the \"no\" note fooled the search",
+      "Describe how countries use codes to compare causes of death"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 20,
+     "can_dos": [
+      "health-informatics-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-020-9",
+   "name": "Request My Own Record",
+   "summary": "Go with a parent to ask for a copy of one family member's own health record and learn what the right of access looks like.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Lead",
+     "do": [
+      "Choose whose record it is and get their agreement",
+      "Find the office's form",
+      "Decide what your child may see"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Note how identity is checked, how many days they say it takes and in what form it comes",
+      "Compare with the federal limit of 30 days"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Find one thing worth correcting or asking about",
+      "Write down how a person asks for a change",
+      "Store or shred the copy and keep details out of your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 20,
+     "can_dos": [
+      "health-informatics-20-head-1",
+      "health-informatics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-6",
+   "name": "Biggest County Isn't Sickest",
+   "summary": "Rank places by a health count and again by rate per 100,000 and show who got blamed unfairly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Download counts and populations for the same year from a public health source",
+      "Line up place names",
+      "Note any suppressed small numbers"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Divide by population and multiply by 100,000",
+      "Rank both ways",
+      "Mark the five places that move the most"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Chart both ranks side by side",
+      "Say why a tiny place can jump about from one case",
+      "Write one headline that would mislead and a fair one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-head-1",
+      "health-informatics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-7",
+   "name": "Ten Years of One Vaccine",
+   "summary": "Chart a decade of vaccination coverage and the disease it prevents and write exactly what the two lines can and cannot prove.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use national or WHO tables",
+      "Copy the definitions of coverage and case",
+      "Note a year when counting rules changed"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Use two panels with the same years",
+      "Start axes honestly",
+      "Mark missing years instead of joining the line across them"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the trend in numbers",
+      "Name two other things that could move the disease",
+      "Have a teacher or health worker strike every word that claims too much"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-hands-1",
+      "health-informatics-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-8",
+   "name": "Age Fools the Average",
+   "summary": "Show a mentor how a young town and an old town can swap places once you adjust death rates for age.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use public data or a teaching set with four age bands",
+      "Compute the plain rate for each town"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Apply both sets of age rates to one standard population",
+      "Add up the expected deaths",
+      "Compare the new rates"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain at the board why the ranking changed",
+      "Answer which rate a hospital planner needs and which a researcher needs",
+      "Correct your worksheet if the mentor finds a slip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-head-1",
+      "health-informatics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-025-9",
+   "name": "A Chart for the School Nurse",
+   "summary": "Find one question a school nurse or health teacher has and answer it with public data on a single page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet with a parent or teacher's okay",
+      "Get the question into one sentence such as \"Is asthma more common here than in the state?\"",
+      "Agree not to use students' records"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Find the closest public dataset",
+      "Clean and chart it",
+      "Write the year, source and number of people behind it"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give one chart, two findings and one limit",
+      "Watch them read it without your help",
+      "Fix what they misread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 25,
+     "can_dos": [
+      "health-informatics-25-hands-1",
+      "health-informatics-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-6",
+   "name": "Patients, Visits, One Key",
+   "summary": "Design a two-table clinic database of made-up people in which no visit can belong to nobody.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch patient and visit tables",
+      "Choose a patient number as primary key and not a name",
+      "Link visits with a foreign key"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Create it in a free database tool",
+      "Load 50 patients and 200 visits",
+      "Set required fields and sensible limits"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Try to add a visit for a patient who is not there and delete a patient who has visits",
+      "Show the refusal",
+      "Explain why two people named the same stay apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-head-1",
+      "health-informatics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-7",
+   "name": "Twenty Questions in SQL",
+   "summary": "Write twenty queries of rising difficulty against a made-up clinic and check every answer another way.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Climb",
+     "do": [
+      "Start with SELECT and WHERE",
+      "Move to GROUP BY and JOIN",
+      "End with a LEFT JOIN that finds patients who never came"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Predict the row count first",
+      "Verify by hand on a ten-row copy",
+      "Note each time a join doubled your numbers"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone ask three new questions in plain English",
+      "Write the SQL in front of them",
+      "Save all twenty with a comment on what each answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-8",
+   "name": "Two Marias Match-Up",
+   "summary": "Sort sixty near-duplicate records into same person, different person and cannot tell, and explain your matching rule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Have a partner invent records with nicknames, swapped birth day and month, twins and moved addresses",
+      "Keep the true answers hidden"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Score name, birth date, address and phone",
+      "Set one line for a sure match and another for human review"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Count false merges and missed matches",
+      "Explain why merging two people is the more dangerous error",
+      "Adjust the lines and test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-9",
+   "name": "Medical Terms Event Season",
+   "summary": "Prepare for a HOSA-type medical terminology or health informatics event, or an equal school project, and compete or present.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Read this year's event guidelines",
+      "Make a study calendar with your adviser",
+      "Learn 40 prefixes, roots and suffixes first"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Break down ten new words a day, such as cholecystectomy",
+      "Take a timed test each week",
+      "Log which body system you miss"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Compete or present to a teacher",
+      "Compare your score with your first test",
+      "Teach three hard words to a newer member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-10",
+   "name": "Fake Patients, Real Rules",
+   "summary": "Create a realistic made-up dataset that classmates can practice on so nobody is tempted to use real records.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Set ages, visit reasons and lab ranges from published averages",
+      "Give names from an invented list",
+      "Mark every row as made up"
+     ]
+    },
+    {
+     "name": "Seed",
+     "do": [
+      "Plant known quirks such as duplicates, missing results and one outbreak",
+      "Write the answer key separately"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Check that no row matches a person you know",
+      "Write a one-page data dictionary",
+      "Have two classmates use it and report confusing fields"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-heart-1",
+      "health-informatics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-030-11",
+   "name": "Vaccine Clinic Sign-Up Desk",
+   "summary": "Build a small appointment database for a pretend vaccine clinic and run it through a rushed rehearsal with volunteers.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask a health teacher or clinic worker, with a parent or teacher along, what slows check-in",
+      "List the fields they truly need and drop the rest"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make tables for people, time slots and doses",
+      "Stop double booking",
+      "Write queries for no-shows and who is due for a second dose"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have ten volunteers act as invented patients",
+      "Time each check-in",
+      "Fix the two worst delays and hand over the design with a short guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 30,
+     "can_dos": [
+      "health-informatics-30-hands-1",
+      "health-informatics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-040-7",
+   "name": "FHIR Resource by Hand",
+   "summary": "Write a made-up patient, visit and lab result as linked FHIR resources and get them to pass a validator.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the published HL7 FHIR pages for Patient, Encounter and Observation",
+      "List required fields and allowed codes"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make each in JSON",
+      "Link the observation to the patient and visit by reference",
+      "Include a coded test and a unit"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a validator on a public test server or offline tool with made-up data only",
+      "Fix every error",
+      "Explain to someone how a second system would read it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 40,
+     "can_dos": [
+      "health-informatics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-040-9",
+   "name": "Life of a Record Relay",
+   "summary": "Run a classroom relay in which a made-up record travels from visit to coding, billing, release and storage without getting lost.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make six stations with a job card each",
+      "Put a trap at two of them, such as a missing signature or a request with no valid authorization"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Let teams carry the record",
+      "Send it back when a trap is caught",
+      "Time each station"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Chart where it waited",
+      "Ask what retention rules your state sets",
+      "Have the teacher correct the order and the release step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 40,
+     "can_dos": [
+      "health-informatics-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-040-10",
+   "name": "Minimum Necessary Black Marker",
+   "summary": "Black out ten made-up record requests until each person gets only what the job needs, and defend your choices.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Read requests from an insurer, a treating doctor, a school, a lawyer and a researcher",
+      "Mark which need patient authorization"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Remove what is not needed for payment or operations",
+      "Note that treatment requests are not held to the minimum necessary rule"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain two hard ones to a teacher",
+      "Apply the same rule to one of your own school projects",
+      "Delete the fields you never used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 40,
+     "can_dos": [
+      "health-informatics-40-heart-1",
+      "health-informatics-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-040-11",
+   "name": "Records Department Day",
+   "summary": "Visit a hospital or clinic's health information department and draw how work really flows compared with the textbook.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Go through the school, program or department",
+      "Sign the privacy form",
+      "Settle age rules and who goes along"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Ask what coders, release staff and data analysts do in an hour",
+      "Look away from screens with names",
+      "Ask which task software took over"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draw the flow with two surprises",
+      "List the training each person had",
+      "Have the host check it and leave out any patient detail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 40,
+     "can_dos": [
+      "health-informatics-40-head-2",
+      "health-informatics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-060-6",
+   "name": "Data Dictionary Peace Treaty",
+   "summary": "Get two departments to agree on one definition of a measure they have been reporting differently.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Pick a disputed term such as admission, no-show or readmission",
+      "Collect each written and unwritten definition",
+      "Run both on the same teaching data"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Hold a meeting with an owner, a steward and a clinician",
+      "Choose numerator, denominator, source and exclusions"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write the entry with a version and date",
+      "Test it on ten edge cases",
+      "Have a faculty member check it against accepted data quality dimensions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 60,
+     "can_dos": [
+      "health-informatics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-060-8",
+   "name": "One Question Dashboard",
+   "summary": "Build a one-screen dashboard from de-identified data that lets a clinic manager make a decision they could not make before.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write what decision it serves, such as adding evening hours",
+      "Agree on the one number that would change it"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Chart trend, target and one useful split",
+      "Hide groups under the small-number limit",
+      "Show date refreshed and definition on the screen"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Watch the manager use it silently",
+      "Time how long they need to find the answer",
+      "Remove two things nobody looked at"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 60,
+     "can_dos": [
+      "health-informatics-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-060-9",
+   "name": "Release Rule Case Clinic",
+   "summary": "Run a case clinic for fellow students on who may receive health information, with the rule cited for every answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write eight cases on subpoenas, teens, deceased patients, public health, employers and psychotherapy notes",
+      "Find federal rule and state law for each"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have groups choose release, release part, ask or refuse",
+      "Make them name the paper required",
+      "Reveal the rule last"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Send doubtful ones to faculty or a privacy officer",
+      "Post the corrected sheet",
+      "Add one case that has no clean answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 60,
+     "can_dos": [
+      "health-informatics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-060-10",
+   "name": "The Number That Looked Wrong",
+   "summary": "Practice challenging a senior person's figure with evidence and respect until you can do it without backing down or accusing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a published report or teaching set with a seeded error, such as a denominator that dropped weekends",
+      "Rebuild the figure yourself"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Open with \"I get a different number, can we compare steps?\"",
+      "Show your query and one example record",
+      "Ask what you might have missed"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Practice with a kind, a busy and an annoyed listener",
+      "Get feedback on tone",
+      "Write how to raise it further if the wrong number goes out anyway"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 60,
+     "can_dos": [
+      "health-informatics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-060-11",
+   "name": "Registry Floor Visit",
+   "summary": "Spend a day with a cancer, trauma or immunization registry and trace one number in its report back to where it was typed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Arrange it through your program",
+      "Complete the site's privacy steps",
+      "Read last year's public report first"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Ask how a case is found, abstracted, checked for duplicates and corrected",
+      "Note which edits run by machine",
+      "View only what the host shows you"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Draw the path from bedside to report",
+      "Mark where quality could leak",
+      "Send the host your drawing and one question for study"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 60,
+     "can_dos": [
+      "health-informatics-60-head-1",
+      "health-informatics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-080-8",
+   "name": "Computer Coder Versus Audit Table",
+   "summary": "Test a computer-assisted coding tool on two hundred expert-coded charts and defend where people must stay in the loop.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use de-identified charts with a two-expert answer",
+      "Choose the mix by case type",
+      "Hide the answer from the tool's operator"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compute precision and recall by code family, not only overall",
+      "List confident wrong answers",
+      "Time human correction"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Propose auto, review and never groups",
+      "Have an auditor attack the cutoffs",
+      "Set a sample to recheck each month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 80,
+     "can_dos": [
+      "health-informatics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-080-9",
+   "name": "Shadow Shift With a Stopwatch",
+   "summary": "Follow a nurse and a physician through a shift and help fix one thing your system makes them do for nothing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Get the unit's permission, follow its privacy rules, and have staff ask each patient if you can be there. Step out if the answer is no",
+      "Count clicks, workarounds, paper notes and alerts dismissed, and keep patient names and details out of your notes",
+      "Ask \"What do you do when it is slow?\""
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With the staff's okay, ask a willing patient what the screen did to the visit",
+      "Read your notes back to staff",
+      "Let them rank the pains"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Pick one step to change with the staff, and have the unit's leaders and the system team review and test it before anyone uses it with patients",
+      "Return in a month to count again",
+      "Tell them what you could not fix and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 80,
+     "can_dos": [
+      "health-informatics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-080-10",
+   "name": "Report Retirement Season",
+   "summary": "Review ten old clinical reports, retire the ones nobody uses and rebuild the one people misread.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Check open logs for six months",
+      "Ask each owner what decision it feeds",
+      "Look for two reports that disagree"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Rewrite one with clinicians",
+      "Test the query against twenty charts",
+      "Put definitions and exclusions on its face"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Announce and switch off the rest for a trial month",
+      "Record who missed one",
+      "Show hours saved and errors removed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 80,
+     "can_dos": [
+      "health-informatics-80-hands-1",
+      "health-informatics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-080-11",
+   "name": "Downtime Drill at Noon",
+   "summary": "Run a planned outage exercise so a unit can give safe care on paper and get every entry back into the record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Check downtime forms, printed census and read-only access",
+      "Agree with leaders on a tabletop or simulated unit",
+      "Assign an observer"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Use invented patients",
+      "Add a critical lab and a new allergy during the outage",
+      "Watch how news travels"
+     ]
+    },
+    {
+     "name": "Recover",
+     "do": [
+      "Back-enter orders and doses",
+      "Compare paper with system line by line",
+      "Report gaps with owners and repeat in six months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 80,
+     "can_dos": [
+      "health-informatics-80-head-1",
+      "health-informatics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-090-9",
+   "name": "Drift Watch on a Risk Score",
+   "summary": "Check a predictive model already in use for bias and drift and give a keep, repair or retire verdict.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Recheck",
+     "do": [
+      "Rebuild its performance on recent local data",
+      "Look at calibration as well as ranking",
+      "Compare with the maker's claims"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Test by age, sex, race, language and payer with intervals",
+      "Ask what the outcome really measures, since cost is not the same as need"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Follow what staff do with the score",
+      "Estimate benefit and harm",
+      "Recommend with a trigger date for the next check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 90,
+     "can_dos": [
+      "health-informatics-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-090-10",
+   "name": "Invite the Skeptic Review",
+   "summary": "Take your project's decision log to a skeptical peer at another organization and change course on at least one point if the evidence says so.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List ten decisions with the evidence and who disagreed",
+      "Mark the two you defend most",
+      "Remove patient and private business details"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Sit with the reviewer",
+      "Ask \"What would make you stop this?\"",
+      "Visit how their site solved it"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Write accept, reject or test for each criticism",
+      "Announce the change with their name if they agree",
+      "Note what it cost to be wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 90,
+     "can_dos": [
+      "health-informatics-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-100-6",
+   "name": "Information Flow Constitution",
+   "summary": "Design a governance charter for how health information moves in an organization and test it against real disputes.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the privacy and information blocking rules side by side",
+      "Map the current flows",
+      "List what research and exchange partners need"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Name data owners, stewards, decision rights, retention and patient access",
+      "Write how a conflict between speed and privacy is settled"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run six past disputes through it",
+      "Let patients, clinicians and counsel mark it up",
+      "Defend it before the governing board and review it in a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 100,
+     "can_dos": [
+      "health-informatics-100-head-1",
+      "health-informatics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-100-9",
+   "name": "Mentor Three, Meet Five Years On",
+   "summary": "Mentor three newer professionals from different roots, such as nursing, coding and computing, to lead something of their own.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Ask each what problem keeps them in the field",
+      "Agree goals and honest feedback both ways",
+      "Open one door a quarter"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Give them a real decision and stay behind them",
+      "Review it after, not during",
+      "Pair them to teach each other"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have each present to leaders without you",
+      "Ask what you should stop doing",
+      "Set how you will meet as colleagues"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 100,
+     "can_dos": [
+      "health-informatics-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-100-10",
+   "name": "Privacy Over the Fast Launch",
+   "summary": "Lead a public case study of a time when speed, cost or a big partner pulled against patients' rights and teach how to choose.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Reconstruct",
+     "do": [
+      "Use a published case or your own with permission",
+      "Build the timeline, pressures and voices missing from the room"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Compare choices under law, ethics and trust",
+      "Ask patient representatives what consent would have looked like"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it with executives and students",
+      "Make each side write the hardest sentence of its opponent's case",
+      "Publish the questions for others to use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 100,
+     "can_dos": [
+      "health-informatics-100-heart-1",
+      "health-informatics-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-informatics-100-11",
+   "name": "Open Standard Contribution",
+   "summary": "Join a standards working group and carry one improvement from a local problem to a published change.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Attend HL7 or SNOMED CT or similar meetings",
+      "Listen for three before you propose",
+      "Find who shares your gap"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write the use case and sample data",
+      "Test it between two systems at a connectathon",
+      "Accept the simpler design if it works"
+     ]
+    },
+    {
+     "name": "Land",
+     "do": [
+      "Answer ballot comments one by one",
+      "Publish an implementation note",
+      "Bring two newer professionals in to carry it on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-informatics",
+     "rung": 100,
+     "can_dos": [
+      "health-informatics-100-head-1",
+      "health-informatics-100-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

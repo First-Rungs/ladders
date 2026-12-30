@@ -1,0 +1,2384 @@
+{
+ "ladder": "public-speaking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-public-speaking-000-4",
+   "name": "Loud Enough for the Back Room",
+   "summary": "The learner practices speaking so someone across the room can hear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say",
+     "do": [
+      "Tell what you want from three distances",
+      "Ask who heard it"
+     ]
+    },
+    {
+     "name": "Listen and do",
+     "do": [
+      "Hear a message",
+      "Say it back",
+      "Order or ask for one thing with a parent nearby"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 0,
+     "can_dos": [
+      "public-speaking-00-hands-1",
+      "public-speaking-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-000-5",
+   "name": "My Turn, Your Turn Talk",
+   "summary": "The learner keeps a small conversation going without interrupting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and talk",
+     "do": [
+      "Pass a soft toy to show whose turn it is",
+      "Say one thing",
+      "Ask one thing"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Do it without the toy",
+      "Tell what the other person said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 0,
+     "can_dos": [
+      "public-speaking-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-4",
+   "name": "One Curious Question",
+   "summary": "The speaker listens to someone share and asks a question that shows it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and ask",
+     "do": [
+      "Look at the person",
+      "Remember one detail",
+      "Use why, how or what next"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do it with three people",
+      "Tell which question opened the best story"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-5",
+   "name": "Shy and Still Did It",
+   "summary": "The speaker shares with a small friendly group and finishes, nerves and all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and share",
+     "do": [
+      "Choose an object",
+      "Practice with one person",
+      "Say what it is and why it's special"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Tell how you felt before and after",
+      "Plan the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-heart-1",
+      "public-speaking-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-030-3",
+   "name": "Honest Answer Practice",
+   "summary": "The speaker practices answering hard questions without making things up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and answer",
+     "do": [
+      "Give a short talk on something you know",
+      "Take ten questions",
+      "Say I'll find out when needed"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Look up those answers",
+      "Send them to who asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 30,
+     "can_dos": [
+      "public-speaking-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-040-5",
+   "name": "First Line by Heart",
+   "summary": "The speaker builds a routine that carries them through the first minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and use",
+     "do": [
+      "Choose breathing, posture and a first line",
+      "Give three short talks to different people"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Note nerves before and after",
+      "Keep what worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 40,
+     "can_dos": [
+      "public-speaking-40-heart-1",
+      "public-speaking-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-000-1",
+   "name": "String Phone Message Game",
+   "summary": "The learner helps make a pair of cup-and-string phones, then plays a message game where a grown-up says something down the line and the learner says it back in their own words. At the end the learner has a working toy phone and can pass on a message correctly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the phones",
+     "do": [
+      "Decorate two paper cups",
+      "Help a grown-up poke a hole in each cup and tie a long string between them",
+      "Pull the string tight and test that you can hear a whisper",
+      "When the game ends, hand the phones to a grown-up to put away up high"
+     ]
+    },
+    {
+     "name": "Pass messages",
+     "do": [
+      "Listen to a short message from a grown-up down the line",
+      "Say it back in your own words and check you got it right"
+     ]
+    },
+    {
+     "name": "Deliver a real message",
+     "do": [
+      "Take a real message from one grown-up, like dinner is ready",
+      "Walk to another family member and tell them the message in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 0,
+     "can_dos": [
+      "public-speaking-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-000-3",
+   "name": "My Name at the Library",
+   "summary": "The learner practices saying their name and what they want at home, then goes with a grown-up to the library or a shop and tells a new adult their name and what they are looking for. At the end the learner has spoken up for themselves with a parent beside them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Play pretend library with a grown-up and say your name when asked",
+      "Practice saying what book or thing you want, loud and clear"
+     ]
+    },
+    {
+     "name": "Speak up for real",
+     "do": [
+      "Go to the library or a shop with your grown-up right beside you",
+      "Tell the librarian or shop helper your name when they ask",
+      "Tell them what you are looking for"
+     ]
+    },
+    {
+     "name": "Tell it back",
+     "do": [
+      "On the way home, tell your grown-up what you said and what the helper said back",
+      "Pick the next place you would like to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 0,
+     "can_dos": [
+      "public-speaking-00-heart-1",
+      "public-speaking-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-1",
+   "name": "Family Show and Tell Night",
+   "summary": "Everyone in the family brings one object to a show and tell evening the learner hosts. The learner shows their object, says what it is and what makes it special, and asks each other speaker a question to find out more.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick an object that means something to you",
+      "Practice saying what it is and one thing that makes it special, out loud to a mirror"
+     ]
+    },
+    {
+     "name": "Host the night",
+     "do": [
+      "Set up a spot for speakers to stand and call each person up",
+      "Give your show and tell all the way to the end, even if you feel shy"
+     ]
+    },
+    {
+     "name": "Ask to find out more",
+     "do": [
+      "After each person's turn, ask them one question about their object",
+      "Tell a grown-up afterwards which answer surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-hands-1",
+      "public-speaking-10-head-1",
+      "public-speaking-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-2",
+   "name": "First Next Last Comic",
+   "summary": "After a family outing, the learner draws a three-panel comic of what happened first, next and last, then uses it to retell the outing to a relative. At the end there is a comic strip and a retelling that stays in order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the comic",
+     "do": [
+      "Fold a page into three panels and label them first, next and last",
+      "Draw what happened in each part of a recent family outing"
+     ]
+    },
+    {
+     "name": "Practice the retell",
+     "do": [
+      "Retell the outing to a sibling using the words first, next and last",
+      "Add one detail to each panel you forgot to say"
+     ]
+    },
+    {
+     "name": "Tell a relative",
+     "do": [
+      "Hold up your comic and retell the outing in order to a grandparent or other relative",
+      "Answer one question they ask about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 0,
+     "can_dos": [
+      "comics-and-cartooning-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-3",
+   "name": "Story Time for Little Ones",
+   "summary": "The learner learns a short picture-book story well enough to retell it, then tells it to a small group of younger children at a family gathering or a friend's playgroup. At the end the little ones have had a story time run by the learner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the story",
+     "do": [
+      "Pick a short picture book younger children will love",
+      "Say what happens first, next and last without looking"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Tell it to your family, holding the book so they see the pictures",
+      "Plan what you will do if you feel shy, like taking one slow breath"
+     ]
+    },
+    {
+     "name": "Tell it to the little ones",
+     "do": [
+      "Ask a grown-up to set up a story time with a few younger children you know and to stay in the room the whole time",
+      "Retell the story to them in order, all the way to the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-hands-2",
+      "public-speaking-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-020-1",
+   "name": "Family Talk Night",
+   "summary": "Each family member gives a three-minute talk on something they know, and the learner is the listening judge: no interrupting, writing the main idea and two details of each talk, and telling every speaker one thing they did well. The learner also gives a short talk of their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the night",
+     "do": [
+      "Ask each family member to pick a topic they know well",
+      "Make a listening sheet with spaces for main idea, two details and one thing done well"
+     ]
+    },
+    {
+     "name": "Give your own talk",
+     "do": [
+      "Plan a three-minute talk with three facts in order and a clear ending",
+      "Give it to open the night"
+     ]
+    },
+    {
+     "name": "Listen and give feedback",
+     "do": [
+      "Listen to every talk without interrupting and fill in your sheet",
+      "Tell each speaker their main idea, two details and one thing they did well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 20,
+     "can_dos": [
+      "public-speaking-20-heart-1",
+      "public-speaking-20-head-1"
+     ]
+    },
+    {
+     "ladder": "sales",
+     "rung": 0,
+     "can_dos": [
+      "sales-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-020-2",
+   "name": "Note Card Report",
+   "summary": "The learner researches a topic they love, builds a set of note cards and one simple picture board, practices pace and looking up, and gives the report to a club, class or group of friends. At the end there is a finished talk kit and a delivered report.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the talk",
+     "do": [
+      "Find five facts about your topic in library books",
+      "Put them in order on note cards with only key words, and write a clear ending",
+      "Make one picture board that helps people follow along"
+     ]
+    },
+    {
+     "name": "Practice pace",
+     "do": [
+      "Give the talk to a grown-up who raises a hand whenever you go too fast",
+      "Practice until you can look up from your cards after every fact"
+     ]
+    },
+    {
+     "name": "Give the report",
+     "do": [
+      "Give the report to a club, class or small group of friends",
+      "Ask a grown-up to count how often you looked up and talk about it afterwards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 20,
+     "can_dos": [
+      "public-speaking-20-hands-1",
+      "public-speaking-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-020-3",
+   "name": "Weekly Big Question Circle",
+   "summary": "For a season the family holds a short weekly discussion on one big question, like should children have homework, with clear group rules the learner helps write. At the end the learner can show they take turns, stay on topic and build on what others say.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the rules",
+     "do": [
+      "Write three rules with the family: take turns, stay on topic, build on what someone said",
+      "Start a jar of big questions everyone can add to"
+     ]
+    },
+    {
+     "name": "Run the circle",
+     "do": [
+      "Pull one question from the jar each week and talk for fifteen minutes",
+      "Start your turn by linking to what the last person said"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the skills",
+     "do": [
+      "Ask a grown-up to count your turns, on-topic comments and build-ons for one circle",
+      "At the end of the season, tell each person one thing they did well in the circles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 20,
+     "can_dos": [
+      "public-speaking-20-hands-3",
+      "public-speaking-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-010-6",
+   "name": "Mystery Bag Special Thing",
+   "summary": "Hide one familiar object in a bag, give two clues and tell a small group what makes it special from hello to \"the end.\"",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Help choose a sturdy object and an opaque bag",
+      "Gather two to four people the speaker knows"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Give clues",
+     "do": [
+      "Say how it feels and what it can do",
+      "Look at one friendly face and wait for a guess"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Take it out, say its name and tell one special thing about it",
+      "Finish with \"that is my special thing\" and let one person ask a question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 10,
+     "can_dos": [
+      "public-speaking-10-hands-1",
+      "public-speaking-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-030-4",
+   "name": "Paper Airplane How-To Table",
+   "summary": "Teach an audience to fold one paper airplane while you explain each step and show the plane flying at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write an opening question, five folds in order and one closing tip",
+      "Make a finished plane and one half-folded backup"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Hold the paper so people can see, say what to do before doing it and wait for them",
+      "Use large paper if the group is wide"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Guide three family or class members to a finished plane",
+      "Fly it only toward an open wall away from faces"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask listeners to retell the folds",
+      "Fix the step most people missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 30,
+     "can_dos": [
+      "public-speaking-30-hands-1",
+      "public-speaking-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-030-5",
+   "name": "Four Slides, No Reading",
+   "summary": "Build a three-minute talk with four visuals that add meaning without holding the words you plan to say.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Write one main message and three points",
+      "Give each visual only one job, such as compare, locate or show change"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use large pictures, simple labels and no more than seven words on a slide",
+      "Write your spoken notes elsewhere"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Face people, let them look and then explain",
+      "Keep going if the screen fails"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three listeners for the main message and one detail",
+      "Remove a visual nobody used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 30,
+     "can_dos": [
+      "public-speaking-30-hands-2",
+      "public-speaking-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-030-6",
+   "name": "New Room Introduction",
+   "summary": "Give a two-minute introduction to a new, adult-led group and leave people with one true question to ask you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Say first name, what you do or enjoy, one example and what you care about",
+      "Leave out address, school name and private family facts"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Open without \"um,\" pause after your name and end on purpose",
+      "Ask a parent whether it sounds like you"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Speak in a class, club or family friend's gathering with a known adult present",
+      "Answer one question or say you will find out"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Have the adult tell you what the room remembered",
+      "Replace one general line with a clearer example"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 30,
+     "can_dos": [
+      "public-speaking-30-hands-3",
+      "public-speaking-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-040-6",
+   "name": "Ten Minutes From an Outline",
+   "summary": "Give a ten-minute researched talk from a one-page outline and have listeners recall its claim and three supports.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Use at least four different sources and write one question your talk answers",
+      "Mark a fact that challenges your first idea"
+     ]
+    },
+    {
+     "name": "Outline",
+     "do": [
+      "Build opening, three developed points, transitions and close with source names",
+      "Use phrases, not full paragraphs"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Talk it aloud three ways, then set one version",
+      "Time it and leave room for pauses"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Speak to a known group with an adult host",
+      "Ask listeners to write claim and supports before discussing delivery"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 40,
+     "can_dos": [
+      "public-speaking-40-head-1",
+      "public-speaking-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-040-7",
+   "name": "Claim or Support Listening Log",
+   "summary": "Listen to seven short talks and separate the main claim, its support and any story used only to hold attention.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Choose talks from different fields and views",
+      "Stop before the speaker's summary"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Write the main claim in one sentence and put example, number, testimony and reasoning beneath it",
+      "Mark a missing link"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Listen to the close and see whether the claim changed",
+      "Look for support that proves something smaller"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain two maps to a partner",
+      "Have them listen and challenge what you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 40,
+     "can_dos": [
+      "public-speaking-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-040-8",
+   "name": "Two Minute Topic Jar",
+   "summary": "Give 15 unprepared talks and make the last three clear, calm and complete inside two minutes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fill it",
+     "do": [
+      "Write 30 concrete topics and mix easy with awkward ones",
+      "Draw without swapping"
+     ]
+    },
+    {
+     "name": "Build fast",
+     "do": [
+      "Take 30 seconds to choose a claim, one example and an ending",
+      "Draw three boxes, not a script"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Breathe out, stand still for the first line and continue after a lost word",
+      "Stop within ten seconds of two minutes"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Film with permission and check opening, example, filler and close every fifth talk",
+      "Have a coach draw the final topics"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 40,
+     "can_dos": [
+      "public-speaking-40-hands-2",
+      "public-speaking-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-040-9",
+   "name": "Quiet Hands Nerve Routine",
+   "summary": "Design a five-minute routine for a nervous body and use it before three speaking tries of growing difficulty.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Write what happens in stomach, hands, breath and thoughts before a talk",
+      "Separate a feeling from a prediction"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Try longer exhales, feet on the floor, one gentle shoulder roll and the first line",
+      "Keep only what helps you begin"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Speak to one known person, then four, then a class or club with an adult nearby",
+      "Rate nerves before and after the first minute"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Teach the routine to someone else",
+      "Explain why the aim is to continue, not feel nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 40,
+     "can_dos": [
+      "public-speaking-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-050-6",
+   "name": "Reasoning Audit of a Famous Speech",
+   "summary": "Audit one public persuasive speech claim by claim and separate strong emotion from missing proof.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a complete transcript and recording",
+      "Write the purpose, audience and main claim before reading reactions"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Label fact, value, example, authority and prediction",
+      "Underline exaggeration, false choice and a missing middle step"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check three important facts and one source",
+      "Give credit where a claim is limited or honestly uncertain"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rewrite one weak passage without changing the speaker's goal",
+      "Have a coach explain which version is fairer and stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 50,
+     "can_dos": [
+      "public-speaking-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-050-7",
+   "name": "Six Minute Call to Act",
+   "summary": "Write and deliver a six-minute persuasive speech with cited evidence and one action a real audience can take.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know them",
+     "do": [
+      "Choose a local or shared issue and write what listeners now believe, gain and fear losing",
+      "Make the action possible"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use problem, cause, choice and call or another fitting shape",
+      "Include one honest cost and answer the best objection"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Say source and date aloud, use brief notes and turn numbers into human scale",
+      "Practice one pause before the call"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Ask listeners for the claim, best evidence and action",
+      "Revise the point they could not explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 50,
+     "can_dos": [
+      "public-speaking-50-hands-1",
+      "public-speaking-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-050-8",
+   "name": "Thirty Minute News Answer",
+   "summary": "Practice seven current-events speeches with 30 minutes to prepare and finish one that answers the question asked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Mix domestic and world questions with a coach or parent choosing suitable topics",
+      "Underline actor, place and what must be decided"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Use three recent sources with different roles, then make an answer, two reasons and source-date cues",
+      "Hide the full articles"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Aim for five to seven minutes and cite sources aloud",
+      "Address the best reason against your answer"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Take the final question under competition timing",
+      "Have a judge check answer, structure, evidence and truth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 50,
+     "can_dos": [
+      "public-speaking-50-hands-2",
+      "public-speaking-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-050-9",
+   "name": "Crossfire Without Shouting",
+   "summary": "Run a public-forum-style practice round and win one exchange by asking a question whose answer changes the case.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write four short yes-or-no or why questions that lead to one conclusion",
+      "Predict an honest answer that hurts you"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Take turns, listen to the whole answer and follow the words you hear",
+      "Do not speak over someone"
+     ]
+    },
+    {
+     "name": "Rebut",
+     "do": [
+      "Name their best point, answer its reason and compare what matters",
+      "Use at least one crossfire answer"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an adult judge score usefulness, control and truth",
+      "Redo the exchange with a different answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 50,
+     "can_dos": [
+      "public-speaking-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-050-10",
+   "name": "One Hard Critique, Next Show",
+   "summary": "Choose one coach or judge criticism and prove that you acted on it in your next speech.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear it",
+     "do": [
+      "Write the exact criticism without defending yourself",
+      "Ask for a second example only if it is unclear"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Turn it into one visible target, such as finish every sentence or explain two source limits",
+      "Film the old habit"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Make three short drills and one full run",
+      "Keep the message the same so you can see the difference"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give the next speech to the same critic if possible",
+      "Have them name what changed and what the change cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 50,
+     "can_dos": [
+      "public-speaking-50-heart-1",
+      "public-speaking-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-6",
+   "name": "Speech in Its Own Room",
+   "summary": "Analyze Abraham Lincoln's Second Inaugural Address or another landmark speech for the listeners who first heard it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rebuild the room",
+     "do": [
+      "Find who was there, why the speaker was speaking and what had just happened",
+      "Note what the audience expected to hear"
+     ]
+    },
+    {
+     "name": "Mark the text",
+     "do": [
+      "Trace the turn in structure, repeated words, short sentences and who is meant by \"all,\" \"both\" and \"us\"",
+      "Read three passages aloud to hear the pace"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Use a newspaper report, letter or historian's account for how it was received",
+      "Separate that from why we admire it now"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give an eight-minute talk with two read passages",
+      "Have a history or speech teacher challenge one claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-7",
+   "name": "AI Draft With a Red Pen",
+   "summary": "Have an AI tool draft a five-minute speech and slides, then mark every line to keep, cut, check or make your own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief it",
+     "do": [
+      "Check the AI tool's age rules with a parent and get their OK, or have them run it if you're too young, then give audience, purpose and time but no private details",
+      "Save the first draft untouched"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Strike claims that would fit any audience, check each fact at its source and circle rhythms you would never say",
+      "Count what survives"
+     ]
+    },
+    {
+     "name": "Remake",
+     "do": [
+      "Add a story only you can tell and cut each slide to one idea",
+      "Read it aloud and change what trips your tongue"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Deliver both versions to two listeners without saying which is which",
+      "Explain the three changes that mattered most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-8",
+   "name": "Four Signals, Four Moves",
+   "summary": "Give one talk to three small groups and make at least two planned adjustments each time because of what you saw.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn signals",
+     "do": [
+      "List what lost, bored, rushed and curious listeners do",
+      "Pair each with a move, such as an example, a cut, a slower pace or an open question"
+     ]
+    },
+    {
+     "name": "Build in room",
+     "do": [
+      "Mark one section you can drop and one spare example",
+      "Know your ending well enough to jump to it"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Put a trusted observer in the room to note faces and time",
+      "Make the move, then watch whether the room comes back"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Compare your memory with the observer's notes",
+      "Name a signal you missed and practice its move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-9",
+   "name": "One Chart Grandpa Can Repeat",
+   "summary": "Explain one technical finding to non-experts with a single clear visual and get the takeaway back in their own words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the point",
+     "do": [
+      "Read a real data set or study and write the finding in 12 plain words",
+      "Note what it does not show"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Choose one chart form, label the lines directly and title it with the finding",
+      "Start bar charts at zero and remove decoration"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell people how to read the axes before saying what happened",
+      "Turn one number into something they can picture"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three non-experts for the takeaway a day later",
+      "Redraw or reword until all three match your sentence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-10",
+   "name": "Hot Seat With Off-Topic Darts",
+   "summary": "Take 12 hostile, loaded or off-topic questions in a row and answer the fair part of each in under 40 seconds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Load the deck",
+     "do": [
+      "Have friends or family write four of each kind",
+      "Keep them about your topic, not your looks or private life"
+     ]
+    },
+    {
+     "name": "Learn the shape",
+     "do": [
+      "Pause, restate the fair question without the insult, answer it and return to your main point",
+      "Say so when you do not know"
+     ]
+    },
+    {
+     "name": "Take fire",
+     "do": [
+      "Stand for all 12 with a coach timing",
+      "Keep the same voice and distance from first to last"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Have the coach mark answered, dodged or snapped",
+      "Repeat every dodge until the answer comes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-060-11",
+   "name": "I Need to Correct That",
+   "summary": "Fix a real factual mistake in front of an audience you have spoken to and leave them with the right fact and its source.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Check a past talk line by line against its sources",
+      "If it is clean, look at a class report or club announcement you gave"
+     ]
+    },
+    {
+     "name": "Word it",
+     "do": [
+      "Write what you said, what is true and what it changes, in three sentences",
+      "Leave out long apology and blame"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Ask the adult host for two minutes with the same group",
+      "Correct slides or handouts the same day"
+     ]
+    },
+    {
+     "name": "Drill it live",
+     "do": [
+      "Have a friend plant one wrong number in a practice talk",
+      "Stop, correct it and return to your sentence within 20 seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 60,
+     "can_dos": [
+      "public-speaking-60-heart-1",
+      "public-speaking-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-070-6",
+   "name": "Audience Research Before the Invite",
+   "summary": "Research a group you have never met and rebuild an existing talk around what they believe and need.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the host",
+     "do": [
+      "Find out who attends, why, what they heard last and what would waste their time",
+      "Request two people you may interview, with a parent present if you are under 18"
+     ]
+    },
+    {
+     "name": "Read them",
+     "do": [
+      "Study their newsletter, meeting notes or trade press",
+      "Write three beliefs, one fear and five words they use differently from you"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Change opening, examples, objection and request",
+      "Keep a list of what stayed because it is true for anyone"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have one member of the group read the outline",
+      "Compare your predictions with the questions asked on the day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 70,
+     "can_dos": [
+      "public-speaking-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-070-7",
+   "name": "Three Minutes at the Public Hearing",
+   "summary": "Give testimony on a real public decision in the time allowed, with one request the panel can act on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Read the agenda item, staff report and sign-up steps",
+      "Attend or watch one full meeting first, with a parent if you are under 18"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put your request in the first two sentences, then one local fact, one lived example and one answer to the other side",
+      "Cut it to 20 seconds under the limit"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Address the chair, look up for the request and stop at the bell",
+      "Have a parent sit with you and give no home address beyond what the rules require"
+     ]
+    },
+    {
+     "name": "Stay",
+     "do": [
+      "Remain through the opposing speakers and the vote",
+      "Write what the panel asked and send a one-page follow-up through its official contact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 70,
+     "can_dos": [
+      "public-speaking-70-hands-1",
+      "public-speaking-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-070-8",
+   "name": "Bridge Back Interview Practice",
+   "summary": "Record four mock interviews in which you answer the question asked and still land three main points.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set points",
+     "do": [
+      "Write three messages of one sentence each with a fact or story",
+      "List the five questions you hope nobody asks"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have an adult play a friendly host, a rushed reporter and a skeptic",
+      "Answer first, then bridge with a phrase such as \"what matters here is\""
+     ]
+    },
+    {
+     "name": "Learn the ground",
+     "do": [
+      "Study on the record, off the record and corrections",
+      "Never speculate, and do not fill a silence with a guess"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play the fourth recording for a coach",
+      "Mark each answer direct, bridged too soon or dodged, and redo two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 70,
+     "can_dos": [
+      "public-speaking-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-070-9",
+   "name": "Voice for an Unseen Listener",
+   "summary": "Record a 12 minute audio or video episode that a test listener finishes, then fix the exact minute where attention drops.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan for the ear",
+     "do": [
+      "Write a first 20 seconds that promises something, short sentences and a signpost every three minutes",
+      "Picture one listener"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Put the microphone a hand's width away and slightly off to the side, in a soft-furnished room",
+      "Look at the lens, not your own face"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Stand or sit tall, vary pace and smile where the words do",
+      "Do a second take of the opening after you are warm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask five known people to note when they drifted",
+      "Recut that minute, and have a parent approve anything shared if you are under 18"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 70,
+     "can_dos": [
+      "public-speaking-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-070-10",
+   "name": "Toast That Fits the Person",
+   "summary": "Write and give a two to three minute toast, tribute or award speech that could honor nobody else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask four people for a moment when this person showed who they are",
+      "Choose one story and leave out anything that would embarrass"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Open with your link to the person, tell the story, name the quality it shows and end with a line everyone can join",
+      "Test it by swapping in another name"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Learn the first and last lines by heart and hold a small card",
+      "Practice stopping for laughter or tears"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Speak at the real occasion with glass, plaque or gift within reach",
+      "Ask the person later which detail mattered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 70,
+     "can_dos": [
+      "public-speaking-70-hands-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-080-6",
+   "name": "Full Speech Evaluation in Three Minutes",
+   "summary": "Evaluate six speakers in three spoken minutes each, with one priority they can practice the same day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen on paper",
+     "do": [
+      "Split the page into content, structure, voice and body",
+      "Write exact words and times, not grades"
+     ]
+    },
+    {
+     "name": "Choose one",
+     "do": [
+      "Pick the change that would help the audience most",
+      "Keep the other notes for a private talk"
+     ]
+    },
+    {
+     "name": "Speak it",
+     "do": [
+      "Name what worked and why, give the change and show the drill, such as three openings with a full pause",
+      "End without a hollow summary"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Hear each speaker again within two weeks",
+      "Have them say whether your one change was the right one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-080-7",
+   "name": "Forum Chair With a Fair Clock",
+   "summary": "Moderate a panel or public forum that ends on time with each speaker's share of the talk within two minutes of the others.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Call each panelist, read their work and write two questions only that person can answer",
+      "Tell all of them the time rules and signals"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Introduce each in under 40 seconds at equal length",
+      "State how audience questions will be chosen"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Log speaking time on a card and ask a follow-up when an answer slides away",
+      "Give the one you disagree with the same room"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Warn at five minutes, take one line from each and stop on schedule",
+      "Have a timekeeper give you the totals and check your follow-ups for tilt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-hands-1",
+      "public-speaking-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-080-8",
+   "name": "Live Clash Before the Public",
+   "summary": "Debate a prepared opponent before a public audience and shift at least a few undecided listeners by reasons they can name.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the terms",
+     "do": [
+      "Settle motion wording, speaking times, moderator and a before-and-after vote",
+      "Exchange sources a week ahead"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write your opponent's best case and have a colleague argue it against you twice",
+      "Choose the two clashes that will decide it"
+     ]
+    },
+    {
+     "name": "Debate",
+     "do": [
+      "Answer what was just said before returning to your case",
+      "Talk to the audience, not the opponent's notes"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Compare the votes and read listeners' reasons",
+      "Watch the film with your opponent and agree on each side's best moment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-080-9",
+   "name": "Hour Workshop With Work in It",
+   "summary": "Design and lead a 60 minute adult workshop in which people practice for at least 20 minutes and leave with something finished.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the end",
+     "do": [
+      "Write what people will be able to do and the piece they will carry out",
+      "Cut every topic that does not lead there"
+     ]
+    },
+    {
+     "name": "Pace it",
+     "do": [
+      "Change activity about every ten minutes among story, demonstration, pair work and discussion",
+      "Mark what drops if you start late"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give one instruction at a time, walk the room and use what people made as your next example",
+      "Protect the last five minutes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Collect the finished pieces and one unsigned question each",
+      "Ask two weeks later who used it, then rebuild the weakest block"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-080-10",
+   "name": "Six Sessions, One New Voice",
+   "summary": "Coach a newer speaker through six sessions until listeners who know neither of you can pick the later recording.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin with evidence",
+     "do": [
+      "Film a three-minute talk and ask what they want to be able to do",
+      "Agree on two goals and one habit to leave alone"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Spend most of each session with them on their feet",
+      "Give one drill, such as marking breaths or landing the last word, and hear it three times"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Have them judge their own film before you speak by the fourth session",
+      "Let them choose the final talk"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Play first and last clips in random order to three listeners",
+      "Have the speaker explain what they now do without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-hands-4",
+      "public-speaking-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-6",
+   "name": "My Voice, Machine Rehearsal",
+   "summary": "Prepare one real talk with AI tools for drafting, rehearsal and analysis, and keep a log that shows which decisions were yours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Divide the work",
+     "do": [
+      "Decide in advance what the tool may do, such as raise objections or count pace, and what it may not",
+      "Enter nothing confidential"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record each suggestion as used, changed or refused with a reason",
+      "Check every fact and quotation at the source"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set its delivery notes beside a human coach's",
+      "Mark where it praised something the coach found flat"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give the talk and then show a colleague the log",
+      "Name the passages no tool could have supplied"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-7",
+   "name": "Speech in Another Person's Mouth",
+   "summary": "Write a seven-minute speech that another person delivers, and make it sound so like them that friends do not suspect a writer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Interview them for an hour and record it with permission",
+      "Note sentence length, favorite words, humor and words they avoid"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Build from a story they told you and a view they hold",
+      "Write for breath with short lines and clear stress"
+     ]
+    },
+    {
+     "name": "Fit it",
+     "do": [
+      "Have them read it aloud twice while you stay quiet",
+      "Change every stumble and any line they would not defend"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hear it delivered and ask two people who know them what sounded borrowed",
+      "Keep your authorship private unless they choose to share it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-8",
+   "name": "Crisis Briefing Cold Start",
+   "summary": "Run three mock crisis briefings from an incomplete fact sheet and stay accurate through ten minutes of hard questions each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the case",
+     "do": [
+      "Have a colleague write a product recall, a data leak and a workplace injury",
+      "Ask them to hold back two new facts for midway"
+     ]
+    },
+    {
+     "name": "Prepare in 30 minutes",
+     "do": [
+      "Write what we know, what we do not, what we are doing and when we speak next",
+      "Lead with the people affected"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Answer without guessing, blaming or \"no comment\"",
+      "Correct an earlier statement openly when a new fact breaks it"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a former reporter and a lawyer mark each claim true, unknown or overstated",
+      "Rewrite the opening of the worst round"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-9",
+   "name": "Speaking Course With a Fair Rubric",
+   "summary": "Design and teach a six-session speaking course in which every learner speaks every time and is judged by a tested rubric.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan backward",
+     "do": [
+      "Choose the final talk and four skills it needs",
+      "Order sessions from low-risk pairs to the full room"
+     ]
+    },
+    {
+     "name": "Write the rubric",
+     "do": [
+      "Describe three levels of each skill in things a listener can observe",
+      "Have two people score the same five clips and rewrite lines where they split"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Keep your talking under a quarter of the time",
+      "Give each learner one note from you and one from a peer per session"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Score first and last talks in random order",
+      "Report gains, dropouts and the session you would replace"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-10",
+   "name": "Three Styles, One Workshop",
+   "summary": "Coach three very different speakers on the same text and help each grow without borrowing your own manner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear them",
+     "do": [
+      "Record each reading the passage and telling a story",
+      "Write what is already theirs, such as dryness, warmth or speed"
+     ]
+    },
+    {
+     "name": "Coach apart",
+     "do": [
+      "Give each a different goal and drill drawn from their own best moment",
+      "Never demonstrate the line yourself"
+     ]
+    },
+    {
+     "name": "Bring together",
+     "do": [
+      "Have them perform for one another",
+      "Ask each to name one strength in another speaker that would not suit them"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask a listener who knows your speaking to spot any imitation",
+      "Change the coaching where one appears"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-090-11",
+   "name": "Bad News Town Room",
+   "summary": "Watch two public meetings where an organization delivers bad news, then coach a spokesperson team to do it better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Attend or view full recordings and time how long the news takes to arrive",
+      "Note the first moment the room loses trust"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark accuracy, plain words, care for those affected and promises that could not be kept",
+      "Read what people said afterward"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Have three spokespeople deliver one invented closure notice in their own words",
+      "Press each with the questions you heard"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write a one-page briefing order for the organization",
+      "Have the team use it in a rehearsal you do not lead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 90,
+     "can_dos": [
+      "public-speaking-90-hands-1",
+      "public-speaking-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-6",
+   "name": "Three Keynotes, One Method",
+   "summary": "Write a critical essay on one speaker's body of work, using rhetorical theory and research to explain what lasts and what fails.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the set",
+     "do": [
+      "Take at least three complete speeches by a historical speaker, such as Sojourner Truth or Winston Churchill",
+      "Establish which text is reliable and which was edited later"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Trace invention, arrangement, style and delivery across all three",
+      "Use one modern theory beside the classical canon"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Make a claim other critics have not made and test it on the weakest speech",
+      "Cite reception from the time"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Present it to communication scholars or a journal",
+      "Revise the claim that drew the best objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-7",
+   "name": "Where the Human Stays",
+   "summary": "Write and publish the AI rules for your own speaking practice after testing an AI-written talk and a synthetic voice on live listeners.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Play a synthetic reading, read an AI-written text yourself and give your own talk on one subject",
+      "Ask listeners what they trusted, recalled and felt"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Separate what a live speaker adds, such as risk, response and accountability",
+      "List apart the habits you simply prefer"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set rules for drafting, voice likeness, client secrets, disclosure and fact checks",
+      "Include what you will refuse"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Give the rules to organizers and coached speakers",
+      "Review one engagement against them and amend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-8",
+   "name": "Keynote for 300 Strangers",
+   "summary": "Prepare and give an invited keynote strong enough that the organizers ask you back or recommend you in writing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Accept well",
+     "do": [
+      "Interview the organizer and four attendees",
+      "Write the one change the room should leave with and turn down the date if you are the wrong speaker"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make one argument with three movements, a story that carries evidence and a callback at the close",
+      "Test it on two smaller rooms"
+     ]
+    },
+    {
+     "name": "Own the room",
+     "do": [
+      "Check sound, sightlines, clicker and light an hour ahead",
+      "Prepare a 30, 45 and 20 minute version and speak without slides if they fail"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Ask the organizer for blunt notes and what attendees repeated a month later",
+      "Keep the new invitation or referral with your changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-9",
+   "name": "Both Sides Say Fair",
+   "summary": "Moderate an event between sharply opposed guests and have both sides confirm in writing that they got a fair hearing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Settle rules",
+     "do": [
+      "Agree on format, times, topics, fact disputes and removal of disrupters with both camps before anyone is announced",
+      "Publish them"
+     ]
+    },
+    {
+     "name": "Write questions",
+     "do": [
+      "Have a reader from each side mark loaded words",
+      "Give equally hard questions in alternating order"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Cut off both at the same second, restate a question that was dodged and stop crowd noise early",
+      "Have trained venue staff handle any disturbance"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Count time, interruptions and follow-ups from the recording",
+      "Ask both camps for a written verdict and publish your own errors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-10",
+   "name": "Speaker's First Invited Talk",
+   "summary": "Coach two speakers from raw idea to a first invited talk or deep tournament run and stay out of the credit.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the seed",
+     "do": [
+      "Ask what they know that the audience does not",
+      "Have them tell it ten ways before anyone writes"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set dated tests in small rooms and let audience evidence settle your disagreements",
+      "Bring in a coach with a different ear for one session"
+     ]
+    },
+    {
+     "name": "Open the door",
+     "do": [
+      "Help them find suitable calls and write their own pitch",
+      "Let organizers deal with them directly"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Sit where they cannot look to you",
+      "Have each write what they changed and why, and send praise addressed to you on to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-speaking-100-11",
+   "name": "Speaker's Reading Circle",
+   "summary": "Lead a monthly circle in which experienced speakers study one great speech, perform part of it and criticize their own latest talk by its standard.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose the year",
+     "do": [
+      "Pick 12 speeches across eras, cultures and purposes, with reliable texts",
+      "Pair each with one article of scholarship"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have a member perform three minutes, then ask how the passage works before whether they like it",
+      "Rotate the lead by the third meeting"
+     ]
+    },
+    {
+     "name": "Turn it inward",
+     "do": [
+      "Each month one member plays five minutes of a recent talk",
+      "Apply the same questions with the same rigor"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Gather each member's best page of criticism into a shared reader",
+      "Have two members show a recent talk that changed because of the circle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-speaking",
+     "rung": 100,
+     "can_dos": [
+      "public-speaking-100-head-1",
+      "public-speaking-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

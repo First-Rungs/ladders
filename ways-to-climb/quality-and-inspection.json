@@ -1,0 +1,2135 @@
+{
+ "ladder": "quality-and-inspection",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-quality-and-inspection-030-4",
+   "name": "Favorite Loses, Spec Wins",
+   "summary": "The inspector judges things by a written standard, even when a favorite fails.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and check",
+     "do": [
+      "Set three clear pass or fail points",
+      "Judge ten similar items, including one you like"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell why each passed or failed",
+      "Let someone recheck two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-heart-1",
+      "quality-and-inspection-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-030-5",
+   "name": "Two Batches, One Number Story",
+   "summary": "The inspector compares two batches using average and range.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and work out",
+     "do": [
+      "Take ten readings from each",
+      "Find mean and range",
+      "Show both on a line"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Tell which batch is steadier",
+      "Explain why the average alone could fool you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-1",
+   "name": "Nature Treasure Sort",
+   "summary": "The learner collects leaves, stones, sticks and pinecones on a walk, then sorts the haul at home by size, color and shape. At the end there is a sorted treasure tray the learner can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the treasures",
+     "do": [
+      "Only collect things too big to fit in your mouth, and keep a grown-up beside you while you sort.",
+      "Go on a walk with a grown-up and fill a bag with leaves, stones and sticks from the ground, leaving berries and mushrooms where they grow",
+      "Find two things that look the same and two that look very different"
+     ]
+    },
+    {
+     "name": "Sort the haul",
+     "do": [
+      "Line them up from smallest to biggest",
+      "Mix them up and sort them again by color",
+      "Sort them one more time by shape, like round, long and flat"
+     ]
+    },
+    {
+     "name": "Show the tray",
+     "do": [
+      "Put each group in its own section of an egg box or tray",
+      "Show a grown-up two treasures and say how they are the same and how they are different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-hands-1",
+      "quality-and-inspection-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-2",
+   "name": "Sock Pair Detective",
+   "summary": "The learner becomes the family's sock pair finder, sorting clean laundry socks by size and color and matching the pairs. At the end the learner can do the family's sock basket and explain why two odd socks are not a pair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort the pile",
+     "do": [
+      "Tip out clean socks and sort them into grown-up size and child size",
+      "Sort each pile again by color"
+     ]
+    },
+    {
+     "name": "Match the pairs",
+     "do": [
+      "Find two socks that look the same and fold them together",
+      "Put any sock with no match in an odd-socks box"
+     ]
+    },
+    {
+     "name": "Own the job",
+     "do": [
+      "Do the sock basket on laundry day for three weeks",
+      "Show a grown-up two socks that almost match and say what is different about them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-head-1",
+      "quality-and-inspection-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 0,
+     "can_dos": [
+      "personal-and-household-services-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-3",
+   "name": "Copy the Tower Card",
+   "summary": "A grown-up draws simple picture cards of block towers, and the learner builds each one, checks it against the card and fixes any block that does not match. At the end the learner makes a tower card of their own for a grown-up to copy and check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the cards ready",
+     "do": [
+      "Draw five simple tower pictures using the colors and shapes of blocks you own",
+      "Start with three blocks and go up to six"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build and check",
+     "do": [
+      "Build each tower from its card",
+      "Hold the card next to your tower and check every block, bottom to top",
+      "Swap any block that does not match and check again"
+     ]
+    },
+    {
+     "name": "Make your own card",
+     "do": [
+      "Build a tower and color a card that shows it",
+      "Watch a grown-up build it and tell them which block is different, if any"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-heart-1",
+      "quality-and-inspection-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-4",
+   "name": "What Changed Tray Game",
+   "summary": "The family plays an afternoon of what-changed: someone secretly swaps, moves or takes away one thing on a tray of small objects, and the learner spots what is different. At the end the learner runs a round for the grown-ups.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play the game",
+     "do": [
+      "Put six things on a tray that are too big to fit in a small child's mouth, like a spoon, a ball and a big toy car",
+      "While the learner covers their eyes, change one thing"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot the change",
+     "do": [
+      "Look carefully and say what is different",
+      "Say how it changed, like it moved, it is a different color or it is gone",
+      "Play until you get five right"
+     ]
+    },
+    {
+     "name": "Run a round",
+     "do": [
+      "Change one thing on the tray while a grown-up hides their eyes",
+      "Check their answer and say if it is the same as what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-5",
+   "name": "Complete Puzzle Check",
+   "summary": "Before the family gives away outgrown puzzles and toys, the learner checks each puzzle by putting it together and finds any missing or wrong piece, then sorts the good ones into a giving box. At the end only complete puzzles go to another family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check each puzzle",
+     "do": [
+      "Put together each puzzle you have outgrown",
+      "Find any piece that is from a different puzzle and put it back in the right box",
+      "Tell a grown-up if a puzzle has a hole where a piece is missing"
+     ]
+    },
+    {
+     "name": "Sort the toys",
+     "do": [
+      "Sort the other outgrown toys into big and small",
+      "Put any broken toy in a separate pile for a grown-up to look at"
+     ]
+    },
+    {
+     "name": "Pack the giving box",
+     "do": [
+      "Pack only the complete puzzles and good toys",
+      "Take the box to a family or donation spot together"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-heart-1",
+      "quality-and-inspection-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-1",
+   "name": "Make and Test a Ruler",
+   "summary": "The learner makes their own card ruler by copying the centimeter marks from a real one, then tests it by measuring the same objects with both. At the end there is a homemade ruler and an honest note of where it is off.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the marks",
+     "do": [
+      "Find zero on a real ruler and the long centimeter marks",
+      "Measure five things to the nearest centimeter and have a grown-up check"
+     ]
+    },
+    {
+     "name": "Make your ruler",
+     "do": [
+      "Cut a strip of stiff card longer than twenty centimeters",
+      "Copy each centimeter mark from the real ruler and number them"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Measure five objects with your ruler and with the real one and write both numbers",
+      "Show a grown-up any place your ruler is off and say what you think went wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-head-1",
+      "quality-and-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-2",
+   "name": "Longer or Shorter Hunt",
+   "summary": "The learner cuts a target string exactly twenty centimeters long, then hunts through the house and garden for things to measure and sort into longer, shorter or right on target. At the end there is a sorting chart with real measurements.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the target",
+     "do": [
+      "Measure and cut a string exactly twenty centimeters long",
+      "Make a chart with three columns: shorter, on target, longer"
+     ]
+    },
+    {
+     "name": "Hunt and measure",
+     "do": [
+      "Find ten things indoors and outdoors, like a spoon, a leaf or a shoe",
+      "Measure each one to the nearest centimeter with a ruler and write it in the right column"
+     ]
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Show a grown-up your chart and measure two of the objects again in front of them",
+      "Say which find was closest to the target"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-hands-1",
+      "quality-and-inspection-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-3",
+   "name": "Bookmarks Cut to Size",
+   "summary": "The learner makes a batch of decorated bookmarks that must each be fifteen centimeters long, checks every one against the target, and only gives or sells the ones that pass. At the end there is a batch of checked bookmarks and an honest count of the misses.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the batch",
+     "do": [
+      "Measure and cut ten card strips, each fifteen centimeters long",
+      "Decorate each one"
+     ]
+    },
+    {
+     "name": "Check every one",
+     "do": [
+      "Measure each bookmark and sort it into on target, too short or too long",
+      "Tell a grown-up how many you cut wrong and trim or remake them"
+     ]
+    },
+    {
+     "name": "Hand out the good ones",
+     "do": [
+      "Give the bookmarks that pass to relatives, or sell them at a price you agree with each buyer before you hand them over",
+      "Show a grown-up your final batch and measure any one they pick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-hands-1",
+      "quality-and-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-4",
+   "name": "Bean Sprout Height Log",
+   "summary": "The learner sprouts a few beans in jars and measures each one every couple of days to the nearest centimeter, watching for the day each passes a ten-centimeter target. At the end there is a height log that shows which bean got there first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plant the beans",
+     "do": [
+      "Put three beans in jars with damp paper towel and label them",
+      "Make a log with a column for each bean and a row for each measuring day"
+     ]
+    },
+    {
+     "name": "Measure and log",
+     "do": [
+      "Every two days, measure each sprout to the nearest centimeter and write it down",
+      "Mark the day each sprout passes ten centimeters"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the family your log and say which bean reached the target first",
+      "Measure the tallest sprout in front of a grown-up to check your last reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-head-1",
+      "quality-and-inspection-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-5",
+   "name": "Guess Then Measure Game",
+   "summary": "The family guesses the length of ten objects, then the learner measures each one with a ruler and says whose guess came closest. Anyone, including the learner, who misreads the ruler says so and measures again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "Pick ten objects shorter than a ruler and line them up",
+      "Make a guess sheet with a column for each player's guess"
+     ]
+    },
+    {
+     "name": "Guess and measure",
+     "do": [
+      "Everyone writes a guess in centimeters or half inches for each object",
+      "The learner measures each object and writes the real length"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare and check",
+     "do": [
+      "Say whose guess was closest for each object and by how much",
+      "Have a grown-up re-measure two objects and say out loud if your reading was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-heart-1",
+      "quality-and-inspection-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-020-2",
+   "name": "Family Recall Sweep",
+   "summary": "With a grown-up, the learner lists the family's safety-related products like the car seat, crib, helmets and toys, finds their model numbers, and checks each one on the official government recall website. They then offer the same sweep to a grandparent or neighbor with young children.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what a recall is",
+     "do": [
+      "Explain why makers check products before they are sold",
+      "Explain what a recall is and what a family should do if something they own is recalled"
+     ]
+    },
+    {
+     "name": "List the products",
+     "do": [
+      "Find the label on the car seat, helmets and other children's gear and write the maker and model number",
+      "Put them in a table with a column for the recall result"
+     ]
+    },
+    {
+     "name": "Check and share",
+     "do": [
+      "Sit with a grown-up and look up each product on the official government recall website",
+      "Fill in the result and show the grown-up any match",
+      "With your grown-up along, offer to do the same sweep for a grandparent or neighbor with young children"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 20,
+     "can_dos": [
+      "quality-and-inspection-20-hands-2",
+      "quality-and-inspection-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-020-3",
+   "name": "Toy Shelf Inspector",
+   "summary": "The learner makes an inspection card for the family toy shelf, checking for loose small parts, sharp edges, cracked plastic and loose battery covers, then inspects every toy and records the results. At the end there is a reusable inspection card and a shelf with the faulty toys taken out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the inspection card",
+     "do": [
+      "Do this with a grown-up beside you, and let them handle anything sharp, broken or with a loose battery.",
+      "Write five checks, like no sharp edges, no cracks, no loose small parts and battery covers screwed shut",
+      "Make a record sheet with a line for each toy"
+     ]
+    },
+    {
+     "name": "Inspect the shelf",
+     "do": [
+      "Check every toy against the card and record pass or fail",
+      "Put every failed toy in a fix-or-toss box"
+     ]
+    },
+    {
+     "name": "Report the faults",
+     "do": [
+      "Show a grown-up your record and each failed toy",
+      "Own up to any fault you caused and say how it happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 20,
+     "can_dos": [
+      "quality-and-inspection-20-hands-1",
+      "quality-and-inspection-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-020-4",
+   "name": "Yard Sale Stock Check",
+   "summary": "Before a family yard sale, the learner writes a good-enough-to-sell checklist, checks every item against it with a grown-up's help on recalls, and records each result. Only items that pass go on the table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the checklist",
+     "do": [
+      "List the checks: works, has all its parts, clean, no cracks or sharp edges, battery covers screwed shut",
+      "Write why a seller checks things before sale, and what a recall is"
+     ]
+    },
+    {
+     "name": "Check every item",
+     "do": [
+      "Check each item against the list and record pass or fail on a sheet, but leave anything sharp or with a plug to a grown-up, who looks for damage before testing it",
+      "Sit with a grown-up to look up any toy, baby item, helmet or anything with a plug on the official recall list"
+     ]
+    },
+    {
+     "name": "Sell only what passes",
+     "do": [
+      "Put every failed item in a separate box and tell a grown-up why it failed",
+      "On sale day, with a grown-up at the table, tell a buyer who asks how you checked their item"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 20,
+     "can_dos": [
+      "quality-and-inspection-20-head-1",
+      "quality-and-inspection-20-hands-1",
+      "quality-and-inspection-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-020-5",
+   "name": "Helmet Fit Check Sign-off",
+   "summary": "The learner writes a helmet fit and condition checklist, checks every family bike helmet against it and records each result, then shows a grown-up they can do the check correctly. From then on the learner is trusted to run the family's helmet check before rides.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the checklist",
+     "do": [
+      "List the checks: no cracks or crash damage, straps and buckle work, sits level one or two finger-widths above the eyebrows, side straps make a V under each ear, no more than one or two fingers fit under the chin strap",
+      "Write why a helmet that has been in a crash is replaced even when it looks fine"
+     ]
+    },
+    {
+     "name": "Check every helmet",
+     "do": [
+      "Check each family member's helmet on their head against the list and record pass or fail for each line",
+      "Report every fail to a grown-up, including a helmet you dropped hard or crashed in yourself"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Run the whole check on one helmet while a grown-up watches and re-checks your result",
+      "Put any failed helmet aside until it is adjusted or replaced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 20,
+     "can_dos": [
+      "quality-and-inspection-20-hands-1",
+      "quality-and-inspection-20-heart-1",
+      "quality-and-inspection-20-head-1"
+     ]
+    },
+    {
+     "ladder": "bmx-riding",
+     "rung": "gear-fit-and-check",
+     "can_dos": [
+      "bmx-riding-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-000-6",
+   "name": "Which Lid Fits Best",
+   "summary": "Match a pile of plastic kitchen containers to their lids and set aside every lid that has no partner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mix",
+     "do": [
+      "Help a grown-up put six big containers and their lids on the floor",
+      "Look for a round one and a square one"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Put a lid on and press all around the edge",
+      "Say \"fits\" or \"does not fit\"",
+      "Turn it or try a different lid when a corner pops up"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Line the matched sets up from small to big",
+      "Put lonely lids in their own pile",
+      "Show someone one lid that you had to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 0,
+     "can_dos": [
+      "quality-and-inspection-00-head-1",
+      "quality-and-inspection-00-hands-1",
+      "quality-and-inspection-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-010-6",
+   "name": "Catch the Wrong Label",
+   "summary": "A parent tags eight household things with their lengths, two tags are wrong, and you find the bad ones with a ruler.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the puzzle",
+     "do": [
+      "Tag eight straight things with a length to the half inch",
+      "Make two tags wrong by an inch or more",
+      "Write the true answers on a hidden card"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Line up the zero mark, not the ruler's end, with the edge",
+      "Measure each thing and write your number beside the tag's number",
+      "Circle the tags that disagree"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Measure the circled ones again from the other end",
+      "Check your list against the hidden card",
+      "Say out loud any you got wrong and fix the number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 10,
+     "can_dos": [
+      "quality-and-inspection-10-head-1",
+      "quality-and-inspection-10-hands-1",
+      "quality-and-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-020-6",
+   "name": "Air, Brakes, Chain Check Month",
+   "summary": "Check the family bicycles every week with a written air, brakes and chain card and keep a record a rider can trust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the card",
+     "do": [
+      "Copy the pressure range printed on each tire's sidewall",
+      "Add brake levers, brake pads, chain, quick releases and handlebar",
+      "Make a column for pass, fail and date"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Read the pressure with a gauge",
+      "Squeeze each lever and see that it stops before touching the grip",
+      "Spin the wheels with your fingers clear of the spokes and chain, and look for rubbing. Then have a grown-up check the brakes and handlebar, and that both wheels are on tight, before anyone rides"
+     ]
+    },
+    {
+     "name": "Hold the bad one",
+     "do": [
+      "Hang a \"do not ride\" tag on any bike that fails",
+      "Tell a parent even if you caused the damage",
+      "Write who fixed it and check that line again with a grown-up before anyone rides it"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Read four weeks of cards",
+      "Name the item that failed most",
+      "Explain to a rider why that item is looked at before the ride and not after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 20,
+     "can_dos": [
+      "quality-and-inspection-20-head-1",
+      "quality-and-inspection-20-hands-1",
+      "quality-and-inspection-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-030-6",
+   "name": "Wet Towel Strength Trials",
+   "summary": "Test three paper towels for wet strength with everything held the same but the towel, and publish a one-page result.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the method",
+     "do": [
+      "Cut 8-inch squares from each towel",
+      "Choose one bowl, one rubber band and one amount of water, such as a tablespoon in the center",
+      "Write how long to wait before loading"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Add coins one at a time until the towel tears",
+      "Do five trials for each towel",
+      "Mix up the order so the last towel does not get tired hands"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Find the mean and the range for each towel",
+      "Tell which towel was strongest and which was most even from piece to piece"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write the one thing you changed and four things you kept the same",
+      "Name the result that surprised you",
+      "Let a parent repeat two trials from your page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-hands-1",
+      "quality-and-inspection-30-head-1",
+      "quality-and-inspection-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-030-7",
+   "name": "Go and No-Go Card Gauge",
+   "summary": "Make a two-slot card gauge for clay pegs and use it to pass or fail thirty of them with no arguing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the spec",
+     "do": [
+      "Decide that a good peg is at least 10 and at most 12 millimeters thick",
+      "Write it down before anyone rolls clay"
+     ]
+    },
+    {
+     "name": "Build the gauge",
+     "do": [
+      "Cut one slot 12 millimeters wide and mark it GO",
+      "Cut one 10 millimeters wide and mark it NO-GO",
+      "Check both slots with a ruler and recut if either is off"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Roll thirty pegs with a friend",
+      "Pass a peg only if it drops through GO and will not enter NO-GO",
+      "Keep the fails in a labeled tray, even the pretty ones"
+     ]
+    },
+    {
+     "name": "Test the gauge",
+     "do": [
+      "Have your friend gauge the same thirty without seeing your answers",
+      "Talk over each one where you differ",
+      "Write a rule for how hard to push"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-hands-2",
+      "quality-and-inspection-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-030-8",
+   "name": "Does the Packet Weigh Enough",
+   "summary": "Weigh ten packets from one multipack on a kitchen scale and tell your family if the maker met the weight on the label.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the net weight in grams on a packet",
+      "Weigh one empty wrapper so you can take it away",
+      "Zero the scale before each reading"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Weigh ten sealed packets",
+      "Subtract the wrapper",
+      "Write each net weight in a table"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Work out the mean and the range",
+      "Count how many packets fall under the label weight",
+      "Explain how the mean can be fine while one packet is light"
+     ]
+    },
+    {
+     "name": "Tell them",
+     "do": [
+      "Show your numbers to the person who buys the groceries",
+      "Say what ten packets can and cannot prove about a whole factory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-head-1",
+      "quality-and-inspection-30-hands-2",
+      "quality-and-inspection-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-030-9",
+   "name": "Donated Marker Test Line",
+   "summary": "Sort a classroom's or library's old markers against a written spec so that only the working ones go back in the bins.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree on the spec",
+     "do": [
+      "Ask the teacher or librarian what counts as good",
+      "Write it as a test, such as \"draws a 10-inch line with no skips and the cap clicks shut\"",
+      "Make a sample line that just passes and one that just fails"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Draw one line with every marker on scrap paper",
+      "Compare it with the two sample lines",
+      "Put it in pass, fail or test again"
+     ]
+    },
+    {
+     "name": "Check yourself",
+     "do": [
+      "Pull ten from the pass bin and test them again",
+      "If one fails, go back through that color"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Count pass and fail for each color",
+      "Give the good bins back with your spec taped to the lid",
+      "Suggest which color to replace first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 30,
+     "can_dos": [
+      "quality-and-inspection-30-hands-2",
+      "quality-and-inspection-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-040-6",
+   "name": "Micrometer Reading Sign-Off",
+   "summary": "Show a shop teacher that you can zero a micrometer, read it to its smallest division and get the same answer twice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Name the anvil, spindle, sleeve, thimble and ratchet",
+      "Wipe both faces with clean paper",
+      "Close it with the ratchet and note any zero error"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Measure ten drill blanks or pins with your teacher nearby",
+      "Read the sleeve first, then the thimble, then the vernier if it has one",
+      "Write each size before you look at the marked one"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Measure five unknown pieces twice, in a different order the second time",
+      "Keep every pair within one smallest division",
+      "Let the teacher check two at random"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 40,
+     "can_dos": [
+      "quality-and-inspection-40-hands-1",
+      "quality-and-inspection-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-040-7",
+   "name": "Ruler, Caliper, Micrometer Showdown",
+   "summary": "Measure one steel pin twenty times with three tools and show on one graph which tool is precise and which is accurate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get a true value",
+     "do": [
+      "Ask the shop teacher for a gauge pin or block with its size marked",
+      "Let the tools and the pin sit in the same room for an hour"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Take twenty readings with each tool without looking back at the last one",
+      "Have a partner write them down"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Draw a dot plot for each tool on the same scale",
+      "Mark the true size as a line",
+      "Label which tool is spread out and which is shifted to one side"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write one sentence each for accuracy, precision and resolution using your own dots",
+      "Choose which tool you would trust for a tolerance of plus or minus 0.1 millimeter and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 40,
+     "can_dos": [
+      "quality-and-inspection-40-head-1",
+      "quality-and-inspection-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-040-8",
+   "name": "First Piece Off the Printer",
+   "summary": "Inspect the first 3D-printed or machined part of a club's batch against its drawing before the rest are made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Number the drawing",
+     "do": [
+      "Put a numbered balloon on every dimension",
+      "List the low and high limit beside each number",
+      "Pick a tool for each"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Measure every ballooned feature twice",
+      "Record the actual size, not just \"OK\"",
+      "Note the tool and the room where you measured"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write a one-page first article report with drawing number, revision, results and your name",
+      "Mark each line accept or reject"
+     ]
+    },
+    {
+     "name": "Decide with the maker",
+     "do": [
+      "Go over any reject line together",
+      "Agree on the change before piece two is made",
+      "Check that feature again on the next part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 40,
+     "can_dos": [
+      "quality-and-inspection-40-hands-2",
+      "quality-and-inspection-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-040-9",
+   "name": "When the Maker Says It's Good",
+   "summary": "Settle a dispute over a rejected part by measuring again with the maker watching, and write down what you both agree on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Set aside three parts you called bad in a school shop or makerspace",
+      "Note the drawing limit, the reading and the tool for each"
+     ]
+    },
+    {
+     "name": "Measure together",
+     "do": [
+      "Let the maker choose where on the part to measure",
+      "Use the same tool and swap hands",
+      "Try a second tool if you still differ"
+     ]
+    },
+    {
+     "name": "Find the gap",
+     "do": [
+      "Check for a burr, a dirty jaw, a tilted caliper or a different reading of the drawing",
+      "Say so first if the mistake was yours"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Write the agreed size and result for each part",
+      "Both sign",
+      "Tell your mentor how you kept the talk about the part and not the person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 40,
+     "can_dos": [
+      "quality-and-inspection-40-heart-1",
+      "quality-and-inspection-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-040-10",
+   "name": "Peg and Hole Worst Case",
+   "summary": "Work out the tightest and loosest fit a tolerance allows, then make pegs at both ends and feel the difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Choose a hole size and a peg size with tolerances",
+      "Find the smallest hole with the biggest peg and the biggest hole with the smallest peg",
+      "Write both clearances"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Print or sand pegs to the two limits in a makerspace",
+      "Measure each with calipers in three places"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Fit each peg in the hole",
+      "Write whether it slides, sticks or rattles",
+      "Compare with the clearance you calculated"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Change one tolerance on the drawing to stop the sticking",
+      "Show a mentor why tighter costs more and where it is worth it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 40,
+     "can_dos": [
+      "quality-and-inspection-40-head-1",
+      "quality-and-inspection-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-6",
+   "name": "Red Bead Game Night",
+   "summary": "Run a version of W. Edwards Deming's red bead experiment and let your family feel what it is like to be blamed for chance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Mix 400 white beads with 100 red ones in a box, away from toddlers",
+      "Make a scoop that takes about 50",
+      "Name the red beads defects"
+     ]
+    },
+    {
+     "name": "Play the bad boss",
+     "do": [
+      "Have four workers scoop five \"days\" each",
+      "Praise the low days and scold the high ones",
+      "Write every count on a chart"
+     ]
+    },
+    {
+     "name": "Reveal",
+     "do": [
+      "Draw the average line and the three-sigma limits for the counts",
+      "Show that nearly every worker sits between them",
+      "Ask who deserved the scolding"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Say what would really cut the red beads",
+      "Name one thing at home or school where people are blamed for the system"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-head-1",
+      "quality-and-inspection-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-7",
+   "name": "Don't Touch the Funnel",
+   "summary": "Drop a marble through a funnel fifty times with and without adjusting it, and prove that chasing every miss makes things worse.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Hold a funnel over a target drawn on graph paper with a stand",
+      "Put carbon paper or damp chalk down so each drop leaves a mark"
+     ]
+    },
+    {
+     "name": "Rule one",
+     "do": [
+      "Leave the funnel alone for fifty drops",
+      "Mark where each lands and measure its distance from the target"
+     ]
+    },
+    {
+     "name": "Rule two",
+     "do": [
+      "After each drop, move the funnel the same distance the opposite way",
+      "Make fifty more drops",
+      "Measure again"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Plot both sets in order",
+      "Compare the spread",
+      "Write how this shows the cost of reacting to common-cause variation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-head-1",
+      "quality-and-inspection-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-8",
+   "name": "Chart a Club's Start Time",
+   "summary": "Keep an individuals and moving range chart of how late a club or practice really starts, and act only when the chart says so.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write the minutes late for twenty meetings",
+      "Note anything unusual that day, such as a locked door"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Find the average and the average moving range",
+      "Set limits at the average plus and minus 2.66 times that moving range",
+      "Draw the lines by hand once"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Look for a point outside the limits or eight in a row on one side",
+      "Ask what was different only for those signals"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Agree on one change with the leader",
+      "Keep charting",
+      "Show whether the average truly moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-head-1",
+      "quality-and-inspection-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-9",
+   "name": "Fishbone at the Robot Bench",
+   "summary": "Lead a school or club team from a repeated failure to a tested root cause with a cause-and-effect diagram.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "State the problem",
+     "do": [
+      "Write what fails, where, when and how often, with no guess about why",
+      "Get the team to agree on the wording"
+     ]
+    },
+    {
+     "name": "Draw the bones",
+     "do": [
+      "Collect causes under methods, machines, materials, measurement, people and surroundings",
+      "Turn any person's name into a question about the process"
+     ]
+    },
+    {
+     "name": "Test, don't vote",
+     "do": [
+      "Ask \"why\" down the two likeliest bones until you reach something you can change",
+      "Plan a check that could prove each one wrong",
+      "Run it with the team's adult mentor there, with the power off and the battery out before anyone reaches in"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "With the team's adult mentor there, make the failure stop and come back by removing and restoring the cause, with the power off and the battery out before anyone reaches in",
+      "Write the fix, its owner and the date you will look again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-hands-2",
+      "quality-and-inspection-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-10",
+   "name": "Averages and Ranges on Paper Strips",
+   "summary": "Run a real process study on 100 hand-cut paper strips, five at a time, and judge if the cutting is steady.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Have one person cut strips to a marked length with school scissors, a few minutes at a time over a day",
+      "Keep five strips in a row at twenty points",
+      "Measure each strip once with the same caliper or steel ruler"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Plot the average and the range of each group of five",
+      "Use 0.577 times the average range for the limits on averages and 2.114 times it for the upper limit on ranges"
+     ]
+    },
+    {
+     "name": "Read the ranges first",
+     "do": [
+      "Settle any range signal before you trust the averages",
+      "Look for a slow drift as the hand tires or the pattern strip wears"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say if the process is stable",
+      "Mark the group where any trend began",
+      "Suggest one change and who should decide it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-hands-1",
+      "quality-and-inspection-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-050-11",
+   "name": "Seven Charts, Signal or Noise",
+   "summary": "Read seven control charts to a mentor, call each signal by its rule and leave the quiet charts alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Write out four common tests, such as a point beyond three sigma or two of three beyond two sigma on the same side",
+      "Draw a small sketch of each"
+     ]
+    },
+    {
+     "name": "Collect charts",
+     "do": [
+      "Ask a mentor for seven charts from class, a textbook or old shop records with names removed",
+      "Hide the answers"
+     ]
+    },
+    {
+     "name": "Call them",
+     "do": [
+      "Mark each signal and name its rule",
+      "Write \"no action\" where nothing shows",
+      "Suggest a process question for each signal, never a person to blame"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain two calls out loud",
+      "Say how often a stable process will break one of your rules by luck",
+      "Correct any miss in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 50,
+     "can_dos": [
+      "quality-and-inspection-50-head-1",
+      "quality-and-inspection-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-080-6",
+   "name": "Ten Parts, Three People, Three Times",
+   "summary": "Run a crossed gauge study on a real measurement and say how much of the spread belongs to the gauge and the people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the parts",
+     "do": [
+      "Pick ten that cover the true range of the process, not ten good ones",
+      "Number them where the operator cannot see"
+     ]
+    },
+    {
+     "name": "Run it blind",
+     "do": [
+      "Have three people measure all ten in random order, three times each",
+      "Let nobody see earlier readings",
+      "Write down odd events"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Split the variation into repeatability, reproducibility and part to part",
+      "Compare percent study variation with the common guide of under 10 good and over 30 not acceptable",
+      "Look at the operator-by-part graph"
+     ]
+    },
+    {
+     "name": "Fix the right thing",
+     "do": [
+      "Train or fixture if people differ, repair or replace if the gauge repeats badly",
+      "Rerun after the change",
+      "Show both results to the team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 80,
+     "can_dos": [
+      "quality-and-inspection-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-080-9",
+   "name": "Eight Steps With a Supplier",
+   "summary": "Lead a supplier corrective action from the first phone call to proof that the fix has held for three lots.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Contain",
+     "do": [
+      "Send photographs, readings and lot numbers the same day",
+      "Agree who sorts the stock in both buildings",
+      "Protect the customer before you argue about cause"
+     ]
+    },
+    {
+     "name": "Find two causes",
+     "do": [
+      "Ask why the fault was made and why it was not caught",
+      "Have the supplier turn the fault on and off to prove it",
+      "Send back \"operator error, retrained\" with a better question"
+     ]
+    },
+    {
+     "name": "Fix and spread it",
+     "do": [
+      "Agree on a change to the process or tooling",
+      "Update the control plan and failure analysis",
+      "Ask where else the same cause lives"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check three lots after the change against a set limit",
+      "Close it only with data",
+      "Thank the supplier's team in writing for what they found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 80,
+     "can_dos": [
+      "quality-and-inspection-80-hands-2",
+      "quality-and-inspection-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-080-10",
+   "name": "Do We Agree on Scratches",
+   "summary": "Test how well your visual inspectors agree with each other and with a known answer, then repair the standard they work from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the set",
+     "do": [
+      "Gather thirty pieces, about half good, with several near the line",
+      "Have two experts agree on the true answer for each",
+      "Code the numbers"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have three inspectors judge all thirty twice, days apart and in a new order",
+      "Keep light and distance the same"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Find each person's agreement with self, with others and with the expert answer",
+      "Compute kappa so that lucky agreement does not flatter you",
+      "Count misses apart from false alarms"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Make boundary samples or photographs for the three pieces that split the group",
+      "Let the inspectors help word the limit",
+      "Repeat with a fresh set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 80,
+     "can_dos": [
+      "quality-and-inspection-80-head-1",
+      "quality-and-inspection-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-080-11",
+   "name": "Teach the Why at the Station",
+   "summary": "Coach three operators on the reason behind one check they do every hour, and find out if the check deserves to stay.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it yourself",
+     "do": [
+      "Trace the check to the failure it prevents",
+      "Find a returned part, a photograph or a complaint that shows what happens downstream",
+      "Ask who last changed it"
+     ]
+    },
+    {
+     "name": "Teach in ten minutes",
+     "do": [
+      "Gather in a break area with samples in hand",
+      "Show good, limit and bad",
+      "Have each person explain it back in their own words"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what makes the check hard to do well",
+      "Write down each idea with the person's name",
+      "Take one to the engineer who owns the process"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Look at the records two weeks later for copied or rounded readings",
+      "Report back on every idea",
+      "Propose dropping the check if it catches nothing and the risk is covered elsewhere"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 80,
+     "can_dos": [
+      "quality-and-inspection-80-heart-1",
+      "quality-and-inspection-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-090-6",
+   "name": "Failure Modes Around the Table",
+   "summary": "Lead a process failure mode and effects analysis with the people who do the work and turn it into a control plan.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the edges",
+     "do": [
+      "Draw the process flow",
+      "Pick one part of it",
+      "Invite an operator, a maintenance person, an engineer and someone who hears complaints"
+     ]
+    },
+    {
+     "name": "Rate honestly",
+     "do": [
+      "Write mode, effect and cause as three separate things",
+      "Rate severity, occurrence and detection from the published tables",
+      "Treat a high severity as serious even when the product of the three is low"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose prevention before detection",
+      "Give each action an owner and a date",
+      "Write the control plan line, sample size and reaction for the top five"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Rate again after the actions with fresh evidence",
+      "Mark every rating nobody can support",
+      "Have an outside reviewer pick two lines to challenge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 90,
+     "can_dos": [
+      "quality-and-inspection-90-head-1",
+      "quality-and-inspection-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-090-7",
+   "name": "Eight Runs on a Catapult",
+   "summary": "Design a two-level, three-factor experiment on a tabletop catapult and find an interaction that one-at-a-time testing would miss.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose arm length, pull angle and ball type",
+      "Set a low and high for each",
+      "Write all eight combinations and run each twice in random order"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Launch soft balls along a tape measure with faces behind the arm",
+      "Record distance and anything odd",
+      "Do not repeat a run because you dislike it"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Work out main effects and interactions by hand once, then check in software",
+      "Draw the interaction plot",
+      "Use the repeats to judge noise"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Predict the setting for a target distance",
+      "Make five confirmation launches",
+      "Report how far the prediction missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 90,
+     "can_dos": [
+      "quality-and-inspection-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-090-9",
+   "name": "Two Weeks Before the Auditor",
+   "summary": "Prepare a site or team for an external quality audit with a mock run that leaves no surprise unspoken.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the gaps",
+     "do": [
+      "List each clause or requirement with its owner and proof",
+      "Mark overdue calibrations, training and corrective actions",
+      "Fix or openly log each one"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Walk one order from contract to delivery",
+      "Teach people to answer the question asked, to show the record and to say \"I will find out\""
+     ]
+    },
+    {
+     "name": "Set up the room",
+     "do": [
+      "Name guides and a runner for records",
+      "Prepare an org chart, process map and last management review",
+      "Set aside a place for private talks"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Hold a mock closing meeting",
+      "Rank what is left by risk to the customer",
+      "Send the leader one honest page that says what the auditor is likely to find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 90,
+     "can_dos": [
+      "quality-and-inspection-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-090-10",
+   "name": "Dissent With the Data Attached",
+   "summary": "Write and present a one-page quality risk memo that disagrees with a manager's plan, and get a clear decision on record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the risk",
+     "do": [
+      "Use a real or training case, such as dropping a final test to save time",
+      "State the manager's goal fairly in the first line"
+     ]
+    },
+    {
+     "name": "Show evidence",
+     "do": [
+      "Give the failure, its severity, how often it has happened and how it would be caught",
+      "Say what you do not know",
+      "Put a cost on both choices"
+     ]
+    },
+    {
+     "name": "Offer a way",
+     "do": [
+      "Propose a trial, a temporary extra check or a trigger that brings the test back",
+      "Say which risk you would never accept"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Deliver it face to face to a senior colleague playing the manager",
+      "Ask for a named decision and date",
+      "Get feedback on whether you were open, brief and calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 90,
+     "can_dos": [
+      "quality-and-inspection-90-heart-1",
+      "quality-and-inspection-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-090-11",
+   "name": "Make the Mistake Impossible",
+   "summary": "Choose one repeated slip in a food pantry's or other volunteer group's work and redesign the job so the slip cannot happen, or shows itself at once.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study the slip",
+     "do": [
+      "Count it for two weeks",
+      "Sort left-out steps, wrong parts and reversed parts",
+      "Watch the work from a permitted spot and ask the person where it tempts them"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Sketch three ideas in order, one that prevents, one that stops the job and one that warns",
+      "Build the simplest in card, foam or printed plastic"
+     ]
+    },
+    {
+     "name": "Trial it",
+     "do": [
+      "Make the mistake on purpose fifty times on a bench sample",
+      "Count how many get through",
+      "Time the job before and after"
+     ]
+    },
+    {
+     "name": "Install through the owner",
+     "do": [
+      "Have the process owner approve the change",
+      "Add a daily test of the device itself",
+      "Compare the next two weeks with the first two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 90,
+     "can_dos": [
+      "quality-and-inspection-90-head-1",
+      "quality-and-inspection-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-100-7",
+   "name": "Paper for the Practitioners",
+   "summary": "Present one quality study at a professional meeting with its limits on the same slide as its result.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and clear",
+     "do": [
+      "Pick a study others could reuse",
+      "Get the owner's written release",
+      "Remove customer names and part numbers"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the problem, method, data and result in the order a skeptic asks",
+      "Show the raw data plot before the summary statistic",
+      "State sample size, time span and what you did not control"
+     ]
+    },
+    {
+     "name": "Rehearse hostile questions",
+     "do": [
+      "Ask two peers to attack the measurement system and the comparison",
+      "Fix the slide they break",
+      "Practice saying \"our data cannot answer that\""
+     ]
+    },
+    {
+     "name": "Present and return",
+     "do": [
+      "Speak to your section, conference or company forum",
+      "Collect three criticisms",
+      "Send a corrected version to everyone who asked for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 100,
+     "can_dos": [
+      "quality-and-inspection-100-head-1",
+      "quality-and-inspection-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-100-8",
+   "name": "Was the Gain Still There",
+   "summary": "Revisit three improvements finished more than a year ago and find out which survived, which faded and why.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull the claims",
+     "do": [
+      "Read three closed project files",
+      "Write the promised result, the control method and the owner named at the time"
+     ]
+    },
+    {
+     "name": "Check today",
+     "do": [
+      "Ask for current data measured the same way",
+      "Look at whether the chart is still kept and whether the owner has changed",
+      "Sit in on a team meeting, not at the machines"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Plot before, after and now on one page for each",
+      "Separate the loss of a habit from a change in the product"
+     ]
+    },
+    {
+     "name": "Teach the pattern",
+     "do": [
+      "Write the three controls that lasted and the three that did not",
+      "Present it to people starting new projects",
+      "Change your own project template"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 100,
+     "can_dos": [
+      "quality-and-inspection-100-hands-1",
+      "quality-and-inspection-100-head-1",
+      "quality-and-inspection-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-100-9",
+   "name": "No Name for This Problem",
+   "summary": "Take a fuzzy quality problem that fits no standard method and justify every tool you pick or leave out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Write the problem from three points of view, such as user, maker and payer",
+      "List what is measured, what is only felt and what is unknown"
+     ]
+    },
+    {
+     "name": "Choose tools",
+     "do": [
+      "Match a question to each tool, such as a Pareto chart for where, a multi-vari study for when, or a survival plot for how long",
+      "Write why you rejected two popular ones"
+     ]
+    },
+    {
+     "name": "Work in short loops",
+     "do": [
+      "Spend one week on each question",
+      "Decide the next tool only from the last answer",
+      "Keep a log of wrong turns"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Take a peer through the log",
+      "Have them name a cheaper path you missed",
+      "Publish the case as teaching material with the wrong turns left in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 100,
+     "can_dos": [
+      "quality-and-inspection-100-hands-2",
+      "quality-and-inspection-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-quality-and-inspection-100-11",
+   "name": "Judge the Published Study",
+   "summary": "Lead a study group that takes apart a published quality improvement paper and writes a fair review of it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick a paper",
+     "do": [
+      "Choose one that claims a clear gain, from a factory, hospital or office",
+      "Give everyone a week with it and one question each"
+     ]
+    },
+    {
+     "name": "Take it apart",
+     "do": [
+      "Check how the outcome was measured, what the comparison was, whether there is a run or control chart, and who dropped out of the data",
+      "Redo one calculation from its table"
+     ]
+    },
+    {
+     "name": "Write the review",
+     "do": [
+      "Give the strongest point first",
+      "List what the evidence supports, what it hints at and what it cannot show",
+      "Suggest the one extra analysis that would matter most"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Decide as a group whether you would copy the change at your own site and what you would test first",
+      "Hand the leader's chair to a newer member for the next paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "quality-and-inspection",
+     "rung": 100,
+     "can_dos": [
+      "quality-and-inspection-100-head-1",
+      "quality-and-inspection-100-hands-2",
+      "quality-and-inspection-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "ladder": "building-inspection",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-building-inspection-010-5",
+   "name": "Fix the Trip Traps",
+   "summary": "The learner checks one hallway and clears what could trip someone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check and fix",
+     "do": [
+      "Point to clutter, cords and loose rugs",
+      "Pick up the toys and clutter",
+      "Ask an adult to move the cords and rugs"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Check again in a week",
+      "Mark honestly if it came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-hands-1",
+      "building-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-000-1",
+   "name": "Safe Things Home Hunt",
+   "summary": "In one afternoon the learner and a parent walk through the whole home hunting for the things that keep people safe. The learner points to every smoke alarm, puts a sticky note beside each railing and exit door they can reach, and says what each one does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn three safe things",
+     "do": [
+      "Look up at a smoke alarm with a parent and hear what it does when it smells smoke",
+      "Hold a stair railing and say what it stops from happening",
+      "Open an outside door with a parent and say why a home needs a way out"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt through the home",
+     "do": [
+      "Walk through every room with a parent and point to each smoke alarm you find",
+      "Put a sticky note next to each railing and each door that leads outside",
+      "Count how many of each you found"
+     ]
+    },
+    {
+     "name": "Two ways out and the tour",
+     "do": [
+      "Stand in your bedroom and point to two ways out, such as the door and a window a grown-up could help you through",
+      "Take another family member on a tour of your sticky notes, then take the notes down together",
+      "Tell them what a smoke alarm, a railing and an exit door each do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 0,
+     "can_dos": [
+      "building-inspection-00-head-1",
+      "building-inspection-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "home-escape-planning",
+     "rung": "alarms-and-the-fire-triangle",
+     "can_dos": [
+      "home-escape-planning-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-000-2",
+   "name": "Block Town Inspector",
+   "summary": "The learner learns what a building inspector does and then plays the job: a family member builds a block house, and the learner checks it against three simple rules before the toy people are allowed to move in. They finish by explaining the job in their own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the job and the rules",
+     "do": [
+      "Hear a grown-up explain that an inspector checks new buildings and repairs against safety rules before people move in",
+      "Agree three rules for block houses: it has a door, it does not wobble, the stairs have a rail",
+      "Draw a picture for each rule on a clipboard sheet"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Inspect the block house",
+     "do": [
+      "Ask a family member to build a block house, with one rule broken on purpose, using only blocks, rails and toy people too big to fit in a child's mouth",
+      "Check each rule and put a tick or a cross beside its picture",
+      "Tell the builder what must be fixed, then check it again once it is"
+     ]
+    },
+    {
+     "name": "Explain the job",
+     "do": [
+      "Say 'the toy people may move in' only when all three rules have a tick",
+      "Tell someone what a building inspector does and when they do it",
+      "Show the builder your clipboard sheet and say why each tick is there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 0,
+     "can_dos": [
+      "building-inspection-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-000-3",
+   "name": "Exit Sign Outing",
+   "summary": "On a trip to a building the family already visits, such as a library, a school or a shop, the learner looks for the things that keep people safe there. They find exit signs, railings and alarms, and draw their three favorites when they get home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the safe things",
+     "do": [
+      "Walk into the building holding a grown-up's hand and look for the first exit sign",
+      "Find a stair railing or a ramp rail and hold it as you go",
+      "Look up to find an alarm or a sprinkler on the ceiling and point to it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare with home",
+     "do": [
+      "Say one safe thing this building has that your home has too",
+      "Say one safe thing it has that your home does not, such as a glowing exit sign",
+      "Count how many ways out you can find"
+     ]
+    },
+    {
+     "name": "Draw three",
+     "do": [
+      "At home, draw three safe things you saw",
+      "Tell someone what each one does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 0,
+     "can_dos": [
+      "building-inspection-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-000-4",
+   "name": "Broken Thing Reporter",
+   "summary": "For a few weeks the learner has an official family job: whenever something at home looks broken or unsafe, they tell a grown-up instead of walking past it. Each report goes on a fridge chart, and the learner sees what the grown-up did about it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn what to report",
+     "do": [
+      "Walk around with a parent and look at examples: a loose railing, a blocked door, a broken step, a wobbly shelf",
+      "Agree the rule: do not touch it or fix it, come and tell a grown-up",
+      "Make a fridge chart with a space to draw each thing you report"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Report what you find",
+     "do": [
+      "Keep your eyes open for anything broken or unsafe as you go about your day",
+      "Tell a grown-up straight away and show them where it is, without touching it",
+      "Draw it on the chart"
+     ]
+    },
+    {
+     "name": "See it get fixed",
+     "do": [
+      "Watch or ask what the grown-up did about each report and add a tick when it is fixed",
+      "After a few weeks, count your reports with a parent",
+      "Tell them why telling is better than leaving it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 0,
+     "can_dos": [
+      "building-inspection-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-010-1",
+   "name": "Picture Checklist Room Check",
+   "summary": "The learner makes a picture checklist with four items, smoke alarm present, exits clear, no trip hazards and no cords under rugs, and uses it to check three rooms, starting with their own. Every item gets an honest yes or no, and every no gets a fix written next to it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the picture checklist",
+     "do": [
+      "Draw a small picture for each of the four items down the side of a page",
+      "Add a yes box, a no box and a space for the fix beside each one",
+      "Make three copies, one per room"
+     ]
+    },
+    {
+     "name": "Check your own room first",
+     "do": [
+      "Check each item by really looking: up at the ceiling, at the doorway, at the floor and under the rug edges",
+      "Mark yes or no for each, even if a no is your own mess in front of the door",
+      "Write or draw what would fix each no"
+     ]
+    },
+    {
+     "name": "Check two more rooms and report",
+     "do": [
+      "Check two more rooms the same way without moving anything first to make it look better",
+      "Show a parent all three sheets and walk them to each no",
+      "Fix the ones you can, such as clearing a doorway, and ask an adult to deal with any cord or alarm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-hands-1",
+      "building-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-010-2",
+   "name": "Wind and Weight Shelter Test",
+   "summary": "The learner builds a small model shelter from card or blocks and puts it through two tests: a fan's wind from the side and a book's weight on the roof. They rebuild the part that failed until the shelter passes both and can say what made the difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the first shelter",
+     "do": [
+      "Build a shelter from card and tape or from blocks, big enough for a toy figure to stand inside",
+      "Give it walls, a roof and a doorway",
+      "Guess where it will fail first and write your guess down"
+     ]
+    },
+    {
+     "name": "Run the two tests",
+     "do": [
+      "Have a parent check the fan's cord is not frayed and switch it on low, a ruler's length away, and keep your fingers away from the fan",
+      "Lay a book gently on the roof and count to ten",
+      "Write down what happened in each test: stood, leaned or fell"
+     ]
+    },
+    {
+     "name": "Rebuild and pass",
+     "do": [
+      "Change one thing, such as a wider base, a corner brace or a thicker wall, and test again",
+      "Keep changing and testing until it passes both",
+      "Show the family the tests and explain which change made it stand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-010-3",
+   "name": "Stairs Doors and Hallways Trip",
+   "summary": "The learner visits a public building the family uses, such as a library, a sports hall or a station, to study three things: the stairs, the exit doors and the hallways. They look closely at why each is built the way it is and report back with sketches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the stairs",
+     "do": [
+      "Walk up a public stair with your adult, holding the handrail",
+      "Notice whether every step feels the same height under your feet",
+      "Sketch the stair and its handrail, and write what could happen if one step were taller than the rest"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Study doors and hallways",
+     "do": [
+      "With your adult, find an exit door and look, without pushing it, at how it opens: which way it swings and whether it needs a key or just a push",
+      "Walk a public hallway with your adult and note anything stored in it, or that nothing is",
+      "Sketch the door and the hallway"
+     ]
+    },
+    {
+     "name": "Report why",
+     "do": [
+      "Show your three sketches to someone at home",
+      "Explain why stairs have handrails and even steps",
+      "Explain why exit doors must open easily and why hallways are kept clear, thinking about a crowd leaving in a hurry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-020-2",
+   "name": "Home Floor Plan Map",
+   "summary": "The learner measures the rooms of their home and draws a floor plan roughly to scale on squared paper. The finished plan shows every exit, window, smoke alarm and stair with its own symbol and a key.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sketch and measure",
+     "do": [
+      "Walk through your home and make a rough sketch of how the rooms join",
+      "Measure the length and width of each room with a tape measure and write the numbers on the sketch",
+      "Measure again any room whose numbers do not add up with the rooms beside it"
+     ]
+    },
+    {
+     "name": "Draw the plan to scale",
+     "do": [
+      "Choose a scale, such as one square for every half meter or every two feet, that fits your home on the page",
+      "Draw the outside walls first, then the inside walls, counting squares",
+      "Show doors as gaps with a swing line and windows as double lines"
+     ]
+    },
+    {
+     "name": "Mark the safety features",
+     "do": [
+      "Walk the home with the plan and mark every exit, window, smoke alarm and stair",
+      "Add a key that explains your symbols and the scale",
+      "Hand the plan to a family member and have them find two alarms and two exits using only the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 20,
+     "can_dos": [
+      "building-inspection-20-hands-2",
+      "building-inspection-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "architecture",
+     "rung": 15,
+     "can_dos": [
+      "architecture-15-hands-1",
+      "architecture-15-heart-1"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "measured-plans",
+     "can_dos": [
+      "floor-plan-drawing-2-hands-1",
+      "floor-plan-drawing-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "room-design",
+     "rung": "plan-before-moving",
+     "can_dos": [
+      "room-design-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-010-6",
+   "name": "Sock Feet Door Test",
+   "summary": "Test every way out of your home each week for a month and mark whether a child could open it and walk out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Draw each outside door and the path to it",
+      "Add a yes box and a no box",
+      "Choose one day a week"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test the path",
+     "do": [
+      "Start in your bed and walk to the door in your socks",
+      "Mark no for a toy, a cord or a box in the way",
+      "Try the lock and handle while a grown-up stands beside you"
+     ]
+    },
+    {
+     "name": "Fix and repeat",
+     "do": [
+      "Say what would turn each no into a yes",
+      "Move what you can and tell a grown-up about a stiff lock",
+      "Look at last week's marks before you start again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-hands-1",
+      "building-inspection-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-010-7",
+   "name": "My Room Gets a No",
+   "summary": "Inspect your own bedroom with another person's eyes and earn a clean card only after an honest first try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark it first",
+     "do": [
+      "Look for a clear path, no cord under a rug, nothing stacked on the edge of a shelf and an alarm in or near the room",
+      "Put yes or no by each picture",
+      "Do not tidy before you mark"
+     ]
+    },
+    {
+     "name": "Trade cards",
+     "do": [
+      "Have a parent or sibling check the same room without seeing yours",
+      "Put the two cards side by side",
+      "Go back to look at any box that differs"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Choose one no and say how to fix it",
+      "Do the fix with a grown-up if it is heavy or high",
+      "Mark a new card and keep both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 10,
+     "can_dos": [
+      "building-inspection-10-hands-1",
+      "building-inspection-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-020-6",
+   "name": "Same Stair, Three Measurers",
+   "summary": "Measure every step of one stair three times with different people and find the step that is not like the others.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the points",
+     "do": [
+      "Measure a step's height from tread to tread and its depth from nosing to nosing",
+      "Hold the tape straight",
+      "Have an adult stay below you on the stair"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Have three people write every step's height and depth to the nearest eighth of an inch without sharing",
+      "Add the handrail height above the front edge of a step"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put the numbers in one table",
+      "Measure again wherever two people differ by more than an eighth",
+      "Circle the tallest and shortest steps and compare the gap with the limit in your state's home building code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 20,
+     "can_dos": [
+      "building-inspection-20-hands-1",
+      "building-inspection-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-020-7",
+   "name": "Five Systems House Tour",
+   "summary": "Give a relative a tour of your home that explains its five main systems by the parts you can see without opening anything.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "With a parent, look for one thing that shows structure, outside shell, plumbing, electrical, and heating and cooling",
+      "Take a photo of each",
+      "Keep covers closed and hands off wires"
+     ]
+    },
+    {
+     "name": "Write the cards",
+     "do": [
+      "Say what each system does and what you would notice if it failed",
+      "Draw an arrow from where it enters the house to where it is used"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Walk the route and let your relative guess the system first",
+      "Look up the question you could not answer",
+      "Go back to check any card that turned out wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 20,
+     "can_dos": [
+      "building-inspection-20-head-2",
+      "building-inspection-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-020-8",
+   "name": "Who Wrote the Handrail Rule",
+   "summary": "Trace one stair rule from the national model code to your own town and show who adopts it, follows it and checks it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the local code",
+     "do": [
+      "With a parent, open your city, county or state building department's page",
+      "Write which code edition it has adopted and the date",
+      "Find one local change"
+     ]
+    },
+    {
+     "name": "Find the rule",
+     "do": [
+      "Use the contents to reach the stair section",
+      "Copy the handrail height rule and its section number",
+      "Explain in your own words what fall it prevents"
+     ]
+    },
+    {
+     "name": "Draw the chain",
+     "do": [
+      "Make a comic of the group that writes it, the lawmakers who adopt it, the builder who follows it and the inspector who checks it",
+      "Ask an adult to tell the story back from your drawings alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 20,
+     "can_dos": [
+      "building-inspection-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-inspection-020-9",
+   "name": "Scale Drawing with Two Ways Out",
+   "summary": "Draw one floor of your home at a quarter inch to the foot and prove that every bedroom has two ways to get out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Sketch the rooms first",
+      "Measure each wall and door with a partner",
+      "Add the wall lengths across the house and see whether they equal the whole"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Use graph paper with four squares to the inch so one square is a foot",
+      "Add windows, doors, stairs and smoke alarms with a key"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Draw a door route and a second route from each bedroom",
+      "Walk them with a parent, who opens each window as far as it goes while you stay inside",
+      "Mark any room that has only one way and tell the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-inspection",
+     "rung": 20,
+     "can_dos": [
+      "building-inspection-20-hands-2",
+      "building-inspection-20-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "ladder": "leatherwork",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-leatherwork-000-1",
+   "name": "Leather Hunt at Home",
+   "summary": "The learner hunts the house for leather things and makes a chart of what each is, what it is used for and why leather suits it. A feel-and-look test sorts real leather from fabric and plastic look-alikes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt and test",
+     "do": [
+      "Find at least five things that might be leather: shoes, a belt, a ball, a bag, a wallet",
+      "Look at each cut edge, feel the surface and smell it, and compare with a fabric and a plastic thing",
+      "Decide leather or not for each, with a grown-up checking the label where there is one"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw each leather thing and write what it is used for",
+      "Write why leather suits it: it bends, lasts, breathes or grips",
+      "Tell a grown-up that leather is made from animal hides, and show your chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-head-1",
+      "leatherwork-00-head-2"
+     ]
+    },
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-000-4",
+   "name": "Leather or Not Mystery Box",
+   "summary": "A grown-up fills a box with scraps and small things in leather, fabric and plastic. The learner sorts them by look, feel, edge and smell and explains each call, and from then on is the family's go-to for 'is this real leather'.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the box",
+     "do": [
+      "Gather six to ten small things or scraps: some leather, some fabric, some plastic",
+      "Hide the labels and mix them in a box"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort and explain",
+     "do": [
+      "Check each one's cut edge, surface, feel and smell",
+      "Sort them into leather, fabric and plastic",
+      "Explain each choice out loud, and say what leather is made from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-head-2"
+     ]
+    },
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-000-5",
+   "name": "Leather Care for a Neighbor",
+   "summary": "With a parent, the learner offers to clean and condition an older neighbor's or relative's leather shoes, bag or chair for free. The person gets their leather back looking cared for, and the learner asks them about where it came from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer and collect",
+     "do": [
+      "With a parent, offer the care to someone you know and agree which items",
+      "Ask the owner how old the leather is and how it was made, if they know"
+     ]
+    },
+    {
+     "name": "Do the care",
+     "do": [
+      "Test the conditioner on a hidden spot first, with the adult beside you",
+      "Wipe each item clean with a damp cloth and rub in a little conditioner",
+      "Return the items and point out one stitch or edge you noticed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-hands-1",
+      "leatherwork-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-010-2",
+   "name": "Lace a Coin Purse",
+   "summary": "The learner laces the edge of a pre-punched coin purse or key case kit with a lacing needle, keeping the lace flat and untwisted, and finishes it start to end. They thank whoever helped and put the tools back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice the lace",
+     "do": [
+      "Thread the lace into the lacing needle as the kit shows",
+      "Lace five holes on a scrap, checking after each one that the lace lies flat"
+     ]
+    },
+    {
+     "name": "Finish the piece",
+     "do": [
+      "Lace the whole edge of the kit, untwisting as you go",
+      "Tie off or tuck the end as the kit says",
+      "Put every tool back in its place and thank whoever helped you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-hands-2",
+      "leatherwork-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-hands-2",
+      "heritage-crafts-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-010-3",
+   "name": "Stamping Sampler Board",
+   "summary": "Twice a week for three weeks, the learner stamps on leather scraps, testing how damp the leather should be and how hard to strike. The scraps go on a sampler board that shows grain side, flesh side and what works.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Run the tests",
+     "do": [
+      "Label one scrap 'grain' and 'flesh' on the right sides",
+      "With a grown-up beside you, work on a firm, steady table, keep your fingers below the top of the stamp, and stamp the same mark on dry, damp and soaking scraps, and label each",
+      "With a grown-up still beside you and your fingers below the top of the stamp, try soft, medium and hard strikes and label each"
+     ]
+    },
+    {
+     "name": "Build the sampler",
+     "do": [
+      "Glue your best scraps to a board with a water-based glue, and add notes on what worked",
+      "Explain to a grown-up why vegetable-tanned leather is dampened before stamping"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-head-1",
+      "leatherwork-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-010-4",
+   "name": "Thank-You Bookmarks",
+   "summary": "The learner stamps a set of leather bookmarks from pre-cut strips and gives them to people who help them: a teacher, a coach, a librarian, a neighbor. Each one gets a stamped border and a short note.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the bookmarks",
+     "do": [
+      "List three to five people who have helped you this year",
+      "Dampen each pre-cut strip and stamp a clear border and a simple design",
+      "Let them dry flat and put the stamps and mallet back in their places"
+     ]
+    },
+    {
+     "name": "Give them",
+     "do": [
+      "Write a short thank-you note for each",
+      "Hand them over, with a grown-up for anyone outside the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-hands-1",
+      "leatherwork-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 15,
+     "can_dos": [
+      "heritage-crafts-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-010-5",
+   "name": "First Piece Sign-off",
+   "summary": "The learner shows a mentor or adult a finished stamped and laced kit, explains grain and flesh and why the leather was dampened, and puts the bench away. From then on they may stamp and lace without being reminded of the steps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Finish a kit",
+     "do": [
+      "Stamp and lace a pre-cut kit of your choice from start to end",
+      "Check the lace lies flat and every stamp mark is clear; redo what is not"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Show the mentor the grain and flesh sides and explain why you dampened it",
+      "Put every stamp, the mallet and the needle back in place while they watch",
+      "Name who helped you and thank them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-head-1",
+      "leatherwork-10-hands-2",
+      "leatherwork-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-hands-2",
+      "heritage-crafts-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 15,
+     "can_dos": [
+      "heritage-crafts-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leatherwork-000-6",
+   "name": "Crayon Rub the Stitches",
+   "summary": "Make crayon rubbings of a leather shoe, belt and ball to find out how each one was put together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Rub",
+     "do": [
+      "Lay thin paper over the stitches while a grown-up holds it still",
+      "Rub with the side of a chunky crayon until lines appear"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Find stitches, an edge, a hole or a buckle",
+      "Count the stitches as far as you can"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Mix up the papers and put each back with its shoe, belt or ball",
+      "Say what each is used for"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask one question, such as \"why is this part sewn twice\"",
+      "Look closely together for the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-heart-1",
+      "leatherwork-00-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

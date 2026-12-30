@@ -1,0 +1,626 @@
+{
+ "ladder": "building-a-family-tree",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-building-a-family-tree-first-chart-2",
+   "name": "Who Is in This Photo",
+   "summary": "The learner takes a small stack of old family photos on a visit or a video call to the oldest relative who can still name the people in them. They come home with every face they could name written on the back or on a sticky note, each with who said so, and the new names added to their pedigree chart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the photos ready",
+     "do": [
+      "Choose ten old photos with people nobody at home can name",
+      "Number each photo on a sticky note so you can keep track",
+      "With a parent, set a time to visit or call the oldest relative who might know"
+     ]
+    },
+    {
+     "name": "Ask the relative who is in each photo",
+     "do": [
+      "Show one photo at a time and ask who each person is and how they are related to you",
+      "Write each name on the photo's note with the words 'named by' and who told you",
+      "Thank them and ask if they have other photos you could look at next time"
+     ]
+    },
+    {
+     "name": "Add what you learned",
+     "do": [
+      "Add any new grandparent or great-grandparent names to your pedigree chart",
+      "Show a parent three photos and tell them who is in each and who named them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "first-chart",
+     "can_dos": [
+      "building-a-family-tree-1-heart-2",
+      "building-a-family-tree-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-first-chart-3",
+   "name": "Our Family, Our Way",
+   "summary": "The learner talks with a parent about who counts as family for them, including step, adoptive, foster or chosen family, decides which family line to chart, and fills in a pedigree chart back to grandparents by asking relatives. They end with a decorated chart for the wall that shows the family the way the family wants it shown.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decide who goes on the chart",
+     "do": [
+      "Ask a parent which family members they want shown and how to show step, adoptive, foster or chosen family",
+      "If there is more than one family to chart, pick one to start with and say why",
+      "Draw a rough plan of the chart in pencil"
+     ]
+    },
+    {
+     "name": "Ask relatives to fill the gaps",
+     "do": [
+      "Make a list of the names, dates and places you are missing",
+      "Ask a grandparent or other relative for each missing piece, by phone, letter or visit",
+      "Write down who told you each piece"
+     ]
+    },
+    {
+     "name": "Make and show the finished chart",
+     "do": [
+      "Copy the chart neatly onto a big sheet back to your grandparents, or further if you know them",
+      "Decorate it in a way the family likes",
+      "Walk a relative through the chart and explain how you showed each kind of family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "first-chart",
+     "can_dos": [
+      "building-a-family-tree-1-heart-1",
+      "building-a-family-tree-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-first-chart-4",
+   "name": "Weekly Grandparent Chart Call",
+   "summary": "Once a week for a month the learner calls or visits a grandparent or other older relative and asks about one empty box on their pedigree chart: a name, a date or a place. Each answer goes on the chart in pencil with who gave it, until the chart reaches grandparents or great-grandparents.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Mark every empty box on your pedigree chart",
+      "With a parent, agree a weekly time to call or visit an older relative"
+     ]
+    },
+    {
+     "name": "Ask each week",
+     "do": [
+      "Ask about one or two empty boxes each week and write the answer in pencil",
+      "Write who told you and the date beside each answer",
+      "Ask if they have a photo of that person you could see next time"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Show the relative the filled chart on the last call or visit",
+      "Tell a parent which boxes are still empty and who might know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "first-chart",
+     "can_dos": [
+      "building-a-family-tree-1-hands-1",
+      "building-a-family-tree-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-growing-and-checking-1",
+   "name": "When Two Records Disagree",
+   "summary": "The learner finds two records in their tree that disagree on one fact, such as an ancestor's birth year in a census and on a death record. They make a table of who made each record, when, and how that person knew, decide which to trust more, and write the reason in the tree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the conflict",
+     "do": [
+      "Find a fact in your tree where two records give different answers",
+      "Save a copy of both records with where each came from"
+     ]
+    },
+    {
+     "name": "Weigh each record",
+     "do": [
+      "Write who gave the information in each record, when, and how they would have known",
+      "Mark which record was made close to the event and which years later"
+     ]
+    },
+    {
+     "name": "Decide and explain",
+     "do": [
+      "Decide which answer is more likely, or say it is still unproven",
+      "Write your reason as a note on the fact in your tree",
+      "Explain your reasoning to a parent using the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "growing-and-checking",
+     "can_dos": [
+      "building-a-family-tree-3-head-1"
+     ]
+    },
+    {
+     "ladder": "family-history",
+     "rung": 40,
+     "can_dos": [
+      "family-history-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-growing-and-checking-2",
+   "name": "Where Records Are Kept",
+   "summary": "With a parent, the learner visits a library's local history or genealogy room, or a public record office, and asks the staff where each kind of record is kept: birth, marriage, death, census, church, land, military and immigration records. They come home with a map of which records a life leaves and where to look for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "List the kinds of records a life can leave, from birth to death",
+      "With a parent, find a library genealogy room or record office open to visitors, and check its rules and any age limit"
+     ]
+    },
+    {
+     "name": "Visit and ask",
+     "do": [
+      "Ask the staff where each kind of record for your area is kept",
+      "Look at one record on film, screen or paper the way the staff show you"
+     ]
+    },
+    {
+     "name": "Make the map",
+     "do": [
+      "Make a chart of each kind of record and where to look for it",
+      "Explain the chart to a parent for one ancestor's life"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "growing-and-checking",
+     "can_dos": [
+      "building-a-family-tree-3-head-2"
+     ]
+    },
+    {
+     "ladder": "family-history",
+     "rung": 40,
+     "can_dos": [
+      "family-history-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-growing-and-checking-3",
+   "name": "Back to Great-Great-Grandparents",
+   "summary": "Over a season the learner spends a set time each week extending one family line back to great-great-grandparents using censuses, vital records and church registers, adding brothers and sisters where they help. A research log shows every search, including the ones that found nothing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick the line",
+     "do": [
+      "Choose one line in your tree that stops before great-great-grandparents",
+      "Start a research log: date, where you looked, what you searched for, what you found"
+     ]
+    },
+    {
+     "name": "Search each week",
+     "do": [
+      "Spend a set time each week searching free record collections for people who have died",
+      "Add brothers and sisters when they help prove who the parents were",
+      "Attach a source to every new fact"
+     ]
+    },
+    {
+     "name": "Show the line",
+     "do": [
+      "Show a parent the line back to great-great-grandparents and the log",
+      "Point out one record that proved a link and one search that found nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "growing-and-checking",
+     "can_dos": [
+      "building-a-family-tree-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-growing-and-checking-4",
+   "name": "Hint or Not",
+   "summary": "The learner works through the record hints and possible duplicate people that their genealogy software suggests, attaching or merging only on evidence and turning down the ones that don't fit, with the reason written each time. They show five decisions to a parent or an experienced family researcher, who signs off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Judge the hints",
+     "do": [
+      "Open ten record hints and for each check name, dates, place and family against what you know",
+      "Attach only the ones the evidence supports"
+     ]
+    },
+    {
+     "name": "Judge the duplicates",
+     "do": [
+      "Look at possible duplicate people and compare every fact side by side",
+      "Merge only when the evidence shows they are the same person, and write the reason",
+      "Mark the ones that are different people and say why"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Show five of your decisions to a parent or an experienced family researcher the family knows",
+      "Ask them to sign off or name what to check again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "growing-and-checking",
+     "can_dos": [
+      "building-a-family-tree-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-growing-and-checking-5",
+   "name": "Our Surprise Plan",
+   "summary": "Before the research goes further, the learner and a parent write a family plan for surprises in the records, such as an unknown marriage or a different parent. The plan says to pause, tell a trusted adult before anyone else, and think about living relatives first. They practice it on a made-up case.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk it through",
+     "do": [
+      "Talk about what kinds of surprises records can hold and why they can hurt living people",
+      "Agree which trusted adult the learner tells first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Write the plan",
+     "do": [
+      "Write the steps: pause, don't post or share, tell the trusted adult, think about who is still living",
+      "Write how the tree will record a sensitive fact privately"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Walk through a made-up surprise with a parent using the plan",
+      "Keep the plan with your tree notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "growing-and-checking",
+     "can_dos": [
+      "building-a-family-tree-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-6",
+   "name": "GEDCOM There and Back",
+   "summary": "Send a small tree out of one program and into another and list exactly what was lost on the way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a test copy with twelve deceased people",
+      "Include a photo, a note, a citation, an uncertain date and an adoption"
+     ]
+    },
+    {
+     "name": "Export",
+     "do": [
+      "Save it as a GEDCOM file",
+      "Open it in a text editor",
+      "Find the INDI, FAM, BIRT and SOUR lines and say what each holds"
+     ]
+    },
+    {
+     "name": "Import",
+     "do": [
+      "Load it in a second program",
+      "Compare all twelve people",
+      "Mark each item kept, changed or missing"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write a one-page warning for relatives before they switch programs",
+      "Say what to back up separately, such as photos",
+      "Show the before and after screens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-7",
+   "name": "Descendant Book, Draft for Red Pen",
+   "summary": "Produce a printed descendant book for one ancestral couple and mail it to relatives as a draft to correct.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the frame",
+     "do": [
+      "Start with one couple",
+      "Limit it to three or four generations",
+      "Ask living people what may be printed about them"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Generate a register-style report",
+      "Give each family a short paragraph from records",
+      "Add source notes and a name index"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Check that each child sits with the right parents",
+      "Label photo guesses as guesses",
+      "Print one proof and read it on paper"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Post copies with a correction sheet and a return date",
+      "Log each change with who sent it",
+      "Issue a dated second version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-8",
+   "name": "The Long Chart on the Wall",
+   "summary": "Hang a big descendant chart at a family gathering and come home with corrections in the relatives' own handwriting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Print the chart so names read from an arm's length",
+      "Use only what living people have agreed to show",
+      "Leave blank boxes where facts are missing"
+     ]
+    },
+    {
+     "name": "Set the station",
+     "do": [
+      "Tape it at shoulder height",
+      "Supply colored pencils",
+      "Use one color for corrections and another for stories"
+     ]
+    },
+    {
+     "name": "Work the room",
+     "do": [
+      "Invite the oldest relatives first",
+      "Ask how they know each fact",
+      "Write their name and the date by it"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Photograph every section",
+      "Enter changes as claims until a record supports them",
+      "Send thanks and a list of what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-hands-1",
+      "building-a-family-tree-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-9",
+   "name": "Talk First, Merge Second",
+   "summary": "Spend three weeks on a shared tree improving profiles by adding sources and discussion, without overwriting one person's work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Join well",
+     "do": [
+      "If you are a minor, get a parent's approval for the account, and use only a site that allows your age. Then read the tree's rules",
+      "Choose three deceased ancestors other people also work on"
+     ]
+    },
+    {
+     "name": "Add first",
+     "do": [
+      "Attach records before changing any date",
+      "Quote the line that supports it",
+      "Leave a reason with every edit"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Post a polite question where profiles might be the same person, leaving out your own details and anyone living. If you are a minor, have a parent read it first and see any replies",
+      "Lay out names, dates, places and parents side by side",
+      "Wait a week"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Merge only when the evidence agrees and nobody objects",
+      "Write what stays uncertain",
+      "Show a mentor the change history"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-10",
+   "name": "A Cousin's Brick Wall",
+   "summary": "Take on one question a relative has been stuck on and return a written answer with evidence, even if the answer is \"not proven.\"",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the case",
+     "do": [
+      "Ask what they know, how they know it and what they have searched",
+      "Write one exact question, such as who one man's parents were"
+     ]
+    },
+    {
+     "name": "Search wide",
+     "do": [
+      "Check census, land, probate and church records",
+      "Follow neighbors and witnesses, not just the surname",
+      "Log empty searches too"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "List evidence for and against each candidate",
+      "Resolve conflicts in writing",
+      "Do not stretch a matching name into proof"
+     ]
+    },
+    {
+     "name": "Return it",
+     "do": [
+      "Send a two-page report with citations",
+      "Credit their work first",
+      "Ask before sharing it with anyone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-hands-2",
+      "building-a-family-tree-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-a-family-tree-sharing-the-tree-11",
+   "name": "When the Record Hurts",
+   "summary": "Work three difficult discoveries on paper with a genealogist's code of ethics and show a mentor how you would tell the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the code",
+     "do": [
+      "Study a published code of ethics for genealogists",
+      "Underline its lines on privacy, credit and honesty"
+     ]
+    },
+    {
+     "name": "Take the cases",
+     "do": [
+      "Write up an unknown half-sibling, an ancestor who enslaved people and a changed surname with a prison record",
+      "Mark who is alive in each"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say who is told first, by whom and what stays out of the public tree",
+      "Never alter a fact to spare feelings"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Speak one of the conversations aloud with a mentor playing the relative",
+      "Revise the sentence that sounded like gossip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "sharing-the-tree",
+     "can_dos": [
+      "building-a-family-tree-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

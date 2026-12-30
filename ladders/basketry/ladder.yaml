@@ -3,7 +3,7 @@ name: Basketry
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: heritage-crafts
 summary: >
   Making baskets by hand, from soaking reed and plaiting a first mat, through
@@ -65,9 +65,9 @@ external_standard: null
 credential_crosswalk:
   - credential: Basketry merit badge, Scouts BSA
     issuer: Scouting America
-    rung: 4
+    rung: 2
     url: https://www.scouting.org/merit-badges/basketry/
-    note: About the top rung (basket types, weaves, a square and a round basket, tool hazards); its campstool seat is chair seating, which this ladder leaves to Heritage Crafts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: "About this rung (basket types, weaves, a square and a round basket, tool hazards); it asks for no written pattern, handle or lashed rim, which are the top rung. Its campstool seat is chair seating, which this ladder leaves to Heritage Crafts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
 sources:
   - title: Basketry merit badge requirements
     publisher: Scouting America

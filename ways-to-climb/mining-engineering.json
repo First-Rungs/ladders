@@ -1,0 +1,630 @@
+{
+ "ladder": "mining-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mining-engineering-010-1",
+   "name": "Map the minerals in our house",
+   "summary": "The learner draws a floor plan of the home and labels at least ten things with the mineral or metal inside them, such as copper in wire, gypsum in wallboard, sand in glass and lithium in a battery, checking each in a library book or chart. At the end the plan hangs on the wall with its sources listed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the words straight",
+     "do": [
+      "Write in your own words what a rock, a mineral and an ore are, with one example of each",
+      "Check your three examples in a library book about rocks and minerals"
+     ]
+    },
+    {
+     "name": "Find ten things",
+     "do": [
+      "Draw a simple floor plan of your home",
+      "Choose ten things, such as a window, a wall, a pan, a battery and an electric cable",
+      "For each, find which mineral or metal is in it using a chart or book, and write where you found the answer"
+     ]
+    },
+    {
+     "name": "Show the plan",
+     "do": [
+      "Label each thing on the plan with its mineral or metal",
+      "Show the family and name one thing you could not find an answer for yet and where you will look next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 10,
+     "can_dos": [
+      "mining-engineering-10-head-2",
+      "mining-engineering-10-heart-1",
+      "mining-engineering-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-010-3",
+   "name": "Rock, mineral or ore",
+   "summary": "The learner explains to a mentor, in plain words and with an example or picture of each, the difference between a rock, a mineral and an ore, and answers one 'where did this come from' question by finding a reliable source. From then on they are trusted to explain it to others.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare the examples",
+     "do": [
+      "With a parent, find or borrow one rock and one mineral such as quartz, and use a clear picture from a library book for the ore. Stay out of mines and quarries",
+      "Write one plain sentence about each saying what makes it a rock, a mineral or an ore"
+     ]
+    },
+    {
+     "name": "Answer a where-from question",
+     "do": [
+      "Ask a family member to name one thing they use and want to know the source of",
+      "Keep looking in books or with a librarian's help until you find an answer from a reliable source, and note the source"
+     ]
+    },
+    {
+     "name": "Explain it to a mentor",
+     "do": [
+      "Explain the three words to a teacher, mentor or parent using your examples",
+      "Tell them your where-from answer and how you know the source is reliable"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 10,
+     "can_dos": [
+      "mining-engineering-10-head-1",
+      "mining-engineering-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-020-3",
+   "name": "Pit or tunnel museum visit",
+   "summary": "The family visits a geology, mining or natural history museum with a mining display, and the learner finds out how surface mines and underground mines work. At home the learner draws both side by side and explains why the depth and shape of a deposit decide which fits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Visit and note",
+     "do": [
+      "Choose a museum with a mining or geology display with a parent",
+      "Find out how one open pit or quarry and one underground mine work, and write two facts about each",
+      "Ask a museum guide or read the displays to learn why that mine was dug that way"
+     ]
+    },
+    {
+     "name": "Draw and explain",
+     "do": [
+      "Draw a side view of an open pit and of a shaft with tunnels, showing where the ore lies in each",
+      "Explain to the family why a shallow, wide deposit suits a pit and a deep, narrow one suits tunnels"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 20,
+     "can_dos": [
+      "mining-engineering-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-020-4",
+   "name": "Both sides of a mine",
+   "summary": "For a few weeks the learner follows one real mine or quarry in newspapers, library articles or local meetings, writing down what it gives to and takes from the place around it and who says so. At the end they write a fair one-page summary that gives more than one side.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the mine and set up the log",
+     "do": [
+      "With a parent, choose one real mine or quarry that people are talking about",
+      "Make a log with columns: what it gives, what it takes, who says so"
+     ]
+    },
+    {
+     "name": "Collect views each week",
+     "do": [
+      "Each week, read or hear at least two views, such as workers, neighbors, the company and people who care for the land",
+      "Add what each says about jobs, roads, water, land and wildlife to the log"
+     ]
+    },
+    {
+     "name": "Write a fair summary",
+     "do": [
+      "Write one page that gives the strongest point from at least two sides",
+      "Read it to the family and ask whether it is fair to everyone in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 20,
+     "can_dos": [
+      "mining-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-050-6",
+   "name": "Hoist Power Notebook",
+   "summary": "Solve twelve shaft-hoist problems that join calculus, forces and energy and find the motor size a mine would really need.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Draw skip, counterweight, rope and drum",
+      "List masses in kilograms and depth in meters",
+      "Write the free-body diagram"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Use force times speed for steady lift and add acceleration",
+      "Integrate a trapezoid speed curve to get distance and cycle time"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Include rope weight that changes with depth, efficiency and a counterweight",
+      "Compare peak and average power"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check units and one answer by energy",
+      "Have a physics teacher change the depth or payload",
+      "Explain which assumption matters most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 50,
+     "can_dos": [
+      "mining-engineering-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-050-7",
+   "name": "Airways as a Circuit",
+   "summary": "Solve a small mine ventilation network with airflow resistance and show where a fan pressure change really goes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make an intake, two parallel working areas and one return",
+      "Give each airway a resistance",
+      "Mark flow directions"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Use pressure loss equals resistance times airflow squared",
+      "Balance pressure round the loop and flow at the junction",
+      "Do one round by hand"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Narrow one airway, close a door and add a booster fan on paper",
+      "Recalculate",
+      "List whether dust, gas, heat or diesel exhaust sets the need in each place"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show why twice the airflow needs about eight times the air power",
+      "Compare with a spreadsheet",
+      "Ask a physics or engineering mentor to test your signs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 50,
+     "can_dos": [
+      "mining-engineering-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-050-9",
+   "name": "Ten Questions for an Engineer",
+   "summary": "Hold one well-prepared conversation with a mining school or professional society and act on its advice within two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a parent, find an official outreach event or office",
+      "Read course lists from two mining schools",
+      "Write ten questions that the pages do not answer"
+     ]
+    },
+    {
+     "name": "Contact",
+     "do": [
+      "Send a short message a parent has read through the official channel",
+      "Share no home address or private records",
+      "Arrange a call or public event with the parent present"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn about first-year mathematics, field work, failure, student support and early jobs",
+      "Request one task that would strengthen your preparation"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Do the task, such as a calculus unit or drawing exercise",
+      "Send thanks with the result",
+      "Put three next steps and dates on your study plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 50,
+     "can_dos": [
+      "mining-engineering-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-050-10",
+   "name": "Calculus With Rock In It",
+   "summary": "Create and teach four problem sessions that join secondary mathematics to mine design for students a year behind you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "List the four topics your students find hardest",
+      "Try derivatives for the best pit dimension, integrals for airflow through a profile, logarithms for gas dilution and stoichiometry for acid neutralization"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Write a full solution with units and a sketch",
+      "Add the common mistake",
+      "Have a teacher check every answer"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "With a teacher present, give a hint before a method",
+      "Let students explain one line each",
+      "Ask what the mine would do with the result"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use one short changed problem at the end",
+      "Count which step failed",
+      "Rewrite the weakest session and let another student lead it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 50,
+     "can_dos": [
+      "mining-engineering-50-head-1",
+      "mining-engineering-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-6",
+   "name": "Method Shootout for One Orebody",
+   "summary": "Choose between open stoping, cut-and-fill and block caving for the same deposit and make the losing case as strong as the winner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Describe",
+     "do": [
+      "Tabulate depth, dip, thickness and grade pattern from a supplied report",
+      "Add wall strength, stress, water and surface limits"
+     ]
+    },
+    {
+     "name": "Screen",
+     "do": [
+      "Use a published method-selection system",
+      "Check its score against reasoned judgment",
+      "Draw the stope sequence for the best two"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Estimate dilution, recovery, rate, development, ventilation, mill effect and cash flow",
+      "Show what each does near closure"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let a classmate argue the runner-up",
+      "Answer with evidence",
+      "State the single new drill or test result that would change your choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-7",
+   "name": "Resource Is Not a Reserve",
+   "summary": "Audit one public technical report and trace every step from sample to reserve and signature.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Find drilling, assay checks, estimation, classification, mine plan and economic test",
+      "Give the page for each"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Explain inferred, indicated, measured, probable and proven under the report's own code",
+      "List the modifying factors that turn resource into reserve"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Test whether cutoff, metallurgy, permits and tailings match across chapters",
+      "Mark one claim in a press summary that says more than the report"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Explain to a professor or qualified person who signed each part, what they answered for and what you could not verify",
+      "Correct your chain where they disagree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-8",
+   "name": "Capstone Before the Red Pens",
+   "summary": "Complete a mine design from resource check to closure and present it to practicing engineers who can question any number.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Base",
+     "do": [
+      "Make a design criteria register with source, date, unit and confidence",
+      "Check drill data and resource totals before using them"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Develop access, pit or stopes, schedule, equipment, support or ventilation, process, costs, tailings and closure",
+      "Keep drawings and tables tied together"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Run low price, poor recovery, weaker ground and late permit cases",
+      "Show which decision changes and which only loses money"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a thirty-minute talk to at least two engineers",
+      "Answer without hiding behind software",
+      "Issue a corrected report with a list of accepted and rejected comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-hands-1",
+      "mining-engineering-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-9",
+   "name": "Optimizer Said Dig Here",
+   "summary": "Test an automated mine plan until you can show where its best answer cannot be mined.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Confirm",
+     "do": [
+      "Compare every price, cost, recovery, density, slope and discount input with its source",
+      "Run a tiny case whose answer you can calculate"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Change price, slope and mining limit one at a time",
+      "Chart pit size, ore, waste and value",
+      "Find a jump caused by a rule rather than rock"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Go through each period on plan and section",
+      "Look for isolated blocks, pits too narrow for machines, missing ramps and impossible sink rates"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Redraw one phase",
+      "Compare the value lost with the plan's false precision",
+      "Have an experienced planner choose which three exceptions must go to the owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-10",
+   "name": "Price, Pressure and a Signature",
+   "summary": "Write three professional opinions on ethical mine cases and defend the one that costs a company most.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use a professional engineering code and a public case on tailings, ground control or a misleading mineral statement",
+      "Outline what was known and when"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Decide what you would sign, qualify, refuse or report",
+      "State duty to workers, public, employer and market",
+      "Get independent law or ethics comment"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a two-page letter for each with facts, uncertainty, immediate protection and next decision",
+      "Remove blame and advocacy adjectives"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Face a manager, a neighbor and an investor played by classmates",
+      "Revise a weak fact but not a sound duty because they object"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-heart-1",
+      "mining-engineering-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mining-engineering-070-11",
+   "name": "Capstone Clinic for Juniors",
+   "summary": "Run a weekly design clinic where younger mining students learn to find errors in their own plans before a professor does.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect old student work with permission and names removed",
+      "Choose five common breaks, such as mixed units, blocked access or metal that appears twice"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask students to show the design criterion and hand check before opening software",
+      "Let them find the fault",
+      "Give one question at a time"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Exchange teams for a cold check of plan, table and schedule",
+      "Have each write an issue, evidence and owner"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Chart repeat errors through the term",
+      "Teach the clinic to two successors",
+      "Have an instructor compare error counts in first and final drafts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mining-engineering",
+     "rung": 70,
+     "can_dos": [
+      "mining-engineering-70-hands-1",
+      "mining-engineering-70-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

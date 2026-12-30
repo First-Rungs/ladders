@@ -1,0 +1,335 @@
+{
+ "ladder": "bicycle-mechanics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bicycle-mechanics-000-3",
+   "name": "Squeeze and Press Check",
+   "summary": "For two weeks, before every ride, the learner squeezes both brakes and presses each tire with a thumb, and tells a grown-up what they feel. At the end the check is a habit, and the learner can tell a firm tire from a soft one and a tight brake from a loose one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn firm and soft",
+     "do": [
+      "Press a pumped-up tire with your thumb, then one the grown-up has let some air out of, and watch them pump it back up",
+      "Squeeze each brake lever and feel how far it moves before it stops",
+      "Say the words for what you feel: firm, soft, tight, loose"
+     ]
+    },
+    {
+     "name": "Check before every ride",
+     "do": [
+      "Before each ride, with the bike standing still, squeeze both brakes and press both tires",
+      "Tell a grown-up what you felt before you get on, and wait to ride until they have fixed anything soft or loose",
+      "Write the day on a list by the door each time you check"
+     ]
+    },
+    {
+     "name": "Find the trick and show the check",
+     "do": [
+      "Ask a grown-up to secretly soften one tire, then find which one it is and watch them pump it back up",
+      "Show someone in your family the whole check",
+      "Say who you tell when a brake feels loose or a tire feels soft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 0,
+     "can_dos": [
+      "bicycle-mechanics-00-hands-2",
+      "bicycle-mechanics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-6",
+   "name": "Thirty Days With New Tech",
+   "summary": "Trial a new shifting, e-bike or diagnostic system and decide in writing whether your shop will stand behind it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Write what problem it claims to solve",
+      "List spare parts, tools, software access and how long the maker promises support",
+      "Name what would make you say no"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Install it, put it out of adjustment on purpose within the maker's limits and repair it, but never open or damage a battery, charger or motor",
+      "Have an experienced mechanic check the whole bike after every repair, then ride or run it daily",
+      "Have a junior mechanic try from the manual alone with an experienced mechanic beside them, who checks the bike before anyone rides it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set times, faults and cost beside what you use now",
+      "Mark which decisions still need a mechanic's hands"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Publish adopt, wait or refuse with reasons",
+      "Send your findings to the maker",
+      "Review it again after a year of tickets"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-8",
+   "name": "From First Flat to Certified",
+   "summary": "Write the full training path that takes a person from a first repair session to professional certification.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List the skills in the order hands really learn them",
+      "Set a proof for each stage",
+      "Line them up with a recognized technician certification"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft the first six sessions in full, with parts lists, common errors and safety gates",
+      "Plan how paid practice and mentoring fit"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Have two other instructors teach it without you",
+      "Sit at the back",
+      "Note where learners got lost and where teachers improvised"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Publish it for shops and programs to use freely",
+      "Collect results from each",
+      "Name who will keep it current after you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-9",
+   "name": "The Bike No One Could Fix",
+   "summary": "Take a fault that has beaten other shops and solve it in front of mechanics who may question every step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Read all past tickets",
+      "Talk to the rider yourself",
+      "List what was replaced without cure"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Say your possible causes aloud in order of evidence",
+      "Pick the test that splits them best",
+      "Make the fault happen on demand"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repair only the proven cause",
+      "Bring the fault back once by undoing it where that is harmless",
+      "Put it through the shop's final check"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Write the case in one page with the wrong turns kept in",
+      "Have a listener solve a similar case using your method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-10",
+   "name": "Repair Stands Where Bikes Are Life",
+   "summary": "Build a program that keeps everyday riders in a whole community rolling and is run by people from it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ride and talk with delivery riders, students, night-shift workers and families",
+      "Count which faults make bikes dangerous",
+      "Ask what stops repairs"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Open regular free safety checks with local partners",
+      "Train residents as mechanics",
+      "Set the same final check as any professional shop"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record bikes checked, serious faults removed and riders who came back",
+      "Report failures too"
+     ]
+    },
+    {
+     "name": "Pass on",
+     "do": [
+      "Hand the keys, budget and decisions to a local lead",
+      "Stay on call for a season",
+      "Step away when they no longer need you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-11",
+   "name": "Where Are They Wrenching Now",
+   "summary": "Follow every mechanic you have trained for years and use what became of them to change how you teach.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "List each trainee with start date, skills passed and first job",
+      "Ask permission to stay in touch",
+      "Call twice a year"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what they had to unlearn or learn elsewhere",
+      "Ask who they now train",
+      "Ask why the ones who quit the trade left"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rewrite one part of the training each year from the answers",
+      "Bring two former trainees back to teach it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Draw the family tree of who trained whom",
+      "Mark who leads a shop, team or course",
+      "Show a peer which change to your teaching made the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-hands-2",
+      "bicycle-mechanics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bicycle-mechanics-100-12",
+   "name": "Ten-Year Repairability Score",
+   "summary": "You write a scoring standard that tells riders and shops whether a new bike can still be repaired a decade from now.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose eight measures, such as standard bearings, published service manuals, spare small parts, battery supply, open diagnostic access and tools needed",
+      "Say what earns each mark"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Rate six current bikes and e-bikes using only published papers and answers from makers",
+      "Record every question that got no reply"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two other experienced mechanics score the same six alone",
+      "Tighten each measure where they differ by more than one point"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write the standard with its limits and any interest you have",
+      "Use it to decide on one model for a shop or program and invite a maker's written response"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bicycle-mechanics",
+     "rung": 100,
+     "can_dos": [
+      "bicycle-mechanics-100-head-1",
+      "bicycle-mechanics-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

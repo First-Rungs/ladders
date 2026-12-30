@@ -1,0 +1,373 @@
+{
+ "ladder": "printing-and-bookbinding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-printing-and-bookbinding-000-1",
+   "name": "Library Book Parts Hunt",
+   "summary": "On a trip to a nearby library the learner chooses three picture books and finds the cover, the spine, the pages and the title page on each, hearing from a grown-up that people printed and bound every one. Each book goes back exactly where the library wants it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Point to the cover, the spine, the pages and the title page of a book at home as a grown-up names them",
+      "Say them back while touching each one",
+      "Hear from the grown-up how people printed the pages and joined them together"
+     ]
+    },
+    {
+     "name": "Hunt at the library",
+     "do": [
+      "Choose three picture books and find all four parts on each",
+      "Find a book by looking at its spine on the shelf",
+      "Put each book back on its shelf or on the returns trolley, the way the library asks"
+     ]
+    },
+    {
+     "name": "Tell what you found",
+     "do": [
+      "Show a family member the four parts on a book you borrowed",
+      "Say that people printed it and bound it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 0,
+     "can_dos": [
+      "printing-and-bookbinding-00-head-1",
+      "printing-and-bookbinding-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-000-2",
+   "name": "Edge to Edge Cards",
+   "summary": "The learner learns to fold a sheet of paper in half so the edges and corners meet, pressing the fold flat with a finger, and keeps practicing until the folds are neat. The best six become hand-drawn greeting cards for people they know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the fold",
+     "do": [
+      "Watch a grown-up bring two corners together, hold them and press the fold",
+      "Fold a sheet yourself, holding the corners with one hand while the other slides down to the fold",
+      "Press along the fold with your finger from the middle out to each end"
+     ]
+    },
+    {
+     "name": "Practice and choose",
+     "do": [
+      "Fold ten sheets, checking each time whether the edges meet",
+      "Sort them into a neat pile and a try-again pile",
+      "Pick your six neatest folds"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw a picture on the front of each folded card",
+      "Fold one more sheet in front of a family member to show how the edges meet",
+      "Give your cards away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 0,
+     "can_dos": [
+      "printing-and-bookbinding-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-000-3",
+   "name": "Gentle Page Turner",
+   "summary": "For a few weeks of story times the learner is the page turner: lifting each page from the top corner, one at a time, with no bending or tearing, and putting the book back on its shelf at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the corner lift",
+     "do": [
+      "Wash and dry your hands before story time",
+      "Lift a page by its top corner with one finger and thumb and lay it over flat",
+      "Practice on five pages with a grown-up watching, checking you have only one page each time"
+     ]
+    },
+    {
+     "name": "Be the page turner",
+     "do": [
+      "Turn every page at story time when the reader nods",
+      "Put the book back in its place when the story ends",
+      "Check the book for new bends after each story and tell the reader if you find one"
+     ]
+    },
+    {
+     "name": "Turn a whole book alone",
+     "do": [
+      "Turn every page of a picture book from front to back by yourself while a grown-up watches",
+      "Show the book afterwards with no new bends or tears, and put it away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 0,
+     "can_dos": [
+      "printing-and-bookbinding-00-hands-1",
+      "printing-and-bookbinding-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-000-4",
+   "name": "Book Doctor's Helper",
+   "summary": "The learner checks the family's picture books one shelf at a time, looking for torn pages, loose covers and books in the wrong place, and brings every hurt book to a grown-up instead of fixing it themselves. They finish with a tidy shelf and a small basket of books waiting for the grown-up to mend.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what to look for",
+     "do": [
+      "Look at a torn page and a loose cover with a grown-up and say what is wrong",
+      "Decorate a basket or box as the book hospital",
+      "Say the helper's rule: I tell a grown-up, I do not tape or pull"
+     ]
+    },
+    {
+     "name": "Check the shelves",
+     "do": [
+      "With a grown-up beside you, take the books off one low shelf you can reach from the floor, a few at a time, and turn through each gently",
+      "Carry any book with a tear or a loose page to a grown-up and show them the spot",
+      "Put the hurt books in the hospital basket and the well books back on the shelf, spines facing out"
+     ]
+    },
+    {
+     "name": "Report and tidy",
+     "do": [
+      "Count the books in the basket and tell the family how many need mending",
+      "Watch a grown-up mend one and put it back where it belongs yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 0,
+     "can_dos": [
+      "printing-and-bookbinding-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-010-1",
+   "name": "Foam Block Wrapping Paper",
+   "summary": "The learner makes a printing block by pressing a simple design into a piece of craft foam stuck to card, rolls water-based ink onto it evenly, and prints a repeating pattern across big sheets of plain paper. The result is hand-printed wrapping paper, and a table left clean.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and test",
+     "do": [
+      "Cover the table, then draw a simple shape into craft foam with a blunt pencil and stick the foam to stiff card",
+      "Roll water-based block-printing ink, one an adult has checked is sealed as safe for children, thin on a tray until the roller sounds sticky, then roll it over the block",
+      "Pull five test prints on scrap paper and adjust the ink until there are no bald patches or blobs"
+     ]
+    },
+    {
+     "name": "Print the pattern",
+     "do": [
+      "Re-ink before every print and press the block down with the flat of your hand",
+      "Print rows across two large sheets, lining each print up with the last",
+      "Lay the sheets flat to dry"
+     ]
+    },
+    {
+     "name": "Clean up and use it",
+     "do": [
+      "Wash the roller, tray and block, wipe the table and put every tool away",
+      "Show the family ten prints in a row that look the same, and wrap a gift in your paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 10,
+     "can_dos": [
+      "printing-and-bookbinding-10-hands-1",
+      "printing-and-bookbinding-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-010-2",
+   "name": "The Backwards Name Stamp",
+   "summary": "The learner finds out with a letter stamp and a mirror why stamps are made backwards, then builds a stamp of their own name from foam letters stuck on in reverse so it prints the right way round. They finish by explaining the mirror rule to someone who has not seen it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Look at the face of a letter stamp, draw exactly what you see, then print it and draw the print beside it",
+      "Hold the stamp up to a mirror and compare the mirror view with the print",
+      "Sort the capital letters into ones that look the same backwards and ones that do not"
+     ]
+    },
+    {
+     "name": "Build the name stamp",
+     "do": [
+      "Cut your name's letters from craft foam with scissors",
+      "Stick them to a card block backwards and in reverse order, checking with the mirror before the glue sets",
+      "Ink it with a pad and print it; if it reads wrong, work out why and rebuild it"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Clean the stamps and pad lid and put them away",
+      "Using one letter stamp, explain to a family member why a stamp prints the mirror image of its surface"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 10,
+     "can_dos": [
+      "printing-and-bookbinding-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-010-3",
+   "name": "One Weekend Zine",
+   "summary": "In a single weekend the learner plans, draws, folds and staples an eight-page booklet about something they love, using a numbered blank dummy first to work out which page goes where on each sheet. Three finished copies with every page in the right order go to three readers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the dummy",
+     "do": [
+      "Fold two blank sheets in half, tuck one inside the other and number the pages 1 to 8",
+      "Take the dummy apart and see which page numbers share a sheet",
+      "Plan what goes on each page: a cover, six pages inside and a back"
+     ]
+    },
+    {
+     "name": "Make the pages",
+     "do": [
+      "Draw and write each page in its right place on the flat sheets, following your dummy",
+      "Make two more sets by hand or on a home or library copier, with an adult's help for the copier"
+     ]
+    },
+    {
+     "name": "Bind and share",
+     "do": [
+      "Fold each sheet edge to edge and sharpen the crease with the back of a spoon",
+      "Nest the sheets in order and staple twice on the fold, or tie through two holes with thread, with an adult helping if you're under 8",
+      "Check every copy from page 1 to 8, fix any that are out of order, and give three copies away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 10,
+     "can_dos": [
+      "printing-and-bookbinding-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-010-4",
+   "name": "Stamped Notebooks to Give",
+   "summary": "The learner makes a batch of six small notebooks for people who could use one, such as a classroom, a neighbor who writes lists or a community shelf. Each has the same stamped cover design and folded pages tied in at the fold, and the print table is left clean after the run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the batch",
+     "do": [
+      "With a grown-up, ask a teacher, neighbor or relative who would like a notebook and what size is useful",
+      "Choose a rubber stamp or foam block and a cover layout, and print one sample"
+     ]
+    },
+    {
+     "name": "Print the covers",
+     "do": [
+      "Ink the stamp evenly on a pad before every print",
+      "Print six covers on thicker paper so the design sits in the same place on each",
+      "Set aside any smudged cover and print a replacement",
+      "Clean the stamps, pad and table and put everything away"
+     ]
+    },
+    {
+     "name": "Bind and deliver",
+     "do": [
+      "Fold four sheets and a cover for each notebook and crease the folds sharply",
+      "Have an adult punch two holes on the fold, then tie each notebook together with yarn",
+      "With a grown-up, deliver the six notebooks and show one person how you printed the cover"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 10,
+     "can_dos": [
+      "printing-and-bookbinding-10-hands-1",
+      "printing-and-bookbinding-10-hands-2",
+      "printing-and-bookbinding-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-printing-and-bookbinding-010-5",
+   "name": "Stamp Spotter's Trip",
+   "summary": "The learner goes looking for stamps at work in their community: the date stamp at a library desk, the postmark on a letter, an ink stamp on a parcel or a ticket. They ask to see the face of one, sketch it and its print side by side, and come home with a page of collected stamp marks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start at home",
+     "do": [
+      "Find three stamped marks on post, parcels or paperwork an adult says you may use",
+      "Stick or copy them onto a page and guess what each stamp's face looks like"
+     ]
+    },
+    {
+     "name": "Go spotting",
+     "do": [
+      "Visit a library, a post counter or a shop with an adult and watch for a stamp being used",
+      "Ask politely whether you may look at the face of the stamp, and have it stamped on your page if they agree",
+      "Sketch the stamp face and the print side by side"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Write one line under each pair saying what is flipped",
+      "Show the page to the family and use a letter stamp to explain why the face is a mirror image of the print"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 10,
+     "can_dos": [
+      "printing-and-bookbinding-10-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

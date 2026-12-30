@@ -1,0 +1,348 @@
+{
+ "ladder": "musical-theater",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-musical-theater-telling-a-story-in-song-1",
+   "name": "A Musical in Three Pictures",
+   "summary": "A learner watches a musical, live at a school or community show or on a recording borrowed from a library, and draws its beginning, middle and end as three big pictures. A fourth card names one character, where they are, what they want and the song that shows it, and the learner uses the set to retell the story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch it all",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Choose a musical the family can see live nearby or borrow as a recording from a library",
+      "Watch the whole show together, start to end",
+      "Straight afterwards, say aloud what happened first, in the middle and last"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw the story",
+     "do": [
+      "Draw one big picture each for the beginning, the middle and the end",
+      "Write one sentence under each picture",
+      "Make a card for one character with where they are, what they want and the song that shows it"
+     ]
+    },
+    {
+     "name": "Retell it",
+     "do": [
+      "Find someone who has not seen the show",
+      "Tell them the story using your three pictures in order",
+      "Hold up the character card and explain how that song shows what the character wants"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "telling-a-story-in-song",
+     "can_dos": [
+      "musical-theater-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-telling-a-story-in-song-2",
+   "name": "Four Feelings Family Night",
+   "summary": "In one weekend a child takes a single short phrase from a show song and learns to sing it happy, sad, angry and scared, changing face, body and voice but not the notes. On family night everyone has a turn, the watchers guess each feeling, and the learner tells each singer one thing that worked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the phrase",
+     "do": [
+      "Pick one short phrase from a show song that sits easily in your voice",
+      "Sing it plainly until the notes are the same every time",
+      "Record yourself once or have someone listen to check it is in tune"
+     ]
+    },
+    {
+     "name": "Build four feelings",
+     "do": [
+      "In front of a mirror, find a face and a way of standing for happy, sad, angry and scared",
+      "Sing the phrase each way, changing how smooth or sharp your voice is, and show anger with your face and body instead of shouting",
+      "Sing the plain version again to check the notes did not drift"
+     ]
+    },
+    {
+     "name": "Guessing night",
+     "do": [
+      "Sing the four versions in a mixed-up order while the family guesses each feeling",
+      "Give every family member a turn with the same phrase",
+      "Watch each turn quietly, with no talking and no phone, then tell the singer one exact thing that worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "telling-a-story-in-song",
+     "can_dos": [
+      "musical-theater-1-hands-2",
+      "musical-theater-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 0,
+     "can_dos": [
+      "creative-arts-therapy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-telling-a-story-in-song-3",
+   "name": "Warm-Up Leader",
+   "summary": "A learner learns a musical theater warm-up piece by piece, from low breathing and humming to gentle slides, sung tongue twisters and easy stretches to a count, and then leads a group through all of it. At the end the learner has a warm-up card and can say what each part gets ready.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Voice parts",
+     "do": [
+      "Practice breathing low, with a hand on your belly and still shoulders",
+      "Hum gently, then slide your voice from low to high and back without pushing",
+      "Sing a tongue twister on a few notes, slowly at first"
+     ]
+    },
+    {
+     "name": "Body parts and the card",
+     "do": [
+      "Choose four easy stretches and loosening moves and do each to a count of eight",
+      "Write every step of the warm-up in order on one card",
+      "Beside each step, write what it prepares, such as breath, high notes, clear words or legs"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Gather family, friends or classmates and stand where all can see you",
+      "Lead the whole warm-up, showing each step and counting aloud",
+      "Tell the group what each part was for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "telling-a-story-in-song",
+     "can_dos": [
+      "musical-theater-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-acting-through-song-1",
+   "name": "Song Detective Lyric Map",
+   "summary": "A learner writes out the words of one character song by hand and marks it up in pencil like an actor: what the character wants, what is in the way, one way they try to get it, and the exact line where their thought or tactic changes. The finished lyric map is explained to a listener.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get to know the song",
+     "do": [
+      "Pick a song a character sings in a musical you know",
+      "Find out what happens just before the song in the story",
+      "Write the words out by hand with space between the lines"
+     ]
+    },
+    {
+     "name": "Mark it up",
+     "do": [
+      "At the top, write what the character wants in one short sentence",
+      "Under it, write what is in the way",
+      "Underline a line where the character tries one way to get what they want",
+      "Draw a star at the line where their thought or tactic changes"
+     ]
+    },
+    {
+     "name": "Explain the map",
+     "do": [
+      "Sing or speak the song for a listener, pausing at your star",
+      "Tell them what changes at that line and how you know",
+      "Ask whether they heard the change and adjust the map if they found a better line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "acting-through-song",
+     "can_dos": [
+      "musical-theater-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-acting-through-song-2",
+   "name": "Someone Else's Shoes",
+   "summary": "A learner picks a character very unlike themselves, such as someone much older, grander or shyer, and builds that person's walk, stance and gestures step by step. Then the learner sings the character's song to one chosen person or spot, and watchers describe who they saw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the body",
+     "do": [
+      "Choose a character from a musical who is not like you and list three ways they differ",
+      "Try three different walks across the room and keep the one that fits",
+      "Find how the character stands and two gestures they would use"
+     ]
+    },
+    {
+     "name": "Aim the song",
+     "do": [
+      "Decide who the character is singing to and where that person is in the room",
+      "Put a mark at eye height for that spot",
+      "Sing the song through with the walk, stance and gestures, eyes on the mark and not on the floor or ceiling"
+     ]
+    },
+    {
+     "name": "Who did you see",
+     "do": [
+      "Walk in as the character and sing the song for two or three watchers",
+      "Ask them to describe the person they saw before you tell them who it was",
+      "Change one thing they did not notice and perform the opening again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "acting-through-song",
+     "can_dos": [
+      "musical-theater-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-acting-through-song-3",
+   "name": "Invisible Prop Song Game",
+   "summary": "In one weekend a child practices miming everyday objects while singing, first handling the real thing and then singing a verse with only thin air. In the family guessing round, watchers name each invisible object, and any object they miss is the one the learner works on next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the real thing",
+     "do": [
+      "Choose five everyday objects, such as a broom, an empty bucket, a letter, a cup and an umbrella",
+      "Use each real object and notice its weight, its size and where your hands go",
+      "Put it down and repeat the same moves with empty hands"
+     ]
+    },
+    {
+     "name": "Add the song",
+     "do": [
+      "Pick one verse of a show song you know well",
+      "Sing it while miming each object, keeping the object the same size all the way through",
+      "Check in a mirror that you put the object down instead of letting it vanish"
+     ]
+    },
+    {
+     "name": "The guessing round",
+     "do": [
+      "Write the five objects on slips and draw three without showing anyone",
+      "Sing the verse three times, miming one drawn object each time",
+      "Note which objects the watchers named, then work on the ones they missed and show them again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "acting-through-song",
+     "can_dos": [
+      "musical-theater-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-acting-through-song-4",
+   "name": "The Back Row Field Test",
+   "summary": "A learner takes a scene outdoors or into the biggest hall the family can borrow, with a listener standing as far away as a theater's back row. The learner speaks the few lines that lead into a song and then sings it, facing out, until the listener can repeat words from both without the learner ever shouting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the scene ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Choose a show song and learn the three or four lines of dialogue that come just before it",
+      "Practice going from the last spoken line straight into the first sung line",
+      "Do the voice warm-up you know before any loud work"
+     ]
+    },
+    {
+     "name": "Set up the back row",
+     "do": [
+      "Find a quiet open space, such as a field, a yard or an empty hall",
+      "Pace out about twenty big steps and stand a listener there",
+      "Agree a hand signal the listener gives when words get lost"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "The far listener test",
+     "do": [
+      "Face the listener, speak the lines and sing the song, with a low breath and clear consonants",
+      "If the signal comes, slow the words and open your mouth more instead of shouting",
+      "Have the listener say back one spoken line and one sung line they heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "acting-through-song",
+     "can_dos": [
+      "musical-theater-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-musical-theater-acting-through-song-5",
+   "name": "Staging Swap Sessions",
+   "summary": "Once a week for a few weeks a child and a partner, such as a sibling, a friend or a parent, stage one moment of a song together. Each time the learner offers one idea, then tries the partner's idea all the way before saying anything against it, and by the end they have a staged song with both people's ideas in it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the sessions",
+     "do": [
+      "Ask a partner to work on one song with you once a week",
+      "Print or write out the words and pick three moments to stage",
+      "Agree the rule that every idea is tried fully before anyone argues against it"
+     ]
+    },
+    {
+     "name": "Swap ideas",
+     "do": [
+      "Offer one idea for a moment, such as a look, a move or a pause on a chosen word or beat",
+      "Try your partner's idea for the same moment as if it were your own",
+      "Add one thing that builds on their idea",
+      "Pencil the version you both keep onto the words"
+     ]
+    },
+    {
+     "name": "Show the staged song",
+     "do": [
+      "Perform the song for the family with all three staged moments",
+      "Point out one moment that came from your partner's idea and what you added to it",
+      "Ask your partner whether you tried their ideas fully"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "musical-theater",
+     "rung": "acting-through-song",
+     "can_dos": [
+      "musical-theater-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

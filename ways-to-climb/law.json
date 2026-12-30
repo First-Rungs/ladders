@@ -1,0 +1,2354 @@
+{
+ "ladder": "law",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-law-005-5",
+   "name": "Own It and Mend It",
+   "summary": "The learner tells the truth about a broken rule and helps repair the harm.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tell and ask",
+     "do": [
+      "Say what happened in order",
+      "Find out what would help"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Do it",
+      "Check later if it's really better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 5,
+     "can_dos": [
+      "law-05-heart-1",
+      "law-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-000-1",
+   "name": "Draw Our Family Rules",
+   "summary": "The learner and a grown-up talk about the rules in their house, then the learner draws a poster with a picture for each rule and who made it. At the end the poster hangs where everyone can see it and the learner can explain each rule.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Talk about rules",
+     "do": [
+      "Talk with a grown-up about what a rule is and why families have them",
+      "Name one rule at home and one at school or nursery"
+     ]
+    },
+    {
+     "name": "Draw the poster",
+     "do": [
+      "Pick three or four house rules and draw a picture for each",
+      "Next to each, draw or write who made the rule"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Hang the poster where everyone can see it",
+      "Tell a visitor or family member what each rule says and who made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-000-2",
+   "name": "Talking Stick Dinners",
+   "summary": "For two weeks the family uses a talking stick at dinner: only the person holding it speaks, and everyone else waits their turn. The learner decorates the stick and keeps the rule going, including when two people disagree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the stick",
+     "do": [
+      "Find a stick, spoon or tube and decorate it",
+      "Explain the rule to the family: only the holder speaks"
+     ]
+    },
+    {
+     "name": "Use it every dinner",
+     "do": [
+      "Pass the stick around at dinner every night for two weeks",
+      "Wait for the stick before you speak"
+     ]
+    },
+    {
+     "name": "Use it in a disagreement",
+     "do": [
+      "When two people disagree, give the stick to one to tell their side, then the other",
+      "Let the other person finish before you answer, while a grown-up watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-000-3",
+   "name": "Playground Game Rules",
+   "summary": "The learner learns a simple outdoor game such as hopscotch or tag, then goes to a park or playground and plays it start to finish with other children. When a rule is not clear, they stop the game and ask instead of making it up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the game",
+     "do": [
+      "Learn the rules of hopscotch, tag or another simple game with a grown-up",
+      "Say the rules back in your own words"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "At the park, play the game with other children from start to finish while a grown-up watches the whole time",
+      "When nobody is sure about a rule, stop the game and ask the grown-up"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "Tell your grown-up one time you followed a rule even when it was hard",
+      "Tell them about a time you stopped to ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-000-4",
+   "name": "Two-Sides Puppet Show",
+   "summary": "In one weekend the learner makes two sock or paper puppets who have a quarrel, and puts on a show where each puppet tells its side while the other waits. At the end the family watches the show and the learner explains why each puppet had to wait its turn.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the puppets",
+     "do": [
+      "Make two puppets from socks or paper bags",
+      "Choose a quarrel for them, such as who gets the last turn on the swing"
+     ]
+    },
+    {
+     "name": "Practice taking turns",
+     "do": [
+      "Practice with a grown-up: one puppet tells its side while the other stays quiet",
+      "Then switch, and have the puppets agree what to do"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Perform the show for the family",
+      "Tell them why each puppet waited for the other to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-005-1",
+   "name": "The Secret Unfair Rule",
+   "summary": "The family plays a simple board or card game where one player, chosen with a parent, secretly gets an extra rule that helps them win. Afterwards the learner explains why the game was unfair and then everyone plays again with the same rules for all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a simple game and agree with a parent on one secret extra rule for one player",
+      "Write the secret rule on a card"
+     ]
+    },
+    {
+     "name": "Play and reveal",
+     "do": [
+      "Play the game once with the secret rule",
+      "Reveal the card and ask everyone how it felt"
+     ]
+    },
+    {
+     "name": "Explain and replay",
+     "do": [
+      "Explain why a game is unfair when one player follows a different rule",
+      "Play again with the same rules for everyone and compare how it felt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 5,
+     "can_dos": [
+      "law-05-head-1"
+     ]
+    },
+    {
+     "ladder": "game-design-basics",
+     "rung": "play-like-a-designer",
+     "can_dos": [
+      "game-design-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-005-2",
+   "name": "What I Saw, What I Guess",
+   "summary": "The learner practices telling a story in the order it happened, keeping what they saw apart from what they guess, first with picture scenes and then with a real small disagreement. At the end they can retell a real quarrel with two columns: saw and guessed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice with pictures",
+     "do": [
+      "Look at a busy picture with a grown-up and say three things you can see",
+      "Then say three things you only guess, such as why someone is sad"
+     ]
+    },
+    {
+     "name": "Order a story",
+     "do": [
+      "Cut a short comic into pieces, mix them up and put them back in order",
+      "Tell the story in order using first, then and last"
+     ]
+    },
+    {
+     "name": "Retell a real quarrel",
+     "do": [
+      "After a small disagreement, tell a grown-up what happened in order",
+      "Sort what you said into two columns on paper: what I saw and what I guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 5,
+     "can_dos": [
+      "law-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-005-3",
+   "name": "The Put-It-Right Notebook",
+   "summary": "For a few weeks, whenever anyone in the family breaks a house rule, they say so and do something to put it right, and the learner writes one line about it in the family's Put-It-Right notebook. At the end the learner reads it back and tells the family what they put right.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Make a small notebook and label it Put It Right",
+      "Agree with the family that owning up is met with help to fix it, not a telling-off"
+     ]
+    },
+    {
+     "name": "Own up and fix",
+     "do": [
+      "When you break a rule, say so to a grown-up",
+      "Choose a way to put it right, such as cleaning up or saying sorry, and do it",
+      "Write one line in the notebook about what you put right"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Read the notebook back with the family",
+      "Tell them about one time you owned up and how you put it right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 5,
+     "can_dos": [
+      "law-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-005-4",
+   "name": "Ref the Park Game",
+   "summary": "At a park with friends or cousins, the learner helps the group agree on the rules for a game before it starts, such as where the boundary is and what counts as out, and says the rules back so everyone understands. If someone plays by a different rule, the learner explains why that is unfair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a game that needs boundaries or turns, such as tag or a ball game",
+      "Think of three rules the group will need to decide"
+     ]
+    },
+    {
+     "name": "Agree the rules",
+     "do": [
+      "Before playing, ask each player what they think the rule should be",
+      "Help the group pick one rule for each question",
+      "Say all the rules back out loud and check everyone understands"
+     ]
+    },
+    {
+     "name": "Play fair",
+     "do": [
+      "Play the game while a grown-up is nearby",
+      "Afterwards, tell the grown-up how the rules worked and whether anyone played by a different one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 5,
+     "can_dos": [
+      "law-05-hands-2",
+      "law-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-010-1",
+   "name": "Posted Rules Walk",
+   "summary": "The learner visits two or three public places such as a park, a library and a pool, finds the posted rules, reads them aloud and explains what each asks people to do and why. At the end they have a notebook of rules from around town.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the signs",
+     "do": [
+      "With a parent, visit at least two public places and look for posted rules",
+      "Copy the rules into a notebook or take a picture with the parent's phone"
+     ]
+    },
+    {
+     "name": "Read and explain",
+     "do": [
+      "Read each sign aloud",
+      "Say in your own words what it asks people to do and why you think the rule is there"
+     ]
+    },
+    {
+     "name": "Make the notebook",
+     "do": [
+      "Write one page per place with the rules and your explanation",
+      "Read the notebook to a family member and answer one question about each rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 10,
+     "can_dos": [
+      "law-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "public-administration",
+     "rung": 0,
+     "can_dos": [
+      "public-administration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-010-3",
+   "name": "Judge for an Afternoon",
+   "summary": "The family sets up a pretend court over a made-up dispute, such as two stuffed animals fighting over a blanket, with a written house law to decide it. The learner is the judge: they hear both sides all the way through and decide by the law, even if they like one side more.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the court",
+     "do": [
+      "Write a short pretend law that fits the dispute",
+      "Give each side to a family member and pick your favorite toy to be on one side"
+     ]
+    },
+    {
+     "name": "Hear both sides",
+     "do": [
+      "Let the first side speak all the way through without interrupting",
+      "Let the second side speak all the way through"
+     ]
+    },
+    {
+     "name": "Decide and explain",
+     "do": [
+      "Decide using only the law, even if it goes against your favorite",
+      "Explain your ruling and why a real judge listens to both sides and follows the law"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 10,
+     "can_dos": [
+      "law-10-head-2",
+      "law-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-010-4",
+   "name": "Hear Both Friends First",
+   "summary": "For a few weeks, whenever friends or siblings argue near the learner, the learner listens to both people before saying who they think is right, and keeps a short log afterward. At the end they talk with a parent about times their mind changed after hearing the second side.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the promise",
+     "do": [
+      "Talk with a parent about why hearing one side can lead to the wrong answer",
+      "Write your promise on a card: I hear both before I decide"
+     ]
+    },
+    {
+     "name": "Listen and log",
+     "do": [
+      "When friends or siblings argue, ask each to tell their side before you say anything",
+      "Afterwards, write what each said and what you decided"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After a few weeks, read your log with a parent",
+      "Tell them about one time the second side changed your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 10,
+     "can_dos": [
+      "law-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-010-5",
+   "name": "Picture Rules for Little Children",
+   "summary": "The learner reads the posted rules at a playground or library corner used by little children, then makes a picture version that a four-year-old can follow and reads it aloud to younger children or cousins. At the end the little ones can say what the rules ask.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the sign",
+     "do": [
+      "With a parent, copy down the posted rules at a playground or library children's area",
+      "Read each rule aloud and say what it asks people to do"
+     ]
+    },
+    {
+     "name": "Make the picture version",
+     "do": [
+      "Draw one simple picture for each rule",
+      "Write the rule in very short words under each picture"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Read your picture rules to younger siblings, cousins or friends, with a grown-up in the room and any friend's own grown-up nearby",
+      "Ask each of them to tell you what one rule means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 10,
+     "can_dos": [
+      "law-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-000-5",
+   "name": "Stop and Ask Card Game",
+   "summary": "The learner learns a simple card or board game, plays it from start to finish by its rules, and stops to ask whenever a rule is unclear. In the last game a grown-up leaves one rule out on purpose, and the learner shows they notice, ask, and let the other player tell their side first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the game",
+     "do": [
+      "Choose a simple card or board game with a grown-up",
+      "Listen to the rules and say them back in your own words"
+     ]
+    },
+    {
+     "name": "Play and ask",
+     "do": [
+      "Play the game from start to finish by its rules",
+      "When a rule is not clear, stop play and ask before you carry on",
+      "Wait for your turn to talk when someone else is speaking"
+     ]
+    },
+    {
+     "name": "Show the grown-up",
+     "do": [
+      "Play once more while a grown-up watches who has left one rule out on purpose",
+      "Spot the gap, stop play and ask how the rule works",
+      "If you and the other player disagree, let them tell their side first, then tell yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-hands-1",
+      "law-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-6",
+   "name": "Two Houses in the Living Room",
+   "summary": "Carry one family idea through every step of becoming a law, with two houses, a vote, a veto and an override.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Write an idea as a bill with a title, what must be done and when it starts, such as quiet hours on weekends",
+      "Choose who sits in the House, who in the Senate and who is the President, using relatives or puppets"
+     ]
+    },
+    {
+     "name": "Debate",
+     "do": [
+      "Send it to a committee that must change one thing",
+      "Hold a debate with one minute a side",
+      "Vote in each house and settle any difference in wording"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have the President sign or veto with a reason",
+      "If it is vetoed, try for the two-thirds in both houses that an override takes",
+      "Mark where the bill died or lived"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the path from memory",
+      "Tell someone the real name of each step in your own country's system",
+      "Say one place where most bills stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-7",
+   "name": "Must, Must Not, What If",
+   "summary": "Mark up a one-page set of rules, such as a pool's or a sports league's, until you can answer any question from the words alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Circle every \"must\", box every \"must not\" and underline every \"may\"",
+      "Put a star where the page says what happens when a rule is broken"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Write three lists, required, forbidden and allowed",
+      "Note a word with more than one meaning, such as \"appropriate\""
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a parent make up five small cases",
+      "Answer each by pointing to the line that decides it",
+      "Say \"the rules don't say\" when that is true"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Rewrite the least clear rule in under twenty words",
+      "Ask two people to apply it to the same case and see whether they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-8",
+   "name": "Bill Watch, Three Weeks",
+   "summary": "Follow one real bill in your state's or country's legislature and keep a log that shows how slowly or quickly a law is made.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a parent, search the legislature's own site for a bill on something you care about, such as school lunches or bike lanes",
+      "Write its number, sponsor and a one-sentence summary"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Check twice a week",
+      "Record each action, such as referred to committee, hearing, amended or passed",
+      "Look up any word you do not know"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put your bill on a drawn map of all the steps",
+      "Read the first version beside the newest and find one change"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell your family where it is, who can move it next and what would have to happen for it to become law",
+      "Guess its fate and check in a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-9",
+   "name": "Rights Come in Pairs",
+   "summary": "Make a set of matching cards that joins ten rights to the duty that keeps each one working for everybody.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write ten rights a person in your country has, such as speaking, worshiping, going to school or a fair trial",
+      "Check each in a library book or official text with an adult"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Write the duty on a second card, such as \"let others speak\" or \"serve on a jury when called\"",
+      "Ask whether the law requires the duty or whether good citizens simply do it"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Mix them for a matching game",
+      "Whoever makes a match gives an example from this week"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have someone ask \"What if nobody did that duty?\" for three pairs",
+      "Answer with what would go wrong",
+      "Fix a pair that does not hold up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-10",
+   "name": "Same Rule for Marcus",
+   "summary": "Practice for three weeks how to speak up calmly when one person is treated differently under the same rule.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the words",
+     "do": [
+      "Write a four-part line, \"The rule says..., yesterday..., today..., could we use the same rule for both?\"",
+      "Say it slowly without \"always\" or \"never\""
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Once every few days have a parent act out a made-up case, such as a referee who warns one player but benches Marcus",
+      "Keep your voice level",
+      "Ask for the reason before you judge"
+     ]
+    },
+    {
+     "name": "Think again",
+     "do": [
+      "Find one made-up case where different treatment is fair, such as extra time for a person who needs it",
+      "Explain the difference"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "At home, raise one real unevenness in this way, even one that favors you",
+      "Write what changed and what you would say better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-015-11",
+   "name": "Gallery Seat at the Legislature",
+   "summary": "Sit in the public gallery of a state legislature or city meeting with a parent and follow one proposal from introduction to vote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With your parent, get the agenda and visitor rules",
+      "Choose one item",
+      "Predict who will speak for and against"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Write the item number, who spoke, one reason on each side and the vote",
+      "Notice the words that move things along, such as \"motion\", \"second\" and \"amend\""
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find the official minutes or record later",
+      "Correct your notes",
+      "See whether the item is finished or goes somewhere else next"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw where today's vote sits in the whole path",
+      "Tell your family one gallery rule and why it exists"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 15,
+     "can_dos": [
+      "law-15-head-1",
+      "law-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-040-6",
+   "name": "Four Layers of One Rule",
+   "summary": "Trace one everyday rule, such as a food label or a school search, through constitution, statute, regulation and court decision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Write the question",
+      "Locate one official text at each layer",
+      "Note who made it, when and where it applies"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw the state and federal courts as two ladders from trial court to highest court",
+      "Mark which would hear a fight about your rule and why"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Show what happens when two layers conflict",
+      "Find a place where the regulation adds detail the statute leaves out",
+      "Mark which decisions bind your local court and which only persuade"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Teach the map to a parent or teacher in five minutes",
+      "Answer \"Who could change this tomorrow?\" for every layer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 40,
+     "can_dos": [
+      "law-40-head-1",
+      "law-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-040-9",
+   "name": "Still Good Law",
+   "summary": "Prove that a statute and a court decision you found are the current versions and that a stranger could find them again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Take a question from a teacher",
+      "Plan words, synonyms and jurisdiction",
+      "Use official or free public legal sites",
+      "Log each search, not only the lucky one"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check the statute's effective date and later amendments",
+      "Look for later cases that overruled, limited or questioned the decision",
+      "Do not trust a search page's summary"
+     ]
+    },
+    {
+     "name": "Cite",
+     "do": [
+      "Write each citation with name, volume or code section, court and year",
+      "Match every quotation to the original letter by letter"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the teacher your log and citations",
+      "Let them pick one for you to trace live",
+      "Say what \"current as of today\" does not promise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 40,
+     "can_dos": [
+      "law-40-hands-2",
+      "law-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-040-10",
+   "name": "Phantom Case Hunt",
+   "summary": "Catch invented citations in an AI-written legal paragraph and teach classmates a check that takes five minutes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a teacher, get or write a paragraph with ten citations, some real, some invented and some real but misquoted",
+      "Keep an answer sheet"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Look up each in an official or free database",
+      "Mark exists, says that, still current",
+      "Copy the true words beside the false ones"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run the hunt with a class or club",
+      "Time it",
+      "Ask why a fake with a real court and a likely name fools people"
+     ]
+    },
+    {
+     "name": "Pledge",
+     "do": [
+      "Write your own rule that nothing goes in unless you opened the source",
+      "Have the teacher test it on your next paper by choosing three citations at random"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 40,
+     "can_dos": [
+      "law-40-heart-1",
+      "law-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-060-6",
+   "name": "Dangerous Things Line",
+   "summary": "Follow how courts moved from Thomas v. Winchester to MacPherson v. Buick and separate what each case held from what it merely said.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Brief each case in the line in date order",
+      "Write the narrowest holding that fits its facts and the broadest a later lawyer might claim"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Mark dicta in another color and test each by asking whether the result would change without it",
+      "Note what each court did with the case before"
+     ]
+    },
+    {
+     "name": "Spot",
+     "do": [
+      "Write a new set of facts with an unsafe product and a buyer's guest",
+      "List issues, including one that looks tempting and fails"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain to a professor or lawyer the moment the rule changed and whether the court admitted it",
+      "Revise one holding you stated too widely"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 60,
+     "can_dos": [
+      "law-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-060-7",
+   "name": "Blind Review Every Tuesday",
+   "summary": "Raise an LSAT score over a season by timing sections, redoing them untimed and studying why each wrong answer tempted you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Base",
+     "do": [
+      "Take a full, timed official practice test in one sitting",
+      "Look up the median scores of schools you would really attend",
+      "Set a target and test date"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Before checking answers, redo every marked question without time",
+      "Write why the right one must be right and the best wrong one fails"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Sort misses by type, such as sufficient assumption, flaw or inference",
+      "Work the weakest first",
+      "Keep the current format in view because the test changes"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Take a full test every other week under real rules",
+      "Use the average of the last three, not the best",
+      "Decide whether to sit, wait or change the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 60,
+     "can_dos": [
+      "law-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-060-8",
+   "name": "Question Presented, Short Answer",
+   "summary": "Write an objective memo for a hypothetical client in which the bad cases are as easy to find as the good ones.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Turn the client's question into issues",
+      "Start with the statute, then binding cases, then persuasive ones",
+      "Log searches and check every authority for later treatment"
+     ]
+    },
+    {
+     "name": "Outline",
+     "do": [
+      "Build a rule from several cases",
+      "Compare facts both ways",
+      "Give the probable answer with how sure you are"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Question presented, brief answer, facts, discussion and conclusion",
+      "Put one legal point first in each paragraph",
+      "Quote only words that matter"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Open every citation yourself and match page and proposition",
+      "Have a legal writing teacher or lawyer look for a missing adverse case",
+      "Revise the answer if it is there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 60,
+     "can_dos": [
+      "law-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-060-9",
+   "name": "Hot Bench Rounds",
+   "summary": "Argue a moot court problem before a questioning panel and keep your route through every interruption.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Know the record page and standard of review",
+      "Reduce the argument to two points",
+      "Write the concession you can make and the one you must not"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do three rounds with a panel that interrupts in the first minute",
+      "Answer yes or no first, then why, then return to the point"
+     ]
+    },
+    {
+     "name": "Twist",
+     "do": [
+      "Have judges stretch your rule with hypotheticals",
+      "Give its limit before they find it",
+      "Argue the other side for one full round"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Argue for the full time in a class, contest or club",
+      "Have the panel score answers, honesty with the record and return to the thread",
+      "Redo the answer you dodged"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 60,
+     "can_dos": [
+      "law-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-060-10",
+   "name": "Red Ink, Clean Copy",
+   "summary": "Take a heavily marked memo and turn it into one the same critic would send onward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Receive",
+     "do": [
+      "Ask a professor or supervising lawyer for their toughest edit",
+      "Read it once and reply only with thanks",
+      "Wait a day"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group comments into law, logic, structure, sentence and citation",
+      "Find the one habit behind many of them",
+      "Ask about any you do not understand"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Begin with the wrong or missing law",
+      "Rebuild the outline from topic sentences",
+      "Do not just accept changes line by line"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Hand in both versions with a half page on what changed and one comment you respectfully did not follow",
+      "Use the habit list on your next memo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 60,
+     "can_dos": [
+      "law-60-heart-1",
+      "law-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-070-7",
+   "name": "Thirty Minutes, One Essay",
+   "summary": "Train with weekly timed bar essays on unfamiliar facts until a grader finds the issues in the order that matters.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Use the published outline for your state's current bar exam",
+      "List subjects by weight and weakness",
+      "Put memorizing before timed work each week"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Spend a third of the time reading and outlining",
+      "Give rule, application and conclusion for each issue",
+      "Argue both sides where facts allow",
+      "Stop on the bell"
+     ]
+    },
+    {
+     "name": "Grade",
+     "do": [
+      "Compare with a released sample answer",
+      "Mark missed issues, wrong rules and facts never used",
+      "Rewrite only the weakest part"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a bar grader, professor or lawyer score three unseen essays",
+      "Show that missed issues fell",
+      "Reset the last weeks' plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 70,
+     "can_dos": [
+      "law-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-070-8",
+   "name": "Motion for the Partner's Pen",
+   "summary": "Draft a motion for a supervising lawyer to review and file, with research and record support behind every sentence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Get the assignment, deadline and court's local rules in writing",
+      "Find the governing standard",
+      "Ask what result the client has approved"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Outline from the order you want the judge to sign",
+      "Support facts with admissible papers",
+      "Face the strongest contrary authority"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write motion, memorandum, declaration and proposed order",
+      "Cite page and line",
+      "Check page limits and certificate of service"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give the lawyer a cover note with open facts, risks and the calculated deadline",
+      "Revise from their marks",
+      "Leave signing and filing to the lawyer responsible"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 70,
+     "can_dos": [
+      "law-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-070-9",
+   "name": "Source Opened, Line Checked",
+   "summary": "Direct an AI tool on a drafting task and prove that no invented law, altered quotation or client secret got through.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clear",
+     "do": [
+      "Have the supervising lawyer approve the tool and what may go into it",
+      "Read its confidentiality terms",
+      "Check any court rule on disclosure",
+      "Use a mock or scrubbed file"
+     ]
+    },
+    {
+     "name": "Direct",
+     "do": [
+      "Ask for one bounded job, such as a first draft of a standard of review",
+      "Save prompt and output",
+      "Treat every statement as unverified"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Open each case and statute in its original source",
+      "Check existence, court, quotation, page, proposition and later treatment",
+      "Search separately for what it left out"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Give the lawyer a table with each check and correction",
+      "Log errors by type and time saved or lost",
+      "Explain which duties no tool can take from the signer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 70,
+     "can_dos": [
+      "law-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-070-10",
+   "name": "The Four O'Clock Call",
+   "summary": "Rehearse reporting a mistake to a supervising lawyer until the facts arrive before the excuses.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the rules on competence, communication and supervision",
+      "Find the office's steps for a missed deadline, wrong recipient or possible conflict",
+      "Note who tells the insurer or client"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Write one breath's worth: what happened, when it is due, what has been done and what has not",
+      "Leave out blame"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Do six cases over two weeks, including a conflict found late on a Friday",
+      "Call within the hour in role",
+      "Preserve the evidence and change nothing in the file"
+     ]
+    },
+    {
+     "name": "Prevent",
+     "do": [
+      "Have the lawyer choose the worst case and judge your report",
+      "Add one control, such as a second calendar check",
+      "Test it on a mock week of deadlines"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 70,
+     "can_dos": [
+      "law-70-heart-1",
+      "law-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-070-11",
+   "name": "Clinic Intake Under Supervision",
+   "summary": "Serve in a law school or legal aid clinic under a licensed supervisor and carry clients' matters without overstepping.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Qualify",
+     "do": [
+      "Complete the clinic's training and any student-practice certification",
+      "Learn what you may do in court or in advice",
+      "Run every conflict check first"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Open with your role and supervisor",
+      "Listen for the whole story before the form",
+      "Use a trained interpreter, not a relative, when one is needed",
+      "Promise no result"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Write the plan, deadlines and next contact",
+      "Have the supervisor approve advice and drafts before the client gets them",
+      "Report trouble the same day"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Explain the outcome and next steps in plain words",
+      "Ask the supervisor to observe one meeting and sign your competencies",
+      "Suggest one fix to the clinic's forms without client facts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 70,
+     "can_dos": [
+      "law-70-hands-1",
+      "law-70-heart-1",
+      "law-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-6",
+   "name": "Options Letter, Plain Words",
+   "summary": "Write a practice advice letter, for a made-up client, that lays out real options, likely results and the decision only the client can make.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List goals in the client's words, facts still unknown and the law",
+      "Estimate each path's cost, time, best, worst and likely result"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the decision and deadline in the first paragraph",
+      "Compare settling, filing, waiting and doing nothing",
+      "Give chances in ranges and say what drives them"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone without legal training explain it back",
+      "Replace any term they missed",
+      "Remove comfort that sounds like a promise"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Have someone play the client, then ask what matters most and what they can live with",
+      "Record informed instructions",
+      "Have a trusted colleague check the letter for any option you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-7",
+   "name": "First Matter, Start to Finish",
+   "summary": "Run one matter from conflict check to closing letter within your competence, with a plan another lawyer could take over tomorrow.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Check conflicts",
+      "Write scope and fees",
+      "Calendar limitation and response dates twice",
+      "Send a preservation notice where evidence could vanish"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Make an element-by-element chart of fact, source and admissibility",
+      "Visit records and witnesses early",
+      "Update it as the story changes"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Choose negotiation, motion or hearing by the client's goals",
+      "Find a mentor or cocounsel for anything new to you",
+      "Report progress before being asked"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Carry out the order or agreement",
+      "Return papers and account for client money",
+      "Write what the first plan got wrong and how the calendar held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-hands-1",
+      "law-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-8",
+   "name": "Term Sheet to Signed Release",
+   "summary": "Negotiate a settlement or transaction and turn it into terms that will still be clear when the parties are angry.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Get the client's authority in writing",
+      "Set goals, best alternative and concessions",
+      "Learn what the other side fears",
+      "Check tax, lien or approval questions with a specialist"
+     ]
+    },
+    {
+     "name": "Bargain",
+     "do": [
+      "Trade across issues, not only price",
+      "Keep a list of what is agreed and what is open",
+      "Correct a mistaken fact that the rules require you to correct"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Define terms once",
+      "Fix payment dates, conditions, release scope, confidentiality limits, default and dispute steps",
+      "Read it as a bad-faith reader would"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a colleague try three breaches on the text",
+      "Repair any gap",
+      "Explain each duty to the client before signing and calendar performance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-9",
+   "name": "I Cannot File That",
+   "summary": "Prepare for a client who wants a false statement, hidden evidence or a frivolous claim, and answer under the rules of professional conduct.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study your state's rules on assisting fraud, candor, fairness to the other side, confidentiality and withdrawal",
+      "Mark what differs from the model rules"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Name the client's lawful goal",
+      "Say plainly what you will not do and why",
+      "Offer two lawful routes",
+      "Warn of the results of going ahead"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have an experienced lawyer raise the pressure with fees, friendship and a filing deadline",
+      "Hold the line without threats"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write when you must fix the record, seek ethics counsel or withdraw",
+      "Note how to protect the client's interests on leaving",
+      "Have the lawyer test a harder version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-heart-1",
+      "law-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-10",
+   "name": "Fifty Hours, One Neighbor at a Time",
+   "summary": "Take on pro bono work for people who cannot afford a lawyer, with the same care as your best-paying client gets.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Join a legal aid panel in an area you know or will be trained in",
+      "Look at the professional aim of fifty hours a year",
+      "Run conflicts and confirm insurance"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Put limited or full scope in writing",
+      "Plan around work shifts, travel and language",
+      "Meet every date yourself or arrange cover"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Note which obstacle keeps coming back, such as a confusing notice",
+      "Help the program make a plain checklist without client facts"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Record results, hours and what the client said would have helped sooner",
+      "Recruit and support one other lawyer",
+      "Do not walk away because a matter grew dull"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-080-11",
+   "name": "Watching Three Advocates",
+   "summary": "Observe three strong lawyers in open court on matters unlike yours and rebuild one of your own arguments from what you saw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a mentor's advice, pick a motion, a cross-examination and an appeal",
+      "Read public papers beforehand",
+      "Write how you would argue each"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note the first sentence, concessions, use of the record and what the judge stopped listening to",
+      "Record no private talk"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your outline beside theirs",
+      "Find where preparation, not charm, won ground",
+      "Ask a mentor about one choice you did not understand"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Cut your own argument to its best point",
+      "Deliver it to the mentor with interruptions",
+      "Use it in your next hearing or negotiation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 80,
+     "can_dos": [
+      "law-80-hands-1",
+      "law-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-6",
+   "name": "Risk on One Page for the Board",
+   "summary": "Give an organization's leaders one page on a hard choice that weighs law, money and reputation and ends in a recommendation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask finance, operations and communications for facts, not conclusions",
+      "Find the deadline, the decision maker and who gains from delay",
+      "Keep privilege in mind"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare at least three courses by likelihood, range of cost, regulator response, people harmed and reversibility",
+      "Separate what is illegal from what is unwise"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Write the choice first, then the three reasons and the fact that would change it",
+      "Put the unpopular risk above the fold"
+     ]
+    },
+    {
+     "name": "Face it",
+     "do": [
+      "Brief them in ten minutes",
+      "Do not soften it when a leader objects",
+      "Record the decision and how you will know if it was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-head-1",
+      "law-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-7",
+   "name": "War Room With Quiet Voices",
+   "summary": "Lead lawyers and staff through a major matter with a strategy everyone can repeat and quality checks that catch errors early.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write the client's aim, theory, budget and first three decisions",
+      "Assign owners by skill and growth",
+      "Check conflicts, capacity and security"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold short weekly meetings on decisions and risks",
+      "Ask the newest person for the weakest point first",
+      "Keep one chronology and one authority table"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Require a second lawyer on deadlines and filings",
+      "Sample document review",
+      "Open the source for all AI-assisted law and quotations",
+      "Stop work when a pattern of error appears"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "At each phase compare cost and proof with the plan",
+      "Tell the client bad news at once",
+      "After closing, credit staff by name and change one office practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-8",
+   "name": "Ruling From the Bench",
+   "summary": "Build the skill of presiding by running a full mock hearing before experienced judges and explaining the ruling in writing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Study the judicial conduct code, evidence rules and bench book for your court",
+      "Read both sides' papers",
+      "Write questions, not a decision"
+     ]
+    },
+    {
+     "name": "Preside",
+     "do": [
+      "Open with the procedure in plain words",
+      "Give equal time",
+      "Rule on each objection with ground and limit",
+      "Protect witnesses and an unrepresented party's chance to be heard without becoming their lawyer"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Find the facts from the record",
+      "State the rule, address the losing side's best point and enter a clear order"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have sitting or retired judges mark fairness, control and reasoning from a recording",
+      "Check speaking time and interruptions",
+      "Redo the ruling you hurried"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-hands-2",
+      "law-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-9",
+   "name": "The Client You Could Lose",
+   "summary": "Protect your independent judgment for a season by logging pressure from people who matter and testing your advice with someone who gains nothing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name",
+     "do": [
+      "List your ties, such as a large fee, a promotion or a friendship",
+      "Write how each could bend advice",
+      "Decide when recusal or another lawyer is required"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "When someone pushes, write the request, your first impulse and the legal answer before you reply",
+      "Keep confidential facts out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Monthly take one disguised case to an ethics adviser",
+      "Ask what you would say if the client were small",
+      "Correct advice you shaded"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Tell leaders in advance which facts will make you go higher in the organization or step aside",
+      "Do it when the line is crossed",
+      "Have the adviser review the pattern"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-10",
+   "name": "Second Chair, First Question",
+   "summary": "Help two junior lawyers or staff members do a task that is usually kept from them and give feedback they can use the next day.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask what each has never been allowed to do, such as questioning a less important adult witness or leading a client call",
+      "Get the client's consent",
+      "Set the level of backup"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Let them write the first plan",
+      "Ask three questions before correcting",
+      "Show your own old draft with its faults"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit second and stay quiet unless the client could be harmed",
+      "Write exact words and effects, not labels"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Talk the same day with one strength to repeat, one change and one next chance",
+      "Ask for feedback on you",
+      "Report their growth and credit to those who decide pay and promotion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-heart-2",
+      "law-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-090-11",
+   "name": "Courthouse Through the Side Door",
+   "summary": "Go through your court, firm or legal department as a first-time user would and fix the point where people give up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Follow signs, website, phone, security and forms with a person who uses a wheelchair, a new English speaker or someone without a lawyer, paid or thanked properly",
+      "Time each step"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask clerks and visitors where people get lost",
+      "Compare with missed hearings and returned forms",
+      "Avoid case details and advice"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Choose one change within your authority, such as a plain notice, later help hours or a clearer order",
+      "Get required approval",
+      "Test it with ten users"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare errors and missed dates before and after",
+      "Publish what did not improve",
+      "Give the staff who thought of it the credit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 90,
+     "can_dos": [
+      "law-90-hands-2",
+      "law-90-hands-1",
+      "law-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-6",
+   "name": "Doctrine From Root to Fork",
+   "summary": "Write a publishable article that traces how a doctrine grew, shows where it went wrong or split and argues what courts should do next.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Read founding cases, statutes, records and early critics in full",
+      "Chart each turn with the facts that caused it",
+      "Correct one often repeated error"
+     ]
+    },
+    {
+     "name": "Claim",
+     "do": [
+      "State the thesis in thirty words",
+      "Read those who would reject it",
+      "Collect cases your rule would decide badly"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the strongest opposing view its own fair section",
+      "Offer a test a trial judge could apply",
+      "Try it on ten decided cases and report the misses"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Have a scholar, a judge or former judge and a practitioner attack it",
+      "Revise",
+      "Publish with every source checked and watch how courts or scholars use or reject it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-head-1",
+      "law-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-7",
+   "name": "Majority, Dissent, Mandate",
+   "summary": "Write an appellate opinion in a contested case, then the best dissent, and submit both to a panel that must be able to apply the rule.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Use a real or moot record",
+      "State the standard of review, issues preserved and the facts fairly to the loser"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Answer the question without reaching those you need not",
+      "Explain text, precedent and consequences",
+      "Say what remains open and what the lower court must do"
+     ]
+    },
+    {
+     "name": "Dissent",
+     "do": [
+      "Write the opposing opinion so that its author would be proud of it",
+      "Strengthen or narrow the majority where it bites"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have three lawyers or judges apply the holding to five new cases without your help",
+      "Rewrite the sentence that produces different answers",
+      "Explain why you kept the outcome"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-hands-1",
+      "law-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-8",
+   "name": "Justice Gap Measured Twice",
+   "summary": "Change one feature of a legal system so that more people without lawyers get a fair hearing, and prove it with numbers and their own accounts.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "With a court, bar or legal aid group, find who appears alone, who defaults and why",
+      "Get privacy and research approval",
+      "Ask users to help choose the question"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare simpler forms, trained navigators, remote hearings, limited-scope help or a right to counsel",
+      "Set guardrails for people who could be harmed"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Phase it in so there is a fair comparison",
+      "Train staff",
+      "Watch language, disability and distance"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish attendance, outcomes, time, cost and complaints, including failures",
+      "Train another court to adapt it",
+      "Press for funding or rule change on the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-heart-1",
+      "law-100-hands-2",
+      "law-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-9",
+   "name": "Hundred Days in the Chair",
+   "summary": "Lead a major legal institution through its first hundred days and set reforms that the public could check later.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Meet users, line staff, judges, critics and people never consulted",
+      "Walk the slowest process",
+      "Publish what you heard without breaking confidences"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick no more than three aims, such as shorter delay, open data or clinical training",
+      "Name owner, baseline, budget and date",
+      "Stop one costly habit"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Write an AI policy with permitted uses, human decision points, accuracy checks, privacy, notice and a way to appeal",
+      "Let outsiders test it"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Report progress and failure in public",
+      "Protect staff who bring bad news",
+      "Hand each reform to someone who will outlast you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-hands-2",
+      "law-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-10",
+   "name": "Unpopular Judgment Lecture",
+   "summary": "Give a public lecture that defends an unpopular court decision's legitimacy without hiding what may be wrong with it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a historic case that brought anger on a court or lawyer",
+      "Read the full opinion, the record and the honest critics",
+      "Keep current party contests out"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Separate three questions, whether the result was right, whether the reasoning was sound and whether independence was at stake",
+      "Explain lawful ways to change a decision"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Talk for thirty minutes in plain words",
+      "Let a respected critic answer",
+      "Take questions without attacking motives"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Turn it into a lesson for schools or journalists",
+      "Correct errors in public",
+      "Have both the critic and a judge say whether you stated their side fairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-heart-1",
+      "law-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-law-100-11",
+   "name": "Two Legal Systems, One Problem",
+   "summary": "Study how another country's or tribal nation's legal system handles a problem yours handles badly, and bring back a reform its own people would recognize.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With an institution there as partner, choose a problem such as eviction, juvenile justice or court delay",
+      "Learn history, language and protocol",
+      "Agree on credit and permission"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch open hearings as allowed",
+      "Talk with users, defenders, judges and skeptics",
+      "Read statutes and results, not brochures"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "List what made it work, such as funding, trust or a different role for judges",
+      "Strike any lesson that depends on what you lack"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Publish a comparison reviewed by hosts",
+      "Draft the rule, cost and trial for your own system",
+      "Defend it before those who would have to run it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "law",
+     "rung": 100,
+     "can_dos": [
+      "law-100-head-1",
+      "law-100-hands-2",
+      "law-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

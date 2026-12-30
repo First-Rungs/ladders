@@ -1,0 +1,741 @@
+{
+ "ladder": "python-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-python-basics-decisions-and-loops-5",
+   "name": "Which Branch Will Run",
+   "summary": "The coder predicts a program's path before running it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and predict",
+     "do": [
+      "Make a small choice program with a loop",
+      "Trace five inputs on paper"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Compare",
+      "Add print lines where you were wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-head-1",
+      "python-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-5",
+   "name": "Spot the Missing Quote",
+   "summary": "The coder fixes ten tiny broken programs using Python's messages.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and read",
+     "do": [
+      "Break ten short lines in simple ways",
+      "Say what the message points to"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Repair and run each",
+      "Make a list of your common slips"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-hands-2",
+      "python-basics-1-head-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "first-text-program",
+     "can_dos": [
+      "coding-basics-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-2",
+   "name": "The Interview Bot",
+   "summary": "The learner builds a short program that interviews a family member, asking their name, their age and a favorite thing, and prints a funny reply that uses all three. At the end every person in the family has been interviewed and the learner can point to each variable and say what it holds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Write three questions the bot will ask and the reply it will print at the end",
+      "Choose a clear name for the variable that will hold each answer",
+      "Mark which answers are text and which one is a number"
+     ]
+    },
+    {
+     "name": "Build the bot",
+     "do": [
+      "Write the program so it asks each question and keeps each answer in its variable",
+      "Print a reply that uses the name and the favorite thing",
+      "Turn the age answer into a number and print how old the person will be next year",
+      "Try the sum without turning the age into a number first, and write down what happens instead"
+     ]
+    },
+    {
+     "name": "Interview the family",
+     "do": [
+      "Run the bot with each family member typing their own answers",
+      "Fix anything that reads oddly in the replies",
+      "Explain to one of them what a variable is, and show the difference between the text 7 and the number 7 using your age line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-hands-1",
+      "python-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-3",
+   "name": "Twenty Tiny Changes",
+   "summary": "In one afternoon the learner starts from a five-line program and makes twenty small changes, one at a time, guessing on paper what each will do before running it. At the end there is a guess-and-result sheet with twenty rows and a program that has become the learner's own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the experiment",
+     "do": [
+      "Write a five-line program that asks a question and prints two messages, and check it runs",
+      "Draw a sheet with twenty rows and three columns: my change, my guess, what happened",
+      "Make a rule for yourself: one change at a time, and run it after every change"
+     ]
+    },
+    {
+     "name": "Make twenty changes",
+     "do": [
+      "Before each change, write your guess, then make the change and run the program",
+      "Try different kinds of change: new words, swapped lines, a number in place of text, a print inside a print",
+      "When a change causes an error, read the message and fix it yourself before the next change"
+     ]
+    },
+    {
+     "name": "Share the surprises",
+     "do": [
+      "Put a star beside every row where your guess was wrong",
+      "Choose the most surprising change and show it running to a family member",
+      "With them watching, make one brand-new change they suggest and run it to see what happens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-heart-1",
+      "python-basics-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-4",
+   "name": "Teach a Grown-Up Variables",
+   "summary": "The learner teaches a family member who has never coded what a variable is, first away from the screen with labeled cups and paper slips, then by coaching them through writing their own first program. At the end the learner has run a program they typed themselves and can explain text and numbers back to the learner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the cup model",
+     "do": [
+      "Label three cups with variable names and write values on paper slips to put inside",
+      "Show yourself what happens when a new slip goes into a cup that already has one",
+      "Make two slips that both say 3, one as text in quotes and one as a number, and work out what adding each to itself gives in Python",
+      "Check your answers by running them on the computer"
+     ]
+    },
+    {
+     "name": "Teach the lesson",
+     "do": [
+      "Ask a family member who has never coded to be your learner for half an hour",
+      "Use the cups to show what a variable is and how text and numbers behave differently",
+      "Ask them to guess what the cups hold after three changes you make"
+     ]
+    },
+    {
+     "name": "Coach their first program",
+     "do": [
+      "Sit beside your learner while they type a program that asks a question and prints the answer, keeping your own hands off the keyboard",
+      "When Python reports a mistake, help them read the message and find the typing error themselves",
+      "Ask them to explain a variable back to you, and correct anything they got wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-head-1",
+      "python-basics-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "computer-science",
+     "rung": 15,
+     "can_dos": [
+      "computer-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-decisions-and-loops-1",
+   "name": "Guess My Number Game",
+   "summary": "The learner builds a guessing game in Python: the program holds a secret number, tells the player too high, too low or correct, and keeps asking until they get it. At the end the family has play-tested it and the learner can trace on paper exactly when the loop stops.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Play it on paper first",
+     "do": [
+      "Play the game out loud with a family member, with you as the computer giving the three kinds of reply",
+      "Write the rules as steps: if the guess is too high say so, else if it is too low say so, else say correct",
+      "Write down what has to be true for the game to stop asking"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Code one guess with if, elif and else and run it with a high, a low and a correct guess",
+      "Put the guessing inside a while loop that keeps going until the guess is correct",
+      "Add a count of guesses and print it at the end"
+     ]
+    },
+    {
+     "name": "Run a family play-test",
+     "do": [
+      "Have each family member play once while you watch and note anything that confused them",
+      "Fix anything a player found confusing or broken",
+      "Explain to a player what if, elif and else each do in your game and point to the line that makes the loop stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-hands-1",
+      "python-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-decisions-and-loops-2",
+   "name": "Three Kinds of Test",
+   "summary": "The learner writes a small ticket booth program that asks for an age and prints child, teen or adult, then tests it like a real tester with expected answers, unusual answers and the wrong kind of answer. At the end there is a paper test table with every row passing and a program that no longer crashes when someone types a word.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write it and plan the tests",
+     "do": [
+      "Write a program that asks for an age and prints one of three ticket types",
+      "On paper, draw a test table: what I type, what should happen, what did happen, pass or fail",
+      "Fill in three expected ages, three unusual ones such as 0, 200 and an age right on the edge between two tickets, and three wrong kinds such as a word, a blank and a number with a letter"
+     ]
+    },
+    {
+     "name": "Run the tests",
+     "do": [
+      "Run every row and write down exactly what the program did",
+      "Mark each row pass or fail without fixing anything yet",
+      "For each fail, write one sentence about what went wrong"
+     ]
+    },
+    {
+     "name": "Fix and retest",
+     "do": [
+      "Fix the edge ages so each one gets the ticket you meant",
+      "Make the program check that the answer is only digits before turning it into a number, and ask again if it is not",
+      "Run the whole table again, then hand the keyboard to a family member and ask them to try to break it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-decisions-and-loops-3",
+   "name": "The Planted Bug Hunt",
+   "summary": "In one afternoon a family member secretly plants three bugs in a copy of the learner's own working program, picked from sabotage cards the learner wrote. The learner hunts each one down with print lines and keeps a detective log, ending with the program working again and a log that shows how each bug was found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the hunt",
+     "do": [
+      "Choose a working program of yours that has an if and a loop, and save a spare copy",
+      "Write six sabotage cards, each a small change that keeps the program running but wrong, such as flip a greater-than sign, change a starting number or remove the line that adds one",
+      "Show a family member how to make each change, then leave the room while they choose three and plant them"
+     ]
+    },
+    {
+     "name": "Hunt with print lines",
+     "do": [
+      "Run the program and write down what it does that it should not",
+      "Add print lines that show the value of a variable before and after the part you suspect",
+      "Stay with each bug for at least ten minutes before asking for a hint, and never open the spare copy",
+      "Fix each bug as you find it and run the program again"
+     ]
+    },
+    {
+     "name": "Present the detective log",
+     "do": [
+      "For each bug, write the clue, the print line that caught it and the fix",
+      "Take out the print lines you added and check the program works like the spare copy",
+      "Show the family member who planted the bugs how one print line led you to a bug"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-heart-1",
+      "python-basics-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-lists-and-functions-1",
+   "name": "The Family Recipe Box",
+   "summary": "The learner builds a Python recipe box: a dictionary that looks up each family recipe by name, with a list of ingredients inside each one, and functions to show a recipe and build a shopping list. At the end the family can ask the program for a recipe and the learner can say why each part is a list or a dictionary.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Collect three family recipes and write each one's name and ingredients",
+      "Circle the things you would look up by name and underline the things that come in order",
+      "Decide which will be a dictionary and which will be lists, and write one sentence on why"
+     ]
+    },
+    {
+     "name": "Write the functions",
+     "do": [
+      "Store the recipes in a dictionary where each name points to its list of ingredients",
+      "Write a function that takes a recipe name and returns its ingredients",
+      "Write a second function that takes two recipe names and returns one shopping list with no item twice",
+      "Call both functions from two different places in the program"
+     ]
+    },
+    {
+     "name": "Show the recipe box",
+     "do": [
+      "Ask a family member to pick two recipes and run the program for them",
+      "Point to one list and one dictionary in your code and explain why each fits there",
+      "Ask for a recipe that is not in the box, and explain the error Python gives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "lists-and-functions",
+     "can_dos": [
+      "python-basics-3-head-1",
+      "python-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-lists-and-functions-3",
+   "name": "Weekly Code Read",
+   "summary": "For a few weeks the learner hands one function a week to a reader, a family member, or a mentor at a school or library coding club, asks for one suggestion, and acts on it. At the end there is a log of suggestions and the before-and-after code for each one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Choose a reader: a family member who codes, or a mentor at a school or library coding club",
+      "With a parent, agree on a time each week, at home with a family member or at the club during club hours with a mentor, for them to read one of your functions",
+      "Make a log with columns for the date, the function, the suggestion and what you changed"
+     ]
+    },
+    {
+     "name": "Hand over and listen",
+     "do": [
+      "Each week, bring a function that takes inputs and returns a result, and explain what it is for",
+      "Ask the reader for one thing that would make it clearer or better, and write it down without arguing",
+      "Change the code that week and run it to check it still works"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After four weeks, put the first and the latest version of one function side by side",
+      "Show your reader which suggestion helped most and why",
+      "Write one thing you now do without being told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "lists-and-functions",
+     "can_dos": [
+      "python-basics-3-heart-1",
+      "python-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-lists-and-functions-4",
+   "name": "Household Jobs Rota Program",
+   "summary": "The learner takes on a real job for the household: a Python program that shares out the weekly jobs fairly between family members, using a list of people, a dictionary of jobs and functions the family can rerun each week. At the end the family uses the printed rota for a month and the learner keeps it running.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask the family what jobs need sharing each week and who can do which ones",
+      "Write down what fair means for your family, such as nobody gets the same hard job two weeks running"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the rota",
+     "do": [
+      "Keep the family members in a list and the jobs in a dictionary with how long each one takes",
+      "Write a function that takes the week number and returns who does what",
+      "Write a second function that prints the rota neatly, and call it from your weekly menu and from a test"
+     ]
+    },
+    {
+     "name": "Run it for a month",
+     "do": [
+      "Print the rota each week and put it where everyone can see it",
+      "Fix the program when someone points out a problem, and tell them what you changed",
+      "After a month, explain to the family how your functions share out the jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "lists-and-functions",
+     "can_dos": [
+      "python-basics-3-hands-1",
+      "python-basics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-lists-and-functions-5",
+   "name": "Coding Club Show and Tell",
+   "summary": "The learner goes with a parent to a coding club or open session at a library or school, shows a program that uses functions, and asks the club's mentor or another member to read it. At the end the learner has one written suggestion from someone outside the family and has acted on it at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "With a parent, find a coding club or open session at a library or school that welcomes visitors your age",
+      "Choose one program you wrote that uses at least two functions, and check it runs",
+      "Write down one question you want help with"
+     ]
+    },
+    {
+     "name": "Go and show it",
+     "do": [
+      "Go with your parent and show your program to the club's mentor or a member they suggest",
+      "Ask them to read one function and tell you one thing to change",
+      "If they show you an error message, ask them to point to the line it names and say what kind of error it is"
+     ]
+    },
+    {
+     "name": "Act on it",
+     "do": [
+      "At home, make the change and run the program again",
+      "Write a short note of what you changed and why it helps",
+      "Show the new version to your parent and, if you go back, to the person who suggested it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "lists-and-functions",
+     "can_dos": [
+      "python-basics-3-heart-1",
+      "python-basics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-6",
+   "name": "Five Plus Five Is Fifty-Five",
+   "summary": "Write a short age calculator that first gets a silly answer, then a right one once text becomes a number.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See the trap",
+     "do": [
+      "Run a line that adds \"5\" + \"5\" and one that adds 5 + 5",
+      "Write down both answers and why they differ"
+     ]
+    },
+    {
+     "name": "Ask a question",
+     "do": [
+      "Use input to get someone's age",
+      "Try to add ten and read what Python says"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Wrap the answer in int()",
+      "Print a full sentence with their age in ten years"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Use type() on both versions",
+      "Tell a family member which one holds text and which holds a number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-head-1",
+      "python-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-first-lines-7",
+   "name": "Silly Story Print Shop",
+   "summary": "Write a program that asks for five words and prints them inside a story, then improve it one small change at a time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the story",
+     "do": [
+      "Write it on paper with five blanks",
+      "Give each blank a clear variable name such as animal or loud_sound"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Ask for each word and print the story with f-strings",
+      "Run it after every new line instead of at the end"
+     ]
+    },
+    {
+     "name": "Break and mend",
+     "do": [
+      "Delete one quote and one bracket on purpose",
+      "Use the line number Python gives to repair each"
+     ]
+    },
+    {
+     "name": "Try a change",
+     "do": [
+      "Add a second ending or a repeated word",
+      "Read the story aloud with a family member's words in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "first-lines",
+     "can_dos": [
+      "python-basics-1-hands-1",
+      "python-basics-1-hands-2",
+      "python-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-decisions-and-loops-6",
+   "name": "Pig Dice to One Hundred",
+   "summary": "Program the dice game Pig, where a player keeps rolling to build a turn total but loses it all on a one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the rules as branches",
+     "do": [
+      "Note what happens on a one, on two to six and on \"hold\"",
+      "Mark which loop ends the turn and which ends the game"
+     ]
+    },
+    {
+     "name": "Code one turn",
+     "do": [
+      "Use random.randint(1, 6) and a while loop",
+      "Print the turn total after each roll"
+     ]
+    },
+    {
+     "name": "Add the game",
+     "do": [
+      "Switch between two players and stop at 100",
+      "Keep both scores right when a turn is lost"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Play a full game with a pencil score beside it",
+      "Explain exactly what made each while loop stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-hands-1",
+      "python-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-decisions-and-loops-7",
+   "name": "Times Table Coach That Remembers",
+   "summary": "Build a multiplication drill that asks again about every fact you miss until you have none left.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start small",
+     "do": [
+      "Use a for loop to ask ten random facts",
+      "Print right or wrong with if and else"
+     ]
+    },
+    {
+     "name": "Keep the misses",
+     "do": [
+      "Store each missed pair and use a while loop to ask them again",
+      "Stop only when none are left"
+     ]
+    },
+    {
+     "name": "Abuse it",
+     "do": [
+      "Type a right answer, a wrong one, a word and a blank line",
+      "Make it ask again instead of crashing"
+     ]
+    },
+    {
+     "name": "Track a bug",
+     "do": [
+      "Add print lines that show the missed list each time round",
+      "Remove them once you can tell someone what was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "decisions-and-loops",
+     "can_dos": [
+      "python-basics-2-hands-1",
+      "python-basics-2-hands-2",
+      "python-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-python-basics-lists-and-functions-6",
+   "name": "Kitchen Converter Function Set",
+   "summary": "Write three small functions that turn cups, spoons and milliliters into each other and use them in two different programs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the functions",
+     "do": [
+      "Give each an amount and make it return, not print, the answer",
+      "Keep the conversion numbers in one dictionary"
+     ]
+    },
+    {
+     "name": "Test by hand",
+     "do": [
+      "Work out three conversions on paper",
+      "Compare them with what each function returns"
+     ]
+    },
+    {
+     "name": "Call from two places",
+     "do": [
+      "Use the same function in a recipe doubler and in a shopping list",
+      "Change it once and see both change"
+     ]
+    },
+    {
+     "name": "Cause three errors",
+     "do": [
+      "Add the number 1 to a unit name, misspell a name and ask for a unit that is not there",
+      "Name each error and point to its line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "python-basics",
+     "rung": "lists-and-functions",
+     "can_dos": [
+      "python-basics-3-hands-1",
+      "python-basics-3-head-1",
+      "python-basics-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

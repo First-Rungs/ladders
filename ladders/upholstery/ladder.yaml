@@ -1,0 +1,315 @@
+id: upholstery
+name: Upholstery
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: upholstery
+summary: >
+  Upholstery as a craft trade: from noticing how seats are made and sewing a
+  first cushion cover, through re-covering seats, building seats from the
+  frame up, sprung chairs and piped cushions in a workshop class, to a first
+  shop job, an apprenticeship in furniture upholstery, soft furnishings or
+  vehicle and marine trim, journey-level work, bespoke commissions and
+  restoration, and at the top a master upholsterer who designs, costs and
+  makes master work, runs a workshop and trains apprentices.
+why_it_matters: >
+  A well-built chair, sofa or seat can be re-upholstered for generations
+  instead of thrown away, and the curtains, cushions and seats around people
+  shape how safe and comfortable their homes, vehicles and boats are.
+  Computer-controlled cutters, pattern scanning and factory lines now do much
+  of the routine cutting and stapling, so the people who climb this trade are
+  the ones who can design, fit, restore and judge the work, and keep both the
+  traditional and the modern craft alive.
+workforce_entry:
+  rung: 50
+  roles: [upholstery shop assistant, trainee upholsterer, soft furnishings workroom assistant]
+  basis:
+    method: job-data
+    note: >-
+      Upholsterers usually start with a high school diploma or less and on-the-job
+      training (O*NET Job Zone 1 to 2), and an upholstery, soft furnishings or trim
+      shop expects a new hand to bring the hand skills, costing sense and workshop
+      safety habits that rung 50 completes. Federal youth-labor rules keep younger
+      teens out of manufacturing work and off most power-driven machines, so the
+      employer's training decides which machines a new hand may use. Making whole
+      pieces as an apprentice in a chosen path is rung 60.
+    sources:
+      - title: Upholsterers (51-6093.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-6093.00
+      - title: Upholsterer job profile
+        publisher: National Careers Service (England)
+        url: https://nationalcareers.service.gov.uk/job-profiles/upholsterer
+      - title: Occupations that minors 14 and 15 years of age may not be employed in, 29 CFR 570.33
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+who_masters:
+  summary: >
+    People who master upholstery tend to check every seam, corner and pattern
+    line before a piece leaves the workshop, finish what they promised on the
+    day they promised it, and think before they act around staplers, blades,
+    adhesives and other people's homes. They keep at a stubborn fitting until
+    it is right, and they keep looking for a better method, material or
+    design. The work is hands-on and practical, with an artistic and orderly
+    side, and it rewards good working relationships, support from a skilled
+    team and room to work on one's own. Each of these habits is practised on
+    the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner takes their own patterns from a bare frame, at rung 70 drafts a new pattern when a machine-cut one does not fit, and at rung 90 designs and prototypes a new piece and judges new machines and materials.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner keeps a pattern square on a cushion, at rung 20 centres a seat cover and folds clean corners, and at rung 40 plans fabric for the pattern repeat before cutting.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner finishes the cushion they started, at rung 50 hands each job back on the day promised, and at rung 60 keeps job records the next upholsterer can follow.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner sets the staple gun's lock before putting it down, at rung 50 refers a piece with insects or a seat with an airbag before work starts, and at rung 80 chooses restoration methods that can be undone.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner acts on a judge's comment about lumpy corners, and at rung 70 works out a fitting on a window out of square or a curved hull without help.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-6093.00, 51-6052.00, 51-7021.00, 51-7011.00, 27-1025.00, 51-6031.00]
+scope: >
+  Upholstery as a craft trade, in three paths that share rungs 0 to 50:
+  furniture upholstery, traditional (webbing, tied springs, natural fillings,
+  stitched edges and tacks) and modern (elastic webbing, zigzag springs, foam
+  and staples), including mattresses and contract seating; soft furnishings
+  (curtains, blinds, pelmets, cushions and bed coverings, measured, made and
+  fitted); and vehicle, marine, railway and aircraft trim (seats, interior
+  panels and boat cushions and covers). Also cutting plans and patterns,
+  fire-safety rules, costing, fitting on site, restoration of antique and
+  historic upholstery, running a workshop and training apprentices. From
+  rung 60 the main hands can-do names the three paths, and the mentor checks
+  the path practised. Neighbours: Sewing Basics (skill) counts toward rung 20,
+  whose machine-sewing can-do it covers, and its machine gate is reused there;
+  garment sewing, fitting and tailoring belong to Tailoring and Sewing;
+  saddlery and leather goods to Leatherwork; making furniture frames and
+  cabinets, and furniture finishing, to Cabinetmaking and Furniture (an
+  upholsterer repairs and prepares frames, and the joinery itself stays
+  there); factory textile and home-goods production to Textile and Apparel
+  Manufacturing; interior design schemes to Interior Design; carpets and
+  floor coverings to Flooring, Insulation and Building Envelope; marine canvas such as boat
+  covers and biminis is touched only where a trim upholsterer makes it.
+  Rungs 0 to 30 use household fabric, hand tools, a hand staple gun and a home
+  sewing machine at home, at school or in a club; rung 40 adds a training
+  workshop's industrial machines, pneumatic staplers, foam cutters and
+  adhesives; from rung 50 the learner works in a paid shop, and from rung 60
+  fits work on site and in vehicles and boats after training. Federal
+  youth-labor rules keep younger teens out of manufacturing work and off
+  most power-driven machines, and state rules can be stricter. Nothing here is
+  legal advice. Computer-controlled cutters, pattern scanning, pattern software
+  and factory stapling lines now do much of the routine cutting and fixing;
+  the upper can-dos ask the learner to direct, check and improve that work.
+  Calibration: 100 is master level, a master upholsterer who runs a workshop
+  (in Germany the Raumausstattermeister, whose master project includes an
+  upholstered seat with back and arms built with classic springing and
+  modern methods, a window decoration and a cost and follow-up calculation,
+  with business, law and trainer examinations; for vehicle trim the Sattler-
+  und Feintäschnermeister; in the United Kingdom the Worshipful Company of
+  Upholders' Master certificate, which also asks for long experience). A
+  completed Advanced upholsterer apprenticeship (ST0656), the German
+  Raumausstatter journeyman's examination or a completed Upholsterer
+  (RAPIDS 0097) registered apprenticeship sits at 70. Beyond 100 (a note,
+  not a rung): the Meilleur Ouvrier de France title in upholstery, museum
+  conservation of upholstered furniture as a graduate field of its own, and
+  leading an upholstery house known for its work.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sewing-basics, tailoring-and-sewing]
+  feeds: [interior-design]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Sewing project, beginner level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 20
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About this rung for the machine-sewing part (machine parts, seams, reading a pattern); it has no upholstery. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Level 1 Certificate in Furniture Making and Furnishings (5780-01)
+    issuer: City & Guilds
+    rung: 40
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/manufacturing-industry/manufacturing/5780-furniture-furnishings-and-wood-machining
+    note: About this rung, a loose match; upholstery is one optional unit beside furniture making. Registration listed until 31 Aug 2027. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Furniture manufacturer apprenticeship, Level 2, Modern upholsterer option (ST0203), completed
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0203-v1-1
+    note: About this rung (preparing and cutting fabric, building and repairing frames, stripping and re-upholstering). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Polster- und Dekorationsnäher/-in (two-year apprenticeship)
+    issuer: German chambers of crafts (Handwerkskammern), training regulation described by BIBB
+    rung: 60
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/polster_und_dekorationsnaeher.pdf
+    note: About this rung on completion; the furniture and soft furnishings paths. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: CAP tapissier-tapissière d'ameublement en siège, or en décor
+    issuer: French Ministry of Education (described by ONISEP)
+    rung: 60
+    url: https://www.onisep.fr/ressources/univers-formation/formations/lycees/cap-tapissier-tapissiere-d-ameublement-en-siege
+    note: About this rung; a first vocational qualification, at school or by apprenticeship. "En siège" matches the furniture path and "en décor" the soft furnishings path. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Diploma of vocational studies (DEP) in Rembourrage artisanal (5080)
+    issuer: Ministère de l'Éducation du Québec (described by Inforoute FPT)
+    rung: 60
+    url: https://www.inforoutefpt.org/vocational-training/diploma-vocational-studies/5080
+    note: About this rung on completion (1,350 hours; covering new and used furniture and vehicle seats). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Advanced upholsterer apprenticeship, Level 3, Modern or Traditional option (ST0656), completed
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0656-v1-0
+    note: About this rung (typically 24 months; frames, fillings and suspensions, cutting and sewing, flammability, estimating). Skills England is consulting on whether to retire it for new starts (as of Dec 2026). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Raumausstatter/Raumausstatterin journeyman's examination (Gesellenprüfung)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/9807iu86
+    note: About this rung; a 36-month apprenticeship covering upholstery, decoration, sun protection, walls and floors. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Sattler/Sattlerin journeyman's examination, vehicle saddlery branch (Fahrzeugsattlerei)
+    issuer: German chambers of crafts (Handwerkskammern), under the SaAusbV 2005 training regulation
+    rung: 70
+    url: https://www.gesetze-im-internet.de/saausbv_2005/BJNR091300005.html
+    note: About this rung for the vehicle trim path; a three-year apprenticeship. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Upholsterer (RAPIDS 0097) or Automobile Upholsterer (RAPIDS 0639) registered apprenticeship, completed
+    issuer: US Department of Labor registered programs
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung, placed like a base trade credential; few programs run today. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Level 3 Diploma in Furnishings, Traditional Upholstery or Modern Upholstery (5780-31)
+    issuer: City & Guilds
+    rung: 70
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/manufacturing-industry/manufacturing/5780-furniture-furnishings-and-wood-machining
+    note: About this rung. City & Guilds lists last registration 31 Aug 2026 and last certification 31 Aug 2029, so it has closed to new registrations; learners already registered can still be certified until then. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master Certificate Scheme, Craftsman level
+    issuer: The Worshipful Company of Upholders, with City & Guilds
+    rung: 70
+    url: https://upholders.co.uk/upholding-our-charities/master-certificate-scheme/
+    note: About this rung (a Level 3 or AMUSF Stage 3 course, or three years in the trade, with distinction-level Level 2 work). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master Certificate Scheme, Journeyman level
+    issuer: The Worshipful Company of Upholders, with City & Guilds
+    rung: 80
+    url: https://upholders.co.uk/upholding-our-charities/master-certificate-scheme/
+    note: About this rung in skill (Level 3 or AMUSF Stage 3 at distinction, a portfolio and normally five years' employment after training, so many reach it later). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master Fabric Craftsman (MFC), marine specialty
+    issuer: Industrial Fabrics Association International, Marine Fabricators Association
+    rung: 80
+    url: https://marine.textiles.org/certification-program/
+    note: About this rung for marine trim (experience, a project, a portfolio and a written exam, as described in 2011). The association says it is developing a new certification program (Dec 2026). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Raumausstattermeister/-in (master craftsman's examination)
+    issuer: German chambers of crafts (Handwerkskammern), under RaumausMstrV 2024
+    rung: 100
+    url: https://www.gesetze-im-internet.de/raumausmstrv_2024/
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Sattler- und Feintäschnermeister/-in (master craftsman's examination), vehicle trim path
+    issuer: German chambers of crafts (Handwerkskammern), under SattlFeintMstrV
+    rung: 100
+    url: https://www.gesetze-im-internet.de/sattlfeintmstrv/BJNR173300008.html
+    note: About this rung for the vehicle trim path. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Master Certificate Scheme, Master level
+    issuer: The Worshipful Company of Upholders, with City & Guilds
+    rung: 100
+    url: https://upholders.co.uk/upholding-our-charities/master-certificate-scheme/
+    note: About this rung in skill; it asks for a Level 4 qualification or senior roles and normally fifteen years since qualifying, so most reach it well past 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Verordnung über die Meisterprüfung in den Teilen I und II im Raumausstatter-Handwerk (RaumausMstrV 2024), § 4 master project
+    publisher: German Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/raumausmstrv_2024/
+    used_for: defining rung 100 (the master project as a customer order planned, made, checked and documented), cited, not copied
+  - title: Raumausstattermeister/-in (profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/advanced_training/3_raum2006
+    used_for: rungs 90 and 100
+  - title: Raumausstatter/Raumausstatterin (apprenticeship profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/9807iu86
+    used_for: rung 70 (36 months; upholstery, decoration, sun protection, customer advice, costing)
+  - title: Polster- und Dekorationsnäher/Polster- und Dekorationsnäherin (training regulation summary)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/polster_und_dekorationsnaeher.pdf
+    used_for: rung 60 (two-year training)
+  - title: Sattler- und Feintäschnermeisterverordnung (SattlFeintMstrV)
+    publisher: German Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/sattlfeintmstrv/BJNR173300008.html
+    used_for: rung 100 in the vehicle trim path
+  - title: Verordnung über die Berufsausbildung zum Sattler/zur Sattlerin (SaAusbV 2005)
+    publisher: German Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/saausbv_2005/BJNR091300005.html
+    used_for: rung 70 in the vehicle trim path (vehicle saddlery branch)
+  - title: Advanced upholsterer (ST0656)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0656-v1-0
+    used_for: rungs 60 to 80 (modern and traditional options, frames, fillings, suspensions, flammability, estimating, leading teams)
+  - title: Furniture manufacturer (ST0203), Modern upholsterer option
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0203-v1-1
+    used_for: rung 60
+  - title: Furniture, Furnishings and Wood Machining (5780)
+    publisher: City & Guilds
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/manufacturing-industry/manufacturing/5780-furniture-furnishings-and-wood-machining
+    used_for: rungs 40 and 70
+  - title: Master Certificate Scheme
+    publisher: The Worshipful Company of Upholders
+    url: https://upholders.co.uk/upholding-our-charities/master-certificate-scheme/
+    used_for: rungs 70 to 100 (Craftsman, Journeyman and Master levels; AMUSF stages named as the Association of Master Upholsterers and Soft Furnishers' grades)
+  - title: CAP tapissier-tapissière d'ameublement en siège
+    publisher: ONISEP
+    url: https://www.onisep.fr/ressources/univers-formation/formations/lycees/cap-tapissier-tapissiere-d-ameublement-en-siege
+    used_for: rung 60
+  - title: CAP tapissier-tapissière d'ameublement en décor
+    publisher: ONISEP
+    url: https://www.onisep.fr/ressources/univers-formation/formations/lycees/cap-tapissier-tapissiere-d-ameublement-en-decor
+    used_for: rung 60 in the soft furnishings path
+  - title: Rembourrage artisanal (DEP 5080)
+    publisher: Inforoute FPT (Québec)
+    url: https://www.inforoutefpt.org/vocational-training/diploma-vocational-studies/5080
+    used_for: rung 60
+  - title: Certification program
+    publisher: Marine Fabricators Association (Advanced Textiles Association)
+    url: https://marine.textiles.org/certification-program/
+    used_for: rung 80 in the marine trim path
+  - title: Professional certification (Master Fabric Craftsman)
+    publisher: Specialty Fabrics Review (April 2011)
+    url: https://specialtyfabricsreview.com/2011/04/01/professional-certification/
+    used_for: what the MFC asked for at rung 80
+  - title: Upholsterers (51-6093.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-6093.00
+    used_for: the first job at rung 50 (Job Zone 1 to 2; apprenticeship titles)
+  - title: Upholsterer job profile
+    publisher: National Careers Service (England)
+    url: https://nationalcareers.service.gov.uk/job-profiles/upholsterer
+    used_for: the first job at rung 50
+  - title: Standard for the flammability of upholstered furniture (16 CFR part 1640)
+    publisher: eCFR (U.S. Consumer Product Safety Commission rule)
+    url: https://www.ecfr.gov/current/title-16/chapter-II/subchapter-D/part-1640
+    used_for: fire rules at rungs 30, 60 and 70
+  - title: The Furniture and Furnishings (Fire) (Safety) Regulations 1988
+    publisher: legislation.gov.uk
+    url: https://www.legislation.gov.uk/uksi/1988/1324/contents/made
+    used_for: fire rules at rung 30
+  - title: Compartment interiors (14 CFR 25.853)
+    publisher: eCFR (Federal Aviation Administration rule)
+    url: https://www.ecfr.gov/current/title-14/section-25.853
+    used_for: aircraft cabin materials at rung 80
+  - title: Supplemental restraint system disable procedure (example)
+    publisher: I-CAR Repairability Technical Support
+    url: https://rts.i-car.com/srs-12139.html
+    used_for: the airbag rule in the rung 60 fitting gate
+  - title: Re-upholstering a Chair at Home (1950)
+    publisher: Oregon State College; Michigan State University Extension archive
+    url: https://archive.lib.msu.edu/DMC/extension_publications/e302/e302.pdf
+    used_for: rungs 0 to 30 (layers of a seat, stripping, webbing), as an archive source
+  - title: 4-H Sewing project
+    publisher: University of Wisconsin-Madison Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    used_for: rungs 10 and 20
+  - title: Upholstery conservation (Graves and Howlett, American Furniture 1997)
+    publisher: Chipstone Foundation
+    url: https://chipstone.org/html/publications/1997AF/GravesHowlett/GravHowArticle.html
+    used_for: restoration that keeps original work, rungs 80 and 100
+license: CC-BY-4.0

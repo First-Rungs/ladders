@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (28 Dec 2026)
+- Scope names the new Digital Forensics field ladder (`digital-forensics`) as the home of examining digital evidence, and `feeds` lists it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, on the master scale: 100 means what a highly capable security professional with master's-degree depth can do at the start of a career, leading an organization's security, a major incident response and the automated tools that do routine triage, within the law and the ethics of the field.
 - Eleven rungs (0 to 100 in tens), 51 can-dos. Strands: protecting one's own accounts and devices (0 to 20); security principles and cryptography (20 to 90); defending systems, from hardening to detection and incident response (40 to 100); finding weaknesses on practice ranges and, later, in authorized assessments (20 to 80); risk, architecture and governance (90 to 100); law, ethics and responsible disclosure in the heart can-dos at every rung.

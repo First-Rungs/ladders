@@ -1,0 +1,296 @@
+id: digital-forensics
+name: Digital Forensics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: digital-forensics
+summary: >
+  Finding, preserving, examining and explaining evidence held in computers,
+  phones, networks and online accounts: from knowing that a saved file stays
+  on a device and asking before touching someone else's, through solving
+  practice forensics challenges and working practice cases into clear
+  reports, to leading lawful examinations, validating tools and methods, and
+  testifying as an impartial expert at the depth of a master's degree in
+  digital forensics.
+why_it_matters: >
+  Almost every crime, dispute, data breach and workplace investigation now
+  leaves its traces on devices and in accounts, and courts, companies and
+  victims depend on someone reading those traces correctly and lawfully.
+  Software now images drives, carves files, builds timelines and triages
+  evidence with AI in hours, so the examiners who climb are the ones who
+  choose the method, test the tools, check what they flag and explain
+  honestly what the evidence does and does not show.
+who_masters:
+  summary: >
+    People who master digital forensics tend to keep asking how a trace came
+    to be there until they can show it, and to report what the data show
+    even when someone wants a different answer. They check each step before
+    they trust it, work patiently when the picture is incomplete, and think
+    about the legal and human cost of a step before taking it. The work is
+    investigative and orderly, with a hands-on technical side, and it rewards
+    achievement and steady, well-defined working conditions. Each of these
+    habits is practised on the rungs, not given.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 10 the learner owns up to an accidental change, at rung 40 reports what the evidence did not show, and at rung 90 discloses their own errors and limits even when that helps the other side."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner looks past a file's name to its first bytes, at rung 60 traces a suspicious program from memory to the network, and at rung 100 judges new research and decides what the laboratory should adopt."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 30 the learner logs a hash before and after a change, at rung 70 checks every item an automated tool flags, and at rung 80 validates a tool against known answers before the laboratory relies on it."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 60 the learner accepts that a locked phone may give up only part of its data, and at rung 90 joins many devices with gaps between them into one honest timeline."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner refuses to read a sibling's messages, at rung 50 explains why every examination needs legal authority, and at rung 70 stops and tells the supervisor when a search strays outside its scope."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1299.06, 15-1212.00, 19-4092.00, 33-3021.00, 33-3021.06, 15-1299.05]
+workforce_entry:
+  rung: 70
+  roles: ["digital forensics technician", "junior forensic examiner", "eDiscovery analyst"]
+  basis:
+    method: job-data
+    note: "Rung 70 is a final-year student or new graduate in digital forensics, computer science or cybersecurity, or an apprentice in the field's registered apprenticeship, doing supervised work on real evidence. O*NET places digital forensics analysts in Job Zone Four (most hold a bachelor's degree), and the U.S. Department of Labor recognizes Cyber Digital Forensics Analyst as an apprenticeable occupation learned through at least 2,000 hours of supervised on-the-job learning, so the first paid role starts here and independent casework is rung 80."
+    sources:
+      - title: "Digital Forensics Analysts (15-1299.06)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/15-1299.06
+      - title: "Bulletin 2023-28, New Apprenticeable Occupation: Cyber Digital Forensics Analyst (RAPIDS 3043)"
+        publisher: "U.S. Department of Labor, Office of Apprenticeship"
+        url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202023-28%20New%20Appren%20Occ%20Cyber%20Digital%20Forensics%20Analyst.docx
+scope: >
+  Digital forensics: how devices and accounts store and record data (files
+  and file signatures, file systems, operating system and application
+  traces, memory, networks, phones, cloud and app data), preserving and
+  acquiring evidence (verified copies, hashing, write blocking, chain of
+  custody), examination and analysis (recovery, timelines, joining many
+  sources, malware behaviour), validating tools and methods, the legal
+  authority every examination needs, reporting, and expert testimony, with
+  the ethics, impartiality and wellbeing practice the work demands. The
+  bottom rungs use the learner's own files and photos, picture puzzles and
+  binary charts; the middle rungs use practice platforms such as picoCTF and
+  the National Cyber League, and purpose-built practice images from NIST's
+  CFReDS and Digital Corpora; the top rungs follow the NICE Framework's
+  digital forensics and digital evidence analysis work roles, ISO/IEC 27037
+  and its companion standards (27041, 27042, 27043), SWGDE best practice
+  documents, the FEPAC accreditation standards for digital evidence
+  programs, the field's examiner certifications and master's programs in
+  digital forensics.
+  Automation check: forensic suites and AI tools now image drives, compute
+  hashes, carve files, index and search keywords, build timelines and
+  triage evidence routinely, so no can-do from rung 50 up asks only for
+  running them. Tools appear as checking an automated tool's or AI
+  assistant's report against the data (50), directing automated processing
+  and checking every flagged item (70), validating a tool against known
+  answers before the laboratory relies on it (80), and setting how a team
+  checks automated and AI tools and explaining their limits to a court
+  (100). Lower-rung imaging and hashing are learning steps.
+  Neighbouring ladders: Cybersecurity owns protecting systems, detection,
+  incident response and authorized testing; this ladder owns examining
+  evidence so that it can be relied on, including after an incident, and
+  the two overlap on purpose in memory and network analysis and malware
+  behaviour. Forensic Science owns physical evidence and the laboratory
+  sciences; it already sends evidence from computers and phones here. IT
+  Support and Networking owns running computers and networks; Law
+  Enforcement owns policing and investigating suspects; Law owns the
+  practice of law, including the rules of evidence as a lawyer uses them;
+  Intelligence and National Security owns intelligence analysis. Cyber
+  Hygiene, a skill ladder, supports the lower rungs; no skill ladder counts
+  toward a rung yet.
+  Safety: two new Safety Gates, held for Jordan. Real digital evidence
+  (70, 80, 90, 100): examining any device, account or data set the learner
+  does not own only within an organization, under a qualified examiner who
+  confirms the legal authority in writing, and never real case evidence
+  while a minor. Illegal and disturbing material (70, 80, 90, 100): adults
+  only, under a written procedure with filtering, reporting and a wellbeing
+  program. The malware analysis can-do at 90 reuses the Cybersecurity rung
+  80 gate word for word. Parent notes: practice platforms (30, the
+  Cybersecurity rung 20 note), the learner's own devices (40, 60),
+  practice images (40, 50) and AI tools (50, the Computer Science rung 30
+  note). Below rung 70 the learner works only on their own files and
+  devices, practice platforms and purpose-built practice images.
+  Placement: the Digital Technology merit badge at 20 and the Cybersecurity
+  merit badge at 30, as neighbouring ladders place them; CompTIA Security+
+  at 50, as Cybersecurity places it; the GCFE and a bachelor's degree in
+  digital forensics, computer science or cybersecurity at 70, the first
+  job; the GCFA, the IACIS CFCE, the ISFCE CCE and completion of the Cyber
+  Digital Forensics Analyst apprenticeship at 80; the GREM and GASF at 90;
+  and 100 is a highly capable graduate of a master's program in digital
+  forensics (FEPAC-accredited graduate programs with a digital evidence
+  emphasis as the benchmark) who has led examinations and testified.
+  Beyond 100 (a note, not a rung): leading a digital forensics laboratory
+  and its accreditation to ISO/IEC 17025, years of expert testimony,
+  advanced certifications that need long casework records, doctoral
+  research, and writing the standards others follow.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [it-and-networking, cybersecurity, forensic-science, cyber-hygiene]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Digital Technology merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/digital-technology
+    note: About this rung (how devices store and move information), as Computer Hardware Engineering places it. Cited only, never copied; scouting.org refuses automated requests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cybersecurity merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/cybersecurity
+    note: About this rung, as the Cybersecurity ladder places it. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: CompTIA Security+
+    issuer: CompTIA
+    rung: 50
+    url: https://www.comptia.org/certifications/security
+    note: About this rung for security knowledge, as the Cybersecurity ladder places it; the practice report and tool check need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: GIAC Certified Forensic Examiner (GCFE)
+    issuer: GIAC
+    rung: 70
+    url: https://www.giac.org/certifications/certified-forensic-examiner-gcfe/
+    note: About this rung for examining Windows systems; supervised work on real evidence needs its own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in digital forensics, or in computer science or cybersecurity with a digital forensics concentration (for example a FEPAC-accredited digital evidence program)
+    issuer: Accredited universities (FEPAC list via the American Academy of Forensic Sciences)
+    rung: 70
+    url: https://www.aafs.org/careers-forensic-science/find-school
+    note: About this rung for knowledge depth, as Cybersecurity places a CAE-designated bachelor's; rung 70 also asks for supervised work on real evidence. Proposal until a maintainer confirms.
+  - credential: GIAC Certified Forensic Analyst (GCFA)
+    issuer: GIAC
+    rung: 80
+    url: https://www.giac.org/certifications/certified-forensic-analyst-gcfa/
+    note: About this rung for advanced examination and incident response analysis. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Forensic Computer Examiner (CFCE)
+    issuer: International Association of Computer Investigative Specialists (IACIS)
+    rung: 80
+    url: https://www.iacis.com/certification/cfce/
+    note: About this rung; a mentored peer review of scenario problems, then a hard drive practical and a knowledge test. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Computer Examiner (CCE)
+    issuer: International Society of Forensic Computer Examiners (ISFCE)
+    rung: 80
+    url: https://www.isfce.com/
+    note: About this rung; an exam with practical examinations. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Apprenticeship completion, Cyber Digital Forensics Analyst (RAPIDS 3043)
+    issuer: U.S. Department of Labor, Office of Apprenticeship, with a registered sponsor
+    rung: 80
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202023-28%20New%20Appren%20Occ%20Cyber%20Digital%20Forensics%20Analyst.docx
+    note: About this rung on completion; an apprentice starts at about rung 70, the first job. Proposal until a maintainer confirms.
+  - credential: GIAC Reverse Engineering Malware (GREM)
+    issuer: GIAC
+    rung: 90
+    url: https://www.giac.org/certifications/reverse-engineering-malware-grem/
+    note: About this rung for the malware analysis can-do. Proposal until the issuer or a maintainer confirms.
+  - credential: GIAC Advanced Smartphone Forensics (GASF)
+    issuer: GIAC
+    rung: 90
+    url: https://www.giac.org/certifications/advanced-smartphone-forensics-gasf/
+    note: About this rung for advanced phone examination. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in digital forensics or digital forensic science (examples, University of Central Florida MS in Digital Forensics and George Mason University MS in Digital Forensics)
+    issuer: Accredited universities (examples, University of Central Florida and George Mason University)
+    rung: 100
+    url: https://www.ucf.edu/degree/digital-forensics-ms/
+    note: About this rung for knowledge depth; FEPAC's graduate standards for a digital evidence emphasis (hardware, software, network and mobile forensics, an advanced course, a seminar and a research or capstone project) are the benchmark. Rung 100 also needs the led examinations and testimony on its page. Examples, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Workforce Framework for Cybersecurity (NICE Framework), NIST SP 800-181 Rev. 1
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/181/r1/final
+    used_for: rungs 70 to 100 (the digital forensics and digital evidence analysis work roles); no task, knowledge or skill statement reused
+  - title: NICE Framework work role, Digital Evidence Analysis (task, knowledge and skill list)
+    publisher: National Initiative for Cybersecurity Careers and Studies (CISA)
+    url: https://niccs.cisa.gov/tools/nice-framework/work-role/digital-evidence-analysis
+    used_for: the themes of rungs 60 to 90 (imaging, custody, recovery, timelines, malware, intrusions, concealed data, reports and testimony); summarized, never copied
+  - title: FEPAC Accreditation Standards (2024)
+    publisher: Forensic Science Education Programs Accreditation Commission (American Academy of Forensic Sciences)
+    url: https://aafs.org/sites/default/files/media/documents/2024%200929%20FEPAC%20ACCREDITATION%20STANDARDS.pdf
+    used_for: defining rung 100 (graduate digital evidence emphasis with a research or capstone project) and rung 70 (undergraduate digital evidence coursework, including the legal and evidence interface)
+  - title: MS in Digital Forensics
+    publisher: University of Central Florida
+    url: https://www.ucf.edu/degree/digital-forensics-ms/
+    used_for: one example of rung 100 (core forensics courses, a practice capstone or thesis, links to the National Center for Forensic Science)
+  - title: MS in Digital Forensics
+    publisher: George Mason University, College of Engineering and Computing
+    url: https://electrical.gmu.edu/academics/graduate-programs/masters-programs/ms-digital-forensics
+    used_for: one example of rungs 90 and 100 (memory, mobile and media forensics, courtroom admissibility, labs built on practice cases)
+  - title: ISO/IEC 27037:2012, guidelines for identification, collection, acquisition and preservation of digital evidence
+    publisher: International Organization for Standardization
+    url: https://www.iso.org/standard/44381.html
+    used_for: rungs 40 and 70 (the stages of handling digital evidence), cited by name; 27041, 27042 and 27043 named at rung 100; no text used
+  - title: SWGDE published documents
+    publisher: Scientific Working Group on Digital Evidence
+    url: https://www.swgde.org/documents/published-complete-listing/
+    used_for: rungs 70 and 80 (best practice and tool validation documents), cited by name
+  - title: Computer Forensics Tool Testing program (CFTT)
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt
+    used_for: rungs 80 and 100 (testing tools before relying on them)
+  - title: Computer Forensic Reference Data Sets (CFReDS)
+    publisher: National Institute of Standards and Technology
+    url: https://cfreds.nist.gov/
+    used_for: rungs 40 to 80 (purpose-built practice images and known-answer data) and the practice-image parent note
+  - title: Guide to Integrating Forensic Techniques into Incident Response, NIST SP 800-86
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/pubs/sp/800/86/final
+    used_for: rung 70 (how incident response and forensic examination relate)
+  - title: Certified Forensic Computer Examiner (CFCE)
+    publisher: International Association of Computer Investigative Specialists
+    url: https://www.iacis.com/certification/cfce/
+    used_for: placing rung 80 (peer review phase and certification phase, read 28 Dec 2026)
+  - title: Certified Computer Examiner (CCE)
+    publisher: International Society of Forensic Computer Examiners
+    url: https://www.isfce.com/
+    used_for: placing rung 80
+  - title: GIAC forensics certifications (GCFE, GCFA, GREM, GASF)
+    publisher: GIAC
+    url: https://www.giac.org/certifications/certified-forensic-analyst-gcfa/
+    used_for: placing rungs 70 to 90
+  - title: Digital Forensics Analysts, 15-1299.06
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/15-1299.06
+    used_for: workforce_entry (Job Zone Four; reported titles), who_masters and the catalog rows
+  - title: "Bulletin 2023-28, New Apprenticeable Occupation: Cyber Digital Forensics Analyst"
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202023-28%20New%20Appren%20Occ%20Cyber%20Digital%20Forensics%20Analyst.docx
+    used_for: workforce_entry and rungs 70 and 80 (a time-based apprenticeship with supervised on-the-job learning)
+  - title: Federal Rule of Evidence 702 and Rule 901
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/rules/fre/rule_702
+    used_for: rungs 70 and 90 (authenticating evidence and how courts test expert evidence)
+  - title: Expert evidence, legal guidance
+    publisher: Crown Prosecution Service
+    url: https://www.cps.gov.uk/prosecution-guidance/expert-evidence
+    used_for: rung 90 (expert evidence rules in England and Wales)
+  - title: Digital and Multimedia Sciences section
+    publisher: American Academy of Forensic Sciences
+    url: https://www.aafs.org/membership/digital-multimedia-sciences
+    used_for: rungs 90 and 100 (the field's professional home for research and practice)
+  - title: CyberTipline
+    publisher: National Center for Missing & Exploited Children
+    url: https://www.missingkids.org/gethelpnow/cybertipline
+    used_for: the illegal-material Safety Gate (where such material is reported in the United States)
+  - title: picoCTF
+    publisher: Carnegie Mellon University
+    url: https://picoctf.org/
+    used_for: rung 30 (a free student competition with a forensics category)
+  - title: Cybersecurity and Digital Technology merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cybersecurity
+    used_for: placing rungs 20 and 30 (topics only; no requirement text reused)
+  - title: K-12 Cybersecurity and AI Learning Standards
+    publisher: CYBER.ORG
+    url: https://cyber.org/standards
+    used_for: rungs 0 to 30 (school-level progression)
+  - title: Cybersecurity and Computer Science ladders (parent notes and gate)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/cybersecurity/
+    used_for: the Cybersecurity rung 20 parent note, the Cybersecurity rung 80 malware gate and the Computer Science rung 30 parent note, reused word for word
+license: CC-BY-4.0

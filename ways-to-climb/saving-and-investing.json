@@ -1,0 +1,340 @@
+{
+ "ladder": "saving-and-investing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-saving-and-investing-saves-in-a-safe-place-1",
+   "name": "Two Jars, Two Jobs",
+   "summary": "A learner builds two separate savings containers, one for surprises and one for a goal, and writes the plan for adding to the surprise one. At the end both sit in a safe spot with a surprise list and an adding plan taped to them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the two containers",
+     "do": [
+      "Count all the money you are saving right now and write the total",
+      "Make or decorate one container labeled for surprises and one labeled for your goal",
+      "Decide how much of today's money goes in each and put it in",
+      "Pick a safe place at home for both and tell a parent where they are"
+     ]
+    },
+    {
+     "name": "Write the plan and explain it",
+     "do": [
+      "List five surprises the set-aside is for, like a broken bike tube or a lost library book",
+      "List three things it is not for, like a treat or a new game",
+      "Choose how much you will add and how often, and write it on a card",
+      "Show a parent both containers and explain why they are kept apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "saves-in-a-safe-place",
+     "can_dos": [
+      "saving-and-investing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-saves-in-a-safe-place-2",
+   "name": "Jar or Bank Detective",
+   "summary": "A learner goes with a parent to a nearby bank or credit union branch to find out how an account differs from a jar at home. They come back with a three-row comparison chart they can explain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to ask",
+     "do": [
+      "Write three questions: how safe is the money, how fast can I get it, and does it earn anything",
+      "Answer all three for a jar at home first, including what could go wrong with a jar",
+      "Practice asking your questions out loud with a parent"
+     ]
+    },
+    {
+     "name": "Visit and find out",
+     "do": [
+      "Go with a parent to a nearby bank or credit union branch",
+      "Ask your three questions yourself and write down the answers",
+      "Pick up a leaflet about a savings account for young people if they have one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the comparison chart",
+     "do": [
+      "Draw a chart with rows for safe, quick to reach and earns anything, and columns for jar and account",
+      "Fill in every box in your own words",
+      "Explain the chart to someone at home and say which place you would use for which money"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "saves-in-a-safe-place",
+     "can_dos": [
+      "saving-and-investing-1-head-2"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "plans-banks-and-gives",
+     "can_dos": [
+      "money-basics-4-head-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 30,
+     "can_dos": [
+      "personal-finance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-saves-in-a-safe-place-3",
+   "name": "Hands Off Season",
+   "summary": "For one season a child leaves their emergency set-aside alone, writes down every want that tempts them, and talks with a parent before any of it is used. At the end there is a want log and a set-aside that is the same size or bigger.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Count the set-aside and write the starting amount and the date",
+      "Write the rule in your own words: I talk with a parent before I use this money",
+      "Agree with a parent what counts as a real surprise and both sign the rule"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the want log",
+     "do": [
+      "Each time you want to dip in, write the want and the date in a log instead",
+      "Write what you did about it, like waiting, using spending money or saving for it",
+      "Count the set-aside once a month with a parent and write the amount"
+     ]
+    },
+    {
+     "name": "Look back together",
+     "do": [
+      "Compare the starting amount with the amount at the end of the season",
+      "Pick the hardest want in your log and tell a parent how you got past it",
+      "If the money was used, explain what the surprise was and how you will fill it back up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "saves-in-a-safe-place",
+     "can_dos": [
+      "saving-and-investing-1-heart-1",
+      "saving-and-investing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-saves-in-a-safe-place-4",
+   "name": "Save or Invest Card Sort",
+   "summary": "In one afternoon a child makes a deck of cards showing ways people keep or grow money and sorts them into saving and investing. They finish by running the game for the family and explaining the difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Ask a parent or read a library book about money to learn what saving and investing mean",
+      "Make twelve cards, each showing one thing, like a jar, a savings account, a share in a company or a rare trading card bought to sell later",
+      "On the back of each card write whether the money stays safe or could go down as well as up"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Sort the cards into a saving pile and an investing pile and check any you are unsure about with a parent",
+      "Get the family to sort the deck and count how many land in the right pile",
+      "Explain in two sentences how saving and investing differ, with one example of each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "saves-in-a-safe-place",
+     "can_dos": [
+      "saving-and-investing-1-head-1"
+     ]
+    },
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-saves-in-a-safe-place-5",
+   "name": "Fill the Rainy Day Fund",
+   "summary": "A learner picks a target amount for their emergency set-aside and fills it over a few weeks by setting aside a fixed share of everything they earn or are given. At the end the set-aside has reached the target and a tracker shows every addition.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the target and the share",
+     "do": [
+      "Pick one likely surprise, find out what it would cost to fix, and make that your target",
+      "Choose what share of each bit of money goes to the set-aside before anything else",
+      "Draw a tracker with the target at the top and stick it near the set-aside"
+     ]
+    },
+    {
+     "name": "Earn and add",
+     "do": [
+      "Agree with a parent on two extra jobs at home with no tools, heat, ladders or cleaning chemicals, and what each is worth to them, before you start",
+      "Each time money comes in, put the share in the set-aside the same day",
+      "Color in the tracker after every addition and write the date"
+     ]
+    },
+    {
+     "name": "Reach it and report",
+     "do": [
+      "Count the set-aside with a parent when the tracker says you have hit the target",
+      "Show that your goal savings stayed in their own place the whole time",
+      "Say which surprises the money is for and what you will do before you ever use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "saves-in-a-safe-place",
+     "can_dos": [
+      "saving-and-investing-1-hands-1",
+      "saving-and-investing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-weighs-risk-and-return-1",
+   "name": "Own a Slice, Lend a Slice",
+   "summary": "The learner makes a two-sided poster: one side shows a share of stock as owning a small slice of a company, the other a bond as a loan to a company or government. A chart from a library book or a government investor-education page shows how much each has swung in past years, and the learner explains why stocks rise and fall more.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the two-sided poster",
+     "do": [
+      "Using a made-up pizza shop, draw what owning one share of it means",
+      "On the other side, draw what lending the pizza shop money with a bond means",
+      "Write who gets paid first if the shop has a bad year"
+     ]
+    },
+    {
+     "name": "Chart the swings",
+     "do": [
+      "From a library book or a government investor-education page, find how much stocks, bonds and savings went up or down in several past years",
+      "Draw them on one chart"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to your family why stocks usually rise and fall more than bonds or savings",
+      "Say why savings in an insured account do not swing at all"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "weighs-risk-and-return",
+     "can_dos": [
+      "saving-and-investing-3-head-1"
+     ]
+    },
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-head-1",
+      "stock-market-basics-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-weighs-risk-and-return-2",
+   "name": "Is My Savings Keeping Up",
+   "summary": "The learner finds the interest rate a real savings account pays and the latest yearly rise in prices from the government's official price figures, then checks five things they buy now against what they cost a year ago. At the end there is a one-page answer to whether their saved money is keeping up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the two numbers",
+     "do": [
+      "With a parent, find the yearly interest rate a real savings account pays",
+      "Find last year's rise in prices from the government's official price figures"
+     ]
+    },
+    {
+     "name": "Check five prices",
+     "do": [
+      "Pick five things you or your family buy often",
+      "Find what each cost a year ago from old receipts or by asking, and what it costs now"
+     ]
+    },
+    {
+     "name": "Write the answer",
+     "do": [
+      "Work out what a pretend amount in savings could buy now and a year from now",
+      "Write a one-page answer: is the money keeping up, and by how much",
+      "Explain your page to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "weighs-risk-and-return",
+     "can_dos": [
+      "saving-and-investing-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-saving-and-investing-weighs-risk-and-return-3",
+   "name": "Soon, Later, Much Later",
+   "summary": "The learner sorts ten sample goals, from a bike in a few months to a home decades away, into savings or investing, and explains to a parent why money needed soon should not depend on the stock market. Once signed off, the learner decides where their own next goal money should sit, with a parent agreeing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort the goals",
+     "do": [
+      "Write ten goals with how far away each is, from a few months to decades",
+      "Sort them into savings or investing and write a reason for each"
+     ]
+    },
+    {
+     "name": "Explain and get signed off",
+     "do": [
+      "Explain to a parent why money needed soon should not depend on the stock market",
+      "Give an example of what could happen to a goal a few months away if it did",
+      "Say where your own next goal money should sit, and have a parent agree and sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "saving-and-investing",
+     "rung": "weighs-risk-and-return",
+     "can_dos": [
+      "saving-and-investing-3-head-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

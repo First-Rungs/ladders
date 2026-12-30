@@ -1,0 +1,339 @@
+{
+ "ladder": "skiing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-skiing-blue-runs-1",
+   "name": "Why Tipped Skis Turn",
+   "summary": "The learner builds a cardboard ski and a tilted board at home to see how tipping a ski onto its edge makes it grip and curve, then makes a one-page explainer. At the end there is a working model and a child who can explain edging in their own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the test",
+     "do": [
+      "Cut a ski shape from stiff cardboard, narrower in the middle than at the tip and tail",
+      "Prop a tray or board at a gentle tilt and cover it with paper"
+     ]
+    },
+    {
+     "name": "Run the tests",
+     "do": [
+      "Slide the ski down flat and mark where it goes",
+      "Tip it onto one edge, press down in the middle, and mark the curve it makes",
+      "Try a straight-sided cardboard strip and compare the marks"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw a one-page explainer: why a tipped, bent ski carves an arc and grips instead of skidding",
+      "Explain it to a parent or a skier you know, and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "blue-runs",
+     "can_dos": [
+      "skiing-3-head-1"
+     ]
+    },
+    {
+     "ladder": "skiing-field",
+     "rung": 30,
+     "can_dos": [
+      "skiing-field-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-first-day-4",
+   "name": "Pizza Stop on the Carpet",
+   "summary": "Practice the wedge shape, stopping on \"pizza\" and getting up from a fall at home before the first day on snow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Clear a carpet",
+      "Give your child two paper plates or socks to slide their feet",
+      "Stand beside them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Start with feet side by side",
+      "Push heels apart and keep toes close without touching",
+      "Bend ankles and knees"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Change from straight to wedge ten times on call",
+      "Lie on one side, tuck feet under and stand up without help",
+      "Tell which way skis should point before standing on a hill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "first-day",
+     "can_dos": [
+      "skiing-1-hands-2",
+      "skiing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-blue-runs-6",
+   "name": "Grooming Report Route Choice",
+   "summary": "Plan three blue-run laps for a mixed group from a real trail map, grooming report and forecast.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Mark groomed blues, lift connections, closures and sun direction",
+      "Look for a steep pitch hidden in the middle of an easy trail"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose soft morning and firm afternoon options",
+      "Add meeting points at each junction",
+      "Name a green way out"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give the plan to a parent who skis",
+      "Answer what changes if one lift closes or the slowest skier is tired",
+      "Fix any route that lacks an easier exit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "blue-runs",
+     "can_dos": [
+      "skiing-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-blue-runs-7",
+   "name": "Edge Angle Boot Drill",
+   "summary": "Practice tipping both feet, bending ankles and keeping the upper body quiet at home for ten minutes a day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Stand on a flat floor in sneakers",
+      "Roll both feet left and then right together",
+      "Keep the knees and feet the same width"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Hold a ruler level across your hips",
+      "Make slow turning motions with legs under a still chest",
+      "Notice the inside foot that lags behind"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a parent film twelve turns from the front",
+      "Count those in which both feet tip together",
+      "Show an instructor the clip and ask for one on-snow cue"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "blue-runs",
+     "can_dos": [
+      "skiing-3-head-1",
+      "skiing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-steeper-and-variable-6",
+   "name": "Tree Well Danger Model",
+   "summary": "Build a cutaway model of a tree well and use it to teach why a skier can suffocate there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use a cone or branch, cotton and a small figure",
+      "Leave loose space under the lower branches",
+      "Show a deep storm layer around it"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Read a ski area's tree-well advice",
+      "List partner in sight, whistle and staying away from tree bases",
+      "Write the immediate rescue steps for a buddy"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show how a headfirst fall traps the arms",
+      "Explain why the buddy starts digging for the airway at once and calls for help",
+      "Have an instructor correct your talk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "steeper-and-variable",
+     "can_dos": [
+      "skiing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-steeper-and-variable-7",
+   "name": "Crud, Ice, Slush Tactics Cards",
+   "summary": "Make a card for each of five snow surfaces with the clue you see, the feeling underfoot and the tactic that works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Describe",
+     "do": [
+      "Cover firm groomed snow, true ice, chopped powder, heavy slush and wind crust",
+      "Draw how each looks in flat light"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write turn shape, edge pressure, speed and stance for each",
+      "For ice, for example, note smooth edging and no sudden twist"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Ask an instructor to sort your cards by accuracy",
+      "Repair two tactics",
+      "Explain which surface should make your group choose an easier run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "steeper-and-variable",
+     "can_dos": [
+      "skiing-4-hands-1",
+      "skiing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-steeper-and-variable-8",
+   "name": "Short Turn Metronome",
+   "summary": "Train short-turn leg rhythm and pole timing on dry ground with a metronome.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Stand on a nonslip floor with space around you",
+      "Hold poles or dowels with tips covered",
+      "Begin at 50 beats a minute"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Flex, touch and turn the legs under a still chest",
+      "Make each touch land on the beat",
+      "Add speed only when hands stay in view"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Film twenty touches from the front",
+      "Count late ones and hand drops",
+      "Reach eighteen on time and take the same beat to your next lesson"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "steeper-and-variable",
+     "can_dos": [
+      "skiing-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-skiing-steeper-and-variable-9",
+   "name": "Turning Back Out Loud",
+   "summary": "Practice leaving a run that is beyond you while friends urge you to follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make eight cards, each with one change on the hill",
+      "Include ice, fading light, a sore knee and a friend already halfway down"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Name the fact, your choice and the meeting place in two sentences",
+      "Do not argue about courage",
+      "Repeat once if pushed"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer all eight",
+      "Draw your easier way on a real trail map",
+      "Have an experienced skier say whether each choice came early enough"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "skiing",
+     "rung": "steeper-and-variable",
+     "can_dos": [
+      "skiing-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "ladder": "editing-and-publishing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-editing-and-publishing-000-1",
+   "name": "Book Cover Detective",
+   "summary": "The learner explores the covers of books at home and learns what the author does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Pick five picture books",
+      "Point to the title on each one"
+     ]
+    },
+    {
+     "name": "Find the author",
+     "do": [
+      "Point to the author's name",
+      "Say that the author wrote the words"
+     ]
+    },
+    {
+     "name": "Open up",
+     "do": [
+      "Show where the story begins",
+      "Turn the pages from front to back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 0,
+     "can_dos": [
+      "editing-and-publishing-00-head-1",
+      "editing-and-publishing-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-000-2",
+   "name": "Story Cards in Order",
+   "summary": "The learner puts pictures from a well-known story in order and tells it aloud.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw four moments from a story you know",
+      "Mix them up"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put them in order",
+      "Ask someone if the order makes sense"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Tell the story from the cards",
+      "Try another story tomorrow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 0,
+     "can_dos": [
+      "editing-and-publishing-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "literature",
+     "rung": 5,
+     "can_dos": [
+      "literature-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-000-3",
+   "name": "Bedtime Page Turner",
+   "summary": "The learner becomes the family's page turner at story time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready and say the cover",
+     "do": [
+      "Choose the book",
+      "Hold it the right way up",
+      "Read or repeat the title and author"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Turn one page at a time",
+      "Wait until the reader is done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 0,
+     "can_dos": [
+      "editing-and-publishing-00-head-2",
+      "editing-and-publishing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-000-4",
+   "name": "Try One Suggestion",
+   "summary": "The learner makes a drawing or story, hears one idea from an adult and gives it a try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it and listen",
+     "do": [
+      "Draw a picture or tell a short story",
+      "Ask an adult for one idea",
+      "Repeat it back"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Make the change once",
+      "Decide which way you like better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 0,
+     "can_dos": [
+      "editing-and-publishing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-000-5",
+   "name": "Library Order Hunt",
+   "summary": "The family visits a library and finds books by their covers and stories by their order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Find three covers with animals",
+      "Ask someone to read the authors' names"
+     ]
+    },
+    {
+     "name": "Choose and retell",
+     "do": [
+      "Take one book home or read it there",
+      "Say what happened first, next and last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 0,
+     "can_dos": [
+      "editing-and-publishing-00-head-1",
+      "editing-and-publishing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-1",
+   "name": "My First Little Book",
+   "summary": "The learner folds, staples and fills a little book with their own name on the cover.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Pick a story with four parts",
+      "Sketch each part"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Fold the paper",
+      "Staple the fold with an adult nearby"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Write a title on the cover",
+      "Add your name as author"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-2",
+   "name": "Two Mistakes a Day",
+   "summary": "A parent plants two mistakes in a short sentence and the learner hunts them down.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Write one short sentence a day",
+      "Hide two familiar misspelled words"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Circle each mistake",
+      "Write the word the right way"
+     ]
+    },
+    {
+     "name": "Check the ends",
+     "do": [
+      "Point to the capital letter",
+      "Point to the end mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-hands-1",
+      "editing-and-publishing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-3",
+   "name": "End Mark Voices",
+   "summary": "The learner reads sentences aloud and makes the voice match the mark at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find them and read",
+     "do": [
+      "Look for a period, a question mark and an exclamation mark in a book",
+      "Read each sentence in a voice that fits"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Change the mark on a sentence you wrote",
+      "Read it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-4",
+   "name": "One Like and One Change",
+   "summary": "The learner gives kind and useful feedback on someone's picture story.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "Ask to see the story",
+      "Read it all the way through"
+     ]
+    },
+    {
+     "name": "Tell them",
+     "do": [
+      "Say one thing you like",
+      "Say one thing you would change"
+     ]
+    },
+    {
+     "name": "Be kind",
+     "do": [
+      "Ask what they think",
+      "Let them decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-5",
+   "name": "Little Books for a Waiting Room",
+   "summary": "The learner makes a few little books and gives them to a place where younger children wait.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and make",
+     "do": [
+      "Choose a place with a parent",
+      "Ask with a parent if they would like them",
+      "Write three short books, each on one folded sheet with no staples"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look for missing capitals",
+      "Fix words that are spelled wrong"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Deliver the books with a parent",
+      "Say who made them, first name only"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-hands-2",
+      "editing-and-publishing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-020-1",
+   "name": "Parts of a Book Tour",
+   "summary": "The learner labels the parts of a real book and gives a short tour of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Use sticky notes to mark the cover, spine and title page",
+      "Mark the contents and copyright page"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Work out what each part is for",
+      "Write it on the note"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Show someone all five parts",
+      "Ask them to find one in another book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 20,
+     "can_dos": [
+      "editing-and-publishing-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-020-2",
+   "name": "Ask Before You Fix",
+   "summary": "The learner practices asking a writer before changing any of their words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Read a page a friend wrote",
+      "List plain mistakes and list bigger changes"
+     ]
+    },
+    {
+     "name": "Ask and explain",
+     "do": [
+      "Ask before touching the bigger ones",
+      "Accept a no",
+      "Tell a parent how fixing a mistake differs from changing the meaning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 20,
+     "can_dos": [
+      "editing-and-publishing-20-heart-1",
+      "editing-and-publishing-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-020-3",
+   "name": "Dictionary Day Outing",
+   "summary": "The learner collects unfamiliar words on a trip and looks each one up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and look up",
+     "do": [
+      "Copy five new words from signs or displays",
+      "Find each spelling and meaning in a dictionary"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Put each word in a sentence",
+      "Share the best one at dinner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 20,
+     "can_dos": [
+      "editing-and-publishing-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-070-1",
+   "name": "Copyedit a Whole Book",
+   "summary": "The editor copyedits a book-length manuscript to house style and returns it on schedule.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Count the words",
+      "Set a page goal for each day"
+     ]
+    },
+    {
+     "name": "Edit and second pass",
+     "do": [
+      "Keep the style sheet current",
+      "Group queries by chapter",
+      "Check names, dates and cross-references"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Send it with a cover note",
+      "Log how long each stage took"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 70,
+     "can_dos": [
+      "editing-and-publishing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-070-2",
+   "name": "Permissions Log for a Manuscript",
+   "summary": "The editor finds all borrowed material in a manuscript and clears it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find and decide",
+     "do": [
+      "List quotations, images, lyrics and charts",
+      "Mark what needs permission",
+      "Send hard cases to a lawyer"
+     ]
+    },
+    {
+     "name": "Request",
+     "do": [
+      "Write to each owner",
+      "Track dates and answers"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Write the credit lines",
+      "Check them against the terms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 70,
+     "can_dos": [
+      "editing-and-publishing-70-hands-2",
+      "editing-and-publishing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-070-3",
+   "name": "Legal Red Flags Practice",
+   "summary": "The editor learns to spot passages a publisher's lawyer should see.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study and practice",
+     "do": [
+      "Learn the signs of defamation, privacy and copyright trouble",
+      "Mark ten sample passages",
+      "Name the risk in each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare your marks with a senior editor's or a published guide",
+      "Note one risk you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 70,
+     "can_dos": [
+      "editing-and-publishing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-070-4",
+   "name": "Agree the Scope in Writing",
+   "summary": "The editor uses professional standards to agree what an edit will cover.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and sample",
+     "do": [
+      "Review a professional body's published standards",
+      "Edit a few pages",
+      "Decide which kind of editing is needed"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write what is included and what is not",
+      "Get the author's yes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 70,
+     "can_dos": [
+      "editing-and-publishing-70-head-2"
+     ]
+    },
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-070-5",
+   "name": "Test the Consistency Checker",
+   "summary": "The editor runs an automated checker on a manuscript and judges every change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run it",
+     "do": [
+      "Confirm the author and publisher allow it",
+      "Collect the proposed changes"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare each with the style sheet",
+      "Protect the author's voice"
+     ]
+    },
+    {
+     "name": "Query and record",
+     "do": [
+      "Flag language that may leave people out",
+      "Suggest an alternative and let the author decide",
+      "Log what you accepted and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 70,
+     "can_dos": [
+      "editing-and-publishing-70-hands-3",
+      "editing-and-publishing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-010-6",
+   "name": "Finger Space Fix-Up",
+   "summary": "Repair a giant sentence by cutting it into words, finding two mistakes and giving it the right first and last marks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write one short sentence from your child's own words in big letters with no spaces and no end mark",
+      "Spell two familiar words wrong on purpose"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Say the words with a finger",
+      "Use school scissors to cut between them",
+      "Lay them with a finger's space between"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Circle two misspelled words with help",
+      "Choose a capital and period, question mark or exclamation mark",
+      "Copy the best one"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Point to every word",
+      "Tell the grown-up where you stop your voice and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 10,
+     "can_dos": [
+      "editing-and-publishing-10-hands-1",
+      "editing-and-publishing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-080-6",
+   "name": "Royalty Statement With One Wrong Return",
+   "summary": "Audit a made-up title's royalty statement and metadata until every sale, discount, return and rights line agrees with the contract.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With an editor or rights specialist, use a teaching contract",
+      "List territory, format, royalty base, rate, discount, reserve and what the term sheet leaves out"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Enter units, price, returns and advance",
+      "Find the planted return error",
+      "Show gross, net and what is still unearned"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check ISBN, format, publication date and sales copy across three title records",
+      "Mark a rights line that metadata contradicts"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write a one-page note to an author without legal advice",
+      "Have a finance or contracts person trace every number and correct one term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 80,
+     "can_dos": [
+      "editing-and-publishing-80-head-1",
+      "editing-and-publishing-80-head-2",
+      "editing-and-publishing-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-090-6",
+   "name": "Five Proposals, One Yes",
+   "summary": "Choose one book from five sample proposals and build an acquisition case that an editor can challenge without knowing the author.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Score need, reader, evidence, strengths, comparable books and what the team would have to pay",
+      "Remove names during the first pass"
+     ]
+    },
+    {
+     "name": "Reject",
+     "do": [
+      "Write one kind, clear no and one maybe that asks for a specific change",
+      "Tell a junior editor why the best sample line did not win"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Draw a cautious profit-and-loss estimate with low, middle and high sales",
+      "State rights, format and launch risk",
+      "Say what a wrong assumption would cost"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give a five-minute pitch and answer three objections",
+      "Let the group reject it",
+      "Write what fact, not feeling, changed the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 90,
+     "can_dos": [
+      "editing-and-publishing-90-head-1",
+      "editing-and-publishing-90-hands-1",
+      "editing-and-publishing-90-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-editing-and-publishing-100-6",
+   "name": "AI Text Audit for a List",
+   "summary": "Test a publishing list's rule for machine-written text on real work without pretending a detector can decide authorship.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "With editors, writers and rights staff, list disclosed use, forbidden use, source checks, privacy and who makes a final decision",
+      "Read current contract terms"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Choose ten permission-cleared passages and their edit records",
+      "Have two editors check facts, sources, style and disclosure",
+      "Keep names hidden where possible"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count false accusations, missed problems, time and questions that could not be settled",
+      "Drop any rule that depends on a guessed percentage"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present a policy that names appeals, records and training",
+      "Have a writer argue against one rule",
+      "Publish it only after the organization approves it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "editing-and-publishing",
+     "rung": 100,
+     "can_dos": [
+      "editing-and-publishing-100-head-1",
+      "editing-and-publishing-100-hands-3",
+      "editing-and-publishing-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

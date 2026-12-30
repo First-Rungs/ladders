@@ -1,0 +1,2033 @@
+{
+ "ladder": "piano",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-piano-000-1",
+   "name": "High Notes and Low Notes",
+   "summary": "The learner explores a piano or keyboard and makes a sound map: which keys growl like a bear and which chirp like a bird. It ends with a drawn map and a short show of both.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "Press one key at a time from the low end to the high end",
+      "Pick a low sound and a high sound you like"
+     ]
+    },
+    {
+     "name": "Draw the sound map",
+     "do": [
+      "Draw an animal for low, middle and high",
+      "Tape the map above the keys"
+     ]
+    },
+    {
+     "name": "Play the story",
+     "do": [
+      "Play each animal while someone guesses which one it is",
+      "Swap jobs and guess back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-000-2",
+   "name": "Clap Back Rhythms",
+   "summary": "For ten days the learner and a grown-up trade short clapped patterns until the learner can copy four beats without a slip and invent some of their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Copy",
+     "do": [
+      "Listen to a four-beat clap and clap it back",
+      "Do five patterns a day"
+     ]
+    },
+    {
+     "name": "Invent",
+     "do": [
+      "Make up a pattern for the grown-up to copy",
+      "Keep three favorites with names"
+     ]
+    },
+    {
+     "name": "Move it to the keys",
+     "do": [
+      "Tap a favorite pattern on one key",
+      "Play it soft, then loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-000-3",
+   "name": "Watch Someone Play Up Close",
+   "summary": "The family finds a person who plays, at home, at school or in a public place, and the learner sits close enough to watch the hands and ask two questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a player",
+     "do": [
+      "Ask family, friends or a teacher who plays",
+      "Agree on a time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch the hands",
+     "do": [
+      "Notice which fingers play the most",
+      "Look at what the feet do"
+     ]
+    },
+    {
+     "name": "Ask and tell",
+     "do": [
+      "Ask two questions you thought of before",
+      "Tell someone at home what surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-000-4",
+   "name": "Find Every Pair of Black Keys",
+   "summary": "The learner learns that black keys come in twos and threes and uses them to find the note C anywhere, then shows a grown-up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the groups",
+     "do": [
+      "Point to every group of two black keys",
+      "Point to every group of three"
+     ]
+    },
+    {
+     "name": "Find C",
+     "do": [
+      "Put a finger on the white key just left of two black keys",
+      "Find every C on the keyboard"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Close your eyes, open them and find three Cs",
+      "Teach the trick to someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-000-5",
+   "name": "A Sing-Along for Someone Small",
+   "summary": "The learner picks one simple song, practices singing it with a steady beat and leads it for a younger child or a grandparent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and practice",
+     "do": [
+      "Choose a song you know by heart",
+      "Pat a steady beat while you sing it"
+     ]
+    },
+    {
+     "name": "Add a sound",
+     "do": [
+      "Choose one key to play on the beat, or a homemade shaker that a grown-up seals shut and keeps out of little ones' reach",
+      "Practice the start and the end"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Sing it with your listener",
+      "Let them choose the next song"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "music-performance",
+     "rung": 10,
+     "can_dos": [
+      "music-performance-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "range-diction-and-a-first-song",
+     "can_dos": [
+      "singing-basics-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-010-2",
+   "name": "Ten Minutes at the Keys",
+   "summary": "The learner keeps a short daily practice for three weeks, with a warm-up, one tricky spot and one song for fun.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the ten minutes",
+     "do": [
+      "Write the three parts on a card",
+      "Pick the same time each day"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Mark each day you play",
+      "Choose one tricky spot each day and play it slowly five times"
+     ]
+    },
+    {
+     "name": "Hear the change",
+     "do": [
+      "Record a song on the first day and the last",
+      "Listen to both and name two differences"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-010-3",
+   "name": "Read Your First Line",
+   "summary": "The learner learns to read five notes on the staff and proves it by playing a line they have never seen.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn five notes",
+     "do": [
+      "Draw a staff and place five notes on it",
+      "Say each name as you play it"
+     ]
+    },
+    {
+     "name": "Quiz yourself",
+     "do": [
+      "Make a card for each note",
+      "Get through the deck with no misses two days in a row"
+     ]
+    },
+    {
+     "name": "Play something new",
+     "do": [
+      "Ask a grown-up to choose a short line you haven't seen",
+      "Play it slowly while naming the notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-010-4",
+   "name": "Birthday Song Player",
+   "summary": "The learner learns a birthday song well enough to play while everyone sings, and is ready for the next birthday in the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the tune",
+     "do": [
+      "Play the melody slowly in four parts",
+      "Join the parts"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Practice carrying on after a wrong note",
+      "Have one person sing along"
+     ]
+    },
+    {
+     "name": "Play for the birthday",
+     "do": [
+      "Agree on a signal to start",
+      "Play while everyone sings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-010-5",
+   "name": "Visit a Piano Lesson",
+   "summary": "The learner sits in on a lesson or a beginners' recital to see what learning looks like, then picks one habit to copy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask a teacher or a friend's family for permission to watch",
+      "Choose a day"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch closely",
+     "do": [
+      "Write down one thing the teacher repeats",
+      "Notice how the student fixes a mistake"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose one habit to copy this week",
+      "Show it at your own practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-020-1",
+   "name": "Two Hands Together",
+   "summary": "The learner takes a short piece written for both hands, learns each hand alone and then puts them together at a slow, even speed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hands alone",
+     "do": [
+      "Play the right hand until it is smooth",
+      "Do the same with the left"
+     ]
+    },
+    {
+     "name": "Join two measures at a time",
+     "do": [
+      "Count aloud as you join them",
+      "Go slower whenever it stumbles"
+     ]
+    },
+    {
+     "name": "Finish the piece",
+     "do": [
+      "Play it from start to end at one speed",
+      "Record the best try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-020-2",
+   "name": "C, G and F Scales",
+   "summary": "The learner practices three scales a little each day until each one is even, one octave up and down, with the thumb passing under quietly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the fingering",
+     "do": [
+      "Write the finger numbers for each scale",
+      "Play each hand slowly"
+     ]
+    },
+    {
+     "name": "Build evenness",
+     "do": [
+      "Play each scale with a steady click or tap",
+      "Play it loud going up and soft coming down"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Play all three in a row for a listener",
+      "Ask which notes stuck out and fix them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-020-3",
+   "name": "Sight-Read a Page a Day",
+   "summary": "For two weeks the learner reads one short, very easy piece each day that they have never played, and learns to keep going past mistakes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather easy pages",
+     "do": [
+      "Borrow a beginner book from the library",
+      "Choose pieces easier than your lesson pieces"
+     ]
+    },
+    {
+     "name": "Look before you play",
+     "do": [
+      "Name the first note, the beat and any sharps or flats",
+      "Tap the rhythm"
+     ]
+    },
+    {
+     "name": "Keep moving",
+     "do": [
+      "Play it once without going back",
+      "Write one word about how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-020-4",
+   "name": "Lobby Concert for Three",
+   "summary": "The learner prepares three short pieces and plays them for a small group who would enjoy it, such as grandparents or a neighbor, with a grown-up along.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose three",
+     "do": [
+      "Pick one lively, one gentle and one they may know",
+      "Practice them in order"
+     ]
+    },
+    {
+     "name": "Get ready to perform",
+     "do": [
+      "Practice walking up, sitting and starting",
+      "Play once for the family"
+     ]
+    },
+    {
+     "name": "Play and visit",
+     "do": [
+      "Introduce each piece with one sentence",
+      "Stay to talk with the listeners afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-020-5",
+   "name": "Ready for a First Exam",
+   "summary": "The learner runs a practice version of a first graded exam at home, with pieces, scales and a bit of reading, and gets honest notes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read what it asks for",
+     "do": [
+      "Look at a first-grade syllabus with a parent",
+      "List the parts"
+     ]
+    },
+    {
+     "name": "Prepare each part",
+     "do": [
+      "Practice pieces, scales and reading on different days",
+      "Mark the shaky ones"
+     ]
+    },
+    {
+     "name": "Hold the mock exam",
+     "do": [
+      "Play everything once in order for a grown-up",
+      "Choose two things to fix from their notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-030-1",
+   "name": "Keep the Tune on Top",
+   "summary": "The learner learns a piece where one hand sings and the other stays in the background, and records it so the tune is easy to hear.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the tune",
+     "do": [
+      "Mark the melody notes on the page",
+      "Play the melody alone and sing it"
+     ]
+    },
+    {
+     "name": "Balance the hands",
+     "do": [
+      "Play the accompaniment as softly as you can",
+      "Add the melody louder"
+     ]
+    },
+    {
+     "name": "Record and judge",
+     "do": [
+      "Record it from across the room",
+      "Play it for someone and ask them to hum the tune back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-030-2",
+   "name": "Slow Practice Challenge",
+   "summary": "For three weeks the learner tackles one hard passage at half speed and raises the speed only when it is clean three times running.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the passage",
+     "do": [
+      "Choose four hard measures",
+      "Write down today's comfortable speed"
+     ]
+    },
+    {
+     "name": "Climb slowly",
+     "do": [
+      "Play it clean three times before going faster",
+      "Note the speed each day"
+     ]
+    },
+    {
+     "name": "Put it back",
+     "do": [
+      "Play the whole piece with the passage in place",
+      "Compare with your first note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-030-3",
+   "name": "Play in a Duet",
+   "summary": "Two people learn a duet, one at each end of the keyboard, and play it for the family. The learner leads the counting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and split it",
+     "do": [
+      "Find a duet at the easier player's level",
+      "Decide who takes which part"
+     ]
+    },
+    {
+     "name": "Practice apart, then together",
+     "do": [
+      "Learn your part alone",
+      "Count one full measure aloud to start together"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Agree on what to do if someone gets lost",
+      "Play it for the household"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-030-4",
+   "name": "Hear a Live Pianist",
+   "summary": "The family goes to a live performance with piano in it, and the learner listens for how the player shapes loud and soft.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick a concert",
+     "do": [
+      "Look for a free school, library or community performance",
+      "Choose one together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen for shape",
+     "do": [
+      "Notice the quietest and the loudest moments",
+      "Watch what the pedal foot does"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Copy one idea in a piece you're learning",
+      "Tell the family what you tried"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-040-1",
+   "name": "Sonatina From Start to Finish",
+   "summary": "The learner learns every movement or section of an intermediate work, finds how it is built and performs it whole.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map the piece",
+     "do": [
+      "Mark where each main tune starts and returns",
+      "Label the sections"
+     ]
+    },
+    {
+     "name": "Learn in sections",
+     "do": [
+      "Start one practice each week from the last section",
+      "Memorize the two hardest joins"
+     ]
+    },
+    {
+     "name": "Perform it whole",
+     "do": [
+      "Play it through once a day for a week",
+      "Perform it for guests"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-040-2",
+   "name": "Accompany a Friend",
+   "summary": "The learner learns the piano part for a singer or another player and practices the art of following someone else.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn your part and theirs",
+     "do": [
+      "Play your part while humming theirs",
+      "Mark where they breathe"
+     ]
+    },
+    {
+     "name": "Rehearse twice",
+     "do": [
+      "Follow them when they slow down",
+      "Agree on the start and the ending"
+     ]
+    },
+    {
+     "name": "Perform together",
+     "do": [
+      "Play it for an audience of any size",
+      "Ask your partner what helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-040-3",
+   "name": "Learn Four Chords in Any Key",
+   "summary": "The learner practices one common four-chord pattern until they can play it in six keys and use it to back up songs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the pattern",
+     "do": [
+      "Name the four chords by number",
+      "Play them in one key without looking down"
+     ]
+    },
+    {
+     "name": "Move it around",
+     "do": [
+      "Add one new key every few days",
+      "Keep a list of keys that feel easy"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Find two songs that fit the pattern",
+      "Play while someone sings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "music-composition",
+     "rung": 25,
+     "can_dos": [
+      "music-composition-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-040-4",
+   "name": "Mock Recital",
+   "summary": "The learner plays three contrasting pieces for invited listeners who write comments, then plays again a week later with changes made.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the program",
+     "do": [
+      "Choose three pieces from different times or moods",
+      "Time them"
+     ]
+    },
+    {
+     "name": "First run",
+     "do": [
+      "Play without stopping for two or more listeners",
+      "Collect one praise and one fix from each"
+     ]
+    },
+    {
+     "name": "Second run",
+     "do": [
+      "Work on two of the fixes for a week",
+      "Play again and ask what improved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-050-1",
+   "name": "A Program With a Story",
+   "summary": "The student builds a twenty-minute program around one idea, learns it and writes short notes that tell listeners what to hear.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the idea",
+     "do": [
+      "Pick a theme such as night, dances or one country",
+      "Choose pieces that suit your level"
+     ]
+    },
+    {
+     "name": "Prepare it",
+     "do": [
+      "Make a weekly plan for each piece",
+      "Memorize at least one"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Write two sentences for each piece",
+      "Perform it for family and friends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-050-2",
+   "name": "Technique Log",
+   "summary": "For a season the student rotates scales, arpeggios and chords through all keys and keeps a log that shows steady progress.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the rotation",
+     "do": [
+      "Divide the keys across two weeks",
+      "Write a starting speed for each"
+     ]
+    },
+    {
+     "name": "Do it daily",
+     "do": [
+      "Spend fifteen minutes before pieces",
+      "Note any key that lags"
+     ]
+    },
+    {
+     "name": "Review monthly",
+     "do": [
+      "Compare speeds and evenness with the first week",
+      "Ask a teacher which key to work on next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-050-4",
+   "name": "Help a Beginner Get Started",
+   "summary": "The student gives a younger beginner a few short lessons, with both families' agreement and a grown-up in the room.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan three lessons",
+     "do": [
+      "Decide on one new thing for each",
+      "Agree with both families on time and any pay"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show, then let them try",
+      "Finish each lesson with something they can already do"
+     ]
+    },
+    {
+     "name": "Pass on notes",
+     "do": [
+      "Write one line for the family about what to practice",
+      "Ask your own teacher for one tip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-050-5",
+   "name": "Masterclass Listener",
+   "summary": "The student attends or watches a public masterclass and turns the advice given to others into changes in their own playing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find one",
+     "do": [
+      "Look for a masterclass at a college, music school or festival",
+      "Go with someone or watch a recorded one together"
+     ]
+    },
+    {
+     "name": "Take notes on the advice",
+     "do": [
+      "Write down each comment and what changed in the sound",
+      "Star two that fit you"
+     ]
+    },
+    {
+     "name": "Try it at home",
+     "do": [
+      "Apply both to your own piece",
+      "Record before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-060-3",
+   "name": "Mock Audition With a Panel",
+   "summary": "The student plays the full program for two or three experienced musicians under real audition conditions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the conditions",
+     "do": [
+      "Choose the room, clothes and order",
+      "Ask the panel to stop you at will"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Wait outside until called",
+      "Play whatever they ask for first"
+     ]
+    },
+    {
+     "name": "Use the notes",
+     "do": [
+      "Sort the comments into this week and this month",
+      "Schedule the second mock"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-060-4",
+   "name": "Campus Visit for Musicians",
+   "summary": "The student visits a music department, hears a rehearsal or recital and asks current students what a normal week is like.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange the visit",
+     "do": [
+      "Write to the department for visiting days",
+      "Plan the trip together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "See the week",
+     "do": [
+      "Try to hear one class or rehearsal",
+      "Ask a student how many hours they practice"
+     ]
+    },
+    {
+     "name": "Decide what matters",
+     "do": [
+      "List what you liked and what worried you",
+      "Add one question to ask the next school"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-060-5",
+   "name": "Recital for a Cause",
+   "summary": "The student gives a full recital and uses it to help a local group, handling the planning as well as the playing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan with the group",
+     "do": [
+      "Choose a cause and agree on how gifts are handled with an adult in charge",
+      "Book a room"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Print a program with short notes",
+      "Run the recital twice for friends"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Welcome the audience",
+      "Report the result to the group and thank helpers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-070-1",
+   "name": "Diploma Program in Full",
+   "summary": "The student prepares a complete associate-level diploma recital, with program notes, and performs it before the real exam.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose from the syllabus",
+     "do": [
+      "Check timing and list rules",
+      "Have a teacher approve the balance"
+     ]
+    },
+    {
+     "name": "Write the notes",
+     "do": [
+      "Research each composer and work",
+      "Edit to the length allowed"
+     ]
+    },
+    {
+     "name": "Trial performance",
+     "do": [
+      "Play the full program for an audience",
+      "Revise one piece's pacing afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-070-2",
+   "name": "Memory Test Week",
+   "summary": "The student strengthens memory by starting pieces from random points every day until no point feels unsafe.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark the points",
+     "do": [
+      "Number ten starting places in each piece",
+      "Write them on slips"
+     ]
+    },
+    {
+     "name": "Draw and play",
+     "do": [
+      "Pull five slips a day and start there",
+      "Note any place that fails twice"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Play the whole program from memory for one listener",
+      "Have them call out two random starts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-070-3",
+   "name": "Coach a Chamber Group",
+   "summary": "The student helps a younger ensemble that includes piano prepare one movement, with their teacher's agreement.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet and listen",
+     "do": [
+      "Agree the plan with their teacher",
+      "Hear the group play straight through"
+     ]
+    },
+    {
+     "name": "Lead two rehearsals",
+     "do": [
+      "Fix balance first, then timing",
+      "Let the players suggest solutions"
+     ]
+    },
+    {
+     "name": "Hear them perform",
+     "do": [
+      "Attend the performance",
+      "Send each player one true compliment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-070-4",
+   "name": "Record a Demo",
+   "summary": "The student records two contrasting works well enough to send with an application, learning mic placement and take selection.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the room",
+     "do": [
+      "Test three microphone spots",
+      "Choose the one with the clearest bass"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Do three full takes of each piece",
+      "Mark the best with reasons"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Name the files clearly",
+      "Have a teacher approve the final choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-070-5",
+   "name": "Spoken Program Notes",
+   "summary": "The student performs a set while introducing each piece aloud, and shows a mentor they can speak and play with poise.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write it to be said",
+     "do": [
+      "Keep each introduction under one minute",
+      "Read it aloud and cut stiff words"
+     ]
+    },
+    {
+     "name": "Practice the switch",
+     "do": [
+      "Speak, sit, breathe and begin",
+      "Time the gaps"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Present the set to a mentor",
+      "Ask which introduction helped them listen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-1",
+   "name": "Senior Recital",
+   "summary": "The pianist plans and performs a full-length recital with contrasting styles, from choosing the works to greeting guests.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design the program",
+     "do": [
+      "Balance length, style and difficulty",
+      "Get faculty approval"
+     ]
+    },
+    {
+     "name": "Prepare on a calendar",
+     "do": [
+      "Set dates for memory, run-throughs and the dress rehearsal",
+      "Adjust when one slips"
+     ]
+    },
+    {
+     "name": "Perform and review",
+     "do": [
+      "Give the recital",
+      "Listen to the recording a week later and write three lessons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-2",
+   "name": "Accompanying Studio Week",
+   "summary": "The pianist takes on paid or credited work accompanying singers or players and learns to prepare many parts quickly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the work",
+     "do": [
+      "Set rehearsal times, fee and music deadlines in writing",
+      "List the parts by urgency"
+     ]
+    },
+    {
+     "name": "Prepare fast",
+     "do": [
+      "Mark cuts, tempos and breaths in every part",
+      "Learn the hardest page of each first"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Arrive early for every rehearsal",
+      "Ask each partner for one improvement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-3",
+   "name": "Open Rehearsal for Schoolkids",
+   "summary": "The pianist invites a school group to a short rehearsal, shows how practice really works and answers questions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan with the school",
+     "do": [
+      "Agree on the length and age group with a teacher",
+      "Choose lively excerpts"
+     ]
+    },
+    {
+     "name": "Show the work",
+     "do": [
+      "Play a passage badly, then fix it aloud",
+      "Let the children choose loud or soft"
+     ]
+    },
+    {
+     "name": "Answer and follow up",
+     "do": [
+      "Take questions",
+      "Leave the teacher a short listening list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-4",
+   "name": "Score Study Without the Piano",
+   "summary": "For three weeks the pianist studies one large work away from the keyboard and learns how much can be solved by reading.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Mark keys, themes and climaxes",
+      "Hum the main lines from the page"
+     ]
+    },
+    {
+     "name": "Play it in your mind",
+     "do": [
+      "Hear a page silently each day",
+      "Note where the sound goes blank"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Play the work and compare with your markings",
+      "Write what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-5",
+   "name": "Teach-Back With a Mentor",
+   "summary": "The pianist explains the structure and style of a recital piece to a senior musician and defends the choices made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare the case",
+     "do": [
+      "List five decisions about tempo, pedal or touch",
+      "Tie each to the score"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Play the passage, then explain the choice",
+      "Answer questions without rushing"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Change one decision after the talk",
+      "Write down why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-1",
+   "name": "Themed Recital With Research",
+   "summary": "The pianist builds a graduate-level program from a research question and presents it with written or spoken findings.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask the question",
+     "do": [
+      "Choose a link between works that isn't obvious",
+      "Read at least three serious sources"
+     ]
+    },
+    {
+     "name": "Shape the program",
+     "do": [
+      "Order the works so the link can be heard",
+      "Draft notes that cite your sources"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Perform it with a short talk",
+      "Invite questions from specialists"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-2",
+   "name": "Play a Living Composer's New Work",
+   "summary": "The pianist learns a recent work, contacts the composer through proper channels and gives a performance informed by the answers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and secure the score",
+     "do": [
+      "Obtain it legally",
+      "Note every unclear marking"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Send three short, specific questions",
+      "Record the replies in the score"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Introduce the piece to listeners",
+      "Share the recording with the composer if they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-3",
+   "name": "Mentor a Student Recital",
+   "summary": "The pianist guides a less experienced player through a whole recital, from choosing works to the day itself.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set goals together",
+     "do": [
+      "Hear the student play",
+      "Agree on a program that stretches without breaking"
+     ]
+    },
+    {
+     "name": "Meet regularly",
+     "do": [
+      "Track one musical and one practical goal",
+      "Attend a run-through"
+     ]
+    },
+    {
+     "name": "Support the day",
+     "do": [
+      "Help with warm-up and page order",
+      "Talk it over afterward and note what they'd repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-4",
+   "name": "Concerto With a Second Piano",
+   "summary": "The pianist prepares a concerto and performs it with a second pianist playing the orchestra part before an expert listener.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn both parts",
+     "do": [
+      "Study the full score",
+      "Mark every orchestra cue"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Agree on tempos and free passages",
+      "Practice recovering from a missed entry"
+     ]
+    },
+    {
+     "name": "Perform for an expert",
+     "do": [
+      "Play without stopping",
+      "Act on the two most important comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-5",
+   "name": "Festival or Competition Season",
+   "summary": "The pianist enters two or three events chosen for their feedback, and treats the season as study.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose with care",
+     "do": [
+      "Compare rules, repertoire and cost",
+      "Enter only where judges give comments"
+     ]
+    },
+    {
+     "name": "Prepare and travel",
+     "do": [
+      "Test the full program in unfamiliar rooms",
+      "Plan rest before each round"
+     ]
+    },
+    {
+     "name": "Learn from it",
+     "do": [
+      "Listen to other players",
+      "Write what the best one did that you want to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-100-1",
+   "name": "A Season of Concerts",
+   "summary": "The pianist books, prepares and plays a small season of concerts and runs it like a business.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the season",
+     "do": [
+      "Build two programs",
+      "Set a budget covering travel, tuning and fees"
+     ]
+    },
+    {
+     "name": "Book it",
+     "do": [
+      "Write to presenters with a clear offer",
+      "Confirm each date in writing"
+     ]
+    },
+    {
+     "name": "Play and review",
+     "do": [
+      "Keep notes on every hall and audience",
+      "Compare the budget with the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-100-2",
+   "name": "Open a Teaching Studio Term",
+   "summary": "The pianist runs one term of lessons with written goals, clear policies and a closing recital.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Write policies on safety, fees and missed lessons",
+      "Meet each family before starting"
+     ]
+    },
+    {
+     "name": "Teach with goals",
+     "do": [
+      "Set one goal per student",
+      "Review it at mid-term"
+     ]
+    },
+    {
+     "name": "Close the term",
+     "do": [
+      "Host a studio recital",
+      "Give every family a short written report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-100-3",
+   "name": "Commission a New Piece",
+   "summary": "The pianist works with a composer to bring a new piano work into the world and gives its first performance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the terms",
+     "do": [
+      "Settle length, fee, rights and deadline in writing",
+      "Share recordings of your playing"
+     ]
+    },
+    {
+     "name": "Work on drafts",
+     "do": [
+      "Give practical comments on hand positions and pacing",
+      "Keep every version"
+     ]
+    },
+    {
+     "name": "Premiere it",
+     "do": [
+      "Introduce the work to the audience",
+      "Make a clean recording for the composer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-100-4",
+   "name": "Free Concerts Where Music Is Scarce",
+   "summary": "The pianist takes a series of short concerts to places with little live music, planned with the hosts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen to hosts",
+     "do": [
+      "Ask what length, time and music suit their people",
+      "Check the instrument in advance"
+     ]
+    },
+    {
+     "name": "Give the series",
+     "do": [
+      "Talk with listeners between pieces",
+      "Adapt when attention drifts"
+     ]
+    },
+    {
+     "name": "Hand it on",
+     "do": [
+      "Introduce the host to another performer",
+      "Share what worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-100-5",
+   "name": "Masterclass of Your Own",
+   "summary": "The pianist teaches a public masterclass and asks a senior teacher to observe and comment.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get the students' pieces in advance",
+      "Study each score"
+     ]
+    },
+    {
+     "name": "Teach in public",
+     "do": [
+      "Give each student one or two ideas they can use at once",
+      "Speak so the audience learns too"
+     ]
+    },
+    {
+     "name": "Take the feedback",
+     "do": [
+      "Ask the observer what you missed",
+      "Write how you'd change the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-030-6",
+   "name": "Smooth Hand, Bouncy Hand",
+   "summary": "Train one hand to play legato while the other plays staccato until a short classical dance keeps both touches at tempo.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Play a five-finger scale with the right hand joined and the left hand detached",
+      "Swap hands",
+      "Listen for the smooth hand catching the bounce"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Pick an eight-bar dance or minuet with slurs over one hand and dots under the other",
+      "Tap the two rhythms on your knees",
+      "Play each hand alone with its marks"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Set a metronome at quarter note equals 60",
+      "Go up four beats a minute only after two clean tries",
+      "Stop at the speed where the touches start to match"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record it",
+      "Have your teacher mark every note where the wrong hand turned short or long",
+      "Play again with two or fewer marks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-040-6",
+   "name": "Mordents From Bach's Own Table",
+   "summary": "Work out every ornament in one Baroque dance from J. S. Bach's ornament table and play them in time, on the beat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look up",
+     "do": [
+      "Find the short table Bach wrote for his son Wilhelm Friedemann",
+      "Copy out the trill, mordent, turn and appoggiatura in small notes"
+     ]
+    },
+    {
+     "name": "Decode",
+     "do": [
+      "Choose a Baroque binary dance at your grade",
+      "Pencil each sign's real notes above the staff",
+      "Start trills on the upper note unless the line says otherwise"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Play the piece bare until the pulse is steady",
+      "Add one ornament at a time",
+      "Keep the left hand from slowing under it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Play it for your teacher",
+      "Explain why two of the ornaments begin where they do and vary one on the repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-060-6",
+   "name": "Three-Voice Fugue, One Voice Sung",
+   "summary": "Learn a three-voice fugue from The Well-Tempered Clavier so well that you can sing any voice while playing the other two.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Number every subject, answer and countersubject",
+      "Mark episodes, strettos and cadences",
+      "Write the key at each entry"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Play each voice alone with the fingering you will use in the full texture",
+      "Then play all three pairs of voices"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Hold one voice with your own singing while your hands play the rest",
+      "Rotate voices each week",
+      "Note the bars where you lose it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have your teacher call a voice in the middle of a play-through",
+      "Bring that voice out within one bar without the tempo moving"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-080-6",
+   "name": "Memory Stations for a Full Recital",
+   "summary": "Build numbered restart points into an hour of memorized repertoire so that no slip can stop the performance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set stations",
+     "do": [
+      "Divide each movement at harmonic landmarks, about every eight to sixteen bars",
+      "Name the key, the bass note and the first fingering of each"
+     ]
+    },
+    {
+     "name": "Drill cold",
+     "do": [
+      "Draw station numbers at random",
+      "Start there within three seconds, hands together",
+      "Then left hand alone from memory"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Play the whole program for a listener who claps once in each piece",
+      "Jump ahead to the next station without going back"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "List each lapse by cause, such as twin passages, bass or fingering",
+      "Repair the weakest ten",
+      "Show your professor two full runs without a stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-piano-090-6",
+   "name": "Your Own Cadenza for Mozart",
+   "summary": "Compose, notate and perform a cadenza for the first movement of a Mozart concerto that left us none by Mozart, such as K. 467.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Compare cadenzas Mozart did write for K. 453 and K. 488",
+      "Chart length, themes used, harmonic path and where the trill lands"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Begin on the six-four chord",
+      "Develop two themes from the movement without a full cadence in a new key",
+      "Stay inside the five-octave keyboard of the time"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Play it for a composer or theorist",
+      "Cut anything that sounds like Liszt by accident",
+      "Engrave a clean copy with fingering"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play it with a second piano or orchestra",
+      "Give a short written defense of three choices to your committee"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "piano",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

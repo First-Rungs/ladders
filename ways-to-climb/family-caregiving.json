@@ -1,0 +1,967 @@
+{
+ "ladder": "family-caregiving",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-family-caregiving-000-1",
+   "name": "Pack a Helper Basket",
+   "summary": "The learner asks an older or unwell relative what they reach for most, then fills a basket with those things and keeps it by their chair. At the end there is a stocked helper basket and a child who can fetch what is missing when asked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out what is hard to reach",
+     "do": [
+      "Ask your relative which things they need often, like water, glasses, a blanket or the phone",
+      "Ask them what is harder to do than it used to be, like getting up or bending down",
+      "Tell a grown-up one thing your relative finds harder now"
+     ]
+    },
+    {
+     "name": "Pack the basket",
+     "do": [
+      "Find a sturdy basket or box with a grown-up",
+      "Put in a water bottle, a soft blanket, tissues and a spot for glasses",
+      "Draw a little picture label for each thing so anyone can find it"
+     ]
+    },
+    {
+     "name": "Be the fetcher for an afternoon",
+     "do": [
+      "Set the basket next to your relative's chair",
+      "When they ask for something, bring it to them and put it in their hand",
+      "Show a grown-up how you refill the basket when the water runs out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 0,
+     "can_dos": [
+      "family-caregiving-00-hands-1",
+      "family-caregiving-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-000-2",
+   "name": "Run and Get a Grown-Up",
+   "summary": "The learner learns the three times they must stop what they are doing and fetch an adult right away: someone falls, someone cannot be woken, or someone says they are hurt. They practice it as a game until they can show it without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three signs",
+     "do": [
+      "Say the three signs with a grown-up: someone falls, someone will not wake up, someone says they are hurt",
+      "Draw one picture for each sign",
+      "Say what you do for all three: run and get a grown-up, right now"
+     ]
+    },
+    {
+     "name": "Practice with pretend",
+     "do": [
+      "Let a family member pretend to trip on a soft rug while you play nearby",
+      "Stop playing, run to the nearest grown-up and say what happened in one sentence",
+      "Try it again with the other two signs"
+     ]
+    },
+    {
+     "name": "Show the drill",
+     "do": [
+      "Tell your grown-up where the adults usually are at home and on a visit to a relative",
+      "Do the drill once more in front of the family without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 0,
+     "can_dos": [
+      "family-caregiving-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-000-3",
+   "name": "Sit-Down Story Time",
+   "summary": "Once a week for a few weeks, the learner sits with an older relative, asks one gentle question and listens until the answer is done. They keep a small notebook of every sit-down and one thing they heard.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready to listen",
+     "do": [
+      "Pick a day each week with a grown-up for your sit-down",
+      "Practice with a parent: they talk slowly and you wait, quiet, until they stop",
+      "Choose three easy questions, like what was your favorite game when you were little"
+     ]
+    },
+    {
+     "name": "Do the weekly sit-down",
+     "do": [
+      "Sit next to your relative and ask one question in a soft voice",
+      "Wait until they finish, even if it takes a long time, before you speak",
+      "After each sit-down, draw or write one thing you heard in your notebook"
+     ]
+    },
+    {
+     "name": "Share what you heard",
+     "do": [
+      "Draw one thing your relative told you",
+      "Show the drawing to your relative and tell them what you remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 0,
+     "can_dos": [
+      "family-caregiving-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-000-4",
+   "name": "What Got Harder Visit",
+   "summary": "On a visit to a grandparent or older relative, the learner quietly watches for one thing that seems harder for them now, like stairs, hearing or remembering names. Afterwards they draw it and, with a parent, one small way the family could help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn to notice kindly",
+     "do": [
+      "Talk with a parent about things that can get harder as people get older, like stairs, hearing and names",
+      "Agree that you notice quietly and never point it out to the person in a way that embarrasses them"
+     ]
+    },
+    {
+     "name": "Visit and watch",
+     "do": [
+      "Spend the visit with your relative and sit with them for part of it",
+      "Notice one thing they find harder than before",
+      "Notice one thing they are still really good at"
+     ]
+    },
+    {
+     "name": "Draw one way to help",
+     "do": [
+      "Tell a parent the one harder thing you noticed",
+      "Draw a picture of you helping with it, like speaking louder or carrying a bag up the stairs",
+      "Explain your drawing to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 0,
+     "can_dos": [
+      "family-caregiving-00-head-1",
+      "family-caregiving-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-010-1",
+   "name": "Our Weekly Grandparent Call",
+   "summary": "For a whole season the learner calls or visits an older relative at the same time every week, with a question or two ready. A call log shows every week kept, including the hard ones.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the schedule",
+     "do": [
+      "Agree a day and time each week with your relative and a parent",
+      "Make a call log with a line for every week of the season"
+     ]
+    },
+    {
+     "name": "Build a question jar",
+     "do": [
+      "Write twenty easy questions on slips, like what was your first job",
+      "Plan what to say if they tell a story you have heard before, like tell me again how it ended",
+      "Plan what to do if they are grumpy, like keep it short and kind and call again next week"
+     ]
+    },
+    {
+     "name": "Keep every call",
+     "do": [
+      "Make the call or visit each week, even when you would rather play",
+      "Write one thing you learned in the log after each one",
+      "If a week is missed, make it up within two days"
+     ]
+    },
+    {
+     "name": "Show the season's log",
+     "do": [
+      "Count the weeks kept and read your favorite answers to a parent",
+      "Tell your parent about one hard call and how you handled it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 10,
+     "can_dos": [
+      "family-caregiving-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-010-2",
+   "name": "Clear the Path Crew",
+   "summary": "Before and during a visit from a relative who needs care, the learner takes on the household jobs the adult in charge gives them: clearing walkways, setting the table, carrying light things. The family ends with a job card the learner can run on every visit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask for the job list",
+     "do": [
+      "Ask the adult in charge which jobs would help most when your relative visits",
+      "Ask which jobs are adults only, like lifting your relative or moving heavy furniture"
+     ]
+    },
+    {
+     "name": "Clear the way",
+     "do": [
+      "Pick up shoes, bags and toys from the path between the door, the chair, the table and the bathroom",
+      "Set the table with things in easy reach of your relative's seat"
+     ]
+    },
+    {
+     "name": "Help through the visit",
+     "do": [
+      "Carry light things for your relative, like a coat, a plate or a cup",
+      "Ask the adult in charge what to do next instead of waiting to be told",
+      "Clear the table afterwards"
+     ]
+    },
+    {
+     "name": "Write the job card",
+     "do": [
+      "Write a short list of your visit jobs in order",
+      "Run the list on the next visit and show the adult in charge you did every job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 10,
+     "can_dos": [
+      "family-caregiving-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-010-3",
+   "name": "How to Help Grandpa Card",
+   "summary": "The learner learns what one relative's condition, such as hearing loss, a healing hip or memory loss, makes harder, and makes a small fold-out card that explains it in simple words with one thing that helps. Cousins and visitors get a copy.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn about the condition",
+     "do": [
+      "Ask your relative if it is okay to make the card and who may see it, and stop if they say no.",
+      "Ask a parent, and your relative if they are happy to talk about it, what the condition makes harder",
+      "Read a library book or leaflet for children about it with a parent",
+      "Write down three things it makes harder"
+     ]
+    },
+    {
+     "name": "Find one thing that helps",
+     "do": [
+      "Choose one thing that helps, like facing someone with hearing loss when you talk",
+      "Try it on your next visit and notice if it worked"
+     ]
+    },
+    {
+     "name": "Make and teach the card",
+     "do": [
+      "Make a fold-out card with what is harder and the one thing that helps, in words a younger cousin could read",
+      "Ask your relative or a parent to check it is right and kind",
+      "Explain the card out loud to a cousin or visitor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 10,
+     "can_dos": [
+      "family-caregiving-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-2",
+   "name": "Pack a Visit Kit",
+   "summary": "The learner plans and packs a companion visit kit for an older relative: a game they can both play, something to read aloud and a few family photos. Then they run a planned visit with it while an adult stays close by.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what they enjoy",
+     "do": [
+      "Ask your relative or a parent which games, stories and topics your relative likes",
+      "Check whether they hear or see less well, and plan to face them, speak clearly and keep the room quiet"
+     ]
+    },
+    {
+     "name": "Build the kit",
+     "do": [
+      "Choose a simple game with big pieces or large cards",
+      "Pick a short story or poem to read aloud and practice reading it slowly",
+      "Add a few family photos to ask about"
+     ]
+    },
+    {
+     "name": "Run the visit",
+     "do": [
+      "Turn off the television or music before you start",
+      "Play, read and look at photos for about an hour while an adult stays close by",
+      "Afterwards, tell the adult what worked and what you would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-hands-1",
+      "family-caregiving-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-5",
+   "name": "Ask Before You Help",
+   "summary": "The learner learns that good help leaves the person in charge: ask first, offer choices, and let them do what they can. They practice with role-play, then keep a short record of real moments on visits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn why it matters",
+     "do": [
+      "Talk with a parent about how it feels when someone does things for you that you can do yourself",
+      "Write three helping phrases, like would you like a hand, or which one do you want"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Take turns playing a grandparent buttoning a coat slowly while the other offers help",
+      "Try once grabbing to help and once asking first, then talk about the difference"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try it on real visits",
+     "do": [
+      "On two or more visits, ask before you help every time",
+      "Write down each time your relative chose to do it themselves",
+      "Tell a parent about one moment and what you learned from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-000-6",
+   "name": "Two Things, Say Them Back",
+   "summary": "Play a fetching game with a relative and bring just the two things they asked for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Put soft or light things low and in plain sight, such as a blanket, glasses in a case, a book and a lidded cup of water",
+      "Clear the path"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Listen and say",
+     "do": [
+      "Wait until your relative finishes talking",
+      "Say both things back",
+      "Ask where if you forgot"
+     ]
+    },
+    {
+     "name": "Bring it",
+     "do": [
+      "Walk with one thing at a time",
+      "Put it where their hand can reach",
+      "Ask is this the right one, and sit with them for a minute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 0,
+     "can_dos": [
+      "family-caregiving-00-hands-1",
+      "family-caregiving-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-6",
+   "name": "Quiet Room, Face Me",
+   "summary": "Test four ways of talking to someone with hearing or vision loss and keep the ones that truly help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try the change",
+     "do": [
+      "With a grown-up, listen through earmuffs while the TV plays",
+      "Read a menu through wax paper",
+      "Notice what makes you tired or cross"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Read ten short sentences from behind, from the side, with noise and face to face in good light",
+      "Have the listener repeat each one",
+      "Count the right answers"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Say your name as you come in",
+      "Speak clearly without shouting",
+      "Ask your relative which side, seat and light they like best, and write their answer down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-head-1",
+      "family-caregiving-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-7",
+   "name": "Photo Story With Their Words",
+   "summary": "Spend a planned visit turning six old photographs into a small book told in your relative's own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask your relative if they would like to do it",
+      "Choose a good time of day",
+      "Have an adult stay close by"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Show one photo at a time",
+      "Ask what is happening here instead of do you remember",
+      "Write or record only what they agree to"
+     ]
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Put one photo and one large-print caption on each page",
+      "Read it back and let them change anything",
+      "Ask where the book should live and who may see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-hands-1",
+      "family-caregiving-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-8",
+   "name": "Night Path Trip Check",
+   "summary": "Check the path from bed to bathroom in dim light and fix or report every trip hazard you find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get a yes",
+     "do": [
+      "Ask the person who lives there",
+      "Walk the path in daylight first with an adult",
+      "Bring a flashlight, tape measure and list"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look for loose rugs, cords, wet floor, clutter, missing rails and dark switches",
+      "Measure the narrowest spot and ask whether their walker fits",
+      "Note slippers without backs"
+     ]
+    },
+    {
+     "name": "Fix or report",
+     "do": [
+      "Clear light clutter only if they agree on where it goes",
+      "Give rails, wiring and repairs to an adult",
+      "Walk it again after dark with an adult, then turn the lights on and show the person who lives there what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-hands-2",
+      "family-caregiving-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-020-9",
+   "name": "Large-Print Rummy Rebuild",
+   "summary": "Remake a favorite card or board game so an older player can see it, hold it and win it fairly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch first",
+     "do": [
+      "Play one round and notice small print, glare, slippery cards or rules shouted over noise",
+      "Ask what bothers them",
+      "Leave alone what works"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Write numbers at least an inch tall in black on white",
+      "Make a folded-card holder, or a wooden one with a grown-up doing the cutting",
+      "Keep the real rules and take away any time limit"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Use a quiet room and good light",
+      "Let them deal and keep score if they want",
+      "Change one more thing and play again next visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 20,
+     "can_dos": [
+      "family-caregiving-20-head-1",
+      "family-caregiving-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-6",
+   "name": "Program Match for One Community",
+   "summary": "Recommend one caregiver program for a community after comparing evidence, fit and the burden of running it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define need",
+     "do": [
+      "Use local data and interviews to describe conditions, distance, languages, work and culture",
+      "Separate the loudest request from the most common one"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Pull four programs from a national aging list of evidence-based programs and the Best Practice Caregiving database",
+      "Chart outcomes, population, delivery, leader training, licenses and fidelity demands"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Choose one and say who will still be left out",
+      "Add a phone or home option if evidence supports it",
+      "Have caregivers and a funder question the choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-7",
+   "name": "Dropouts Belong in the Report",
+   "summary": "Build an outcome report that counts everyone who enrolled, including people who left early or got no better.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set measures",
+     "do": [
+      "Define enrolled, started, attended and completed",
+      "Use the program's tested strain or confidence scale",
+      "Protect identity in small groups"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Show starting and final scores with the number missing",
+      "Compare finishers with those who left",
+      "Give a change with its uncertainty instead of only a percent satisfied"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put one page before the class leaders",
+      "Ask what explains the pattern",
+      "State one decision to keep, change or stop and when you will check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-8",
+   "name": "Coach a Leader to Standard",
+   "summary": "Coach a newer class leader through four observed sessions until the program's fidelity checklist is met.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Teach the checklist and agree on how you will signal help",
+      "Have the leader choose one goal",
+      "Tell participants why an approved observer is present"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Write exact words and times",
+      "Separate core requirements from your own style",
+      "Give one strength and one change the same day"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Watch the changed skill in the next session",
+      "Have a second observer score the last one",
+      "Record readiness, further coaching or removal from leading, with reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-9",
+   "name": "Working Caregivers at the Table",
+   "summary": "Give an employer, clinic or public agency accurate evidence and one change that would help its family caregivers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn what the group can decide",
+      "Gather national and local figures with dates",
+      "Get permission for one caregiver story and remove identifying facts"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Explain in five minutes what caregivers do and what it costs in time, health or work",
+      "Describe Family and Medical Leave Act limits accurately",
+      "Ask for one practical change"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Send sources and a sample policy",
+      "Correct anything you overstated",
+      "Ask for a decision date and report the answer to the caregivers you spoke for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-10",
+   "name": "Clinic Referral That Comes Back",
+   "summary": "Build a referral path in which a clinic learns whether a strained caregiver truly got help.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Follow a caregiver from question to consent, call and first class",
+      "List who owns each step",
+      "Count the current losses"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Agree on a short consent form, contact deadline and return message",
+      "Share only what privacy rules allow",
+      "Include a path for urgent danger"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run it with a small group for eight weeks",
+      "Compare referred, reached, enrolled and helped",
+      "Have clinic staff and caregivers remove one unnecessary step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-hands-1",
+      "family-caregiving-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-090-11",
+   "name": "Class Leader Readiness File",
+   "summary": "Create an auditable file and decision process that keeps unready leaders from being sent into a caregiver class.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the gate",
+     "do": [
+      "List certification, background check, training, observation, confidentiality and reporting requirements",
+      "Name who may approve",
+      "Add expiry dates"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Audit every current leader",
+      "Correct gaps before the next class",
+      "Look for people overloaded or teaching alone against program rules"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Pair each gap with training and a date",
+      "Plan backups for illness",
+      "Have the program supervisor pull three files at random and confirm every decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 90,
+     "can_dos": [
+      "family-caregiving-90-hands-1",
+      "family-caregiving-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-100-6",
+   "name": "Break the Care Chatbot First",
+   "summary": "Write AI rules for a caregiving program after testing a tool against questions that could harm someone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "List allowed, supervised and banned uses",
+      "Ban private health details unless the organization has approved the protections",
+      "Keep diagnosis, medicine and care decisions with clinicians and people"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use invented cases about falls, new confusion, missed doses, abuse and grief",
+      "Have a nurse and social worker compare every answer with clinical sources",
+      "Record wrong, missing and overconfident advice"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Name who approves, watches and shuts it off",
+      "Give staff a way to report errors",
+      "Train them with the failures you found and retest after every major change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 100,
+     "can_dos": [
+      "family-caregiving-100-head-2",
+      "family-caregiving-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-100-7",
+   "name": "Adapt It Without Breaking It",
+   "summary": "Adapt an evidence-based caregiver program for a group it was not built for and preserve the parts that make it work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the core",
+     "do": [
+      "Study the theory, trials and developer rules",
+      "Get permission from the program owner",
+      "Interview caregivers and leaders from the new community about fit"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "Record each change, reason and effect on core content using a published adaptation framework",
+      "Pay attention to meaning, not only translation",
+      "Have community advisers and the developer review it"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Define feasibility, fidelity and harm limits",
+      "Test with a small approved group",
+      "Publish what changed, what stayed and whether a full trial is justified"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 100,
+     "can_dos": [
+      "family-caregiving-100-head-1",
+      "family-caregiving-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-caregiving-100-8",
+   "name": "Wait-List Evaluation, Fully Reported",
+   "summary": "Evaluate a caregiver initiative against people waiting for it and present the result whichever way it falls.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Work with an evaluator",
+      "Settle the main outcome, sample size, consent and ethics review first",
+      "Give people on the wait list information and urgent help from the start"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Assign places by a fair method",
+      "Track attendance, fidelity and missing data in both groups",
+      "Keep outcome collectors unaware of the group where possible"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Analyze everyone in the group they were assigned to",
+      "Report effect, uncertainty, cost and harms",
+      "Present it to caregivers and peers and submit the full result for review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-caregiving",
+     "rung": 100,
+     "can_dos": [
+      "family-caregiving-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

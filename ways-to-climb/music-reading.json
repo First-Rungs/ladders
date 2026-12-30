@@ -1,0 +1,610 @@
+{
+ "ladder": "music-reading",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-music-reading-keys-time-and-markings-5",
+   "name": "Look It Up Notebook",
+   "summary": "The reader builds a personal guide to music markings they've met.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and look up",
+     "do": [
+      "Write each unknown word or sign",
+      "Use a trusted music source"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Try each on one line",
+      "Let someone hear the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "keys-time-and-markings",
+     "can_dos": [
+      "music-reading-3-heart-1",
+      "music-reading-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-sight-reading-5",
+   "name": "Thirty Second Scan",
+   "summary": "The reader learns to find trouble in a piece before playing one note.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scan and play",
+     "do": [
+      "Name key, time, highest note and hardest rhythm",
+      "Go slowly without stopping"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "See if you predicted the hard spot",
+      "Do a new line each day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "sight-reading",
+     "can_dos": [
+      "music-reading-4-head-1",
+      "music-reading-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-beat-and-rhythm-2",
+   "name": "Steady Beat Walk",
+   "summary": "A learner and an adult take a walk on a nearby path with three songs of different speeds, and the learner steps exactly on the beat of each. The adult pauses the music now and then, and the learner keeps the same steps going until it comes back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the beat",
+     "do": [
+      "Choose one slow song, one medium song and one fast song the family already has",
+      "Tap the beat of each on your knees at home until the taps are even",
+      "Say which song has the fastest beat and which has the slowest"
+     ]
+    },
+    {
+     "name": "Walk the beat",
+     "do": [
+      "On a path away from traffic, with your grown-up playing the music from a phone speaker and no earbuds, step once for every beat of the slow song",
+      "Do the same for the medium and the fast song, changing your step speed to match",
+      "Keep stepping at the same speed each time the adult pauses the music for a few beats"
+     ]
+    },
+    {
+     "name": "The pause test",
+     "do": [
+      "Ask someone to play a song and pause it three times without warning",
+      "Keep your steps or taps going through each pause",
+      "Check together whether you were still on the beat when the music came back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "beat-and-rhythm",
+     "can_dos": [
+      "music-reading-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-beat-and-rhythm-3",
+   "name": "Count the Rests Pact",
+   "summary": "Every day for two weeks the family claps one written four-bar rhythm together after a meal, with the learner counting aloud as leader. Any rhythm that goes wrong is clapped again at half speed before it is sped up, and the learner keeps a page of every rhythm done.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Pick the meal after which the family will clap each day",
+      "Write the first three rhythms on a page, four bars each, with at least one rest in every rhythm",
+      "Agree the rule that a missed rhythm is tried again slowly, never faster"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "A rhythm a day",
+     "do": [
+      "Count the family in and lead the day's rhythm, counting every beat aloud",
+      "Say the number quietly through each rest instead of jumping ahead",
+      "If it falls apart, clap it at half speed, then once more at full speed",
+      "Write a new rhythm for tomorrow in 2/4, 3/4 or 4/4"
+     ]
+    },
+    {
+     "name": "Lead the hardest one",
+     "do": [
+      "Choose the rhythm from the page that went wrong most often",
+      "Clap and count it alone in front of the family without stopping",
+      "Point to the rests and show how you counted through them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "beat-and-rhythm",
+     "can_dos": [
+      "music-reading-1-heart-1",
+      "music-reading-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-beat-and-rhythm-4",
+   "name": "Bar Line Detective",
+   "summary": "A learner borrows a beginner songbook from a library and works through three levels, finding real pieces in 2/4, 3/4 and 4/4 and checking that every bar holds the right number of beats. At the end the learner can open any simple piece and explain its bar lines, double bar line and time signature to someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Level one, four beats",
+     "do": [
+      "Borrow a beginner songbook from a library or a music teacher",
+      "Find a piece with 4/4 at the start and point to the bar lines and the double bar line at the end",
+      "Add up the notes and rests in five bars and check each comes to four beats"
+     ]
+    },
+    {
+     "name": "Levels two and three",
+     "do": [
+      "Find a piece in 3/4 and a piece in 2/4",
+      "Count five bars of each and check they hold three beats and two beats",
+      "Copy one bar of each onto paper and write the count under every note and rest"
+     ]
+    },
+    {
+     "name": "Explain a new page",
+     "do": [
+      "Let someone open the book to a simple piece you have not studied",
+      "Tell them what the top number of the time signature means for this piece",
+      "Show them a bar line and the double bar line and say what each tells the reader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "beat-and-rhythm",
+     "can_dos": [
+      "music-reading-1-head-2",
+      "music-reading-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-notes-on-the-staff-1",
+   "name": "Giant Floor Staff",
+   "summary": "A learner marks a giant five-line staff on the floor with tape, or with chalk on a patio or yard path away from any driveway or road, adds a treble clef and later a bass clef, and jumps to each note as it is called. At the end the learner can land on any line or space in either clef and find middle C on both.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the staff",
+     "do": [
+      "Keep a grown-up nearby",
+      "Clear a space of toys and cables, then mark five long, evenly spaced lines with painter's tape indoors or chalk on a patio or yard path away from the driveway",
+      "Draw a big treble clef on paper and tape it flat at the left end",
+      "Make a short extra line on a strip of card for middle C"
+     ]
+    },
+    {
+     "name": "Jump both clefs",
+     "do": [
+      "In bare feet or grippy shoes, not socks, step up the treble staff line, space, line, space, saying each letter name",
+      "Swap in a bass clef drawing, taped flat, and step up the staff again with the bass names",
+      "Tape the middle C strip flat where it belongs for each clef, or chalk it in if you are outdoors"
+     ]
+    },
+    {
+     "name": "The call-out game",
+     "do": [
+      "Have someone call ten notes in the treble clef and jump to each one",
+      "Do ten more in the bass clef",
+      "Swap roles and check the caller's jumps, saying what each note really is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "notes-on-the-staff",
+     "can_dos": [
+      "music-reading-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-notes-on-the-staff-3",
+   "name": "Five Minutes of Note Reading",
+   "summary": "For a few weeks a child reads note names from real printed music for about five minutes on most days, with no letters penciled in, and writes a line in a notebook each time about which notes were slow to come. At the end the learner reads a line of a new piece aloud by note name for the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the reading",
+     "do": [
+      "Pick the time of day and the spot for five minutes of note reading",
+      "Gather a few pages of simple music and rub out any letter names written above the notes",
+      "Start a small notebook for the notes you find slow to name"
+     ]
+    },
+    {
+     "name": "Read most days",
+     "do": [
+      "Set a timer for five minutes and say the note names along one line of music",
+      "When stuck, work the note out from the clef instead of writing the letter in",
+      "Write down the one or two notes that were slowest today, and after a missed day just start again the next day"
+     ]
+    },
+    {
+     "name": "Read a new line",
+     "do": [
+      "Ask a family member to choose a line of music you have not practiced",
+      "Say every note name in order while they follow with a finger",
+      "Look back through your notebook and say which notes are now quick that were slow at the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "notes-on-the-staff",
+     "can_dos": [
+      "music-reading-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-notes-on-the-staff-4",
+   "name": "Melody Shape Hunt",
+   "summary": "A learner visits a library or a music shop shelf, picks three short tunes from songbooks and tracks how each melody moves, marking every step, skip and repeat on a copy. Back home the learner sings or plays the first notes of each so the pitch goes the right way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "The hunt",
+     "do": [
+      "Go with a grown-up to a library and find the shelf of songbooks or beginner music",
+      "Choose three short tunes whose notes mostly sit on the staff",
+      "Borrow the books or copy the first four bars of each tune by hand"
+     ]
+    },
+    {
+     "name": "Mark the moves",
+     "do": [
+      "Between each pair of notes write S for step, K for skip or R for repeat",
+      "Draw an arrow up or down over every step and skip",
+      "Say which tune moves mostly by step and which has the biggest skip"
+     ]
+    },
+    {
+     "name": "Make it sound",
+     "do": [
+      "Sing or play the first five notes of each tune slowly, following your arrows",
+      "Ask a listener to point up or down for each move they hear and compare with the page",
+      "Fix any move that went the wrong way and try that tune once more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "notes-on-the-staff",
+     "can_dos": [
+      "music-reading-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "music-composition",
+     "rung": 15,
+     "can_dos": [
+      "music-composition-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-notes-on-the-staff-5",
+   "name": "Sharp Flat Natural Board Game",
+   "summary": "In one weekend a child invents a board game where the track is made of bars of music and players draw sharp, flat and natural cards that change a note until the next bar line. The family plays it, and the learner is the referee who explains every ruling.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the signs",
+     "do": [
+      "Read in a library book about music what a sharp, a flat and a natural each do to a note",
+      "Find out how long an accidental lasts in a bar and what cancels it",
+      "Write the three rules in your own words on one card"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Draw a track on card with bar lines every few squares",
+      "Make a stack of sharp, flat and natural cards",
+      "Write rules so a card's effect ends when a player crosses a bar line",
+      "Play a test round alone and fix any rule that does not work"
+     ]
+    },
+    {
+     "name": "Referee a family game",
+     "do": [
+      "Teach the family the rules before starting",
+      "During play, say aloud what each card does to the note and when it stops",
+      "After the game, answer one question from a player about accidentals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "notes-on-the-staff",
+     "can_dos": [
+      "music-reading-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-keys-time-and-markings-2",
+   "name": "A Marking a Day",
+   "summary": "For three weeks a child takes one marking a day from real music, such as forte, crescendo, Andante, ritardando, staccato or a tie, looks it up in a music dictionary instead of guessing, and shows how it changes the sound by singing, clapping or playing. At the end the learner has a hand-made glossary of about fifteen markings with an example of each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the glossary",
+     "do": [
+      "Get a notebook and give each page one marking, with space for its meaning and an example",
+      "Find a music dictionary in a library, or a music teacher's reference book",
+      "Agree with a parent the time each day for the marking"
+     ]
+    },
+    {
+     "name": "One marking a day",
+     "do": [
+      "Find a marking in a piece of music and copy it with the bar around it",
+      "Look it up and write what it means in your own words, never guessing",
+      "Sing, clap or play the bar twice, once without the marking and once with it",
+      "When two books say different things, write both and ask a music teacher"
+     ]
+    },
+    {
+     "name": "Teach three",
+     "do": [
+      "Pick one dynamic, one tempo word and one articulation from your glossary",
+      "Show the family each one in sound, first without and then with the marking",
+      "Let them ask you about any other marking in the glossary and answer from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "keys-time-and-markings",
+     "can_dos": [
+      "music-reading-3-head-2",
+      "music-reading-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-keys-time-and-markings-3",
+   "name": "Follow the Road Map Live",
+   "summary": "A learner and a parent go to a free open rehearsal or concert of a school band, a community choir or an orchestra, arranged ahead, and the learner follows a copy of one piece with repeats, first and second endings and a D.C. or D.S. al Fine. Back home the learner draws the piece's road map and traces it bar by bar for someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange the visit",
+     "do": [
+      "Find a free school or community concert or an open rehearsal, and ask the leader if the learner may follow a copy of one piece",
+      "Agree that the learner stays with the parent in the audience seats the whole time"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Study the road map",
+     "do": [
+      "Before the day, find every repeat sign, first and second ending, D.C., D.S. and Fine in the piece",
+      "Number the bars in the order they will be played",
+      "Mark each dynamic and tempo word you can see and say what it will sound like"
+     ]
+    },
+    {
+     "name": "Follow it live",
+     "do": [
+      "Sit with your parent and follow the copy with a finger as the music is played",
+      "Notice whether each repeat and ending happens where you expected",
+      "Mark any place you got lost and work out why"
+     ]
+    },
+    {
+     "name": "Trace it at home",
+     "do": [
+      "Draw the piece as a road map with arrows for each repeat and jump",
+      "Point to each bar in the order it is played while someone hums or plays it",
+      "Explain to them what D.C. or D.S. al Fine told the players to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "keys-time-and-markings",
+     "can_dos": [
+      "music-reading-3-hands-2",
+      "music-reading-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-sight-reading-6",
+   "name": "Surprise Sharps Hunt",
+   "summary": "Practice finding key changes, accidentals, leaps and repeated patterns before the first note of eight unseen melodies.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scan",
+     "do": [
+      "Give yourself thirty seconds",
+      "Say key, time, tempo, lowest and highest notes",
+      "Clap the hardest bar and spot one repeated pattern"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set a slow steady click",
+      "Silently name every accidental and leap",
+      "Place your hand or hear the first pitch"
+     ]
+    },
+    {
+     "name": "Play once",
+     "do": [
+      "Do not stop or go back",
+      "Circle after the run what you missed",
+      "Score notes and rhythm separately"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "On the last two, let a mentor choose the tempo",
+      "Get at least nine of ten notes and all bar beats",
+      "Say what your scan caught"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "sight-reading",
+     "can_dos": [
+      "music-reading-4-head-1",
+      "music-reading-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-sight-reading-7",
+   "name": "Write the Song You Can Hum",
+   "summary": "Notate an eight-bar tune you know well so another musician can play it without hearing you first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hum it into a recorder",
+      "Tap the beat",
+      "Decide where bar one begins and whether it starts with a pickup"
+     ]
+    },
+    {
+     "name": "Pitch",
+     "do": [
+      "Find the home note",
+      "Place each step and leap on the staff",
+      "Choose the clearest key and clef for the reader"
+     ]
+    },
+    {
+     "name": "Rhythm",
+     "do": [
+      "Count every bar",
+      "Group beams by beat",
+      "Put stems the right way, bar lines, rests, dynamics and tempo"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give only the page to another reader",
+      "Mark where their tune differs",
+      "Correct notation, not their guess, until the song returns"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "sight-reading",
+     "can_dos": [
+      "music-reading-4-hands-2",
+      "music-reading-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-music-reading-sight-reading-8",
+   "name": "Scan Against the Printed Bach",
+   "summary": "Run one public-domain page through score software and find every wrong note, rhythm and marking before it is performed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Source",
+     "do": [
+      "Choose a Bach or other public-domain work from a library edition",
+      "Note composer, editor, publisher and what may still be protected in a new edition"
+     ]
+    },
+    {
+     "name": "Scan",
+     "do": [
+      "With a parent's permission for any tool, keep the original beside the output",
+      "Count bars before looking at notes"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check clefs, key, time, accidentals, ties, dots, repeats and dynamics",
+      "Play both versions slowly and use your ear on suspicious chords"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Correct the file",
+      "Have a second reader find any planted or missed error",
+      "Add source and edition credit to the final page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "music-reading",
+     "rung": "sight-reading",
+     "can_dos": [
+      "music-reading-4-hands-3",
+      "music-reading-4-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

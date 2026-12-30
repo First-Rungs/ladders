@@ -1,0 +1,725 @@
+{
+ "ladder": "photo-editing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-photo-editing-first-edits-5",
+   "name": "Who Took This",
+   "summary": "The editor credits photographers and never claims someone else's picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and find",
+     "do": [
+      "Choose ten shared or printed photos",
+      "Write who took each, if known"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Fix one of your own",
+      "Show before and after with your name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "first-edits",
+     "can_dos": [
+      "photo-editing-1-heart-1",
+      "photo-editing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-honest-edits-and-ai-5",
+   "name": "The Edit I Won't Make",
+   "summary": "The editor practices refusing a change that would mislead.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and practice",
+     "do": [
+      "Find a news group's photo rules",
+      "Answer four pushy pretend requests"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Suggest an honest edit instead",
+      "Explain the line you won't cross"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "honest-edits-and-ai",
+     "can_dos": [
+      "photo-editing-5-heart-1",
+      "photo-editing-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-light-and-color-4",
+   "name": "Two Places, Every Photo",
+   "summary": "The editor sets up a simple backup and proves it works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort and copy",
+     "do": [
+      "Make folders by date and subject",
+      "Keep originals in two places"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Find and open five from the backup",
+      "Set a regular day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "light-and-color",
+     "can_dos": [
+      "photo-editing-2-hands-3",
+      "photo-editing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-light-and-color-5",
+   "name": "Hold the Highlights",
+   "summary": "The editor brings back detail in bright and dark parts without a fake look.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and edit",
+     "do": [
+      "Pick three hard photos",
+      "Watch the graph as you change each slider"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Show the original beside it",
+      "Undo anything overdone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "light-and-color",
+     "can_dos": [
+      "photo-editing-2-hands-1",
+      "photo-editing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-light-and-color-1",
+   "name": "Histogram Reading Drills",
+   "summary": "The learner shoots four problem photos on purpose (too dark, too bright, flat, and one with blown-out sky), learns what each looks like on the histogram, and repairs them with exposure, contrast, highlights and shadows. It ends with the learner reading the histograms of photos they have never seen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Shoot four problems",
+     "do": [
+      "Photograph the same scene too dark, too bright, and on a gray day so it looks flat",
+      "Photograph a scene with bright sky and deep shade in the same frame, keeping the sun behind you and never pointing the camera at it",
+      "Copy the four photos into a folder named for this drill and leave those files untouched"
+     ]
+    },
+    {
+     "name": "Read each histogram",
+     "do": [
+      "Open each photo in a free editor that shows a histogram and sketch the shape of the graph",
+      "Label each sketch: bunched left, bunched right, squeezed in the middle, or cut off at an end",
+      "Find the parts of the photo with no detail left that match a graph cut off at the end"
+     ]
+    },
+    {
+     "name": "Repair with four sliders",
+     "do": [
+      "On a copy of each photo, set exposure and contrast while watching the histogram move",
+      "Pull highlights down and lift shadows on the sky-and-shade photo until both show detail",
+      "Stop when the graph reaches toward both ends without piling up against either one"
+     ]
+    },
+    {
+     "name": "Read strangers cold",
+     "do": [
+      "Ask a parent to pick five photos you have not seen and show you only their histograms",
+      "Say for each whether it is too dark, too bright, flat, or has lost detail at one end",
+      "Look at the photos to check, then show your four repairs beside their untouched files"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "light-and-color",
+     "can_dos": [
+      "photo-editing-2-head-1",
+      "photo-editing-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-light-and-color-2",
+   "name": "White Shirt Color Test",
+   "summary": "In one weekend the learner photographs the same white shirt in open shade, in sunshine and under indoor bulbs, lines the photos up to see the color casts, and removes each cast using the shirt as the guide. It ends with a three-row chart and a short explanation of what white balance does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shoot three lights",
+     "do": [
+      "Photograph a white shirt or a sheet of white paper outdoors in open shade",
+      "Photograph the same thing in direct sunshine and again indoors under a bulb at night",
+      "Save the three photos in a folder and do not change those files"
+     ]
+    },
+    {
+     "name": "Remove each cast",
+     "do": [
+      "Put the three photos side by side and say which white looks blue and which looks orange",
+      "On a copy of each, use the neutral-point picker on the shirt or move the white balance sliders until the white looks white",
+      "Check that other colors in the photo now look right too, and undo if they look worse"
+     ]
+    },
+    {
+     "name": "Explain the chart",
+     "do": [
+      "Make a chart with three rows: each untouched photo next to its corrected copy",
+      "Explain to your family why the same shirt changed color in the three kinds of light",
+      "Fix the color cast in one more photo your family picks, using something white or gray in it as the guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "light-and-color",
+     "can_dos": [
+      "photo-editing-2-head-2",
+      "photo-editing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-light-and-color-3",
+   "name": "Fix the Family Favorites",
+   "summary": "The learner collects well-loved photos from relatives that came out too dark, too bright or the wrong color, and repairs a copy of each one while keeping every original safe. Each relative gets their photo back with the original and the repair shown side by side.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the photos",
+     "do": [
+      "Ask three relatives for one or two photos they love that came out too dark, too bright or an odd color",
+      "Ask each person whether you may edit their photo and who may see the result",
+      "Save every photo in a folder called originals and work only on copies"
+     ]
+    },
+    {
+     "name": "Repair light",
+     "do": [
+      "Check each copy's histogram and write down what is wrong with it",
+      "Set exposure, contrast, highlights and shadows until bright and dark areas both show detail",
+      "Keep faces looking like the real people, and pull back any change that goes too far"
+     ]
+    },
+    {
+     "name": "Repair color",
+     "do": [
+      "Find something white or gray in each photo with a color cast",
+      "Use it as the guide for the neutral-point picker or the white balance sliders",
+      "Compare with the original and check skin and clothes look natural"
+     ]
+    },
+    {
+     "name": "Return both versions",
+     "do": [
+      "Show each relative their original and your repair side by side",
+      "Tell them what you changed, and give them whichever version they choose",
+      "Show a parent your originals folder with every untouched file still in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "light-and-color",
+     "can_dos": [
+      "photo-editing-2-hands-1",
+      "photo-editing-2-hands-2",
+      "photo-editing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-1",
+   "name": "Light Just One Part",
+   "summary": "The learner takes one of their own photos with a dark corner or a too-bright patch, brightens or darkens just that part with a brush, mask or selective tool, and blends it so no edge shows. It ends with a before-and-after pair and a short talk on the difference between a whole-photo change and a local one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the problem",
+     "do": [
+      "Pick a photo you took where one part is too dark or too bright and the rest looks right",
+      "Make a copy and keep the first file untouched",
+      "Try fixing it with the whole-photo exposure slider and note what goes wrong elsewhere"
+     ]
+    },
+    {
+     "name": "Paint a local fix",
+     "do": [
+      "Undo, then use a brush, mask or selective tool to change only the problem part",
+      "Soften the brush edge or feather the mask until no line shows",
+      "Zoom to full size and check every edge"
+     ]
+    },
+    {
+     "name": "Show and explain",
+     "do": [
+      "Show the before, the whole-photo try and the local fix side by side",
+      "Explain the difference between a whole-photo change and a local one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-hands-1",
+      "photo-editing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-2",
+   "name": "Dust Spot Clinic",
+   "summary": "For three weeks the learner holds a short weekly clinic on scanned family prints and their own photos, removing dust spots, stray wires and scratches with a healing or clone tool and leaving no smudge or repeated pattern. It ends with a folder of before-and-after pairs that a parent checks at full size.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the patients",
+     "do": [
+      "Ask relatives for scans of prints with dust or scratches, and whether you may repair a copy",
+      "Add three of your own photos with a stray wire, a sign or a speck",
+      "Copy everything into a clinic folder and keep the originals untouched"
+     ]
+    },
+    {
+     "name": "Weekly clinic",
+     "do": [
+      "Once a week for three weeks, repair three photos with the healing or clone tool",
+      "Sample from a different spot each time so no pattern repeats",
+      "Zoom to full size and redo any smudge"
+     ]
+    },
+    {
+     "name": "Show the folder",
+     "do": [
+      "Show a parent the before-and-after pairs at full size",
+      "Return each relative's repaired copy beside their original"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-3",
+   "name": "Red and Green Go Gray",
+   "summary": "The learner photographs a red and a green object of about the same brightness, converts the photo to black and white and watches them merge into one gray, then separates them with the color sliders or a color filter and does the same for sky and cloud. It ends with a small chart explaining how color becomes gray.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shoot the test",
+     "do": [
+      "Set a red and a green object side by side in even light and photograph them",
+      "Photograph a sky with clouds on another day"
+     ]
+    },
+    {
+     "name": "Convert and separate",
+     "do": [
+      "Convert a copy of each photo to black and white with no other change",
+      "Move the red and green sliders, or try a color filter, until the two objects are clearly different grays",
+      "Darken the blue in the sky photo until the clouds stand out"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Make a chart with the color photo, the plain conversion and your fixed version for each test",
+      "Explain why a red and a green of the same brightness merge into one gray"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-head-2",
+      "photo-editing-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-4",
+   "name": "Two Kinds of Undo",
+   "summary": "The learner edits one photo twice, once overwriting the file and once with edit history, layers or masks, then shows a mentor or parent what each way can and cannot get back. It ends with the learner trusted to choose the right way to edit on their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Edit both ways",
+     "do": [
+      "Make two copies of one photo",
+      "On the first, crop and brighten, then save over the file",
+      "On the second, make the same changes using edit history, a layer or a mask"
+     ]
+    },
+    {
+     "name": "Try to get back",
+     "do": [
+      "Close both, reopen them, and try to get back to the first version",
+      "Write down what each could and could not recover"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Show a parent or mentor both files and explain whole-photo versus local changes, and keeping versus overwriting",
+      "Say which way you will use for important photos from now on and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-5",
+   "name": "Keep the Freckles Retouch",
+   "summary": "The learner offers to tidy portraits of relatives who say yes, removing only passing things like a stray hair, a crumb or background clutter, and leaving each person's real features such as scars, freckles, body shape and skin color exactly as they are. Each person sees their photo before and after and decides which to keep.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Ask two or three relatives whether you may retouch a copy of a portrait of them",
+      "Ask each one what, if anything, they would like tidied, and write it down",
+      "Tell them you will not change their face, body or skin"
+     ]
+    },
+    {
+     "name": "Retouch only that",
+     "do": [
+      "Work on a copy and remove only the agreed passing things",
+      "Leave scars, freckles, moles, body shape and skin color untouched",
+      "Zoom to full size and check nothing looks smudged"
+     ]
+    },
+    {
+     "name": "Let them choose",
+     "do": [
+      "Show each person the original and the retouch side by side",
+      "Give them the version they choose and delete the other if they ask",
+      "Share the photo with no one else unless they say yes and a parent agrees"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-heart-1",
+      "photo-editing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-local-edits-and-retouching-6",
+   "name": "Dodge and Burn in Whispers",
+   "summary": "Shape light in five photos with brushes set so low that viewers feel the change but cannot find its edge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Work on a new layer or a tool that keeps history",
+      "Set the brush soft, large and at about ten percent strength"
+     ]
+    },
+    {
+     "name": "Paint",
+     "do": [
+      "Brighten what the eye should reach first",
+      "Darken bright corners that pull it away",
+      "Build in passes, zooming out after each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Flip before and after",
+      "View it small and in black and white",
+      "Undo any halo along hair, hills or roofs"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Do one photo a session",
+      "Show a viewer the finished picture and ask where you painted",
+      "If they can point to it, halve it and try again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "local-edits-and-retouching",
+     "can_dos": [
+      "photo-editing-3-hands-1",
+      "photo-editing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-honest-edits-and-ai-6",
+   "name": "What a News Desk Allows",
+   "summary": "Make a chart of allowed, questionable and forbidden edits for news photos, each tied to a line in a published ethics code.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the visual journalists' code of ethics from a national press photographers' group and one news agency's photo rules",
+      "Copy the lines on altering content"
+     ]
+    },
+    {
+     "name": "Test edits",
+     "do": [
+      "Try crop, exposure, dust removal, color shift, cloning out a person and heavy darkening on your own photo",
+      "Save each version beside the original"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Place each edit under news, portrait and art",
+      "Write why a crop can still mislead",
+      "Mark any where the two codes differ"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have someone argue for one forbidden edit",
+      "Answer from the code",
+      "Write the label that would make it fine as an illustration"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "honest-edits-and-ai",
+     "can_dos": [
+      "photo-editing-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-honest-edits-and-ai-7",
+   "name": "Collage With a Paper Trail",
+   "summary": "Build a composite from three licensed or original images, with a source list that would satisfy each photographer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read licenses",
+     "do": [
+      "Check whether each allows changes, sharing and commercial use",
+      "Note what credit it asks for",
+      "Drop any image with no clear license"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Keep each source on its own named layer with a mask",
+      "Match light direction, grain and shadow softness",
+      "Never flatten the master file"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Write \"composite\" where viewers will see it",
+      "List title, maker, source and license for each part",
+      "Add any AI step"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a mentor pick a layer and find its license from your list",
+      "Fix the first missing link"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "honest-edits-and-ai",
+     "can_dos": [
+      "photo-editing-5-head-2",
+      "photo-editing-5-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-honest-edits-and-ai-9",
+   "name": "Restore One From the Other Place",
+   "summary": "Set up two homes for a whole project's files and prove the backup works by bringing back a photo someone names.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Organize",
+     "do": [
+      "Make folders for originals, edit files and exports",
+      "Rename files by date and number",
+      "Never edit inside the originals folder"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Put the project on a second drive or a parent-approved online store",
+      "Keep one copy away from the main device",
+      "Write the date of the last copy"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have someone pick a photo and move your working copy to another folder",
+      "Restore it from the backup alone",
+      "Open it and check its size and edits"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do it again a week later with an edit file",
+      "Time it",
+      "Fix whatever was missing and show the written routine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "honest-edits-and-ai",
+     "can_dos": [
+      "photo-editing-5-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-editing-honest-edits-and-ai-10",
+   "name": "Grandfather's Torn Portrait, Honestly",
+   "summary": "Restore a damaged family photo on a copy and give it back with a note of every part you had to invent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Capture",
+     "do": [
+      "Scan it at 600 dpi or higher without pressing or cleaning it",
+      "Save the raw scan",
+      "Ask the owner what matters most"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Work on layers",
+      "Heal scratches first",
+      "Rebuild tears from matching areas",
+      "Leave scars, age and expression alone"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Try an AI restoration on another copy",
+      "Compare eyes, mouth and hands with the scan",
+      "Refuse a face that has become someone else"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Print the raw and the restored version together",
+      "Write which areas were rebuilt",
+      "Have a relative who knew the person say whether it is still them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-editing",
+     "rung": "honest-edits-and-ai",
+     "can_dos": [
+      "photo-editing-5-hands-1",
+      "photo-editing-5-hands-2",
+      "photo-editing-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

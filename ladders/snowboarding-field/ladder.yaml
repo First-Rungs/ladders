@@ -3,7 +3,7 @@ name: Snowboarding
 kind: authored
 size: field
 status: draft
-version: 2.0.1
+version: 2.0.2
 icon: snowboarding
 summary: >
   Snowboarding from a first day on the beginner slope, through riding the
@@ -126,16 +126,16 @@ credential_crosswalk:
     rung: 80
     url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
     note: About this rung, for backcountry trips away from help; the First Aid ladder's Wilderness First Aid rung is a prerequisite here.
-  - credential: Children's Specialist 2 (CS 2)
-    issuer: PSIA-AASI
-    rung: 80
-    url: https://thesnowpros.org/get-certified/childrens-specialist/
-    note: About this rung, the same rung as CS2 on Alpine Skiing; it needs Level II and CS 1 (teaching children through the advanced zone and on black terrain; scope unverified at review, name confirmed on the PSIA-AASI course catalog). Proposal until a maintainer confirms.
   - credential: AIARE 2
     issuer: American Institute for Avalanche Research and Education
     rung: 90
     url: https://avtraining.org/aiare-level-2/
     note: An option at this rung for those who travel in the backcountry often; AIARE requires AIARE 1 (or equivalent Level 1 training) and an approved Avalanche Rescue course first, and highly recommends a winter of practical experience after Level 1. The same rung as on Alpine Skiing and as Avalanche Level 2 on Wilderness Skills. Not required at 100. Proposal until a maintainer confirms.
+  - credential: Children's Specialist 2 (CS 2)
+    issuer: PSIA-AASI
+    rung: 90
+    url: https://thesnowpros.org/get-certified/childrens-specialist/
+    note: "About this rung. PSIA-AASI describes it as teaching children through the advanced zone, on black terrain too, which is a can-do here and not at rung 80. It needs Level II and CS 1. Proposal until a maintainer confirms."
   - credential: Certified Snowboard Instructor, Level III
     issuer: PSIA-AASI
     rung: 100
@@ -167,7 +167,7 @@ sources:
   - title: Children's Specialist 1 and 2 (CS 1, CS 2)
     publisher: PSIA-AASI
     url: https://thesnowpros.org/get-certified/childrens-specialist/
-    used_for: teaching children at rungs 70 and 80
+    used_for: teaching children at rungs 70 and 90
   - title: AIARE 1, Avalanche Rescue and AIARE 2
     publisher: American Institute for Avalanche Research and Education
     url: https://avtraining.org/aiare-level-1/

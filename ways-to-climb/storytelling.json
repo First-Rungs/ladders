@@ -1,0 +1,885 @@
+{
+ "ladder": "storytelling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-storytelling-retell-a-tale-1",
+   "name": "Bedtime Tale Swap",
+   "summary": "For four weeks the family swaps roles at bedtime: the learner hears one short folktale each week and tells it back the next night with the book shut, always saying where the story came from. It ends with a tale swap night for someone who has not heard the tale.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the tales",
+     "do": [
+      "Pick four short folktales or fables, from library books or from ones a family member knows by heart",
+      "Write each title on a slip of paper with where it came from: the book, the person who told it or the culture it belongs to"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hear one, tell one",
+     "do": [
+      "Each week, listen to one of the tales told or read to you twice",
+      "The next night, tell it back in your own words with the book shut, keeping what happens in the right order",
+      "Start every telling by saying where the story came from"
+     ]
+    },
+    {
+     "name": "Tale swap night",
+     "do": [
+      "Pick your favorite of the four tales",
+      "Tell it without a book to someone who has not heard it",
+      "Ask your listener to say what happened first, next and last, to check your order was clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "retell-a-tale",
+     "can_dos": [
+      "storytelling-1-hands-1",
+      "storytelling-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "literature",
+     "rung": 10,
+     "can_dos": [
+      "literature-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-retell-a-tale-2",
+   "name": "Story Stones Trail",
+   "summary": "The learner takes a folktale apart into its characters, its problem and its events, draws each one on a smooth stone or a card circle, and lays them out as a trail. It ends with the learner telling the whole tale aloud while walking the trail, book shut.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the tale apart",
+     "do": [
+      "Listen to a short folktale or fable twice",
+      "Name every character and say what the problem in the story is",
+      "Say what happens in order while a grown-up writes your list, or write it yourself"
+     ]
+    },
+    {
+     "name": "Make the stones",
+     "do": [
+      "Draw one picture on a smooth stone or a card circle for each character, for the problem and for each main event",
+      "Lay the stones in a line in story order",
+      "Check your line against the book or with the person who told you the tale, and move any stone that is out of place"
+     ]
+    },
+    {
+     "name": "Tell along the trail",
+     "do": [
+      "Mix up the stones and put them back in order from memory",
+      "Tell the whole tale aloud in your own words as you walk along the line, with the book shut",
+      "Let your listener take one stone away, then say which part of the story is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "retell-a-tale",
+     "can_dos": [
+      "storytelling-1-head-1",
+      "storytelling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-retell-a-tale-4",
+   "name": "A Voice for Every Character",
+   "summary": "In one afternoon the learner takes a fable they already know, invents a voice and a gesture for each character, rehearses and tells it to the family without a book. It ends with a living-room telling where the listeners say which character they could picture best.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the fable and its voices",
+     "do": [
+      "Choose a short fable or folktale with two or three characters that you already know well",
+      "Give each character a voice, such as high, low, slow, squeaky or grumbly",
+      "Give each character one gesture, such as a paw swipe, a stoop or a proud chin"
+     ]
+    },
+    {
+     "name": "Rehearse out loud",
+     "do": [
+      "Tell the tale aloud to a mirror or a soft toy, using the voices",
+      "Try each voice three different ways and keep the one that is easiest to hold",
+      "Check that the events still come in the right order now that the voices are in"
+     ]
+    },
+    {
+     "name": "Tell it to the family",
+     "do": [
+      "Tell the tale to your family without a book",
+      "Use a different voice or gesture every time at least one of the characters speaks",
+      "Ask your listeners which character they could picture best and what made it work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "retell-a-tale",
+     "can_dos": [
+      "storytelling-1-hands-2",
+      "storytelling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-it-alive-1",
+   "name": "The Day It Went Wrong",
+   "summary": "The learner finds a true story from their own life, shapes it out loud into a scene, a moment of trouble and an ending, and never writes it down. It ends with the learner telling it to one listener with nothing in their hands.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find your story",
+     "do": [
+      "List five true moments from your own life when something went wrong, surprised you or scared you a little",
+      "Pick the one with a clear moment of trouble and a clear ending",
+      "Check with a parent that you are happy to share it and that nobody in the story would mind"
+     ]
+    },
+    {
+     "name": "Shape it out loud",
+     "do": [
+      "Say an opening that sets the scene: where you were, when it was and who was there",
+      "Say the moment of trouble in one or two sentences",
+      "Say how it ended and how you felt",
+      "Tell the whole story aloud three times without writing any of it down"
+     ]
+    },
+    {
+     "name": "Tell it without notes",
+     "do": [
+      "Tell the story to one listener with nothing in your hands",
+      "Ask your listener to say back the scene, the trouble and the ending",
+      "Fix any part they could not find and tell it once more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-it-alive-5",
+   "name": "Draw Your Story Score",
+   "summary": "The learner draws a story as a picture strip and marks it like a piece of music, with symbols for slow, fast, pause, loud, quiet and looking up at a listener. It ends with the learner telling the story with the score put away, then pointing to where each tool was used and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice the four tools",
+     "do": [
+      "Listen to a good teller, such as a family member, a librarian at story time or a teller at a community event, and notice pace, pauses, volume and eye contact",
+      "Try each tool on one sentence: say it fast and slow, with a pause, loud and quiet, and looking up at someone",
+      "Say what each tool did to the sentence"
+     ]
+    },
+    {
+     "name": "Draw and mark the score",
+     "do": [
+      "Draw a story you can already tell as a picture strip of six to eight boxes, with no sentences written out",
+      "Invent a symbol for slow, fast, pause, loud, quiet and 'look at a listener', and draw a key",
+      "Mark the strip with your symbols where each one will help the story"
+     ]
+    },
+    {
+     "name": "Tell it and point to each tool",
+     "do": [
+      "Practice the story aloud twice with the score in view",
+      "Put the score away and tell the story to two or three listeners",
+      "Get the score back out, point to where you used pace, a pause, volume and eye contact, and explain how each kept people listening"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-1",
+   "name": "One Tale Three Ways",
+   "summary": "The learner takes one folktale they know and plans three versions: a short, gentle one for little siblings or cousins, a fuller one for a family gathering, and a punchier one for children their own age at a club or class. It ends with the learner telling two of the versions and explaining every change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan three versions",
+     "do": [
+      "Pick a folktale you can already tell well",
+      "For each audience, write a few notes on what to cut, soften, add or speed up",
+      "Decide how long each version should be"
+     ]
+    },
+    {
+     "name": "Tell two of them",
+     "do": [
+      "Tell the little-listener version to a younger sibling or cousin at home",
+      "Tell the family-gathering version at a family meal or gathering"
+     ]
+    },
+    {
+     "name": "Explain the changes",
+     "do": [
+      "Show a parent your three sets of notes",
+      "Explain each change and why it suits that audience",
+      "Say one thing you would never change in this tale, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-2",
+   "name": "Carry a Relative's Story",
+   "summary": "The learner visits a grandparent or an older relative with a parent, asks for a true story from the family's past, checks what it means to them and whether it may be told, and then tells it at a family gathering in a way that keeps the relative's meaning and names whose story it is.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear the story",
+     "do": [
+      "With a parent, visit or call a grandparent or an older relative and ask for one true story from their life or the family's past",
+      "Ask what the story means to them and whether it is all right to tell it to the family",
+      "Ask if any part should stay private"
+     ]
+    },
+    {
+     "name": "Shape it",
+     "do": [
+      "Tell the story back to the relative in your own words and ask what you got wrong",
+      "Practice it three times, keeping their meaning and leaving out anything they asked to keep private"
+     ]
+    },
+    {
+     "name": "Tell it with credit",
+     "do": [
+      "Tell the story at a family meal or gathering, starting with whose story it is",
+      "Afterwards, tell the relative how it went and what the listeners asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-hands-1",
+      "storytelling-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-3",
+   "name": "Care and Credit Check",
+   "summary": "Before telling a story from a culture that is not the family's own, the learner finds where it comes from, whether it is shared openly or belongs to a people, a ceremony or a family, and how its own tellers would want it credited. It ends with the learner explaining to a mentor whether and how they may tell it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace the story",
+     "do": [
+      "Pick a story from another culture that you would like to tell",
+      "Find, with a librarian or a parent, which people or place it comes from and who recorded or published it",
+      "Look for a version told or written by someone from that culture"
+     ]
+    },
+    {
+     "name": "Decide what is fine",
+     "do": [
+      "Find out whether the story is shared openly, or is kept for certain ceremonies, seasons or tellers, or belongs to a family or a people",
+      "If you cannot tell, write down what you would need to ask and who could help you ask, and do not tell it until you know",
+      "Write the credit line you would say before telling it"
+     ]
+    },
+    {
+     "name": "Explain to a mentor",
+     "do": [
+      "Show a teacher, a librarian or a parent what you found",
+      "Explain why this story needs care and credit, and when you would ask permission first",
+      "Tell the story with its credit line, or explain why you chose not to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-4",
+   "name": "Join-In Story Nights",
+   "summary": "Once a week for four weeks the learner tells a story to younger siblings or cousins at home with a part for the listeners, such as a repeated line, a sound or a question, and practices spotting when they drift and bringing them back. It ends with a fourth night where a parent watches the learner adjust on the spot.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the join-in",
+     "do": [
+      "Pick a story and add one repeated line, one sound for the listeners to make and one question to ask them",
+      "Teach the listeners their part before you start"
+     ]
+    },
+    {
+     "name": "Four story nights",
+     "do": [
+      "Tell a story each week with its join-in parts",
+      "Watch for wriggling, looking away or chatting, and try shortening, speeding up or asking a question",
+      "After each night, write what you saw and what you tried"
+     ]
+    },
+    {
+     "name": "The adjusting night",
+     "do": [
+      "On the fourth night, ask a parent to watch",
+      "Bring the listeners back at least once when they drift",
+      "Tell the parent afterwards what you noticed and what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-hands-2",
+      "storytelling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-it-alive-6",
+   "name": "Eyes Around the Circle",
+   "summary": "You practice giving one whole thought to one listener at a time until nobody in the circle feels left out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the seats",
+     "do": [
+      "Put three to five people or stuffed animals in a half circle",
+      "Choose a two-minute story you already know"
+     ]
+    },
+    {
+     "name": "One thought, one face",
+     "do": [
+      "Speak a full sentence to one person before moving on",
+      "Jump across the circle instead of sweeping like a fan"
+     ]
+    },
+    {
+     "name": "Add change",
+     "do": [
+      "Lower your voice at the secret and slow down at the danger",
+      "Let each gesture finish before the next"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give each listener a card to raise when you look at them",
+      "Tell the story until every card goes up at least three times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-hands-2",
+      "storytelling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-it-alive-7",
+   "name": "The Story Must Go On",
+   "summary": "You learn to get past a forgotten name, a sneeze or a skipped part without stopping or saying sorry.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the bones",
+     "do": [
+      "Reduce a true story to five pictures in your mind",
+      "Practice saying what each picture shows in new words"
+     ]
+    },
+    {
+     "name": "Collect rescues",
+     "do": [
+      "Prepare three, such as repeating the last line slowly, asking \"And what do you think I saw?\" or adding \"Now, I should tell you\"",
+      "Try each in the middle of a sentence"
+     ]
+    },
+    {
+     "name": "Plant trouble",
+     "do": [
+      "Have someone drop a book, laugh or hold up a \"blank\" card three times",
+      "Keep your face calm and use a rescue"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Tell it straight through with all three problems",
+      "Ask a new listener where you slipped and see if they know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-heart-1",
+      "storytelling-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-it-alive-8",
+   "name": "Hear a Teller Twice",
+   "summary": "You listen to a skilled storyteller at a library, festival or in a recording two times and chart how they held you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen for joy",
+     "do": [
+      "The first time, put your pencil away",
+      "Afterward, write the three moments you remember best"
+     ]
+    },
+    {
+     "name": "Listen for craft",
+     "do": [
+      "The second time, or while replaying a part, mark fast, slow, loud, soft and silent on a line",
+      "Note where their eyes went when it mattered"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Match each remembered moment to what the voice or body did",
+      "Count the seconds in the longest pause"
+     ]
+    },
+    {
+     "name": "Borrow",
+     "do": [
+      "Use one of those tools in a story of your own",
+      "Tell a mentor where you put it and why there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-6",
+   "name": "Ten Minute Tale in Four",
+   "summary": "You cut a long story to four minutes for restless young listeners without losing what makes it work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the spine",
+     "do": [
+      "Write what someone wants, what stands in the way, the turn and the ending in four sentences",
+      "Mark every part that serves none of them"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Drop side characters, join two scenes and trade description for one strong detail",
+      "Keep one repeated line"
+     ]
+    },
+    {
+     "name": "Tell both",
+     "do": [
+      "Time the long and short versions aloud",
+      "Ask a listener who heard both what they missed"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Tell the short one to a family with little children",
+      "Say which cut you made on the spot when they began to wiggle and which you put back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-head-1",
+      "storytelling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-shape-for-listeners-7",
+   "name": "Fidget Signals Drill",
+   "summary": "You learn to read a losing-interest signal and answer it within one sentence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List signals",
+     "do": [
+      "Draw looking away, whispering, sliding down and picking at shoes",
+      "Beside each, write shorten, speed up, drop your voice or ask"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Tell a three-minute story while listeners secretly act out a signal at a time they choose",
+      "Change something before you finish the next sentence"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "After a question or sound, use a bridge such as \"And that is just what the fox heard\" to get back",
+      "Keep the join-in part under ten seconds"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Answer five signals in one telling",
+      "Have listeners say which change pulled them back and which felt like scolding"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "shape-for-listeners",
+     "can_dos": [
+      "storytelling-3-heart-1",
+      "storytelling-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-6",
+   "name": "Twenty Minute Set Card",
+   "summary": "You build a set of three stories for one real occasion and fit the whole plan on a card you could hold in your palm.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the job",
+     "do": [
+      "Write the audience, ages, room, length and reason for the event",
+      "Choose stories that would suit all of those"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Open with a quick one that wins trust, put the deepest second and close with one that sends people out lifted",
+      "Check that no two share the same kind of ending"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Write one spoken bridge between each",
+      "Time everything with laughter and leave two minutes spare"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Tell the full set to a small group",
+      "Mark a version to use if you are cut to twelve minutes and have a mentor question the order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-7",
+   "name": "Live Teller, Machine Tale",
+   "summary": "You compare your telling of a story with an AI version and name what only a living teller can do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the text",
+     "do": [
+      "Use a tool a parent or teacher approves and enter only the plot, no family details",
+      "Ask for the same length and audience"
+     ]
+    },
+    {
+     "name": "Read and tell",
+     "do": [
+      "Read the machine version aloud with care to three people",
+      "Tell yours to the same people on another day"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Ask each to retell both a week later",
+      "Note which images, voices and feelings survived"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "List what the text did well, such as neat order",
+      "Name two moments when you changed something because of a face in the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-8",
+   "name": "Library Story Hour Guest",
+   "summary": "You tell a prepared story to people you do not know at a library or school program and handle whatever happens.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "With a parent or teacher, agree with the host on ages, length, space and who manages the children",
+      "Ask before using a story from a tradition not your own"
+     ]
+    },
+    {
+     "name": "Arrive early",
+     "do": [
+      "Stand where you will tell and move chairs away from doors and windows",
+      "Test your quiet voice from the back"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Begin with silence and a clear first line",
+      "Welcome one interruption into the story and gently pass over the next"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the host when attention rose and fell",
+      "Write one line to cut and one to slow down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-hands-1",
+      "storytelling-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-9",
+   "name": "Heckles, Phones and Fire Doors",
+   "summary": "You train calm answers to interruptions so the story stays in charge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List them",
+     "do": [
+      "Write eight, such as a ringing phone, a shouted guess, a crying baby, a late arrival and a microphone that dies",
+      "Sort them into ignore, include or stop"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Give each a reply under six words that never shames anyone",
+      "Plan the sentence you will restart from"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have a partner spring four in a five-minute story",
+      "Breathe, answer and pick up in the same scene and tone"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Do it with two new interruptions you did not plan",
+      "Have the partner score the longest break, aiming for under ten seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-10",
+   "name": "Coach a First Telling",
+   "summary": "You guide a new teller from an idea to a finished three-minute story without putting your words in their mouth.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Have them tell it badly and freely once",
+      "Say back the moment when you leaned in and ask what the story is about for them"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Help them choose the first line, the turn and the last line",
+      "Leave the middle in pictures so they do not memorize a script"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give one note a session, such as \"stay in the kitchen longer\"",
+      "Have them tell it to a wall, a pet and then a person"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Sit in the audience while they tell it to a few people with a parent or leader present",
+      "Ask them what they would change before you offer anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-storytelling-tell-for-an-audience-11",
+   "name": "Five Minute Slam Story",
+   "summary": "You tell a true story within the limit at an all-ages slam or club story night and honor the other tellers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "With a parent or teacher who will stay with you at the event, check theme, time, notes, scoring and whether it is recorded",
+      "Leave out names or facts that could hurt someone"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Begin in the middle of the action and make clear what you stood to lose",
+      "Know your last line by heart"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "Get three runs in a row at least twenty seconds under the limit",
+      "Practice finishing gracefully from any point when a warning sounds"
+     ]
+    },
+    {
+     "name": "Tell and listen",
+     "do": [
+      "Stop on time and stay to hear everyone in silence",
+      "Tell one teller the exact moment that worked and have your mentor confirm both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "storytelling",
+     "rung": "tell-for-an-audience",
+     "can_dos": [
+      "storytelling-4-heart-1",
+      "storytelling-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

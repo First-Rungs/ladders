@@ -1,0 +1,651 @@
+{
+ "ladder": "app-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-app-making-screens-and-buttons-1",
+   "name": "Tap It Sound Board",
+   "summary": "The learner builds a first one-screen app in a free block-based app builder: a button, a label and a picture, where tapping the button plays a sound the learner recorded and changes the label. It runs on a real phone, tablet or emulator.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a free block-based app builder for beginners and set it up under a parent's account with sharing switched off",
+      "Check the app can be run on a family phone, tablet or an emulator"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build the screen",
+     "do": [
+      "Sketch the screen on paper first: where the button, the label and the picture go",
+      "Add the button, the label and a picture you drew or photographed yourself",
+      "Record a sound of your own, such as a clap or an animal noise, and add it"
+     ]
+    },
+    {
+     "name": "Make it respond",
+     "do": [
+      "Find the block that means when this button is tapped, and attach blocks that play the sound and change the label's text",
+      "Run the app on a phone, tablet or emulator and tap the button",
+      "Show a parent the app working and explain what the app was doing before you tapped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-hands-1",
+      "app-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-screens-and-buttons-2",
+   "name": "Human App Paper Prototype",
+   "summary": "In one afternoon, away from any screen, the learner draws an app screen on paper with three buttons, writes a when-tapped rule card for each, and plays the part of the app while family members tap the paper. Then they turn one of the rules into real blocks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and write rules",
+     "do": [
+      "Draw a phone-sized screen on paper with three buttons and a label",
+      "Write a rule card for each button that starts: when this is tapped, then",
+      "Make paper slips for what the label should say after each tap"
+     ]
+    },
+    {
+     "name": "Be the app",
+     "do": [
+      "Sit still and do nothing until a family member taps a paper button, then follow that button's rule card exactly",
+      "Let three people try it, and notice what happens when someone taps somewhere with no rule",
+      "Explain to them that a real app also waits for an event and then runs what is attached to it"
+     ]
+    },
+    {
+     "name": "Make one real",
+     "do": [
+      "In a free block-based app builder, build one of your buttons with its when-tapped blocks",
+      "Show a parent the rule card and the blocks side by side and point out how they match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-screens-and-buttons-3",
+   "name": "Easy to Read Makeover",
+   "summary": "The learner takes a one-screen app they built and makes three different versions of its layout, colors and text, then runs simple reading tests, at arm's length, in bright light and with an older relative, to choose the easiest one to read and say why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make three versions",
+     "do": [
+      "Take a screenshot or photo of your app as it is now",
+      "Make version one with bigger text and a bigger button",
+      "Make version two with different colors for the background and the text, and version three with the parts moved around"
+     ]
+    },
+    {
+     "name": "Test them",
+     "do": [
+      "Hold the device at arm's length and check which versions you can still read",
+      "Try each version near a bright window",
+      "Ask an older relative or neighbor to read each version and tap the button, and watch where they struggle"
+     ]
+    },
+    {
+     "name": "Pick the clearest version",
+     "do": [
+      "Choose the easiest version, or mix the best parts of each",
+      "Show the before and after to a parent and give two reasons the new one is easier to read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-screens-and-buttons-4",
+   "name": "One Button for Someone",
+   "summary": "The learner builds a one-screen app as a gift for someone in the family, such as a dinner-is-ready chime or a button that shows a cheerful message, then hands it over without any instructions, watches what that person tries first, and improves it from what they saw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and build",
+     "do": [
+      "Ask a family member what small thing a one-button app could do for them",
+      "Build it with a button, a label and a picture or sound that responds to a tap",
+      "Run it on the phone or tablet that person will use, with a parent's help to get it there"
+     ]
+    },
+    {
+     "name": "Watch the first try",
+     "do": [
+      "Hand over the app and say only: please try it",
+      "Stay quiet and write down what they look at, what they tap first and anything that confuses them",
+      "Ask what they expected to happen"
+     ]
+    },
+    {
+     "name": "Fix and hand over",
+     "do": [
+      "Change one thing in the app because of what you saw",
+      "Show them the new version and tell them which change came from watching them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-heart-1",
+      "app-making-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-1",
+   "name": "My Collection Catalog App",
+   "summary": "The learner builds a two-screen app to catalog something they collect, such as rocks, cards or books read: one screen shows the saved list, the other adds a new item. The list is still there after the app is closed and reopened, and a blank entry gets a polite message instead of a blank row.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Draw both screens on paper and an arrow for each button that moves between them",
+      "Decide what one item in the list holds, such as a name and where you found it"
+     ]
+    },
+    {
+     "name": "Build and save",
+     "do": [
+      "Build the list screen and the add screen in your app builder, with buttons to move between them",
+      "Make the add button put the new item into the list",
+      "Store the list on the device, and load it again when the app opens"
+     ]
+    },
+    {
+     "name": "Handle bad entries and show it",
+     "do": [
+      "Use if and else so that tapping add with an empty box shows a message and adds nothing",
+      "Add five real items from your collection, close the app completely and reopen it",
+      "Show a parent the list is still there, then let them try to add a blank item"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-hands-1",
+      "app-making-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-2",
+   "name": "The Forgetting Experiment",
+   "summary": "The learner builds a tiny test app with two counters, one kept only in a variable and one stored on the device, then runs a proper experiment: tap, close, reopen, record. The results table and a one-paragraph explanation show they understand the difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Predict and build",
+     "do": [
+      "Write down what you think happens to a number in an app when the app is closed",
+      "Build one screen with two buttons and two labels: counter A adds one to a variable, counter B adds one and also stores the number on the device",
+      "Make the app load counter B's stored number when it opens"
+     ]
+    },
+    {
+     "name": "Run the experiment",
+     "do": [
+      "Tap each counter up to seven and write both numbers in a table",
+      "Close the app completely, reopen it and write both numbers again",
+      "Repeat after restarting the device"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write one paragraph on why A went back to the start and B did not",
+      "Explain it to a parent using an everyday comparison, such as remembering something in your head versus writing it in a notebook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-3",
+   "name": "Game Night Score Keeper",
+   "summary": "Against a real deadline, the family's next game night, the learner builds a score table app in one weekend: a screen to enter a player and score, a screen showing the table, saved between rounds and between nights. It gets used live at the table, bugs and all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sprint build",
+     "do": [
+      "Keep a grown-up nearby",
+      "Ask the family what the score keeper must do and pick the three most important things",
+      "Build an entry screen and a score table screen, and save the table on the device",
+      "Use if and else to refuse a score that is empty or is not a number, with a clear message",
+      "Test it yourself by playing a pretend game from start to finish"
+     ]
+    },
+    {
+     "name": "Use it live",
+     "do": [
+      "Keep score with your app for a real family game night, using first names or nicknames only",
+      "Close the app in the middle of the night on purpose and reopen it to show the scores survived",
+      "Write down every bug or complaint, and tell the family which one you will fix first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-hands-1",
+      "app-making-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-4",
+   "name": "Permission Detective",
+   "summary": "With a parent, the learner inspects what three apps on a family device ask for and store, judges which requests the app really needs, and then writes a never-ask list for their own app and removes anything it collects without a reason.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "Sit with a parent and open the permissions page in the settings of a family phone or tablet",
+      "For three apps, list what each is allowed to use, such as location, contacts, camera or microphone",
+      "Mark each one: the app needs this to work, or it does not"
+     ]
+    },
+    {
+     "name": "Audit your own app",
+     "do": [
+      "List every box a person can type into in your app and everything your app saves",
+      "Cross out anything your app does not need, such as a full name, an address, a birthday or a location",
+      "Change the app so it no longer asks for or stores the crossed-out things"
+     ]
+    },
+    {
+     "name": "Publish the list",
+     "do": [
+      "Write a short never-ask list for your app and put it on an about screen or a card kept with the project",
+      "Explain to a parent one thing you chose not to store and what could go wrong if you had"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-5",
+   "name": "A List App for a Relative",
+   "summary": "The learner builds a simple saved-list app for a real person who wants one, such as a shopping list or a packing list for a grandparent, then watches them use it for a week and fixes what trips them up, especially blank and mistaken entries. The app stores nothing about the person.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview and plan",
+     "do": [
+      "Ask a relative or family friend what list they keep on paper and how they use it",
+      "Sketch a list screen and an add-or-edit screen and show them the sketch before building",
+      "Decide what the app will not ask for, and tell them: no names, addresses or locations"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Build the two screens with a list that is saved on the device",
+      "Use if and else to handle an empty entry and an item that is already on the list",
+      "With a parent's help, get the app onto the device your relative will use"
+     ]
+    },
+    {
+     "name": "Watch, fix, hand over",
+     "do": [
+      "Watch them add and remove three items without helping, and note every stumble",
+      "Check in after a week and ask what annoyed them",
+      "Fix the top two problems and show them the changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-hands-2",
+      "app-making-2-heart-1",
+      "app-making-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-for-someone-1",
+   "name": "Sketch Every Screen First",
+   "summary": "Before building, the learner plans an app for a real need in the family, such as a chore rota or a recipe scaler, with a paper sketch of every screen, a must-do list and the app broken into named parts. Then they build it, writing one procedure with inputs that the app uses in more than one place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Draw every screen on paper, with an arrow for each button that moves between them",
+      "Write the list of what the app must do, most important first",
+      "Break the app into named parts, such as the list part, the add part and the settings part"
+     ]
+    },
+    {
+     "name": "Build from the plan",
+     "do": [
+      "Build the screens part by part in your app builder or language, ticking off the list as you go",
+      "Write one procedure that takes inputs, such as one that formats an item or adds up a list, and call it from at least two places",
+      "Change the procedure once and show that every place that uses it changes too"
+     ]
+    },
+    {
+     "name": "Show the plan beside the app",
+     "do": [
+      "Lay the paper plan next to the running app and walk a parent through each named part",
+      "Point out one thing that changed from the plan and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-head-1",
+      "app-making-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-for-someone-2",
+   "name": "Break It on Purpose",
+   "summary": "For a few weeks, every time the learner adds a feature, they run a short test routine: ordinary inputs, edge inputs such as an empty box or a very long word, wrong inputs such as letters in a number box, and one accessibility check such as small text or low contrast. A bug log shows what failed and how it was fixed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the test card",
+     "do": [
+      "Make a card with four rows: ordinary, edge, wrong and accessibility",
+      "Write three example inputs for each of the first three rows",
+      "For accessibility, list checks such as text readable at arm's length, strong contrast between text and background, and buttons big enough to tap"
+     ]
+    },
+    {
+     "name": "Test after every change",
+     "do": [
+      "Each time you add or change a feature, run every row of the card",
+      "Write each failure in a bug log: what you typed and what happened",
+      "Fix the failure and run the whole card again"
+     ]
+    },
+    {
+     "name": "Show the log",
+     "do": [
+      "After a few weeks, show a mentor or parent the bug log and the fixes",
+      "Explain which kind of input found the most bugs and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-for-someone-4",
+   "name": "One Procedure Three Places",
+   "summary": "The learner shows a mentor they can write and reuse a procedure: they take an app they built that repeats the same blocks or code, pull the repeat into one named procedure with inputs, use it in three places, and explain the app's named parts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the repeats",
+     "do": [
+      "Open an app you built and mark every place the same blocks or lines appear more than once",
+      "Write down what changes each time, such as the text or the number; these will be the inputs"
+     ]
+    },
+    {
+     "name": "Make the procedure",
+     "do": [
+      "Write one named procedure that takes those inputs",
+      "Replace the repeats with calls to it in at least three places",
+      "Run the app and check it works the same as before"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Walk a mentor through the before and after versions",
+      "Explain why one named procedure is easier to fix than three copies",
+      "Change the procedure in front of the mentor and show all three places update"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-hands-1",
+      "app-making-3-head-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-screens-and-buttons-6",
+   "name": "What Happens When Tapped Map",
+   "summary": "Draw every event in a small app before you build it, then prove the app does exactly what the map says.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the map",
+     "do": [
+      "Sketch the screen with two buttons, a label and a picture",
+      "Draw a line from each tap to what changes"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Attach blocks or code to each event",
+      "Leave one button without any and see that a tap does nothing"
+     ]
+    },
+    {
+     "name": "Test it on a device",
+     "do": [
+      "Tap each button, both quickly and the picture",
+      "Mark the map where the app did something else"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Tell a mentor what the app is doing while nobody touches it",
+      "Point to the event that wakes it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-head-1",
+      "app-making-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-screens-and-buttons-7",
+   "name": "First Tap Detective",
+   "summary": "Watch three people meet your one-screen app and redesign it from where their finger goes first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Open the app with no instructions",
+      "Make a paper copy of the screen for each person"
+     ]
+    },
+    {
+     "name": "Watch in silence",
+     "do": [
+      "Mark their first tap, second tap and any pause over three seconds",
+      "Ask only \"what did you expect?\""
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Put the three papers together",
+      "Decide whether size, wording, color or position misled them"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Fix the layout and test with one new person",
+      "Show the first three what changed because of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "screens-and-buttons",
+     "can_dos": [
+      "app-making-1-heart-1",
+      "app-making-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-app-making-apps-that-remember-6",
+   "name": "When Did We Water It",
+   "summary": "Build a two-screen plant log that saves the last watering date, refuses bad entries and survives being closed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the data",
+     "do": [
+      "Decide what one plant record holds",
+      "Mark which parts must be stored and which are only needed while the app is open"
+     ]
+    },
+    {
+     "name": "Build two screens",
+     "do": [
+      "List the plants on one and add or water a plant on the other",
+      "Save the list each time it changes"
+     ]
+    },
+    {
+     "name": "Refuse bad entries",
+     "do": [
+      "Check for an empty name, a repeated name and a date in the future",
+      "Tell the user kindly what to fix"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Close the app fully and reopen it, then restart the device",
+      "Compare the saved list with a paper copy after a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "app-making",
+     "rung": "apps-that-remember",
+     "can_dos": [
+      "app-making-2-hands-1",
+      "app-making-2-hands-2",
+      "app-making-2-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

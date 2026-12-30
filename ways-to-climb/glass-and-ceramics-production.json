@@ -1,0 +1,1217 @@
+{
+ "ladder": "glass-and-ceramics-production",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-glass-and-ceramics-production-010-5",
+   "name": "Window, Mug or Something Else",
+   "summary": "The learner sorts everyday objects by what they're made of and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and sort",
+     "do": [
+      "Choose ten safe, unbroken things",
+      "Look, tap lightly and feel the weight"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say how each began",
+      "Note one flaw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-hands-1",
+      "glass-and-ceramics-production-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-000-1",
+   "name": "Glass and Ceramic Home Hunt",
+   "summary": "In one afternoon the family goes room by room hunting for things made of glass and things made of ceramic, with the learner pointing and a grown-up doing any lifting. At the end there is a picture chart with two columns and the learner's finds drawn in each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the two materials",
+     "do": [
+      "Show the learner a drinking glass and a mug and say glass and ceramic",
+      "Let the learner notice that glass is see-through and the mug is not",
+      "Agree the hunt rule: point with your finger and let a grown-up pick things up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt and chart",
+     "do": [
+      "Walk through the kitchen, the bathroom and one more room and point to glass things, such as windows, jars and mirrors",
+      "Point to ceramic things, such as plates, tiles, the sink and flowerpots",
+      "Draw three glass finds and three ceramic finds on a two-column chart",
+      "Show the chart to someone and name each thing and what it is made of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-head-1"
+     ]
+    },
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-000-3",
+   "name": "Broken Glass Stop Drill",
+   "summary": "The learner learns what to do when glass breaks: stop, stay still, call a grown-up and never pick it up. The family practices with pretend broken glass made of paper scraps until the learner does it right in a surprise drill.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Talk with a grown-up about why broken glass is sharp even when the pieces are tiny",
+      "Learn the three steps: stop, stay still, call a grown-up",
+      "Say why you never pick up or step near the pieces, even to help"
+     ]
+    },
+    {
+     "name": "Practice and pass the drill",
+     "do": [
+      "When a grown-up scatters paper scraps and says crash, do the three steps",
+      "Practice in the kitchen, the bathroom and outside",
+      "Do it right on a surprise drill on another day",
+      "Teach the three steps to a toy, a sibling or another family member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-000-5",
+   "name": "Pots and Glass Looking Trip",
+   "summary": "The learner and a grown-up visit a place where many glass and ceramic things are on show, such as a plant-pot shop, a market stall selling pottery or a museum case. With hands behind their back, the learner finds five things, says whether each is glass or ceramic, and draws a favorite afterwards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look with your eyes",
+     "do": [
+      "Before going in, practice the looking rule: hands behind your back, walking feet",
+      "Find five things and say for each one whether it is glass or ceramic",
+      "Ask your grown-up or the person who works there about one thing you are not sure of"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "At home, draw your favorite thing from the trip",
+      "Tell someone what it was made of and one thing at home made of the same material",
+      "Say what you would do if something had broken while you were there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-head-1",
+      "glass-and-ceramics-production-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "ceramics",
+     "rung": 0,
+     "can_dos": [
+      "ceramics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-010-1",
+   "name": "Sand and Clay Story Poster",
+   "summary": "The learner picks one glass thing and one ceramic thing from home, asks how each was made and looks it up in library books or in a video chosen with a parent. The answer becomes a two-path poster that follows sand to a finished glass object and clay to a finished ceramic one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and look it up",
+     "do": [
+      "Choose one glass thing and one ceramic thing and write down three questions about how each was made",
+      "Find a library book about how glass or pottery is made, or watch a video your parent chooses with you",
+      "Write the answers next to your questions, including how hot glass and clay have to get"
+     ]
+    },
+    {
+     "name": "Draw the two paths",
+     "do": [
+      "Draw the glass path in four steps: sand and other ingredients, melting, shaping, slow cooling",
+      "Draw the ceramic path in four steps: clay, shaping, drying, firing",
+      "Add a sprinkle of real sand and a smear of mud or clay at the start of each path"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain the poster to a family member, holding the two objects you started with",
+      "Say one thing that is the same about the two paths and one thing that is different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-head-1",
+      "glass-and-ceramics-production-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "ceramics",
+     "rung": 0,
+     "can_dos": [
+      "ceramics-00-head-1"
+     ]
+    },
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-010-4",
+   "name": "How Was It Made Notebook",
+   "summary": "For three weeks the learner keeps a notebook of one glass or ceramic thing each few days, writes a how-was-it-made question about it and finds the answer in a library book or by asking a grown-up who knows. At the end the notebook holds at least six questions with answers, and the learner can say which ones started as sand and which as clay.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Choose a notebook and write three things to look at: what it is, glass or ceramic, and your question",
+      "Pick your first object, such as a jar, a tile, a mug or a light bulb, and write a question about how it was made"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Twice a week, add a new object and a new question",
+      "Find each answer in a library book about glass or pottery, or ask a grown-up who knows, and write it in your own words",
+      "Mark each page S for started as sand or C for started as clay"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "After three weeks, read your six best pages to a family member",
+      "Say one question you could not answer yet and where you will look next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-heart-1",
+      "glass-and-ceramics-production-10-head-1"
+     ]
+    },
+    {
+     "ladder": "ceramics",
+     "rung": 0,
+     "can_dos": [
+      "ceramics-00-head-1"
+     ]
+    },
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-010-6",
+   "name": "Tap, Shine and Drip Test",
+   "summary": "Sort eight household things into glass, ceramic and other by listening, shining a light and dripping water, then draw what gave each away.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose thick, unchipped things such as a mug, jar, tile, plastic cup and metal spoon",
+      "Lay a towel on a low table",
+      "Keep anything cracked in your own hands"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Tap gently with a wooden spoon and listen",
+      "Shine a flashlight through from behind",
+      "Put one drop of water on the bare foot of the mug and see if it soaks in"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each thing on the glass, clay or neither mat",
+      "Draw an ear, light or drop beside it for the best clue",
+      "Ask the grown-up to hide one thing in a sock for you to guess by touch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-hands-1",
+      "glass-and-ceramics-production-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-010-7",
+   "name": "Bubble and Bump Inspector",
+   "summary": "Inspect five plates, jars or tiles a week with a flashlight and keep a picture chart of the flaws you find.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the flaws",
+     "do": [
+      "Show a seed, which is a tiny bubble in glass",
+      "Show a pinhole or crawl in glaze",
+      "Show a hairline crack only while you hold the piece"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Have a grown-up check each piece first and put away any that are chipped or cracked, then tilt the others under the light, low over a folded towel",
+      "Look at the rim, the middle and the foot",
+      "Stick a paper dot beside a bump, bubble or bare spot"
+     ]
+    },
+    {
+     "name": "Chart it",
+     "do": [
+      "Draw the flaw you saw in its own box",
+      "Put a mark each time you see that one again",
+      "Ask how one of them happened and look it up with a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 10,
+     "can_dos": [
+      "glass-and-ceramics-production-10-hands-1",
+      "glass-and-ceramics-production-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-070-6",
+   "name": "Stone Under the Microscope",
+   "summary": "Identify a run of stones in glass from their crystals and trace them to batch, refractory or devitrification.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Section",
+     "do": [
+      "Collect ten stones with time and position",
+      "Have the lab grind and polish them",
+      "Note shape, halo and any cord around each"
+     ]
+    },
+    {
+     "name": "Identify",
+     "do": [
+      "Compare crystals under polarized light or electron microscope results with a reference atlas",
+      "Separate unmelted sand from zirconia, mullite or devitrite",
+      "Rank how sure you are"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Match the start time to batch changes, pull rate and furnace temperatures",
+      "Test the likeliest source",
+      "Write what would prove you wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 70,
+     "can_dos": [
+      "glass-and-ceramics-production-70-head-1",
+      "glass-and-ceramics-production-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-070-7",
+   "name": "Crazing or Shivering Clinic",
+   "summary": "Cure a glaze-fit fault on a production body and prove the cure still holds after a stress test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Tell a network of cracks from flakes at the rim",
+      "Compare expansion curves for glaze and body",
+      "Check whether bisque or peak temperature has drifted"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Change one thing, such as more silica for crazing, and have trained lab staff weigh and mix the dry powders under dust extraction in fitted respirators",
+      "Have the kiln operator run it beside the standard in the same kiln",
+      "Keep color and gloss samples"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have trained lab staff run the autoclave or thermal shock test your product standard names",
+      "Watch a full production run",
+      "Put the new limit in the glaze room's sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 70,
+     "can_dos": [
+      "glass-and-ceramics-production-70-head-1",
+      "glass-and-ceramics-production-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-070-8",
+   "name": "Operator Qualification Lesson",
+   "summary": "Write and teach the lesson that qualifies operators on one task, and accept only shown skill as proof.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "Watch your two best operators from a spot the shift supervisor says is safe, and list steps, key points and reasons",
+      "Find where they differ",
+      "Settle it with a trial the shift supervisor approves and a qualified operator runs"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have a qualified operator show and tell, then have the learner do it silently with the operator beside them, then do it while explaining",
+      "Talk through a real drift or defect from past work, away from the machine",
+      "Watch with the shift supervisor from the safe spot and keep quiet at the third try, but call stop at once if anything looks unsafe"
+     ]
+    },
+    {
+     "name": "Qualify",
+     "do": [
+      "With the shift supervisor, check five starts across two shifts from the safe spot",
+      "Include one harmless fault, chosen and set up by the shift supervisor, that they must notice",
+      "Have the shift supervisor decide who qualifies, then keep the record and set a date to check again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 70,
+     "can_dos": [
+      "glass-and-ceramics-production-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-070-10",
+   "name": "Batch House to Pack Timeline",
+   "summary": "Build a delay map that shows how many hours after a batch change a defect can appear in finished ware.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find the volume and throughput of silo, furnace or ball mill, dryer and kiln",
+      "Divide to get an average delay",
+      "Ask operators for the fastest path they have seen"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Use a past color change or tracer record to compare the real first arrival and tail",
+      "Correct the map",
+      "Show a range and not one hour"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Overlay three past defects",
+      "Test which batch, firing or forming change fits each",
+      "Post the map at the quality desk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 70,
+     "can_dos": [
+      "glass-and-ceramics-production-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-070-11",
+   "name": "The Shift That Found It",
+   "summary": "Write a season of short fix stories that name the shift, the clue and the test behind each solved defect.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "After each fix ask who first noticed and what they saw",
+      "Get their permission to be named",
+      "Keep the failed guesses as well"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Fit defect, clue, cause, test and result on half a page",
+      "Show the before and after rate with dates",
+      "Send it to the finder for corrections"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Open the shift meeting with one",
+      "Have the finder explain it if willing",
+      "Check whether the next similar defect is caught sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 70,
+     "can_dos": [
+      "glass-and-ceramics-production-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-6",
+   "name": "Viscosity Curve for a New Bottle",
+   "summary": "Design a soda-lime glass change that fits an existing forming window and show the viscosity curve that says so.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "List the working, softening, annealing and strain points the line can accept",
+      "Add durability, color and liquidus limits",
+      "Name the one you cannot give up"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Fit a Vogel-Fulcher-Tammann equation to measured points",
+      "Estimate the effect of trading soda, lime or magnesia",
+      "Keep a margin between forming temperature and liquidus"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Order a small lab melt",
+      "Measure what you predicted",
+      "Have a forming engineer decide whether the machine could run it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-7",
+   "name": "Two-Level Factorial on a Glaze",
+   "summary": "Run a designed experiment on three process factors and find an interaction that one-at-a-time trials would miss.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose peak temperature, hold and glaze thickness or your own three",
+      "Set eight runs plus center points",
+      "Randomize kiln position and firing order"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold everything else in a log",
+      "Measure gloss, defects and strength blind",
+      "Keep any failed run in the data"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Estimate main effects and interactions",
+      "Check residuals",
+      "Confirm the best setting with three new runs before changing the standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-8",
+   "name": "Cullet Up Ten Percent",
+   "summary": "Raise the recycled glass share in one product and show its effect on fuel, color and seeds in production.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With trained plant staff, sample incoming cullet for ceramics, metal and color, away from moving loaders and in cut-resistant gloves, sleeves, eye protection and a dust mask",
+      "Have the furnace engineer adjust redox and fining agents",
+      "Estimate the melting energy saved from a published rule and your own furnace data"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have the furnace engineer step the share up in stages",
+      "Wait for the furnace to turn over each time",
+      "Watch seed count, stones, color and pull"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare fuel per ton at the same pull",
+      "Include sorting cost and lost ware",
+      "Write the quality limit at which you would step back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-hands-1",
+      "glass-and-ceramics-production-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-9",
+   "name": "Operator Knows the Sound",
+   "summary": "Spend one hour a week beside an operator and turn what they hear, see or feel into a signal you can test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what tells them trouble is coming before an alarm",
+      "Do not explain the process to them",
+      "Write their exact words"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Log each prediction with its time",
+      "Compare it with sensor data and defects",
+      "Look for a pressure, vibration or color change behind it"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Show them the chart",
+      "Add one signal to the control plan if it holds",
+      "Credit the operator in the change record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-10",
+   "name": "Failure Modes of a New Firing",
+   "summary": "Lead a process failure review for a faster firing curve with the people who will load, run and inspect it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw the process steps",
+      "List black core, bloating, warping and cooling cracks beside the part of the curve that makes each",
+      "Bring dilatometer and thermal analysis data"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have the group score severity, occurrence and detection",
+      "Ask operators for modes missing from your list",
+      "Act on high severity even when the product of scores is low"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Assign each action a test and an owner",
+      "Update the control plan",
+      "Return the revised sheet to every person who came"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-hands-1",
+      "glass-and-ceramics-production-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-080-11",
+   "name": "Dilatometer Curve Defense",
+   "summary": "Read an unlabeled thermal expansion curve before a senior engineer and choose a glaze or glass to fit it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the quartz bump, glass transition and softening point",
+      "Calculate the average expansion between two temperatures",
+      "State the units and heating rate"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Compare three glazes",
+      "Predict which puts itself in slight compression",
+      "Estimate the setting temperature you should count from"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain what the instrument cannot show",
+      "Answer a what-if about more free quartz",
+      "Mark your own weakest claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 80,
+     "can_dos": [
+      "glass-and-ceramics-production-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-090-6",
+   "name": "Furnace Rebuild Options Paper",
+   "summary": "Compare rebuilding a furnace as air-fuel, oxy-fuel, hybrid or all-electric and recommend one with its limits stated.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Work out energy per ton melted, process carbon dioxide from carbonates, fuel emissions and nitrogen oxides",
+      "Reconcile fuel bills with meters",
+      "State campaign age"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "For each option give pull, glass color, power supply, refractory life and emissions",
+      "Test it against a high and low energy price",
+      "Name what is still unproven at your size"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Show the choice you rejected and why",
+      "Say what would change your mind",
+      "Have an outside furnace engineer check the heat balance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 90,
+     "can_dos": [
+      "glass-and-ceramics-production-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-090-7",
+   "name": "Yield Loss Waterfall",
+   "summary": "Lead the plant from raw batch to sold ton and recover the largest loss that nobody owned.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Weigh or count at every stage for four weeks",
+      "Separate melt loss, job changes, rejects and rework",
+      "Reconcile until the unexplained part is small"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Pick the loss by contribution and not by noise",
+      "Give one cross-shift group the authority and hours to work on it",
+      "Protect their time when orders are heavy"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare yield before and after at the same product mix",
+      "Have finance check the saving",
+      "Assign who watches it next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 90,
+     "can_dos": [
+      "glass-and-ceramics-production-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-090-8",
+   "name": "Vision System Miss-Rate Trial",
+   "summary": "Decide whether an automatic inspection system is ready to replace a human check by challenging it with known defects.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Seed",
+     "do": [
+      "In cut-resistant gloves and eye protection, build a marked and counted set of good, borderline and bad ware with two judges' agreement",
+      "Include dark, dirty and rare defects",
+      "Hide the answers from the supplier"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "With the line supervisor, run the set at line speed each shift, and hold all ware from the run until every test piece is back",
+      "Work out missed defects and false rejects separately",
+      "Repeat after a lens is dirtied and after a job change"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write which defects a person must still check",
+      "Set a stop rule and a marked daily challenge piece that the line supervisor checks is back before ware ships",
+      "Tell inspectors how their work changes before it does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 90,
+     "can_dos": [
+      "glass-and-ceramics-production-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-090-10",
+   "name": "Furnace Advisory Mode First",
+   "summary": "Run an automatic furnace controller as an adviser for a season and earn the right to close the loop.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Bound it",
+     "do": [
+      "Set limits the software may never cross",
+      "Keep burner safety on its own certified system",
+      "Name who can turn the adviser off"
+     ]
+    },
+    {
+     "name": "Shadow",
+     "do": [
+      "Log each suggestion, what the operator did and the bottom temperature or quality that followed",
+      "Review disagreements weekly",
+      "Find where drifted sensors fooled it"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Allow control of one variable only if shadow results beat the current way",
+      "Rehearse loss of the software",
+      "Review again after the next pull change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 90,
+     "can_dos": [
+      "glass-and-ceramics-production-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-090-11",
+   "name": "Thirty-Year Lungs Meeting",
+   "summary": "Hold an open meeting with retired and current workers about dust and heat, then change one production rule because of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Invite through the plant and the union or worker group",
+      "Bring exposure trends in plain graphs",
+      "Have the occupational health nurse protect private medical facts"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask which jobs were worst and what people learned to hide",
+      "Answer what you know and what you do not",
+      "Write down every promise"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose one rule, such as longer relief in hot repairs, that costs output",
+      "Publish the date it starts",
+      "Report back to the same people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 90,
+     "can_dos": [
+      "glass-and-ceramics-production-90-heart-1",
+      "glass-and-ceramics-production-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-100-6",
+   "name": "Twenty-Year Kiln and Furnace Plan",
+   "summary": "Set a company's product and plant strategy on materials science by matching each product to the heat, body and energy it can live with.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List products with composition, peak temperature, margin and carbon per ton",
+      "Mark which could move to lower-firing bodies, lighter ware or electric melting",
+      "Note furnace end-of-life dates"
+     ]
+    },
+    {
+     "name": "Test the science",
+     "do": [
+      "Ask your best scientists for the property that limits each move",
+      "Fund one decisive experiment for the biggest unknown",
+      "Drop a plan that breaks phase or strength limits"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Sequence investments under three energy futures",
+      "Show what is given up",
+      "Have an independent expert write the strongest case against it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 100,
+     "can_dos": [
+      "glass-and-ceramics-production-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-100-7",
+   "name": "Plain Numbers Emissions Report",
+   "summary": "Publish a plant report on emissions, injuries and exposures that a neighbor can understand and an auditor can trace.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Include stack tests, permit limits, exceedances, dust readings and serious injuries",
+      "Trace each number to its record",
+      "List where data is missing"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the worst result on the first page",
+      "Explain units with a comparison that does not shrink the hazard",
+      "Separate measured from estimated"
+     ]
+    },
+    {
+     "name": "Face it",
+     "do": [
+      "Hold an open session with neighbors and workers",
+      "Answer in writing what you could not answer there",
+      "Have an outside auditor sign what was checked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 100,
+     "can_dos": [
+      "glass-and-ceramics-production-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-100-8",
+   "name": "Lead a New Glass to Line Speed",
+   "summary": "Take one new composition or ceramic body from lab melt to stable production without lowering a safety or quality gate.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Gate it",
+     "do": [
+      "Set pass values for lab, pilot, first run and full run",
+      "Name the person who can say no",
+      "Freeze the values before results come in"
+     ]
+    },
+    {
+     "name": "Scale",
+     "do": [
+      "Compare mixing, residence time and heat transfer at each size",
+      "Expect one property to shift and plan for it",
+      "Keep the old product ready to return"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Hold three normal runs at yield",
+      "Review energy, defects and injuries together",
+      "Publish what the pilot failed to predict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 100,
+     "can_dos": [
+      "glass-and-ceramics-production-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-100-9",
+   "name": "Plant Leader Residency Year",
+   "summary": "Design a year in which an engineer earns the right to run a plant through real decisions in batch, hot end, quality and maintenance.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write the decision each rotation must teach",
+      "Pair the engineer with an operator, a craft worker and a finance lead",
+      "Choose measures seen by all of them"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Review one decision a week for facts, people and risk",
+      "Let them lead a planned shutdown with a named deputy",
+      "Stay out until a limit is crossed"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Hold a panel on a real upset",
+      "Ask the crews whether they would work for this person",
+      "Approve, extend or redirect with reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 100,
+     "can_dos": [
+      "glass-and-ceramics-production-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-glass-and-ceramics-production-100-10",
+   "name": "Peer Review for the Field",
+   "summary": "Referee a published or practice paper on glass or ceramic processing and defend your review before other researchers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "State the claim in one line",
+      "Check composition reporting, thermal history, sample count and error bars",
+      "Repeat one key calculation"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Separate fatal flaws from repairs",
+      "Ask for the control that would settle the main doubt",
+      "Declare any company interest or decline"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a colleague argue for the authors",
+      "Change your judgment where they are right",
+      "Teach a young engineer how you weighed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 100,
+     "can_dos": [
+      "glass-and-ceramics-production-100-head-1",
+      "glass-and-ceramics-production-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

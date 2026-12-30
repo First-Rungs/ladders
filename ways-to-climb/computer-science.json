@@ -1,0 +1,2280 @@
+{
+ "ladder": "computer-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-computer-science-020-4",
+   "name": "Paint by Bits",
+   "summary": "The coder turns a small picture into ones and zeros and back again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and encode",
+     "do": [
+      "Fill squares on an eight by eight grid",
+      "Write one for filled and zero for empty"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Have someone rebuild it from numbers only",
+      "Count the bits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 20,
+     "can_dos": [
+      "computer-science-20-head-1",
+      "computer-science-20-hands-1"
+     ]
+    },
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-020-5",
+   "name": "Postcard or Envelope",
+   "summary": "The coder explains why some things should never travel in the open.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Show and sort",
+     "do": [
+      "Pass a postcard and a sealed envelope through several hands",
+      "Decide which facts must stay private"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look with a parent at one account's settings",
+      "Fix one thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 20,
+     "can_dos": [
+      "computer-science-20-heart-1",
+      "computer-science-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-1",
+   "name": "Pattern Paper Chain",
+   "summary": "The learner makes a long paper chain in a color pattern, like red, blue, red, blue, and says what color comes next before adding each loop. At the end the chain hangs across a room and the learner can explain its pattern.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the strips ready",
+     "do": [
+      "Cut strips of colored paper in two or three colors",
+      "Set out tape or a glue stick"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build the pattern",
+     "do": [
+      "Pick a pattern with a grown-up, like red, blue, red, blue",
+      "Before each new loop, say what color comes next, then add it",
+      "Try a harder pattern for a second chain, like red, red, blue"
+     ]
+    },
+    {
+     "name": "Hang it and explain",
+     "do": [
+      "Stay on the floor and hand the chains to a grown-up to hang up high across a doorway or window",
+      "Point along a chain and tell the family the pattern and what would come next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-2",
+   "name": "Pattern Hunt Walk",
+   "summary": "On a walk the learner hunts for patterns in fences, bricks, leaves, footsteps and birdsong, and guesses what comes next in each. At the end there is a pattern sheet of drawings and a clapping pattern the family copies.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for patterns",
+     "do": [
+      "Go for a walk with a grown-up, staying on the sidewalk or path and crossing streets only with them, and look for things that repeat, like fence posts, bricks and stripes",
+      "Listen for a sound pattern, like a bird call or footsteps",
+      "At each pattern, say what would come next"
+     ]
+    },
+    {
+     "name": "Draw the patterns",
+     "do": [
+      "At home, draw three patterns you found on a sheet of paper",
+      "Leave a gap at the end of each and draw what comes next"
+     ]
+    },
+    {
+     "name": "Share a sound pattern",
+     "do": [
+      "Clap or stomp a pattern for the family, like clap, clap, stomp",
+      "Stop partway and ask them what comes next, then show them your pattern sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-3",
+   "name": "Robot Says Step Game",
+   "summary": "Over one weekend the family plays a robot game where one person calls out simple steps, like two hops forward and turn around, and the robot follows exactly, then they swap. At the end the learner leads a round as the caller and as the robot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the robot moves",
+     "do": [
+      "Agree four robot moves: step forward, step back, turn and jump",
+      "Draw a little card for each move"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Take turns",
+     "do": [
+      "Be the robot and follow a grown-up's steps one at a time",
+      "Be the caller and give the grown-up three steps in a row",
+      "Wait for your turn to call when someone else is calling"
+     ]
+    },
+    {
+     "name": "Lead a round",
+     "do": [
+      "Lay out four move cards in a row and call them in order for the family robot to follow",
+      "Then swap and follow someone else's cards in order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-4",
+   "name": "Tidy Up by the Rule",
+   "summary": "For a few weeks, toy tidy-up time becomes a sorting game with a new rule each day, like by color, by size or by what it is. At the end the learner plays Guess My Rule, sorting a pile while the family guesses the rule.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort at tidy-up time",
+     "do": [
+      "Each day, pick one sorting rule with a grown-up, like color, size or soft and hard",
+      "Put toys into boxes or piles by that rule",
+      "Say the rule out loud when you finish"
+     ]
+    },
+    {
+     "name": "Sort the laundry too",
+     "do": [
+      "Help sort clean socks into pairs or by whose they are",
+      "Tell a grown-up which rule you used"
+     ]
+    },
+    {
+     "name": "Play Guess My Rule",
+     "do": [
+      "Secretly choose a rule and sort a mixed pile of toys",
+      "Let the family guess your rule, then tell them if they are right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-5",
+   "name": "Follow the Picture Steps",
+   "summary": "The learner follows picture-step cards in order to build a block tower, fold a paper hat and draw a smiling cat. At the end they follow a brand-new set of picture steps with no help and show what they made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the step cards",
+     "do": [
+      "Draw three short picture-step sets: a block tower, a folded paper hat and a cat drawing, three to five steps each",
+      "Number each card in order"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Follow the steps",
+     "do": [
+      "Follow the block tower steps one card at a time with a grown-up beside you",
+      "Follow the paper hat steps, pointing to each card before you do it",
+      "Notice what goes wrong if you skip a card"
+     ]
+    },
+    {
+     "name": "Do it on your own",
+     "do": [
+      "Follow the cat drawing steps all by yourself",
+      "Show the family your cat and point to each step card you followed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-005-1",
+   "name": "Program the Grown-Up Robot",
+   "summary": "In one weekend the learner writes instructions for building a block model or folding a paper aeroplane, and a grown-up acting as a robot follows them exactly, word for word, even when that goes wrong. At the end the learner's final instructions get the robot to the right result.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the first instructions",
+     "do": [
+      "Build a small block model or fold a paper aeroplane, and keep it hidden",
+      "Write or draw step-by-step instructions so someone else can make the same thing"
+     ]
+    },
+    {
+     "name": "Run the robot",
+     "do": [
+      "A grown-up robot follows each step exactly as written, doing nothing that is not written",
+      "The learner watches and marks every step where the robot went wrong",
+      "Rewrite those steps and run the robot again"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Get it right and explain",
+     "do": [
+      "Keep fixing until the robot makes the same thing as your hidden one",
+      "Explain to the family why a computer, like the robot, does exactly what it is told and nothing more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-head-1",
+      "computer-science-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-head-1",
+      "coding-basics-1-hands-1",
+      "coding-basics-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-005-2",
+   "name": "Backyard Treasure Directions",
+   "summary": "The learner hides a treasure in the family's own garden or yard, or at a park with a grown-up beside them, and writes exact step directions, like ten steps forward and turn right, for the family to follow. At the end someone follows the directions without help and finds the treasure.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hide and write",
+     "do": [
+      "Pick a start spot and hide a small treasure somewhere a grown-up agrees is safe, away from roads, water and anything sharp",
+      "Walk from the start to the treasure, writing each step: how many steps and which way to turn"
+     ]
+    },
+    {
+     "name": "Test the directions",
+     "do": [
+      "Go back to the start and follow your own directions exactly",
+      "Fix any step that did not take you to the right place"
+     ]
+    },
+    {
+     "name": "Run the hunt",
+     "do": [
+      "Hand your directions to a family member and stay silent while they follow them",
+      "If they find the treasure, celebrate; if not, find the step that went wrong and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-hands-1",
+      "coding-basics-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-005-3",
+   "name": "Spot the Wrong Step",
+   "summary": "A grown-up writes short sets of directions, for drawing a house or making a paper boat, each with one sneaky wrong step, and the learner follows them, finds the mistake and fixes it. At the end the learner writes a set with a hidden bug for the grown-up to find.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the buggy sets",
+     "do": [
+      "Write three short sets of directions, five to eight steps each, for things like drawing a house or folding a paper boat",
+      "Hide one wrong or missing step in each set"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find and fix the bugs",
+     "do": [
+      "Follow each set exactly and stop when the result goes wrong",
+      "Circle the wrong step and write the fixed step beside it",
+      "Follow the fixed set to check it now works"
+     ]
+    },
+    {
+     "name": "Write your own buggy set",
+     "do": [
+      "Write directions for something you know how to do, with one hidden wrong step",
+      "Watch a grown-up follow it and see if they find the bug, then explain how you would fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-005-4",
+   "name": "Arrow Puzzle a Day",
+   "summary": "For a few weeks, the learner solves a daily grid puzzle: write a list of arrows that gets a toy from the start square to the goal around obstacles. When a path fails, they change one arrow at a time instead of starting over. At the end they design a puzzle for the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the grid",
+     "do": [
+      "Draw a five-by-five grid on a big sheet and mark a start square and a goal",
+      "Place a few blocks on squares as walls"
+     ]
+    },
+    {
+     "name": "Solve a puzzle a day",
+     "do": [
+      "Each day, move the walls and write a list of arrows to get a toy from start to goal",
+      "Move the toy one arrow at a time to test your list",
+      "When it goes wrong, change only the arrow that failed and test again"
+     ]
+    },
+    {
+     "name": "Design a puzzle",
+     "do": [
+      "Make a tricky puzzle for the family to solve",
+      "Watch them solve it and help them fix one arrow at a time, without starting over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-heart-1",
+      "computer-science-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-005-5",
+   "name": "How-To Cards for a Little One",
+   "summary": "The learner makes picture-step cards to help a younger sibling or cousin with a real job, like getting dressed for the rain or setting the table. At the end the younger child uses the cards on their own and gets it right.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the cards",
+     "do": [
+      "With the younger child's grown-up, pick a job they are learning, like setting the table",
+      "Do the job yourself slowly and write down every step",
+      "Draw one card per step and number them"
+     ]
+    },
+    {
+     "name": "Test with the little one",
+     "do": [
+      "With the younger child's grown-up in the room, watch the younger child follow the cards without telling them what to do",
+      "Note the step where they got stuck or did something different"
+     ]
+    },
+    {
+     "name": "Fix and hand over",
+     "do": [
+      "Redraw the confusing step and test the cards again",
+      "Give the finished cards to the younger child's family and show them how they work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-hands-1",
+      "computer-science-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-000-6",
+   "name": "Pot Lid Beat, What Next",
+   "summary": "Tap out a repeating kitchen beat with a grown-up until you can stop mid-pattern and make the sound that comes next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the beat",
+     "do": [
+      "Give each of you a wooden spoon, a pot and a pillow",
+      "Play \"bang, bang, soft\" four times in a row"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Copy and guess",
+     "do": [
+      "Tap along with the pattern",
+      "When the grown-up freezes, make the next sound"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Make a new pattern with two sounds",
+      "Let the grown-up guess what comes next"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Try a pattern with three sounds, such as bang, soft, clap",
+      "Keep it going until everyone has joined in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 0,
+     "can_dos": [
+      "computer-science-00-head-1",
+      "computer-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-015-7",
+   "name": "Watch Them Play, Then Patch",
+   "summary": "Run silent tryouts of your scoring game with three family members and make one change for each thing that confused them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write what your score variable starts at and every event that changes it",
+      "Hide that paper from the players"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Ask each person to play without help",
+      "Write the exact moment they frown, stop or ask about the score"
+     ]
+    },
+    {
+     "name": "Patch",
+     "do": [
+      "Choose one fix per player, such as resetting the score at the start or saying why a point was lost",
+      "Save each version with a number"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Let the same people play again",
+      "Ask \"is this what you meant?\" and note yes or no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 15,
+     "can_dos": [
+      "computer-science-15-heart-1",
+      "computer-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-025-5",
+   "name": "Card Sort Step Race",
+   "summary": "Sort shuffled cards by selection sort and by merge sort at three sizes and graph how fast the comparisons grow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn both",
+     "do": [
+      "Do selection sort by finding the smallest card each pass",
+      "Do merge sort by splitting to singles and merging pairs"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Make a mark each time you compare two cards, not each time you move one",
+      "Run both with four, eight and sixteen cards"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Plot comparisons against number of cards with one color for each method",
+      "Predict thirty-two before you try it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Run one sort slowly for a parent and say why each step happens",
+      "Tell them which you would want for a thousand cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 25,
+     "can_dos": [
+      "computer-science-25-head-1",
+      "computer-science-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-025-6",
+   "name": "Longer Key, Longer Night",
+   "summary": "Write the same secret message with a one-number shift key and a five-letter keyword key and test how long each takes to break.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make a paper cipher wheel for the shift cipher",
+      "Write the message again with a repeating keyword so each letter shifts by a different amount"
+     ]
+    },
+    {
+     "name": "Attack the easy one",
+     "do": [
+      "Try all twenty-five shifts in order",
+      "Time how long it takes to see words"
+     ]
+    },
+    {
+     "name": "Attack the hard one",
+     "do": [
+      "Count letters in the keyword version and compare with common English letters",
+      "Note why the counts look flatter"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Work out how many one-letter, two-letter and five-letter keys exist",
+      "Tell a parent what makes a key hard to guess even when the method is known"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 25,
+     "can_dos": [
+      "computer-science-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-025-7",
+   "name": "Phone Book Half and Half",
+   "summary": "Turn a hand search into a program that reports its own step count and test it on a list of eight and a list of a thousand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Do it by hand",
+     "do": [
+      "Find a word in a paper dictionary by opening to the middle and throwing half away",
+      "Count the openings"
+     ]
+    },
+    {
+     "name": "Program it",
+     "do": [
+      "Write a search that checks every item and one that halves a sorted list",
+      "Add a counter to each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Search for the first item, the last item and one that is missing, on both lists",
+      "Write six pairs of step counts"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show why halving fails on an unsorted list",
+      "Have a parent choose a number and predict the most steps it could take"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 25,
+     "can_dos": [
+      "computer-science-25-hands-3",
+      "computer-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-025-8",
+   "name": "Good Robot, Bad Robot Hearing",
+   "summary": "Hold a family hearing on one computing system and argue fairly for how it helps people and how it can harm them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a system you know, such as a map app, a face lock or a video recommender",
+      "Write who uses it and who is affected without choosing"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Interview two family members of different ages",
+      "Find one real help and one real harm that is more than \"too much screen time\""
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Speak two minutes for each side with the same care",
+      "Let a family judge ask one question of both"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Suggest one change that keeps the help and shrinks the harm",
+      "Say who would have to make it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 25,
+     "can_dos": [
+      "computer-science-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-025-9",
+   "name": "Unplugged Sorting Station",
+   "summary": "Run a sorting station for a class or family night where players act out an algorithm on the floor and count its comparisons.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay it out",
+     "do": [
+      "Tape a six-lane sorting network on a hall floor with a teacher or parent",
+      "Check the crossing points with cards first"
+     ]
+    },
+    {
+     "name": "Learn it",
+     "do": [
+      "Test it with numbers already in order, in reverse and with two the same",
+      "Fix any lane that ends out of order"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Hand out number cards and have the two players at each crossing compare, smaller to the left",
+      "Run it again with words"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask players which comparisons happened at the same moment",
+      "Count them against sorting the same six cards by yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 25,
+     "can_dos": [
+      "computer-science-25-hands-1",
+      "computer-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-040-5",
+   "name": "Folder Tree Explorer",
+   "summary": "Write a recursive program that walks a practice folder tree, prints it with indents and totals the file sizes correctly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build a test tree",
+     "do": [
+      "Make a practice folder with three levels, an empty folder and files of known size",
+      "Draw it and add the sizes by hand"
+     ]
+    },
+    {
+     "name": "Trace first",
+     "do": [
+      "Write the base case and the smaller problem",
+      "Draw the call stack for one branch before you type"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Print each name with an indent that matches its depth",
+      "Return the total instead of changing a global variable"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Match your hand total and drawing",
+      "Explain to a mentor what would happen without the base case and trace one return value back up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 40,
+     "can_dos": [
+      "computer-science-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-040-6",
+   "name": "Library Desk in Classes",
+   "summary": "Model a small lending library with classes for items, members and loans, with every method tested and every collection chosen for a reason.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Write each class with its fields and what it promises",
+      "Decide which class may change a due date"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick an array, list, dictionary or set for finding by ID, waiting lists and overdue members",
+      "Write the operation that decided each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Write a test for each method before you trust it, including a double checkout, a missing item and a return nobody borrowed",
+      "Run them all again each time a class changes"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have another coder add a new item type",
+      "Count how many classes they had to change and explain why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 40,
+     "can_dos": [
+      "computer-science-40-hands-2",
+      "computer-science-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-040-7",
+   "name": "Recommendation Fairness Lab",
+   "summary": "Build a tiny ranking program with invented people and show, with numbers, how a neutral-looking rule buries one group.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Invent data",
+     "do": [
+      "Make forty fictional applicants in two neighborhoods with scores, hours available and distance",
+      "Keep real people out of it"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Score them with a simple weighted sum and print the top ten",
+      "Compute what share of each neighborhood was picked"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Change one weight, such as distance, and rerun",
+      "Find which input stands in for the neighborhood"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show a teacher two rules with their selection rates and what each costs",
+      "State the running time of your sort in big-O terms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 40,
+     "can_dos": [
+      "computer-science-40-heart-1",
+      "computer-science-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-060-6",
+   "name": "Pool Allocator in C",
+   "summary": "Write a small memory allocator in C, plant two memory bugs, and catch both with a debugger and guard bytes you check yourself.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Draw one fixed array split into blocks with a header and a free list",
+      "Decide how you will keep addresses aligned"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Code allocate and free, then merge neighboring free blocks",
+      "Return a null pointer when nothing fits"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Make one copy that writes past a block and one that frees twice",
+      "Catch the first with a watchpoint and the second with a breakpoint in free, and read the call stack each time"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Run a hundred thousand random allocations and check every header and guard byte after each one",
+      "Show a mentor the free list drawn before and after a merge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 60,
+     "can_dos": [
+      "computer-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-060-7",
+   "name": "From C Line to Machine Step",
+   "summary": "Follow one small C function through assembly, registers, memory and the operating system on a poster that explains every arrow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Compile",
+     "do": [
+      "Write a loop that sums an array",
+      "Print its assembly with and without optimization"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Label where the counter, pointer and total live",
+      "Step through one pass and write each register as it changes"
+     ]
+    },
+    {
+     "name": "Go outside",
+     "do": [
+      "Add a print call and trace the system calls it makes",
+      "Mark where the processor switches from your program to the operating system"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Have a mentor point to three instructions",
+      "Say what each does and which C words produced it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 60,
+     "can_dos": [
+      "computer-science-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-060-8",
+   "name": "Bank Account Race Hunt",
+   "summary": "Make two threads lose money from a pretend account, measure the race and remove it without causing a deadlock.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cause it",
+     "do": [
+      "Have two threads each add one to a balance a million times",
+      "Run it ten times and record the wrong totals"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write the load, add and store steps of both threads side by side",
+      "Show one order that loses an update"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Guard the balance with a lock and run it again",
+      "Add transfers between two accounts and always take the locks in the same order"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Time the version with one big lock and one with a lock per account",
+      "Show a mentor a race detector report that comes back clean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 60,
+     "can_dos": [
+      "computer-science-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-060-9",
+   "name": "One Web Page, Every Layer",
+   "summary": "Capture the packets of one page load on your own computer and narrate it from address lookup to the last byte.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use your own machine and home network with a parent's yes",
+      "Close other programs, turn off QUIC in the browser for now, and load one plain page from a site your family uses"
+     ]
+    },
+    {
+     "name": "Capture",
+     "do": [
+      "Find the name lookup, the three-way handshake, the encryption hello and the closing packets",
+      "Save a filtered copy"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put link address, IP address, port and web request on their own layers",
+      "Circle one sequence number and its acknowledgment"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give the ten-minute tour to a mentor from the drawing",
+      "Explain what would be sent again if one packet were lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 60,
+     "can_dos": [
+      "computer-science-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-060-10",
+   "name": "Honest Code Boundary Line",
+   "summary": "Write a plain guide to shared and AI-assisted code for your class or club, built from the real policy and tested on ten hard cases.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the course, contest or school honesty rule",
+      "Underline what it says about helpers, libraries, old solutions and AI tools"
+     ]
+    },
+    {
+     "name": "Write cases",
+     "do": [
+      "Include a shared bug fix, a copied test file, an AI hint and a rewritten answer",
+      "Make at least three truly unclear"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Mark each allowed, allowed with credit or not allowed and quote the line that decides",
+      "Take the unclear ones to the teacher"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Fit the guide on one page with a sample credit comment",
+      "Have two classmates use it on a new case and see if they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 60,
+     "can_dos": [
+      "computer-science-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-6",
+   "name": "Pull the Plug Database",
+   "summary": "Build with a team a small database that keeps every committed record after its process is killed at a random moment.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write what \"committed\" promises and which queries you support",
+      "Split storage, log, index and query parts among named owners"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write each change to a write-ahead log before the data page",
+      "Add a B-tree index and a recovery routine that replays the log"
+     ]
+    },
+    {
+     "name": "Torture",
+     "do": [
+      "Kill the process at random points a thousand times by script",
+      "Compare every survivor with a record of what was acknowledged"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Publish tests, a design document and known limits to your instructor",
+      "Have another team install it from the instructions alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-hands-1",
+      "computer-science-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-7",
+   "name": "Little Language, Real Compiler",
+   "summary": "Write a compiler for a small language that rejects bad programs with useful errors and matches an interpreter on every good one.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the grammar and typing rules for numbers, functions, loops and conditionals",
+      "Add twenty sample programs, half of them wrong"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Finish lexer, parser, type checker and code generator in that order",
+      "Test each stage alone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write a tiny interpreter from the same rules",
+      "Generate random programs and look for any disagreement"
+     ]
+    },
+    {
+     "name": "Teach the user",
+     "do": [
+      "Improve the five worst error messages with a line, a cause and a hint",
+      "Have an instructor grade the design and test report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-hands-1",
+      "computer-science-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-8",
+   "name": "Reduction Wall Talk",
+   "summary": "Give a board talk that proves one problem NP-complete and shows why no program can solve the halting problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Reduce 3-SAT to clique or vertex cover",
+      "Draw the gadget for one small formula by hand"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the reduction in both directions and that it runs in polynomial time",
+      "Show how a proposed answer is checked quickly"
+     ]
+    },
+    {
+     "name": "Go further",
+     "do": [
+      "Build the self-referring program that breaks any claimed halting checker",
+      "Say what the result does not forbid"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take questions from a professor or theory student",
+      "Rewrite the step where the room got lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-9",
+   "name": "Measured Filter, Predicted Filter",
+   "summary": "Analyze a Bloom filter of your own and show that its measured error and memory match the math across a thousandfold range.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Derive the false positive rate from bits, items and hash count",
+      "Write the time and space cost of insert and lookup"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Code it with a fixed random seed for tests",
+      "Confirm it never denies an item it holds"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Fill it at ten sizes with fresh lookups that were never inserted",
+      "Plot predicted and measured error on one graph with error bars"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Account for the largest gap, such as weak hashing or too few test lookups",
+      "Give a classmate the script and see whether they get the same plot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-10",
+   "name": "Harm Ledger for Our System",
+   "summary": "Write a public risk ledger for a system you built and make at least two changes because of what it shows.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List people",
+     "do": [
+      "Name users, people described in the data and people who never agreed",
+      "Include someone who would misuse it"
+     ]
+    },
+    {
+     "name": "Threat model",
+     "do": [
+      "Draw the data flow and mark each trust boundary",
+      "Rank ten harms by likelihood and damage"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix two, such as deleting stored data or adding a human appeal",
+      "Write a test that would catch each harm coming back"
+     ]
+    },
+    {
+     "name": "Open it",
+     "do": [
+      "Have a person outside the team attack the ledger",
+      "Publish what you fixed, what remains and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-heart-1",
+      "computer-science-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-070-11",
+   "name": "Core Subject Study Circle",
+   "summary": "Lead a term-long circle that rebuilds databases, languages, security and machine learning from one worked example a week.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List twelve ideas a graduate should explain, such as isolation levels, closures, public-key signatures and overfitting",
+      "Assign each a leader"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Make each leader bring an example small enough for one page and a wrong answer to fix",
+      "Ban slides"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Open every meeting with two questions from earlier weeks",
+      "Note which idea fades fastest"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Hold an oral review with an instructor who mixes topics",
+      "Have each member explain one idea they did not lead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 70,
+     "can_dos": [
+      "computer-science-70-head-1",
+      "computer-science-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-6",
+   "name": "Reproduce the Main Table",
+   "summary": "Reproduce the main result table of one published systems or algorithms paper from its text and report every gap.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a paper whose data and hardware needs you can meet",
+      "Write its claim, baseline and what would count as a match before you run anything"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Implement from the paper before opening the authors' code",
+      "Log each detail the text left out"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Repeat each run enough to give an interval, on an idle machine with versions recorded",
+      "Do not drop a bad run without a rule"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put your numbers beside theirs with likely causes for differences",
+      "Send the draft politely to the authors before you post it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-hands-1",
+      "computer-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-7",
+   "name": "One Paper, Three Passes Club",
+   "summary": "Read one recent paper a week in a single area for a season and keep a map of what the field can and cannot yet claim.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Skim for the claim, then study the figures, then rebuild the key argument by hand",
+      "Stop at the first step you cannot justify"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Fill one page with question, method, evidence, limits and the experiment you wish they had run",
+      "Keep it to one side of paper"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Take turns defending the authors and doubting them with two other readers",
+      "Check one cited paper to see whether it says what is claimed"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Link the papers by assumption instead of by date",
+      "Present the thinnest area to a researcher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-8",
+   "name": "Ablation Before Applause",
+   "summary": "Improve one open system by a measured amount and show with ablations which of your changes earned it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Tune the existing system fairly and get it running at its published level",
+      "Fix the workload and metric in advance"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write your idea as a hypothesis with a predicted size",
+      "Build it behind a switch so each part can be turned off"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Measure every on-off combination on workloads you did not tune on",
+      "Include one where you expect to lose"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Report median and spread, cost and failures",
+      "Hand the scripts to a peer who runs them on another machine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-hands-1",
+      "computer-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-9",
+   "name": "Lemma by Lemma Preprint",
+   "summary": "Prove a new small result about an algorithm or bound and write it so another theorist can check every step.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Work small cases by hand and by program until a pattern holds",
+      "Search for a counterexample for a full week"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Split the argument into lemmas with stated assumptions",
+      "Mark the one place where the new idea enters"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Search the literature for the same result under other names",
+      "Have a colleague read the proof with no help from you"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Repair the gaps and state what stays open",
+      "Post it with the test program and an honest account of prior work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-10",
+   "name": "Review Letter Turnaround",
+   "summary": "Take one set of harsh technical reviews and produce a revision and response letter that the toughest reviewer would call fair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Number every comment and mark it error, missing evidence, unclear writing or disagreement",
+      "Wait two days before replying"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Run the missing experiment or weaken the claim",
+      "Never answer a request for evidence with a promise"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Quote each comment, say what changed and give the page",
+      "Where you disagree, give data and not tone"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an advisor play the reviewer with your letter in hand",
+      "Revise the reply they find slippery"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-heart-1",
+      "computer-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-080-11",
+   "name": "Artifact Evaluation Duty",
+   "summary": "Serve as an artifact evaluator for a conference or lab group and tell authors exactly what did and did not reproduce.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the venue's badge rules and conflict policy",
+      "Set up a clean, isolated machine for running other people's code"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Follow the authors' instructions word for word",
+      "Time each step and save full logs before you improvise"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Separate installation trouble from failed claims",
+      "Give the smallest fix that would unblock each problem"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Apply the same checklist to your own latest artifact",
+      "Have a labmate evaluate it cold and publish the repairs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 80,
+     "can_dos": [
+      "computer-science-80-hands-1",
+      "computer-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-6",
+   "name": "Open Problem, Honest Stakes",
+   "summary": "Write a four-page brief on one open problem that convinces an expert it is open and an outsider that it matters.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prove it is open",
+     "do": [
+      "Trace the best known result and lower bound or benchmark",
+      "Ask two people active in the area what you missed"
+     ]
+    },
+    {
+     "name": "Show why it is hard",
+     "do": [
+      "Describe two natural attacks and the exact place each fails",
+      "Include one of your own"
+     ]
+    },
+    {
+     "name": "State the stakes",
+     "do": [
+      "Name who could do what if it were solved",
+      "Cut any benefit you cannot trace"
+     ]
+    },
+    {
+     "name": "Stake a first step",
+     "do": [
+      "Define a result reachable in six months and what failure would teach",
+      "Revise after an expert's marked copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-7",
+   "name": "Paper Lead from Question to Venue",
+   "summary": "Lead a small research team from one sharp question to a paper accepted at a venue with peer review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the title, claim and killer experiment on one page before work starts",
+      "Agree on author order and what would change it"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold a weekly meeting around one figure or lemma",
+      "Stop a line of work when its kill test fails"
+     ]
+    },
+    {
+     "name": "Harden",
+     "do": [
+      "Have someone outside the team try to break the claim",
+      "Release code, data and proofs in a form others can run"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Choose the venue for its readers",
+      "Answer reviews with evidence and record what you will do if it is rejected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-8",
+   "name": "Second Maintainer Milestone",
+   "summary": "Grow an open source tool until people outside your group depend on it and a second maintainer can release it without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open it well",
+     "do": [
+      "Write a license, contributor guide, support limits and a security contact",
+      "Make the first install take under ten minutes on a clean machine"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Tag every issue by user need",
+      "Publish why you refused a feature"
+     ]
+    },
+    {
+     "name": "Share power",
+     "do": [
+      "Use written proposals for breaking changes",
+      "Have the second maintainer lead one full release while you stay quiet"
+     ]
+    },
+    {
+     "name": "Show adoption",
+     "do": [
+      "List projects that rely on it and what broke for them",
+      "Repair the worst migration problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-hands-1",
+      "computer-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-9",
+   "name": "Six Fair Reviews",
+   "summary": "Write six detailed technical reviews in a season and have an experienced editor or chair judge their fairness.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Declare",
+     "do": [
+      "Check for conflicts and limits in your expertise",
+      "Decline or say so before reading further"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Summarize the work so well its authors would agree",
+      "Check one proof, one table and one citation yourself"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Separate fatal faults from fixable ones and say what evidence would change your score",
+      "Delete any line about the authors"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Compare with the other reviews after decisions",
+      "Ask the chair where you were too easy or too hard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-10",
+   "name": "First-Paper Student Handoff",
+   "summary": "Mentor a newer researcher until they choose, run and defend a result that is recognizably theirs.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Agree on meeting time, credit, how to say \"I'm stuck\" and what you will not do for them",
+      "Choose a question with an answer in three months"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Think aloud through one failed experiment of yours",
+      "Then let them design the next control"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Write questions in the margin instead of new sentences",
+      "Have them run the meeting by midseason"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Listen to their talk from the back row and answer nothing",
+      "Ask what they would work on if you left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-090-11",
+   "name": "Research Retrospective Hour",
+   "summary": "Hold an evidence-first retrospective on a finished or failed computing project and change how the next one is run.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Build a timeline from commits, notes and results before anyone gives an opinion",
+      "Mark when the team first could have known"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Ask what evidence was ignored, which baseline came late and who felt unable to say so",
+      "Let the newest person speak first"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Adopt two rules, such as a baseline in week one or a written stop date",
+      "Give each an owner"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Return after three months with the next project's log",
+      "Report whether the rules were followed and what they cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 90,
+     "can_dos": [
+      "computer-science-90-hands-1",
+      "computer-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-6",
+   "name": "Specialty in One Long Chalkboard",
+   "summary": "Give a two-hour board lecture that joins the theory, systems and uses of your specialty and survives questions from outside it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the spine",
+     "do": [
+      "Pick one idea that appears in all three, such as consensus, sampling or type soundness",
+      "Plan six boards around it"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Derive one result fully, show one system that bends its assumptions and trace one use where people feel the consequence",
+      "Rehearse the joins between boards, since that is where such talks break"
+     ]
+    },
+    {
+     "name": "Invite",
+     "do": [
+      "Seat a theorist, a builder and someone from another field",
+      "Ask each to interrupt when a claim outruns its support"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Rebuild the weakest board",
+      "Publish the notes with sources and open questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-7",
+   "name": "Claim Autopsy Seminar",
+   "summary": "Run a season of seminars that test bold computing claims, some written by machines, and record in advance what would change your mind.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Choose eight claims with public evidence, including two you want to be true",
+      "Hide the source for the first reading"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Write your confidence and the test that would move it",
+      "Check citations, baselines, data leaks and proof gaps"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Rerun or rederive one central piece per claim",
+      "Invite a defender when the authors decline"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Compare first and final confidence",
+      "Publish corrections to your own errors in the same type size as the rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-8",
+   "name": "Result Others Build On",
+   "summary": "Produce a new algorithm, proof, system or tool and carry it until independent experts use it in work of their own.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Aim",
+     "do": [
+      "State the known limit and how far you mean to move it",
+      "Get two skeptics to agree on the test"
+     ]
+    },
+    {
+     "name": "Create",
+     "do": [
+      "Keep a dated record of ideas, dead ends and evidence",
+      "Seek the simplest version that still advances the limit"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Publish with proof, code or data that others can check without asking you",
+      "Reward the person who finds a flaw with public credit"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Document an outside use and an outside extension",
+      "Write what they understood better than you did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-9",
+   "name": "Code of Ethics Stop Point",
+   "summary": "Take your own influential work through the ACM Code of Ethics and act on at least one finding that costs you something.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Match the code's principles on harm, honesty, privacy and fairness to real decisions in the project",
+      "List where you were silent"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Ask three affected people outside the field what the work changed for them",
+      "Pay for their time where your institution allows"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose to alter, delay, limit or withdraw one part",
+      "Write the cost and who will object"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Carry it out and publish the reason",
+      "Have an ethics-minded colleague check six months later whether it held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-10",
+   "name": "Plain-Spoken Field Standard",
+   "summary": "Lead the writing of a shared benchmark, specification or teaching text that fixes a confusion your field has lived with.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the confusion",
+     "do": [
+      "Collect ten papers or systems that use one term or measure in different ways",
+      "Show the damage it caused"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write definitions, test cases and what is out of scope",
+      "Ask rival groups to edit in the open"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have three teams use it with no help",
+      "Treat each different reading as a fault in the text"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Publish with versions, a change process and a retirement rule",
+      "Hand the chair to someone else after the first term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-hands-1",
+      "computer-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-computer-science-100-11",
+   "name": "Outside Examiner's Chair",
+   "summary": "Serve as outside examiner for a thesis or major project and leave both the candidate and the record better.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Go through the work twice, once for the claim and once line by line",
+      "Reproduce one result or proof before the exam"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write questions that let the candidate show the limit of the result",
+      "Send any fatal concern to the chair early"
+     ]
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Begin with the strongest contribution",
+      "Press until you reach \"I don't know\" and see how it is handled"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "State what is new, what is unproved and the exact changes required",
+      "Ask the chair whether your standard matched the degree's"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "computer-science",
+     "rung": 100,
+     "can_dos": [
+      "computer-science-100-head-2",
+      "computer-science-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

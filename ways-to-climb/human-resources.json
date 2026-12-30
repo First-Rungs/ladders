@@ -1,0 +1,2387 @@
+{
+ "ladder": "human-resources",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-human-resources-000-5",
+   "name": "Everybody Gets a Job",
+   "summary": "The learner shares a small group job so nobody is left out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and share",
+     "do": [
+      "Name the parts of the job",
+      "Let people choose in turns",
+      "Do yours"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out if it felt fair",
+      "Change it next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-hands-1",
+      "human-resources-00-head-1"
+     ]
+    },
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-head-1"
+     ]
+    },
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-010-4",
+   "name": "Hear Both Sides First",
+   "summary": "The helper listens to two people before offering any answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and repeat",
+     "do": [
+      "Give each the same time",
+      "Say each side until they agree you got it"
+     ]
+    },
+    {
+     "name": "Suggest",
+     "do": [
+      "Offer two fair ways",
+      "Let them choose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 10,
+     "can_dos": [
+      "human-resources-10-heart-1",
+      "human-resources-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-010-5",
+   "name": "Fair Isn't Always Equal",
+   "summary": "The learner explains when the same share is fair and when it isn't.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and sort",
+     "do": [
+      "Write five family job examples",
+      "Decide by age, time and need"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell one to the family",
+      "Change a real job if they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 10,
+     "can_dos": [
+      "human-resources-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-000-1",
+   "name": "Fair Rules Game Night",
+   "summary": "In one family game evening the learner says the rules before each game, names the rule that keeps it fair for everyone, and takes turns all night. They end with a 'Our Fair Rules' poster for the games shelf.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose three short games the whole family can play, even the youngest",
+      "For each game, tell a grown-up one rule that makes it fair for everyone",
+      "Decide a fair way to choose who goes first"
+     ]
+    },
+    {
+     "name": "Play and take turns",
+     "do": [
+      "Say the rules out loud before each game starts",
+      "Wait for your turn in every game, with your hands in your lap while others play",
+      "Notice one time when a rule stopped the game from being unfair"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw a poster called 'Our Fair Rules' with three rules that worked tonight",
+      "Tell your family what makes a rule fair for everyone, in your own words",
+      "Put the poster up by the games"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-head-1",
+      "human-resources-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-head-1",
+      "gaming-and-recreation-operations-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-000-2",
+   "name": "Build a Turn Jar",
+   "summary": "The learner makes a jar of name sticks that decides whose turn it is, then uses it for a week whenever turns matter, such as who picks the story or who goes first. The family ends up with a turn tool that everyone agrees is fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the turn jar",
+     "do": [
+      "With a grown-up, name three times at home when people argue about whose turn it is",
+      "Decorate one craft stick or paper strip for each person in the family",
+      "Put the sticks in a jar and agree the rule: pull a stick without looking, and that stick stays out until everyone has had a go"
+     ]
+    },
+    {
+     "name": "Use it for a week",
+     "do": [
+      "Bring the jar out each time a turn needs choosing",
+      "Wait calmly when your stick is not the one pulled",
+      "Put a count mark on the jar's label each time it is used"
+     ]
+    },
+    {
+     "name": "Tell why it is fair",
+     "do": [
+      "Show the jar and how it works to someone who has not seen it",
+      "Say why leaving a stick out until everyone has had a turn makes it fair for everyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-hands-1",
+      "human-resources-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-000-3",
+   "name": "The Calm Unfair Words",
+   "summary": "The family agrees a calm sentence for unfair moments, 'I think that is not fair because…', and a promise that anyone who says it calmly gets listened to. The learner practices with toys, then uses it for real over a few weeks and keeps a count with marks on a paper chart.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the pact",
+     "do": [
+      "Agree the calm sentence together: 'I think that is not fair because…'",
+      "Agree the promise: anyone who says it in a calm voice gets listened to, grown-ups too",
+      "Practice a calm voice and a shouting voice so everyone can hear the difference"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice with toys",
+     "do": [
+      "Act out a scene where one toy gets more turns than another",
+      "Say the calm sentence for the toy that was left out",
+      "Take one slow breath first, then say it again about a different scene"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Use the calm sentence when something really seems unfair at home or at play",
+      "Make a mark on a paper chart on the fridge each time you said it calmly",
+      "After a few weeks, count the marks and tell your family about one time the calm words worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-000-4",
+   "name": "Playground Turn Watch",
+   "summary": "On a trip to a nearby playground the learner waits in real lines for the slide and swings, and watches how children who do not know each other share them. Back home they draw the fairest rule they saw.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Wait and watch",
+     "do": [
+      "With a grown-up beside you the whole time, visit a playground at a busy time",
+      "Before playing, take off anything with strings, cords or a bike helmet, and let your grown-up feel whether the slide is too hot",
+      "Wait in line for the slide or a swing three times without pushing ahead",
+      "Give up the swing when your turn is done and someone is waiting, and watch for one rule the children use to keep turns fair, like a line or counting swings"
+     ]
+    },
+    {
+     "name": "Draw the fair rule",
+     "do": [
+      "At home, draw the fairest turn rule you saw",
+      "Tell your grown-up why that rule is fair for big children and little children",
+      "Say what you did while you waited that made waiting easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-hands-1",
+      "human-resources-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-010-1",
+   "name": "Run the Chore Chart",
+   "summary": "The learner lists the household's regular tasks, works out how big each one is, and builds a chart that shares them fairly. They run it for four weeks with a weekly check, and end with a chart the family agrees is fair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List and size the tasks",
+     "do": [
+      "List every regular household task and who does it now",
+      "Time or estimate how long each task takes and mark the ones nobody likes",
+      "Ask each person which tasks they can do at their age and which they would rather not do",
+      "Ask a parent to mark any task with cleaning sprays, sharp tools, heat, ladders or heavy lifting as grown-up only or grown-up beside you"
+     ]
+    },
+    {
+     "name": "Build the chart",
+     "do": [
+      "Share out the tasks so each person's weekly time is fair for their age",
+      "Make the tasks nobody likes rotate from week to week",
+      "Draw the chart, show it at a family meeting and change anything the family agrees is unfair"
+     ]
+    },
+    {
+     "name": "Run it four weeks",
+     "do": [
+      "Put the chart where everyone sees it and mark tasks as they get done",
+      "Hold a five-minute check each week: what got done, what felt unfair, what to swap",
+      "Keep doing your own tasks on the chart every week"
+     ]
+    },
+    {
+     "name": "Explain your chart",
+     "do": [
+      "Show the four finished weeks and the changes you made along the way",
+      "Explain to your family why sharing the work fairly made the household run better, with one example from the chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 10,
+     "can_dos": [
+      "human-resources-10-hands-1",
+      "human-resources-10-head-1"
+     ]
+    },
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-head-1"
+     ]
+    },
+    {
+     "ladder": "management",
+     "rung": 5,
+     "can_dos": [
+      "management-05-head-1",
+      "management-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-010-2",
+   "name": "The Fair Pick Kit",
+   "summary": "The learner builds a small box of fair ways to decide who does a task: straws to draw, a coin, a rotation card, a trade slip and 'one splits, the other chooses'. They use it to help two real people settle who does a job, after hearing both sides.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the kit",
+     "do": [
+      "Ask three people how they settle who does a job nobody wants, and write the ways down",
+      "Make a card for each fair way, with how it works and when it fits best",
+      "Put the cards, some straws and a coin in a labeled box"
+     ]
+    },
+    {
+     "name": "Practice listening first",
+     "do": [
+      "Write two listening rules for yourself: hear each person to the end, and say back what you heard",
+      "Practice on a pretend argument acted out by two family members",
+      "Ask each actor whether they felt heard before you offered a fair way"
+     ]
+    },
+    {
+     "name": "Settle a real one",
+     "do": [
+      "When two people at home disagree about who does a task, offer to help",
+      "Listen to each side and say it back before suggesting anything",
+      "Offer two fair ways from the kit and let them pick one together",
+      "Check a day later that the task got done and both people still think it was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 10,
+     "can_dos": [
+      "human-resources-10-hands-2",
+      "human-resources-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-000-6",
+   "name": "Same Turn Sand Timer",
+   "summary": "You use a sand timer to share one favorite toy and learn to hand it over when the sand runs out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a big toy with no small parts",
+      "Sit between two children and show how the sand falls",
+      "Use a sturdy plastic timer, not glass, and keep it out of a little one's mouth"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Take a turn",
+     "do": [
+      "Say \"my turn, then your turn\"",
+      "Turn the timer over with your grown-up"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Hand over the toy when the sand is gone",
+      "Say \"I want more time\" in a calm voice if you feel sad"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Play three rounds",
+      "Tell or show whether each person had the same sand time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 0,
+     "can_dos": [
+      "human-resources-00-hands-1",
+      "human-resources-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-010-6",
+   "name": "Chore Weight Vote",
+   "summary": "You rank eight home chores by how hard they feel and find out why one person's easy job is another person's hard one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw eight jobs such as setting the table, folding towels and feeding a pet",
+      "Give each person a set"
+     ]
+    },
+    {
+     "name": "Sort alone",
+     "do": [
+      "Put them from easiest to hardest without looking at anyone else's",
+      "Mark one you dislike and one you do not know how to do"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Ask why two lists differ before giving your view",
+      "With a grown-up's OK, trade one job so each person has one easy and one hard, and leave jobs with heat, blades, cleaning products or ladders to grown-ups"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a grown-up show you how to do your new job, then try the trade for three days",
+      "Ask each person whether it still feels fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 10,
+     "can_dos": [
+      "human-resources-10-head-1",
+      "human-resources-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-040-7",
+   "name": "Posting to Offer Audit Trail",
+   "summary": "You build a mock hiring file from approved posting to offer that another person can reconstruct without asking you what happened.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the start",
+     "do": [
+      "Write the job need, approval, posting dates, pay range where required and selection steps",
+      "Freeze the required criteria"
+     ]
+    },
+    {
+     "name": "Move applicants",
+     "do": [
+      "Log six fictional candidates through screen, interview, reference and decision",
+      "Use a reason tied to the job for each"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Prepare the offer after final approval",
+      "Notify those not chosen and set the retention date"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have someone trace one selected and one rejected person",
+      "Fix any gap or comment that does not belong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 40,
+     "can_dos": [
+      "human-resources-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-040-8",
+   "name": "I-9 Practice File Review",
+   "summary": "You review ten fictional work-eligibility files and earn sign-off for handling dates, documents and corrections by the current instructions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Use the current official Form I-9 instructions",
+      "Learn employee and employer sections, deadlines and that employees choose among acceptable documents"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Find missing signatures, late dates, expired documents and overcollection in mock files",
+      "Do not demand a particular document"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Mark, date and explain fixes as the instructions allow",
+      "Never backdate or replace the history"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Let a trained HR manager plant three errors",
+      "Handle each and store the training forms apart from general records"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 40,
+     "can_dos": [
+      "human-resources-40-hands-2",
+      "human-resources-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-040-9",
+   "name": "Applicant Courtesy Promise",
+   "summary": "You write and test a communication promise that keeps applicants informed without revealing private decisions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace the waits",
+     "do": [
+      "Map application received, screened out, interview, pause, offer and decline",
+      "Mark where applicants hear nothing"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a clear note for each",
+      "Give next date and contact, not blame or a false \"we'll keep you in mind\""
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three people who have applied for jobs whether each note is clear and respectful",
+      "Rewrite jargon"
+     ]
+    },
+    {
+     "name": "Put to use",
+     "do": [
+      "Have an HR lead adopt one note",
+      "Check after two weeks whether anyone is still waiting past the date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 40,
+     "can_dos": [
+      "human-resources-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-040-10",
+   "name": "HR Record Quality Sprint",
+   "summary": "You check one approved set of HR records and lower missing or conflicting fields without changing facts by guesswork.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "With the system owner, choose fields such as job code, supervisor and start date",
+      "Set access, source of truth and backup"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Export only what is allowed",
+      "Find blanks, impossible dates and codes that disagree",
+      "Keep a change log"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Send each question to the employee or record owner",
+      "Have another trained person verify high-impact fields"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Compare error rates before and after",
+      "Delete the working copy as policy requires and show the audit log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 40,
+     "can_dos": [
+      "human-resources-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-040-11",
+   "name": "Job Fair Observer Notebook",
+   "summary": "You visit a job fair as an observer and compare how three employers treat candidates and explain job requirements.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write questions on schedule, required skills, training and next steps",
+      "List what your own postings promise on each"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch access, wait, signs and tone",
+      "Ask the same questions at three tables",
+      "Mark a claim to verify later"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find one requirement tied to the work and one that needs more proof",
+      "Note who may be left out by it"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give your hiring manager a fair comparison",
+      "Suggest one change to your own booth or postings to test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 40,
+     "can_dos": [
+      "human-resources-40-head-1",
+      "human-resources-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-6",
+   "name": "Structured Interview Scorecard",
+   "summary": "You build a job-related interview for one role and get two interviewers to score the same evidence closely.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start with the job",
+     "do": [
+      "Choose four competencies from real tasks",
+      "Write one past-behavior and one situational question for each"
+     ]
+    },
+    {
+     "name": "Anchor scores",
+     "do": [
+      "Describe weak, acceptable and strong evidence without words such as \"culture fit\"",
+      "Set equal time and follow-up rules"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Interview two volunteers",
+      "Have two trained raters score alone before talking"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Discuss every gap over one point",
+      "Remove a question that rewards polish more than job evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-7",
+   "name": "Pay Transparency Job Rewrite",
+   "summary": "You rewrite three job descriptions so duties, essential functions, qualifications and pay language match the work and local law.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Verify",
+     "do": [
+      "Interview the manager and someone doing the job",
+      "Separate daily duties from rare wishes",
+      "Ask about physical demands and tools"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use active tasks",
+      "Keep degree only when needed",
+      "State schedule, exemption status and pay range as the location requires"
+     ]
+    },
+    {
+     "name": "Check fairness",
+     "do": [
+      "Remove age-coded, gendered and needless disability barriers",
+      "Label essential functions with reasons"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Have HR and employment counsel review",
+      "Test whether a worker recognizes the job without the title"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-8",
+   "name": "Harassment Intake Dry Run",
+   "summary": "You lead a mock intake that gets clear facts, explains next steps and does not promise secrecy you cannot give.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Review anti-retaliation, reporting and immediate-safety rules",
+      "Set a private room and a second option for where to report"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what happened, when, who may know and what the person needs now",
+      "Use their words",
+      "Do not ask why they waited"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Explain privacy limits, support, next contact and how to report retaliation",
+      "Record facts apart from your impressions"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an investigator play a second case",
+      "Correct leading, blame and any guess about the outcome"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-hands-2",
+      "human-resources-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-9",
+   "name": "Leave and Accommodation Case Clinic",
+   "summary": "You work one mixed leave or accommodation case a week and learn what to ask, route, record and leave to a specialist.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Use fictional facts involving family leave, pregnancy, disability, religious practice and state leave",
+      "Hide the answer"
+     ]
+    },
+    {
+     "name": "Route",
+     "do": [
+      "Find notice words an employee might use",
+      "Name the policy and law to check",
+      "Request only the medical information needed by the proper office"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Keep dates and options in the right file",
+      "Write a respectful holding reply when facts are missing"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Ask counsel or a leave specialist to review six",
+      "Track the assumption you make most often"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-head-1",
+      "human-resources-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-10",
+   "name": "Policy Rollout Hallway Test",
+   "summary": "You write one HR policy people can use and test it with six employees before it takes effect.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Bring the law, past questions and one real problem",
+      "Say who decides, who must follow and what happens when a rule is broken"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Put the main action in the first paragraph",
+      "Give examples, a contact, reporting route and effective date"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask workers from different jobs to use it on a case without help",
+      "Watch where they pause or interpret it differently"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Revise and have counsel and leaders approve",
+      "Compare questions and violations after sixty days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-050-11",
+   "name": "Employee Concern Resolution Log",
+   "summary": "You handle a season of low-risk employee concerns with a senior HR partner and close each one with a recorded answer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Triage",
+     "do": [
+      "Separate danger, harassment, wage, leave and conflict before promising help",
+      "Send high-risk matters to the assigned specialist at once"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Confirm facts and policy",
+      "Meet each side privately",
+      "Offer options and record who will do what by when"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Ask whether the agreed action happened",
+      "Protect the person who raised it from retaliation"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Report age, theme, outcome and reopen rate without names",
+      "Repair one common cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 50,
+     "can_dos": [
+      "human-resources-50-hands-2",
+      "human-resources-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-6",
+   "name": "Job Analysis Day Beside Work",
+   "summary": "You study one job through observation, records and interviews and produce the duties and competencies its pay and hiring should use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get a yes from the worker and manager, and have the manager go over the safety rules and any gear you need to wear",
+      "Read the current description and any incident records the manager can share with names and private details removed",
+      "Choose three contrasting days"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Stand where the manager says is safe, keep your hands off the equipment, and log tasks, tools, decisions, conditions and effort",
+      "Interview someone excellent and someone new when they are on a break from the work",
+      "Do not judge personality"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Group tasks by importance and frequency",
+      "Link required knowledge and skill to them",
+      "Mark essential functions"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Return the draft to two people who do the job",
+      "Settle disputes and date the version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-7",
+   "name": "Salary Band Compression Study",
+   "summary": "You test whether pay bands and actual salaries keep room between new and experienced workers without unlawful patterns.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get approved data on role, location, tenure and pay",
+      "Set who may view it",
+      "Correct job matches before statistics"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Calculate compa-ratio, range penetration and spread between hires and incumbents",
+      "Test pay gaps with controls that belong in the pay system"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Model targeted raises, range moves and timing",
+      "Show cost and who still waits"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have compensation counsel or a specialist check assumptions",
+      "Report limits and unexplained gaps plainly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-head-1",
+      "human-resources-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-8",
+   "name": "Benefits Eligibility Data Check",
+   "summary": "You reconcile one benefit plan's eligibility file with HR and payroll records and lead corrections through the plan rules.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the plan",
+     "do": [
+      "Write eligible groups, waiting period, dependent rules and change events",
+      "Use the current plan document"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Compare effective dates, deductions and status by unique ID",
+      "Find missing, extra and conflicting records"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Have the plan administrator approve each class of fix",
+      "Notify affected workers without exposing health details"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Reconcile the next cycle to zero unexplained differences",
+      "Repair the process that caused the largest group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-head-1",
+      "human-resources-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-9",
+   "name": "Turnover Cohort Story",
+   "summary": "You analyze who leaves, when and after what experience, then give leaders one recommendation that fits the evidence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the cohort",
+     "do": [
+      "Follow people from hire for twelve months",
+      "Separate voluntary, involuntary and transfer",
+      "Keep small groups private"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Draw survival curves by role and start group",
+      "Compare schedule, pay change, manager change and onboarding without claiming cause"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Add exit and stay interviews, including people who chose to remain",
+      "Look for facts that challenge your chart"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Propose one test with cost and owner",
+      "State what result would make you stop it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-10",
+   "name": "Hiring AI Adverse Impact Test",
+   "summary": "You test an AI hiring tool for unequal selection and write rules that keep people responsible for every decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define use",
+     "do": [
+      "Get intended task, training data, features and vendor limits",
+      "Check whether local law requires notice or an audit"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use lawful, protected test data",
+      "Calculate selection rates and use the four-fifths comparison only as a rough first check, not a legal standard, then use statistical and error analysis by group"
+     ]
+    },
+    {
+     "name": "Look past the score",
+     "do": [
+      "Test accents, gaps in work and disability access",
+      "Name features that act as a stand-in for protected status"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Set allowed use, human review, appeal, audit date and shutdown limit",
+      "Require a person to reject an unsupported recommendation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-060-11",
+   "name": "Unfair Finding Leadership Memo",
+   "summary": "You present an unwelcome people-data finding to a leader and hold to the evidence when pressed to soften it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "State the result, group size, uncertainty and what it does not prove",
+      "Bring the raw method and one trusted colleague to rehearse"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Lead with the harm and the decision needed",
+      "Avoid accusing one manager without evidence"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Answer doubt with data",
+      "Correct a real mistake",
+      "Do not remove a true result to protect a person or project"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Record owner, action and date",
+      "Have your mentor judge accuracy, courage and respect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 60,
+     "can_dos": [
+      "human-resources-60-heart-1",
+      "human-resources-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-6",
+   "name": "Workplace Investigation File",
+   "summary": "You run a full mock investigation and defend a finding that follows from evidence rather than who seems more likable.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Define the allegation, policy and scope",
+      "Secure records",
+      "Check conflicts, immediate measures and whether counsel should direct it"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Order witnesses for a reason",
+      "Ask open then precise questions",
+      "Give the respondent the key claims and a fair chance to answer"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare consistency, records, motive and opportunity",
+      "Use the policy's evidence standard",
+      "State what remains uncertain"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an experienced investigator challenge the file",
+      "Correct confidentiality, retaliation notice or conclusion gaps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-head-1",
+      "human-resources-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-7",
+   "name": "Accommodation Dialogue Trial",
+   "summary": "You lead one mock accommodation process from first request to a workable trial and written follow-up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear",
+     "do": [
+      "Use a worker's plain words",
+      "Confirm the barrier and essential job functions",
+      "Keep the diagnosis out of the manager's hands"
+     ]
+    },
+    {
+     "name": "Explore",
+     "do": [
+      "Ask the employee for ideas",
+      "Compare equipment, schedule, task and reassignment options",
+      "Record cost, effect and undue-hardship facts"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Agree on one option, owner, start and review date",
+      "Tell coworkers only what they need for their work"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test whether the barrier is gone",
+      "Change the plan or explain a denial with specialist review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-8",
+   "name": "Site Employee Relations Dashboard",
+   "summary": "You run site HR for a season with an adviser and use one private dashboard to resolve problems before they grow.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set measures",
+     "do": [
+      "Track case age, repeat cause, absence, overtime, injury and early turnover",
+      "Limit access and remove names from summaries"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Review urgent matters daily and trends weekly",
+      "Give managers one agreed action with a date"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "Check whether a rising rate rests on only two or three cases",
+      "Listen to workers before calling a pattern a performance problem"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show leaders two causes reduced and one still open",
+      "Have the adviser audit five cases from intake to close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-9",
+   "name": "Respectful Termination Rehearsal",
+   "summary": "You practice termination meetings until the employee hears the decision, next steps and help in under ten minutes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check the ground",
+     "do": [
+      "Review reason, consistency, authority, final pay, access and safety plan with counsel or senior HR",
+      "Stop if facts are unsettled"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the decision in the first two sentences",
+      "Remove debate, praise that confuses and blame",
+      "Prepare a human contact for questions"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Role-play anger, silence and \"is there another job?\"",
+      "Give water, belongings plan and transport help without crowding"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a trained HR leader judge clarity and dignity",
+      "Record what the manager must do afterward and what no one may gossip about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-10",
+   "name": "Performance Plan Fairness Review",
+   "summary": "You rebuild a vague performance plan into one with fair evidence, support, time and a possible path to success.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find facts",
+     "do": [
+      "Read goals, coaching, workload and comparison cases",
+      "Remove hearsay and expectations added after the result"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Name observable gaps, standard, training, tools, review dates and consequence",
+      "Check whether leave or accommodation issues need a separate route"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask the manager to provide every promised support",
+      "Remove a target the worker cannot control"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have employment counsel or senior HR review",
+      "Record completion, extension or next action from evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-hands-1",
+      "human-resources-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-070-11",
+   "name": "Return to Work Resource Day",
+   "summary": "You host a private resource session for workers returning from leave and improve one confusing point in the process.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put policy, schedule, payroll and accommodation contacts in plain language",
+      "Offer interpretation and private rooms"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Let workers name what they need",
+      "Keep diagnosis and family details out of notes",
+      "Send urgent issues to the specialist"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Complete only forms you are trained to handle",
+      "Make the next appointment before the worker leaves"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Fix the question most people asked",
+      "Check two weeks later that promised contacts happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 70,
+     "can_dos": [
+      "human-resources-70-hands-2",
+      "human-resources-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-6",
+   "name": "Organization Span and Layer Test",
+   "summary": "You compare the reporting structure of one unit with its work and design two alternatives with their human costs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Get actual reporting lines, spans, decision rights and handoffs",
+      "Interview people where decisions stall"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare manager load, approval time and duplicated work",
+      "Avoid treating one span target as right for every job"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Draw two structures",
+      "Trace ten real decisions through each",
+      "Estimate movement, pay, skill and disruption"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Hear managers and affected staff",
+      "Defend one structure and write the signs that would make you change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-7",
+   "name": "Total Rewards Preference Study",
+   "summary": "You redesign a reward package using workforce evidence, legal limits and what employees value rather than leaders' guesses.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Build total cost and eligibility by group",
+      "Benchmark salary, bonus, benefits, leave and flexibility with documented matches"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Survey workers and hold small groups",
+      "Use trade-off questions",
+      "Protect demographic groups too small to report"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Model three packages, including current state",
+      "Test pay, tax, retirement and equity effects with specialists"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Explain who gains and loses",
+      "Compare use, retention and complaints after the first cycle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-head-1",
+      "human-resources-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-8",
+   "name": "Workforce Supply Forecast Model",
+   "summary": "You build a twelve-month workforce plan that matches critical work with internal movement, hiring and training under three scenarios.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define demand",
+     "do": [
+      "Turn output into required roles and hours",
+      "Add leave, training and part-time patterns",
+      "Find the assumption that drives most need"
+     ]
+    },
+    {
+     "name": "Forecast supply",
+     "do": [
+      "Model exits, promotions and time to competence",
+      "Compare with outside labor supply"
+     ]
+    },
+    {
+     "name": "Close gaps",
+     "do": [
+      "Mix redesign, training, retention and hiring",
+      "Do not assume overtime or automation costs nothing to people"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Backcast last year",
+      "Have finance and operating managers challenge three scenarios and set a refresh trigger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-9",
+   "name": "Human Review AI Rulebook",
+   "summary": "You write an organization's AI rules for hiring and employment decisions and test whether a real reviewer can overrule the tool.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "Include screening, scheduling, performance, attrition and vendor tools",
+      "Name owner, data and consequence for each"
+     ]
+    },
+    {
+     "name": "Set rules",
+     "do": [
+      "Ban use on listed high-harm cases",
+      "Require notice, access, bias tests, record retention and an appeal"
+     ]
+    },
+    {
+     "name": "Design review",
+     "do": [
+      "Give the human relevant evidence, authority and time",
+      "Plant bad recommendations and measure how often people simply accept them"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Have counsel, workers and data experts sign or dissent",
+      "Stop tools that do not meet the rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-hands-2",
+      "human-resources-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-10",
+   "name": "Employee Voice Design Lab",
+   "summary": "You build one people process with the employees who use it and show what their ideas changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Recruit",
+     "do": [
+      "Choose a process such as transfers or leave return",
+      "Include remote, hourly, disabled and new workers",
+      "Pay for time"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Follow their steps and waits",
+      "Separate legal requirements from habits",
+      "Let them rank the problem to solve"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Prototype two versions",
+      "Test language, access, time and manager effort with real cases"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Publish which ideas were used, refused or delayed and why",
+      "Check outcomes for groups least heard before launch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-heart-1",
+      "human-resources-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-080-11",
+   "name": "People System Launch Control",
+   "summary": "You launch a promotion or pay system and keep or change it based on results agreed before the first employee entered it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set proof",
+     "do": [
+      "Name purpose, users, controls, process owner and success measures",
+      "Capture a baseline and allowed downside"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Test permissions, forms, calculations, manager training and appeals",
+      "Run a small group before full launch"
+     ]
+    },
+    {
+     "name": "Roll out",
+     "do": [
+      "Watch errors and unequal access daily",
+      "Give a clear pause authority",
+      "Fix the source before continuing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare process time, employee understanding, outcomes by group and cost after two cycles",
+      "Publish the decision to keep, revise or stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 80,
+     "can_dos": [
+      "human-resources-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-6",
+   "name": "People Strategy Measure Tree",
+   "summary": "You connect three business goals to people actions and measures without pretending that every movement proves cause.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the tree",
+     "do": [
+      "Write how a skill, schedule or leadership change could affect a business result",
+      "Mark each assumption"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Pair leading signs such as time to competence with outcomes such as quality",
+      "Add a harm measure such as overtime"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare sites or time periods with a finance partner",
+      "Look for another explanation and small-group privacy risk"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Drop one popular but useless metric",
+      "Have the leadership team make one decision from the new tree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-7",
+   "name": "Multi-Site HR Service Compact",
+   "summary": "You lead HR staff at several sites to one reliable service promise while leaving room for local needs.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Review response, case aging, hiring and investigation quality",
+      "Visit each site and meet workers on different shifts"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Set shared response limits, escalation, privacy and records",
+      "Let sites choose local office hours or languages"
+     ]
+    },
+    {
+     "name": "Lead through staff",
+     "do": [
+      "Give each HR lead a standard to own",
+      "Hold a weekly case and barrier review"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare trust and service across sites after two quarters",
+      "Move resources to the widest gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-8",
+   "name": "HR Leader Promotion Portfolio",
+   "summary": "You prepare one HR staff member for leadership and defend their readiness with evidence from difficult work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set outcomes",
+     "do": [
+      "Choose people judgment, business sense, investigation, strategy and team leadership",
+      "Agree on what \"ready\" looks like"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Give a budget, conflict, analysis and team task",
+      "Protect them from the stretch that would put employees at risk"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Collect feedback from peers and workers",
+      "Separate style preference from a missed duty",
+      "Let the person answer it"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present the file to two senior leaders",
+      "Promote, extend development or change path with a stated reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-9",
+   "name": "First Year HR Manager Compass",
+   "summary": "You mentor one HR manager through a full operating cycle and help them act alone on hard decisions by the end.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set a line",
+     "do": [
+      "Agree on what can be discussed, urgent escalation and three first-year outcomes",
+      "Meet without the manager's boss when candor matters"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Bring one budget, legal risk, employee case and leader conflict each month",
+      "Ask what evidence is missing before advice"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Observe a policy meeting and a performance talk",
+      "Name one strength and one risky habit"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Let the manager lead the final quarter",
+      "Compare decisions, team trust and self-care with the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-10",
+   "name": "Labor Relations Listening Visit",
+   "summary": "You visit three worksites and listen to employees, managers and labor representatives before changing a people strategy.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read agreements, grievances and applicable labor law with counsel",
+      "Agree on neutral terms and no promises that change bargaining"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Meet each group separately",
+      "Ask what helps work, dignity and trust",
+      "Record themes without tracing comments to people"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set themes beside data and strategy",
+      "Mark where leaders asked workers to carry an unspoken cost"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Tell every group what you heard and which decisions belong in bargaining",
+      "Return with one completed action"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-head-1",
+      "human-resources-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-090-11",
+   "name": "Community Career Bridge Program",
+   "summary": "You open an entry path with local education and support groups and measure whether people remain and advance.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design together",
+     "do": [
+      "Ask groups shut out of current hiring what blocks application, travel, schedule and training",
+      "Remove a requirement the job does not need"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Pair paid training, a trained supervisor, benefits explanation and a named employee mentor",
+      "Set the same quality standard as other hires"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Track access, completion, placement, pay and advancement without public personal stories",
+      "Give participants a private way to report trouble"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare one-year results and cost with other entry routes",
+      "Fund, change or end the program and publish why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 90,
+     "can_dos": [
+      "human-resources-90-hands-2",
+      "human-resources-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-6",
+   "name": "New Organization Labor Model",
+   "summary": "You use labor-relations research to design decision and voice systems for an organization no existing model describes.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a platform cooperative, volunteer fire network or distributed care team",
+      "Map employers, workers, dependence and who holds power"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare strategic HRM, procedural justice, collective voice and job-quality research",
+      "Find where each assumes a normal office"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set work rules, pay, participation, grievances and accountability",
+      "Run legal and unintended-incentive tests"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a labor scholar and people inside the setting",
+      "Rewrite the part neither would accept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-7",
+   "name": "Skills Architecture Pilot",
+   "summary": "You lead one skill-based people system through hiring, pay, learning and movement, with a fair route for skills that are hard to certify.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Build skill evidence with expert and novice workers",
+      "Separate level, scope and years served",
+      "Test wording across jobs"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Use the same skills to choose work, learning, promotion and pay",
+      "Give workers a way to correct their record"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Test two job families",
+      "Compare quality, movement, pay differences and administrative load",
+      "Look for new barriers"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Set data owner, expiry and appeals",
+      "Expand only when prewritten people and performance limits are met"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-hands-1",
+      "human-resources-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-8",
+   "name": "Senior HR Leader Practicum",
+   "summary": "You train experienced HR managers through live strategy cases and certify only those whose decisions stand up to challenge.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Name decisions they must make on structure, pay, conflict, analytics and automation",
+      "Give a public rubric"
+     ]
+    },
+    {
+     "name": "Teach through work",
+     "do": [
+      "Assign one organization problem and one frontline shadow",
+      "Bring research after their first answer"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Have finance, counsel and an employee representative question each capstone",
+      "Score evidence and dignity as well as polish"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Observe each graduate in a hard review six months later",
+      "Require another case where judgment did not transfer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-9",
+   "name": "Fair Automation Charter",
+   "summary": "You lead an organization to adopt a public charter for automation that shows workers what will change and how they can challenge it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Inventory systems that affect pay, schedules, promotion, monitoring and job loss",
+      "Ask affected groups what fairness needs"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set purpose, minimum data, human authority, training, notice, reasoned decisions, appeal and yearly review",
+      "Name uses you will refuse"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Apply it to one tool that leaders want and workers fear",
+      "Record each concession and unresolved disagreement"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Have the governing body approve and publish it",
+      "Bring in an outside reviewer after the first year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-heart-1",
+      "human-resources-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-10",
+   "name": "People Research Reanalysis",
+   "summary": "You repeat or challenge a finding in HR research with workplace data and state where it does and does not hold.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a claim such as structured interviews predicting performance or flexible scheduling reducing turnover",
+      "Read measures and missing data"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Get ethics approval and written data permission",
+      "Register the model and smallest useful effect before analysis"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Clean without looking at outcomes",
+      "Report interval, sensitivity checks and groups too small to judge"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Have another analyst reproduce it",
+      "Submit the study or share the null result with its method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-human-resources-100-11",
+   "name": "People System Ethics Seminar",
+   "summary": "You run a year-long seminar in which HR leaders judge hard uses of power, data and automation and revise their own work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set cases",
+     "do": [
+      "Include medical privacy, a secret pay gap, union activity, workplace surveillance and a flawed algorithm",
+      "Bring policy, facts and dissent"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Make each leader state the interests harmed by the chosen action",
+      "Pair employment law with procedural and distributive justice"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have leaders draft the message to affected employees",
+      "Invite an employee advocate to question it"
+     ]
+    },
+    {
+     "name": "Show change",
+     "do": [
+      "Compare a decision each participant would now make differently",
+      "Have an alumni leader teach the next group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "human-resources",
+     "rung": 100,
+     "can_dos": [
+      "human-resources-100-hands-2",
+      "human-resources-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

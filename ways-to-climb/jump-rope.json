@@ -1,0 +1,917 @@
+{
+ "ladder": "jump-rope",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-jump-rope-first-jumps-1",
+   "name": "Family Rope Fitting Shop",
+   "summary": "The learner becomes the family's rope fitter: they learn the stand-on-the-middle test, then size a rope for themselves and for everyone else at home who wants one. At the end each person has a rope that fits, marked with their own color of tape on the handles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fit your own rope",
+     "do": [
+      "Stand on the middle of the rope with both feet and pull the handles straight up",
+      "Check where the handles reach: somewhere between the middle of your chest and your armpits is right",
+      "If the rope is too long, shorten it or tie a knot below each handle, then test again",
+      "If it is far too short, choose another rope or a longer piece of cord"
+     ]
+    },
+    {
+     "name": "Fit the family",
+     "do": [
+      "Run the same test on each person at home who wants a rope, telling them where to stand and what you are checking",
+      "Shorten, tie off or swap ropes until each one fits its owner",
+      "Wrap a different color of tape round each person's handles so the ropes do not get mixed up"
+     ]
+    },
+    {
+     "name": "Prove the fit",
+     "do": [
+      "Show a parent the fitting test on yourself and explain what too long and too short look like",
+      "Have each person turn their rope slowly over their head once to check it clears",
+      "Store the ropes coiled in a bag out of reach of babies and toddlers, never tied to a bed, rail or play frame"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "first-jumps",
+     "can_dos": [
+      "jump-rope-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-first-jumps-2",
+   "name": "Ten in a Row",
+   "summary": "A short daily practice that takes a child from single jumps to ten basic bounces in a row without a miss. A chart records the best run each day, and the learner learns to reset the rope behind their heels and start again calmly after every miss.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the bounce",
+     "do": [
+      "Keep a grown-up nearby",
+      "Without a rope, do small jumps with feet together, landing on the balls of your feet",
+      "Hold both handles in one hand and turn the rope at your side from the wrist, elbows near your body, while you bounce",
+      "Put it together: turn the rope over, jump once, stop, and reset the rope behind your heels"
+     ]
+    },
+    {
+     "name": "Build the run",
+     "do": [
+      "Practice for ten minutes a day and write your best run of jumps on a chart",
+      "After every miss, put the rope behind your heels, take one breath, and start again",
+      "On a day with lots of misses, finish the ten minutes anyway and say one thing that went better than yesterday"
+     ]
+    },
+    {
+     "name": "Ten for an audience",
+     "do": [
+      "Show a family member ten or more basic bounces in a row without a miss",
+      "If you miss in front of them, reset calmly and go again, up to five tries",
+      "Show them your chart and point to the day it started to click"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "first-jumps",
+     "can_dos": [
+      "jump-rope-1-hands-3",
+      "jump-rope-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-first-jumps-3",
+   "name": "Jump Spot Scouts",
+   "summary": "The learner takes a rope and a checklist on a walk round home and the neighborhood, rating each possible jumping spot for surface, space overhead and room around. They come back with a hand-drawn map of the three best spots and can set one up safely before a single jump.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the checklist",
+     "do": [
+      "Write a checklist: laced sports shoes, flat ground, dry and not slippery, nothing overhead, clear space all round, people standing out of the rope's reach",
+      "List surfaces that suit jumping, such as a gym floor, a mat, wood or packed dirt, and note that concrete is one to avoid",
+      "Put on your shoes, tie the laces, and pack the rope and the checklist"
+     ]
+    },
+    {
+     "name": "Scout the spots",
+     "do": [
+      "Check three spots at home, indoors and out, against the checklist",
+      "Walk with a grown-up to three spots nearby, such as a park path, a playground or a hall, and check each one",
+      "Give each spot a score out of five and write what is wrong with the low scorers"
+     ]
+    },
+    {
+     "name": "Test and map",
+     "do": [
+      "At your top three spots, swing the rope slowly once to check overhead, ask people to step back, then do five jumps",
+      "Draw a map showing the three best spots and one spot to avoid, with the reason",
+      "Set up one spot from scratch in front of a parent, saying each check out loud before you jump"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "first-jumps",
+     "can_dos": [
+      "jump-rope-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-1",
+   "name": "Sing Talk Puff",
+   "summary": "The learner learns the talk test by skipping at three efforts on purpose: easy enough to sing, moderate enough to talk, and hard enough that only a few words come out. By the end they can call the effort they are at, pick one before they start, and slow down or rest to stay there.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel the three efforts",
+     "do": [
+      "Keep a grown-up nearby",
+      "Skip slowly and sing a song you know: that is easy",
+      "Skip a little faster until you cannot sing but can still say a full sentence: that is moderate",
+      "Skip fast for a short burst until only a few words come out: that is hard, so rest afterwards"
+     ]
+    },
+    {
+     "name": "Call it and hold it",
+     "do": [
+      "On four different days, say before you start which effort you are choosing",
+      "Every thirty jumps or so, test yourself by singing a line or saying a sentence",
+      "If you have drifted harder than you chose, slow the rope or take a short rest until you are back"
+     ]
+    },
+    {
+     "name": "Prove it to a listener",
+     "do": [
+      "Ask a family member to listen while you skip and call out 'easy', 'moderate' or 'hard' for you to move to",
+      "Show the talk test at each one so they can hear the difference",
+      "Explain when you would choose each effort and how you get back to it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-2",
+   "name": "The Great Count Check",
+   "summary": "A one-weekend investigation into who counts best: the learner, a partner, or a gadget. The learner and a partner count each other's jumps by hand, compare with a counting rope, watch or phone counter if the family has one, and end with a results sheet and a verdict on which count to trust when they disagree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree the rules and count by hand",
+     "do": [
+      "Keep a grown-up nearby",
+      "With a partner, agree what counts as a clean jump: the rope passes under both feet without catching",
+      "Skip three sets while counting your own jumps, once out loud and twice in your head",
+      "Have your partner count the same sets and write both numbers down side by side"
+     ]
+    },
+    {
+     "name": "Swap and stay honest",
+     "do": [
+      "Count three sets for your partner, counting only clean jumps and saying 'miss' when the rope catches",
+      "Listen to your partner's count of your jumps and write it down without arguing, even when it is lower than yours",
+      "Circle every set where the two counts differ and talk about what probably happened"
+     ]
+    },
+    {
+     "name": "Test a second counter and decide",
+     "do": [
+      "Repeat three sets using a counting rope, a watch, a phone counter or a second person, alongside your hand count",
+      "Find a case where it counted a miss as a jump or skipped a real jump, if there is one",
+      "Show your results sheet to the family and say which count you would trust when two differ, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-head-2",
+      "jump-rope-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-3",
+   "name": "Steady Skip Season",
+   "summary": "For a season the learner skips three times a week to a plan they wrote: steady skipping with short planned rests, switching between the basic bounce and the alternate-foot step. The skipping blocks grow a little every two weeks, and the season ends with several steady minutes shown to the family.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the plan",
+     "do": [
+      "Keep a grown-up nearby",
+      "Time how long you can skip at an easy effort before you need a rest, and write it down as your starting block",
+      "Plan each session as four skipping blocks with a short rest between each one",
+      "Choose three days a week and put the plan where the family can see it"
+     ]
+    },
+    {
+     "name": "Skip the season",
+     "do": [
+      "Do each session at an easy-to-moderate effort, steady all the way, with no sprinting and stopping",
+      "Switch between the basic bounce and the alternate-foot step inside each block",
+      "Tick each session on the plan and make the blocks a little longer every two weeks"
+     ]
+    },
+    {
+     "name": "Show the steady minutes",
+     "do": [
+      "Skip for the family for several minutes with your planned rests, while someone times you",
+      "Use both steps and keep the same pace from the first block to the last",
+      "Put your first and last weeks side by side and say what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-4",
+   "name": "Skip for the Food Shelf",
+   "summary": "The learner runs a small skip-a-thon for a nearby food collection: relatives and neighbors pledge a tin or packet for every hundred clean jumps. A partner counts honestly, the learner paces the jumps over a week instead of sprinting, and the activity ends with a signed count sheet and a box of food delivered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the pledges",
+     "do": [
+      "With a parent, find a food collection near you and ask what items it needs",
+      "Make a pledge sheet and ask relatives and neighbors you know to pledge one item for every hundred clean jumps",
+      "Set a goal for the week that you can reach at a steady effort"
+     ]
+    },
+    {
+     "name": "Skip and count",
+     "do": [
+      "Skip in steady blocks with short planned rests on five days, switching between the basic bounce and the alternate-foot step",
+      "Have a partner count only the clean jumps and call out each miss",
+      "Accept your partner's number each day, and both sign it on the count sheet",
+      "Count honestly for your partner or a sibling if they skip too"
+     ]
+    },
+    {
+     "name": "Collect and deliver",
+     "do": [
+      "Add up the week and show each person who pledged the signed count sheet",
+      "Collect the pledged items and pack them in a box",
+      "Deliver the box with a parent and tell the family the final count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-hands-1",
+      "jump-rope-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-5",
+   "name": "Park Balance and Hop Trail",
+   "summary": "The learner takes a rope to a nearby park and lays out a trail of stations: balancing on each foot, hopping over the rope on each foot, and a slow stretch stop for calves, thighs and shoulders. After practicing, they lead a friend or family member round the whole trail.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and set up",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Draw a trail with four stations: balance, right-foot hops, left-foot hops and the stretch stop",
+      "At the park, find a flat, dry patch with nothing overhead and people well out of the rope's reach",
+      "Mark each station with a stick, a chalk mark or a water bottle"
+     ]
+    },
+    {
+     "name": "Practice each foot",
+     "do": [
+      "Stand balanced on one foot for a slow count of ten, then the other",
+      "Hop over the turning rope on your right foot, then on your left, and write down your best run on each",
+      "Give your weaker foot two extra turns"
+     ]
+    },
+    {
+     "name": "Stretch and lead",
+     "do": [
+      "At the stretch stop, do slow stretches for your calves, the front of your thighs and your shoulders, holding each one still without bouncing",
+      "Lead a friend or family member round the trail, showing each station first",
+      "Show them how to hold a stretch still and count the hold for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-2",
+   "name": "Cross and Backward Season",
+   "summary": "Three or four times a week for a season, the learner practices side swings, the criss-cross and backward jumping, linking each into a run of basic bounces. A log shows the longest linked run each week.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick three or four days a week and a safe spot",
+      "Warm up with easy basic bounces each time"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Practice side swings, the criss-cross and backward jumping, each linked into basic bounces",
+      "Log the longest linked run of each trick every week",
+      "Stop and rest if your shins, ankles or feet hurt"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Show a family member each trick linked into basic bounces",
+      "Point to the week each trick started to link"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-3",
+   "name": "Double Under Sign-off",
+   "summary": "The learner works up to double unders with a slightly higher jump, a fast turn from the wrists and soft landings, building slowly to spare their shins. The sign-off is a few double unders in a row in front of a coach, a PE teacher or a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build up",
+     "do": [
+      "Practice a slightly higher bounce with soft landings on the balls of your feet",
+      "Add one fast turn from the wrists between single bounces",
+      "Keep sessions short and add a little each week, not a lot at once"
+     ]
+    },
+    {
+     "name": "Link and show",
+     "do": [
+      "Link a few double unders, with or without single bounces between",
+      "Show a coach, PE teacher or parent a few in a row with soft landings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-counting-and-pacing-6",
+   "name": "Sealed Count Match",
+   "summary": "You and a partner count the same thirty seconds in secret and learn to count so honestly that the slips agree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Decide that only a clean pass under both feet counts",
+      "Say \"miss\" aloud whenever the rope stops"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "One jumps for thirty seconds while both keep the count, silently and without hints",
+      "Write the numbers and fold the slips"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open them together and accept the partner's number for the record",
+      "Watch a slow-motion video if you differ by more than two, then say what fooled the counter"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Get within one of each other in five straight rounds",
+      "Have a third person count the last one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "counting-and-pacing",
+     "can_dos": [
+      "jump-rope-2-heart-1",
+      "jump-rope-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-6",
+   "name": "Penguin Taps to Double Unders",
+   "summary": "You build a double under from the wrists up, starting with no rope at all.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Tap",
+     "do": [
+      "Jump a little higher than usual and tap your thighs twice before landing",
+      "Keep your body tall and land softly with bent knees"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Hold both handles in one hand and spin the rope twice for each jump",
+      "Listen for two quick whips"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Do three easy bounces, then one double",
+      "Stop when your heels start to slam or your calves ache"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Record the best set out of five each session",
+      "Show a coach three in a row with singles between, then two with none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-hands-2",
+      "jump-rope-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-7",
+   "name": "Trick Taken Apart Card",
+   "summary": "You break one rope trick into four practice steps clear enough for someone else to learn from your card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a side swing, criss-cross or backward turn that you can already do",
+      "Film it with a parent's device and watch it slowly"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Write one step without the rope, one with half the move, one full try and one linked to basic bounces",
+      "Say what changes in the arms and what changes in the jump"
+     ]
+    },
+    {
+     "name": "Add the usual miss",
+     "do": [
+      "Name the common fault, such as hands too high on the cross",
+      "Write the cue that fixes it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the card to another jumper and say nothing",
+      "Rewrite the step where they got stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-head-1",
+      "jump-rope-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-8",
+   "name": "Run In, Three Jumps, Out",
+   "summary": "You learn to enter and leave a turning long rope at the right moment without breaking its beat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Stand beside a turner and clap each time the rope taps the ground",
+      "Say \"now\" just after it passes your face"
+     ]
+    },
+    {
+     "name": "Run through",
+     "do": [
+      "Go straight under without jumping, five times",
+      "Leave by the far turner's shoulder"
+     ]
+    },
+    {
+     "name": "Jump",
+     "do": [
+      "Enter, jump in the middle three times and leave on the next turn",
+      "Look at the turner's hands instead of your feet"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Do five clean trips in a row, starting from both sides",
+      "Have the turners confirm the rope never slowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-tricks-and-long-rope-9",
+   "name": "Eggbeater Turners' Clinic",
+   "summary": "You and a partner learn to turn two ropes evenly for double dutch and hold the beat for a nervous jumper.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Match one rope",
+     "do": [
+      "Turn a single long rope with elbows near your sides until it brushes the ground at the same spot",
+      "Count aloud together"
+     ]
+    },
+    {
+     "name": "Add the second",
+     "do": [
+      "Turn the ropes inward, one hand after the other, and listen for an even tap-tap",
+      "Stop and restart when it gallops"
+     ]
+    },
+    {
+     "name": "Serve the jumper",
+     "do": [
+      "Ask what speed they want and count \"ready, go\"",
+      "Drop both ropes at once when anyone says stop or walks too close"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Keep an even beat for one minute with no jumper, then for ten jumps with one",
+      "Ask the jumper what helped them get in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "tricks-and-long-rope",
+     "can_dos": [
+      "jump-rope-3-hands-3",
+      "jump-rope-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-6",
+   "name": "Thirty-Two Counts on Paper",
+   "summary": "You write a short rope routine in eight-count boxes before you try a single jump of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the boxes",
+     "do": [
+      "Make four rows of eight counts",
+      "Put a clear starting pose in the first box and a finish on count eight of the last"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Give the first row to basic bounces and the next two to three tricks",
+      "Leave two bounces between hard ones to recover"
+     ]
+    },
+    {
+     "name": "Check the flow",
+     "do": [
+      "Write where your arms end each trick and whether the next can begin there",
+      "Swap any pair that would tangle"
+     ]
+    },
+    {
+     "name": "Read it back",
+     "do": [
+      "Clap and say the routine with no rope",
+      "Ask a jumper to find the riskiest join and tell where a routine like this could go next, such as a school show or freestyle event"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-7",
+   "name": "Miss, Pick Up, Go On",
+   "summary": "You rehearse the recovery so a tangled rope costs four counts instead of the whole routine.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Choose a move that fits anywhere, such as four side swings",
+      "Know which count you will rejoin on"
+     ]
+    },
+    {
+     "name": "Plant misses",
+     "do": [
+      "Have a partner call \"miss\" at surprise moments",
+      "Let the rope drop, smile, swing it back and rejoin with the music"
+     ]
+    },
+    {
+     "name": "Join tricks",
+     "do": [
+      "Repeat the two weakest links ten times each",
+      "Keep the pause between tricks under two counts"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Perform for two people with one planned miss",
+      "See if they can tell which one was planned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-8",
+   "name": "Rope Size, Space and First Bounce",
+   "summary": "You teach one beginner to fit a rope, choose a good place and do five basic bounces in a row.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fit",
+     "do": [
+      "Have them stand on the middle of the rope and bring the handles up to about the armpits",
+      "Tie or adjust it so it clears the head"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Check for flat ground, shoes tied and arm-length space all around",
+      "Point out why bare concrete is harder on legs than a gym floor"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do one slow bounce and say \"turn, hop, land soft\"",
+      "Let them turn the rope in one hand while hopping first"
+     ]
+    },
+    {
+     "name": "Correct one thing",
+     "do": [
+      "Choose the biggest fault, such as jumping too high",
+      "Praise the change and have them teach the first step back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-9",
+   "name": "Everyone Stays In Section",
+   "summary": "You build a sixteen-count group section where the slowest jumper has a real part that audiences notice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Have each jumper name one trick they do well every time",
+      "Set the music to the speed the newest jumper can keep"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use canons, partner mirrors or long-rope turns so different skills happen together",
+      "Agree the counts aloud and write them down"
+     ]
+    },
+    {
+     "name": "Practice kindly",
+     "do": [
+      "Give one \"keep\" and one \"try\" after each run",
+      "Change the plan, not the person, when a part fails three times"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Perform it twice in a row with everyone starting and ending together",
+      "Ask a watcher whose part they remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-heart-2",
+      "jump-rope-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-10",
+   "name": "Ropes Out First Week",
+   "summary": "You choose active play on your own for seven days and invite one other person each time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make it easy",
+     "do": [
+      "Hang the rope by the door and pick two backup games, such as tag or hopscotch, in a place a parent has agreed to",
+      "Tell nobody to remind you"
+     ]
+    },
+    {
+     "name": "Start",
+     "do": [
+      "Choose before you turn on a screen",
+      "Do at least ten minutes at a pace where you can still talk"
+     ]
+    },
+    {
+     "name": "Invite",
+     "do": [
+      "Ask one person in a specific way, such as \"Want to turn for me for five minutes?\"",
+      "Take no kindly and jump anyway"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Mark who chose, who came and what you did",
+      "Tell a parent which invitation worked best and plan the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jump-rope-a-short-routine-11",
+   "name": "Three Minute Team Show",
+   "summary": "You and a small group perform a short rope show at a school, library or community event and end it cleanly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange with an adult",
+     "do": [
+      "Check floor, ceiling height, music and time",
+      "Mark a line that watchers stay behind, longer than your longest rope"
+     ]
+    },
+    {
+     "name": "Order it",
+     "do": [
+      "Open with everyone, feature two short solos or pairs and end on one shared landing",
+      "Put spare ropes at both sides"
+     ]
+    },
+    {
+     "name": "Rehearse whole",
+     "do": [
+      "Run it in show shoes with music three times",
+      "Practice walking on, a dropped rope and the bow"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Watch each other for the start",
+      "Afterward, ask the host what the audience liked and offer five minutes for beginners to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jump-rope",
+     "rung": "a-short-routine",
+     "can_dos": [
+      "jump-rope-4-hands-1",
+      "jump-rope-4-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1179 @@
+{
+ "ladder": "ux-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ux-design-000-1",
+   "name": "Push or Pull Door Hunt",
+   "summary": "On family outings the learner hunts for things people get wrong: doors that say push but look like pull, taps that hide which way is hot, switches that do not match their lights. They come home with a hunt sheet of sketches and one sentence each on what in the design causes the trouble.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the clues",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Try three doors at home or in a shop and notice what tells your hand to push or pull",
+      "Make a hunt sheet with spaces for doors, taps, switches and signs"
+     ]
+    },
+    {
+     "name": "Hunt on outings",
+     "do": [
+      "Watch for anyone who pushes a pull door or tries the wrong tap or switch, without following them or taking their photo",
+      "Sketch the door, tap or switch you catch on the hunt sheet, not the person"
+     ]
+    },
+    {
+     "name": "Explain the worst one",
+     "do": [
+      "Pick the thing that fooled the most people",
+      "Tell the family what about its design causes the mistake, such as a pull handle on a push door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-000-2",
+   "name": "Watch, Ask, Don't Fix",
+   "summary": "The learner asks a family member to do a task they find fiddly, such as setting the oven timer or changing the remote's input, and watches quietly, noting each step where the person pauses or slips. The learner asks what the person was trying to do and listens without saying they did it wrong, then reads the step-by-step notes back to show they can watch and listen.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the watch",
+     "do": [
+      "Ask a family member which household thing they find fiddly to use",
+      "Ask if you can watch them use it next time and take notes"
+     ]
+    },
+    {
+     "name": "Watch quietly",
+     "do": [
+      "Write each step they take, and mark where they paused or made a mistake",
+      "Keep your hands and your tips to yourself the whole time"
+     ]
+    },
+    {
+     "name": "Ask and tell",
+     "do": [
+      "Ask: what were you trying to do there, and listen without saying they did it wrong",
+      "Read your step-by-step notes back to the family member and check you got each step right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-hands-1",
+      "ux-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-000-3",
+   "name": "Label the Confusing Switches",
+   "summary": "The learner finds one confusing thing at home, such as a row of light switches nobody can match to their lights or a washing machine dial, sketches a simple fix, and makes a real label or sign for it. The fix stays up and the family tries it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and sketch",
+     "do": [
+      "Pick one thing at home that people often get wrong",
+      "Sketch it as it is, then sketch one simple change that would make it easier"
+     ]
+    },
+    {
+     "name": "Make the fix",
+     "do": [
+      "Make a label, a picture or an arrow from paper and tape",
+      "Ask a parent to check it is safe to stick there, then put it up"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Watch the next family member use the thing with your label on it",
+      "Show your before and after sketches and say whether the fix helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-000-4",
+   "name": "Most Confusing Thing Night",
+   "summary": "In one weekend every family member brings the most confusing object in the house to the table and shows how it trips people up. The learner picks the one that caused the most trouble, explains what about its design causes it, and sketches a quick fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bring the entries",
+     "do": [
+      "Each person finds one object at home that confuses people, such as a can opener or a lid",
+      "Each person shows how it trips them up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Pick the trickiest",
+     "do": [
+      "Ask everyone which object tripped them up the most, and pick that one",
+      "Explain what about its design causes the trouble"
+     ]
+    },
+    {
+     "name": "Sketch the fix",
+     "do": [
+      "Sketch one change that would make the winner easier to use",
+      "Show the sketch to the family and take one idea from them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-head-1",
+      "ux-design-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-000-5",
+   "name": "Stuck Moments Notebook",
+   "summary": "For a few weeks the learner keeps a small notebook of stuck moments: every time someone at home gets stuck on an object, a sign or an app, they note what happened, step by step. At the end of each week they share the best catch at dinner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Make a small notebook with three columns: what they tried, where they got stuck, what caused it",
+      "Tell the family you are watching for stuck moments, not mistakes"
+     ]
+    },
+    {
+     "name": "Catch stuck moments",
+     "do": [
+      "Write down at least two stuck moments a week, step by step",
+      "Share your best catch at dinner each week"
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Read back through your notes and find a kind of design that trips people up again and again",
+      "Explain it to the family with two examples from the notebook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-head-1",
+      "ux-design-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-010-1",
+   "name": "Pretty but Puzzling Exhibit",
+   "summary": "The learner hunts at home and around town for designs that look great but work badly, such as a stylish chair nobody can sit in for long or a fancy sign that is hard to read. They set up a small home exhibit with a label for each find explaining the gap between how it looks and how well it works.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find one thing at home that looks plain but works really well",
+      "Find one that looks great but is annoying to use, and compare them"
+     ]
+    },
+    {
+     "name": "Hunt for examples",
+     "do": [
+      "Find at least four pretty-but-puzzling designs at home or on outings",
+      "Sketch or photograph each one, with no people in the picture"
+     ]
+    },
+    {
+     "name": "Run the exhibit",
+     "do": [
+      "Write a label for each: how it looks, how it works, and what causes the gap",
+      "Give the family a tour of the exhibit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 10,
+     "can_dos": [
+      "ux-design-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-010-2",
+   "name": "What Do You See First",
+   "summary": "The learner studies posters, packages and menus to see how size, color, spacing and position make one thing stand out first, then redesigns a real family notice, such as the chore chart or a party invitation, in two different ways. A five-second look test on the family shows which version puts the most important thing first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study what stands out",
+     "do": [
+      "Look at three posters or packages and write what you saw first on each",
+      "Say whether size, color, spacing or position made it stand out"
+     ]
+    },
+    {
+     "name": "Sketch two redesigns",
+     "do": [
+      "Pick a real family notice and decide the one thing people most need to see",
+      "Sketch two different versions that make that thing stand out in different ways"
+     ]
+    },
+    {
+     "name": "Run the five-second test",
+     "do": [
+      "Show each version to a family member for five seconds and ask what they saw first",
+      "Explain which version won and why, then put it up for real"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 10,
+     "can_dos": [
+      "ux-design-10-head-3",
+      "ux-design-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-010-3",
+   "name": "Paper Menu Playtest",
+   "summary": "In one weekend the learner designs two paper versions of a screen menu, such as the start menu for a game or a what's-for-dinner picker, builds a paper prototype with flaps for each screen, and lets family members try it while they watch without helping. They change the design after seeing where people got stuck.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sketch two ideas",
+     "do": [
+      "Pick a screen menu and sketch two different layouts for it",
+      "Choose one to build and say why"
+     ]
+    },
+    {
+     "name": "Build the paper prototype",
+     "do": [
+      "Draw each screen on its own card, with buttons the tester can tap with a finger",
+      "Practice swapping cards when a button is tapped"
+     ]
+    },
+    {
+     "name": "Test and change",
+     "do": [
+      "Give two family members a task and watch them try it without helping or hinting",
+      "Note where they got stuck and redraw that screen",
+      "Test the new version and show the family what changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 10,
+     "can_dos": [
+      "ux-design-10-hands-2",
+      "ux-design-10-hands-1",
+      "ux-design-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-000-6",
+   "name": "Remote Control Rethink",
+   "summary": "You find out which remote buttons your family really uses and draw a simpler remote with those on top.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Have each person show you the button they press first",
+      "Ask what they are trying to do and just listen"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Put a sticker dot on a big drawing of the remote each time a button gets used",
+      "See which buttons have no dots"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a new remote with the most-dotted buttons biggest",
+      "Move or drop the lonely ones"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Ask someone to pretend to turn the sound down on your drawing",
+      "Watch where their finger goes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 0,
+     "can_dos": [
+      "ux-design-00-hands-2",
+      "ux-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-010-6",
+   "name": "Unsteady Hands Design Test",
+   "summary": "You use everyday things while wearing thick mittens and sketch two versions that would work better for shaky or stiff hands.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try",
+     "do": [
+      "Wear mittens to open a lunch box, press phone buttons and pull a zipper",
+      "Write what slips, sticks or gets hit by mistake"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask an older relative which of these bothers them and what they do about it",
+      "Remember that mittens are only a rough guess at their day"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw one idea that makes the target bigger and another that needs no pinching or twisting",
+      "Label the need each one meets"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Build the better idea in cardboard",
+      "Ask your relative to try it and change one thing they struggle with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 10,
+     "can_dos": [
+      "ux-design-10-head-2",
+      "ux-design-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-070-6",
+   "name": "Survey Meets Interview Showdown",
+   "summary": "You put survey or analytics results beside interviews on the same question and explain a place where they disagree.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pair",
+     "do": [
+      "Choose one behavior and gather both kinds of evidence with consent",
+      "Write the question each source can answer"
+     ]
+    },
+    {
+     "name": "Tabulate",
+     "do": [
+      "Show counts with denominators and confidence intervals",
+      "Put interview themes beside them with the number of people behind each"
+     ]
+    },
+    {
+     "name": "Find the clash",
+     "do": [
+      "Look for what people say often but do rarely",
+      "Check wording, sampling and tracking errors before trusting a story"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write the design decision and how sure you are",
+      "Have a researcher try to break your reasoning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 70,
+     "can_dos": [
+      "ux-design-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-070-8",
+   "name": "Hick, Fitts and Memory Audit",
+   "summary": "You explain five problems in one interface with cognitive psychology and test whether one prediction holds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "Look for tiny distant targets, long unsorted menus, codes held in memory and labels that fight a user's mental model",
+      "Choose the five that cost people most"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Use Fitts's law, Hick's law or recognition over recall to say what will slow or fail",
+      "Give a direction and rough size"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change one variable and time ten consenting colleagues",
+      "Swap the order for half of them"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare result with prediction",
+      "Say where the law does not apply, such as Hick's law in a list people have to read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 70,
+     "can_dos": [
+      "ux-design-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-070-9",
+   "name": "Squint Test Critique Series",
+   "summary": "You critique one interface a day for three weeks by visual principle and compare your view with where people really look first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Blur the screen and mark what stands out",
+      "Name the cause as size, contrast, position, grouping or alignment"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Include AI-made screens and check them against the product's tokens",
+      "Note wrong radius, spacing and invented components"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask three people what they noticed first in five seconds",
+      "Mark your hits and misses"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Fix one screen a week with a single change",
+      "Have a visual designer judge whether the hierarchy now matches the task"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 70,
+     "can_dos": [
+      "ux-design-70-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-070-10",
+   "name": "Shipped Against Spec Review",
+   "summary": "You own one feature through release and account for every difference between the design and what users received.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decide together",
+     "do": [
+      "Log trade-offs with engineers, including cost, risk and what you gave up",
+      "Settle the smallest version worth shipping"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare the build with the design on real devices, slow networks and long names",
+      "Sort differences into must fix, later and better than designed"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Watch the agreed measure and support questions for two weeks",
+      "Name one thing you got wrong"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Walk the product lead through the log",
+      "Get agreement on what closes the feature"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 70,
+     "can_dos": [
+      "ux-design-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-070-11",
+   "name": "Release Postmortem and Credits",
+   "summary": "You lead a blameless review of a release that went wrong, state your own part first and credit the people who did the work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Make a timeline from messages, tests and tickets",
+      "Ask what each person knew at the time"
+     ]
+    },
+    {
+     "name": "Own",
+     "do": [
+      "Say what you decided, skipped or failed to ask",
+      "Avoid the word they when you mean we"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Choose at most three changes with owners and dates",
+      "Check them a month later"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "List the researchers, engineers, writers and support staff behind the parts that worked",
+      "Confirm each is happy with how they are named"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 70,
+     "can_dos": [
+      "ux-design-70-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-7",
+   "name": "Should This Even Be AI",
+   "summary": "You judge five user problems for AI, rules, better design or a person, and recommend against AI wherever it does not earn its risk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Describe each problem without naming a solution",
+      "State what a wrong answer costs and who pays"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Sketch the simplest non-AI version beside the AI one",
+      "Estimate accuracy needed, data required and how errors get noticed"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Check privacy, fairness, loss of skill and people with no other option",
+      "Name a human fallback"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give each a yes, no or trial with a stopping rule",
+      "Have a data scientist and a support lead contest it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-8",
+   "name": "Referee a Usability Study",
+   "summary": "You write a formal critique of a published study and say exactly how much weight a product team should put on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the question, participants, tasks, measures and funding",
+      "Redraw the design as a diagram"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Look for learning effects, leading tasks, small or odd samples and many comparisons",
+      "Recompute one figure from the reported data"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Separate what was measured from what is claimed",
+      "Say who the finding does and does not cover"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have an experienced researcher write a critique on the same paper",
+      "Reconcile your differences"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-9",
+   "name": "Evidence to Direction Workshop",
+   "summary": "You lead a one-day workshop in which product, engineering, support and design turn research into one agreed direction.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Send a two-page evidence brief",
+      "Interview each leader about what they fear losing"
+     ]
+    },
+    {
+     "name": "Diverge",
+     "do": [
+      "Have people write alone before anyone speaks",
+      "Put the evidence beside each idea"
+     ]
+    },
+    {
+     "name": "Converge",
+     "do": [
+      "Score options against user harm, value and effort",
+      "Record dissent instead of smoothing it over"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "End with one direction, two measures and a guardrail number that must not fall",
+      "Check after a month who has acted on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-10",
+   "name": "AI Research Standards With Teeth",
+   "summary": "You write a team's standard for AI in research and design and test it by checking real outputs against raw notes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "Define which data may enter which tools, what participants are told and what is never automated",
+      "Name who may grant an exception"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare AI summaries of ten transcripts with the originals",
+      "Count invented quotes, lost dissent and wrong attribution"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Require a named reviewer, a trace from claim to source and a disclosure line",
+      "Keep it to two pages"
+     ]
+    },
+    {
+     "name": "Enforce",
+     "do": [
+      "Audit five projects after a quarter",
+      "Tighten or drop any rule nobody could follow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-11",
+   "name": "Retire a Component Well",
+   "summary": "You take one component from deprecated to gone across several products without breaking access for anyone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Count uses, versions and local changes in every product",
+      "Find the user need each serves"
+     ]
+    },
+    {
+     "name": "Announce",
+     "do": [
+      "Publish the reason, replacement, migration steps and end date under semantic versioning",
+      "Offer help hours"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Chart remaining uses weekly",
+      "Test the replacement with keyboard and screen reader in each product"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Remove it only at zero or with a written exception",
+      "Update the rules for proposing, versioning and retiring"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-090-12",
+   "name": "Speak for the Uncounted User",
+   "summary": "You bring evidence about a group the business overlooks to its leaders and change one decision, or record why it did not change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find who is missing",
+     "do": [
+      "Compare your research samples and metrics with the full population",
+      "Look at people on old phones, second languages or shared computers"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Work through an organization the group trusts and pay adults for their time",
+      "Report back to them first"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Show the failure on video or in person with consent",
+      "Put cost of repair beside cost of exclusion"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Ask for one named decision and date",
+      "Tell the group what happened either way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 90,
+     "can_dos": [
+      "ux-design-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-7",
+   "name": "Counterbalanced Interface Experiment",
+   "summary": "You design, preregister and analyze an original experiment that settles one open question about how people use an interface.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Theorize",
+     "do": [
+      "Derive a hypothesis from human-computer interaction theory",
+      "Say which result would prove you wrong"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose within or between subjects and balance order with a Latin square",
+      "Calculate power from the smallest effect worth caring about"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Get ethics approval and pilot it",
+      "Preregister the exclusions and analysis before collecting data"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Report effect sizes and intervals, including null results",
+      "Release materials so that another lab can repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-8",
+   "name": "Ship, Fix or Kill Bench",
+   "summary": "You judge one design or research output a week for three weeks, half of them AI-made, and defend a verdict on each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Blind it",
+     "do": [
+      "Have a colleague remove the maker and method",
+      "Set criteria for evidence, access, honesty, harm and craft"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Give ship, fix or kill with the deciding reason",
+      "Separate your taste from a testable fault"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Reveal the source and look for bias in your own verdicts",
+      "Check later results where the work was released"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Write the three hardest calls as cases",
+      "Use them with a design team and record where they disagree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-head-2",
+      "ux-design-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-9",
+   "name": "Open Problem, Outside Client",
+   "summary": "You lead designers, engineers and researchers on an unsolved problem for an outside client and prove the result with its real users.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Rewrite the client's request as a problem with evidence",
+      "Agree what result would count as success or failure"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Run cycles of research, making and testing",
+      "Protect one direction the team doubts until it has had a fair test"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Compare the final service with today's on task success and one outcome users care about",
+      "Report who it still fails"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Leave the client's staff able to run and change it",
+      "Return after three months and publish what held up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-10",
+   "name": "Voice or Headset Without Screens",
+   "summary": "You design and evaluate a working interface for voice, an AI agent or augmented reality against human-centered principles.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose why",
+     "do": [
+      "Show a situation where a screen truly gets in the way",
+      "Write how a person starts, interrupts, corrects and leaves"
+     ]
+    },
+    {
+     "name": "Prototype",
+     "do": [
+      "Use a Wizard of Oz test before building, and include accents, noise, fatigue, bystanders and one-handed use",
+      "Test in a clear indoor space, with a spotter beside anyone in a headset, and only act out driving, street crossing, cooking or tool use"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record task success, repair turns, workload with NASA-TLX and any discomfort",
+      "Stop a session at the participant's first request"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Compare it with the plain alternative",
+      "State which principles from screens failed to transfer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-11",
+   "name": "Turn Down the Harmful Brief",
+   "summary": "You assess one proposed product for harm and take your decision to reshape or refuse it to the people paying for it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look wide",
+     "do": [
+      "Map direct users, bystanders, workers and people judged by its data",
+      "Ask who cannot say no"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Rate harms to privacy, access, fairness and wellbeing by severity and reach",
+      "Test the claim that they can be fixed later"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Design one version that keeps the legitimate purpose",
+      "Write the condition that would make you leave"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present it in person",
+      "Have an experienced peer review your reasoning and what you gave up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ux-design-100-12",
+   "name": "Raise Three Design Leads",
+   "summary": "You mentor three designers over a year until each leads a project of their own, and publish the method you used.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Watch each person frame, research, decide and handle conflict",
+      "Write one growth goal in their own words"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Give each a real decision with room to fail",
+      "Meet every other week and review evidence, not mood"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let them chair the client meeting and the critique",
+      "Step in only for harm to people"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask their teams and clients what changed",
+      "Share your teaching guide with its failures at a school or professional group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ux-design",
+     "rung": 100,
+     "can_dos": [
+      "ux-design-100-heart-2",
+      "ux-design-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

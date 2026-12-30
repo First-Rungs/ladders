@@ -1,0 +1,297 @@
+{
+ "ladder": "leathercraft",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-leathercraft-leather-and-stamping-1",
+   "name": "Leather Hunt and Sample Card",
+   "summary": "The learner gets a scrap of vegetable-tanned and a scrap of chrome-tanned leather, tests how they differ, then hunts through the house for leather things and works out which kind each is. It ends with a labeled sample card the learner explains to an adult.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the two kinds",
+     "do": [
+      "From a library book on leathercraft or someone who works with leather, learn how vegetable-tanned and chrome-tanned leather differ in color, feel and cut edge",
+      "Learn which side is the grain side and which is the flesh side",
+      "With a parent, get a small scrap of each kind from a craft shop's scrap bin or from a leatherworker"
+     ]
+    },
+    {
+     "name": "Test the scraps",
+     "do": [
+      "Look at the cut edge of each scrap and feel both sides",
+      "Put one drop of water on each scrap and watch which one soaks it up and darkens",
+      "Say which kind is stamped and tooled and which is used for soft goods such as bags and gloves"
+     ]
+    },
+    {
+     "name": "Hunt at home",
+     "do": [
+      "Ask before handling, then find five leather things at home, such as a belt, a shoe, a glove, a bag and a wallet",
+      "Decide the kind of leather for each from its color, feel and any edge you can see, with no water test on things people use",
+      "Point to the grain side and the flesh side wherever you can see both"
+     ]
+    },
+    {
+     "name": "Make the sample card",
+     "do": [
+      "Glue your two scraps to a card and label the kind, the grain side, the flesh side and what each kind is used for",
+      "Find a leather label or shop tag that gives thickness in ounces or millimeters and copy it onto the card",
+      "Explain the card to a parent or a leatherworker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leathercraft",
+     "rung": "leather-and-stamping",
+     "can_dos": [
+      "leathercraft-1-head-1",
+      "leathercraft-1-head-2"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 20,
+     "can_dos": [
+      "heritage-crafts-20-head-2"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-head-1"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leathercraft-leather-and-stamping-2",
+   "name": "Casing Test Strip Sampler",
+   "summary": "The learner dampens a pre-cut strip of vegetable-tanned leather and stamps it at three moments, too wet, just right and too dry, then stamps a planned border on a pre-cut shape. It ends with a labeled test strip and a finished border.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a firm, smooth board or stone slab on a sturdy table and a towel under the water bowl",
+      "Lay out a pre-cut strip and a pre-cut shape of vegetable-tanned leather, a sponge, two or three stamps and a mallet",
+      "Ask an adult to check the set-up and show you how to hold a stamp upright and strike it"
+     ]
+    },
+    {
+     "name": "Run the casing test",
+     "do": [
+      "Dampen the strip evenly with the sponge and stamp one mark straight away while it is dark and wet",
+      "Wait until the surface begins to return to its own color and stamp again",
+      "Let it dry much longer and stamp a third time",
+      "Label the three marks and say which is crispest and why"
+     ]
+    },
+    {
+     "name": "Stamp a planned border",
+     "do": [
+      "Draw your border pattern on paper the same size as the pre-cut shape",
+      "Case the shape, wait for the right moment and stamp the border, keeping the marks evenly spaced",
+      "Show the test strip and the border to an adult or a leatherworker and explain how you knew the leather was ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leathercraft",
+     "rung": "leather-and-stamping",
+     "can_dos": [
+      "leathercraft-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-hands-1",
+      "leatherwork-10-head-1"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 15,
+     "can_dos": [
+      "heritage-crafts-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leathercraft-leather-and-stamping-3",
+   "name": "Lace and Braid Levels",
+   "summary": "The learner works up three levels: a whip-stitched key fob, a running-stitched coaster, both from pre-punched pieces, and a four-strand round braid. It ends with all three laid out and every end tugged to show it holds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Whip stitch a fob",
+     "do": [
+      "Thread a lacing needle with leather lace or cord that an adult has cut to length",
+      "Lace around a pre-punched key fob with a whip stitch, pulling each stitch equally snug",
+      "Tuck the end under the last stitches so it holds"
+     ]
+    },
+    {
+     "name": "Running stitch a coaster",
+     "do": [
+      "Lace around a pre-punched coaster with a running stitch, in and out of every hole",
+      "Keep the lace flat and untwisted all the way round",
+      "Finish the end so it cannot pull out"
+     ]
+    },
+    {
+     "name": "Four-strand round braid",
+     "do": [
+      "Fix four strands of leather lace or cord to a hook or a clip at a table edge",
+      "Learn the four-strand round braid from a library book or someone who braids, and practice until the pattern repeats evenly",
+      "Braid a piece as long as your hand and finish both ends so they hold"
+     ]
+    },
+    {
+     "name": "Show all three",
+     "do": [
+      "Lay out the fob, the coaster and the braid",
+      "Tug each end in front of an adult to show it holds",
+      "Braid a few rounds while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leathercraft",
+     "rung": "leather-and-stamping",
+     "can_dos": [
+      "leathercraft-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 5,
+     "can_dos": [
+      "heritage-crafts-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "heritage-crafts",
+     "rung": 10,
+     "can_dos": [
+      "heritage-crafts-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leathercraft-leather-and-stamping-4",
+   "name": "Key Fobs for Everyone",
+   "summary": "The learner takes orders from family members or neighbors and makes each one a stamped and laced key fob from pre-cut, pre-punched pieces. It ends with the fobs on real keys and the bench left in order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take orders",
+     "do": [
+      "Ask each person which initial or simple pattern they would like, and take an adult with you to any neighbor",
+      "Sketch each fob on paper at full size",
+      "Count the pre-cut, pre-punched fob pieces and lace lengths you need, and ask an adult to help you get them"
+     ]
+    },
+    {
+     "name": "Stamp them",
+     "do": [
+      "Case each piece and wait until the surface begins to return to its own color",
+      "With an adult beside you, stamp each design on a firm, smooth surface, checking it against your sketch",
+      "Leave the pieces to dry flat"
+     ]
+    },
+    {
+     "name": "Lace and deliver",
+     "do": [
+      "Lace each fob with a whip stitch or running stitch and finish the end so it holds",
+      "Put every stamp back in its place, save the usable scraps and wipe up any water",
+      "Hand over each fob, taking an adult with you to any neighbor, and show an adult one stamped face and one finished end up close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leathercraft",
+     "rung": "leather-and-stamping",
+     "can_dos": [
+      "leathercraft-1-hands-1",
+      "leathercraft-1-hands-2",
+      "leathercraft-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 10,
+     "can_dos": [
+      "leatherwork-10-hands-1",
+      "leatherwork-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leathercraft-leather-and-stamping-5",
+   "name": "Build My Leather Bench",
+   "summary": "In one weekend the learner sets up a tidy leather bench: a rack with a labeled place for every stamp and tool, a scrap box and a spill-proof water spot. It ends with a tool tour for the family and a thank-you to the person who showed them the craft.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the tools",
+     "do": [
+      "Do this with a grown-up beside you",
+      "From a library book or the person teaching you, learn the names and jobs of the main leather hand tools, including ones you do not use yet",
+      "Lay out the tools you do use, such as stamps, mallet, sponge and lacing needle, and write a name tag for each"
+     ]
+    },
+    {
+     "name": "Build the bench",
+     "do": [
+      "Make a rack from a sturdy box or a block of foam, with a labeled place for each stamp",
+      "Set out one box for usable scraps and a bin for waste",
+      "Stand the water bowl on a tray with a towel so no water reaches the floor"
+     ]
+    },
+    {
+     "name": "Give the tool tour",
+     "do": [
+      "Work at the bench for twenty minutes, then put every tool back in its labeled place",
+      "Give a family member a tour, naming each tool and saying what it does",
+      "Say who showed you the craft, and write or tell them a thank-you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leathercraft",
+     "rung": "leather-and-stamping",
+     "can_dos": [
+      "leathercraft-1-heart-1",
+      "leathercraft-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

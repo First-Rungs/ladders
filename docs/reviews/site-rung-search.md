@@ -1,0 +1,23 @@
+# Review: rung search on /ladders/ (site change)
+
+Reviewed by the Independent Review (a separate agent that did not write the change). Branch `site/rung-search`, PR #1033, 24 Dec 2026.
+
+**Verdict: PASS WITH FIXES** (one loop on a failed fetch fixed, hyphenated queries split like titles, size claim corrected; committed on the branch)
+
+## Checks
+1. **Build and site checks.** `node site/build.mjs` exits 0 (682 ladders, 5,565 rung pages) and writes /search/rungs.json (319,836 bytes; 80 KB brotli, 100 KB gzip level 9). `tools/internal-links.mjs` (411,522 links, none broken), `tools/outbound.mjs` (no third-party requests; Plausible as before), `tools/page-weight.mjs` (all pages within limits), `tools/csp.mjs` (8,828 pages offline and 80 in Chromium, 0 problems), `npm run check` and `node --test tests/rung-search.test.mjs` (3/3) pass, before and after the fixes. The index holds 682 ladders and 5,565 rungs, matching the rung files, and every key is a plain slug whose page was built.
+2. **Phone and desktop (Playwright, site/dist served locally, 375 and 1100 px).** No request for rungs.json on load or after two letters; one request after the third. "knot" lists 6 (5 shown, "Show all 6"); "Show all" shows the rest, hides itself and moves focus to the sixth link. "budget" 12, "first solo" 3, "water" 64; one letter shows nothing. Kind radios: field 46, skill 18 (rung hits sit above "Skill ladders, A to Z"), reference 1, coming hides the section, all 64; ?q= and ?kind= stay in the URL as before. /ladders/?q=budget&kind=skill opens with the input filled and 4 rung hits. Tab order: search, clear, kind radios, category links, then each rung link, with the site's focus ring. scrollWidth equals the viewport at both widths, also with a 300-letter query. Console: only Plausible's "Ignoring Event: localhost"; no CSP violations. I looked at the screenshots: the list uses the site's `.results` card, title in ink, ladder and rung in muted small text, nothing clipped.
+3. **Look and accessibility.** CSS is six lines using tokens only (`--space-*`, `--font-size-*`, `--text-muted`) on the existing `.results` and `.btn secondary sm` components. The section is a region named by its h2 "Rungs that match"; the count is a `role="status"` polite live region; each link's name reads "title, ladder · Rung n" (skill rungs add "of a skill ladder", as skill pages also number their rungs).
+4. **Privacy and security.** Same-origin fetch only (CSP connect-src 'self' already allows it); no storage, cookies, beacons or counting of what is typed; results are built with createElement and textContent, keys go through encodeURIComponent, and no innerHTML is used. The JSON holds only public ladder IDs, names and rung titles. No child data.
+5. **Plan and rules.** docs/SITE-PLAN.md's /ladders row and the ops/LOG.md entry describe what was built; the counts (682 ladders, 5,565 rungs, 320 KB) are right and the home search does land on /ladders/?q=. The "about 70 KB compressed" claim was wrong (see fixes). The test is added to `npm test`.
+6. **Code.** The matcher is shared by the page and the tests via `toString()`, needs every word to start a word of the title or ladder name and at least one in the title, and honours the kind filter like SEARCH_JS (reference by flag, coming has no rungs). The script runs after SEARCH_JS, so ?q= is already in the input; it keeps its own debounce and status and does not touch SEARCH_JS. Long lists stop at 200 ("Show the first 200").
+
+## Fixes made
+- site/rung-search.mjs: a failed fetch (404, or JSON without `ladders`) set `index` to null and called `show()`, which called `load()` again: 578 requests in 2 seconds against a server answering 404. Now one try per page view (`failed` flag); after the fix, 1 request.
+- site/rung-search.mjs: the query is split on anything but letters and digits, as titles are, so "first-solo" or "water-bath" match (before, "water-bath" became "waterbath" and found nothing). Test added in tests/rung-search.test.mjs.
+- site/rung-search.mjs comment, docs/SITE-PLAN.md and ops/LOG.md: "about 70 KB compressed" became about 80 KB with brotli (100 KB gzipped), as measured.
+
+## Notes (no change needed)
+- The live region sits inside the section that is hidden when nothing matches, so a screen reader may not announce the first count when the section appears; the ladder count in the existing status still is. Worth a later look if a11y.mjs or a screen-reader pass flags it.
+- If the index cannot be fetched, rung hits are silently absent; ladder search still works. Acceptable.
+- Not checked: Safari and Firefox, dark mode by eye (tokens only).

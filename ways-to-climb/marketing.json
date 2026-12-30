@@ -1,0 +1,1154 @@
+{
+ "ladder": "marketing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-marketing-000-1",
+   "name": "Ad Spotter Car Bingo",
+   "summary": "On a car, bus or walking trip the learner plays ad bingo: spot an ad on a sign, a truck, a bus stop, a shop window and a package, and say what each one wants people to do. At the end there is a full bingo card and a child who sees ads everywhere.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Draw a bingo card with nine boxes: big sign, truck, bus stop, shop window, package, poster, flag, vehicle side and free space",
+      "Bring a pencil and a grown-up on your next trip out"
+     ]
+    },
+    {
+     "name": "Spot the ads",
+     "do": [
+      "On foot, stay beside your grown-up and stop well back from the curb before you look for ads or mark your card. No bingo while crossing a road",
+      "When you spot an ad in one of the places, point and call it out. Say what that ad wants people to do, like buy a drink, visit a shop or call a number",
+      "Tick the box only after you say what it wants"
+     ]
+    },
+    {
+     "name": "Call bingo",
+     "do": [
+      "Show a grown-up the finished card",
+      "Tell them about the ad that wanted the strangest thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 0,
+     "can_dos": [
+      "marketing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-000-2",
+   "name": "Ad or Not Pile Sort",
+   "summary": "The learner tips out a pile of the week's junk mail, packages, magazine pages, letters and leaflets, and sorts them into ads and not ads. At the end there are two piles and a child who can explain the tricky ones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the pile",
+     "do": [
+      "Save a week of junk mail, empty food boxes, leaflets and old magazine pages",
+      "Add a few things that are not ads, like a letter from a relative or a school note"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort it",
+     "do": [
+      "Sort every piece into an ad pile and a not-ad pile",
+      "Put any you are not sure of in a third pile"
+     ]
+    },
+    {
+     "name": "Explain a choice",
+     "do": [
+      "Pick one tricky piece and tell a grown-up why you put it where you did",
+      "Decide together where the unsure pile belongs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 0,
+     "can_dos": [
+      "marketing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-000-3",
+   "name": "Ask Before You Tap",
+   "summary": "For a few weeks, every time a game, show or website pops up a box asking the learner to click, buy or sign up, the learner stops and tells a parent first. At the end there is a count of every pop-up caught and a family rule everyone keeps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the stop rule",
+     "do": [
+      "Agree the rule: when a screen asks you to click, buy or sign up, hands off and tell a parent",
+      "A parent shows the learner two examples of pop-ups or buy buttons in a game or app"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Catch the pop-ups",
+     "do": [
+      "Each time a screen asks you to click, buy or sign up, stop and tell a parent before doing anything",
+      "Put a count mark on a paper chart by the screen for each one you caught"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Show a parent the count after a few weeks",
+      "Tell them about one pop-up and what it wanted you to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 0,
+     "can_dos": [
+      "marketing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-000-5",
+   "name": "Teach the Little Ones Ads",
+   "summary": "The learner makes a simple 'Is it an ad?' card game and plays it with younger cousins, siblings or a younger class. At the end the little ones have sorted the cards and the learner has explained what each ad wants.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "Cut out pictures of ads and things that are not ads from old magazines and boxes",
+      "Glue each on a card and mark the answer on the back",
+      "Practice the game once with a grown-up"
+     ]
+    },
+    {
+     "name": "Play with the little ones",
+     "do": [
+      "Ask a parent or teacher if you can play it with younger children while they stay in the room",
+      "Have the little ones sort the cards into ads and not ads",
+      "For each ad, tell them what it wants people to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 0,
+     "can_dos": [
+      "marketing-00-hands-1",
+      "marketing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-005-1",
+   "name": "Who Is This Ad For",
+   "summary": "The learner collects ten ads from magazines, packages and leaflets and plays detective: who is each ad made for, and what are the clues? At the end the learner has a clue board and can name two clues for any ad.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and guess",
+     "do": [
+      "Collect ten ads from old magazines, leaflets and packages",
+      "For each, guess who it is made for: young children, teens, parents or older adults"
+     ]
+    },
+    {
+     "name": "Find the clues",
+     "do": [
+      "For each ad, find two clues, such as the people shown, the colors, the words or where it appeared",
+      "Write the clues on sticky notes next to the ad"
+     ]
+    },
+    {
+     "name": "Build the clue board",
+     "do": [
+      "Group the ads on a board by who they are for",
+      "Walk a grown-up through three ads and their two clues each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 5,
+     "can_dos": [
+      "marketing-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-005-2",
+   "name": "Package Showdown",
+   "summary": "The learner puts two packages of the same kind of product side by side, like two cereal boxes, and lists every trick each uses to catch a buyer's eye. Then the learner designs a box of their own using the tricks on purpose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the tricks",
+     "do": [
+      "Put two packages of the same kind of product side by side",
+      "List what each does to catch your eye: colors, characters, big words, prizes, shapes",
+      "Say which one grabs you first and why"
+     ]
+    },
+    {
+     "name": "Design your own",
+     "do": [
+      "Cover an empty box with paper and design a new package for the same kind of product",
+      "Use at least three eye-catching tricks on purpose"
+     ]
+    },
+    {
+     "name": "Explain your choices",
+     "do": [
+      "Put all three packages in a row for the family",
+      "Point out each trick on the real boxes and on yours, and say who your box is meant to catch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 5,
+     "can_dos": [
+      "marketing-05-hands-1",
+      "marketing-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-005-3",
+   "name": "The Wait-a-Week Jar",
+   "summary": "For a few weeks, whenever an ad makes the learner want something, the learner writes it on a slip with how the ad made them feel, drops it in a jar and waits a week before asking for it. At the end the family opens the jar and sees which wants were still there.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Catch the wants",
+     "do": [
+      "When an ad makes you want something, write what it was and how the ad made you feel",
+      "Date the slip and drop it in the jar instead of asking for the thing"
+     ]
+    },
+    {
+     "name": "Wait a week",
+     "do": [
+      "Wait at least a week for each slip before asking about it",
+      "Keep catching new wants for a few weeks"
+     ]
+    },
+    {
+     "name": "Open the jar",
+     "do": [
+      "With a grown-up, read every slip and say whether you still want it",
+      "Tell them which ad feeling faded fastest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 5,
+     "can_dos": [
+      "marketing-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-005-4",
+   "name": "Shop Aisle Eye Level Survey",
+   "summary": "On a shopping trip, the learner surveys one aisle and notes what sits at a small child's eye level, a grown-up's eye level and the bottom shelf, and who each package seems made for. It is done when the learner explains to a grown-up who the shop is trying to reach on each shelf and the clues that show it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Survey the aisle",
+     "do": [
+      "On a trip with a grown-up, pick one aisle, such as cereal or snacks",
+      "Write down three products at your eye level, three at a grown-up's eye level and three on the bottom shelf"
+     ]
+    },
+    {
+     "name": "Find the clues",
+     "do": [
+      "For each product, write who it seems made for",
+      "Write two clues for each, like cartoon characters, colors or words"
+     ]
+    },
+    {
+     "name": "Explain the pattern",
+     "do": [
+      "Tell a grown-up who each shelf seems aimed at and why the shop might put things there",
+      "Compare two packages from different shelves and say how each tries to catch its buyer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 5,
+     "can_dos": [
+      "marketing-05-head-1",
+      "marketing-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-1",
+   "name": "Needs and Wants Hunt",
+   "summary": "The learner races through the house putting sticky notes on things that are needs and things that are wants, then argues the tricky ones with the family. At the end the learner can say what a customer is and give a need and a want from their own home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tag the house",
+     "do": [
+      "Write 'need' on green notes and 'want' on yellow notes",
+      "In fifteen minutes, tag twenty things around the house"
+     ]
+    },
+    {
+     "name": "Argue the tricky ones",
+     "do": [
+      "Walk the house together and let anyone challenge a tag",
+      "Find something that is both, like plain shoes and fancy shoes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to a grown-up what a customer is, using your family buying groceries as the example",
+      "Give one need and one want from your home or school and say how you can tell them apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-2",
+   "name": "Customer Watch at a Local Shop",
+   "summary": "The learner picks a small business the family knows, like a bakery, a barber or a café, and spends a visit watching its customers. At the end the learner names who the customers are and three things they care about.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch the customers",
+     "do": [
+      "With a grown-up, visit the business and sit or stand where you can watch for twenty minutes",
+      "Note who comes in: their age, if they are in a hurry, alone or with family",
+      "Note what they seem to care about: price, speed, taste, friendliness or something else"
+     ]
+    },
+    {
+     "name": "Ask one question",
+     "do": [
+      "If the person at the counter is not busy, ask them politely what their customers care about most",
+      "Write down their answer"
+     ]
+    },
+    {
+     "name": "Report it",
+     "do": [
+      "Tell a grown-up who the business's customers are",
+      "Name three things those customers care about and the clue for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-3",
+   "name": "Class Sale Listening Tour",
+   "summary": "Before a class or club sale, the learner asks teachers, classmates and family what they would want to buy and writes down every answer with no names, even the surprising ones. At the end the organizers get a one-page count of what most people want.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Ask the teacher or club leader if you can collect ideas for the sale",
+      "Write three short questions, such as what would you buy, how much would you pay and what would make you stop at the table"
+     ]
+    },
+    {
+     "name": "Listen and write",
+     "do": [
+      "Ask at least eight people, including a teacher and three family members",
+      "Write down every answer as they say it, even ones you think are wrong, without arguing and without writing anyone's name"
+     ]
+    },
+    {
+     "name": "Count and hand over",
+     "do": [
+      "Count the answers and find what most people want",
+      "Give the organizers your one-page count and point out the answer that surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-hands-1",
+      "marketing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-5",
+   "name": "Customer Map Sign-off",
+   "summary": "The learner picks a business the family uses often, like a grocery shop, a library or a bike repair shop, draws a map of its customers and what each group needs or wants, then explains it to a mentor. At the end there is a customer map and a mentor who has heard the learner explain customers, needs and wants.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the customer map",
+     "do": [
+      "Pick a business your family uses often",
+      "Draw a map with the business in the middle and a bubble for each kind of customer, like families, workers on lunch break or older neighbors",
+      "Write three things each group cares about, like price, speed, taste or friendliness"
+     ]
+    },
+    {
+     "name": "Sort needs from wants",
+     "do": [
+      "Mark each thing the customers buy there as a need or a want",
+      "Find one example of a need and one of a want from your own home or school"
+     ]
+    },
+    {
+     "name": "Explain it to a mentor",
+     "do": [
+      "Explain to a parent or mentor what a customer is, using your map",
+      "Answer their questions about one customer group and say how you know what that group cares about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-head-1",
+      "marketing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-005-6",
+   "name": "Cereal Box Eye Line",
+   "summary": "Sort six empty food boxes by who they seem made for and show your clues to a grown-up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Save six empty boxes with a grown-up",
+      "Stand them in a row as on a shelf"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Crouch so your eyes meet the pictures",
+      "Point to where each character on a box is looking",
+      "Find the biggest color and the biggest word"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make piles for little children, big children, parents and everyone",
+      "Point to two clues for each box"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the grown-up move one box to the wrong pile",
+      "Say why it belongs elsewhere",
+      "Tell them which box pulled your eyes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 5,
+     "can_dos": [
+      "marketing-05-head-1",
+      "marketing-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-6",
+   "name": "Lemonade for Whom Lineup",
+   "summary": "Choose one drink for a pretend stand by asking your family what they want and counting their answers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think",
+     "do": [
+      "Draw one thing people need when they are hot and one thing they only want",
+      "Tell a grown-up which is which"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask three or more family members \"What would you like to drink on a hot day, and why?\"",
+      "Draw or write each answer just as they said it, even a surprise"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Put a button-sized mark by each drink asked for",
+      "Circle the drink most people chose",
+      "Point to one person who would be left out and say what you could offer them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-head-1",
+      "marketing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-010-7",
+   "name": "Three Reasons They Come Back",
+   "summary": "Make a customer profile card for a barber, bakery or bike shop your family uses and test it against a real customer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess",
+     "do": [
+      "Name two kinds of customer, such as a parent in a hurry",
+      "Write three things each cares about, choosing from price, speed, quality, choice, place and friendliness"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview a family member who shops there",
+      "Ask about the last time they went and what nearly sent them elsewhere, not \"do you like it?\""
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Cross out the guess that was wrong",
+      "Write their real words in its place"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Finish the sentence \"They come here instead of somewhere else because…\"",
+      "Show whether it answers a need or a want"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 10,
+     "can_dos": [
+      "marketing-10-hands-2",
+      "marketing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-6",
+   "name": "Segment the Bus Riders",
+   "summary": "Split one market three ways, choose a target and describe it entirely by needs and behavior.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Take a market such as bus riders or library users",
+      "Divide it by need, by how often they use it and by when",
+      "Avoid splitting by looks or background"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check that each segment is big enough and reachable",
+      "Merge two that want the same thing"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Score three segments on size, fit and how poorly served they are",
+      "Pick one and say whom you are leaving out"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read your description to a mentor",
+      "Remove every word that is a stereotype and not a need or a deed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-head-1",
+      "marketing-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-7",
+   "name": "Two-Axis Rival Map",
+   "summary": "Build a positioning map of six competing products from real shelf evidence and find the empty space on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With an adult or on a store trip, note price per unit, main claim, pack style and shelf place for six rivals",
+      "Take each fact from the pack or shelf, not memory"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Choose two axes customers care about that are not just price and quality",
+      "Place each product and write the evidence beside it"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Look for crowding and gaps",
+      "Ask whether a gap is a chance or a place nobody wants"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Compare two close rivals before a group",
+      "Show how packaging, price and ads tell the same story or fight one another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-8",
+   "name": "Positioning Sentence Gauntlet",
+   "summary": "Draft one positioning sentence a day for two weeks and keep only one that passes four tests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Fill the classic form \"For (target) who (need), (name) is the (kind of thing) that (benefit), because (proof)\"",
+      "Label each part of a finished example"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Do one a day for school clubs, teams and shops",
+      "Swap in a rival's name and throw it out if it still reads true"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask whether it is true, wanted, different and provable",
+      "Get a partner to attack the \"because\""
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Polish the best for a real club",
+      "Show its leader how it would change one thing the club does, not just what it says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-head-1",
+      "marketing-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-9",
+   "name": "Club Night Marketing Plan",
+   "summary": "Write a one-page marketing plan for a school or club event from approved survey results and hand it over with a way to count success.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Get the goal and budget from the adviser",
+      "Use results from a survey a teacher or parent approved, or the club's past counts"
+     ]
+    },
+    {
+     "name": "Target",
+     "do": [
+      "Name one group and the position in a sentence",
+      "Tie each of the four Ps to a finding"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Set one number and a date, such as forty newcomers",
+      "Decide how it will be counted at the door"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Present it in five minutes",
+      "Change what the adviser refuses",
+      "Compare plan and result afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-10",
+   "name": "Stereotype Swap Copy Desk",
+   "summary": "Edit ten lines of marketing copy so that nobody is hurt or left out and the message gets stronger.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Collect lines from old ads or write your own, such as \"so easy even Grandma can use it\"",
+      "Copy each just as written"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Say who is mocked, assumed or missing",
+      "Ask what need the writer was reaching for"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Describe the need or the deed, such as \"set up in two steps\"",
+      "Keep it shorter than the original"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Take the best three to a club's adviser for its own posters",
+      "Ask a family member the old line described whether the new one works"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-030-11",
+   "name": "Mall Floor Position Safari",
+   "summary": "Walk a shopping street or mall with a parent or friend and work out how five shops tell customers whom they are for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose five shops of one kind, such as shoes",
+      "Make a sheet for window, light, music, spacing, price signs and staff greeting"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Stay a few minutes in public areas of each",
+      "Note facts first",
+      "Photograph nothing without permission"
+     ]
+    },
+    {
+     "name": "Infer",
+     "do": [
+      "Write each shop's target and position in a sentence with three clues",
+      "Mark which clue surprised you"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read what each says about itself",
+      "Explain one shop whose space and words do not match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 30,
+     "can_dos": [
+      "marketing-30-head-1",
+      "marketing-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-6",
+   "name": "Move the Money Monday",
+   "summary": "Hold a weekly budget review for a quarter in which spending shifts between channels only on evidence you wrote down first.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "List each channel's cost, contribution margin and marginal return",
+      "Keep platform-reported sales apart from your own books"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write what result, over what period, will move money and how much",
+      "Protect a small share for tests"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare forecast with actual each week",
+      "Shift in steps",
+      "Use a holdout or a region left dark to check one channel's true lift"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Show total profit against the original split",
+      "Admit which move was luck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-7",
+   "name": "Agency Brief With Teeth",
+   "summary": "Write a creative brief and approval checklist for an agency, freelancer or AI workflow and take one job through it to launch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Put the audience, single message, proof, limits, budget and deadline on one page",
+      "Name one person who can approve"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Set checks for claim support, rights, accessibility, targeting exclusions, links and tracking",
+      "Decide who signs each"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Comment against the brief, not taste",
+      "Send back anything with an unproved claim"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Count errors caught before and after launch",
+      "Revise the brief that caused the costliest one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-8",
+   "name": "Substantiation Binder",
+   "summary": "Build a file that holds the proof, the reviewer and the expiry date for every live claim your brand makes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sweep",
+     "do": [
+      "Collect claims from packs, pages, ads, sales talks and influencers",
+      "Include implied ones such as a picture of a doctor"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Put evidence beside each",
+      "Ask whether it tested this product, at this dose or use, on people like the buyer"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change or pull what fails",
+      "Send health, savings, environmental and comparative claims to counsel"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a colleague pull five claims at random",
+      "Produce the proof for each within ten minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-head-1",
+      "marketing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-9",
+   "name": "Launch-Eve Concern, Said Well",
+   "summary": "Rehearse and then use a clear way to stop or fix a misleading claim or privacy risk under a deadline.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Take an invented launch with a flaw, such as \"clinically proven\" from one small in-house test",
+      "Write the harm, the rule and two fixes that save the date"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a mentor play a director who wants to go live tonight",
+      "State the concern in the first sentence and ask for a decision"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Follow with a short note of fact, choice and owner",
+      "Know who comes next if you are overruled"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Do it cold with a second case",
+      "Have the mentor judge clarity, tone and whether you gave way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-10",
+   "name": "Attribution Truth Trial",
+   "summary": "Test whether an attribution report deserves its influence by running a planned incrementality test and showing the gap.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Write what last-click and the platform each claim for one channel",
+      "Estimate how many buyers would have come anyway"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose matched regions or a random holdout",
+      "Set the length and smallest detectable lift before starting"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Freeze other changes where you can",
+      "Log promotions and weather",
+      "Stop on the planned date"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show incremental cost per sale beside the reported one",
+      "Say how the budget changes and when you will test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-hands-1",
+      "marketing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marketing-080-11",
+   "name": "Pro Bono Launch Clinic",
+   "summary": "Run a clinic in which working marketers help three small nonprofits make their next campaign lawful, honest and measurable.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Recruit",
+     "do": [
+      "Find two peers with skills you lack",
+      "Agree on limits and conflicts of interest in writing"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Look at each group's goal, list permission, claims and donation page",
+      "Choose one bottleneck"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Leave a tested page, message or measuring sheet that its own staff can edit",
+      "Watch them change it once without help"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Check results after sixty days",
+      "Share a checklist of the faults all three had"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marketing",
+     "rung": 80,
+     "can_dos": [
+      "marketing-80-head-1",
+      "marketing-80-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

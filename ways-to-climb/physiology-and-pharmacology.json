@@ -1,0 +1,1028 @@
+{
+ "ladder": "physiology-and-pharmacology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-physiology-and-pharmacology-000-5",
+   "name": "Say It When You're Unwell",
+   "summary": "The learner practices telling a grown-up about feeling sick and who gives medicine.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name and practice",
+     "do": [
+      "Point to where it feels wrong",
+      "Tell three pretend stories"
+     ]
+    },
+    {
+     "name": "Know",
+     "do": [
+      "Say who may give medicine",
+      "With no real medicine out, act out leaving it alone and telling a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-heart-1",
+      "physiology-and-pharmacology-00-heart-2"
+     ]
+    },
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-head-1",
+      "medicine-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "nursing",
+     "rung": 10,
+     "can_dos": [
+      "nursing-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-010-5",
+   "name": "Pulse Picture",
+   "summary": "The learner draws a chart that shows what exercise does to a pulse.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and draw",
+     "do": [
+      "Take three readings at rest and after easy movement",
+      "Label the chart clearly"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what heart and lungs were doing",
+      "Ask someone to read it back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-hands-2",
+      "physiology-and-pharmacology-10-head-1"
+     ]
+    },
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-000-1",
+   "name": "Thump Thump Run Test",
+   "summary": "In one outdoor play session the learner feels their own heartbeat and breathing while sitting still, again after a good run, and again after a rest. It ends with three drawings, slow, fast and slow again, and the learner telling what their body did.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel it change",
+     "do": [
+      "Sit still with a grown-up, put your hand on your chest and feel the thump",
+      "Run across the grass and back three times",
+      "Feel your chest again and notice your breathing",
+      "Lie on your back, count slowly to sixty with your grown-up, and feel one more time"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw three hearts: before the run, just after and after the rest",
+      "Tell someone when your heart went fastest and when it slowed down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-000-3",
+   "name": "Pills Are Not Sweets",
+   "summary": "The learner learns two rules with a grown-up, only a trusted adult gives medicine and pills are never sweets, and practices them with picture cards the grown-up has drawn. It ends with the learner sorting the cards right and saying both rules without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the cards",
+     "do": [
+      "Draw six picture cards: some show a grown-up handing a child a snack at the table, others show small round things found on the floor, in a bag or on a low shelf",
+      "Use drawings only, with no real pills or sweets in the game"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn and sort",
+     "do": [
+      "Say the two rules with your grown-up",
+      "Sort the cards into two piles: okay because my grown-up gave it to me, and stop and tell a grown-up",
+      "Say why something small and round that you find is never a sweet"
+     ]
+    },
+    {
+     "name": "Show you know it",
+     "do": [
+      "Play what would you do with three new pretend stories from your grown-up",
+      "Sort the cards right on another day",
+      "Say both rules on your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-heart-2"
+     ]
+    },
+    {
+     "ladder": "pharmacy",
+     "rung": 0,
+     "can_dos": [
+      "pharmacy-00-head-1",
+      "pharmacy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-000-4",
+   "name": "How Do I Feel Check-In",
+   "summary": "Every bedtime for two weeks the learner points to a face on a homemade feeling chart to show how their body feels, and practices the words for telling a grown-up when something is not right. It ends with a filled-in chart and a child who knows the words and knows they will be listened to.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "With a grown-up, draw faces for feeling great, tired, sore tummy, sore head and something feels funny",
+      "Practice the telling words with a grown-up: I do not feel well, it is my tummy",
+      "Hear your grown-up promise to listen every time you tell"
+     ]
+    },
+    {
+     "name": "Check in",
+     "do": [
+      "Each bedtime, point to the face that matches how your body feels",
+      "Add a mark to the chart",
+      "At the end, tell your grown-up what you will do if you feel unwell at school or at a friend's home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-010-1",
+   "name": "Pulse Before and After",
+   "summary": "In one session the learner learns to find their own pulse, counts it with a timer at rest and straight after a minute of star jumps, and does it three times over. It ends with six numbers written down and a bar chart that compares rest with exercise.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and count",
+     "do": [
+      "Find your pulse with two fingers on the inside of your wrist, below your thumb (if you use your neck, sit down first and press gently on one side only)",
+      "Sit for two minutes, then count the beats for thirty seconds with a timer and write the number down",
+      "Do star jumps for one minute, then count for thirty seconds straight away and write it down"
+     ]
+    },
+    {
+     "name": "Repeat and chart",
+     "do": [
+      "Rest until your pulse is back near the first number, then do the whole thing twice more",
+      "Stop and tell an adult if you feel dizzy or unwell",
+      "Draw a bar chart with a rest bar and an after-exercise bar for each round, with a title and labels",
+      "Show the chart to someone and say what your heart did and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-hands-1",
+      "physiology-and-pharmacology-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-head-1",
+      "allied-health-technology-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-010-3",
+   "name": "Pulse on the Hill",
+   "summary": "The learner takes a timer and a notebook on a family walk that includes a hill or a long flight of steps, and counts their own pulse at the bottom, at the top and after a five-minute rest. It ends with a three-point chart of the walk drawn back at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure on the walk",
+     "do": [
+      "With a parent, choose a nearby walk with a hill or steps and pack a timer, a pencil and a notebook",
+      "At the bottom, stand still for a minute, then count your pulse for thirty seconds and write it down",
+      "Walk up at a steady pace and count again at the top straight away",
+      "Rest for five minutes and count a third time"
+     ]
+    },
+    {
+     "name": "Chart the walk",
+     "do": [
+      "At home, draw a chart with the three counts in order: bottom, top, after rest",
+      "Label it with what you were doing at each point",
+      "Explain to your family what the chart shows about your heart and the hill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-hands-1",
+      "physiology-and-pharmacology-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-010-4",
+   "name": "Why My Medicine Is Mine",
+   "summary": "The learner finds out why a medicine prescribed for one person is never shared with another, by asking a parent and a pharmacist and writing down the reasons. It ends with a mini poster of three reasons and a practiced way of saying no if a friend ever offers theirs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the reasons",
+     "do": [
+      "Ask a parent why a doctor chooses a medicine for one person only",
+      "On a pharmacy trip with a parent, ask the pharmacist the same question",
+      "Write down three reasons, such as a person's size and age, their allergies, and their other medicines"
+     ]
+    },
+    {
+     "name": "Explain and practice",
+     "do": [
+      "Make a mini poster of your three reasons",
+      "Explain it to your family in your own words",
+      "Practice with a parent what you would say and do if a friend offered you their medicine: no thanks, and tell a trusted adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-020-1",
+   "name": "Ruler Drop Reaction Test",
+   "summary": "In one afternoon the learner measures their own reaction time with a ruler dropped by a partner, catching it between finger and thumb ten times with each hand. It ends with a results table and the average catch distance for each hand, in centimeters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up a fair test",
+     "do": [
+      "Ask a partner to hold a ruler so the zero mark hangs between your open finger and thumb",
+      "Agree the rules: no countdown, same starting gap, same chair every time",
+      "Do three practice drops that do not count"
+     ]
+    },
+    {
+     "name": "Measure and report",
+     "do": [
+      "Do ten drops with your writing hand and ten with the other, recording where you caught the ruler each time",
+      "Add up each set and divide by ten to get the average, and write it with its unit",
+      "Write two sentences on what you found and one thing that could have made the test unfair",
+      "Present the table and averages to someone at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 20,
+     "can_dos": [
+      "physiology-and-pharmacology-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-020-2",
+   "name": "Breathing Rate Lab Report",
+   "summary": "The learner designs and runs an experiment on their own breathing rate at rest, after walking and after jogging, with three repeats of each, and writes it up as a proper lab report. It ends with a report that has a question, a method, a table, averages in breaths per minute and a conclusion a mentor can check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the experiment",
+     "do": [
+      "Write your question and what you expect to happen",
+      "Write a method: how long you will do each activity, how you will count breaths for one minute, and how long you will rest between",
+      "Draw an empty results table with room for three repeats of each activity"
+     ]
+    },
+    {
+     "name": "Collect the data",
+     "do": [
+      "Count your breaths for one minute at rest, after two minutes of walking and after two minutes of jogging",
+      "Repeat the whole set on two more days, at about the same time of day",
+      "Stop and tell an adult if you feel unwell, and write down anything that might have changed a result"
+     ]
+    },
+    {
+     "name": "Write and defend the report",
+     "do": [
+      "Work out the average for each activity and write it in breaths per minute",
+      "Write a conclusion that explains why the body breathes faster during exercise and how that helps keep it in balance",
+      "Hand the report to a parent or mentor and answer their questions about your method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 20,
+     "can_dos": [
+      "physiology-and-pharmacology-20-hands-1",
+      "physiology-and-pharmacology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-020-3",
+   "name": "Body Thermostat Loop Poster",
+   "summary": "The learner builds a large loop diagram showing how the body holds its temperature steady, with sweating and blood moving to the skin on the too-hot side and shivering on the too-cold side, and adds a second loop for another kind of balance such as thirst. It ends with a poster the learner uses to explain how body systems work together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the loop",
+     "do": [
+      "Read about how the body controls its temperature in a library book on the human body",
+      "List which parts take part: the brain as the sensor, the skin, the sweat glands, the blood vessels and the muscles",
+      "Sketch a loop: too hot, what the body does, back to steady; too cold, what the body does, back to steady"
+     ]
+    },
+    {
+     "name": "Build the poster",
+     "do": [
+      "Draw the temperature loop large, with arrows and labels",
+      "Add a second, smaller loop for another balance, such as water and thirst",
+      "Mark which body systems work together in each loop"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain the poster to your family, starting from what happens when you step outside on a cold day",
+      "Answer the question, why do we shiver"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 20,
+     "can_dos": [
+      "physiology-and-pharmacology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-020-5",
+   "name": "Health Privacy Pact",
+   "summary": "The learner learns why what they find out about a classmate's health is not theirs to pass on, writes a personal privacy pact, and keeps it for a season with short check-ins that never name anyone. It ends with a signed pact and a season of honest check-ins.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn why it matters",
+     "do": [
+      "Talk with a parent about what counts as health information, such as an illness, an allergy, a medicine or a visit to a clinic",
+      "Imagine your own health news going around the class and write down how that would feel",
+      "Work through three made-up situations and say what you would do in each"
+     ]
+    },
+    {
+     "name": "Write the pact",
+     "do": [
+      "Write your pact in a few sentences: what I will not repeat, post or joke about",
+      "Add the one exception: if I am worried about someone, I tell a trusted adult and nobody else",
+      "Sign it and ask a parent to sign as your witness"
+     ]
+    },
+    {
+     "name": "Keep it and check in",
+     "do": [
+      "Every two weeks, tell a parent whether keeping the pact was easy or hard, without naming anyone or saying what you learned",
+      "At the end of the season, explain to your parent why researchers and doctors keep health information private too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 20,
+     "can_dos": [
+      "physiology-and-pharmacology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-020-7",
+   "name": "Read the Box Before the Spoon",
+   "summary": "Compare the Drug Facts labels on three over-the-counter medicine boxes with an adult and build a family question card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Bring out three boxes, such as a pain reliever, an allergy medicine and a cough syrup",
+      "Keep every bottle closed in the adult's hands"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the active ingredient, uses, warnings, directions and inactive ingredients on each",
+      "Note any two boxes that share an active ingredient under different names"
+     ]
+    },
+    {
+     "name": "Spot the trap",
+     "do": [
+      "Find a warning about taking more than one product with the same ingredient and a line about asking a doctor or pharmacist",
+      "Write what the highest amount in 24 hours is for one of them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Write a card with four questions to ask before any medicine is given",
+      "Have the adult quiz you on which two boxes must never be taken together and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 20,
+     "can_dos": [
+      "physiology-and-pharmacology-20-head-2",
+      "physiology-and-pharmacology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-6",
+   "name": "Where My Work Sits Review",
+   "summary": "Write the review that places your own research among the field's open questions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Map the main claims, the disagreements and the methods that cannot yet settle them",
+      "Include the papers that contradict your result"
+     ]
+    },
+    {
+     "name": "Position",
+     "do": [
+      "State in two sentences what your work adds and what it does not",
+      "Distinguish a new method, a new result and a new interpretation"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Name the experiment that would overturn your contribution and who could do it",
+      "Set out what the field should resolve first"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Send the draft to a researcher who disagrees with you and ask for correction",
+      "Keep their objection in the published version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-7",
+   "name": "First Author Through Revision",
+   "summary": "Take a paper from manuscript to acceptance as main author, answering reviewers with work and not words.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose the journal by readership",
+      "Write the abstract and figures first and have colleagues critique them before any prose"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Include data, code and materials as consent permits",
+      "State author contributions and competing interests honestly"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Answer each reviewer point with a change, a new experiment or a reasoned refusal",
+      "Keep the tone plain even when a review is unfair"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish the paper and the full review correspondence where allowed",
+      "Write what the reviewers made better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-8",
+   "name": "Blind, Fair and Confidential",
+   "summary": "Review manuscripts or proposals for a supervisor or journal to a standard a reviewer would be glad to receive.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree terms",
+     "do": [
+      "Accept only work you are competent to judge and declare any conflict",
+      "Promise a date and keep it"
+     ]
+    },
+    {
+     "name": "Read twice",
+     "do": [
+      "First for the claim and evidence, then line by line for method, statistics and figures",
+      "Check whether the data support each conclusion"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give a summary of the contribution, then numbered major and minor points with reasons",
+      "Mark what is opinion and what is a flaw"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare your review with the other reviewers' and the editor's decision",
+      "Ask the supervisor where you were too harsh or too soft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-hands-2",
+      "physiology-and-pharmacology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-9",
+   "name": "Raise It With the Group",
+   "summary": "Prepare, and then carry out, the conversation when a result, method or claim in your own group looks wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Establish",
+     "do": [
+      "Write exactly what you observed, with the file, figure or statement",
+      "Separate what you know from what you suspect"
+     ]
+    },
+    {
+     "name": "Choose the route",
+     "do": [
+      "Start with the person responsible",
+      "Learn your institution's research integrity process and who the named contact is"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Present the evidence, ask for the explanation you may be missing and name what you need, such as a reanalysis before submission",
+      "Keep to the evidence and not the person"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Record the response and what changed",
+      "If nothing changed and the claim stands, escalate as the policy directs and keep your own notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-10",
+   "name": "Methods Rescue Clinic",
+   "summary": "Run a clinic where researchers bring failing experiments and leave with a diagnosis.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask for a protocol, the raw data and the troubleshooting already tried, a week ahead",
+      "Choose a mix of assay, animal model and analysis problems"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Work from controls outward, separating a reagent problem, a design problem and an underpowered study",
+      "Insist on seeing raw traces"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Agree one experiment that distinguishes the likely causes",
+      "Write the decision rule for what each result would mean"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Follow up after a month and record which diagnoses were right",
+      "Publish the recurring faults as a lab note for the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-hands-1",
+      "physiology-and-pharmacology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-090-11",
+   "name": "Patients at the Table",
+   "summary": "Bring patients or participants into the design of a study about their condition and change the protocol for what they say.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Work with a patient group or research partnership office",
+      "Pay for time, cover travel and send plain-language material ahead"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask about burden, outcomes that matter to them and acceptable risks",
+      "Ask what would make them leave the study"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Revise outcome measures, visit schedule and consent material",
+      "Record each change and each request you could not meet, with the reason"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Send the revised protocol back to the group before submission",
+      "Report in the paper what they changed and what they still objected to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 90,
+     "can_dos": [
+      "physiology-and-pharmacology-90-heart-1",
+      "physiology-and-pharmacology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-100-6",
+   "name": "Does the Drug or the Disease",
+   "summary": "Solve one question that needs physiology, pharmacology and toxicology together and defend the reasoning twice over.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Take a real problem such as a drug whose effect differs in heart failure, or a chemical whose toxicity depends on a metabolic pathway",
+      "State why one discipline alone cannot answer it"
+     ]
+    },
+    {
+     "name": "Integrate",
+     "do": [
+      "Build the argument from receptor and enzyme pharmacology, whole-body physiology and the exposure or dose actually reached",
+      "Use a quantitative model where data allow"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Identify the measurement that would decide it and what each possible result would mean",
+      "Include the explanation you consider least likely"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present it to specialists in each discipline and to a lay audience of patients or workers",
+      "Revise wherever either group finds a gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 100,
+     "can_dos": [
+      "physiology-and-pharmacology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-100-7",
+   "name": "Open Study Defense Before Peers",
+   "summary": "Design an original study and defend its ethics, statistics and limits before experienced researchers who will attack it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write the protocol with the question, design, power, approvals and analysis plan fully specified",
+      "Register it"
+     ]
+    },
+    {
+     "name": "Anticipate",
+     "do": [
+      "List the ten hardest questions, including confounding, generalizability and animal numbers",
+      "Be ready to answer whether the question is worth the burden"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present for twenty minutes and take an hour of questions",
+      "Concede what you cannot answer and say what you would do about it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Revise the protocol from the critique and circulate both versions",
+      "Record which change most improved the study"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 100,
+     "can_dos": [
+      "physiology-and-pharmacology-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-100-8",
+   "name": "Rules for the Machines in Our Lab",
+   "summary": "Set your group's policy for AI and automated tools in discovery and analysis, with checks that keep results reproducible.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every tool in use with its task, version, who can run it and where its output goes",
+      "Mark which touch unpublished data or patient data"
+     ]
+    },
+    {
+     "name": "Benchmark",
+     "do": [
+      "Test each against known answers from your own work",
+      "Record error rates, failure modes and the tasks where it must not be used"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set rules for recording versions and prompts, human verification of every citation and number",
+      "Cover data confidentiality and declaring tool use in papers"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Audit three recent analyses against the policy and fix what fails",
+      "Review the policy after each major tool update"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 100,
+     "can_dos": [
+      "physiology-and-pharmacology-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-100-10",
+   "name": "Consensus Method Paper",
+   "summary": "Lead a multi-group effort to agree a standard method or reporting guideline the field will use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Show the inconsistency with a survey of published methods",
+      "Recruit groups that disagree, including those using the method you doubt"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run a ring test in which each group measures shared samples by its own protocol",
+      "Publish all results, including your own group's poor ones"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Draft the minimum reporting items and the recommended protocol",
+      "Record dissent rather than smoothing it over"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish the guideline with the supporting data",
+      "Track uptake after a year and report where it failed to help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 100,
+     "can_dos": [
+      "physiology-and-pharmacology-100-hands-1",
+      "physiology-and-pharmacology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physiology-and-pharmacology-100-11",
+   "name": "Evidence to the Decision Makers",
+   "summary": "Give evidence on a health or safety question to a committee, regulator or public inquiry and stand behind it in public.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Assemble a full evidence review with the strength and gaps of each line",
+      "Declare funding and interests before anything else"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the question and the answer",
+      "Give the confidence and what would change your view, and keep it to two pages a non-scientist can act on"
+     ]
+    },
+    {
+     "name": "Testify",
+     "do": [
+      "Answer the committee's questions directly, including those that favor another answer",
+      "Refuse to go beyond what the data support"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish your evidence and the committee's outcome",
+      "Write where you were pressed hardest and whether you would word anything differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 100,
+     "can_dos": [
+      "physiology-and-pharmacology-100-head-1",
+      "physiology-and-pharmacology-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

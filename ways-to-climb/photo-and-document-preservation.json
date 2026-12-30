@@ -1,0 +1,308 @@
+{
+ "ladder": "photo-and-document-preservation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-photo-and-document-preservation-handle-and-store-1",
+   "name": "Photo Danger Hunt",
+   "summary": "A learner tours the whole home like a detective, finding every place photos and papers live and what is hurting them there. The hunt ends with a danger map of the home and one thing fixed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn what harms photos",
+     "do": [
+      "Read a library book or guide about caring for old photos and papers",
+      "Make a card for each harm: light, damp, heat, pests, tape and glue, rubber bands, metal clips, and acidic paper or soft smelly plastic",
+      "Write on each card what that harm does, such as fading, mold, rust stains or yellowing"
+     ]
+    },
+    {
+     "name": "Hunt room by room",
+     "do": [
+      "Walk every room with a parent and list where photos and papers are kept, including the attic, basement or garage",
+      "Look without moving anything fragile or opening any box that smells musty, and match each spot to a harm card",
+      "Note the worst three spots, such as a sunny wall, a damp box or an album with sticky pages"
+     ]
+    },
+    {
+     "name": "Show the danger map",
+     "do": [
+      "Draw a simple map of the home and mark each spot with its harm",
+      "Walk the family through the map and say how each harm does its damage",
+      "Pick one danger with a parent and fix it, such as moving a box out of the garage into a cool, dry, dark cupboard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "handle-and-store",
+     "can_dos": [
+      "photo-and-document-preservation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-handle-and-store-2",
+   "name": "Build a Family Treasure Box",
+   "summary": "A learner picks about twenty of the family's most loved photos and papers and gives them a safe home. At the end there is one packed, labeled box sitting in the best spot in the house.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the right supplies",
+     "do": [
+      "Buy or borrow paper envelopes or polyester or polypropylene sleeves that the seller says pass the Photographic Activity Test, and a sturdy box with a lid",
+      "Set out a clean, dry table and a stiff flat board for fragile pages"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Choose and handle the treasures",
+     "do": [
+      "Choose about twenty photos and papers with the family and say why each one matters",
+      "Wash and dry your hands, or put on clean nitrile or cotton gloves, then practice on a spare print: hold it by the edges and never touch the picture side",
+      "Slide a fragile page onto the flat board to move it instead of lifting it by a corner"
+     ]
+    },
+    {
+     "name": "Sleeve, box and place",
+     "do": [
+      "Put each item in its own envelope or sleeve, and leave anything stuck, torn or taped just as it is, never cleaning anything with water, cleaners or chemicals",
+      "Stand or lay the items in the box so nothing bends, and fill gaps so they cannot slide",
+      "Choose a cool, dry, dark place inside the home, away from the attic, basement and garage",
+      "Show a parent or mentor the box, handle one photo in front of them, and explain why you chose that spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "handle-and-store",
+     "can_dos": [
+      "photo-and-document-preservation-1-hands-1",
+      "photo-and-document-preservation-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-handle-and-store-3",
+   "name": "Name the Faces Weekend",
+   "summary": "In one weekend a child sits down with an older relative or family friend and puts names to a stack of unlabeled photos before the memories are lost. Every photo ends up labeled safely, with a note of who named the people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to label",
+     "do": [
+      "Pull a stack of about twenty photos nobody has labeled",
+      "Practice on a spare print: lay it face down on a firm, clean surface and write lightly near the edge with a soft pencil",
+      "Learn why pens, markers and sticky labels are never used on a photo"
+     ]
+    },
+    {
+     "name": "Name the faces together",
+     "do": [
+      "Invite an older relative or family friend to look through the stack, in person or on a call",
+      "Hold each photo by its edges with clean, dry hands while they look",
+      "Write down on scrap paper who is in each photo, where and about when, and who told you",
+      "Put a question mark beside any guess so nobody later takes it for a fact"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Label and show",
+     "do": [
+      "Copy each note in soft pencil onto the back of the photo or onto its envelope, with the name of the person who identified it",
+      "Show a parent or mentor three labeled photos and explain why you labeled them this way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "handle-and-store",
+     "can_dos": [
+      "photo-and-document-preservation-1-heart-1",
+      "photo-and-document-preservation-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-handle-and-store-5",
+   "name": "Cool Dry Dark Watch",
+   "summary": "For one season a child checks the temperature and dampness in three places the family might keep its photos, and lets the numbers pick the best spot. The family's photo box ends up in the spot the records prove is best.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the watch",
+     "do": [
+      "Pick three spots to compare, such as a bedroom cupboard, a hallway shelf and the basement or garage",
+      "Borrow or buy a simple gauge that shows temperature and humidity",
+      "Make a chart with a row for each week and a column for each spot"
+     ]
+    },
+    {
+     "name": "Keep the weekly check",
+     "do": [
+      "Read the gauge in each spot on the same day every week and write the numbers down",
+      "Note anything else you see, such as sunlight, a musty smell, a leak or insects",
+      "Keep the check going through a hot spell and a wet spell"
+     ]
+    },
+    {
+     "name": "Let the numbers decide",
+     "do": [
+      "Find which spot stayed coolest, driest and steadiest",
+      "Explain to the family what heat, damp and light each do to photos and papers",
+      "Move the family's photo box to the best spot and show a parent your chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "handle-and-store",
+     "can_dos": [
+      "photo-and-document-preservation-1-hands-2",
+      "photo-and-document-preservation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-scan-and-describe-1",
+   "name": "Masters and Access Copies",
+   "summary": "A learner learns to scan properly by making two files of each of ten family photos: a big untouched master and a small copy for sharing. At the end there are two tidy folders whose file names match the originals.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test what resolution does",
+     "do": [
+      "Scan one small print at a low and a high resolution on a home or library scanner, then zoom in on a face in each",
+      "Find out why small prints, slides and negatives need a higher setting than large prints",
+      "Learn which file types keep every detail and which throw some away to stay small"
+     ]
+    },
+    {
+     "name": "Scan ten the right way",
+     "do": [
+      "Choose ten photos or documents and number their envelopes in soft pencil",
+      "Scan each one with clean, dry hands and save a master in a file type that loses nothing",
+      "Save a smaller access copy of each one for sharing",
+      "Name the files so they sort in order and carry the same number as the original's envelope"
+     ]
+    },
+    {
+     "name": "Explain your folders",
+     "do": [
+      "Put masters and access copies in two clearly named folders",
+      "Pick a file at random and find its paper original in under a minute",
+      "Explain to a parent or mentor what a master is, what an access copy is, and why you keep both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "scan-and-describe",
+     "can_dos": [
+      "photo-and-document-preservation-2-head-1",
+      "photo-and-document-preservation-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "archives-and-records",
+     "rung": 25,
+     "can_dos": [
+      "archives-and-records-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-scan-and-describe-2",
+   "name": "The Who What Where Sheet",
+   "summary": "A learner builds the record that makes a pile of scans worth keeping: a spreadsheet that says who, what, where and when for each one, and who said so. A stranger could pick up the finished sheet and understand every picture.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design the sheet",
+     "do": [
+      "Choose about twenty scans the family already has, or scan twenty new ones",
+      "Set up a spreadsheet with columns for file name, who, what, where, when and who identified it",
+      "Fill in everything you can from labels on the originals, and mark every guess as a guess"
+     ]
+    },
+    {
+     "name": "Ask the people who remember",
+     "do": [
+      "Show the scans to two relatives or family friends who might know more",
+      "Add what they tell you, with their name in the identified-by column",
+      "Where two people disagree, write down both answers instead of choosing one"
+     ]
+    },
+    {
+     "name": "Test and hand over",
+     "do": [
+      "Give the sheet to someone who has not seen the photos and ask them to find one from its description",
+      "Fix any row they could not follow",
+      "Save the sheet in the same folder as the scans and show a parent or mentor how one row matches one file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "scan-and-describe",
+     "can_dos": [
+      "photo-and-document-preservation-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photo-and-document-preservation-scan-and-describe-3",
+   "name": "The Honest Fix Challenge",
+   "summary": "In one weekend a child repairs, brightens or recolors copies of three damaged family photos while the masters stay untouched, and labels every changed copy as changed. The family then sees each original and fix side by side and learns what was altered.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Protect the masters",
+     "do": [
+      "Choose three scanned photos that are faded, scratched or stained",
+      "Make a working copy of each one and put the masters in a folder where nothing gets changed",
+      "Write down the size of each master file so you can compare it later"
+     ]
+    },
+    {
+     "name": "Fix the copies and label them",
+     "do": [
+      "Repair, brighten or recolor each working copy with a free photo editor a parent has okayed, or try an automatic restore tool only if a parent agrees to the family photo being uploaded",
+      "Add the word changed and what you did to each file name, such as recolored or scratch removed",
+      "Look closely for anything the tool invented, such as a face or pattern that is not in the original, and note it"
+     ]
+    },
+    {
+     "name": "Run the side-by-side show",
+     "do": [
+      "Show the family each master next to its changed copy and say what is different",
+      "Check each master file against the size you wrote down as a quick first check, then look closely at the photo for any change",
+      "Explain why a changed photo passed on with no label could fool someone in fifty years"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "scan-and-describe",
+     "can_dos": [
+      "photo-and-document-preservation-2-heart-1",
+      "photo-and-document-preservation-2-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

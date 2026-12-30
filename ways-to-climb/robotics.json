@@ -1,0 +1,808 @@
+{
+ "ladder": "robotics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-robotics-020-4",
+   "name": "Trade Speed for Strength",
+   "summary": "The builder shows how gears change what a robot arm can lift.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and test",
+     "do": [
+      "Try three gear pairs",
+      "Time the arm and measure the lift"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one for a job",
+      "Explain what you gave up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-020-5",
+   "name": "Notebook With Every Version",
+   "summary": "The builder improves an attachment and keeps the story of each version.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw and test",
+     "do": [
+      "Date the first idea and name who helped",
+      "Run it ten times",
+      "Change one thing"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Keep the best",
+      "Explain one version that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-hands-2",
+      "robotics-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "engineering-science",
+     "rung": 5,
+     "can_dos": [
+      "engineering-science-05-head-1",
+      "engineering-science-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-040-5",
+   "name": "Wheels Slip, Sensors Know",
+   "summary": "The coder compares timed driving with sensor driving.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Run and measure",
+     "do": [
+      "Drive one distance ten times with each method",
+      "Mark where it stops",
+      "Graph the spread"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Change the battery level or floor",
+      "Say which method still works"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 40,
+     "can_dos": [
+      "robotics-40-head-1",
+      "robotics-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-000-2",
+   "name": "Program a Grown-Up Robot",
+   "summary": "The family plays robot: a grown-up can only follow the exact step cards the learner lays down, and the learner has to program them to fetch a snack across the room. It ends with a working card program that gets the robot from start to goal, fixed after every wrong move.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw arrow cards for one step forward, turn left, turn right and stop",
+      "Make at least ten forward cards and four of each turn"
+     ]
+    },
+    {
+     "name": "Write the program",
+     "do": [
+      "Pick a start spot and a goal, like a snack on a table across the room",
+      "Lay the cards in a line in the order the robot should follow them"
+     ]
+    },
+    {
+     "name": "Run and fix it",
+     "do": [
+      "The grown-up robot follows each card exactly, even when it is wrong",
+      "When the robot goes the wrong way, the learner finds the bad card and swaps it",
+      "Run it again until the robot reaches the goal"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show a clean run",
+     "do": [
+      "Program a new route to a different goal",
+      "Run it for the family and fix any wrong step without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-000-3",
+   "name": "Cardboard Helper Robot",
+   "summary": "The learner picks a real job around the house and designs a cardboard robot that could do it, showing where it senses, where it decides and what parts move. It ends with a labeled model and a short pitch explaining how the robot would do its job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the job",
+     "do": [
+      "Choose a job at home a robot could help with, like sorting socks or watering plants",
+      "Draw the robot and mark what it needs to sense, decide and move"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Build the robot from boxes, tubes and tape, using child scissors for thin card and asking an adult to cut thick cardboard",
+      "Add bottle caps or buttons for its sensors and paper wheels or arms for its moving parts",
+      "Label its sensors, its brain and its moving parts"
+     ]
+    },
+    {
+     "name": "Pitch it",
+     "do": [
+      "Tell the family what your robot senses, what it decides and how it moves to do the job",
+      "Answer one question from each family member about how it would work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-000-4",
+   "name": "Floor Robot Handler Check",
+   "summary": "With a simple floor robot or button-programd toy robot, the learner shows an adult they can be trusted to run it: safe hands, switch off before pick-up, then a short programd route to a goal. It ends with the learner showing safe handling and a route that works, fixed after any wrong turn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get a robot",
+     "do": [
+      "Borrow or get a simple floor robot that takes button-press moves, or a battery toy robot",
+      "Mark a start square and a goal square on the floor with tape",
+      "Check the battery cover is screwed shut and keep spare button batteries locked away"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Safe hands",
+     "do": [
+      "Tie back long hair and push up loose sleeves before you start",
+      "Keep fingers away from the wheels while it moves",
+      "Switch it off every time before you pick it up",
+      "If the battery cover is loose or a battery falls out, stop and hand the robot to the adult"
+     ]
+    },
+    {
+     "name": "Show a full run",
+     "do": [
+      "Press in a short list of moves to get from start to goal",
+      "If it misses, find the wrong step, fix it and run it again",
+      "Show an adult a full run, then switch it off and put it away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-heart-1",
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-000-5",
+   "name": "Chalk Maze Robot Game",
+   "summary": "The learner draws a chalk maze on a driveway or playground and runs a robot game for younger children, where one plays the robot and another gives exact moves. It ends with a game the learner has run for a group, helping each team fix its moves until the robot gets out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the maze",
+     "do": [
+      "Draw a grid of big chalk squares on a playground or a driveway where no car will move, with an adult watching",
+      "Color some squares as walls and mark a start and a goal"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Write the exact moves, like forward 2, turn right, forward 1, that solve your maze",
+      "Have a family member be the robot and check your moves work"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "With an adult staying beside the maze the whole time, invite younger siblings, cousins or neighbor children to play",
+      "Explain the rules: the robot only does exactly what it is told",
+      "When a team gets stuck, help them find the wrong move and fix it",
+      "Stop the game and move everyone aside if a car comes near"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-010-1",
+   "name": "Family Robot Path Challenge",
+   "summary": "The family lays a taped path on the floor and the learner writes a block-code program with a loop that drives a kit robot around it, taking turns at the controls with others. It ends with a robot that runs the whole path and a kit sorted back into its box.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the challenge",
+     "do": [
+      "Keep a grown-up nearby",
+      "Tape a square or zigzag path on the floor",
+      "Draw the path on paper and write the moves the robot needs, spotting the part that repeats"
+     ]
+    },
+    {
+     "name": "Code and test",
+     "do": [
+      "Drag the blocks for one side of the path into a program",
+      "Wrap them in a loop so the robot repeats them",
+      "Test it, change one block at a time and test again until it stays on the path"
+     ]
+    },
+    {
+     "name": "Take turns",
+     "do": [
+      "Set a timer so each person gets a turn at the controls",
+      "Share parts when someone needs one for their fix"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show it and pack up",
+     "do": [
+      "Run your program for the family and point out the loop",
+      "Put every part back in the kit box, sorted by type"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 10,
+     "can_dos": [
+      "robotics-10-hands-2",
+      "robotics-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-hands-2",
+      "robot-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-010-3",
+   "name": "Weekly Home Robot Club",
+   "summary": "The learner starts a weekly robot club with a sibling or friend, building a new kit model each session, sharing parts and taking turns. It ends with a season of builds photographed in a club book and a kit that is always put back sorted.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the club",
+     "do": [
+      "Invite a sibling or friend and pick a weekly club time",
+      "Write three club rules together, including taking turns and sorting the kit at the end"
+     ]
+    },
+    {
+     "name": "Build each week",
+     "do": [
+      "Choose a model from the kit's picture instructions each week",
+      "Split the steps so both builders get turns",
+      "Fix any part that falls off or gear that slips before you finish"
+     ]
+    },
+    {
+     "name": "Keep the club book",
+     "do": [
+      "Take a photo or draw each finished model",
+      "Write one thing that went wrong and how you fixed it"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Show an adult the club book and your best model running",
+      "Show the kit put away with every part sorted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 10,
+     "can_dos": [
+      "robotics-10-heart-1",
+      "robotics-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-hands-1",
+      "robot-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-020-2",
+   "name": "Line Follower Demo Day",
+   "summary": "The learner programs a kit robot to follow a line and stop at a wall using its sensors, then runs live demos for younger children at a library, school or club. It ends with a public demo where the learner keeps going after any failed run and lets the younger children try the sensor themselves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Program with sensors",
+     "do": [
+      "Program the robot to follow a dark line using its light or color sensor",
+      "Add a stop when a touch or distance sensor finds a wall",
+      "Test it ten times and fix the program until it works most runs"
+     ]
+    },
+    {
+     "name": "Build the demo",
+     "do": [
+      "Make a track on poster board with a curvy line and a wall at the end",
+      "Write three short lines to explain how a sensor lets the robot decide",
+      "Practice switching the robot off before anyone reaches in or picks it up"
+     ]
+    },
+    {
+     "name": "Run the demo",
+     "do": [
+      "With an adult, arrange to show it at a library, school or club for younger children",
+      "Run the robot and explain how it uses its sensors instead of timed moves",
+      "If a run fails, stay calm, say what you think went wrong and try again",
+      "Thank anyone who helped you and let the younger children test the sensor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-hands-1",
+      "robotics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-020-3",
+   "name": "Sensor Driving Sign-off",
+   "summary": "The learner shows a mentor three sensor programs on a kit robot (stop at a wall, follow a line, wait for a touch) and picks the right gearing for a fast drive and a strong arm. It ends with the mentor trusting the learner to set up and run the robot alone from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice the programs",
+     "do": [
+      "Write a program that drives until the distance or touch sensor finds a wall, then stops",
+      "Write a program that follows a dark line with the light or color sensor",
+      "Write a program that waits for a press on the touch sensor before it moves"
+     ]
+    },
+    {
+     "name": "Explain the gears",
+     "do": [
+      "Build a small gear driving a big gear and a big gear driving a small one",
+      "Explain which pair gives speed and which gives strength, and which you would use for wheels and for an arm"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Run each program for a mentor or adult without help, fixing any that fail",
+      "Switch the robot off before picking it up or changing parts, every time",
+      "Agree with the adult what you may now do with the robot on your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-hands-1",
+      "robotics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-030-6",
+   "name": "Degrees of Freedom Cardboard Arm",
+   "summary": "Build a cardboard arm with three pinned joints and show which spots on the table it can reach with one joint locked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study a real arm",
+     "do": [
+      "Move your shoulder, elbow and wrist one at a time",
+      "Count how many independent ways each joint turns"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Join three cardboard links with paper fasteners",
+      "Fix the base",
+      "Put a pencil at the tip to draw its reach"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Trace the area reached with all joints free, then with the elbow locked",
+      "Color the lost region"
+     ]
+    },
+    {
+     "name": "Choose for a task",
+     "do": [
+      "Pick a job, such as lifting a cup straight up",
+      "Say how many degrees of freedom it needs and which sensor would tell the arm it has arrived"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 30,
+     "can_dos": [
+      "robotics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-030-7",
+   "name": "Follow the Current Bench",
+   "summary": "Wire a battery, switch, motor and light sensor so a fan runs in the dark, then trace the current out loud.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw first",
+     "do": [
+      "Sketch the loop from the plus end to the minus end with standard symbols",
+      "Mark where the transistor lets the small sensor signal control the motor"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use only AA alkaline batteries, 6 volts or less in all, never lithium, and check the pack is out and the transistor matches its data sheet",
+      "Watch the first connection"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check the pack voltage, then the voltage across the motor running and stopped",
+      "Cover the sensor and see which reading changes"
+     ]
+    },
+    {
+     "name": "Trace a fault",
+     "do": [
+      "Have someone pull one wire while the pack is out",
+      "Find it with the meter in under five minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 30,
+     "can_dos": [
+      "robotics-30-head-1",
+      "robotics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-030-9",
+   "name": "Pinch Point Red Tag Walk",
+   "summary": "Inspect a finished school or home robot with the batteries out and tag every place it could hurt someone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Turn each joint slowly by hand",
+      "Find where a gap closes, a gear bites, an edge cuts or a motor would run hot"
+     ]
+    },
+    {
+     "name": "Tag",
+     "do": [
+      "Tie a red tag on each hazard",
+      "Write pinch, sharp, hot or flying",
+      "Write the fix, such as a guard, a filed edge or a slower speed"
+     ]
+    },
+    {
+     "name": "Fix two",
+     "do": [
+      "Cover one gear and round one corner",
+      "Put your eye protection on before you touch a tool, without being told"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Have them hide one new hazard",
+      "Find it and say who it threatens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 30,
+     "can_dos": [
+      "robotics-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-030-10",
+   "name": "Two-Joint Sorting Robot",
+   "summary": "Design and build a small robot with two moving joints that senses light and dark objects and puts them in different bins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the flowchart with one decision diamond",
+      "List what each joint must do",
+      "Pick servo or gear motor for each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the base heavy enough that a full reach does not tip it",
+      "Test each joint alone before joining them"
+     ]
+    },
+    {
+     "name": "Set the threshold",
+     "do": [
+      "Take ten sensor readings on light objects and ten on dark",
+      "Set the cut halfway between the groups"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Run twenty objects",
+      "Write down each miss and its cause",
+      "Change one thing and run twenty more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 30,
+     "can_dos": [
+      "robotics-30-hands-1",
+      "robotics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-040-6",
+   "name": "Square Drive Error Study",
+   "summary": "Program a small robot to drive a one-meter square by time, by encoder and by encoder with a gyro, and graph where each ends.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Work out encoder counts per meter from counts per turn, gear ratio and wheel circumference",
+      "Check it by rolling the robot one meter by hand"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Tape the start corner",
+      "Do ten squares with each method",
+      "Mark every finish point on paper on the floor"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Measure the average miss and the spread",
+      "Repeat the timed runs on a lower battery"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show a mentor why timed moves drift with voltage and why wheel slip still fools an encoder",
+      "Predict the miss for a two-meter square and test it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 40,
+     "can_dos": [
+      "robotics-40-head-1",
+      "robotics-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-040-7",
+   "name": "Branch, Test, Merge Week",
+   "summary": "Run your robot code for two weeks the way a real software team does, so no one ever loses a working autonomous.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put the code in a repository",
+      "Tag the last version that worked",
+      "Write a short README with the build steps"
+     ]
+    },
+    {
+     "name": "Work small",
+     "do": [
+      "Make one branch for each change",
+      "Write commit notes that say why, such as \"slow turn to stop overshoot\"",
+      "Have a teammate read it before merging"
+     ]
+    },
+    {
+     "name": "Break it on purpose",
+     "do": [
+      "Merge a bad constant but never load it on a robot",
+      "Find the guilty commit from the history and roll it back"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Ask a teammate to build and load the tagged version from your README without speaking to you",
+      "Fix every line that stopped them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 40,
+     "can_dos": [
+      "robotics-40-hands-1",
+      "robotics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-040-9",
+   "name": "Trace Any Wire in Ten Seconds",
+   "summary": "Rewire a teammate's robot so a stranger can find any wire from battery to motor in ten seconds.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw the power and signal diagram with wire gauge, fuse and connector for each run",
+      "Check the gauge against the controller maker's chart"
+     ]
+    },
+    {
+     "name": "Rewire",
+     "do": [
+      "Take the battery out",
+      "Route wires away from gears",
+      "Add a strain-relief loop at each moving joint",
+      "Label both ends the same"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Tug every crimp",
+      "Check for shorts between plus and minus with a meter",
+      "Have a mentor look before power goes on"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let a teammate from another robot name five wires against a clock",
+      "Leave the diagram in the notebook with today's changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics",
+     "rung": 40,
+     "can_dos": [
+      "robotics-40-hands-3",
+      "robotics-40-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

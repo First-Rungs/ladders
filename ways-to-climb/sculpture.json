@@ -1,0 +1,1003 @@
+{
+ "ladder": "sculpture",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sculpture-000-1",
+   "name": "Dough Zoo",
+   "summary": "The learner squeezes, rolls and pinches soft dough into balls, snakes and three simple animals, working on a mat. At the end there is a small zoo on a tray and the dough is back in its tub.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Balls and snakes",
+     "do": [
+      "Help a grown-up lay out a mat, and keep all the dough on it while they sit right beside you until it is put away",
+      "Roll a ball between your hands when a grown-up asks for a ball",
+      "Roll a long snake on the mat when a grown-up asks for a snake"
+     ]
+    },
+    {
+     "name": "Three animals",
+     "do": [
+      "Choose three animals and say which one you are making first",
+      "Pinch out ears, a nose or a tail on each one",
+      "Keep the dough out of your mouth the whole time, with a grown-up within arm's reach to pick up loose bits"
+     ]
+    },
+    {
+     "name": "Open the zoo",
+     "do": [
+      "Line the animals up on a tray and tell someone which is which",
+      "Help put the leftover dough back in its tub and wipe the mat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 0,
+     "can_dos": [
+      "sculpture-00-hands-1",
+      "sculpture-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-000-2",
+   "name": "A Tower a Day",
+   "summary": "Each day for a week the learner stacks a tower from something different, such as blocks, boxes, cups or cushions, until it stands on its own. A grown-up marks each tower's height on a wall chart, and the week ends with the tallest tower rebuilt for the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the tower week",
+     "do": [
+      "Choose a clear floor spot and tape a strip of paper to the wall for marking heights",
+      "Gather five kinds of things to stack, all light enough to fall safely"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build every day",
+     "do": [
+      "Stack today's things into a tower and let go to see if it stands on its own",
+      "Build it again if it falls, with the big pieces at the bottom",
+      "Stand beside it while a grown-up marks its height on the paper"
+     ]
+    },
+    {
+     "name": "Best tower show",
+     "do": [
+      "Point to the tallest mark and say what that tower was made of",
+      "Build that tower again for the family and count to five while it stands",
+      "Help put everything away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 0,
+     "can_dos": [
+      "sculpture-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-000-3",
+   "name": "Tidy Maker Trust Check",
+   "summary": "Over five dough or clay sessions the learner keeps the dough on the mat and out of the mouth and helps put everything away. When a grown-up has seen the rules kept every time, the learner is trusted to set out the making things themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Say the three rules with a grown-up: dough on the mat, dough out of the mouth, help put away",
+      "Find where the mat, the tub and the tools live"
+     ]
+    },
+    {
+     "name": "Five sessions",
+     "do": [
+      "Roll and pinch a new shape each session, such as a ball, a snake or an animal",
+      "Pick up every crumb of dough and put it in the tub",
+      "Put the mat and tools back where they live and tell a grown-up which rules you kept"
+     ]
+    },
+    {
+     "name": "Trusted to set up",
+     "do": [
+      "Tell the family the three rules in your own words",
+      "Set out the mat, dough and tools yourself for the next session while a grown-up watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 0,
+     "can_dos": [
+      "sculpture-00-heart-1",
+      "sculpture-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-005-1",
+   "name": "Cardboard Creature Build",
+   "summary": "The learner joins boxes, paper tubes and card with tape and white glue into a creature that stands on its own and is taller than their hand. They finish by turning it around and saying one thing they like and one they would change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and plan",
+     "do": [
+      "Collect clean boxes, paper tubes and scraps of card",
+      "Decide what creature to make and which piece is the body",
+      "Stand your hand beside the body to check it will be tall enough"
+     ]
+    },
+    {
+     "name": "Join it up",
+     "do": [
+      "Join legs or a base to the body with tape so it stands by itself",
+      "Add a head, arms, wings or a tail with tape or white glue",
+      "Let the glue dry, then let go and check it still stands"
+     ]
+    },
+    {
+     "name": "Look from all sides",
+     "do": [
+      "Put the creature on a table and walk around it, or turn it slowly",
+      "Tell a grown-up one thing you like and one thing you would change",
+      "Give it a name and a place to live on a shelf"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 5,
+     "can_dos": [
+      "sculpture-05-hands-1",
+      "sculpture-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-005-2",
+   "name": "Wobble Fix Challenge",
+   "summary": "In one afternoon the learner builds a tall, skinny cardboard form that wobbles on purpose, then fixes it three ways: a wider base, a brace and weight moved lower. It ends with a form that survives a shake of the table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the wobbler",
+     "do": [
+      "Tape paper tubes and small boxes into a form as tall as your forearm with a narrow bottom",
+      "Tape something a little heavy near the top",
+      "Have a grown-up shake the table gently and watch how it falls"
+     ]
+    },
+    {
+     "name": "Three fixes",
+     "do": [
+      "Widen the base with a flat piece of card and test again",
+      "Add a brace from the side like a leaning leg and test again",
+      "Move the heavy piece down low and test again"
+     ]
+    },
+    {
+     "name": "Show the fix",
+     "do": [
+      "Choose the fixes that worked best and keep them on",
+      "Show a family member the final shake test and explain what each fix does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 5,
+     "can_dos": [
+      "sculpture-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-005-3",
+   "name": "Add On or Take Away",
+   "summary": "The learner makes one small form by adding pieces together and another by scooping material away, then sorts pictures of sculptures by how they were made. They pass by explaining the difference with their own two pieces in hand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build one up",
+     "do": [
+      "Make a form by sticking lumps of dough or bits of card together, piece by piece",
+      "Count how many pieces you added"
+     ]
+    },
+    {
+     "name": "Carve one out",
+     "do": [
+      "Pack damp sand or soft dough into a solid block",
+      "Scoop and scrape material away with a spoon until a shape appears",
+      "Look at the pile you took away and say where it came from"
+     ]
+    },
+    {
+     "name": "Sort and explain",
+     "do": [
+      "Look at six pictures of sculptures in a library book and guess whether each was built up or carved out",
+      "Hold up your two pieces and tell a grown-up which way each was made",
+      "Give one more example of adding and one of taking away from things you have seen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 5,
+     "can_dos": [
+      "sculpture-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-005-4",
+   "name": "A Standing Gift",
+   "summary": "The learner builds a free-standing cardboard sculpture as a gift for a neighbor, grandparent or friend, makes sure it will not fall over, and delivers it. Someone else ends up with a sculpture that stands on their shelf.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the gift",
+     "do": [
+      "Choose a person and think of something they like, such as a bird, a boat or a flower",
+      "Collect card, tubes, small boxes, tape and white glue"
+     ]
+    },
+    {
+     "name": "Build it to stand",
+     "do": [
+      "Join the pieces into a form taller than your hand",
+      "Push it gently from each side to find where it wobbles",
+      "Steady it with a wider base, a brace or a weight down low"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Carry it to the person with a grown-up and stand it up for them",
+      "Tell them how you made it stand",
+      "Ask them where it will live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 5,
+     "can_dos": [
+      "sculpture-05-hands-1",
+      "sculpture-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-005-5",
+   "name": "All-Sides Sculpture Walk",
+   "summary": "The learner visits two sculptures or statues in public places, walks right around each, and practices saying one thing they like and one they would change. Back home they give one of their own forms the same all-sides look.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Circle two sculptures",
+     "do": [
+      "Go with a grown-up to two sculptures, statues or carved things in public places nearby",
+      "Walk slowly all the way around each one, looking high and low",
+      "Guess whether each was built up from pieces or carved out of something bigger"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Like and change",
+     "do": [
+      "Say one thing you like about each sculpture",
+      "Say one thing you would change if it were yours"
+     ]
+    },
+    {
+     "name": "Your own form",
+     "do": [
+      "At home, put a form you made on a table and look at it from every side",
+      "Tell a grown-up one thing you like and one thing you would change about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 5,
+     "can_dos": [
+      "sculpture-05-heart-1",
+      "sculpture-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-010-1",
+   "name": "Nature Finds Sculpture",
+   "summary": "The learner collects fallen natural materials on a walk and joins them into a small sculpture that holds together when lifted. They come home with a piece made of sticks, cones, seed pods or stones and can say how it was joined.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Walk a nearby trail or park with a grown-up and collect only things that have already fallen",
+      "Gather more than you need: sticks, cones, bark, seed pods or small stones",
+      "Leave feathers, living plants and anything the place asks visitors not to take"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Lay the finds out and try three arrangements before choosing one",
+      "Join the pieces with string, white glue, clay or by wedging them together",
+      "Let any glue dry fully"
+     ]
+    },
+    {
+     "name": "Lift test",
+     "do": [
+      "Pick the sculpture up with one hand and turn it over",
+      "Fix any joint that comes loose and test again",
+      "Show it to someone and say this piece was made by assembling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 10,
+     "can_dos": [
+      "sculpture-10-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-010-4",
+   "name": "Found Object Display",
+   "summary": "The learner builds three small sculptures from clean found objects and sets them up as a little display for others to enjoy, at a community room, a library shelf or a neighbor's porch. The display is up for a week and then cleared away by the learner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect and sort",
+     "do": [
+      "Collect clean lids, corks, buttons, card tubes, old keys and other small found objects",
+      "Leave out glass, batteries, magnets, cans with sharp rims and anything broken",
+      "Sort them by shape and try out combinations"
+     ]
+    },
+    {
+     "name": "Assemble three pieces",
+     "do": [
+      "Join each piece with white glue, string, tape or clay so it holds together when lifted",
+      "Lift and gently shake each one, and fix any loose joint",
+      "Clean up the glue and tools and leave the table ready for the next person"
+     ]
+    },
+    {
+     "name": "Display",
+     "do": [
+      "With a grown-up, ask a librarian, a community room host or a neighbor if you may show the pieces for a week",
+      "With a grown-up, set them up where babies and toddlers can't reach, with a small card that says what each is made from",
+      "Go with a grown-up to collect the pieces at the end of the week and thank the host"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 10,
+     "can_dos": [
+      "sculpture-10-hands-3",
+      "sculpture-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-040-6",
+   "name": "Planes Before Eyelashes",
+   "summary": "Model a life-size clay head over a ready-made armature and earn a mentor's yes on the planes before adding any detail.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Use calipers on a willing sitter for chin to hairline, cheekbone width and ear depth",
+      "Write the numbers on a card"
+     ]
+    },
+    {
+     "name": "Block",
+     "do": [
+      "Build the skull egg and neck cylinder first and place the ear behind the midpoint in profile",
+      "Keep the eyes halfway down the whole head"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Work all sides equally and rotate the stand every few minutes",
+      "Compare silhouettes at eight positions"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Ask the mentor to view it in one raking light before you cut an eyelid",
+      "Fix the largest plane they question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 40,
+     "can_dos": [
+      "sculpture-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-040-7",
+   "name": "Two-Inch Maquette Goes Big",
+   "summary": "Scale a small figure maquette up to four times its height and prove with measurements that no part drifted.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Model a maquette with a clear gesture",
+      "Mark ten landmarks such as chin, elbow and knee"
+     ]
+    },
+    {
+     "name": "Grid",
+     "do": [
+      "Stand it against a squared card and record height, width and depth for each landmark",
+      "Multiply every number by four"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set the enlarged landmarks on an armature with toothpicks as depth flags",
+      "Fill between them before you refine"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Measure all ten again and keep each within a quarter inch",
+      "Note one shape you had to change because size changed how it looked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 40,
+     "can_dos": [
+      "sculpture-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-040-8",
+   "name": "One Idea, Three Methods",
+   "summary": "Make three related sculptures about one idea, one modeled, one assembled and one pressed from a simple mold, and show what each method could say that the others could not.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name the idea",
+     "do": [
+      "Write it as a tension, such as holding and letting go",
+      "Make nine palm-size studies"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Finish one by adding clay and one by joining found parts with ties, slots or glue",
+      "Make the third by pressing clay or paper pulp into a clay mold"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Repeat one element across all three, such as a gap or a curve",
+      "Remove anything that only decorates"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Arrange them so a viewer walks from first to last",
+      "Have a mentor name the shared idea before you tell them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 40,
+     "can_dos": [
+      "sculpture-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-040-9",
+   "name": "Then and Now Sculptor Pair",
+   "summary": "Visit or closely study one historical sculpture and one recent work, and make a small study that borrows a lesson from each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pair a maker from another time or place, such as a Benin brass caster or Edmonia Lewis, with someone working today",
+      "Find out how each was paid and who the work was for"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Draw each work from four sides or four photographs",
+      "Note tool marks, joints, base and height above the ground"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Make a hand-size study in air-dry clay or cardboard that borrows one idea about form or surface from each, with no molten metal, welding, power tools or stone carving",
+      "Do not copy the subject"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a mentor which decision in your current work changed",
+      "Point to it on the piece"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 40,
+     "can_dos": [
+      "sculpture-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-040-10",
+   "name": "Sitter's Yes and Break Clock",
+   "summary": "Run three portrait sittings that respect the sitter from the first request to the last photograph.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Tell the sitter how long it takes, what the head will look like halfway and where it might be shown",
+      "Get a parent's yes for anyone under eighteen"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Set a chair with back support and a mark for their gaze",
+      "Give a break every twenty minutes and use tape to find the pose again"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Say aloud before you measure near the face",
+      "Accept \"no calipers\" and measure by eye with a stick at arm's length"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Show them the head before anyone else",
+      "Get a separate yes or no for display and for posting, and keep it with the piece"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 40,
+     "can_dos": [
+      "sculpture-40-heart-1",
+      "sculpture-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-080-6",
+   "name": "Where My Work Stands",
+   "summary": "Write and defend a two-thousand-word position that places your sculpture beside three earlier works and names what yours adds.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick works that share a problem with yours, such as Eva Hesse on softness or Isamu Noguchi on ground",
+      "See at least one in person"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Describe weight, making, scale and viewer movement before theory",
+      "Use primary statements and current criticism"
+     ]
+    },
+    {
+     "name": "Claim",
+     "do": [
+      "Write one sentence on what your work adds that none of the three supplies",
+      "Give evidence from your own pieces"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read it at a critique",
+      "Revise the claim after the hardest comparison someone else brings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 80,
+     "can_dos": [
+      "sculpture-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-080-8",
+   "name": "Public Art Proposal Complete",
+   "summary": "Prepare a public art proposal that answers a real call with concept, drawings, budget, schedule, upkeep and safety plan.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Decode",
+     "do": [
+      "Turn the call into a checklist of requirements, scoring and rights",
+      "Visit the place and talk with people who use it"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Show the work at true scale beside a person",
+      "Ask an engineer and a conservator what must change"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Get written quotes for fabrication, foundation, freight, insurance and installation",
+      "Include contingency and the artist fee"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a public art administrator score it from the call's rubric",
+      "Repair the lowest section before the deadline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 80,
+     "can_dos": [
+      "sculpture-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-080-9",
+   "name": "Residency Work Plan Swap",
+   "summary": "Run a proposal exchange in which four sculptors sharpen each other's residency applications from the reviewer's seat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask each person for one current call and a full draft",
+      "Remove names and give everyone the actual criteria"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Read each in ten minutes as a tired reviewer would",
+      "Mark where the project, need for that place and end result become clear"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Meet and tell each maker one strength, one missing fact and one image to cut",
+      "Credit any idea you pass along"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Rewrite your own work plan with weekly outputs and materials",
+      "Let the same readers score it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 80,
+     "can_dos": [
+      "sculpture-80-head-2",
+      "sculpture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-080-10",
+   "name": "Critique Change Ledger",
+   "summary": "Track eight critiques across a term and show in the work where another person's fair point changed your mind.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Ask one honest question about a piece in progress",
+      "Let viewers describe what they see before you explain"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the comment and speaker as close to their words as you can",
+      "Mark agree, test or decline after a day"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Make a small study for each comment marked test",
+      "Change the actual piece when the study is stronger"
+     ]
+    },
+    {
+     "name": "Give back",
+     "do": [
+      "Offer peers notes of the same quality and credit their ideas in your label or statement",
+      "Show a teacher the eight decisions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 80,
+     "can_dos": [
+      "sculpture-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-100-6",
+   "name": "Practice as Research Thesis",
+   "summary": "Carry out independent research through your sculpture and write a thesis whose claim could not have been reached without making the work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write a question about material, space or viewing and state what would count as an answer",
+      "Review artists and scholars already working on it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Keep dated evidence from making, failure and viewers",
+      "Separate what you saw from what you hoped"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Develop one argument across history, method and your own pieces",
+      "Use images as evidence with full captions"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face readers from sculpture and art history",
+      "Revise the claim until both can say what is new"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 100,
+     "can_dos": [
+      "sculpture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-100-9",
+   "name": "Independent Hands Mentorship",
+   "summary": "Guide two emerging adult sculptors for a season until each can plan, critique and finish a body of work without waiting for your answer.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Look at past work and write one goal in each person's words",
+      "Ask what kind of teaching made them smaller"
+     ]
+    },
+    {
+     "name": "Critique",
+     "do": [
+      "Ask for description, intent and evidence in that order",
+      "Never touch or redraw the work without a yes"
+     ]
+    },
+    {
+     "name": "Withdraw",
+     "do": [
+      "Move from weekly to monthly visits, always with tools and machines off",
+      "Have them invite and lead the final critique"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Compare first and last work for their own voice, not yours",
+      "Let them write what independence now looks like"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 100,
+     "can_dos": [
+      "sculpture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-100-10",
+   "name": "Studio Near-Miss Review",
+   "summary": "Lead a monthly paper review of studio near misses and prove that the shared rules changed because people spoke up.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Invite unsigned written reports of slips, dust, storage or broken gear",
+      "Thank the reporter and record facts, not blame"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Sit away from the work area and ask what made the slip likely",
+      "Check training, layout, time pressure and the current data sheet"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Assign one correction with an owner and date",
+      "Have the qualified process lead approve every rule change"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Compare the season's repeats",
+      "Ask the newest person whether they would feel free to stop the most senior one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 100,
+     "can_dos": [
+      "sculpture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sculpture-100-11",
+   "name": "Sculpture Critique on Record",
+   "summary": "Chair a public critique of ambitious new sculpture and publish an account that other teachers can learn from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Choose three artists who agree to be recorded",
+      "Read their questions and see the works before the day"
+     ]
+    },
+    {
+     "name": "Chair",
+     "do": [
+      "Begin with ten minutes of looking and description",
+      "Bring in a quiet voice, stop biography from replacing evidence and hold time equally"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": [
+      "Ask where form, making and claim part ways",
+      "Make a disagreement clear enough that both sides accept its wording"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Edit with each artist's permission",
+      "Name the turning points and what you failed to ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sculpture",
+     "rung": 100,
+     "can_dos": [
+      "sculpture-100-heart-1",
+      "sculpture-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

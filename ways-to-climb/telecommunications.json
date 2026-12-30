@@ -1,0 +1,456 @@
+{
+ "ladder": "telecommunications",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-telecommunications-000-1",
+   "name": "Hidden Wire Hunt",
+   "summary": "In one afternoon the learner walks the home with a grown-up and hunts for things that send a message or a warning through thin wires, like the doorbell, the smoke alarm, a phone and the internet box. At the end there is a drawing of the home with four of them marked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt room by room",
+     "do": [
+      "Walk through each room with a grown-up and point at things that ring, beep or carry messages",
+      "Look with your eyes only and keep your hands off wires and plugs",
+      "Ask the grown-up what each thing is called"
+     ]
+    },
+    {
+     "name": "Draw and name four",
+     "do": [
+      "Draw your home on a big sheet of paper",
+      "Put a mark where you found four things, such as the doorbell and the smoke alarm",
+      "Show the drawing to someone in the family and say the name of each of the four things"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-000-4",
+   "name": "Shoebox House With Wires",
+   "summary": "The learner turns a shoebox into a little house and uses yarn to show the hidden wires that can run to a doorbell, a smoke alarm, a phone and an internet box. At the end there is a model they can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the box house",
+     "do": [
+      "Look at the real doorbell, smoke alarm, phone and internet box at home with a grown-up",
+      "With a grown-up, draw or cut out a paper one of each and glue them inside a shoebox",
+      "Have a grown-up cut a door and a window so it looks like a home"
+     ]
+    },
+    {
+     "name": "Add wires and give a tour",
+     "do": [
+      "With a grown-up beside you, tape a piece of yarn no longer than your hand from each thing to show the wire hidden in the wall",
+      "Give someone a tour of the box house and name the four things that can use hidden wires"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-005-1",
+   "name": "Cup and String Telephone",
+   "summary": "The learner builds a telephone from two cups and a long string, talks through it, and tests what happens when the string goes slack. At the end they have a working phone and can show why the string must be tight.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the phone",
+     "do": [
+      "Ask a grown-up to poke a small hole in the bottom of two paper cups",
+      "Thread a long string through both holes and knot each end inside its cup",
+      "Stand far apart with a partner, pull the string tight and whisper into the cup"
+     ]
+    },
+    {
+     "name": "Test it like a scientist",
+     "do": [
+      "Try it with the string tight, then slack, then pinched in the middle",
+      "Try a longer string or a different kind of string and listen for the change",
+      "Draw what worked and what did not"
+     ]
+    },
+    {
+     "name": "Show how it works",
+     "do": [
+      "Let someone else try your phone",
+      "Show them that it only works when the string is pulled tight, and say why you think so"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 5,
+     "can_dos": [
+      "telecommunications-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-005-3",
+   "name": "Three Roads for a Message",
+   "summary": "The learner tries out the three ways a message can travel: along a wire, through the air as radio waves, and as light in a glass fiber. At the end they make a three-part poster and explain each road in their own words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try all three roads",
+     "do": [
+      "Wire: listen to a tap travel along a tight string or a long table",
+      "Air: carry a small radio or a cordless handset around the home and notice that no wire is needed",
+      "Light: flash a flashlight across a dark room to a partner as a yes and no signal"
+     ]
+    },
+    {
+     "name": "Find them at home",
+     "do": [
+      "With a grown-up, find one thing at home that uses a wire and one that uses radio waves",
+      "Read a library book about how messages travel, or ask a grown-up how light carries messages in glass fiber"
+     ]
+    },
+    {
+     "name": "Make the three roads poster",
+     "do": [
+      "Draw one picture for each road: wire, air and light",
+      "Explain the poster to someone in plain words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 5,
+     "can_dos": [
+      "telecommunications-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-005-4",
+   "name": "Ask First Tags",
+   "summary": "The learner makes small 'ask first' tags for the things everyone at home relies on, like the internet box, a phone base and the chargers, and the family keeps the ask-first habit for a few weeks. At the end the learner asks without being reminded.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the tags",
+     "do": [
+      "Ask each person at home which plugged-in things they need to stay on",
+      "Make a paper tag for each one that says who to ask before moving or unplugging it",
+      "Tie or tape each tag to its cable with a grown-up, without unplugging anything"
+     ]
+    },
+    {
+     "name": "Keep the pact",
+     "do": [
+      "Everyone agrees to ask before unplugging or moving a tagged thing",
+      "Once a week at a family meal, talk about any time someone forgot to ask and what happened"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Tell the family about one time you asked first and what the answer was",
+      "Explain what could go wrong for someone else if the internet box were unplugged without asking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 5,
+     "can_dos": [
+      "telecommunications-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-000-6",
+   "name": "Name That Beep",
+   "summary": "Play a listening game with five sounds a home makes and point to the thing that is talking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect sounds",
+     "do": [
+      "Record the doorbell, a ringing phone, a chirp from the internet box or intercom and the smoke alarm played softly",
+      "Print a picture of each"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hear one sound",
+      "Point to its picture",
+      "Walk to the real thing with your grown-up and point without touching"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what each one wants you to know, like someone is at the door",
+      "Make the sound yourself and let your grown-up guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-000-8",
+   "name": "Loose Wire Hands Back",
+   "summary": "Practice stopping, putting your hands behind your back and telling a grown-up when you see a wire that is out of place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Tape a piece of string no longer than your hand to look like a hanging wire and lean a cardboard wall plate crooked",
+      "Use no real wires, plugs or outlets, stay close while the string is up and take it down after each practice"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Walk by and spot it",
+      "Stop, put your hands behind your back and step away from it",
+      "Tell your grown-up, wire, please come look"
+     ]
+    },
+    {
+     "name": "Show it another day",
+     "do": [
+      "With a grown-up close by, find the pretend wire in a new room",
+      "Get your grown-up without touching it",
+      "Wait while they put it right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-005-6",
+   "name": "Internet Box to Wall Trail",
+   "summary": "Follow the cable from the home's internet box to the wall with a grown-up and draw every plug by its shape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go first",
+     "do": [
+      "Check that nothing is damaged",
+      "Keep fingers away from power outlets",
+      "Hold back furniture so your child can see"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Ask before you go near",
+      "Trace the cable with a pointing finger",
+      "Leave every plug in its place"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch the clear square plug with a clip, the round screw-on plug or the small fiber plug you see",
+      "Mark which end is the wall"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Show the family your map",
+      "Point to the cable that would stop the internet if someone pulled it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 5,
+     "can_dos": [
+      "telecommunications-05-hands-1",
+      "telecommunications-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-005-7",
+   "name": "String, Yarn and Fishing Line Trials",
+   "summary": "Test cup telephones made with three kinds of line and find out which one carries a whisper best.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the pairs",
+     "do": [
+      "Poke the holes in six paper cups",
+      "Thread and knot three equal lines",
+      "Keep the cord away from necks and doorways"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Pull the first line tight and whisper a number",
+      "Let it sag and try again",
+      "Pinch it in the middle and listen"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Try the other two lines with the same whisper",
+      "Give each a happy, plain or sad face",
+      "Tell how the shaking string carried your voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 5,
+     "can_dos": [
+      "telecommunications-05-hands-2",
+      "telecommunications-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-000-9",
+   "name": "Human Doorbell Line",
+   "summary": "Your family becomes a doorbell, with one person as the button, a row of hands as the wire and one person as the chime.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Line up",
+     "do": [
+      "Hold hands from the front door to the kitchen",
+      "Press the first person's palm and pass a gentle squeeze to the end"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ring",
+     "do": [
+      "Let the last person sing ding-dong when the squeeze arrives",
+      "Send two squeezes for the back door"
+     ]
+    },
+    {
+     "name": "Break the wire",
+     "do": [
+      "Have one person let go and press again",
+      "Say why the chime stayed quiet"
+     ]
+    },
+    {
+     "name": "Call for help",
+     "do": [
+      "Leave the gap alone and fetch the grown-up, who joins the hands",
+      "Point to where your real doorbell button and chime are"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-head-1",
+      "telecommunications-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-telecommunications-000-10",
+   "name": "Beep Means Meet Outside",
+   "summary": "You draw your home's two ways out and lead the family from a pretend smoke alarm sound to a meeting spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw it",
+     "do": [
+      "Make a map of each room with a door and a second way out",
+      "Color the meeting spot outside, such as a tree or a mailbox"
+     ]
+    },
+    {
+     "name": "Learn the sound",
+     "do": [
+      "Sing three loud beeps, a stop and three more with a grown-up",
+      "Say what it means and what you leave behind"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Have someone call the beeps while you are playing",
+      "Go low, go out and stay out, with a grown-up beside the smallest ones"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count heads at the spot and ask whether anyone stopped for shoes or toys",
+      "Hang the map and walk it again after a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "telecommunications",
+     "rung": 0,
+     "can_dos": [
+      "telecommunications-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

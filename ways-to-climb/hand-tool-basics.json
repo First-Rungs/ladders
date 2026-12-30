@@ -1,0 +1,39 @@
+{
+ "ladder": "hand-tool-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hand-tool-basics-measure-mark-and-check-5",
+   "name": "Straight Picture Service",
+   "summary": "The learner checks and straightens every picture and shelf at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and check",
+     "do": [
+      "Read the bubble in a level",
+      "Mark which end is low",
+      "Look again"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Straighten pictures you can reach from the floor",
+      "Tell an adult about shelves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-tool-basics",
+     "rung": "measure-mark-and-check",
+     "can_dos": [
+      "hand-tool-basics-2-hands-2",
+      "hand-tool-basics-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

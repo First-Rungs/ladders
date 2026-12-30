@@ -1,0 +1,1329 @@
+{
+ "ladder": "physician-assistant",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-physician-assistant-000-5",
+   "name": "Tell It to Teddy",
+   "summary": "The learner practices saying where something hurts and letting a helper look.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Act and show",
+     "do": [
+      "Be the visitor while a parent is the clinician",
+      "Point and say when it started"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Take care of a stuffed animal",
+      "Tell who stays with you at a real visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-heart-1",
+      "physician-assistant-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-005-5",
+   "name": "Two Ways to Stop a Germ",
+   "summary": "The learner shows how germs travel and how two habits stop them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Show",
+     "do": [
+      "Put washable paint on a hand",
+      "Touch paper cups"
+     ]
+    },
+    {
+     "name": "Stop",
+     "do": [
+      "Wash well",
+      "Cover a pretend sneeze with an elbow"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain both to someone",
+      "Make a small sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-head-2"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-head-1",
+      "public-health-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-000-2",
+   "name": "Bubble Hands Every Day",
+   "summary": "For a few weeks the family agrees on its handwashing times, and the learner learns to wash with soap and water at each one. At the end there is a picture chart by the sink and a child who washes at those times without being asked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the wash",
+     "do": [
+      "With a grown-up, wet hands, add soap and rub palms, backs, fingers and thumbs",
+      "Sing a short song all the way through while you scrub",
+      "Rinse and dry on a clean towel"
+     ]
+    },
+    {
+     "name": "Agree the times",
+     "do": [
+      "Pick the family's wash times together, such as before eating and after the toilet",
+      "Make a picture chart of the times and hang it by the sink"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Make a mark on the chart every time you wash at one of the agreed times",
+      "After a few weeks, show a grown-up a full wash from start to finish without help",
+      "Teach your wash song to someone else in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-000-3",
+   "name": "Draw Me Life Size",
+   "summary": "In one afternoon a grown-up traces around the learner on a long sheet of paper, and the learner colors it in and sticks labels on the main body parts. The finished life-size drawing goes on the wall, ready for pointing at.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the big drawing",
+     "do": [
+      "Lie still on a long sheet of paper while a grown-up traces around you",
+      "Color in your face, hair and clothes"
+     ]
+    },
+    {
+     "name": "Label the parts",
+     "do": [
+      "Stick picture labels on the head, eyes, ears, nose, mouth, arms, hands, tummy, knees and feet",
+      "Say each part's name as you stick it on"
+     ]
+    },
+    {
+     "name": "Point and name",
+     "do": [
+      "Play a game where a grown-up names a part and you point to it on the drawing and on yourself",
+      "Draw an 'ouch' mark where a bump or scrape once hurt, and tell the story",
+      "Show a visitor your drawing and name five parts for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-005-2",
+   "name": "Clinic Team Trading Cards",
+   "summary": "The learner finds out who works in a clinic and makes a trading card for each job: physician, physician assistant, nurse and medical assistant, with one thing each does. At the next clinic visit they check their cards against who they actually meet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out the jobs",
+     "do": [
+      "Read a library book about people who work in a clinic or hospital",
+      "Ask a parent who they see at their own check-ups and what each person does",
+      "Write down four clinic jobs"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make one card per job with a drawing and the job's name",
+      "Write one thing each person does on the back, such as 'checks your temperature' or 'works out what is wrong'"
+     ]
+    },
+    {
+     "name": "Check and teach",
+     "do": [
+      "At your next clinic visit, notice who you meet and what job they have",
+      "Fix or add to your cards with what you saw",
+      "Quiz the family with your cards: name three clinic jobs and one thing each does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-005-3",
+   "name": "Tell It Like It Is",
+   "summary": "The learner learns the three things a clinician wants to know: what hurts, since when, and what makes it better or worse. They practice in pretend-clinic role plays at home, then show they can do it for real by describing a real feeling to a parent or at a visit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the three questions",
+     "do": [
+      "Make a card with three pictures: where it hurts, since when, better or worse",
+      "Learn some feeling words like sore, sharp, itchy, dizzy and tired"
+     ]
+    },
+    {
+     "name": "Practice with pretend cases",
+     "do": [
+      "Pick a pretend problem card from a pile a parent made, such as a sore knee from yesterday",
+      "Describe it to a parent playing the clinician, answering all three questions",
+      "Swap and be the clinician who asks the questions"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Next time you feel unwell or hurt, tell a parent what hurts, since when and what makes it better or worse",
+      "At a clinic visit, describe how you feel in your own words while your parent listens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-005-4",
+   "name": "Teach the Medicine Rule",
+   "summary": "The learner learns why medicine only comes from a parent or trusted adult, then teaches that rule to younger cousins, siblings or friends with a short puppet show. No real medicine is used; the show and a fridge sign are what exist at the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn why",
+     "do": [
+      "Talk with a parent about why medicine can hurt you if it is the wrong one or too much",
+      "Learn why sweets and medicine can look alike",
+      "Say the rule in your own words: only from my parent or a trusted adult, never on my own or from a friend"
+     ]
+    },
+    {
+     "name": "Make the show",
+     "do": [
+      "Make two sock puppets",
+      "Write a short show where one puppet offers 'candy' that is really medicine and the other says no and tells an adult"
+     ]
+    },
+    {
+     "name": "Put it on",
+     "do": [
+      "Perform the show for younger children in the family, or for neighbors' children with their grown-ups watching",
+      "Ask them to say the rule back to you",
+      "Make a small sign of the rule for your own fridge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "medicine",
+     "rung": 10,
+     "can_dos": [
+      "medicine-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-010-1",
+   "name": "Family Pulse Lab",
+   "summary": "The learner learns to find and count their own pulse at the wrist, then runs a family pulse lab where each person counts their own pulse at rest, after running on the spot and after a few minutes' rest. It ends with a chart and the learner explaining what it shows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and count",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find your pulse at your wrist with your first two fingers, not your thumb",
+      "If you try your neck, sit down first and press gently on one side only, never both sides at once",
+      "Count the beats for 15 seconds with a timer and multiply by 4, three times in a row, and check the numbers are close"
+     ]
+    },
+    {
+     "name": "Run the lab",
+     "do": [
+      "Show each family member how to find their own wrist pulse, then have each person count their own while you time it and write it in a table",
+      "Have everyone who wants to run on the spot for one minute, then count their own pulse again",
+      "Wait three minutes and have everyone count a third time"
+     ]
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Draw a bar chart of the three readings for each person",
+      "Explain to the family why the heart beats faster after running and how it settles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 10,
+     "can_dos": [
+      "physician-assistant-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-head-1",
+      "allied-health-technology-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-hands-1",
+      "physiology-and-pharmacology-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-010-3",
+   "name": "Ask, Look and Listen",
+   "summary": "The learner learns the three parts of a check-up, asking questions, looking and listening, and what a clinician learns from each. They show it by running a pretend check-up on a parent and explaining every part as they go.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three parts",
+     "do": [
+      "Find out why a clinician asks questions first and what the answers tell them",
+      "Find out what looking at the throat, ears and skin can show",
+      "Find out what listening to the heart and lungs can tell them"
+     ]
+    },
+    {
+     "name": "Make the tools",
+     "do": [
+      "Make a listening tube from a paper towel tube and listen to the heartbeat of a family member who says yes",
+      "Write a short list of check-up questions"
+     ]
+    },
+    {
+     "name": "Run the check-up",
+     "do": [
+      "Give a parent who agrees a pretend check-up: ask your questions, look at their open mouth with a flashlight never pointed in the eyes, then listen through the tube over their shirt",
+      "Say out loud what you are learning at each step",
+      "Explain to the parent why a real check-up needs all three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 10,
+     "can_dos": [
+      "physician-assistant-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-010-4",
+   "name": "My Calm Plan for Shots",
+   "summary": "Before a vaccine or check-up, the learner builds and practices a calm plan, such as slow breathing, squeezing a hand and looking at something fun. They use it at the real visit and afterwards tell the family what helped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the plan",
+     "do": [
+      "Try three calm tricks: slow belly breathing, squeezing a hand, and counting things you can see",
+      "Pick the two that work best for you",
+      "Write or draw your plan on a small card"
+     ]
+    },
+    {
+     "name": "Practice it",
+     "do": [
+      "Practice your plan while a parent pretends to check your ears and throat",
+      "Practice staying still for a count of ten"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Bring your card to your next vaccine or check-up and use your plan",
+      "Afterwards, tell the family what helped and what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 10,
+     "can_dos": [
+      "physician-assistant-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-000-6",
+   "name": "Doctor Says Touch Your Elbow",
+   "summary": "Play a touch-and-name game at bedtime until you can find ten body parts without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Touch head, tummy, knee and foot when your grown-up says them",
+      "Say each name back"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Add trickier ones, such as elbow, ankle, shoulder and chin",
+      "Use the family's plain, proper names for every part"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Be the doctor and tell your grown-up what to touch",
+      "Laugh and fix it when they get one wrong on purpose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-000-7",
+   "name": "Lap, Look, Listen",
+   "summary": "Practice a doctor visit at home, sitting with your grown-up, until being looked at feels ordinary.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Sit your little one on your lap",
+      "Have another grown-up play the clinician with a paper-tube listener"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Point to where it hurts",
+      "Open wide and let them look at your ears from the outside"
+     ]
+    },
+    {
+     "name": "Speak up",
+     "do": [
+      "Say \"it hurts\" or \"stop, please\" and have everybody stop",
+      "Hold your grown-up's hand and try again"
+     ]
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Tell what comes first at a visit and who stays with you the whole time",
+      "Wave goodbye to the pretend clinician"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-heart-1",
+      "physician-assistant-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-005-6",
+   "name": "Hello to Goodbye Clinic Play",
+   "summary": "Put on a clinic visit from check-in to goodbye in which the patient's own words tell the team everything they need.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cast",
+     "do": [
+      "Choose who plays the medical assistant, the nurse and the physician assistant or doctor",
+      "Say one job each does"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Play a patient with a pretend sore ankle",
+      "Say what hurts, since when, and what makes it better or worse"
+     ]
+    },
+    {
+     "name": "Repeat it",
+     "do": [
+      "Have the clinician say your story back",
+      "Correct anything they got wrong"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Trade parts and use a new pretend problem",
+      "Tell a parent which question was hardest to answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-head-1",
+      "physician-assistant-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-6",
+   "name": "Read the Empty Box",
+   "summary": "Find every section of a Drug Facts label on an empty carton and answer five questions from it with an adult beside you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Empty and flatten one carton for your child and lock the medicine away",
+      "Choose a common pain or allergy product"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Point to active ingredient, uses, warnings, directions and other information",
+      "Read each heading aloud"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Say what it is for, who must not take it, how much an adult takes and how often",
+      "Find where it says to stop and ask a doctor"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Read a second empty carton alone",
+      "Have the adult check all five answers against the label"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-7",
+   "name": "Two Boxes, One Ingredient",
+   "summary": "Compare empty cartons to find two products that hide the same active ingredient and show your family why that matters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Put out four or five empty cartons, such as cold, headache and nighttime products",
+      "Keep the medicine itself put away"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Copy each active ingredient and what it does in a table",
+      "Circle any that appear twice"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write why taking both could mean too much, even when the brand names look different",
+      "Find the warning on the label that says so"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Teach it to an adult",
+      "Add the poison help number to the household's emergency list together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-8",
+   "name": "Who Wrote This Health Page",
+   "summary": "Score three health pages an adult has chosen and pick the one you would show a worried friend's parent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find who wrote each page and when it was last checked",
+      "Look for who pays for it and what it sells"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look for the same fact on a national health library or hospital page",
+      "Mark where they disagree"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Give each page a point for a named expert, a date, listed sources and nothing for sale",
+      "Notice a page can look tidy and score zero"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell an adult why the winner is reliable",
+      "Say why even a good page cannot tell you what you have"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-9",
+   "name": "Twenty-One Bedtimes",
+   "summary": "Keep a steady bedtime for three weeks and show with a simple chart what changed and what did not.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "For three days write lights-out, wake time and a morning energy score from one to five",
+      "Change nothing yet"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "With a parent, set one bedtime and one helper habit, such as screens out of the room",
+      "Keep both for three weeks"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Mark sleep and energy each morning",
+      "Write down anything else that could explain a bad day"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare the first three days with the last three",
+      "Say one honest thing the chart cannot prove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-10",
+   "name": "Water, Tissues, Tell an Adult",
+   "summary": "Be the calm helper for one ordinary sick day at home, fetching, keeping things quiet and passing news to the adult in charge.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ready",
+     "do": [
+      "With an adult, agree what you may fetch, such as water, tissues or a blanket, and what you may not, which is any medicine",
+      "Wash your hands before and after"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Ask \"what would help\" before doing anything",
+      "Start a quiet game to keep a younger child out of the way"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Check in when the adult asks you to",
+      "Tell them at once about hard breathing, trouble waking up, confusion or anything that seems worse"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Wipe down what you handled",
+      "Ask the sick person what helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-015-11",
+   "name": "Miracle Cure, Red Flags",
+   "summary": "Take apart a health ad's promise and list each trick that made it sound true.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "With an adult, choose one ad for a drink, pill or gadget",
+      "Copy its strongest sentence"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Look for words such as \"secret\", \"works for everyone\", \"doctors hate it\" and before-and-after pictures",
+      "Note who earns money from it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look up the main claim in one reliable health source",
+      "Write what that source really says"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Turn the ad into one true sentence",
+      "Explain to an adult why a friend's story is not proof either"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 15,
+     "can_dos": [
+      "physician-assistant-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-025-6",
+   "name": "Twenty Roots by Heart",
+   "summary": "Learn twenty medical word parts in three weeks and use them to break open terms you have never seen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make cards for ten roots, five beginnings and five endings, such as cardi-, nephr-, hyper-, brady- and -itis",
+      "Write the meaning and one real word on the back"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Study a few minutes daily",
+      "Move a card back to the start when you miss it"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Have someone give you ten new terms, such as pericarditis",
+      "Split each, guess, then check a medical dictionary"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Score at least sixteen of twenty on fresh terms",
+      "Explain one word whose parts mislead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-025-7",
+   "name": "Temperature, Time, Initials",
+   "summary": "Take and record a family member's temperature the way a clinic would, with permission asked and the method written down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a home digital thermometer and read the maker's directions together",
+      "Decide which method suits the person's age"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Explain what you will do and wait for a yes",
+      "Stop if they change their mind"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Clean the tip, place it as directed and wait for the signal",
+      "Ask about hot drinks or exercise just before"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write number, unit, time, body site and your initials",
+      "Repeat on another day and tell the adult every result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-hands-1",
+      "physician-assistant-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-025-8",
+   "name": "The Hallway Test",
+   "summary": "Rewrite ten overheard remarks from a made-up clinic so that nothing private leaks and the work still gets done.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Invent ten lines someone might say in a hallway, elevator or car, such as \"the mayor's son is in room four\"",
+      "Mark what each gives away"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Say it to the right person, in the right place, with the least detail that works",
+      "Note which ones should not be said at all"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Find how a person can be known without a name, such as by job, date or rare illness",
+      "Underline each clue"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Teach a parent the difference between a privacy law that binds clinics and the promise you make as a friend",
+      "Answer one \"but what if\" from them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-025-9",
+   "name": "Yes, No, Not Now",
+   "summary": "Ask before you help for two weeks and learn to hear a no without sulking or pushing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write three ways to ask, such as \"Can I help you put on your coat\"",
+      "Include one for a person who cannot answer easily"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Ask each time you would touch someone to help, but leave helping on stairs or holding up an unsteady person to an adult",
+      "Wait for words or a nod and never treat silence as yes"
+     ]
+    },
+    {
+     "name": "Stop",
+     "do": [
+      "When the answer is no, step back and ask what would help instead",
+      "Get an adult right away if they seem unwell, but call 911 first, without waiting for a yes, if they won't wake up or are struggling to breathe"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Write what you guessed wrong about what people wanted",
+      "Show an adult how you would ask a small cousin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-025-10",
+   "name": "Chart Without the Person",
+   "summary": "Turn an invented patient story into a teaching case that uses correct terms and could never be traced to anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Write half a page about a made-up patient with a name, birthday, town, job and an illness from a health encyclopedia",
+      "Add how it began and what the clinic did"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Put five plain phrases into medical terms, such as \"fast heartbeat\" into tachycardia",
+      "Keep a key at the bottom"
+     ]
+    },
+    {
+     "name": "Strip",
+     "do": [
+      "Remove name, dates, places and any rare detail",
+      "Use an age range in place of a birthday"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give it to a health or biology teacher to check the terms",
+      "Have a reader try to describe who it is and fail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-head-1",
+      "physician-assistant-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-6",
+   "name": "Five Professions, One Broken Wrist",
+   "summary": "Chart what a physician, PA, nurse practitioner, registered nurse and paramedic may each do for the same patient and how each was trained.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use each profession's national association and your state's licensing pages",
+      "Record degree, clinical training, exam and license"
+     ]
+    },
+    {
+     "name": "Walk it through",
+     "do": [
+      "Follow one invented patient from the sidewalk to a follow-up visit",
+      "Write who does what and who must be asked"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark which train by a medical model, which by a nursing model and which work under a medical director's protocols",
+      "Circle the tasks two or more can do"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a health professional or teacher correct it",
+      "Explain the one limit you had wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-7",
+   "name": "Stairs, Lungs, Heart",
+   "summary": "Measure your own breathing and pulse before and after exercise and explain every change as two systems working together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Rest",
+     "do": [
+      "Sit five minutes",
+      "Count breaths and pulse for a full minute each and repeat twice"
+     ]
+    },
+    {
+     "name": "Climb",
+     "do": [
+      "With a parent's agreement and only if you are well and allowed to exercise, walk up and down stairs for two minutes",
+      "Count again right away and each minute until both settle"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Plot both lines on one time axis",
+      "Mark how long recovery took"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Trace oxygen from air sac to red blood cell to muscle and carbon dioxide back",
+      "Stop if you feel dizzy or have chest pain and tell an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-8",
+   "name": "Card in Your Wallet",
+   "summary": "Earn a current first aid, CPR and AED certificate in a recognized course with hands-on practice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a parent, find a course that tests skills in person on a manikin",
+      "Check that it covers adult, child and infant and how long the card lasts"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Do full-depth compressions at 100 to 120 a minute with full recoil",
+      "Ask the instructor to correct your hands and elbows"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run the first two minutes aloud, from checking the scene to sending someone for the AED",
+      "Practice pad placement on the manikin"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Pass the skills test",
+      "Put the renewal date on a calendar and show a parent where the nearest public AED hangs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-9",
+   "name": "Forty Minutes With a PA",
+   "summary": "Interview a PA or another clinician with a parent's help and present what surprised you to a class or club.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Find the person through your own clinic, school or a professional association",
+      "Join the call or meeting and agree on the time"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write questions on training, a hard day, working with the physician and what they would change",
+      "Leave out any about particular patients"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask permission to take notes",
+      "Follow the most interesting answer and drop a planned question"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Speak for six minutes with one myth corrected",
+      "Send your summary through the parent for the PA to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-hands-2",
+      "physician-assistant-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-10",
+   "name": "Why Me, Why Patients",
+   "summary": "Write one honest page on why patient care draws you, revising it weekly until no sentence could belong to anyone else.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Free write",
+     "do": [
+      "Tell three true moments when you helped, watched or needed care",
+      "Leave out anything private to others"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Cross out \"I want to help people\" and write what you did, saw or felt in its place",
+      "Ask whether another applicant could sign the same page"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "List what you fear or do not know, such as night shifts, blood or years of study",
+      "Write how you will find out"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Read it to someone who knows you well",
+      "Keep the parts they recognize and date the version you will check next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-physician-assistant-030-11",
+   "name": "Follow One Red Blood Cell",
+   "summary": "Lead younger learners through a floor-sized circulation loop until they can walk it in order and say what is picked up and dropped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Tape out right heart, lungs, left heart, body and valves on a floor",
+      "Mark oxygen-poor and oxygen-rich halves"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Write what happens at each stop in one sentence",
+      "Include why the left ventricle has the thicker wall"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "With a teacher or parent present, let the group carry paper oxygen round the loop",
+      "Block one vessel and ask what suffers"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have each learner narrate one lap",
+      "Correct your script where two of them stumbled"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "physician-assistant",
+     "rung": 30,
+     "can_dos": [
+      "physician-assistant-30-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

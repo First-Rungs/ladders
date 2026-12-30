@@ -1,0 +1,581 @@
+{
+ "ladder": "korean",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-korean-010-1",
+   "name": "Start Reading Hangul",
+   "summary": "The learner learns how Korean letters stack into blocks and reads ten real words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Start with six consonants and four vowels",
+      "Notice the mouth shapes behind them"
+     ]
+    },
+    {
+     "name": "Stack",
+     "do": [
+      "Build blocks from paper pieces",
+      "Say each one"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Sound out ten words",
+      "Write your own name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-head-1"
+     ]
+    },
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-head-1",
+      "hangul-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-020-1",
+   "name": "Cold Kimbap Station",
+   "summary": "The learner runs a no-heat kimbap table for the family and names every filling in Korean.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask a parent to cook the rice and cut the fillings",
+      "Learn each name"
+     ]
+    },
+    {
+     "name": "Roll",
+     "do": [
+      "Lay, fill and roll",
+      "Have a parent slice"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Ask each person what they want in Korean",
+      "Use respectful words with elders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-030-1",
+   "name": "Talk to an Elder",
+   "summary": "The learner visits or calls an older Korean speaker and uses the right respectful endings throughout.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Choose someone the family knows",
+      "Bring something small"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice greetings and five questions in respectful form",
+      "Learn how to pass things with two hands"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Ask about their childhood",
+      "Write down one thing they corrected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-040-1",
+   "name": "Lyrics Decoded",
+   "summary": "The student translates a song they like and explains the wordplay and feeling behind three lines.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a song with clean words",
+      "Copy the text"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Work line by line",
+      "Ask a speaker about slang"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Present three lines and what gets lost",
+      "Sing or play the chorus"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-050-1",
+   "name": "Two Kinds of Numbers, Many Counters",
+   "summary": "The student masters Korean number systems by running a pretend shop with dates, ages, prices and counts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Chart which system goes with what",
+      "Collect ten counters"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Take mixed questions at speed",
+      "Fix the slow ones"
+     ]
+    },
+    {
+     "name": "Run the shop",
+     "do": [
+      "Serve three customers in Korean",
+      "Give totals, dates and pickup times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-020-2",
+   "name": "Batchim Sound Switch Cards",
+   "summary": "Make a set of Hangul cards that shows what a final consonant does before a vowel, a nasal sound or a stop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write consonants, vowels and final-consonant pieces on large cards",
+      "Make syllable blocks such as 옷, 밥 and 한국"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Add 이 after 옷 and hear the final sound move over",
+      "Put 입 before 니다 and hear it become a nasal sound",
+      "Mark spelling in blue and sound in red"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Practice twelve short words and phrases with a teacher or official recording",
+      "Copy the sound, not an English spelling"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Read eight new ones",
+      "Have the listener choose the picture or word they heard",
+      "Explain two places where writing and sound differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-040-2",
+   "name": "From Friend to Teacher Style",
+   "summary": "Retell one lost-bag story in casual and polite Korean and change words, endings and honorifics for the right person.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write ten verbs in 해체 and 해요체",
+      "Add 저 for 나 where needed",
+      "Make a second list of words such as 계시다 and 드시다"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Speak first to a friend",
+      "Then tell a teacher the same facts",
+      "Raise the grandparent in the story without raising yourself"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Listen for one casual ending slipping into the polite version",
+      "Practice moving to casual style only when invited"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Draw a listener card, such as a classmate, shopkeeper or older relative",
+      "Retell it at once",
+      "Have a proficient speaker mark facts, politeness and natural endings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-050-2",
+   "name": "Because, Three Korean Ways",
+   "summary": "Choose between three Korean ways to give a cause and prove the choice with sentences from work, school and home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find six examples of 아서 or 어서, 니까 and 기 때문에",
+      "Mark result, command, suggestion and tense in each"
+     ]
+    },
+    {
+     "name": "Contrast",
+     "do": [
+      "Write why 어서 does not suit a command after it and where 니까 does",
+      "Make a wrong sentence and correct it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use all three in a 200-character note about changing a plan",
+      "Keep the reason clear without repeating one form"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a proficient speaker remove the endings",
+      "Put them back and explain the difference in feeling, not only grammar",
+      "Record one correct sentence of each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-060-1",
+   "name": "Graph in Plain Written Style",
+   "summary": "Describe an unfamiliar survey graph in 200 to 300 Korean characters, using written style and no invented reason.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Find a public sample writing task",
+      "List the survey body, people asked, question, change and largest difference",
+      "Learn forms such as 늘었다 and 나타났다"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Put overall trend first and two numbers next",
+      "Mark cause only if the graph gives it",
+      "Count spaces under the task's rules"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use the plain written ending all the way through",
+      "Finish in twelve minutes",
+      "Check units, particles and comparisons"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher draw your graph from your words alone",
+      "Fix any number that came out wrong",
+      "Repeat with a new graph and beat your own error count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-070-1",
+   "name": "They Said It, Not Me",
+   "summary": "Report a Korean debate accurately with indirect speech, keeping each speaker's claim separate from your own view.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Choose three public discussions with captions you can check",
+      "Mark statement, question, suggestion and command"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Retell each with 다고, 냐고, 자고 and 라고 forms",
+      "Add who said it, how strongly and any condition",
+      "Then try shorter spoken forms"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Give a two-minute summary for each week",
+      "Use one neutral reporting verb and one that shows doubt",
+      "Do not let doubt leak in by accident"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a listener sort eight claims by speaker and strength",
+      "Compare with the source",
+      "Repair any quote that became your opinion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-080-1",
+   "name": "Hunminjeongeum, First Page Out Loud",
+   "summary": "Read the short preface to Hunminjeongeum in its old Korean version and explain what its spelling says about the script's early sound system.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a university or museum edition with facsimile and notes",
+      "Mark letters no longer used, tone dots and words with changed meaning"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Make three lines for old spelling, modern Korean and your meaning",
+      "Compare two sound changes with words still used today"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Find who wrote the text, who it was meant to help and what scholars still debate",
+      "Separate the preface from later national legend"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give a ten-minute talk to a Korean literature group, with a parent along if you are under 16",
+      "Read four phrases aloud with a stated reconstruction",
+      "Answer which parts are evidence and which are your guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-090-1",
+   "name": "Approval Memo, Korean Office Style",
+   "summary": "Write a one-page Korean approval memo and a short spoken report that let a busy manager choose without hunting for the request.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Ask a coworker for the organization's public template",
+      "Mark title, purpose, background, cost, date and approval line",
+      "Do not copy private files"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use concise noun endings such as 함 and 필요 where the template does",
+      "Name one choice and its risk",
+      "Put numbers in one unit"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give a sixty-second report in 합니다 style",
+      "Lead with the conclusion",
+      "Use the listener's title and a direct next action"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let a Korean-speaking colleague find the request, cost and deadline in twenty seconds",
+      "Correct any honorific that raises your own company to its client"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-korean-100-1",
+   "name": "Man, Eok, Jo Under Pressure",
+   "summary": "Interpret Korean numbers in groups of four digits into English until fifty mixed amounts pass without a lost zero.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write 만, 억 and 조 beside their values",
+      "Draw commas every four digits from the right, then every three",
+      "Use a new color for each"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Hear ten amounts a day with won, people, area or percent",
+      "Write digits first, then speak English with the unit",
+      "Do not round unless you say so"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Place numbers inside sentences with a date, comparison and rising speaker speed",
+      "Use a partner's notes for the figures when working as a team"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Interpret five fresh one-minute speeches",
+      "Check fifty numbers against the source",
+      "Report scale, digit and unit errors separately and reach the trainer's stated pass mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "korean",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

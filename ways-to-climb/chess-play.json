@@ -1,0 +1,622 @@
+{
+ "ladder": "chess-play",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chess-play-board-and-pieces-1",
+   "name": "Make Your Own Chess Set",
+   "summary": "The learner makes a full chess set by hand, a ruled and colored board and thirty-two pieces from bottle caps, card or air-drying clay, plus a small card for each kind of piece showing how it moves, how it captures and what it is worth in a trade. It ends with the set laid out correctly and ready to play on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the board",
+     "do": [
+      "Rule a square of eight rows and eight columns on stiff card",
+      "Color the squares light and dark so no two of the same color share a side",
+      "Turn the board so each player has a light square in the right-hand corner and mark that corner on the back"
+     ]
+    },
+    {
+     "name": "Make the pieces",
+     "do": [
+      "Choose a material and make sixteen pieces for each side, in two colors",
+      "Make each kind of piece easy to tell apart by shape or by a drawn symbol",
+      "Count them: eight pawns, two knights, two bishops, two rooks, a queen and a king for each side"
+     ]
+    },
+    {
+     "name": "Write the piece cards",
+     "do": [
+      "For each kind of piece, draw a small board with arrows showing how it moves",
+      "Add how it captures, taking care with the pawn, which captures differently from how it moves",
+      "Write the usual trade value on the pawn, knight, bishop, rook and queen cards"
+     ]
+    },
+    {
+     "name": "Set up and show",
+     "do": [
+      "Set up the whole board from memory, with each queen on her own color",
+      "Hold up each piece in turn and tell the family how it moves, how it captures and what it is worth",
+      "Play the first few moves of a game on your set with someone at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "board-and-pieces",
+     "can_dos": [
+      "chess-play-1-hands-1",
+      "chess-play-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-board-and-pieces-2",
+   "name": "Fourteen Whole Games",
+   "summary": "The learner and family agree to one whole game of chess a day for two weeks, each played to the end with only legal moves, check called out, and a handshake before and after. It ends with a fourteen-game chart that records the handshakes and the legal play, not the wins.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the pact",
+     "do": [
+      "Pick a daily game time and who will play on which days",
+      "Agree that an illegal move is put back kindly and played again",
+      "Draw a chart with a row for each game and columns for shook hands, played to the end, and no blaming",
+      "Agree that a missed day is simply played the next day, with no fuss"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the games",
+     "do": [
+      "Shake hands and set up the board yourself before every game",
+      "Say check whenever you attack the king and look for check on your own king before you move",
+      "Play each game all the way to checkmate, a draw or a resignation",
+      "Shake hands at the end and say good game, win or lose"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Fill in the chart honestly after each game",
+      "After game fourteen, tell about one loss and what your opponent did well in it",
+      "Play one last game in front of the family with no illegal moves left on the board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "board-and-pieces",
+     "can_dos": [
+      "chess-play-1-hands-2",
+      "chess-play-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-board-and-pieces-3",
+   "name": "Chess Table Field Trip",
+   "summary": "The learner and a parent go where people play chess in public, a library games corner, a community chess meet-up or outdoor chess tables, to watch real games and then play one. It ends with a notebook page of three checks the learner saw and how each was escaped, and a game played against someone new.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Set up three positions where a king is in check",
+      "For each, show the way out by moving the king, by blocking and by capturing the checking piece",
+      "Set up one position with no way out and explain why it is checkmate"
+     ]
+    },
+    {
+     "name": "Go and watch",
+     "do": [
+      "Go with your parent to a public place where chess is played and ask politely if you can watch",
+      "Watch quietly without touching the board or giving hints",
+      "Note three times a king was checked and whether the player moved, blocked or captured"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play and report",
+     "do": [
+      "With your parent beside you, ask someone for a game and shake hands before you start",
+      "Play to the end, shake hands and thank your opponent whatever the result",
+      "At home, show the family your three checks on a board and name the way out each player chose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "board-and-pieces",
+     "can_dos": [
+      "chess-play-1-head-2",
+      "chess-play-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-every-rule-1",
+   "name": "Tricky Rules Pocket Book",
+   "summary": "The learner writes and draws a pocket rule book for the rules beginners argue about: when castling is and is not allowed, en passant, promotion, stalemate and the other draws. It ends with a stapled booklet with a board diagram on every page that the family can settle disputes with.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Castling pages",
+     "do": [
+      "Look up the castling rule in a library book of chess rules and set up each case on a board",
+      "Draw one diagram where castling is allowed on each side",
+      "Draw a no diagram for each reason it is not allowed: king or rook has moved, king in check, crossing or landing on an attacked square, pieces in the way"
+     ]
+    },
+    {
+     "name": "Draw pages",
+     "do": [
+      "Draw a checkmate and a stalemate side by side and write the one difference between them",
+      "Write a page each for draw by agreement, threefold repetition, the fifty-move rule and not enough pieces to mate",
+      "Add a page for en passant and a page for promotion, each with a diagram"
+     ]
+    },
+    {
+     "name": "Bind and test",
+     "do": [
+      "Put the pages in order, add a contents page and staple the booklet",
+      "Hand it to a family member, set up four positions and ask them to find the right page for each",
+      "Fix any page that confused them, then state the castling rules from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "every-rule",
+     "can_dos": [
+      "chess-play-2-head-1",
+      "chess-play-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-every-rule-3",
+   "name": "Touch-Move Month",
+   "summary": "For a month every chess game in the house is played touch-move: a touched piece gets moved, a touched enemy piece gets captured if it can be, and adjust is said before straightening anything. It ends with a log of the games, including the times the rule cost the learner a piece or a game and they kept to it anyway.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sign the house rules",
+     "do": [
+      "Write the touch-move rule and the adjust rule on a card in plain words",
+      "Agree that in a disagreement both players stop, point to the rule on the card and follow it without raising voices",
+      "Everyone who will play signs the card, parents too"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the month",
+     "do": [
+      "Play at least two touch-move games a week, sitting on your hands while you think if it helps",
+      "Say adjust before you straighten any piece",
+      "When you touch the wrong piece, move it anyway without complaining",
+      "Log each game with a note of any time the rule was used"
+     ]
+    },
+    {
+     "name": "Tell the hard stories",
+     "do": [
+      "Pick the game where touch-move cost you the most and replay the moment on the board for the family",
+      "Explain what you touched, what you had to play and how you kept calm",
+      "Play one game in front of a parent, keeping to touch-move from the first move to the last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "every-rule",
+     "can_dos": [
+      "chess-play-2-hands-2",
+      "chess-play-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-board-and-pieces-4",
+   "name": "Teach Grandma or Grandpa Chess",
+   "summary": "The learner teaches a family member who does not play, such as a grandparent, an aunt or a parent, how to set up the board, how every piece moves and captures, and what check and checkmate mean. It ends with the learner setting up the board alone and the two of them playing a first whole game.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lessons",
+     "do": [
+      "Pick a family member who would like to learn and agree two or three short lesson times",
+      "List what to teach in order: the board, each piece, the trade values, check and checkmate",
+      "Practice explaining the pawn's capture, the trickiest move, out loud"
+     ]
+    },
+    {
+     "name": "Teach the pieces",
+     "do": [
+      "Show how to set up the board with a light square in the right-hand corner and the queen on her own color",
+      "Teach one piece at a time and let your learner move it before you add the next",
+      "Teach check and the three ways out of it: move the king, block, or capture the checking piece"
+     ]
+    },
+    {
+     "name": "Play the first game",
+     "do": [
+      "Watch your learner set up the board without help and fix any mistakes kindly",
+      "Play a whole game, helping only when they ask",
+      "Shake hands, then ask them what was hardest to learn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "board-and-pieces",
+     "can_dos": [
+      "chess-play-1-head-1",
+      "chess-play-1-hands-1",
+      "chess-play-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-every-rule-4",
+   "name": "Rules Poster for the Club",
+   "summary": "With the club leader's okay, the learner makes a large poster of the rules beginners argue about at their school or library chess club: castling, en passant, promotion, stalemate and the other draws. It ends with the poster on the club wall and the learner explaining it at a club meeting the leader runs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask the leader",
+     "do": [
+      "Ask the club leader which rules cause the most arguments and if the club would like a poster",
+      "Agree where it will hang and when you can explain it"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw a board diagram for castling allowed and each reason it is not",
+      "Add checkmate beside stalemate, then draw by agreement, threefold repetition, the fifty-move rule and not enough pieces to mate",
+      "Add en passant and promotion, and have a parent or the leader check every diagram"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "At a meeting the leader runs, explain each part of the poster in a few minutes",
+      "Answer questions by pointing to the rule, not by arguing",
+      "Hang the poster where the leader chose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "every-rule",
+     "can_dos": [
+      "chess-play-2-head-1",
+      "chess-play-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-notation-and-mates-1",
+   "name": "Score Every Game Month",
+   "summary": "For a month the learner records every game they play on a scoresheet in algebraic notation, including captures, checks, castling, promotion and the result, and replays two of them from the sheet each week. It ends with a folder of honest scoresheets and one game replayed from the sheet for the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the notation",
+     "do": [
+      "Learn the square names and the letters for each piece from a library chess book",
+      "Learn the marks for a capture, check, checkmate, castling on each side and promotion",
+      "Make a ruled scoresheet with move numbers and two columns"
+     ]
+    },
+    {
+     "name": "Score every game",
+     "do": [
+      "Write each move as it is played, yours and your opponent's",
+      "Keep writing even when you are losing or short of time, and fix nothing afterwards",
+      "Write the result at the bottom and file the sheet"
+     ]
+    },
+    {
+     "name": "Replay one for the family",
+     "do": [
+      "Each week, set up a board and replay two games from your sheets",
+      "Mark any move you could not read back and work out what went wrong",
+      "At the end of the month, replay one whole game from its sheet for the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "notation-and-mates",
+     "can_dos": [
+      "chess-play-3-hands-1",
+      "chess-play-3-heart-1",
+      "chess-play-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-notation-and-mates-2",
+   "name": "Lone King Mates Sign-off",
+   "summary": "The learner learns to checkmate a lone king with king and queen, and with king and rook, without ever giving stalemate. It ends with the learner doing both mates from positions a parent or club leader sets, and from then on being trusted to finish won endings in their own games.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the method",
+     "do": [
+      "Read how to drive a lone king to the edge with a library chess book or a club leader",
+      "Learn the stalemate trap: never leave the lone king with no legal move unless it is in check"
+     ]
+    },
+    {
+     "name": "Drill the mates",
+     "do": [
+      "Set up king and queen against king in a new position each day and mate it",
+      "Do the same with king and rook",
+      "Write down any time you gave stalemate and what you should have played"
+     ]
+    },
+    {
+     "name": "Show both mates",
+     "do": [
+      "Have a parent or club leader set up three positions for each mate",
+      "Mate every one without stalemate, saying your plan out loud",
+      "Agree that from now on you finish these endings in your own games"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "notation-and-mates",
+     "can_dos": [
+      "chess-play-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-notation-and-mates-3",
+   "name": "Opening Principles Detective",
+   "summary": "The learner takes five of their own recorded games and checks the first ten moves of each against three opening principles: control the center, develop knights and bishops early, castle to keep the king safe. It ends with a poster showing where each game kept or broke the principles and what happened next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the principles",
+     "do": [
+      "Write the three opening principles on a card in your own words",
+      "Set up one example game from a library chess book that follows all three"
+     ]
+    },
+    {
+     "name": "Investigate your games",
+     "do": [
+      "Pick five of your own scored games",
+      "Replay the first ten moves of each and mark every move that kept or broke a principle",
+      "Note what happened a few moves after each broken principle"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Make a poster with one column per game and short notes in notation",
+      "Explain to the family which principle you break most and what you will do about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "notation-and-mates",
+     "can_dos": [
+      "chess-play-3-head-2",
+      "chess-play-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-notation-and-mates-4",
+   "name": "Family Game Scribe",
+   "summary": "The learner keeps score for games between other family members, writing every move so the players can replay them, and makes the players a small booklet of their best game. It ends with the booklet handed over and one game replayed from it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer to keep score",
+     "do": [
+      "Ask two family members who play if you may record their games",
+      "Sit where you can see the board without getting in the way"
+     ]
+    },
+    {
+     "name": "Score the games",
+     "do": [
+      "Write every move in algebraic notation as it is played, including captures, checks, castling and promotion",
+      "Write the result at the end",
+      "Score at least four games"
+     ]
+    },
+    {
+     "name": "Make the booklet",
+     "do": [
+      "Copy the players' favorite game neatly into a small booklet with a diagram of the final position",
+      "Replay the game from the booklet for the two players",
+      "Hand it over and fix any move they remember differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "notation-and-mates",
+     "can_dos": [
+      "chess-play-3-head-1",
+      "chess-play-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-notation-and-mates-5",
+   "name": "Record a Club Game",
+   "summary": "The learner and a parent go to a public chess club or library chess meet-up, ask two players if the learner may watch and record their game, and write down every move. It ends with the game replayed at home from the learner's sheet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice first",
+     "do": [
+      "Record two games at home until you can keep up with the moves",
+      "Bring a clipboard, two scoresheets and a pencil"
+     ]
+    },
+    {
+     "name": "Go and record",
+     "do": [
+      "Go with your parent to a public chess club or library meet-up",
+      "With your parent beside you, ask two players politely if you may watch and record their game",
+      "Watch quietly without touching the board or giving hints, and write every move"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Replay at home",
+     "do": [
+      "Replay the game from your sheet",
+      "Mark any move you missed and say how you could keep up next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "notation-and-mates",
+     "can_dos": [
+      "chess-play-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-every-rule-5",
+   "name": "Dead Draw or Checkmate Sorting",
+   "summary": "Judge sixteen set-up positions as checkmate, stalemate, another draw or play on, naming the rule for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Copy positions on cards, including king and bishop against king, a cornered lone king with no move and a check that can be blocked",
+      "Write the side to move on each"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Ask in order, is the king in check, is there any legal move, can anyone still mate",
+      "Write the answer before you turn the card over"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Act out one threefold repetition",
+      "Keep a fifty-move count, starting again at every pawn move or capture"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a coach dispute four verdicts",
+      "Show the square, the move or the line in the rulebook that proves yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "every-rule",
+     "can_dos": [
+      "chess-play-2-head-2",
+      "chess-play-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-play-first-tactics-5",
+   "name": "Count to Capture on E5",
+   "summary": "Train yourself for two weeks to count attackers and defenders before every capture and stop losing pieces in trades.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn values",
+     "do": [
+      "Use pawn 1, knight and bishop 3, rook 5, queen 9",
+      "Add up what each side gives and gets in order"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Set up ten busy squares",
+      "Count attackers and defenders, including pieces lined up behind",
+      "Play the captures out cheapest first"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Play four games a week with a scoresheet",
+      "In practice games only, write a small question mark on the scoresheet when you asked \"what does that move threaten?\""
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Go over five games with a mentor",
+      "Count pieces lost for nothing in the first and the last",
+      "Name the trade you were right to refuse"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-play",
+     "rung": "first-tactics",
+     "can_dos": [
+      "chess-play-4-head-2",
+      "chess-play-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@ name: Sociology and Anthropology
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.3
 summary: >
   The study of how people live together, from noticing the customs of one's own
   family to designing, carrying out and defending original research on societies
@@ -69,14 +69,22 @@ scope: >
   takes no side. Of anthropology's other three fields, the ladder asks only for
   a working overview at rung 60. Archaeology has its own ladder; biological
   anthropology belongs to Biology and, for human remains in legal cases, to
-  Forensic Science; the study of language as a system is left to a future
+  Forensic Science; the study of language as a system belongs to the
   Linguistics ladder, while how people use language in social life stays here.
+  Religion: fieldwork with religious communities and the social side of
+  religion stay here as part of the study of any group; theories of religion,
+  sacred texts and traditions, and philosophy belong to Philosophy and
+  Religious Studies, whose field study applies this ladder's rung 70 gate.
   Neighbouring ladders: Psychology owns the individual mind; Criminal Justice
   and Corrections owns crime and justice systems; Economics, History, Geography
   and Civics and Government own their own questions; Statistics owns the
   mathematics of inference; the Oral History skill ladder owns recorded life
   stories and their preservation; Counseling and Social Work owns helping people
-  as a practice; Marketing and UX Design own research on customers and products.
+  as a practice; Marketing and UX Design own research on customers and products;
+  Cultural Studies owns area, ethnic, Indigenous, American and cultural studies,
+  which study a community or region across disciplines and from its own voices,
+  while this ladder keeps the scientific study of groups, ethnography as a
+  discipline and survey research.
   Beyond 100 (a note, not a rung): doctoral research and a long-term field site
   of one's own; certification as a sociological practitioner by the Association
   for Applied and Clinical Sociology, which asks for a graduate degree and
@@ -89,7 +97,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [oral-history, statistics-basics]
-  feeds: [public-administration, urban-and-regional-planning, gerontology, ux-design]
+  feeds: [public-administration, urban-and-regional-planning, gerontology, ux-design, philosophy-and-religious-studies, cultural-studies]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

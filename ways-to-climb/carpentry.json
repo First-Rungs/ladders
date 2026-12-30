@@ -1,0 +1,769 @@
+{
+ "ladder": "carpentry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-carpentry-070-9",
+   "name": "Prehung Door, Even Reveal",
+   "summary": "Hang six interior doors with a steady gap all around that stay where you leave them and latch with one finger.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the opening",
+     "do": [
+      "Check the floor for level and both walls for plumb and twist",
+      "With the lead beside you, eye protection on and the jamb clamped, cut the jamb legs to suit",
+      "Have a helper lift each door with you and keep holding it until the jamb is fastened, and set the hinge side first"
+     ]
+    },
+    {
+     "name": "Set it",
+     "do": [
+      "Keep eye protection on, shim behind each hinge, plumb it both ways and fasten the jamb to the stud while the helper holds the door",
+      "Swap one hinge screw for a long one into the stud",
+      "Bring the head and latch side to an even reveal, then shim and fasten the latch side before you test the door"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Open to a quarter, half and three-quarters and let go",
+      "Close it against a slip of paper",
+      "Have the lead measure the gap at nine points on two of the doors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-070-12",
+   "name": "Photograph It before It Closes",
+   "summary": "Inspect your own hidden work every day for a month before it is covered, and fix what only you would have known about.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the list",
+     "do": [
+      "Choose ten things that will vanish, such as blocking for rails, nail patterns, flashing laps and fire blocking",
+      "Ask the lead what past callbacks came from"
+     ]
+    },
+    {
+     "name": "Check it daily",
+     "do": [
+      "Look before the next trade arrives",
+      "Photograph each with a tape in the picture",
+      "Fix the fault that day and write the minutes it took"
+     ]
+    },
+    {
+     "name": "Learn from it",
+     "do": [
+      "Count faults by kind",
+      "Change the habit behind the largest",
+      "Give the photo file to the owner or builder with the walls it belongs to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-6",
+   "name": "Pull Plan with Sticky Notes",
+   "summary": "Plan one framing phase backward from its inspection with the trades in the room and leave with a sequence they will keep.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the end",
+     "do": [
+      "Write the inspection date and what the inspector must see",
+      "List crew, crane, deliveries and weather days"
+     ]
+    },
+    {
+     "name": "Pull it back",
+     "do": [
+      "Have each trade place its own notes and say what must be finished before it starts",
+      "Mark the handoffs",
+      "Find the longest chain"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Hold a ten-minute check each morning",
+      "Count promises kept each week",
+      "Ask why for every one missed and change the next week's plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-7",
+   "name": "Estimate versus Actual, One Floor",
+   "summary": "Estimate labor and material for one floor, then track the real thing closely enough to correct your own production rates.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take it off",
+     "do": [
+      "Count joists, beams, hangers, panels and fasteners",
+      "Price waste separately",
+      "Write labor as crew hours per hundred square feet"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Have the crew log hours by task code each day",
+      "Record deliveries and leftovers",
+      "Note weather, rework and waiting"
+     ]
+    },
+    {
+     "name": "Correct it",
+     "do": [
+      "Compare each line",
+      "Split the miss into price, quantity and productivity",
+      "Update your rate book and show the estimator the largest error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-9",
+   "name": "Seven Minute Morning Talk",
+   "summary": "Lead a short safety talk every morning for three weeks that is about today's work and changes something on the site.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Walk the site before the crew",
+      "Choose the one task today most likely to hurt someone",
+      "Bring the actual ladder, cord or connector"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask what could go wrong before you tell them",
+      "Agree on the control and who sets it up",
+      "Keep it to seven minutes and in every language spoken"
+     ]
+    },
+    {
+     "name": "Follow it",
+     "do": [
+      "Check at mid-morning that the control is in place",
+      "Write what was changed",
+      "Have a different crew member lead the last week's talks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-10",
+   "name": "Plumber in My Joist",
+   "summary": "Settle one real clash with another trade using the drawings, the code limit and a fair offer, and write down the agreement.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the facts",
+     "do": [
+      "Photograph the hole or notch",
+      "Measure it against the current limits or the joist maker's chart",
+      "Find out who was given which drawing"
+     ]
+    },
+    {
+     "name": "Meet at the spot",
+     "do": [
+      "Ask what they need before you say what is wrong",
+      "Put two fixes on the table with the cost to each side",
+      "Call the engineer when the member is weakened"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Note who does what by when",
+      "Send it to both leads",
+      "Change the sequence so the next floor does not repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-11",
+   "name": "New Lead's First Week",
+   "summary": "Coach a carpenter through a first week of running your crew while you work as one of the hands.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give them the drawings, the list and the budget",
+      "Agree which three decisions they must bring to you",
+      "Tell the crew who is in charge"
+     ]
+    },
+    {
+     "name": "Hold back",
+     "do": [
+      "Take directions",
+      "Write your thoughts instead of saying them",
+      "Step in at once only if someone could be hurt"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Talk for fifteen minutes each evening",
+      "Ask what they would do again",
+      "End the week with one written strength, one habit to build and the date of their next turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-hands-1",
+      "carpentry-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-6",
+   "name": "Schedule the Software Got Wrong",
+   "summary": "Take a builder's or AI-made schedule for a house, find where the site cannot do it and issue one your crew can.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test it",
+     "do": [
+      "Check durations against your own rates",
+      "Look for cure times, inspections, lead times and two trades in one room",
+      "Mark what the tool could not know"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Resequence with the leads",
+      "Show the critical path",
+      "Add weather days with reasons"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Run it for four weeks",
+      "Compare planned and finished tasks",
+      "Write to whoever made the first one about what to feed it next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-7",
+   "name": "Code Page at the Kitchen Table",
+   "summary": "Explain one code requirement to an apprentice, an owner and an inspector in three different ways, and show where the work meets it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick it",
+     "do": [
+      "Choose something people argue about, such as guard openings, fire blocking or braced wall panels",
+      "Read the current text, exceptions and local amendments"
+     ]
+    },
+    {
+     "name": "Explain it three times",
+     "do": [
+      "Show the apprentice how to build it",
+      "Tell the owner what it protects",
+      "Give the inspector the section and the measured result"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask each to say it back",
+      "Note which one you lost",
+      "Make a one-page sketch with the section number for the site folder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-10",
+   "name": "Dumpster Weight Down a Third",
+   "summary": "Cut waste, rework or injuries on one job by a measured amount and show the change came from what you did.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure first",
+     "do": [
+      "Choose one number, such as pounds of lumber waste per square foot or rework hours",
+      "Record it on a job run the usual way"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Find the top two causes with the crew",
+      "Try precut packages, a cut station with sorted offcuts or a first-piece check",
+      "Leave everything else alone"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Record the same number on the next similar job",
+      "Rule out size and design differences",
+      "Teach the method to another crew and check whether it works for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-11",
+   "name": "Crew That Speaks Up",
+   "summary": "Build and measure a crew where people stay, report danger and move up, over a year or more.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Take a reading",
+     "do": [
+      "Ask each person privately whether they would stop a job, what they want to learn and why others left",
+      "Count near-miss reports and departures"
+     ]
+    },
+    {
+     "name": "Act on it",
+     "do": [
+      "Thank the first person who stops you in front of everyone",
+      "Give each one a next skill and a date",
+      "Remove whoever punishes a warning"
+     ]
+    },
+    {
+     "name": "Read it again",
+     "do": [
+      "Repeat the questions each half year",
+      "Compare reports, injuries and time on the crew",
+      "Count how many now lead their own and ask them what to pass on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-070-13",
+   "name": "Stair Survey, Riser by Riser",
+   "summary": "You measure the stairs in three homes your family knows and grade each one against the residential code.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the limits",
+     "do": [
+      "Look up your area's current rule for greatest rise, least run, difference between steps, headroom and handrail height",
+      "Draw one stair with every measure named"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Take each riser, not just one, plus tread depth, headroom and rail height, with a parent beside you and nobody using the stairs",
+      "Keep off the edge and leave open stairwells alone"
+     ]
+    },
+    {
+     "name": "Find the odd step",
+     "do": [
+      "Compare the tallest riser with the shortest",
+      "Say why one step that differs by half an inch trips people"
+     ]
+    },
+    {
+     "name": "Work the numbers",
+     "do": [
+      "Figure a better layout for the worst stair by dividing its total rise",
+      "Tell the family what you found and have a carpenter check the sums"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-070-14",
+   "name": "Story Pole for a Crooked Kitchen",
+   "summary": "You lay out a run of cabinets on paper for a room whose floor drops, whose corner is not square and whose window will not move.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the room as given",
+     "do": [
+      "Have a mentor hand you ten measurements, including floor heights along the wall",
+      "Find the highest point of the floor and draw a level line from it"
+     ]
+    },
+    {
+     "name": "Make the pole",
+     "do": [
+      "Mark cabinet height, countertop, backsplash, upper cabinets and outlets full size on one long paper strip",
+      "Slide it along the drawing and find what clashes"
+     ]
+    },
+    {
+     "name": "Plan the gaps",
+     "do": [
+      "Decide where shims, filler strips and scribed panels go",
+      "Center the sink on the window and share the leftover space"
+     ]
+    },
+    {
+     "name": "Hand it off",
+     "do": [
+      "Write the installing order and the first screw location at a stud",
+      "Have a finish carpenter say what they would change before opening a box"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-070-15",
+   "name": "Three Casings, One Window",
+   "summary": "You mock up a window's trim in cardboard in three styles, live with each for two days and write the layout for the winner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the styles",
+     "do": [
+      "Compare a flat Craftsman casing with a thicker head, a mitered Colonial profile and a plain modern edge",
+      "Look for clues in the rest of the house"
+     ]
+    },
+    {
+     "name": "Make them",
+     "do": [
+      "Cut strips to true width and tape them around a window whose top you can reach from the floor, with a small, even reveal on the jamb",
+      "Paint one the wall color and one a contrast"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Look from the doorway and from the chair",
+      "Check that baseboard, sill and switch plates have somewhere to land"
+     ]
+    },
+    {
+     "name": "Write it up",
+     "do": [
+      "Draw the chosen corner full size with reveal, overhang and joint",
+      "Give a carpenter the cut list and ask which gap will show first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-070-16",
+   "name": "Domino Truss Model",
+   "summary": "You stand a row of craft stick trusses on cardboard walls, watch them fall like dominoes and then brace them so they cannot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build twelve",
+     "do": [
+      "Glue small matching triangles with two webs each",
+      "Stand them at even spacing on two card walls with only a dot of clay"
+     ]
+    },
+    {
+     "name": "Knock them down",
+     "do": [
+      "Push the first at its peak and film what happens",
+      "Mark which way they fell and what did not stop them"
+     ]
+    },
+    {
+     "name": "Brace",
+     "do": [
+      "Add a strip across the tops, diagonals in the web line and a braced first group",
+      "Push again after each one"
+     ]
+    },
+    {
+     "name": "Tie it to real work",
+     "do": [
+      "Compare your model with the bracing guide that comes with a truss delivery",
+      "Tell a framer what is temporary, what is permanent and who decides before a crane arrives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 70,
+     "can_dos": [
+      "carpentry-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-090-12",
+   "name": "Framing Inspection on Paper",
+   "summary": "You run a full practice inspection of one framed phase from plans and photographs, before the official one is booked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the list",
+     "do": [
+      "Pull the inspector's published checklist and your plan set",
+      "Add nailing, holes and notches, fire blocking, connectors, headers and stair openings"
+     ]
+    },
+    {
+     "name": "Look like a stranger",
+     "do": [
+      "Go through forty photographs of the finished phase from the office table",
+      "Mark pass, fail or cannot tell, with the sheet that proves it"
+     ]
+    },
+    {
+     "name": "Plan the fixes",
+     "do": [
+      "Give each item an owner, material and hours",
+      "Find which \"cannot tell\" needs a new photograph before it is covered"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Show the superintendent the packet, with approvals, truss drawings and open answers",
+      "Compare it later with the official result and add what you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 90,
+     "can_dos": [
+      "carpentry-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-12",
+   "name": "Hands Behind Your Back",
+   "summary": "You teach a rafter layout at a classroom table with paper, a square and a pencil, and you never once touch the learner's work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the steps",
+     "do": [
+      "Break it into pitch, line length, plumb cut, seat and overhang",
+      "Choose the question you will ask at each, not the answer"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Work on card strips at one-quarter scale",
+      "Wait ten full seconds before you speak when the learner is stuck"
+     ]
+    },
+    {
+     "name": "Watch yourself",
+     "do": [
+      "Record it and count the times you told, asked, pointed or reached",
+      "Note the moment the learner fixed something alone"
+     ]
+    },
+    {
+     "name": "Check later",
+     "do": [
+      "Give a new pitch a week later with nobody helping",
+      "Show another lead both results and agree what the learner may try next, and under whom"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-carpentry-100-13",
+   "name": "Eleven-Month Callback Study",
+   "summary": "You study a year of warranty callbacks on finished houses and trace each to the day on site when it could have been prevented.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "List at least forty callbacks by house, room, trade, cost and age",
+      "Leave out owners' names"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow each back through trim, drywall, framing or layout",
+      "Separate wood that shrank as expected from work that was wrong"
+     ]
+    },
+    {
+     "name": "Choose three",
+     "do": [
+      "Pick by cost and frequency, such as nail pops, sticking doors or a leaking threshold",
+      "Write one check, its owner and the moment it happens"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Set how you will compare the next ten houses with the last ten",
+      "Present it to the builder and crew leads, including a fault that was your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "carpentry",
+     "rung": 100,
+     "can_dos": [
+      "carpentry-100-hands-3",
+      "carpentry-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

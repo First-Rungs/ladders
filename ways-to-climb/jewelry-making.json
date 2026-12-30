@@ -1,0 +1,1453 @@
+{
+ "ladder": "jewelry-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-jewelry-making-010-2",
+   "name": "Know Your Findings Board",
+   "summary": "The learner builds a sample board with one of each common finding, crimp bead, jump ring, clasp, ear wire, head pin and eye pin, each labeled with what it does. At the end the learner passes a quiz with the labels covered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and mount",
+     "do": [
+      "Keep a grown-up nearby",
+      "Gather one of each of the six findings from a mixed pack or a family member's supplies",
+      "Tape or stitch each one to a piece of card",
+      "Use a library beading book to check you have each one right"
+     ]
+    },
+    {
+     "name": "Learn the jobs",
+     "do": [
+      "Write under each finding what it does, in your own words",
+      "Find three of the findings on real pieces of jewelry at home, asking before you handle them"
+     ]
+    },
+    {
+     "name": "Pass the quiz",
+     "do": [
+      "Cover the labels with sticky notes",
+      "Name each finding and say its job while a family member checks under the notes",
+      "Say which finding you would use to hang a single bead from an earring, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 10,
+     "can_dos": [
+      "jewelry-making-10-head-1"
+     ]
+    },
+    {
+     "ladder": "beading",
+     "rung": "findings-crimps-and-earrings",
+     "can_dos": [
+      "beading-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-010-4",
+   "name": "Thirty Flush Jump Rings",
+   "summary": "In one afternoon the learner opens and closes thirty jump rings the right way, twisting sideways with two pliers, and links them into a chain for a key ring or bag charm. At the end there is a chain in which every ring closes flush with no gap to catch a fingernail.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the twist",
+     "do": [
+      "Keep a grown-up nearby",
+      "Hold a jump ring with a plier on each side of the gap",
+      "Twist one hand away and one toward you to open it sideways, never pulling the ends apart",
+      "Twist back past the middle until the ends click together, and run a fingernail over the join"
+     ]
+    },
+    {
+     "name": "Link and check",
+     "do": [
+      "Link ten rings into a chain and check each join with a fingernail",
+      "Redo any ring with a gap or a step",
+      "Link the next twenty, checking as you go"
+     ]
+    },
+    {
+     "name": "Finish the chain",
+     "do": [
+      "Add a clasp or split ring to make a key ring or bag charm",
+      "Hand the chain to a family member to run through their fingers and find any ring that snags",
+      "Count the leftover rings back into a closed container"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 10,
+     "can_dos": [
+      "jewelry-making-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "beading",
+     "rung": "findings-crimps-and-earrings",
+     "can_dos": [
+      "beading-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-000-6",
+   "name": "Metal Is Cold, Wood Is Warm",
+   "summary": "Touch three grown-up pieces of jewelry against your cheek and find out which ones are metal, glass, wood or shell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the pieces",
+     "do": [
+      "Pick three sturdy pieces with no loose parts and nothing small enough to fit through a toilet paper tube",
+      "Sit on a rug beside the learner"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask and touch",
+     "do": [
+      "Ask \"Can I hold it, please?\" and wait for yes",
+      "Lay each piece on your cheek and say cold or warm"
+     ]
+    },
+    {
+     "name": "Say what it is",
+     "do": [
+      "Hear the grown-up name metal, glass, wood or shell",
+      "Find another thing in the room made of the same stuff"
+     ]
+    },
+    {
+     "name": "Hand it back",
+     "do": [
+      "Put each piece in the owner's palm with two hands",
+      "Say thank you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 0,
+     "can_dos": [
+      "jewelry-making-00-head-1",
+      "jewelry-making-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-000-7",
+   "name": "Chunky Bead Muffin Tin",
+   "summary": "Sort a bowl of giant wooden beads into a muffin tin by color, then by shape, then by size, over many short turns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the tin out",
+     "do": [
+      "Use only beads more than 1¾ inches across in every direction, measured with a ruler",
+      "Stay within arm's reach the whole time"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort one way",
+     "do": [
+      "Put each color in its own cup",
+      "Look for one that landed in the wrong cup and move it"
+     ]
+    },
+    {
+     "name": "Sort another way",
+     "do": [
+      "Tip them out and sort round from square, then big from bigger",
+      "Tell what changed"
+     ]
+    },
+    {
+     "name": "Finish the job",
+     "do": [
+      "Drop every bead back in the bowl",
+      "Look under the table for runaways with a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 0,
+     "can_dos": [
+      "jewelry-making-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-000-8",
+   "name": "Portraits Wearing Pearls",
+   "summary": "Hunt through a museum's painted portraits or statues for jewelry and tell what each piece looks like it is made of.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find three",
+     "do": [
+      "Look at ears, necks and hands in the paintings",
+      "Point without touching, one step back from the frame"
+     ]
+    },
+    {
+     "name": "Name the stuff",
+     "do": [
+      "Say if it looks like gold, pearls, beads or stones",
+      "Have a grown-up read the label to check"
+     ]
+    },
+    {
+     "name": "Draw your favorite",
+     "do": [
+      "Copy one necklace or ring with crayons",
+      "Tell the family who wore it and what it was made of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 0,
+     "can_dos": [
+      "jewelry-making-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-000-9",
+   "name": "Whose Ring, What Story",
+   "summary": "Visit an older relative or friend with your parent, hold one treasured piece the right way and learn what it is made of and where it came from.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Ask to see one piece the owner loves",
+      "Sit at a table with a folded towel on it so nothing can roll away"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hold it with care",
+     "do": [
+      "Keep it over the towel in a flat hand",
+      "Look for metal, stone, glass or string"
+     ]
+    },
+    {
+     "name": "Hear the story",
+     "do": [
+      "Ask who wore it first",
+      "Give it back into the owner's hand and tell back one thing you heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 0,
+     "can_dos": [
+      "jewelry-making-00-head-1",
+      "jewelry-making-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-000-10",
+   "name": "Ask First Jewelry Shop",
+   "summary": "Run a pretend jewelry shop with big wooden beads and bangles, and show a grown-up you can ask, handle and put away every piece.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out the trays",
+     "do": [
+      "Sort bangles, big beads and cord by shape and size, using only pieces too large to swallow",
+      "Give each its own spot on a cloth"
+     ]
+    },
+    {
+     "name": "Serve a customer",
+     "do": [
+      "Ask \"Can I touch your bracelet?\" before you help",
+      "Hand things over with a flat palm, never a toss"
+     ]
+    },
+    {
+     "name": "Close up",
+     "do": [
+      "Put every bead and bangle back in its tray",
+      "Count the bangles with a grown-up to see that none is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 0,
+     "can_dos": [
+      "jewelry-making-00-hands-1",
+      "jewelry-making-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-005-6",
+   "name": "Clear Tray, Closed Lids",
+   "summary": "End every beading session for three weeks with an empty tray, lidded containers and a floor check, and log each closing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up a home",
+     "do": [
+      "Put each bead size in its own screw-top or snap-lid box",
+      "Pick a shelf a toddler cannot reach"
+     ]
+    },
+    {
+     "name": "Close out each time",
+     "do": [
+      "Roll strays into a funnel of folded paper",
+      "Run a damp finger or lint roller over the mat and look at the floor from ground level"
+     ]
+    },
+    {
+     "name": "Log it",
+     "do": [
+      "Write the date and how many strays you found",
+      "Change your setup when the number does not drop"
+     ]
+    },
+    {
+     "name": "Show the closing",
+     "do": [
+      "Have a grown-up pick a day without warning",
+      "Let them check the tray, lids and floor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 5,
+     "can_dos": [
+      "jewelry-making-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-005-7",
+   "name": "Eighteen Inch Pattern Necklace",
+   "summary": "String an eighteen-inch necklace whose repeating pattern matches from both sides of the center bead, with a clasp because the cord will not stretch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the repeat",
+     "do": [
+      "Lay beads in a bead board groove or a folded towel",
+      "Write the pattern in letters such as A B B C"
+     ]
+    },
+    {
+     "name": "String from the middle",
+     "do": [
+      "Put on the center bead first",
+      "Add the same bead to each side and check the pattern every two inches"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Tie each end of the cord to a clasp with a square knot, right over left, then left over right",
+      "Tug hard and retie any knot that slips"
+     ]
+    },
+    {
+     "name": "Test the choice",
+     "do": [
+      "Measure your head and the necklace",
+      "Explain why this cord needs a clasp and stretch cord would not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 5,
+     "can_dos": [
+      "jewelry-making-05-head-1",
+      "jewelry-making-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-010-6",
+   "name": "Crimp That Survives the Tug",
+   "summary": "Finish four short beading-wire samples with crimp beads and test each with a steady pull until you can make a crimp that never slips.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick matching parts",
+     "do": [
+      "Read the wire diameter on the spool and the crimp size it calls for",
+      "Cut four six-inch lengths wearing glasses"
+     ]
+    },
+    {
+     "name": "Crimp in two bites",
+     "do": [
+      "Flatten in the U-shaped notch with a wire in each channel",
+      "Turn it a quarter and round it in the front notch"
+     ]
+    },
+    {
+     "name": "Pull and look",
+     "do": [
+      "Tug each loop hard against a smooth peg",
+      "Sort the failures into crossed wires, wrong crimp size or a weak squeeze"
+     ]
+    },
+    {
+     "name": "Use the winner",
+     "do": [
+      "Finish a necklace with your best crimp at each end and a gap a bead wide so the wire can flex",
+      "Have a mentor tug it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 10,
+     "can_dos": [
+      "jewelry-making-10-hands-1",
+      "jewelry-making-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-010-7",
+   "name": "Kind Metals Earring Card",
+   "summary": "Make a pair of earrings for someone with sensitive ears, on a card that says exactly what the wires are and where the design came from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the wearer",
+     "do": [
+      "Find out if any earrings ever made their ears itch or go red",
+      "Explain that nickel can cause a lasting allergy"
+     ]
+    },
+    {
+     "name": "Choose by the label",
+     "do": [
+      "Pick ear wires sold as sterling silver, surgical stainless steel or nickel-free",
+      "Keep the packet as proof and skip any marked only \"silver tone\""
+     ]
+    },
+    {
+     "name": "Build them",
+     "do": [
+      "Thread beads on a head pin, turn the loop with round-nose pliers and open it sideways to hang it",
+      "Hold both earrings up to see that they match in length"
+     ]
+    },
+    {
+     "name": "Write the card",
+     "do": [
+      "List the ear wire metal and beads",
+      "Name the book, video or friend the idea came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 10,
+     "can_dos": [
+      "jewelry-making-10-head-2",
+      "jewelry-making-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-010-8",
+   "name": "Broken Clasp Repair Table",
+   "summary": "Mend five broken necklaces or earrings for family and friends by naming the failed finding and replacing it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take them in",
+     "do": [
+      "Write the owner, the fault and what they want on a tag",
+      "Send away anything with valuable stones or a soldered chain"
+     ]
+    },
+    {
+     "name": "Name the fault",
+     "do": [
+      "Decide if a jump ring gapped, a crimp slipped or a clasp spring died",
+      "Choose a replacement of the same gauge and metal color"
+     ]
+    },
+    {
+     "name": "Repair it",
+     "do": [
+      "Twist rings closed sideways until you can feel no gap with a fingernail",
+      "Replace crimps instead of squeezing old ones again"
+     ]
+    },
+    {
+     "name": "Return it",
+     "do": [
+      "Hang each piece by its clasp and tug",
+      "Tell the owner what broke and which part you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 10,
+     "can_dos": [
+      "jewelry-making-10-hands-1",
+      "jewelry-making-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-7",
+   "name": "Ten Wrapped Loops a Day",
+   "summary": "Make ten wrapped loops a day for three weeks until your loops come out round, centered and the same size.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark the pliers",
+     "do": [
+      "Draw a line with marker on one jaw of the round-nose pliers",
+      "Form every loop at that line"
+     ]
+    },
+    {
+     "name": "Make the ten",
+     "do": [
+      "Put on safety glasses, bend ninety degrees, roll the loop, wrap three snug turns and trim while holding the loose end",
+      "Press the cut end in so it does not catch a sock"
+     ]
+    },
+    {
+     "name": "Judge the row",
+     "do": [
+      "Line them up and pick the best and worst",
+      "Write one thing to change tomorrow and straighten one failure to use again"
+     ]
+    },
+    {
+     "name": "Show progress",
+     "do": [
+      "Mount the first ten beside the last ten",
+      "Have a mentor check for gaps in the wraps and scratchy ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-hands-1",
+      "jewelry-making-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-10",
+   "name": "Spiral Pendant Restart",
+   "summary": "Make one spiral pendant three times from the same drawing and show a mentor what each restart fixed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the spiral",
+     "do": [
+      "Trace a coin for the outside edge",
+      "Mark three even turns inside it"
+     ]
+    },
+    {
+     "name": "Make the first",
+     "do": [
+      "Put on safety glasses, then start the center with the tips of the round-nose pliers, then push the coil around in flat-nose jaws",
+      "Keep it even if it is lopsided"
+     ]
+    },
+    {
+     "name": "Restart twice",
+     "do": [
+      "Keep safety glasses on the whole time. Cut a fresh piece of wire for each restart, holding the wire on both sides of the cut",
+      "Look for a gap or wobble in your last spiral and correct it in the next one"
+     ]
+    },
+    {
+     "name": "Defend the last",
+     "do": [
+      "Lay all three on the drawing",
+      "Tell the mentor what the pliers were doing wrong and what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-hands-1",
+      "jewelry-making-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-11",
+   "name": "Wire Night for Beginners",
+   "summary": "Teach two beginners to make a pair of simple wire earrings in an evening and get both of them past a ruined loop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare the kit",
+     "do": [
+      "Put on safety glasses and cut 20 gauge copper into four-inch pieces, holding both sides of the cut",
+      "Draw the four steps and mark each plier's jaw size"
+     ]
+    },
+    {
+     "name": "Teach the hands",
+     "do": [
+      "Have everyone put on safety glasses, then show the loop slowly from the learner's side",
+      "Have them name round-nose and flat-nose pliers before they start"
+     ]
+    },
+    {
+     "name": "Rescue without grabbing",
+     "do": [
+      "Ask what the wire is doing when it goes wrong",
+      "Let the beginner straighten it and try again"
+     ]
+    },
+    {
+     "name": "Check the pairs",
+     "do": [
+      "Hang both earrings side by side",
+      "Have a parent add bought ear wires marked nickel-free"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-hands-1",
+      "jewelry-making-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-020-7",
+   "name": "Three Sketches, One Set",
+   "summary": "Design a necklace, bracelet and earrings from one repeated shape, model them in wire or paper, and make the set you chose.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sketch three families",
+     "do": [
+      "Draw three sets at full size, each with a different motif",
+      "Write the metal and gauge beside every line"
+     ]
+    },
+    {
+     "name": "Model the pick",
+     "do": [
+      "Make the necklace in paper or craft wire, with safety glasses on to cut wire and the sharp ends tucked in",
+      "Wear it for an hour and move what twists or digs"
+     ]
+    },
+    {
+     "name": "Make the set",
+     "do": [
+      "Wearing safety glasses, cut matching parts for all three pieces at once, with the loose end pointed down and away from faces",
+      "Keep the glasses on and use wirework, stringing and one rivet or eyelet, then tuck in any sharp ends"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay the set on the drawing",
+      "Mark each change you made and give the reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 20,
+     "can_dos": [
+      "jewelry-making-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-020-9",
+   "name": "Honest Materials Card Set",
+   "summary": "Write a true materials card for every piece you have made this year, and fix any gift you once described wrongly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the facts",
+     "do": [
+      "Find the packet or receipt for each wire, bead and finding",
+      "Write \"unknown\" where you have none"
+     ]
+    },
+    {
+     "name": "Word it right",
+     "do": [
+      "Say \"silver-plated brass\", \"glass bead\" or \"dyed howlite\" instead of silver, crystal or turquoise",
+      "Name the finish and the base metal"
+     ]
+    },
+    {
+     "name": "Set it straight",
+     "do": [
+      "Tell anyone who got a piece with a wrong description",
+      "Give them the new card"
+     ]
+    },
+    {
+     "name": "Hand them over",
+     "do": [
+      "Have a parent pick three cards and ask how you know",
+      "Show the proof for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 20,
+     "can_dos": [
+      "jewelry-making-20-head-1",
+      "jewelry-making-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-020-10",
+   "name": "Matching Set by Request",
+   "summary": "Make a two-piece set for a relative from their own wishes, with a sketch they approve before any wire is cut.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the brief",
+     "do": [
+      "Ask about length, colors, metals that bother their skin and where they will wear it",
+      "Write it down"
+     ]
+    },
+    {
+     "name": "Get a yes",
+     "do": [
+      "Show three sketches and one paper model",
+      "Have them initial the one they want"
+     ]
+    },
+    {
+     "name": "Build and finish",
+     "do": [
+      "Make both pieces, sand every cut end and wipe them with a polishing cloth",
+      "Check that nothing snags on a sweater"
+     ]
+    },
+    {
+     "name": "Deliver with the truth",
+     "do": [
+      "Give a card with every material",
+      "Ask what they would change and write it in your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 20,
+     "can_dos": [
+      "jewelry-making-20-hands-1",
+      "jewelry-making-20-hands-2",
+      "jewelry-making-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-020-11",
+   "name": "Tarnish Shelf Experiment",
+   "summary": "Hang samples of copper, brass, aluminum, silver-plated and sterling wire for a season and record how each one changes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Cut and tag",
+     "do": [
+      "Wearing safety glasses, cut two-inch samples from packets with clear labels, holding the wire on both sides of each cut, and fold the sharp ends under",
+      "Write the exact metal on each tag"
+     ]
+    },
+    {
+     "name": "Give each a life",
+     "do": [
+      "Leave one set on a shelf, one in a zip bag and one worn against the skin a little each day",
+      "Stop wearing any that irritates"
+     ]
+    },
+    {
+     "name": "Photograph weekly",
+     "do": [
+      "Use the same light and white card",
+      "Note color, dulling and any green on the skin"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Rank them from fastest to slowest to tarnish",
+      "Write care advice for a plated piece and a sterling one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 20,
+     "can_dos": [
+      "jewelry-making-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-080-8",
+   "name": "Thesis Show Wall to Label",
+   "summary": "Mount a thesis exhibition with a statement, professional photographs and displays that let viewers understand wearable work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Edit the body",
+     "do": [
+      "Set all finished pieces out and cut to those that carry the idea",
+      "Draw the room to scale"
+     ]
+    },
+    {
+     "name": "Photograph it",
+     "do": [
+      "Shoot each on a neutral ground with diffused light and one image on the body",
+      "Include dimensions and materials"
+     ]
+    },
+    {
+     "name": "Install",
+     "do": [
+      "Build mounts that touch no fragile part",
+      "Hang labels at one height and test the sight line from a wheelchair"
+     ]
+    },
+    {
+     "name": "Defend and record",
+     "do": [
+      "Answer the committee in front of the work",
+      "File images, statement and condition notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 80,
+     "can_dos": [
+      "jewelry-making-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-080-9",
+   "name": "Critique the Piece Aloud",
+   "summary": "Host a season of studio critiques with the maker silent first, and rebuild one of your own pieces from what you hear.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the order",
+     "do": [
+      "Describe, then read, then question, then suggest",
+      "Stop anyone who talks about the person"
+     ]
+    },
+    {
+     "name": "Take your turn",
+     "do": [
+      "Show an unfinished piece and stay quiet for ten minutes",
+      "Write exact words, not your replies"
+     ]
+    },
+    {
+     "name": "Choose one change",
+     "do": [
+      "Sort comments into function, form and meaning",
+      "Test the one with the best reason in a model"
+     ]
+    },
+    {
+     "name": "Show the rebuild",
+     "do": [
+      "Bring both versions back",
+      "Explain which advice you refused and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 80,
+     "can_dos": [
+      "jewelry-making-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-9",
+   "name": "Lead the Hard Critique",
+   "summary": "Lead a term of advanced critiques and leave each maker with a clear question that changes the next piece.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read before you speak",
+     "do": [
+      "See the work and its statement the day before",
+      "Write a question that the maker cannot answer yes or no"
+     ]
+    },
+    {
+     "name": "Run the room",
+     "do": [
+      "Draw out the quiet voice first",
+      "Name borrowed designs, false material claims and sacred motifs directly"
+     ]
+    },
+    {
+     "name": "Track change",
+     "do": [
+      "Photograph work before and after",
+      "Note whether your comment helped or only pleased you"
+     ]
+    },
+    {
+     "name": "Be critiqued",
+     "do": [
+      "Have a colleague observe one session",
+      "Change one habit they name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-11",
+   "name": "Workshop for a Regional Archive",
+   "summary": "Record a disappearing local or regional jewelry technique with the people who hold it, and place the record where others can learn from it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Agree with the makers on credit, ownership, what may be shown and what stays private",
+      "Put it in writing"
+     ]
+    },
+    {
+     "name": "Record the hands",
+     "do": [
+      "Film from the maker's view",
+      "Draw tools with dimensions and note names in the maker's own language"
+     ]
+    },
+    {
+     "name": "Learn by making",
+     "do": [
+      "Complete one sample under their correction",
+      "Write where your hands failed"
+     ]
+    },
+    {
+     "name": "Give it back",
+     "do": [
+      "Hand copies to the makers first",
+      "Deposit the approved record with a museum or library and check it can be found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-head-1",
+      "jewelry-making-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-12",
+   "name": "Wire Gauge Sample Card",
+   "summary": "You mount six short wires from 14 to 26 gauge on a card that shows how thick each one is and what jewelry it suits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask an adult to snip twelve inches each of 14, 16, 18, 20, 22 and 26 gauge copper wire",
+      "Fold the sharp tips under with flat-nose pliers"
+     ]
+    },
+    {
+     "name": "Measure without a gauge plate",
+     "do": [
+      "Wind each wire ten turns side by side on a pencil and divide the width by ten",
+      "Check that 18 gauge comes out close to 1 millimeter"
+     ]
+    },
+    {
+     "name": "Feel the difference",
+     "do": [
+      "Bend each wire back and forth three times and note which one stiffens first in your fingers",
+      "Write \"ear wire\", \"jump ring\", \"wrapped loop\" or \"frame\" beside the gauge that does that job best"
+     ]
+    },
+    {
+     "name": "Explain the card",
+     "do": [
+      "Tell an adult why a bigger gauge number means a thinner wire",
+      "Say what bending did to the metal and what it is called"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-13",
+   "name": "European Four-in-One Bracelet",
+   "summary": "You weave ready-made jump rings into a flat bracelet where each ring passes through four others and every seam closes flush.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick rings",
+     "do": [
+      "Choose aluminum rings about 18 gauge and three sixteenths of an inch inside",
+      "Divide inside width by wire thickness to get the aspect ratio and compare it with a chain mail chart for this weave"
+     ]
+    },
+    {
+     "name": "Open them right",
+     "do": [
+      "Twist each ring sideways with two pliers, never pull it into an oval",
+      "Close it a hair past flat and let it spring back until the ends meet"
+     ]
+    },
+    {
+     "name": "Weave",
+     "do": [
+      "Hang four closed rings on one open ring and lay them flat",
+      "Add rows with all the rings leaning the same way"
+     ]
+    },
+    {
+     "name": "Check the seams",
+     "do": [
+      "Run a thread over every joint and reopen any ring that snags it",
+      "Unpick the first row that leans wrong and say how you spotted it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-hands-1",
+      "jewelry-making-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-015-14",
+   "name": "One Unbroken Line of Wire",
+   "summary": "You bend an animal portrait from a single length of 18 gauge wire, in the way Alexander Calder drew faces and circus animals in wire.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the path",
+     "do": [
+      "Look at photographs of Calder's wire figures",
+      "Sketch your animal without lifting the pencil and mark where the line must cross itself"
+     ]
+    },
+    {
+     "name": "Bend from the middle",
+     "do": [
+      "Start at the nose with round-nose pliers and work both ways",
+      "Use flat-nose pliers for corners so the wire keeps no tooth marks"
+     ]
+    },
+    {
+     "name": "Rescue a bad bend",
+     "do": [
+      "Straighten it once between flat-nose jaws and feel how stiff it became",
+      "Decide whether to bend it again or turn the kink into an ear or a tail"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Curl both ends into closed spirals and add a hanging loop",
+      "Hold it against the light and see if someone names the animal from its shadow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 15,
+     "can_dos": [
+      "jewelry-making-15-hands-1",
+      "jewelry-making-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-080-11",
+   "name": "Five Knuckles in Card",
+   "summary": "You engineer a hinge, a box clasp and a hidden joint in card at five times life size and solve the movement before any metal is cut.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study movement",
+     "do": [
+      "Look closely at photographs of a hinged bangle and a box clasp",
+      "Count the hinge knuckles and explain why an odd number puts the outer ones on the same side"
+     ]
+    },
+    {
+     "name": "Build the hinge",
+     "do": [
+      "Roll card tubes for five knuckles on one straight pin line",
+      "Bevel the edges until it closes flush and opens as far as you planned"
+     ]
+    },
+    {
+     "name": "Build the clasp",
+     "do": [
+      "Fold a springy tongue and a box with a thumb notch",
+      "Work it fifty times and mark where metal would tire"
+     ]
+    },
+    {
+     "name": "Draw it for the bench",
+     "do": [
+      "Scale the working model down and add tolerances",
+      "Show an instructor which clearance you expect to be hardest to hold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 80,
+     "can_dos": [
+      "jewelry-making-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-080-12",
+   "name": "One Brooch, Six Photographs",
+   "summary": "You photograph a single piece six ways and choose the three a thesis catalog should print.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the six",
+     "do": [
+      "Include front on plain gray, back with the pin showing, detail, profile, on the body and beside a scale",
+      "Write what each picture must tell a juror"
+     ]
+    },
+    {
+     "name": "Light it",
+     "do": [
+      "Use one large soft source and a white card, then a low raking light",
+      "Keep reflections of yourself and the room out of polished metal"
+     ]
+    },
+    {
+     "name": "Judge the set",
+     "do": [
+      "View them at thumbnail size and at full page",
+      "Cut any that flatters the piece but misstates its size or color"
+     ]
+    },
+    {
+     "name": "Caption",
+     "do": [
+      "Give title, year, materials, dimensions and photographer in one consistent style",
+      "Ask a faculty member or curator which image they would reject"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 80,
+     "can_dos": [
+      "jewelry-making-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-12",
+   "name": "Theophilus Against the Modern Bench",
+   "summary": "You take one process from Theophilus's twelfth-century book On Divers Arts and write a paper comparing it with modern practice and metal science.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Fix the text",
+     "do": [
+      "Choose one chapter, such as niello, and compare two translations",
+      "List the words whose meaning scholars still dispute"
+     ]
+    },
+    {
+     "name": "Gather evidence",
+     "do": [
+      "Find museum analyses of objects from the period",
+      "Separate what the text says, what the objects show and what later writers assumed"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Explain which instruction makes sense to a metallurgist and which does not",
+      "State what experiment would settle it and who is equipped to run it"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Write it with full notes for a craft history or conservation journal",
+      "Answer a reader's strongest objection in the final draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-13",
+   "name": "Oral History of a Closing Shop",
+   "summary": "You record a retiring jeweler's working life at a kitchen table and deposit it where other researchers can use it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree in writing what may be shared and what stays private",
+      "Build questions around tools, apprenticeship, trade slang, suppliers and what changed"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Hold two sessions of about an hour with photographs of the bench to prompt memory",
+      "Ask for the exact words used for a process"
+     ]
+    },
+    {
+     "name": "Make it usable",
+     "do": [
+      "Transcribe it with time marks and a glossary",
+      "Check dates and firm names against trade directories"
+     ]
+    },
+    {
+     "name": "Deposit",
+     "do": [
+      "Offer the recording, transcript and release form to a library or craft archive",
+      "Give the jeweler a copy and correct what they ask you to correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-14",
+   "name": "Call for Entries, Open Rules",
+   "summary": "You design a juried metals exhibition from its call for entries to its scoring sheet so that an unknown maker has a real chance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the idea",
+     "do": [
+      "Write a theme narrow enough to refuse good work that does not fit",
+      "Decide size limits, insurance and who pays return shipping"
+     ]
+    },
+    {
+     "name": "Build the jury",
+     "do": [
+      "Choose three jurors with different fields and publish a conflict of interest rule",
+      "Write a score sheet for concept, construction and wearability"
+     ]
+    },
+    {
+     "name": "Demand honest labels",
+     "do": [
+      "Require full metal, stone and treatment statements and the name of anyone who helped make the piece",
+      "Plan what happens if a claim proves false"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Run the sheet on ten published works with the jurors",
+      "Change the wording wherever high scores rested on fame"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-hands-2",
+      "jewelry-making-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jewelry-making-100-15",
+   "name": "What \"Recycled Gold\" Really Means",
+   "summary": "You investigate one popular claim about jewelry metal and publish a statement that says how far the evidence goes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the claim",
+     "do": [
+      "Gather twenty public uses of \"recycled gold\" and sort what each lets a buyer believe",
+      "Compare them with the FTC Jewelry Guides and industry chain-of-custody standards"
+     ]
+    },
+    {
+     "name": "Follow the metal",
+     "do": [
+      "Ask refiners what counts as scrap, how lots are mixed and what paper travels with them",
+      "Record who declined to answer"
+     ]
+    },
+    {
+     "name": "Weigh it",
+     "do": [
+      "Separate \"not newly mined\" from \"caused less mining\"",
+      "Name what would have to be measured to support the second"
+     ]
+    },
+    {
+     "name": "Set your own line",
+     "do": [
+      "Write the exact sentence your workshop will use and the proof kept on file",
+      "Invite another maker to challenge it in public"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jewelry-making",
+     "rung": 100,
+     "can_dos": [
+      "jewelry-making-100-heart-1",
+      "jewelry-making-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

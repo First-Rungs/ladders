@@ -1,0 +1,40 @@
+{
+ "ladder": "fpv-flying",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fpv-flying-simulator-pilot-4",
+   "name": "Family Flight School Night",
+   "summary": "In one evening the learner runs a flight school for the family on the simulator: a short lesson on the sticks, a demonstration hover and figure-eight, then a turn for everyone. It ends with the learner's own demonstration flight and a note for each new pilot on what went well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the school ready",
+     "do": [
+      "Write a five-minute lesson on what each stick does",
+      "Set the simulator to angle mode with two markers and make a paper sheet with a line for each family pilot",
+      "Practice your own demonstration until it is clean three times in a row"
+     ]
+    },
+    {
+     "name": "Run the night",
+     "do": [
+      "Teach the lesson, then fly a hover and a figure-eight in each direction as the demonstration",
+      "Coach each family member through a hover using words only, hands off their controller",
+      "On the sheet, write one thing each new pilot did well and one thing to try next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fpv-flying",
+     "rung": "simulator-pilot",
+     "can_dos": [
+      "fpv-flying-1-hands-1",
+      "fpv-flying-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

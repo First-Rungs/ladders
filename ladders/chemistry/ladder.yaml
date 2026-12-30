@@ -3,7 +3,7 @@ name: Chemistry
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: chemistry
 summary: >
   Understanding what matter is made of and how it changes, from noticing what
@@ -66,8 +66,9 @@ scope: >
   chemicals, and no lab chemicals are used at home at any rung while a minor.
   No rung page gives a procedure for a hazardous reaction: the how belongs to
   the learner's teacher, course or lab and its written, approved procedures.
-  Living things' chemistry in depth belongs to Biology and future biochemistry
-  ladders; scaling reactions up into plants belongs to Chemical Engineering;
+  Living things' chemistry in depth belongs to Biology and to Genetics and
+  Molecular Biology (biochemistry and molecular biology); scaling reactions
+  up into plants belongs to Chemical Engineering;
   materials design to Materials Science; pollution and water to Environmental
   Science; a future Lab Safety and Technique skill ladder will count toward
   rung 25.

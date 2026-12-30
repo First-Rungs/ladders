@@ -1,0 +1,504 @@
+{
+ "ladder": "emergency-radio-communications",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-emergency-radio-communications-ares-basic-1",
+   "name": "Basic Training Task List",
+   "summary": "The licensed operator completes the group's first training level.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Get the current task list",
+      "Find a mentor"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Finish two tasks a month",
+      "Save proof"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the local leader to check it",
+      "Correct gaps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-basic",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-basic-2",
+   "name": "Join the Weekly Net",
+   "summary": "The operator checks in regularly and learns to wait, listen and answer clearly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hear one full net first",
+      "Write its order"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Check in for four weeks",
+      "Keep messages short"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask net control for one tip",
+      "Use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-basic",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-basic-4",
+   "name": "Message Exactly as Sent",
+   "summary": "The operator practices passing written messages without changing a word.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Send",
+     "do": [
+      "Read a made-up message slowly",
+      "Spell hard words"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Have a partner write it",
+      "Compare every word"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Try longer messages",
+      "Record the errors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-basic",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-intermediate-1",
+   "name": "Courses and Tasks Complete",
+   "summary": "The operator finishes the group's required courses and second training level.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Check and learn",
+     "do": [
+      "Confirm current course names",
+      "Make a schedule",
+      "Connect each course to one local job"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Save records",
+      "Ask a leader to approve them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-intermediate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-intermediate-2",
+   "name": "Run a Practice Net",
+   "summary": "The operator controls a training net and keeps it calm and useful.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write and run",
+     "do": [
+      "Prepare the opening, order and closing",
+      "Handle check-ins and one urgent message"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask two listeners for comments",
+      "Run another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-intermediate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-intermediate-3",
+   "name": "Digital Message Backup",
+   "summary": "The operator sets up a second way to send written messages.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build and send",
+     "do": [
+      "Connect equipment",
+      "Test it at home",
+      "Pass a form with no errors"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Try it on a ready-made battery pack with an adult, never a generator",
+      "Write a one-page guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-intermediate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-intermediate-5",
+   "name": "Teach New Net Members",
+   "summary": "The operator helps new members join their first net.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare and practice",
+     "do": [
+      "Make a one-page example",
+      "Explain common words",
+      "Run a small off-air net"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Listen to their first check-in",
+      "Give one kind tip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-intermediate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-advanced-1",
+   "name": "Leadership Training Finished",
+   "summary": "The operator completes the highest training level and required leadership courses.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Audit and complete",
+     "do": [
+      "Find missing tasks and course dates",
+      "Work with a mentor",
+      "Use each course in a drill"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present your record",
+      "Answer questions from leaders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-advanced",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-advanced-4",
+   "name": "Agency Needs Interview",
+   "summary": "The operator learns what a hospital, shelter or emergency office needs when phones fail.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange and ask",
+     "do": [
+      "Meet through the group's leader, with a parent there if you are under 18",
+      "Learn who sends what and how fast"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Match each need to a radio method",
+      "Have the agency check it, through the group's leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-advanced",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-advanced-5",
+   "name": "Coach Net Leaders",
+   "summary": "The operator helps two people learn to control a net.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Show and coach",
+     "do": [
+      "Let them listen beside you",
+      "Give a short review after each practice"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Let them lead a real scheduled net",
+      "Step in only when needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-advanced",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-basic-6",
+   "name": "Phonetic Copy in Heavy Static",
+   "summary": "Copy practice messages read through recorded noise until names, numbers and addresses come out perfect.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the international phonetic alphabet, call sign order and prowords such as \"I spell\", \"figures\" and \"say again\"",
+      "Record invented messages with hiss mixed in"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Write in block capitals",
+      "Put five words on a line",
+      "Mark a gap and keep going"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Request only what you missed, such as \"say again all after shelter\"",
+      "Read back numbers digit by digit"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Do ten messages over two weeks",
+      "Count wrong letters",
+      "Have a licensed operator send the last three and accept nothing less than an exact copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-basic",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-intermediate-6",
+   "name": "Coverage Map of Dead Spots",
+   "summary": "Map where a hand-held radio can and cannot reach the local repeater and hand the group a plan for the gaps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "With a licensed control operator, choose twenty public points, such as schools and clinics",
+      "Set power, antenna and a script",
+      "Have a parent drive if you are a minor"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Park or stand well off the road before calling",
+      "Give your call sign",
+      "Log signal report, height and antenna",
+      "Try again after moving ten paces farther from the road"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Color each point full, noisy or none",
+      "Note hills and steel buildings",
+      "Mark direct contact between points"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Propose one better antenna, relay station or meeting place for each red area",
+      "Have the group leader retest two on the air"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-intermediate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-advanced-6",
+   "name": "Shelter Loses Its Repeater",
+   "summary": "Write and run a paper exercise in which the repeater fails, two agencies want the same operator and messages pile up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "With your emergency coordinator, set two objectives, such as moving to a simplex plan in ten minutes",
+      "Prepare a map, roster and twelve timed message slips"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Brief that it is an exercise",
+      "Hand out slips by the clock",
+      "Say \"exercise\" on every message",
+      "Let players make mistakes"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Log time received, priority, sent and delivered",
+      "Note when anyone acted without a written request"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Hold a fifteen-minute review",
+      "Write three fixes with owner and date",
+      "Have the coordinator accept or return each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-advanced",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-radio-communications-ares-emergency-coordinator-6",
+   "name": "Staffing Depth for Seventy-Two Hours",
+   "summary": "Build a three-day operator schedule from the group's real skills and find where the local plan runs out of people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "List posts the served agency has asked for",
+      "Note license class, training, equipment, travel time and hours each volunteer has agreed to"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Assign shifts of no more than twelve hours with an overlap for handover",
+      "Pair new and experienced",
+      "Allow for a third not coming"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Mark single-person dependencies, night gaps and operators promised to two agencies",
+      "Check families' own emergency needs"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Agree on neighboring-group help in writing",
+      "Pick two people to train for each weak post",
+      "Show the agency what you can and cannot cover"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-radio-communications",
+     "rung": "ares-emergency-coordinator",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

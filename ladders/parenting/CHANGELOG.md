@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (28 Dec 2026)
+
+- Credential mapping: Minnesota's teacher of parent and family education license moves from rung 100 to 80, because it shows readiness to lead parent groups, not to train other facilitators. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 (19 Dec 2026)
 - Wording: the source line for the University of Georgia's page no longer credits it with the approved-program route, because the page does not use those words. The link is the same. No can-do changed.
 

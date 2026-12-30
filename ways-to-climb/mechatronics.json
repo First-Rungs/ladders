@@ -1,0 +1,257 @@
+{
+ "ladder": "mechatronics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mechatronics-000-6",
+   "name": "Automatic Door Detective",
+   "summary": "Visit three doors that open by themselves and work out what each one senses and which part moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Stand to one side where people are not walking",
+      "Look for a box above the door or a mat in front",
+      "See if it slides, swings or turns"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Walk up slowly holding a grown-up's hand",
+      "Notice how near you are when it moves",
+      "Look at what makes it stay open"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Draw the door with one eye for the thing that senses and one arrow for the part that moves",
+      "Name all three doors' senses",
+      "Find one door at home that has none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechatronics-000-7",
+   "name": "Which Way Does Gear Three Turn",
+   "summary": "Build a row of toy gears and make an arrow chart that predicts the direction of every one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Stand two gears so their teeth touch",
+      "Put a sticker on each",
+      "Turn the first one slowly by hand"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Draw an arrow for the second gear before you look",
+      "Add a third and a fourth",
+      "Say your guess out loud each time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask a grown-up to cover the gears",
+      "Tell which way the last one will turn",
+      "Uncover them and turn the crank to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechatronics-000-8",
+   "name": "Crank, Lever, Wheel Parade",
+   "summary": "Work one big hand-moved toy each day and show with your own body how its parts turn, slide or lift.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a crank toy, a seesaw lever, a dump truck or a wheel",
+      "Sit with a grown-up",
+      "Find the part your hand moves"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Go slowly one way and then the other",
+      "Point to the part that moves next",
+      "Keep fingers on the handle and out of gaps"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Spin your arms for turning or slide your feet for sliding",
+      "Ask someone to guess the toy",
+      "Show where fingers do not go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-hands-1",
+      "mechatronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechatronics-000-9",
+   "name": "Washing Machine Weather Report",
+   "summary": "Watch one load of laundry through the closed door and draw what the machine does by itself, in order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Sit back from the machine with a grown-up",
+      "Listen for water, turning, draining and fast spinning",
+      "Make a mark on paper for each change"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what tells the machine that the water is high enough or the door is shut",
+      "Draw that sense as an ear, eye or finger",
+      "Draw the drum's arrow"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell the whole story from start to beep",
+      "Say why nobody opens a spinning drum",
+      "Name a noise that would make you call a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-head-1",
+      "mechatronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechatronics-000-10",
+   "name": "Finger Gap Finder",
+   "summary": "Walk through the house with a grown-up and show that you know which moving parts are never for fingers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Visit a door hinge, a fan with its cover on, a toy crank and a bicycle chain that is standing still",
+      "Keep hands behind your back",
+      "Say what could pinch"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have the grown-up make a pretend clunk or buzz",
+      "Step back, say \"stop\" and call them",
+      "Do it with three pretend problems"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put a paper hand with a line through it near two pinch spots",
+      "Point to where hands may go instead",
+      "Tell someone at home the rule without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mechatronics-000-11",
+   "name": "Human Vending Machine",
+   "summary": "Be a cardboard machine that senses a button press and delivers the right object to each customer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Ask for help to cut a slot in a big box",
+      "Draw two buttons",
+      "Choose one toy or book for each button"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Sit inside and watch for a tap",
+      "Slide out the object that matches",
+      "Do nothing when no button is tapped"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell customers what part was the sense, what part decided and what part moved",
+      "Let someone press both buttons",
+      "Decide together what a real machine should do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mechatronics",
+     "rung": 0,
+     "can_dos": [
+      "mechatronics-00-head-1",
+      "mechatronics-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

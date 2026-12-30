@@ -1,0 +1,558 @@
+{
+ "ladder": "drone-operations",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-drone-operations-000-2",
+   "name": "Drones at Work Poster",
+   "summary": "The learner finds out about the real jobs drones do, from filming to checking farm crops to helping search for lost people, and makes a poster showing three of them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the jobs",
+     "do": [
+      "Look through a library book about drones or flying machines with a grown-up",
+      "Make a list of every job you see drones doing",
+      "Pick three jobs you think are the most interesting"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw a picture of a drone doing each of your three jobs",
+      "Show the poster to a grown-up and explain how the drone helps in each job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 0,
+     "can_dos": [
+      "drone-operations-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-000-4",
+   "name": "Would You Fly Here Game",
+   "summary": "In a weekend game, the family draws picture cards of places a drone might fly, from an empty field to over a neighbor's garden party, and the learner sorts them and says what a kind flyer would do instead, ending with a drone manners poster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play the sorting game",
+     "do": [
+      "Draw cards of places like an empty field, a neighbor's yard, a busy playground and the family's own garden",
+      "The learner sorts each card into 'okay to fly' or 'not okay' and says why"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the manners poster",
+     "do": [
+      "Talk with a grown-up about how a neighbor might feel with a camera over their yard",
+      "Draw a poster that shows the kind choices: ask first, fly somewhere else, point the camera away",
+      "Explain the poster to a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 0,
+     "can_dos": [
+      "drone-operations-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-000-5",
+   "name": "Teach a Little Cousin Drone Safety",
+   "summary": "Using a cardboard or unpowered toy drone, the learner teaches a younger child the main drone parts and the two safety rules: stay back when it is on, and fingers clear until the battery is out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Get a cardboard or unpowered toy drone ready with the parts labeled",
+      "Practice saying what each part does and the two safety rules to a grown-up"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Show a younger cousin, sibling or neighbor each part and what it does",
+      "Play a stay-back game: when you say 'drone on', they step back behind a line",
+      "Ask them two questions at the end and tell a grown-up what they remembered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 0,
+     "can_dos": [
+      "drone-operations-00-head-1",
+      "drone-operations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-000-6",
+   "name": "Cardboard Quadcopter With Four Props",
+   "summary": "Build a pretend drone from cardboard with every main part in its place, then use it to teach the stay-back rule.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cut the frame",
+     "do": [
+      "Draw a big X on cardboard and cut it out with a grown-up",
+      "Tape a small box in the middle for the body"
+     ]
+    },
+    {
+     "name": "Add the parts",
+     "do": [
+      "Tape on four motors, four paper propellers, a battery box and a camera eye",
+      "Draw a controller with two sticks"
+     ]
+    },
+    {
+     "name": "Name each one",
+     "do": [
+      "Point to a part and say its job, such as the battery feeds the motors",
+      "Ask a grown-up to cover one part and guess what the drone could not do without it"
+     ]
+    },
+    {
+     "name": "Play power on",
+     "do": [
+      "Put the battery box in and have everyone step back five big steps",
+      "Touch the propellers only after you pull the battery box out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 0,
+     "can_dos": [
+      "drone-operations-00-head-1",
+      "drone-operations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-080-6",
+   "name": "Hazard Report Box That Works",
+   "summary": "Build a hazard reporting system that crews really use and show one risk it brought down.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Make a two-minute report form with a no-blame promise and its limits in writing",
+      "Decide who reads it and how fast they answer"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Rate every report on one severity and likelihood matrix",
+      "Assign a control, an owner and a due date"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Post what was changed each week, including reports that led to no change",
+      "Track reports for each hundred flight hours"
+     ]
+    },
+    {
+     "name": "Assure",
+     "do": [
+      "Check after three months whether one control lowered the event it targeted",
+      "Show the numbers to an outside safety manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 80,
+     "can_dos": [
+      "drone-operations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-080-8",
+   "name": "Operations Manual Adoption Vote",
+   "summary": "Write an operations manual that crews can fly by and get it formally adopted by the people it binds.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Outline",
+     "do": [
+      "Cover authority, crew duty limits, preflight, weather, emergencies, maintenance, records and data",
+      "List each regulation or waiver that a section carries out"
+     ]
+    },
+    {
+     "name": "Draft with crews",
+     "do": [
+      "Have pilots write the steps they really use",
+      "Cut any rule nobody could check"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Have certificated crews fly two weeks of routine jobs under the current approved rules while you mark every place the draft differs",
+      "Decide whether the page or the practice was wrong"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Get signatures, a revision number and a review date",
+      "Quiz three pilots on where to find the lost-link procedure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 80,
+     "can_dos": [
+      "drone-operations-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-080-10",
+   "name": "Flyaway Investigation Without Blame",
+   "summary": "Investigate one past flyaway or hard landing from its data and publish what the program itself must change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Preserve",
+     "do": [
+      "Collect flight logs, battery records, weather, messages and photos before anyone edits them",
+      "Build one timeline to the second"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask each person what they saw, expected and did",
+      "Keep facts and opinions in separate columns"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Ask why past the pilot's last action to training, checklist, equipment and pressure",
+      "Test each cause against the log"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write findings with actions, owners and dates",
+      "Have someone from outside the program try to reach a different conclusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 80,
+     "can_dos": [
+      "drone-operations-80-head-1",
+      "drone-operations-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-080-11",
+   "name": "Privacy Policy Open House",
+   "summary": "Write the program's data and privacy policy and improve it in a hosted session with the people whose homes it flies near.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Say what is recorded, why, how long it is kept, who sees it and how to complain",
+      "Ban uses the program will never do"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Hold an open session with your organization and show real sample images at working height, taken over your own site with no neighbor's home, car or face in them",
+      "Write down every question"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Answer each question in the policy or say why not",
+      "Get legal and leadership review"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Publish the final version with a contact and review date",
+      "Train crews by having each answer a bystander's three hardest questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 80,
+     "can_dos": [
+      "drone-operations-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-100-6",
+   "name": "Drone, Rope or Helicopter Verdict",
+   "summary": "Decide whether an uncrewed aircraft is the right tool for one real task and defend the verdict to experts who favor something else.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the decision the data must support, its accuracy, deadline and cost of error",
+      "Choose a task such as a dam face, crop stand or river ice"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work up drone, crewed aircraft, satellite, rope access and walking on law, data quality, risk to people and full cost",
+      "Name the condition that flips each answer"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check your data quality claim on published results",
+      "Write what a drone could not show"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a specialist from two rival methods",
+      "Publish the verdict, even if it is do not fly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 100,
+     "can_dos": [
+      "drone-operations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-100-7",
+   "name": "Specific Risk Case for Regulators",
+   "summary": "Write a complete safety case for an operation no one in your area has done, using a recognized risk method.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the concept of operations with ground and air risk",
+      "Choose a method such as the JARUS specific operations risk assessment and give its version"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Set the ground and air risk classes and claim each reduction only with evidence",
+      "List the assurance level each safety objective needs"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Link every claim to a test, record or design feature",
+      "State what is uncertain and how the operation shrinks if you are wrong"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Put it through a mock review by a regulator, test site or independent assessor",
+      "Answer each finding and file or publish the final case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 100,
+     "can_dos": [
+      "drone-operations-100-head-2",
+      "drone-operations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-100-8",
+   "name": "Measured Capstone in the Field Record",
+   "summary": "Improve one drone operation by a measured amount and write it so another program could repeat it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one measure that matters, such as refly rate, check point error or minutes to first find",
+      "Take a baseline from at least thirty past jobs"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Have the program's certificated crews try one approved change under its safety rules, with a fair comparison",
+      "Write how you will judge success before you look"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Report the effect with its uncertainty, what got worse and what else could explain it",
+      "Have a statistician check the design"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Write a paper or conference talk with methods and data",
+      "Have another program try it and report back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 100,
+     "can_dos": [
+      "drone-operations-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-100-10",
+   "name": "Three Kinds of Work Audit",
+   "summary": "Have outsiders audit a program that flies mapping, inspection and public safety work, and fix what they find.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Open the books",
+     "do": [
+      "Gather flight hours, events, training, maintenance and authorizations for all three",
+      "Let the auditor choose the samples"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one flight of each kind from request to deleted data",
+      "Compare what happened with the manual"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Give each finding a cause, an action and a date",
+      "Refuse to explain away a repeat finding"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish the trend in events for each thousand hours with what you still do not know",
+      "Have the auditor return to confirm the fixes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 100,
+     "can_dos": [
+      "drone-operations-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-operations-100-11",
+   "name": "Casebook of Refused Flights",
+   "summary": "Write a teaching casebook of flights, clients and data uses that should be refused, including one that cost you something.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Choose eight cases covering unlawful, unsafe and harmful to privacy",
+      "Change details so no person or client can be known"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Write the request, the pressure, the rule, who would be hurt and the best honest alternative",
+      "Include one where good people disagree"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run three cases with working pilots and let them decide before they read the outcome",
+      "Record where they split"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Revise with a lawyer or ethics teacher and share it with other programs",
+      "Add the policy your own program changed because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-operations",
+     "rung": 100,
+     "can_dos": [
+      "drone-operations-100-heart-2",
+      "drone-operations-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "ladder": "rc-aviation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-rc-aviation-010-5",
+   "name": "Crash Repair Journal",
+   "summary": "The builder keeps fixing and testing one glider after every bad flight.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Record and repair",
+     "do": [
+      "Draw the damage and the likely cause",
+      "Fix it with a grown-up, who does any cutting or strong gluing",
+      "Check balance before flying"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Fly again with a grown-up in an open space away from people, roads and power lines",
+      "Write what made it stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 10,
+     "can_dos": [
+      "rc-aviation-10-heart-1",
+      "rc-aviation-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "ground-school",
+     "rung": "how-airplanes-fly",
+     "can_dos": [
+      "ground-school-1-hands-1",
+      "ground-school-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-000-1",
+   "name": "Family Paper Plane Fly-Off",
+   "summary": "The learner folds three different paper airplanes, tunes each one by bending the back edges, and runs a family fly-off to see which design glides farthest. It ends with a measured best glide and a taped-up chart of every throw.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fold the fleet",
+     "do": [
+      "Fold three different paper airplanes: a dart, a wide-wing glider and one of your own design",
+      "Write a name on each plane so you can tell them apart",
+      "Throw each one five times in a hallway or yard and see which goes farthest"
+     ]
+    },
+    {
+     "name": "Tune for distance",
+     "do": [
+      "If a plane dives, bend both back edges up a little and try again",
+      "If a plane climbs and stalls, flatten the back edges a little and try again",
+      "Mark the best landing spot for each plane with tape"
+     ]
+    },
+    {
+     "name": "Host the fly-off",
+     "do": [
+      "Set a throw line with tape and give every family member three throws",
+      "Measure each landing in footsteps or with a tape measure and write it on a chart",
+      "Show the family your best plane and explain the bend that made it glide farther"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "first-folds",
+     "can_dos": [
+      "paper-airplanes-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "trimming",
+     "can_dos": [
+      "paper-airplanes-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "fair-tests-and-flight-logs",
+     "can_dos": [
+      "paper-airplanes-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-000-3",
+   "name": "Build a Cardboard Model Plane",
+   "summary": "The learner builds a display model airplane from cardboard, a paper tube and a craft-stick propeller, with every part labeled. It ends as a model on a shelf that the learner can use to teach the four main parts of a plane.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study real planes",
+     "do": [
+      "Look at three pictures of airplanes in a library book or magazine",
+      "Find the wing, tail, body and propeller in each picture and point to them for an adult"
+     ]
+    },
+    {
+     "name": "Build the model",
+     "do": [
+      "Use a paper towel tube for the body",
+      "Cut a wing and a tail from cardboard with child scissors and tape them on",
+      "Glue two craft sticks in a cross for a propeller and fix it to the nose"
+     ]
+    },
+    {
+     "name": "Label and show it",
+     "do": [
+      "Make paper flag labels for the wing, tail, body and propeller and stick them on",
+      "Take the labels off, then put each one back in the right place without help",
+      "Give a family member a tour of the model and say what each part is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-000-4",
+   "name": "Steer a Paper Plane",
+   "summary": "The learner learns to bend a paper plane's back edges to make it fly straight, turn left and turn right on purpose. It ends with the learner calling a turn before the throw and landing the plane in a basket on that side, in front of an adult.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fly it straight",
+     "do": [
+      "Fold a plane carefully so both wings match",
+      "Throw it gently and fix any wobble until it flies straight three times in a row"
+     ]
+    },
+    {
+     "name": "Make it turn",
+     "do": [
+      "Bend the back edge of one wing up and the other down, throw, and write which way it turned",
+      "Swap the bends and check that it turns the other way",
+      "Find the smallest bend that still makes a clear turn"
+     ]
+    },
+    {
+     "name": "Call your shot",
+     "do": [
+      "Set a laundry basket to the left and one to the right of a throw line",
+      "In front of an adult, say which basket you are aiming for, bend the plane and throw",
+      "Land at least two out of five throws on the side you called"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-010-3",
+   "name": "Rubber-Power Flight Log",
+   "summary": "The learner builds a rubber-powered model from a pre-cut kit and flies it in an open field every week, fixing every break and chasing a longer flight time. It ends with a flight log, a repaired and still-flying model, and a personal best.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Build a pre-cut rubber-powered model by following the kit's plan step by step, with an adult doing any knife cutting or instant gluing",
+      "Check that the wing is straight and the propeller spins freely"
+     ]
+    },
+    {
+     "name": "Fly every week",
+     "do": [
+      "Pick a calm day each week and, with an adult nearby, fly in an open field away from people, roads, trees and power lines, and never try to get a model down from a power line",
+      "Wear safety glasses to wind the rubber, stay within the kit's limit for winds and keep your face and fingers clear of the propeller, then log each flight's time, number of winds and weather",
+      "Change only one thing between flights and note what happened"
+     ]
+    },
+    {
+     "name": "Fix the breaks",
+     "do": [
+      "When a part cracks or comes off, repair it with glue or tape before the next flying day, and have an adult do any knife cutting or instant gluing",
+      "After a bad flight, write one thing you learned and try again"
+     ]
+    },
+    {
+     "name": "Show your best",
+     "do": [
+      "Fly for an adult and time your best flight",
+      "Show them the log and point to the repair you are proudest of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 10,
+     "can_dos": [
+      "rc-aviation-10-hands-1",
+      "rc-aviation-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-000-5",
+   "name": "Plane Spotter's Notebook",
+   "summary": "For two weeks the learner spots airplanes wherever they are, in the sky, in picture books and as toys, and names the wing, tail, body and propeller of each in a notebook. It ends with a notebook of sketched planes, every part labeled.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "With an adult, point to the wing, tail, body and propeller in a picture of a plane",
+      "Say what each part is for in your own words"
+     ]
+    },
+    {
+     "name": "Spot most days",
+     "do": [
+      "Most days for two weeks, find one plane: in the sky, in a book or a toy",
+      "Sketch it in your notebook and label the wing, tail, body and propeller, or write 'jet engine' if it has no propeller"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Show the notebook to someone in the family",
+      "Point to the parts on a plane they pick and name each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-010-4",
+   "name": "Indoor Model Flying Night",
+   "summary": "The family goes to an indoor model flying session in a gym or hall, watches light models fly, asks a builder how they trim theirs, and, if the organizers allow it, the learner flies their own hand-launched glider in an open slot. It ends with a page of trim tips learned from real builders and the learner's own glider flown indoors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find an indoor model flying session that welcomes visitors and ask whether young visitors may fly a hand-launched glider",
+      "Pack the learner's trimmed glider, a little nose clay and a notebook"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch and ask",
+     "do": [
+      "Stay where the organizers say visitors stand while models fly",
+      "Ask a builder how they trim their model to fly straight and slow, and write their answer down",
+      "Watch one model and say which of lift, weight, thrust and drag is winning when it climbs and when it sinks"
+     ]
+    },
+    {
+     "name": "Fly if invited",
+     "do": [
+      "If the organizers say yes, fly your glider in the open slot, only when the floor is clear",
+      "Make one trim change from a builder's tip and see what it does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 10,
+     "can_dos": [
+      "rc-aviation-10-hands-2",
+      "rc-aviation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-100-6",
+   "name": "Small Scale Aerodynamics Problem",
+   "summary": "Solve a design problem that only appears at model scale and explain it at the depth of a graduate aerodynamicist.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a real problem such as a wing working at low Reynolds number or a laminar separation bubble",
+      "Or take propeller and wing interaction or a tail that loses authority at the stall"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Work it with theory, published airfoil data at the right Reynolds number and your own computation",
+      "State what each method cannot tell you"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Measure it in a wind tunnel, or from logged flights a qualified pilot has already flown, with enough repeats to see through the noise",
+      "Compare with each prediction"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the work to aerodynamicists and to club pilots in their own terms",
+      "Publish the data and the method so others can check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 100,
+     "can_dos": [
+      "rc-aviation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-100-10",
+   "name": "Say No and Keep Saying It",
+   "summary": "Prepare for the moments when the safe or lawful answer costs you, and hold it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write the cases, such as a show flight over spectators or an airspace the authorization does not cover",
+      "Add flying beyond sight without a waiver and a paid job needing a certificate you do not hold"
+     ]
+    },
+    {
+     "name": "Decide in advance",
+     "do": [
+      "Write the line for each",
+      "Write what you will offer instead, such as a different site, a later date or a referral"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague press hard with money, reputation and a crowd waiting",
+      "Hold the answer in plain words without insulting anyone"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present a real refusal of your own to a senior pilot or safety officer, with what it cost",
+      "Record whether you would decide the same way again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 100,
+     "can_dos": [
+      "rc-aviation-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-aviation-100-11",
+   "name": "Safety Case for Something New",
+   "summary": "Write and defend the safety case for a new kind of flying that an event or regulator has not seen before.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Describe the operation precisely, such as a heavy model, an autonomous flight or a display near a crowd",
+      "State the rules and program requirements it falls under"
+     ]
+    },
+    {
+     "name": "Build the argument",
+     "do": [
+      "Set out the hazards, their likelihood and severity with evidence, the controls, the residual risk and the abort and emergency plans",
+      "Include the failure you consider most likely"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an engineer, a safety officer and the organizer or authority each attack it",
+      "Answer with changes to the operation rather than to the wording"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the final case and the decision",
+      "Publish the method and what you had to give up so others can use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-aviation",
+     "rung": 100,
+     "can_dos": [
+      "rc-aviation-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

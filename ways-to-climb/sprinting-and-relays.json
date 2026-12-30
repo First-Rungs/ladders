@@ -1,0 +1,49 @@
+{
+ "ladder": "sprinting-and-relays",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sprinting-and-relays-running-games-4",
+   "name": "Four Weeks of Tag",
+   "summary": "Once a week for four weeks the family plays a different tag or chasing game on grass or sand, each with a grown-up who calls stop. By the last week the learner can swerve past others without bumping and pull up the moment stop is called.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the games and the place",
+     "do": [
+      "Choose four tag or chasing games, such as freeze tag, tail tag with a tucked-in scarf, and a hopping tag",
+      "Pick a soft place to play, such as grass or sand, and walk it with a grown-up to move anything you could trip on",
+      "Agree the rule: when the grown-up calls stop, everyone pulls up at once"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play each week",
+     "do": [
+      "Warm up, then play that week's game with your family or friends",
+      "Try to swerve around people and not bump into them",
+      "If you fall over or get caught, get up and ask for another go"
+     ]
+    },
+    {
+     "name": "Lead the last game",
+     "do": [
+      "In week four, tell everyone how the game works",
+      "Play it while a grown-up watches for swerving with no bumps",
+      "Pull up within a few steps each of the three times the grown-up calls stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sprinting-and-relays",
+     "rung": "running-games",
+     "can_dos": [
+      "sprinting-and-relays-1-hands-1",
+      "sprinting-and-relays-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

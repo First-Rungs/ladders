@@ -3,7 +3,7 @@ name: Personal and Household Services
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: personal-and-household-services
 summary: >
   Caring for other people's clothes, homes and household affairs as a service:
@@ -120,21 +120,21 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
-  - credential: 4-H Family and Consumer Science project (a completed project year in clothing and textiles or home environment)
-    issuer: 4-H (Oregon State University Extension example)
-    rung: 20
-    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
-    note: About this rung for a first project year; projects differ by state and year, and later years may reach rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: "merit badge: Family Life"
     issuer: Scouting America
-    rung: 25
+    rung: 10
     url: https://www.scouting.org/merit-badges/family-life/
-    note: About this rung for its household jobs and home project; Family Life and Home Management places it at 30, where its household-meeting topics fit better. Cited as a source only, not opened in this draft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: "About this rung for its household jobs and home project, all in the learner's own home; Family Life and Home Management places it at 30, where its household-meeting topics fit better. Cited as a source only, not opened in this draft. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: 4-H Family and Consumer Science project (a completed project year in clothing and textiles or home environment)
+    issuer: 4-H (Oregon State University Extension example)
+    rung: 30
+    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+    note: "About this rung, where completing a clothing, home environment or consumer project is a can-do; projects differ by state and year. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: FCCLA STAR Event or national program project in a family and consumer sciences or career area
     issuer: Family, Career and Community Leaders of America
-    rung: 40
+    rung: 30
     url: https://fcclainc.org/compete/competitive-events/star-events
-    note: About this rung for a completed project or event entry; membership alone is not a rung. Proposal until the issuer or a maintainer confirms.
+    note: "About this rung for a completed project or event entry; membership alone is not a rung. It does not ask for running a service with customers, which is rung 40. Proposal until the issuer or a maintainer confirms."
   - credential: OSHA 10-Hour General Industry card
     issuer: Occupational Safety and Health Administration (Outreach Training Program)
     rung: 50
@@ -182,9 +182,9 @@ credential_crosswalk:
     note: About this rung on completion. Title from catalog/coverage/apprenticeship-coverage.csv (DOL list); programs may be rare. Proposal until a maintainer confirms.
   - credential: Bachelor's degree in hospitality management or family and consumer sciences
     issuer: Accredited universities (UNLV example)
-    rung: 90
+    rung: 80
     url: https://www.unlv.edu/hospitality
-    note: About rungs 80 to 90 for knowledge depth on a route other than apprenticeship; rung 90 also asks for directing several sites or an estate. Proposal until a maintainer confirms.
+    note: "About this rung for knowledge depth (budgets, staffing and the law) on a route other than apprenticeship; rung 90 asks for directing several sites or an estate. Proposal until a maintainer confirms."
 sources:
   - title: Professional certifications
     publisher: Drycleaning and Laundry Institute
@@ -225,7 +225,7 @@ sources:
   - title: "merit badge: Family Life"
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/family-life/
-    used_for: a youth program touching rung 25, cited as a source only, never as a title here; already cited by Family Life, not reopened
+    used_for: a youth program touching rung 10, cited as a source only, never as a title here; already cited by Family Life, not reopened
   - title: Laundry and Dry-Cleaning Workers (51-6011.00), Pressers (51-6021.00), Maids and Housekeeping Cleaners (37-2012.00), First-Line Supervisors of Housekeeping and Janitorial Workers (37-1011.00), First-Line Supervisors of Personal Service Workers (39-1022.00)
     publisher: O*NET OnLine (U.S. Department of Labor)
     url: https://www.onetonline.org/link/summary/51-6011.00

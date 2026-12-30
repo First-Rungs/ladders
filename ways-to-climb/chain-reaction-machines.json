@@ -1,0 +1,666 @@
+{
+ "ladder": "chain-reaction-machines",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chain-reaction-machines-first-chain-reactions-6",
+   "name": "Cereal Box Tumble",
+   "summary": "Stand a row of empty cereal boxes and knock the whole row down with one gentle push.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Open the lids of six empty boxes and fill them with a little crumpled paper so they stand",
+      "Clear a soft floor away from stairs"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Stand",
+     "do": [
+      "Put a box up",
+      "Put the next one a hand away",
+      "Keep going to the end"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Push the first box with one finger",
+      "Watch each one fall on the next",
+      "Clap for the last"
+     ]
+    },
+    {
+     "name": "Again",
+     "do": [
+      "Stand them up closer or farther",
+      "See if the last one still falls"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "first-chain-reactions",
+     "can_dos": [
+      "chain-reaction-machines-1-head-1",
+      "chain-reaction-machines-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-first-chain-reactions-7",
+   "name": "Half-Height Spacing Test",
+   "summary": "Find the domino spacing that never fails, then send a line round a corner with it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Set ten dominoes at a quarter, half and nearly full domino height apart",
+      "Run each three times",
+      "Write what stopped"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the spacing that worked every time",
+      "Cut a card spacer to match"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Bend the line a little at each tile",
+      "Find how sharp the turn can be before a tile falls sideways"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run thirty with one turn from a single push",
+      "If it stops, name the tile and the one thing you will change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "first-chain-reactions",
+     "can_dos": [
+      "chain-reaction-machines-1-hands-1",
+      "chain-reaction-machines-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-first-chain-reactions-8",
+   "name": "Ready, Loaded, Let Go",
+   "summary": "Show with your hands how each step in a chain holds energy until the one before sets it free.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Stand a book on end, hold a big ball at the top of a ramp and prop a lid on a block",
+      "Say what each will do when let go"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Lay the book flat and put the ball on the floor",
+      "Try again",
+      "Say why nothing happens now"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Make the ball knock the book",
+      "Point to the moment the book's energy is let go"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Tell someone the story with \"waiting\" and \"let go\" for each step",
+      "Let them set off the chain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "first-chain-reactions",
+     "can_dos": [
+      "chain-reaction-machines-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-first-chain-reactions-9",
+   "name": "Copy It, Then Change It",
+   "summary": "Copy a three-step chain from a picture and give it a new middle every few days for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Draw or show a simple chain, such as ball down a tube, ball hits book, book falls on bell",
+      "Use balls too big to swallow if a small child is near"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Build one step and try it",
+      "Add the next only when the first works three times"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Swap only the middle step",
+      "Use a spoon, a rolling can or a falling block"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Draw each new chain",
+      "Put a star by the hardest fix and say what you did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "first-chain-reactions",
+     "can_dos": [
+      "chain-reaction-machines-1-hands-2",
+      "chain-reaction-machines-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-first-chain-reactions-10",
+   "name": "Library of Little Steps",
+   "summary": "Make six step cards that another child can build from, each tested by someone who has never seen it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Choose six starts and finishes, such as \"book pushes car\" or \"car pulls string\"",
+      "Build each until it works four times in five"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show before and after pictures with arrows",
+      "Mark how far apart things stand",
+      "Write only a few words"
+     ]
+    },
+    {
+     "name": "Try out",
+     "do": [
+      "Give a card to a younger friend with a grown-up near",
+      "Stay quiet",
+      "Fix the spot where they stop"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Let them pick three cards and connect them",
+      "Add a card for whatever joined them best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "first-chain-reactions",
+     "can_dos": [
+      "chain-reaction-machines-1-hands-2",
+      "chain-reaction-machines-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-ramps-and-fair-tests-6",
+   "name": "Park on the Taped Line",
+   "summary": "Use your own table of ramp heights to park a toy car on a line you have never tried before.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the table",
+     "do": [
+      "Test four ramp heights, five runs each",
+      "Measure where the front wheels stop",
+      "Write the middle distance"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Plot height against distance",
+      "Sketch a smooth line through the pattern"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Have a parent lay tape at a secret distance",
+      "Read the height from your graph",
+      "Set it without a practice run"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Take five runs",
+      "Count those within a hand of the line",
+      "Say what made the misses differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-hands-2",
+      "chain-reaction-machines-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-ramps-and-fair-tests-7",
+   "name": "Three Surfaces, One Ramp",
+   "summary": "Keep the ramp the same and change only the floor to learn what really slows a rolling car.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hold still",
+     "do": [
+      "List everything you will keep the same: car, start mark, height and letting go without a push",
+      "Mark each with tape or a note"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the car onto wood or tile, a towel and carpet, five times each",
+      "Measure all of them, even the crash"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put middle distances in a bar chart",
+      "Find which surface had the most scattered results"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write \"I changed ..., I kept ..., I found ...\"",
+      "Have someone hunt for a cheat in your test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-head-1",
+      "chain-reaction-machines-2-hands-1",
+      "chain-reaction-machines-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-ramps-and-fair-tests-8",
+   "name": "Miss Book Month",
+   "summary": "Keep a ramp notebook all month in which the misses get as much space as the hits, and use them to improve your aim.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set a target",
+     "do": [
+      "Place a cup on its side two big steps from the ramp",
+      "Aim a ball at it ten times each session"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw where every run went, left, right, short or long",
+      "Never leave one out"
+     ]
+    },
+    {
+     "name": "Read the misses",
+     "do": [
+      "See if they bunch together or scatter",
+      "Bunched means move the ramp, scattered means steady the start"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Chart hits out of ten by week",
+      "Show the miss that taught you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "ramps-and-fair-tests",
+     "can_dos": [
+      "chain-reaction-machines-2-heart-1",
+      "chain-reaction-machines-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-simple-machines-as-steps-6",
+   "name": "Loose Screw, Slow Wedge",
+   "summary": "Build a chain with the two forgotten simple machines, a screw and a wedge, and show the trade each one makes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Hunt for screws and wedges at home, such as a jar lid, door stop and zipper",
+      "Draw the slope hiding in each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Wrap a paper ramp round a tube to make a marble spiral",
+      "Slide a cardboard wedge under a cup until it tips"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare the length of the spiral with its height",
+      "Say what you gain and what distance you pay"
+     ]
+    },
+    {
+     "name": "Link and show",
+     "do": [
+      "Join them with a lever or ramp",
+      "Point to each simple machine as it runs",
+      "Sort the parts back into their bins, marbles counted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "simple-machines-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-3-head-1",
+      "chain-reaction-machines-3-head-2",
+      "chain-reaction-machines-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-gears-and-cranks-as-steps-6",
+   "name": "Which Way Will It Turn",
+   "summary": "Predict the direction and speed of the last wheel in ten drawn drives, then prove three with real parts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Mark arrows on two meshing gears, three gears, an open belt and a crossed belt",
+      "Find the rule for odd and even gears"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Use teeth to work out turns, such as a 10-tooth gear turning twice for one turn of a 20-tooth gear",
+      "Try a small belt wheel driving a large one"
+     ]
+    },
+    {
+     "name": "Predict ten",
+     "do": [
+      "Write direction and turns before you check",
+      "Explain any miss"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Build three from a gear kit or cardboard",
+      "Turn slowly with sleeves and hair tied back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "gears-and-cranks-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-gears-and-cranks-as-steps-7",
+   "name": "Cam That Kicks a Marble",
+   "summary": "Cut a cardboard cam to your own plan that lifts a rod and pushes a marble off a ledge at the right moment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Plan how high the rod must rise",
+      "Make the cam's longest radius that much more than its shortest"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Glue card layers",
+      "Fix the cam to a skewer with the point cut off by an adult",
+      "Guide the rod in a straw"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Turn it slowly",
+      "Smooth where it sticks",
+      "Change the shape so the rod drops suddenly instead of easing down"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run ten turns",
+      "Count marbles sent off once and only once",
+      "Label the plan with your final sizes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "gears-and-cranks-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-4-hands-1",
+      "chain-reaction-machines-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-gears-and-cranks-as-steps-8",
+   "name": "Tabletop U-Turn",
+   "summary": "Fit a chain into the space of one tray by sending it back the way it came.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the tray from above",
+      "Mark where the motion must change direction and by how many degrees"
+     ]
+    },
+    {
+     "name": "Build the turn",
+     "do": [
+      "Make a card arm that pivots on a pin, struck at one end and pushing at the other",
+      "Or run a string over a smooth peg"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Test both ten times",
+      "Note which loses more push and which needs more room"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run the whole chain out and back",
+      "Mark with an arrow where direction changed and what changed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "gears-and-cranks-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-gears-and-cranks-as-steps-9",
+   "name": "Crank Stop Drill",
+   "summary": "Build one habit in two weeks: hands clear, ties back, stop means stop, every time something turns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the start",
+     "do": [
+      "Before each run, tie back hair, push up sleeves and call \"clear\"",
+      "Have an adult watch the first ones"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put red tape where gears, belts or cranks could pinch",
+      "Stay outside it while anything moves"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have an adult say \"stop\" at surprise moments",
+      "Let go of the crank at once",
+      "Log how long it took"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Teach the routine to a brother, sister or friend",
+      "Let them call stop on you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "gears-and-cranks-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chain-reaction-machines-gears-and-cranks-as-steps-10",
+   "name": "Gate Lifter for a Friend",
+   "summary": "Build a crank-and-string gate to fit into someone else's chain reaction, exactly to their measurements.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Measure their gate's height, weight and space",
+      "Ask which way their last step moves"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Wrap string round the crank's axle",
+      "Measure how much winds on in one turn",
+      "Find the turns needed to lift the gate"
+     ]
+    },
+    {
+     "name": "Build and test",
+     "do": [
+      "Add a weight to balance a heavy gate",
+      "Run it fifteen times by itself"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Install it in their machine",
+      "Adjust one thing at a time",
+      "Leave them a sketch and a spare string"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chain-reaction-machines",
+     "rung": "gears-and-cranks-as-steps",
+     "can_dos": [
+      "chain-reaction-machines-4-hands-1",
+      "chain-reaction-machines-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

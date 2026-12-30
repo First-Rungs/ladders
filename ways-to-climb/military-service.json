@@ -1,0 +1,468 @@
+{
+ "ladder": "military-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-military-service-000-5",
+   "name": "Ready When Called Week",
+   "summary": "The learner puts things away and gets ready for what's next without a reminder.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and do",
+     "do": [
+      "Choose one signal with a parent",
+      "Reset your things every time you hear it"
+     ]
+    },
+    {
+     "name": "Quiet",
+     "do": [
+      "Hold still for one minute together",
+      "Say what you thought about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-hands-1",
+      "military-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-5",
+   "name": "Three Orders in a Row",
+   "summary": "The group practices hearing three directions and doing them in order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and do",
+     "do": [
+      "Listen fully before moving",
+      "Carry out three steps together"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Take turns giving safe, clear directions",
+      "Fix the confusing one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-000-1",
+   "name": "Who Keeps Us Safe Book",
+   "summary": "The learner makes a small picture book of the people who help keep a community safe, such as firefighters, police officers, doctors and nurses, and members of the armed forces, with one thing each of them does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the helpers",
+     "do": [
+      "With a grown-up, name as many people who help keep your community safe as you can",
+      "Pick four, including one from the armed forces",
+      "Read a library picture book about one of them"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Draw one page for each helper",
+      "Under each picture, say or write one thing that helper does",
+      "Read the book to someone in your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-head-1"
+     ]
+    },
+    {
+     "ladder": "law-enforcement",
+     "rung": 0,
+     "can_dos": [
+      "law-enforcement-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-000-2",
+   "name": "Ready for the Next Thing",
+   "summary": "For three weeks, at the end of each activity, the learner puts their own things away and gets ready for the next thing when asked, using a picture routine card they made. By the end they can do it without a reminder.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Draw a card with three steps: stop, put away, get ready",
+      "Pick two times a day to use it, such as after play and before dinner"
+     ]
+    },
+    {
+     "name": "Keep it up",
+     "do": [
+      "Use the card every day for three weeks",
+      "In week three, try it without anyone pointing to the card",
+      "Tell a grown-up at the end of each week how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-000-3",
+   "name": "A Minute of Quiet",
+   "summary": "The family practices a moment of silence at home, then goes together to a remembrance ceremony at school or in the community, and the learner stays quiet and still with the family during the silence.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready at home",
+     "do": [
+      "Talk simply about why people keep a silence to remember others",
+      "Practice standing still and quiet together for one minute, using a timer"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Go together",
+     "do": [
+      "Go to a remembrance ceremony at school or in the community",
+      "Agree a meeting spot in case anyone gets separated",
+      "Stand quiet and still with your family during the silence"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Talk afterwards",
+     "do": [
+      "Tell a grown-up what you saw",
+      "Say how it felt to be quiet and still with everyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-000-4",
+   "name": "Thank You Card for a Helper",
+   "summary": "The learner makes a thank-you card for a helper they know, such as a nurse, a crossing guard, a firefighter or a family member who served in the armed forces, saying one thing that person does for others, and gives it with a parent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Choose a helper you or your family know",
+      "Draw a picture of them at work",
+      "Say or write one thing they do that helps others"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Give the card with a parent, in person or through the post",
+      "Say thank you out loud if you give it in person",
+      "Tell someone at home how the helper reacted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-1",
+   "name": "Map Walk to a Park",
+   "summary": "The learner uses a simple paper map, its key and the four compass directions to lead a grown-up on a walk from home to a place in the neighborhood or a park, and back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the map",
+     "do": [
+      "Find north, south, east and west on the map and in your street",
+      "Find five symbols in the map key and what they mean"
+     ]
+    },
+    {
+     "name": "Plan the route",
+     "do": [
+      "Mark home and the place you will walk to",
+      "Draw the route, using sidewalks and crossings",
+      "Mark a place to go for help on the way"
+     ]
+    },
+    {
+     "name": "Lead the walk",
+     "do": [
+      "Lead the grown-up, saying which direction you are going at each turn",
+      "Cross streets only with the grown-up, at crossings or corners",
+      "Back home, mark anything on the map that was different from the ground"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-head-2"
+     ]
+    },
+    {
+     "ladder": "geography",
+     "rung": 5,
+     "can_dos": [
+      "geography-05-head-2",
+      "geography-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "urban-and-regional-planning",
+     "rung": 5,
+     "can_dos": [
+      "urban-and-regional-planning-05-head-1",
+      "urban-and-regional-planning-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-2",
+   "name": "Form Up and Stop Game",
+   "summary": "Over a few weeks the family or a youth group plays a signals game where the learner follows strings of three or more spoken instructions with everyone else, forming up, moving together and stopping on a signal, and then takes a turn giving them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the calls",
+     "do": [
+      "Agree four calls with the group, such as 'line up', 'forward', 'turn' and 'stop'",
+      "Practice following one call at a time"
+     ]
+    },
+    {
+     "name": "Play each week",
+     "do": [
+      "Each week, follow strings of three or more calls in a row with the whole group",
+      "Stop on the signal straight away, even mid-step"
+     ]
+    },
+    {
+     "name": "Take a turn",
+     "do": [
+      "Give the calls yourself for one round",
+      "Show the group's leader or a parent you can follow and give three calls in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-3",
+   "name": "Welcome Plan for a New Child",
+   "summary": "The learner learns from books and family conversations how a parent's deployment or a family move can feel for a child in a service family, then makes a simple welcome plan for new classmates and offers it to their teacher.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn how it feels",
+     "do": [
+      "Read a library book about a child in a service family whose parent is away or who moves often",
+      "Talk with a grown-up about how that child might feel on the first day somewhere new"
+     ]
+    },
+    {
+     "name": "Make the plan",
+     "do": [
+      "Write three things you could do to welcome a new classmate, such as showing them where things are or sitting with them at lunch",
+      "Make a small map of your school's important places"
+     ]
+    },
+    {
+     "name": "Offer it",
+     "do": [
+      "Show the plan to your teacher and ask whether it could help the next new child",
+      "Explain to a grown-up how a move or deployment can feel and one way to help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-4",
+   "name": "Jobs in Uniform Chart",
+   "summary": "The learner finds out the main branches of their country's armed forces and at least five different jobs people do in them, such as medics, engineers, cooks, mechanics, musicians and chaplains, and makes a chart that links each job to a job outside the armed forces too.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Use library books to list the main branches of your country's armed forces",
+      "Find at least five different jobs people do in them"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw a chart with the branches across the top and the jobs underneath",
+      "For each job, write a job outside the armed forces that uses the same skills",
+      "Show a grown-up the chart and explain two of the jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-000-6",
+   "name": "Medic, Pilot, Firefighter Charades",
+   "summary": "Act out four community helpers for your family to guess, and say one thing each helper does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Look at picture books of a firefighter, a police officer, a doctor and a sailor or soldier",
+      "Pick one movement for each, such as pulling a hose or listening to a heart"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Do the movement without words",
+      "Wait while your family guesses",
+      "Say one thing that helper does for people"
+     ]
+    },
+    {
+     "name": "Put away",
+     "do": [
+      "Hang up the hats and coats when a grown-up says the game is done",
+      "Stand by the door ready for the next thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 0,
+     "can_dos": [
+      "military-service-00-head-1",
+      "military-service-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-military-service-020-6",
+   "name": "Pretend Scrape, Practice Call",
+   "summary": "Practice cleaning and covering a pretend scrape and making a pretend emergency call until both go right without a reminder.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw a washable marker scrape on a grown-up's arm",
+      "Set out clean water, soap, gauze and bandages",
+      "Wash your hands first"
+     ]
+    },
+    {
+     "name": "Treat",
+     "do": [
+      "Rinse the scrape under running water",
+      "Wash around it, pat it dry and cover it with gauze, holding the gauze only by its edges",
+      "Say that you tell a grown-up about any real cut right away, and that blood that spurts or won't stop means press on it and call 911"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Use a toy phone or a block, never a live call",
+      "Tell the \"operator\" where you are first, then what happened and who is hurt",
+      "Stay on until the operator says to hang up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "military-service",
+     "rung": 20,
+     "can_dos": [
+      "military-service-20-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

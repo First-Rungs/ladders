@@ -1,0 +1,218 @@
+{
+ "ladder": "mandarin-chinese",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mandarin-chinese-000-1",
+   "name": "Four Tones With Your Hands",
+   "summary": "The learner learns the four main tones of Mandarin by drawing each one in the air.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw them",
+     "do": [
+      "Make a flat line, a rise, a dip and a drop with your hand",
+      "Hum along"
+     ]
+    },
+    {
+     "name": "Hear them",
+     "do": [
+      "Listen to one syllable in each tone",
+      "Point to the matching picture"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have a speaker or recording say one",
+      "Show it with your hand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-mandarin-chinese-030-1",
+   "name": "Character Hunt in the World",
+   "summary": "The learner visits a place with Chinese signs and finds characters they know, plus clues inside ones they don't.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the place",
+     "do": [
+      "Pick a market, street or library shelf",
+      "Bring a notebook"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Stay with a grown-up, stand well back from the road and copy ten characters",
+      "Circle the parts you recognize"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Look up the new ones",
+      "Explain two of them to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mandarin-chinese-080-1",
+   "name": "Sima Qian in Modern Prose",
+   "summary": "Translate a page of the Records of the Grand Historian from classical into modern Chinese with notes a classmate could use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a short scene of about 300 characters from a punctuated scholarly edition",
+      "Read an outline of the reign and people in it"
+     ]
+    },
+    {
+     "name": "Parse",
+     "do": [
+      "Mark each 之, 其, 以, 于 and 而 by function",
+      "Find verbs used causatively and nouns used as verbs",
+      "List words whose meaning has shifted"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Produce smooth modern prose, not glosses",
+      "Footnote every place where you supplied a subject or chose between commentators"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Compare with a published modern version only at the end",
+      "Explain three differences in Chinese to a teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-mandarin-chinese-090-1",
+   "name": "Must, Can and Cannot in Contracts",
+   "summary": "Build a clause-by-clause bilingual reading of a public sample contract and find where the two versions do not bind equally.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Take a published model contract in Chinese with an English version",
+      "Number the clauses so they line up"
+     ]
+    },
+    {
+     "name": "Mark force",
+     "do": [
+      "Chart 应当, 必须, 可以, 有权 and 不得 against the English words of duty, permission and ban",
+      "Flag every mismatch"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Do the same for deadlines, breach and damages",
+      "Check 日 against 工作日",
+      "Read which language governs in a dispute"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Present five risks in Chinese in ten minutes to a colleague or teacher in the field",
+      "Say which ones only a licensed lawyer should settle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-mandarin-chinese-100-1",
+   "name": "Term Base of Three Hundred Entries",
+   "summary": "Build a sourced Chinese-English term base for one hard field and deliver it to working translators or interpreters.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Choose a field such as cardiology, patents or grid power",
+      "Collect parallel laws, standards and textbooks from the mainland, Taiwan and Hong Kong"
+     ]
+    },
+    {
+     "name": "Enter",
+     "do": [
+      "Give each term a definition, a context sentence in both languages, a source, the region and a reliability grade",
+      "List banned lookalikes"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Have a field expert check the fifty riskiest entries",
+      "Record every disagreement and how it was settled"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Export a standard TBX file",
+      "Have a colleague use it on a real text and report misses",
+      "Fix them and date the version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

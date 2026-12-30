@@ -1,5 +1,9 @@
 # Changelog — Chemistry
 
+## 1.0.3 — 24 Dec 2026
+
+- Scope: living things' chemistry in depth now points to Biology and to the new Genetics and Molecular Biology field ladder (biochemistry and molecular biology) in place of "future biochemistry ladders". No can-do changed.
+
 ## 1.0.2 — 17 Dec 2026
 
 - `feeds` now names Materials Engineering (`materials-engineering`) in place of the placeholder `materials-science`. No can-do changed.

@@ -1,0 +1,213 @@
+{
+ "ladder": "magic-tricks",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-magic-tricks-a-first-sleight-1",
+   "name": "Ten Mirror Sessions",
+   "summary": "A learner chooses one basic sleight, such as a false shuffle or a simple coin vanish, and works on it in front of a mirror for ten short sessions before anyone sees it. At the end the sleight has passed the mirror and one trusted watcher, and the learner has a drawn angle chart showing where an audience can and cannot sit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and begin",
+     "do": [
+      "Learn one basic sleight from a book, a club or a teacher",
+      "Make a log with ten rows for date, minutes and what still shows",
+      "Promise yourself, in writing in the log, not to perform it until it passes the mirror"
+     ]
+    },
+    {
+     "name": "The mirror sessions",
+     "do": [
+      "Practice in front of a mirror for ten to fifteen minutes on ten different days",
+      "After each session write down the one thing that still gives it away",
+      "Do the real action and the secret action side by side until they look the same"
+     ]
+    },
+    {
+     "name": "Trusted watcher and angle chart",
+     "do": [
+      "Show the sleight to one trusted person from straight in front and ask what they saw",
+      "Have them watch again from each side, from above and from behind",
+      "Draw a chart of the safe and unsafe angles and explain it to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "magic-tricks",
+     "rung": "a-first-sleight",
+     "can_dos": [
+      "magic-tricks-2-hands-1",
+      "magic-tricks-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-magic-tricks-a-first-sleight-2",
+   "name": "The Invisible Object Act",
+   "summary": "A learner creates a silent one-minute act in which they pick up, hold and toss away three objects that are not there. At the end the family writes down what each object was and where it went, and the learner checks the guesses against a sealed answer card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the real thing",
+     "do": [
+      "Pick three objects of different size and weight, such as a ball, a feather and a heavy book",
+      "Pick up, hold and toss or set down each real object while watching your hands, arms and eyes",
+      "Do each action again with empty hands in a mirror and copy what you saw"
+     ]
+    },
+    {
+     "name": "Build the act",
+     "do": [
+      "Put the three objects in an order that makes a tiny story",
+      "Follow each tossed object with your eyes until it lands or flies away",
+      "Write the answers on a card and seal it in an envelope"
+     ]
+    },
+    {
+     "name": "The guess test",
+     "do": [
+      "Perform the act in silence for at least two watchers",
+      "Ask each watcher to write what each object was and where it went",
+      "Open the envelope, compare, and rework any object that fewer than half guessed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "magic-tricks",
+     "rung": "a-first-sleight",
+     "can_dos": [
+      "magic-tricks-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-magic-tricks-a-first-sleight-4",
+   "name": "Pause and Look Weekend",
+   "summary": "In one weekend a child takes a trick they already perform well and rebuilds only its timing, adding a freeze and a look just before the key moment. At the end the learner performs the plain version and the timed version for the same watchers, who say where their eyes were when the effect happened.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the moment",
+     "do": [
+      "Pick a trick you can already do without thinking about the steps",
+      "Write down the exact second when the effect happens",
+      "Decide where you want every watcher's eyes to be at that second"
+     ]
+    },
+    {
+     "name": "Three timings",
+     "do": [
+      "In a mirror, try a short freeze, a long freeze and no freeze before the key moment",
+      "Add a look, first at the audience and then at the spot where the effect will happen",
+      "Count the pause in your head so you can repeat it the same way"
+     ]
+    },
+    {
+     "name": "Side-by-side test",
+     "do": [
+      "Perform the plain version for two or more watchers, then the timed version",
+      "Ask each watcher to point to where they were looking when the effect happened",
+      "Say which version landed harder and what you will keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "magic-tricks",
+     "rung": "a-first-sleight",
+     "can_dos": [
+      "magic-tricks-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-magic-tricks-a-first-sleight-7",
+   "name": "The Shuffle That Changes Nothing",
+   "summary": "Train an overhand false shuffle that keeps the top ten cards in order, a few minutes a day for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Shuffle honestly first",
+     "do": [
+      "Do fifty real overhand shuffles",
+      "Notice the sound, rhythm and where you look",
+      "Learn which packet falls first"
+     ]
+    },
+    {
+     "name": "Keep the stack",
+     "do": [
+      "Put ten known cards on top",
+      "Learn a method from a book, such as an in-jog or a return shuffle",
+      "Check the ten after every try"
+     ]
+    },
+    {
+     "name": "Raise the bar",
+     "do": [
+      "Add talking, then looking up, then a mirror",
+      "Count perfect runs in a row",
+      "Hold it back from any audience until you reach ten and one trusted watcher sees nothing odd"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "magic-tricks",
+     "rung": "a-first-sleight",
+     "can_dos": [
+      "magic-tricks-2-hands-1",
+      "magic-tricks-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-magic-tricks-a-first-sleight-8",
+   "name": "Where Were You Looking",
+   "summary": "Watch a live or filmed magic act twice with a parent and find the honest ways the magician moved your eyes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "First time",
+     "do": [
+      "Just enjoy it",
+      "Right afterward write where you were looking when the magic happened"
+     ]
+    },
+    {
+     "name": "Second time",
+     "do": [
+      "Ignore the busy hand and watch eyes, shoulders and pauses",
+      "Note each question, joke or big move",
+      "Mark which came just before the surprise"
+     ]
+    },
+    {
+     "name": "Try one",
+     "do": [
+      "Borrow a look or a pause, not the act's method",
+      "Add it to a trick you know",
+      "Ask a watcher where they looked at the key moment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "magic-tricks",
+     "rung": "a-first-sleight",
+     "can_dos": [
+      "magic-tricks-2-head-1",
+      "magic-tricks-2-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

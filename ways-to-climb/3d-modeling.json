@@ -1,0 +1,667 @@
+{
+ "ladder": "3d-modeling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-3d-modeling-measure-and-model-5",
+   "name": "Two People, One Object",
+   "summary": "Two people measure the same object and compare their models.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and model",
+     "do": [
+      "Each make a hand sketch without looking at the other's",
+      "Build both models",
+      "Lay one over the other"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find each difference",
+      "Measure again to see who was right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-hands-1",
+      "3d-modeling-2-hands-2",
+      "3d-modeling-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "3d-fabrication",
+     "rung": 5,
+     "can_dos": [
+      "3d-fabrication-05-head-1",
+      "3d-fabrication-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-first-shapes-2",
+   "name": "Shape Recipe Challenge",
+   "summary": "In one afternoon the learner builds a small object from blocks, writes it down as step-by-step instructions, and tests whether a family member can rebuild it from the words alone. Then they build the same object in a modeling tool and explain how a 3D model is the same kind of instructions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the shape recipe",
+     "do": [
+      "Build a small object, like a chair or a rocket, from wooden blocks or boxes",
+      "Write numbered steps for it: which shape, how big, where it goes and what it sits on",
+      "Hide your object behind a screen or in another room"
+     ]
+    },
+    {
+     "name": "Test it on the family",
+     "do": [
+      "Have a family member build the object from the learner's steps alone, with no hints",
+      "Compare the two objects and circle the steps that caused any differences"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build it on screen and explain",
+     "do": [
+      "Build the same object in a free beginner modeling tool from the same shapes",
+      "Fix any step in your written recipe that was unclear",
+      "Explain to your family why a 3D model is a set of instructions a machine or a person could follow to make the shape"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "first-shapes",
+     "can_dos": [
+      "3d-modeling-1-head-1",
+      "3d-modeling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-first-shapes-3",
+   "name": "Door Signs for Everyone",
+   "summary": "The learner designs a name sign model for each person in the household, built from shapes at the real size of that person's door space. Each person reviews theirs and the learner makes at least one change they ask for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Interview the household",
+     "do": [
+      "Ask each person what they would like on their sign: their name, a symbol, a favorite shape",
+      "With a grown-up's help, measure the space on each door in millimeters and write it down"
+     ]
+    },
+    {
+     "name": "Build the signs",
+     "do": [
+      "Build each sign in a free beginner modeling tool from boxes, cylinders, letters and cut-out shapes",
+      "Set each sign's size in millimeters so it fits its door space",
+      "Spin each one around and check every side"
+     ]
+    },
+    {
+     "name": "Review and improve",
+     "do": [
+      "Show each person their sign on screen, spinning it so they see it from every side",
+      "Ask for one suggestion and make that change",
+      "Present the finished set to the household and say which suggestion made the biggest difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "first-shapes",
+     "can_dos": [
+      "3d-modeling-1-heart-1",
+      "3d-modeling-1-hands-1",
+      "3d-modeling-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-first-shapes-4",
+   "name": "One Model a Week",
+   "summary": "For a season, the learner models one everyday household object a week from simple shapes, at the real size a grown-up measured for them. By the end they have a gallery of models and a printed contact sheet of them for the fridge.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the season",
+     "do": [
+      "Walk the house and list ten simple objects, like a cup, a tissue box, a lamp or a table",
+      "Ask a grown-up to measure each one in millimeters and write the sizes beside it"
+     ]
+    },
+    {
+     "name": "Model one each week",
+     "do": [
+      "Build the week's object from basic shapes in a free beginner modeling tool",
+      "Set its sizes in millimeters to match the measurements",
+      "Spin it around and compare it with the real object from the front, side and top"
+     ]
+    },
+    {
+     "name": "Keep the gallery",
+     "do": [
+      "Save each model with the object's name and the week",
+      "Take a screen picture of each and print or draw them onto one sheet"
+     ]
+    },
+    {
+     "name": "Show the best one",
+     "do": [
+      "Pick your best model and show it on screen beside the real object",
+      "Point to the shapes you used, how you cut any holes, and where the sizes match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "first-shapes",
+     "can_dos": [
+      "3d-modeling-1-hands-1",
+      "3d-modeling-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-first-shapes-5",
+   "name": "Playground Shape Hunt",
+   "summary": "The family walks to a nearby playground or park and the learner hunts for things made from simple shapes, like a slide, a bench or a lamp post, and sketches them as boxes, cylinders and cones. At home they rebuild one in a modeling tool.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for shapes",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Take a notebook and pencil on a family walk to a nearby playground or park",
+      "Find at least five things built from simple shapes and name the shapes in each",
+      "Sketch three of them as stacks of boxes, cylinders, cones and spheres"
+     ]
+    },
+    {
+     "name": "Rebuild one on screen",
+     "do": [
+      "Pick your favorite sketch and build it in a free beginner modeling tool",
+      "Place, resize, join and cut the shapes until it looks like the real thing",
+      "Spin it around to check it from every side"
+     ]
+    },
+    {
+     "name": "Explain your model",
+     "do": [
+      "Show the family your sketch and your model side by side",
+      "Explain how your model is a list of shapes and sizes that someone could follow to build it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "first-shapes",
+     "can_dos": [
+      "3d-modeling-1-head-1",
+      "3d-modeling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-measure-and-model-1",
+   "name": "Three Views Block Puzzle",
+   "summary": "In one afternoon the family builds secret block figures and the learner draws each one's front, side and top views. Then everyone swaps and tries to rebuild a figure from its three views alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the views",
+     "do": [
+      "Build a figure from eight to twelve cubes or blocks out of sight of the others",
+      "On squared paper, draw what you see from straight in front, from the right side and from directly above",
+      "Label each drawing front, side or top"
+     ]
+    },
+    {
+     "name": "Swap and rebuild",
+     "do": [
+      "Swap drawings and try to rebuild each other's figures from the three views only",
+      "Uncover the real figures and see which ones matched"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain the views",
+     "do": [
+      "Pick a figure that was rebuilt wrong and find which view was missing a clue",
+      "Explain to the family what the front, side and top views each show and what each one hides",
+      "Sketch the three views of a real object in the house, like a stool or a mug"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-measure-and-model-2",
+   "name": "Caliper Measuring Levels",
+   "summary": "The learner climbs three levels of measuring, from a ruler on a book to calipers on small round and hollow things, recording every size on a hand sketch and measuring twice. They finish by measuring a tricky object in front of a grown-up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Level 1 ruler",
+     "do": [
+      "Measure a book, a box and a phone case with a ruler in millimeters",
+      "Sketch each one by hand and write its sizes on the sketch",
+      "Measure each one again and fix any size that does not match"
+     ]
+    },
+    {
+     "name": "Level 2 and 3 calipers",
+     "do": [
+      "Learn to close the caliper jaws gently on an object and read the scale",
+      "Measure the outside of a coin, a bottle cap and a pencil",
+      "Use the inside jaws and the depth rod to measure a cup's opening and how deep a lid is",
+      "Record every size on a sketch and measure each one twice"
+     ]
+    },
+    {
+     "name": "Final measure-off",
+     "do": [
+      "Have a grown-up pick an object you have not measured, like a cabinet knob or a toy wheel",
+      "Measure it, sketch it and write every size, then measure it all again",
+      "If any number changed, say which one was wrong and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-hands-1",
+      "3d-modeling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-measure-and-model-3",
+   "name": "Model the Missing Part",
+   "summary": "The learner finds a household part that is broken or missing for a family member or a neighbor, like a game piece, a battery cover or a knob, measures a matching part and models it from their own sketch. They check the fit by printing the model's top view on paper at full size and laying the real part on it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask family members or a neighbor your family knows if anything at home is missing a small part",
+      "Find a matching part to measure, like the other knob or a game piece of the same kind",
+      "If the missing part is a battery cover, ask an adult to take the batteries out and keep them out of reach of younger children until the fix is done"
+     ]
+    },
+    {
+     "name": "Measure and sketch",
+     "do": [
+      "Measure the part with a ruler or calipers and write every size on a hand sketch",
+      "Measure every size a second time before you start modeling"
+     ]
+    },
+    {
+     "name": "Model it",
+     "do": [
+      "Build the part in a free beginner modeling tool using only the sizes on your sketch",
+      "Spin it around and compare each side with the real part"
+     ]
+    },
+    {
+     "name": "Check the fit and hand it over",
+     "do": [
+      "Print the model's top and side views at full size on paper and lay the real part on them",
+      "If anything is off, find the wrong measurement, say it was your mistake, and fix the model",
+      "Show the person the matched views and save the model file for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-hands-2",
+      "3d-modeling-2-hands-1",
+      "3d-modeling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-measure-and-model-4",
+   "name": "Survey a Park Bench",
+   "summary": "The family heads to a nearby park and the learner measures a bench or picnic table with a tape measure, sketching its front, side and top views on the spot. At home they model it at real size and check it against their photos.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure on site",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Bring a tape measure, a clipboard and a pencil to a nearby park",
+      "Pick a bench or picnic table and measure its length, height, seat depth and leg sizes in millimeters",
+      "Measure each size twice, with a family member holding the other end of the tape",
+      "Take a photo from the front, the side and above"
+     ]
+    },
+    {
+     "name": "Sketch the views",
+     "do": [
+      "Draw the front, side and top views and write the sizes on them",
+      "Explain to a family member which sizes show up in which view"
+     ]
+    },
+    {
+     "name": "Model and check",
+     "do": [
+      "Model the bench in a free beginner modeling tool from your sketch alone",
+      "Line up your model's front, side and top views with your photos",
+      "Point out anything that does not match, say which measurement caused it and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-hands-1",
+      "3d-modeling-2-head-1",
+      "3d-modeling-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-1",
+   "name": "One Box, Any Size",
+   "summary": "The learner models a lidded storage box in a free parametric modeling tool from fully constrained sketches, driven by one named width, depth and height. At the end they type in three different sizes and the whole box, lid and finger hole update correctly each time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Measure a drawer or shelf at home where a box would help and write the space in millimeters",
+      "Sketch the box and lid by hand and circle the three sizes that should drive everything else",
+      "Write down which features depend on those sizes, like the wall thickness, the lid lip and the finger hole"
+     ]
+    },
+    {
+     "name": "Build it parametric",
+     "do": [
+      "Draw the base sketch and add dimensions and constraints until the tool shows it is fully constrained",
+      "Extrude the box, hollow it out, add a filleted edge and cut a finger hole",
+      "Build the lid from its own sketch, tied to the box's sizes rather than typed-in numbers"
+     ]
+    },
+    {
+     "name": "Resize it live",
+     "do": [
+      "Change the width to fit a second space and check every feature followed",
+      "Try a size that breaks the model, find the feature that failed and fix how it was built",
+      "Show an adult the box at three sizes and explain why fixed shapes could not have done this"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-head-1",
+      "3d-modeling-3-hands-1",
+      "3d-modeling-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-2",
+   "name": "A Constrained Part Each Week",
+   "summary": "For a few weeks the learner models one household part a week, like a knob, a hook or a bottle cap, using only fully constrained sketches with extrudes, revolves, holes and fillets. Every feature is named, so by the end there is a tidy folder of parts another person could open and understand.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick and measure",
+     "do": [
+      "Each week pick one small, cool, unplugged part from around the house",
+      "Measure it with a ruler and write the sizes on a hand sketch"
+     ]
+    },
+    {
+     "name": "Model it properly",
+     "do": [
+      "Build it in a free parametric modeling tool, using a revolve for anything round",
+      "Leave no sketch until every line is fully constrained",
+      "Add holes and fillets as features, not as cuts drawn by eye"
+     ]
+    },
+    {
+     "name": "Keep it tidy",
+     "do": [
+      "Rename every feature so it says what it is, like lid lip or screw hole",
+      "Save a named version at the end of each session"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "At the end, give an adult or mentor one part's file and let them change a size without your help",
+      "Watch where they get stuck and tidy that part of the model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-hands-1",
+      "3d-modeling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-3",
+   "name": "Change It While I Watch",
+   "summary": "The learner shows a mentor or adult a part they modeled from constrained sketches, and the mentor calls out a new key size on the spot. The learner changes it, the whole part updates cleanly, and the learner explains why the model was built that way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose one of your parametric parts with at least four features",
+      "List its key sizes and which features depend on each one"
+     ]
+    },
+    {
+     "name": "Change it live",
+     "do": [
+      "Ask the mentor to pick a key size and a new value without warning",
+      "Change it and spin the part to show every feature followed",
+      "If anything breaks, find the cause out loud and fix it"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain what parametric modeling is and why it is easier to change than a model built from fixed shapes",
+      "Agree with the mentor that from now on you build every part this way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-head-1",
+      "3d-modeling-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-head-1",
+      "cad-and-drafting-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-4",
+   "name": "Name Tags That Resize",
+   "summary": "For a children's club, class or group event that a lead adult is running, the learner models one parametric name tag whose length grows to fit each name. The lead adult gets a tidy, named file they can reuse, plus a set of tags sized for their list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask what's needed",
+     "do": [
+      "With your parent, ask the lead adult of a group you belong to whether name tags would help at an event",
+      "Get the first names only and the size the tags must fit"
+     ]
+    },
+    {
+     "name": "Build one tag that resizes",
+     "do": [
+      "Model the tag from constrained sketches, with the length tied to the width of the name",
+      "Add a hole and filleted corners as named features",
+      "Test it with the shortest and the longest name on the list"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Save the tag file with tidy names and a note on which size to change",
+      "Show the lead adult how to make a tag for a new name in under a minute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-hands-1",
+      "3d-modeling-3-hands-2",
+      "3d-modeling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-5",
+   "name": "Drawer Dividers Made to Measure",
+   "summary": "A relative or a neighbor your family knows asks for drawer dividers, and sends the learner the sizes of their drawers. The learner builds one parametric divider set, resizes it for each drawer and delivers named files ready to be made; pay is only what is agreed up front, at what the work is worth to them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "With your parent, agree with the person what they need, when it is due and whether they will pay, before you start",
+      "Ask them to send each drawer's width, depth and height in millimeters"
+     ]
+    },
+    {
+     "name": "Build and resize",
+     "do": [
+      "Model one divider set driven by the drawer's three sizes and the number of sections",
+      "Resize it for every drawer they sent and check each set fits with a little room to spare",
+      "Name each version after its drawer"
+     ]
+    },
+    {
+     "name": "Deliver and check",
+     "do": [
+      "Send the person a picture of each set with its sizes and ask them to check one drawer again",
+      "Fix any set that was wrong and say whose measurement it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-hands-1",
+      "3d-modeling-3-hands-2",
+      "3d-modeling-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-modeling-parametric-parts-6",
+   "name": "Rescue the Red Features",
+   "summary": "Repair a parametric model that breaks when a size changes, and hand it back with a clean, named feature tree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get a patient",
+     "do": [
+      "Ask a friend or mentor for a part full of errors, or break a copy of your own by deleting a sketch edge",
+      "Save the original version"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Roll the history back to the first red feature",
+      "Find lost references, under-constrained sketches and fillets placed too early"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Constrain sketches to the origin or named planes",
+      "Replace typed numbers with named variables",
+      "Move cosmetic fillets to the end"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Change the main size to half and double",
+      "Fix whatever fails",
+      "Show the owner the renamed features and explain why it now updates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-modeling",
+     "rung": "parametric-parts",
+     "can_dos": [
+      "3d-modeling-3-hands-2",
+      "3d-modeling-3-heart-1",
+      "3d-modeling-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

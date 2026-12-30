@@ -1,0 +1,1760 @@
+{
+ "ladder": "writing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-writing-000-5",
+   "name": "Say It, See It",
+   "summary": "The learner tells a tiny story and watches it turn into words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Make a picture and your own marks",
+      "Say the story while an adult writes your exact words"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Listen to it read back",
+      "Change one part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 0,
+     "can_dos": [
+      "writing-00-hands-2",
+      "writing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-010-5",
+   "name": "Brave Speller Day",
+   "summary": "The learner keeps writing even when a word is hard to spell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say and write",
+     "do": [
+      "Stretch the word and hear its sounds",
+      "Put down the letters you hear",
+      "Keep going for three sentences"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Read it to someone",
+      "Circle one word to learn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 10,
+     "can_dos": [
+      "writing-10-hands-2",
+      "writing-10-head-1",
+      "writing-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-1",
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-000-1",
+   "name": "Tell Me a Story Book",
+   "summary": "The learner tells a short story out loud, one page at a time, while a grown-up writes down their exact words, and the learner draws a picture for each page. At the end there is a bound little book the learner can hear read back and \"read\" from their pictures.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Tell the story",
+     "do": [
+      "Pick who your story is about: you, a pet, a toy or a made-up creature",
+      "Tell what happens, one part at a time, while a grown-up writes each part on its own page in your exact words"
+     ]
+    },
+    {
+     "name": "Draw the pages",
+     "do": [
+      "Draw a picture on each page that matches the words",
+      "Make a cover with a picture and some letter shapes or marks for the title",
+      "Hold the pages in order while a grown-up staples or ties them into a book"
+     ]
+    },
+    {
+     "name": "Read it back",
+     "do": [
+      "Listen while a grown-up reads your book back to you, and change any part that is not what you meant",
+      "Show your book to someone else and tell them what each picture says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 0,
+     "can_dos": [
+      "writing-00-hands-2",
+      "writing-00-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-hands-1",
+      "creative-writing-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-000-2",
+   "name": "My Own Shopping List",
+   "summary": "The learner makes their own shopping list with marks, shapes and drawings for a few things the family needs, then takes it to the shop and \"reads\" it to find each item. At the end the learner has used their own writing to do a real job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make your list",
+     "do": [
+      "Look in the kitchen with a grown-up and choose three or four things the family needs",
+      "Make a mark, letter shape or drawing on your list for each thing and call it your writing",
+      "Tell a grown-up what each mark says"
+     ]
+    },
+    {
+     "name": "Read it at the shop",
+     "do": [
+      "Walk to the shop holding your grown-up's hand, then hold your list and read each line out loud to them",
+      "Find each thing with your grown-up and tick it off on your list",
+      "At home, show the family your list and tell them what it said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 0,
+     "can_dos": [
+      "writing-00-hands-1",
+      "writing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-000-3",
+   "name": "Draw and Tell Journal",
+   "summary": "For a few weeks the learner draws and makes marks in their own journal most days, then tells a grown-up what the page says, and the grown-up writes the learner's words underneath. At the end the learner has a journal full of their own pages to look back through.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the journal",
+     "do": [
+      "Choose or decorate a notebook to be your journal",
+      "Pick a time of day for journal time with a grown-up"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Most days, draw or make marks about something that happened or something you imagined",
+      "Tell your grown-up what your page says while they write your words underneath, and give the page a date"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Choose your three favorite pages",
+      "Show them to someone in the family and tell them what each one says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 0,
+     "can_dos": [
+      "writing-00-head-1",
+      "writing-00-hands-1",
+      "writing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-000-4",
+   "name": "Surprise Card Afternoon",
+   "summary": "In one afternoon the learner picks someone they love, makes a card or a door sign for them, tells a grown-up the message to write inside and then gives it to that person. At the end someone has a card made just for them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Choose who the card or sign is for and why",
+      "Fold the paper and decorate the front with drawings, marks or letter shapes",
+      "Tell a grown-up your message and watch them write it inside, then hear it read back"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Give the card or sign to the person yourself",
+      "Tell them what your drawing and message say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 0,
+     "can_dos": [
+      "writing-00-heart-1",
+      "writing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-010-1",
+   "name": "Label the Whole House",
+   "summary": "The learner writes labels for things around the house, like door, sink, shoes and books, spelling each word by its sounds, and sticks them up. At the end the house is full of the learner's own labels, and family members use them to find things.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sound out and write",
+     "do": [
+      "Choose ten things in the house to label",
+      "For each one, say the word slowly, listen for the first sound and pick a letter for it",
+      "Write the whole word the way it sounds to you, and keep going even when you are not sure"
+     ]
+    },
+    {
+     "name": "Stick them up",
+     "do": [
+      "Tape each label onto or next to its thing",
+      "Write one extra label that tells someone to do something, like shut the door"
+     ]
+    },
+    {
+     "name": "Give a label tour",
+     "do": [
+      "Ask a family member to read your labels and find each thing",
+      "Watch them follow the label that tells them to do something",
+      "Tell them which sound each word starts with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 10,
+     "can_dos": [
+      "writing-10-hands-3",
+      "writing-10-head-1",
+      "writing-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-head-1",
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-010-2",
+   "name": "Notes Around the House",
+   "summary": "For a few weeks the learner writes a short note every day to someone in the family, signed with their own name, asking for something or telling them something. Family members read each note and act on it, and write a short note back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the note spot",
+     "do": [
+      "Pick a note spot, like the fridge, a pillow or a lunchbox",
+      "Agree that everyone who gets a note reads it and does what it asks if they can"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Write a note each day",
+     "do": [
+      "Write a short note in your own sentence, with spaces between words, like can we play cards",
+      "Sound out new words instead of stopping",
+      "Sign each note with your name without copying it"
+     ]
+    },
+    {
+     "name": "Read the collection",
+     "do": [
+      "Keep the notes you get back in a box",
+      "At the end, read three of your own notes out loud to the family and say what happened when someone read each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 10,
+     "can_dos": [
+      "writing-10-hands-3",
+      "writing-10-hands-2",
+      "writing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-010-3",
+   "name": "Nature Walk Word Hunt",
+   "summary": "On a walk at a nearby park or trail, the learner carries a clipboard and writes the name of each thing they find, like leaf, rock, bird or bug, spelling by sounds. Back home they make a found-it poster with their words and drawings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt and write",
+     "do": [
+      "Write your name at the top of your clipboard page without copying",
+      "With a grown-up beside you the whole walk, stop at ten things, looking without touching animals or plants you do not know, and write each word by saying its first sound and picking a letter",
+      "Keep writing even when a word is hard, and draw a little picture next to it"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Copy your best words onto a big poster with a drawing for each",
+      "Write one sentence of your own about the walk at the bottom"
+     ]
+    },
+    {
+     "name": "Read it to the family",
+     "do": [
+      "Back home, check your skin and clothes for ticks with a grown-up, then read every word on your poster to your family",
+      "Tell them which word was hardest to write and how you worked it out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 10,
+     "can_dos": [
+      "writing-10-hands-1",
+      "writing-10-head-1",
+      "writing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-010-4",
+   "name": "Toy Sale Signs and Tags",
+   "summary": "The learner sorts out toys and books they have outgrown, then writes the price tags, labels and a big sign for a family yard sale table. Shoppers read the learner's writing to find and buy things, and the learner keeps the money they earn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort and agree",
+     "do": [
+      "Choose toys and books you have outgrown and check each one with a parent",
+      "Agree with a parent what each thing will cost"
+     ]
+    },
+    {
+     "name": "Write the tags and sign",
+     "do": [
+      "Write a tag for each thing with its name and price, sounding out the words",
+      "Make a big sign with a sentence of your own, like toys for sale here",
+      "Write a short note for the table that tells shoppers what to do, like pay here"
+     ]
+    },
+    {
+     "name": "Run the table",
+     "do": [
+      "Stand at the table with a parent beside you the whole time, set back from where cars pull in, and watch whether shoppers can read your tags",
+      "Fix any tag a shopper could not read",
+      "Count your earnings and write the total on your sign at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 10,
+     "can_dos": [
+      "writing-10-hands-3",
+      "writing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-020-1",
+   "name": "Teach a Grandparent Something",
+   "summary": "The learner writes a few sentences that teach a grandparent or another older family member how to do something the learner is good at, like a card game, a paper plane or a string trick. The reader follows the steps, asks questions, and the learner adds the missing details until it works.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the steps",
+     "do": [
+      "Pick something you can do well that your grandparent or older relative cannot",
+      "Write a few sentences that teach it in order, using words like first, next and last",
+      "Check every sentence starts with a capital letter and ends with a period or question mark"
+     ]
+    },
+    {
+     "name": "Watch them follow it",
+     "do": [
+      "Give your reader the paper and watch them try it without help",
+      "Write down each question they ask and where they got stuck"
+     ]
+    },
+    {
+     "name": "Add what was missing",
+     "do": [
+      "Add a detail or a missing step for each question your reader asked",
+      "Have them try again with the new version and show them which sentences you added"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 20,
+     "can_dos": [
+      "writing-20-hands-2",
+      "writing-20-heart-1",
+      "writing-20-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-020-2",
+   "name": "Make Your Own Storybook",
+   "summary": "The learner plans a made-up story on a three-box plan of first, next and last, then writes and illustrates it as a short book with a beginning, middle and end. At the end they read the finished book aloud to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Draw three boxes and write or draw what happens first, next and last",
+      "Tell your plan to a grown-up before you start writing"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Write the beginning, middle and end on separate pages",
+      "Read each page back and check each sentence starts with a capital and ends with a period or question mark"
+     ]
+    },
+    {
+     "name": "Make the book and read it",
+     "do": [
+      "Add a picture to each page and make a cover with the title and your name",
+      "Read the book aloud to your family",
+      "Ask them what happened first, next and last to check the story was clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 20,
+     "can_dos": [
+      "writing-20-head-1",
+      "writing-20-hands-1",
+      "writing-20-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-020-3",
+   "name": "Family News Weekend",
+   "summary": "Over one weekend the learner becomes the family reporter and writes a one-page newsletter of short stories about real things that happened that week. A family member reads the draft and asks questions, the learner adds the details, and the finished page is sent to a relative.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the news",
+     "do": [
+      "Ask each person in the family for one thing that happened to them this week",
+      "Pick two stories and note what happened first, next and last in each"
+     ]
+    },
+    {
+     "name": "Write the stories",
+     "do": [
+      "Write each story with a beginning, middle and end",
+      "Give each story a headline and check your capitals and end marks"
+     ]
+    },
+    {
+     "name": "Edit and send",
+     "do": [
+      "Have a family member read your draft and ask you two questions",
+      "Add a detail to answer each question",
+      "Copy out the final page and post or hand it to a relative"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 20,
+     "can_dos": [
+      "writing-20-hands-1",
+      "writing-20-heart-1",
+      "writing-20-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-030-4",
+   "name": "Because, For Example, So",
+   "summary": "Write a one-page opinion to one real person who could change something, with two reasons that would matter to them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the reader",
+     "do": [
+      "Write their name at the top and what you want them to do",
+      "List what they already care about"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Say what you think in the first line",
+      "Give two reasons with \"because\" and a true \"for example\" under each"
+     ]
+    },
+    {
+     "name": "Swap readers",
+     "do": [
+      "Tell how one reason would change if you wrote to a friend instead",
+      "Cross out the reason that only matters to you"
+     ]
+    },
+    {
+     "name": "Send it",
+     "do": [
+      "Rewrite the weaker paragraph after someone asks \"how do you know?\"",
+      "Give or mail it with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 30,
+     "can_dos": [
+      "writing-30-head-1",
+      "writing-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-030-5",
+   "name": "Two Books, One True Report",
+   "summary": "Write a half-page report on one animal, place or machine from two sources that do not say quite the same thing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and close",
+     "do": [
+      "Read one page, shut the book and write three facts in your own words",
+      "Do the same with the second source"
+     ]
+    },
+    {
+     "name": "Find the clash",
+     "do": [
+      "Circle a number or fact that differs",
+      "Look at dates and choose which to trust, or say that sources differ"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Group facts under two or three questions a reader would ask",
+      "Name both sources at the end"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Have someone mark one place they got lost",
+      "Rewrite that part instead of copying it neater"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 30,
+     "can_dos": [
+      "writing-30-hands-2",
+      "writing-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-040-4",
+   "name": "Claim, Fact or Just Loud",
+   "summary": "Color-code a page of someone else's writing and a page of your own to show which sentences still owe the reader proof.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set three colors",
+     "do": [
+      "Choose one for facts that can be checked and one for opinions",
+      "Use the third for claims that need support"
+     ]
+    },
+    {
+     "name": "Mark a published piece",
+     "do": [
+      "Color every sentence of a review or editorial",
+      "Write \"says who?\" beside each claim left bare"
+     ]
+    },
+    {
+     "name": "Mark your own",
+     "do": [
+      "Do the same to an old draft",
+      "Count how many claims have a reason, number or example in the next two sentences"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Support, soften or cut three of them",
+      "Have a mentor pick any sentence and ask you to name its color and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 40,
+     "can_dos": [
+      "writing-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-040-6",
+   "name": "Proofread Backwards Clinic",
+   "summary": "Trade typed drafts with another writer and return each with a kind, exact note and no mistakes missed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read once for sense",
+     "do": [
+      "Hold your pencil down",
+      "Write one sentence on what the piece made you see or understand"
+     ]
+    },
+    {
+     "name": "Give one of each",
+     "do": [
+      "Name a line that works and why, then a place you got lost with the paragraph number",
+      "Let them decide the fix"
+     ]
+    },
+    {
+     "name": "Proof last",
+     "do": [
+      "Read from the final sentence to the first",
+      "Check spelling, commas, capitals and names in a dictionary or guide and write the rule for two"
+     ]
+    },
+    {
+     "name": "Take yours back",
+     "do": [
+      "Say thanks before anything else",
+      "Correct your own page and list the error you make most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 40,
+     "can_dos": [
+      "writing-40-hands-4",
+      "writing-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-050-4",
+   "name": "The Best Case Against Me",
+   "summary": "Write an argument on a question people near you truly disagree about, with its strongest opponent given a full paragraph.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick a live question",
+     "do": [
+      "State it so both answers are reasonable",
+      "Choose the reader who is undecided and the form that would reach them"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Find four pieces of evidence, with at least one from the other side's best source",
+      "Note who made each and when"
+     ]
+    },
+    {
+     "name": "Write the opponent first",
+     "do": [
+      "Put their case so well that one of them would sign it",
+      "Answer it by limiting, outweighing or conceding, not by mocking"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have someone who disagrees read only that paragraph and say if it is fair",
+      "Fix it, then explain your choice of tone and length"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 50,
+     "can_dos": [
+      "writing-50-hands-1",
+      "writing-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-060-4",
+   "name": "Six Sources, Forty Minutes",
+   "summary": "Write a timed synthesis essay from six short sources that disagree and defend how you used them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Collect six short texts on one question, including a chart and two that clash",
+      "Set fifteen minutes to read and forty to write"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read for quarrels",
+     "do": [
+      "Mark who would argue with whom and about what",
+      "Write your claim before you choose quotations"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use at least three sources in talk with each other rather than one a paragraph",
+      "Name each source as you use it"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "The next day, show a mentor where you agree in part with a source",
+      "Mark any paragraph where a source speaks and you do not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 60,
+     "can_dos": [
+      "writing-60-hands-1",
+      "writing-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-070-6",
+   "name": "Lab Report Meets Legal Memo",
+   "summary": "Take documents from two professions apart and write a one-page field guide to how each one expects to be written.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find three real public examples from each field, such as nursing notes guides, court opinions, engineering reports or grant summaries",
+      "Choose recent ones"
+     ]
+    },
+    {
+     "name": "Take them apart",
+     "do": [
+      "Count headings, sentence length, passive verbs, hedges and where the main point sits",
+      "Write what counts as proof in each"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Rewrite one paragraph from the first field for readers in the second",
+      "Note what had to be added and what cut"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "With a parent copied in if you are a minor, ask a working professional what you missed",
+      "Correct the guide with their exact words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 70,
+     "can_dos": [
+      "writing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-070-7",
+   "name": "Instructions Tested in Silence",
+   "summary": "Write instructions that a real group will use and keep revising until someone new can follow them without a word from you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask a club, library or workplace which task they keep explaining, with a parent along on every visit if you are under 18, and pick one with no heat, blades, chemicals or machinery",
+      "Watch an expert do it and time each step"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Start each step with a verb, put conditions before actions and warnings before the step they protect",
+      "Add a picture only where words fail"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Watch a first-time user in silence, speaking up only to stop someone getting hurt, and mark every stop, wrong turn and backward glance",
+      "Change the page, not the person"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Test with a second user and hand over the final with a date and an owner",
+      "Ask in two weeks who has used it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 70,
+     "can_dos": [
+      "writing-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-070-8",
+   "name": "Submission Log, Ten Doors",
+   "summary": "Keep finished pieces moving through editors and contests for a season until one says yes, revising after every no that teaches you something.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Read two issues or past winners of ten outlets outside school",
+      "Write what they publish, length, rights and reply time"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "With a parent approving each outlet and copied in if you are a minor, follow each guideline exactly and write a cover note of under 100 words",
+      "Log date, piece and version"
+     ]
+    },
+    {
+     "name": "Handle the no",
+     "do": [
+      "Sort it as form letter, comment or invitation",
+      "Revise only for comments that fit the piece and send it out again within a week"
+     ]
+    },
+    {
+     "name": "Read any contract",
+     "do": [
+      "Check rights, payment and use of a minor's name before anything is signed",
+      "File the published piece with its history"
+     ],
+     "who": "parent"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 70,
+     "can_dos": [
+      "writing-70-hands-1",
+      "writing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-070-9",
+   "name": "Keep Their Voice, Lose the Fog",
+   "summary": "Line-edit 1,000 words by another writer so that it reads faster and still sounds like them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the voice",
+     "do": [
+      "Read it aloud and list three habits worth keeping, such as short jabs, dialect or long lists",
+      "Ask what the piece must not lose"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Cut doubled words, untangle subjects and verbs and move the stress to the end of sentences",
+      "Track every change and add queries for meaning"
+     ]
+    },
+    {
+     "name": "Check yourself",
+     "do": [
+      "Read the original and edit side by side",
+      "Undo any change that is only your taste"
+     ]
+    },
+    {
+     "name": "Hand it back",
+     "do": [
+      "Ask which edits they accept and why they refused others",
+      "Count them and show a mentor three where you nearly changed the meaning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 70,
+     "can_dos": [
+      "writing-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-070-10",
+   "name": "Hard Edit, Fourteen Days",
+   "summary": "Take the toughest edit you can get on a finished piece and send out a rebuilt version two weeks later.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask for it",
+     "do": [
+      "With a parent copied in if you are a minor, give a strong editor or writer the piece and the outlet you want",
+      "Ask what they would cut first and what is missing"
+     ]
+    },
+    {
+     "name": "Wait a day",
+     "do": [
+      "Write down what stings and why",
+      "List what they misunderstood and look for the sentence that caused it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Outline the piece from scratch in ten lines",
+      "Write the new opening without looking at the old one"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Compare the two versions and write what the edit saw that you could not",
+      "Submit it again with the date in your log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 70,
+     "can_dos": [
+      "writing-70-heart-1",
+      "writing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-6",
+   "name": "Style Sheet for Fifty Pages",
+   "summary": "Copy edit a fifty-page document to a named style guide and return it with a style sheet the next editor could use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the terms",
+     "do": [
+      "Agree the guide, dictionary, level of edit and deadline in writing",
+      "Ask which house rules override it"
+     ]
+    },
+    {
+     "name": "Build the sheet",
+     "do": [
+      "List names, hyphens, numbers, capitals and odd spellings as you meet them",
+      "Add the page number where each first appears"
+     ]
+    },
+    {
+     "name": "Make three passes",
+     "do": [
+      "Read once for sense and consistency, once for grammar and references, once for headings, tables and cross-references alone",
+      "Track every change"
+     ]
+    },
+    {
+     "name": "Check for harm",
+     "do": [
+      "Have a second editor sample five pages for errors missed and errors added",
+      "Correct the pattern across the whole file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-7",
+   "name": "Every Claim Gets a Tick",
+   "summary": "Fact-check a 2,000-word piece line by line and give the editor a file that shows the proof for each claim.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark it",
+     "do": [
+      "Underline every name, number, date, quotation, cause and \"first\" or \"only\"",
+      "Number them in the margin"
+     ]
+    },
+    {
+     "name": "Go to the source",
+     "do": [
+      "Use records, recordings, studies and the people quoted rather than other articles",
+      "Write source, date and what it really says"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Mark confirmed, corrected, needs softer wording or cannot be confirmed",
+      "Watch for true facts that add up to a false impression"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the writer each problem with a suggested fix",
+      "List separately anything private or damaging to a person that needs a lawyer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-hands-2",
+      "writing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-8",
+   "name": "Before It Goes to the Lawyer",
+   "summary": "Read five risky passages and say what the legal or ethical problem is, how serious it is and what an editor should do next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather passages",
+     "do": [
+      "Use published case studies or write your own with invented people",
+      "Cover defamation, privacy, copyright, plagiarism and a vulnerable source"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "For each, name what would have to be true for it to be a problem where it is published",
+      "Separate the legal question from the decent one"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Suggest a cut, a record to get, a permission, a right of reply or a rewrite",
+      "Mark which ones you may not decide alone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Go through your answers with an experienced editor or media lawyer",
+      "Write a one-page checklist for your own desk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-9",
+   "name": "Machine Draft, Human Ledger",
+   "summary": "Direct an AI tool to draft one section of a real piece and account for every line you kept, fixed or threw out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "Read the publisher's policy and keep confidential text out of the tool",
+      "Write a brief with reader, purpose, sources and banned moves"
+     ]
+    },
+    {
+     "name": "Go line by line",
+     "do": [
+      "Mark each keep, fix or cut",
+      "Give a reason such as invented source, empty phrase, wrong stress or borrowed wording"
+     ]
+    },
+    {
+     "name": "Check facts",
+     "do": [
+      "Trace each claim and quotation to a source you have opened",
+      "Treat any you cannot find as false"
+     ]
+    },
+    {
+     "name": "Judge the trade",
+     "do": [
+      "Time this against writing it yourself",
+      "Tell the editor what the tool did and put that in any disclosure they require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-10",
+   "name": "Two Forms, One Portfolio",
+   "summary": "Assemble a portfolio of published work in two forms and take it to an editor or hiring writer for a hard review.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Choose six pieces with at least two in each form",
+      "Add for each the brief, your role and what an editor changed"
+     ]
+    },
+    {
+     "name": "Repair the frame",
+     "do": [
+      "Check links, dates, credits and rights to show the work",
+      "Write a two-sentence introduction with no adjectives about yourself"
+     ]
+    },
+    {
+     "name": "Get it reviewed",
+     "do": [
+      "Go to a portfolio review, conference or office meeting",
+      "Ask which piece they would drop and what assignment they would trust you with"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Remove the weakest and pitch one piece that fills the gap",
+      "Set a date to replace the oldest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-080-11",
+   "name": "Author Queries With Good Manners",
+   "summary": "Edit a volunteer group's report and send queries so clear and courteous that the author answers each in one line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Learn who will read it, what must not change and which terms are the group's own",
+      "Agree how you will send questions"
+     ]
+    },
+    {
+     "name": "Write queries",
+     "do": [
+      "Quote the words, say what a reader might misunderstand and offer two choices",
+      "Never write only \"unclear\""
+     ]
+    },
+    {
+     "name": "Hold back",
+     "do": [
+      "Go over your changes and restore any that did not serve the reader",
+      "Keep count of what you restored"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Apply the answers, thank the author and ask which query annoyed them",
+      "Rewrite it for your own file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 80,
+     "can_dos": [
+      "writing-80-heart-1",
+      "writing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-090-6",
+   "name": "Seven Books, One Craft Problem",
+   "summary": "Study how seven long works in your form solve one craft problem and use what you find to repair a chapter of your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Name the problem",
+     "do": [
+      "Choose one, such as when to release backstory or who tells it",
+      "Write where your own draft fails at it"
+     ]
+    },
+    {
+     "name": "Dissect",
+     "do": [
+      "Read seven works by different writers",
+      "Chart scene by scene who knows what, how much time passes and in how many pages"
+     ]
+    },
+    {
+     "name": "Try three",
+     "do": [
+      "Rewrite your weak chapter using three of the methods",
+      "Keep the page count equal so you can compare"
+     ]
+    },
+    {
+     "name": "Argue it",
+     "do": [
+      "Write or give a craft talk with quoted evidence",
+      "Say which method you chose and what it costs you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 90,
+     "can_dos": [
+      "writing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-090-7",
+   "name": "Draft Three Starts at Zero",
+   "summary": "Take a book-length manuscript through whole-book revision, one named purpose for each pass, until the last pass changes only sentences.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map what exists",
+     "do": [
+      "Write one line for each chapter on what changes in it",
+      "Mark any where nothing does"
+     ]
+    },
+    {
+     "name": "Order the passes",
+     "do": [
+      "Do structure, then scene or argument, then character or evidence, then prose",
+      "Retype the chapters that need new bones"
+     ]
+    },
+    {
+     "name": "Keep a cut file and a pace",
+     "do": [
+      "Set weekly pages you can hold",
+      "Write each week what the pass taught you"
+     ]
+    },
+    {
+     "name": "Prove it whole",
+     "do": [
+      "Give the full draft to two readers who have not seen it",
+      "Revise for what both found and print the finished manuscript"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 90,
+     "can_dos": [
+      "writing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-090-8",
+   "name": "Editorial Letter, Eight Pages",
+   "summary": "Read another writer's full manuscript twice and write the structural letter that lets them see the book they are trying to make.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read as a reader",
+     "do": [
+      "Go through once without a pen",
+      "Write where you put it down and what you still remember a week later"
+     ]
+    },
+    {
+     "name": "Read as an editor",
+     "do": [
+      "Make a chapter map of purpose, stakes, time and point of view",
+      "Find the two or three causes behind twenty symptoms"
+     ]
+    },
+    {
+     "name": "Write the letter",
+     "do": [
+      "Start with what the book is and does well",
+      "Give each big problem with page evidence, its effect and at least one way to fix it, leaving small matters out"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Meet the writer after they have had it a week",
+      "Let them restate the plan and set the order of work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 90,
+     "can_dos": [
+      "writing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-090-9",
+   "name": "The Other Form, No Excuses",
+   "summary": "Write and finish one demanding piece in a form that is not your own, judged by people who live in that form.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Apprentice yourself",
+     "do": [
+      "Read ten strong examples and copy one out by hand",
+      "List rules your main form lets you ignore"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write it three times from different openings",
+      "Do not rescue it with the tricks you are known for"
+     ]
+    },
+    {
+     "name": "Be judged",
+     "do": [
+      "Send it to an editor, workshop or contest in that form without your list of credits",
+      "Ask what gave you away as a visitor"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Revise to a finished piece",
+      "Write one page on what it changed in your main work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 90,
+     "can_dos": [
+      "writing-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-090-10",
+   "name": "Eight Weeks, Eight Drafts",
+   "summary": "Lead an eight-week workshop for six to ten writers in which every draft comes back clearer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the contract",
+     "do": [
+      "Send a schedule, page limits and a feedback method in which the writer speaks last or asks the questions",
+      "Say what stays in the room"
+     ]
+    },
+    {
+     "name": "Teach from the page",
+     "do": [
+      "Open each meeting with fifteen minutes on one craft problem found in that week's drafts",
+      "Use a published example of the solution"
+     ]
+    },
+    {
+     "name": "Run the table",
+     "do": [
+      "Stop rewriting, one-upping and vague praise",
+      "Bring in the quiet reader and end with what the writer will do next"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare each writer's first and last pages with them",
+      "Collect unsigned comments and note how many want to go on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 90,
+     "can_dos": [
+      "writing-90-heart-1",
+      "writing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-100-6",
+   "name": "Preface Written Last",
+   "summary": "Write and defend a critical preface that sets your finished book against the traditions it uses and breaks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace it",
+     "do": [
+      "Name the five works your book is in conversation with",
+      "Write what each made possible and what you refused"
+     ]
+    },
+    {
+     "name": "Show the choices",
+     "do": [
+      "Take three pages of your own and explain point of view, structure, line or evidence",
+      "Give the version you rejected"
+     ]
+    },
+    {
+     "name": "Meet the best objection",
+     "do": [
+      "Quote the strongest critic of your approach fairly",
+      "Answer or admit the cost"
+     ]
+    },
+    {
+     "name": "Defend it live",
+     "do": [
+      "Take questions from writers or faculty who have read the book",
+      "Add the point you could not answer to the final preface"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-100-7",
+   "name": "Whole Manuscript, Ready to Print",
+   "summary": "Bring a book-length manuscript to the point where a committee, agent or publisher accepts it as ready.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Ask your committee, agent or editor for the exact standard, length and format",
+      "Write what still falls short"
+     ]
+    },
+    {
+     "name": "Clear the questions",
+     "do": [
+      "Finish permissions, fact checks, sensitive passages and names",
+      "Keep a file for each"
+     ]
+    },
+    {
+     "name": "Do the cold read",
+     "do": [
+      "Leave it four weeks, then read it aloud from paper in under a week",
+      "Fix only what stops you"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Send a clean file with synopsis or abstract to standard",
+      "Log the response and carry out the last required changes until it is accepted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-100-8",
+   "name": "Name the Level of Edit",
+   "summary": "Assess five manuscripts, prescribe the right level of edit for each and carry one through to the standard you named.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Read a sample from the front, middle and end of each",
+      "Choose structural, stylistic, copy or proof and give page evidence"
+     ]
+    },
+    {
+     "name": "Say no well",
+     "do": [
+      "Write to the author who asked for a proofread but needs structure",
+      "Explain cost, time and what happens if they skip it"
+     ]
+    },
+    {
+     "name": "Edit one",
+     "do": [
+      "Agree scope and schedule in writing",
+      "Do that level only and log anything belonging to another"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have a senior editor check thirty pages for errors and lost voice",
+      "Record your error rate and what you will change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-100-9",
+   "name": "House Standard for Machine Prose",
+   "summary": "Write the standard your field needs for AI-drafted text, with a brief, a scoring guide and a statement of what stays human.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect evidence",
+     "do": [
+      "Have a tool draft the same three assignments you and a colleague also write",
+      "Remove names and have editors score them blind"
+     ]
+    },
+    {
+     "name": "Find the faults",
+     "do": [
+      "Sort them as invented fact, borrowed phrase, false balance, dead rhythm or missing witness",
+      "Say how often each came up"
+     ]
+    },
+    {
+     "name": "Write the standard",
+     "do": [
+      "Give a model brief with pass and fail examples",
+      "List the checks that cannot be skipped, what must be disclosed and what only a person may write"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present it to an editors' or writers' group",
+      "Revise after a hostile question and publish it with a review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-writing-100-10",
+   "name": "From Their First Page to Print",
+   "summary": "Mentor one newer writer from a first draft to publication while you keep placing work of your own in the same field.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin with their aim",
+     "do": [
+      "Ask what they want this piece to do and for whom",
+      "Agree how often you meet and when you will be blunt"
+     ]
+    },
+    {
+     "name": "Work in stages",
+     "do": [
+      "Respond to idea, structure, scene and sentence in that order",
+      "Ask before you show a fix and never write the line for them"
+     ]
+    },
+    {
+     "name": "Open the doors",
+     "do": [
+      "Teach how to read a journal, write a cover note and take a rejection",
+      "Send your own piece to a selective place at the same time and share the outcome"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "See theirs into print with their name alone on it",
+      "Ask them what they now do without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "writing",
+     "rung": 100,
+     "can_dos": [
+      "writing-100-heart-1",
+      "writing-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

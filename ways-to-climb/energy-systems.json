@@ -1,0 +1,228 @@
+{
+ "ladder": "energy-systems",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-energy-systems-000-1",
+   "name": "What Makes It Go Hunt",
+   "summary": "The learner walks through the home with a grown-up and finds ten things that run on electricity, gas, batteries or another fuel. At the end there is a picture chart showing whether each one makes light, heat, sound or motion.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and find",
+     "do": [
+      "Walk through each room with a grown-up and point to things that need power to work",
+      "Point only and keep hands off the stove, heater and anything hot",
+      "For each thing, ask or say what it runs on: a plug, a battery, gas or another fuel"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw or stick a picture of ten of the things you found on a big sheet",
+      "Put a colored dot by each one for light, heat, sound or motion",
+      "Show the chart to someone at home and tell them what three of the things run on and what they make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-energy-systems-000-2",
+   "name": "Switch-Off Check",
+   "summary": "For two weeks the learner is the family's switch-off checker, turning off lights, fans and screens in rooms nobody is using. A chart on the wall shows every check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn your switches",
+     "do": [
+      "With a grown-up, find the switches you can reach for lights, fans and screens",
+      "Agree which ones you may switch off yourself and which ones stay on, like the fridge",
+      "Make a check chart with a box for each day"
+     ]
+    },
+    {
+     "name": "Check for two weeks",
+     "do": [
+      "Each day, check the rooms and switch off anything on that nobody is using",
+      "Ask first if you are not sure someone is still using it",
+      "Tick the chart after each check"
+     ]
+    },
+    {
+     "name": "Check report",
+     "do": [
+      "Show the filled chart to the family",
+      "Show a grown-up one full check from start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-energy-systems-000-4",
+   "name": "Light Heat Sound Motion Book",
+   "summary": "The learner makes a four-page picture book, one page each for things that make light, heat, sound and motion, and reads it to the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the pages",
+     "do": [
+      "Fold paper into a book with a page each for light, heat, sound and motion",
+      "Draw or cut out two things from your home for every page",
+      "Find one thing that belongs on two pages, like a toaster that glows, and put it on both"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "With help, mark each picture with a plug, a battery or a flame to show what it runs on",
+      "Read the book to someone and tell them what each thing runs on and what it makes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-energy-systems-000-5",
+   "name": "Switch Reminder Signs",
+   "summary": "The learner makes small reminder signs for the light switches at home and offers to be the lights helper in their class or group. Rooms that used to be left lit now get switched off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the signs",
+     "do": [
+      "Watch for two days and name the rooms where lights or fans get left on",
+      "Draw a small friendly sign for each of those switches",
+      "Ask a grown-up where the signs may go and stick them up"
+     ]
+    },
+    {
+     "name": "Help at school or your group",
+     "do": [
+      "Ask your teacher or group leader if you can be the lights helper for a week",
+      "Switch off the lights and screens you are allowed to when everyone leaves the room",
+      "Tell your family which room at home and which room at school you kept switched off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-energy-systems-000-6",
+   "name": "Hands Behind for a Hot Cord",
+   "summary": "Practice what to do near a fallen wire, a sparking outlet and a hot cord until stop, back away and tell comes first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Lay a piece of yarn on the ground for a wire",
+      "Tape a paper spark on a wall far from real outlets",
+      "Put a red ribbon on an unplugged cord"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Stop as soon as you see it",
+      "Put your hands behind you",
+      "Walk back from the spark or cord. For the wire, shuffle back with your feet close together and touching the ground. For a real wire, go at least 35 feet, about the length of a school bus",
+      "Tell a grown-up what you saw and where, so they can call 911 if it is a real fallen wire"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Have a grown-up hide the yarn in a new place",
+      "Do all the steps with no help",
+      "Tell a grandparent why nobody ever touches a wire on the ground"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-energy-systems-000-7",
+   "name": "Last One Out Light Leader",
+   "summary": "Be the person who turns off the light and fan each time your family leaves a room, for three weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make it reachable",
+     "do": [
+      "Choose two rooms",
+      "Place a sturdy step or a switch extender where needed and stay beside your child",
+      "Teach the word \"off\""
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Do your job",
+     "do": [
+      "Look around the empty room",
+      "Turn off the light, then the fan or screen",
+      "Listen for quiet and look for dark"
+     ]
+    },
+    {
+     "name": "Mark the day",
+     "do": [
+      "Put a sticker by the switch at bedtime",
+      "Try the same job in the classroom with your teacher's yes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "energy-systems",
+     "rung": 0,
+     "can_dos": [
+      "energy-systems-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

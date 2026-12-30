@@ -1,0 +1,178 @@
+{
+ "ladder": "fishing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fishing-meet-the-outfit-3",
+   "name": "Reel Spotter Challenge",
+   "summary": "In one sitting the learner learns the difference between a closed push-button spincast reel and an open spinning reel with a wire bail, then races to sort a pile of reel pictures into two heaps. It ends with a sorted poster and a quick-fire quiz.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the clues and gather pictures",
+     "do": [
+      "Find the two clues in a library book about fishing or on real reels an adult shows you: closed with a push button, or open with a wire bail",
+      "Collect or draw at least twelve pictures of reels, from old catalogs, magazines or your own sketches",
+      "Say who rigs either outfit and hands it over: the adult"
+     ]
+    },
+    {
+     "name": "Sort and get quizzed",
+     "do": [
+      "Sort the pictures into a spincast heap and a spinning heap while someone times you",
+      "Glue them onto a two-column poster and label each column with its clue",
+      "Have someone hold up five pictures one at a time and name the reel type by sight"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing",
+     "rung": "meet-the-outfit",
+     "can_dos": [
+      "fishing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-meet-the-outfit-6",
+   "name": "Six Parts, One Lawn Rod",
+   "summary": "Touch and name six parts of a real spincast outfit on dry grass, then make a picture tag for each part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ready the rod",
+     "do": [
+      "Swap the hook for a practice plug with no hook",
+      "Keep the real hook in a closed clear box to look at",
+      "Hold the outfit yourself the whole time"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Point",
+     "do": [
+      "Find the rod, the push-button reel, the line, the bobber, the sinker and the boxed hook",
+      "Say which one is sharp and which one is heavy"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture tag for each part",
+      "Have the adult hold each tag beside the real thing while you say if it matches"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at a photo of a spinning reel",
+      "Find the wire bail that your push-button reel does not have"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing",
+     "rung": "meet-the-outfit",
+     "can_dos": [
+      "fishing-1-hands-1",
+      "fishing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-meet-the-outfit-7",
+   "name": "Chalk the Swing Circle",
+   "summary": "Draw the space a swinging rod needs, then practice waiting outside it until an adult hands you the rod.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Have an adult hold a hookless rod straight out and turn slowly",
+      "Chalk the whole circle the tip makes, then add one big step"
+     ]
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Stand behind the line with your hands behind your back while the adult makes three pretend casts",
+      "Come in only when the adult lowers the rod and says your name"
+     ]
+    },
+    {
+     "name": "Spot trouble",
+     "do": [
+      "Tell the adult when a stuffed toy has been left inside the circle",
+      "Say why a hook could reach it"
+     ]
+    },
+    {
+     "name": "Keep going",
+     "do": [
+      "Play it on five different days",
+      "Notice the first day nobody has to remind you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing",
+     "rung": "meet-the-outfit",
+     "can_dos": [
+      "fishing-1-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-meet-the-outfit-8",
+   "name": "Life Jacket Lift Test",
+   "summary": "Practice fitting your own life jacket on the living room floor until it stays put when a grown-up lifts it by the shoulders.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check the label",
+     "do": [
+      "Read the weight range and the approval on the inside of the jacket",
+      "Look for torn straps, broken buckles and flat foam"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fasten",
+     "do": [
+      "Close every buckle and zipper from the bottom up",
+      "Pull each strap snug while you stand tall"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Lift your arms while the adult gently pulls the shoulders up",
+      "Tighten it if it slides toward your chin or ears"
+     ]
+    },
+    {
+     "name": "Tape a dock",
+     "do": [
+      "Mark a pretend dock on the floor and step on it only with the jacket fastened and an adult beside you",
+      "Tell the adult why they stay close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing",
+     "rung": "meet-the-outfit",
+     "can_dos": [
+      "fishing-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

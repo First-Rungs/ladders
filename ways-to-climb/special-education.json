@@ -1,0 +1,2239 @@
+{
+ "ladder": "special-education",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-special-education-010-5",
+   "name": "Hands That Say Hello",
+   "summary": "The learner spells their name and signs greetings with someone who knows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Use a Deaf teacher's lesson, class or video with an adult",
+      "Face someone",
+      "Keep your hand steady"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Greet someone who signs, if you know them",
+      "Accept corrections happily"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-1",
+   "name": "Library Hunt for Many Ways",
+   "summary": "The family goes to a library and hunts for picture books that show people who see, hear, move, talk or learn in different ways. The learner brings three home and tells the family what they noticed in each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the shelves",
+     "do": [
+      "Ask the librarian for picture books that show people with glasses, hearing aids, wheelchairs, canes or sign language",
+      "Look through the pictures and choose three books to borrow"
+     ]
+    },
+    {
+     "name": "Read them together",
+     "do": [
+      "Read each book with a grown-up",
+      "Point to one way a person in the book sees, hears, moves, talks or learns"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell what you noticed",
+     "do": [
+      "Hold up each book and show your family one picture from it",
+      "Name four different ways people see, hear, move, talk or learn, and say that each person gets to say how they want to be described"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-2",
+   "name": "Say It and Show It",
+   "summary": "The learner learns two helper moves, saying a direction again slowly and showing it with their own hands, and uses them to help a brother, sister or parent through a real job at home. After three days of real helping, they show a grown-up both moves and are trusted to help this way from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two moves",
+     "do": [
+      "Practice saying a direction again, slowly and kindly, without shouting",
+      "Practice showing a direction with your hands, like pointing to the shelf or doing the first step",
+      "Play a follow-the-leader game where a grown-up asks you to say a direction again and you try both moves"
+     ]
+    },
+    {
+     "name": "Help in a real job",
+     "do": [
+      "Pick a job with directions, such as setting the table or putting shoes away",
+      "When your helper partner gets stuck, say the direction slowly or show it",
+      "Let them do the job themselves; don't do it for them"
+     ]
+    },
+    {
+     "name": "Show a grown-up",
+     "do": [
+      "Help this way on three different days",
+      "Show a grown-up both moves and say when you would use each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-3",
+   "name": "Playground Invitation",
+   "summary": "On a trip to a playground or a playdate, the learner looks for someone who is playing alone or playing in a different way, invites them into a game and keeps them in it. Afterwards they tell a grown-up what they did to keep the game going.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice the invitation",
+     "do": [
+      "Practice saying \"Do you want to play with us?\" with a grown-up",
+      "Think of two games that are easy to join, like rolling a ball or chasing bubbles",
+      "Agree that if someone says no, that is fine and you smile anyway"
+     ]
+    },
+    {
+     "name": "Invite and keep playing",
+     "do": [
+      "Look for a child who is on their own or playing in a different way",
+      "Invite them into your game, with your grown-up nearby",
+      "If the game gets hard for them, slow it down or change it so they stay in; if they say no or want to stop, let them go with a smile"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Tell a grown-up who you invited and what you played",
+      "Say one thing you did that helped them stay in the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-4",
+   "name": "Nobody Sits Out",
+   "summary": "For a few weeks the family keeps a pact that nobody sits out at game time. The learner's job is to invite in whoever is left out, such as the littlest one or a grandparent who plays more slowly, and to show them the rules so they stay in. A simple game log on the fridge records each game and who played.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Agree on the family rule that nobody sits out at game time",
+      "Draw a game log with a line for each game and stick it where everyone can see it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Bring everyone in",
+     "do": [
+      "Before each game, look around and invite anyone who is not playing. If anyone playing is three or under, a grown-up first puts away anything small enough to swallow and stays beside them",
+      "Show them what to do slowly, one step at a time",
+      "After each game, write its name in the log and who played to the end"
+     ]
+    },
+    {
+     "name": "Look back at the log",
+     "do": [
+      "Read the log with the family after a few weeks and see who got brought in",
+      "Tell one thing that helps someone stay in a game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-heart-1",
+      "special-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-5",
+   "name": "Many Ways Afternoon",
+   "summary": "In one afternoon the family finds out how many different ways there are to do the same thing: say hello, tell a story, read and get around. The learner makes a big poster called Many Ways with a drawing for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the many ways",
+     "do": [
+      "Say hello four ways: with your voice, with a wave, with a sign and with a picture",
+      "Tell a short story using only pictures you draw or point to",
+      "Talk about tools that help people get around, see, hear and talk, like glasses, hearing aids, canes, wheelchairs and picture boards, without pretending to use them"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the Many Ways poster",
+     "do": [
+      "Draw one way people see, one way people hear, one way people move, one way people talk and one way people learn",
+      "Hang the poster and tell your family about each drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-005-1",
+   "name": "My Morning Picture Schedule",
+   "summary": "The learner draws or cuts out a picture for each step of their own morning, puts them in order on a strip, and follows the schedule for a week. At the end there is a working picture schedule on the wall and a child who can use one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the morning steps",
+     "do": [
+      "Tell a parent every step of your morning, from waking up to going out of the door",
+      "Choose the five or six steps that matter most and put them in order"
+     ]
+    },
+    {
+     "name": "Make the schedule",
+     "do": [
+      "Draw or cut out one clear picture for each step",
+      "Stick the pictures in order on a strip of card",
+      "Add a way to mark a step as done, like a peg or a flap"
+     ]
+    },
+    {
+     "name": "Follow it and show it",
+     "do": [
+      "Follow the schedule every morning for a week, marking each step done",
+      "Change any picture or step that did not work",
+      "Show a parent how you use it, from first picture to last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 5,
+     "can_dos": [
+      "special-education-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-head-1",
+      "time-management-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-005-2",
+   "name": "The Ask First Rule",
+   "summary": "The learner learns the ask-first rule: a wheelchair, cane, hearing aid or talking device belongs to the person who uses it, like their legs, eyes, ears or voice, and nobody touches or moves it without asking. They practice the words, teach the rule to the family and show a parent they can use it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "With a parent, look at pictures or a library book showing a wheelchair, a cane, a hearing aid and a talking device",
+      "Say what each one does for the person who uses it",
+      "Say why it belongs to the person and is not a toy or a seat"
+     ]
+    },
+    {
+     "name": "Practice asking",
+     "do": [
+      "Practice saying \"Would you like any help?\" and waiting for the answer",
+      "Practice what to do when the answer is \"No, thank you\"",
+      "Act out the asking with a parent, with a chair or a bag standing in for the equipment; nobody pretends to be disabled, you just practice the words and the waiting"
+     ]
+    },
+    {
+     "name": "Teach the family",
+     "do": [
+      "Make a small sign that says the ask-first rule in your own words",
+      "Explain the rule to your family and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 5,
+     "can_dos": [
+      "special-education-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-005-3",
+   "name": "The Waiting Pact",
+   "summary": "For a few weeks of family meals, everyone practices letting each person finish what they are saying, however long it takes, with no one filling in the words. The learner keeps a count of the times they waited and, at the end, explains to the family why waiting matters.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the pact",
+     "do": [
+      "Agree that at meals nobody finishes another person's sentence",
+      "Pick a quiet trick for waiting, like counting slowly in your head or keeping your eyes on the speaker"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Wait at every meal",
+     "do": [
+      "Let each person finish before you speak, even when you know what they will say",
+      "Put a count mark on a card each time you waited when it was hard",
+      "Notice how it feels when someone waits for you"
+     ]
+    },
+    {
+     "name": "Explain why it matters",
+     "do": [
+      "Show your count card to the family",
+      "Explain why you wait for a person who speaks slowly or uses a talking device"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 5,
+     "can_dos": [
+      "special-education-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-005-4",
+   "name": "Picture Step Spotters",
+   "summary": "The family goes out looking for picture schedules and picture instructions in real places, such as a library, a pool, a waiting room or a play space. The learner follows one from start to finish and brings home a sketch page of the ones they found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the picture steps",
+     "do": [
+      "Visit two or three places near home with a parent",
+      "Find signs or charts that show steps in pictures, like hand washing or what happens next at story time",
+      "Sketch each one you find"
+     ]
+    },
+    {
+     "name": "Follow one and share",
+     "do": [
+      "Pick one set of picture steps and follow it exactly, in order",
+      "Show your sketch page at home and say who picture steps help",
+      "Say one thing you would copy for your own schedule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 5,
+     "can_dos": [
+      "special-education-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-010-1",
+   "name": "Remix a Game for Everyone",
+   "summary": "The learner takes a game or craft the family already loves and changes it so a player with a different ability can take a full part, such as a seated version, bigger cards, a ball that makes a sound or picture rules. The new version gets played for real and the rule card is kept.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find what shuts someone out",
+     "do": [
+      "Pick one game or craft and list what a player has to see, hear, reach, hold or remember to play it",
+      "Choose one kind of player to design for, such as someone who plays sitting down or someone who cannot see small print",
+      "If you are designing for a real person, ask them what would help instead of guessing, and let them try it and tell you what to change"
+     ]
+    },
+    {
+     "name": "Change and test it",
+     "do": [
+      "Change the rules, the pieces or the space so that player does everything the others do",
+      "Test it with your family playing as yourselves, with nobody pretending to have a disability, and fix anything that still leaves someone out",
+      "Check that the game is still fun for everyone"
+     ]
+    },
+    {
+     "name": "Play it for real",
+     "do": [
+      "Write or draw a rule card for the new version",
+      "Teach the game and play it with a group",
+      "Tell a parent what you changed and why it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-010-2",
+   "name": "Stand Beside Practice",
+   "summary": "The learner works out with a parent exactly what they will do if they see someone teased about a disability: go and stand beside them, say a few calm words, walk away together and tell a trusted adult. If anyone is hitting or threatening, or it feels unsafe, they stay back and get an adult right away. They act it out until it feels easy and keep a pocket card with their plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the three moves",
+     "do": [
+      "Talk with a parent about what teasing about a disability can look and sound like",
+      "Choose your words for standing beside someone, like \"Come and sit with me\"",
+      "Name three trusted adults you could tell at school, at clubs and at home"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Act out three different teasing scenes with your family taking the parts; if a scene upsets anyone, stop and talk instead",
+      "Practice staying calm and not teasing back, and practice staying back and getting an adult right away if there is hitting, pushing or threats",
+      "Practice telling the adult what you saw, clearly and without adding to it"
+     ]
+    },
+    {
+     "name": "Carry the card",
+     "do": [
+      "Write your three moves and your trusted adults on a small card, and add \"If it is rough or feels unsafe, stay back and get an adult right away\"",
+      "Explain your plan to a parent and say why telling an adult is helping, not telling tales"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-010-4",
+   "name": "Cheer at an Adaptive Game",
+   "summary": "The family goes as spectators to a public adaptive or inclusive sports event, such as a wheelchair basketball game or a unified sports match, learns the rules and cheers. At home the learner writes down one rule change they saw that let everyone take a full part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find a public adaptive or inclusive game open to spectators near home",
+      "Read the basic rules together before you go"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch and cheer",
+     "do": [
+      "Watch how the game is played and cheer for good play, the same as at any game",
+      "Notice one rule, piece of equipment or way of playing that lets everyone take part"
+     ]
+    },
+    {
+     "name": "Bring home a rule idea",
+     "do": [
+      "Write down the change you noticed and how it works",
+      "Explain to your family how you could use that idea in one of your own games"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-head-1",
+      "special-education-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-000-6",
+   "name": "One Story, Three Ways In",
+   "summary": "Tell a favorite picture book three ways so that listeners can hear it, see it and feel it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a short story your child knows well",
+      "Gather five large household objects that belong in it",
+      "Put away anything small enough to swallow"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Match one object to each page",
+      "Choose a hand motion for the main action",
+      "Practice saying the key line slowly"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell it once with only the objects and motions",
+      "Tell it again with words and pictures",
+      "Let listeners pick the way they like best"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Name three ways people can take in a story",
+      "Say what you changed when someone looked puzzled",
+      "Show that part again a different way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 0,
+     "can_dos": [
+      "special-education-00-head-1",
+      "special-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-005-6",
+   "name": "Supper by Picture Board",
+   "summary": "Make a picture board and use it for one family meal so that pointing counts as talking and everyone gets time to finish.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Draw food, drink, more, stop, yes, no and \"something else\"",
+      "Leave a finger-wide space between pictures",
+      "Put the words underneath with a grown-up"
+     ]
+    },
+    {
+     "name": "Eat",
+     "do": [
+      "Let each person ask for something by pointing",
+      "Look at the person, not only the board",
+      "Wait quietly until their hand rests and they look up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Tell when someone guessed too soon",
+      "Add the picture that was missing",
+      "Say what \"something else\" let you do"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain that some people talk with a board or device every day and that it is part of their voice",
+      "Say why you ask before touching it and never take it away as a joke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 5,
+     "can_dos": [
+      "special-education-05-head-1",
+      "special-education-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-010-6",
+   "name": "A Board Game You Can Feel",
+   "summary": "Rebuild a tic-tac-toe or checkers set so that a player with low vision and a sighted player can both play a full game with no one moving pieces for them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List everything the game tells you only by sight, such as whose piece it is and where the edges are",
+      "Choose a feel for each",
+      "Pick strong color contrast too"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make raised lines from string and glue",
+      "Give one side rough pieces and the other smooth",
+      "Add a ridge or shallow cup so a searching hand does not push pieces away"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Play it with eyes closed only to test the game, not to pretend to know a person's life",
+      "Say each move aloud by square",
+      "Fix whatever you knocked over"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Play one full game by touch and spoken moves",
+      "Ask someone who has low vision to try it if you already know a person who would like to",
+      "Use their advice before yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-010-7",
+   "name": "The Words People Choose",
+   "summary": "Make a respectful word guide to six disabilities from the words of people who have them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With a librarian or parent, find a book or article written by a person who is Deaf, autistic, dyslexic or a wheelchair user",
+      "Note how they describe themselves",
+      "Look up low vision and Down syndrome too"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use one sentence for each about what it can mean for learning",
+      "Begin with \"can\" because no two people are the same",
+      "Cross out \"suffers from\" and \"special needs\" and find plain words"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Find one person who says \"autistic person\" and one who says \"person with autism\"",
+      "Write why you would ask or listen instead of choosing for them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Read your six sentences to an adult with the names covered and have them match each one",
+      "Change any sentence that sounds like pity",
+      "Name the author who taught you the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 10,
+     "can_dos": [
+      "special-education-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-6",
+   "name": "Laces, Last Step First",
+   "summary": "Teach a younger family member to tie a shoe by backward chaining, where they always do the last step themselves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break",
+     "do": [
+      "Tie a shoe slowly and write each hand move",
+      "Try your list on a parent",
+      "Aim for six to eight steps"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Do every step but the last and let the learner pull the loops tight",
+      "When they do that alone three days in a row, leave them the last two",
+      "Keep turns under five minutes"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Mark each step as alone, with a hint or with help",
+      "Wait five seconds before hinting",
+      "Praise the exact move, such as \"you pinched the loop\""
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the chart to a parent",
+      "Explain why finishing every try helps",
+      "Have the learner tie one shoe from the start or show honestly how many steps they now own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-head-1",
+      "special-education-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-7",
+   "name": "Backpack Guide, Tested Cold",
+   "summary": "Make a photo guide for packing a school bag and improve it until a younger family member can use it without a word from you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose the learner and a calm time together",
+      "Check what the school asks them to carry",
+      "Stay nearby for the first test"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Photograph each item in the order it goes in",
+      "Put one action on each card",
+      "Leave out names, addresses and school papers in the pictures"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand over the guide and stay silent",
+      "Note where the learner stops, skips or looks at you",
+      "Change only those cards"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Test again two days later",
+      "Count the steps done with no help",
+      "Let the learner choose where the final guide hangs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-8",
+   "name": "Captions, Voice and Big Type",
+   "summary": "Set up captions, text-to-speech and screen magnification on a family device for one real person and leave them able to turn each on and off.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what the person wants to read, hear or watch",
+      "Ask what is tiring now",
+      "Get permission before changing any setting"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Open the accessibility menu",
+      "Try three caption sizes",
+      "Adjust the reading voice speed and the magnifier level while they use something they like"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show the shortcut once and then let their hands do it",
+      "Write three short steps in large print",
+      "Undo anything they dislike"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have them open and close all three tools alone",
+      "Check again a week later",
+      "Note which one they kept and which they chose not to use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-9",
+   "name": "Praise That Names the Move",
+   "summary": "Replace \"good job\" with twenty pieces of exact praise for effort or steps, spoken while someone is learning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Count every \"good job\" or \"nice\" you say in one day",
+      "Write what the person had really done",
+      "Turn each into a sentence with a verb"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Pick a brother, sister, cousin or teammate who is learning something hard",
+      "Praise within a few seconds of the step",
+      "Use a calm voice they would like to hear"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write down which words helped them do the step again",
+      "Leave out praise that sounds fake",
+      "Ask whether they like praise aloud or quietly"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show ten of the best to an adult and name the step in each",
+      "Explain why \"you checked the zipper twice\" teaches more than \"you are smart\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-head-1",
+      "special-education-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-10",
+   "name": "Handwashing for a Literal Robot",
+   "summary": "Find every hidden step in washing hands by directing an adult who does only and exactly what you say.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "List the steps from memory",
+      "Do not watch anyone first",
+      "Count them"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Read each line to the adult at a dry sink",
+      "Let them do silly things when a word is missing, such as rubbing a closed soap bottle",
+      "Mark the place"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Split any step with \"and\" in it",
+      "Add how you know it is finished, such as twenty seconds of scrubbing",
+      "Run it again"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare the first and last lists",
+      "Point out one step that experts forget because it is a habit",
+      "Say where a new learner would need a picture"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-015-11",
+   "name": "Library Checkout in Pictures",
+   "summary": "Visit your library with a parent and make a step-by-step picture guide that helps a new visitor borrow a book.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Speak to a librarian before taking photos",
+      "Explain that no visitors will be in them",
+      "Agree who will check the finished guide"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Borrow a book yourself",
+      "Write each step from the door to the due date slip",
+      "Notice the hard choices, such as which line or which side of the card"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Put one photo and up to six words on each card",
+      "Add what to do if the machine says no",
+      "Show where to ask for help"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let a younger family member use it on the next visit",
+      "Stand back",
+      "Give the librarian the version with the confusing step repaired"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 15,
+     "can_dos": [
+      "special-education-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-020-8",
+   "name": "Who Sits at the IEP Table",
+   "summary": "Make a role card for each member of an IEP team and use them to find who is missing from an invented meeting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "List the members the law calls for, such as parents, a general educator, a special educator, a district representative and someone who can explain test results",
+      "Add the student and invited specialists"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give each card one thing that person knows and one question only they can answer",
+      "Write the family's and student's cards first",
+      "Leave blank what depends on the case"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Hold a ten-minute pretend meeting about reading",
+      "Remove one card and see what decision gets worse",
+      "Ask who speaks most"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Name every role from its question alone",
+      "Explain why the student is not a guest at their own meeting",
+      "Have a special educator check the cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 20,
+     "can_dos": [
+      "special-education-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-020-9",
+   "name": "What Stays With Me",
+   "summary": "Practice keeping disability information private through three weeks of small everyday choices.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "List facts that belong to another person, such as a diagnosis, plan, medicine or testing room",
+      "Decide who may share each",
+      "Note the exception that danger goes to a trusted adult"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Write three kind answers to \"what's wrong with them?\"",
+      "Use one that ends the topic without a lie",
+      "Keep names out of group chats and stories"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Each week, remember one time you almost shared or guessed",
+      "Write only what you did, not the person's details",
+      "Repair a slip by telling a parent or the person"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer five fresh cases from an adult",
+      "Explain why \"everyone knows\" is not permission",
+      "Destroy any note that could identify a real person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 20,
+     "can_dos": [
+      "special-education-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-020-10",
+   "name": "Plan the Science Fair for All",
+   "summary": "Work with an event organizer to remove barriers from a school or community fair before the posters go up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "With a teacher or parent, ask the organizer for the floor plan, schedule and sign-up form",
+      "Use a published checklist for temporary events",
+      "Find who can approve changes"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Mark a clear route and turning space",
+      "Place some tables with knee room",
+      "Add seating, large-print signs, a quiet spot and a line that lets people ask for an accommodation"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have several people review the draft and invite disabled members of the community who wish to advise",
+      "Accept a no",
+      "Fix what they rank first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk the setup before opening with the checklist in hand",
+      "Record the last-minute barriers",
+      "Give next year's organizer a corrected plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 20,
+     "can_dos": [
+      "special-education-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-6",
+   "name": "Notice Before the Change",
+   "summary": "Draft prior written notice for three invented proposals and explain a family's rights without hiding a refusal in technical language.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Use the current federal rule and state form",
+      "List action proposed or refused, reason, data, options considered and other factors",
+      "Add the source for procedural safeguards"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Cover starting a service, refusing an evaluation and changing placement",
+      "Make the reason specific",
+      "Put dates and next choices where a parent will find them"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read as someone new to school law",
+      "Remove abbreviations",
+      "Ask whether consent is also needed before the action"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a mentor match each required part",
+      "Explain the difference between notice and permission",
+      "Correct any sentence that sounds like the decision was already final"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-7",
+   "name": "License File Without Loose Ends",
+   "summary": "Build a state-ready initial special education license file that proves every required course, placement and test.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Use the state's current licensing page and preparation handbook",
+      "List approved program, hours, background and test rules",
+      "Mark items only an official source can answer"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Request records well before the deadline",
+      "Match names and dates",
+      "Keep test and transcript copies in a protected folder"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the program adviser to check one missing item against the rule",
+      "Submit the application only when complete",
+      "Save the confirmation without publicizing private numbers"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the mentor the license or the exact pending official step",
+      "Record the renewal date",
+      "Explain which students and grades the credential allows you to teach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-8",
+   "name": "Lead the Mentor-Watched IEP",
+   "summary": "Prepare and lead one IEP meeting with a mentor present so decisions grow from evidence and family input.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring current levels, progress, possible services and the family's questions",
+      "Send accessible drafts by the district's rule",
+      "Ask the student how they wish to take part"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Begin with strengths and purpose",
+      "Pause for the student and family",
+      "Have each specialist explain only what they know"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Build needs before goals and services before placement",
+      "Describe disagreement clearly",
+      "Stop if legally required people or evidence are missing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the mentor mark who influenced each decision",
+      "Correct the final document before use",
+      "Send required notice and assign each follow-up date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-hands-2",
+      "special-education-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-9",
+   "name": "Discipline and the Disability Question",
+   "summary": "Work an invented discipline case and decide when a manifestation review is needed and what it must consider.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the current rule on a change of placement and removals beyond ten school days",
+      "List who must review the evidence and by when",
+      "Distinguish exceptions that need district guidance"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Make a timeline from removals",
+      "Check whether the plan was carried out and whether the conduct was caused by or directly related to the disability",
+      "Write what remains unknown"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Change one fact and find the new result",
+      "Explain services during removal",
+      "Note family notice and disagreement choices"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend the decision path to a mentor without predicting a legal case",
+      "Correct the ten-day calculation",
+      "Name when the district's legal or compliance staff must be called"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-10",
+   "name": "Specially Designed, Not Just Smaller",
+   "summary": "Teach a real caseload with planned changes to content, method or delivery and use progress data to improve one part.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "For each student's need, name the specific change beyond ordinary good teaching",
+      "Check the IEP and service time",
+      "Protect all records"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Model a first example, give supported turns and provide enough practice",
+      "Ask students how the support feels"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Choose a short, repeated check for the skill",
+      "Compare progress with the goal",
+      "Change one part when the agreed rule says so"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show a mentor one graph, lesson and changed step with identities hidden",
+      "Explain why the response was specially designed",
+      "Continue what works"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-070-11",
+   "name": "Evidence at the Difficult Meeting",
+   "summary": "Speak up for one student's need with facts and choices when a school team is about to miss it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Gather current work, observation and family perspective",
+      "Name the need rather than a preferred program",
+      "Ask the student what matters if appropriate"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "State the evidence in under two minutes",
+      "Explain the harm of the missing support",
+      "Offer two workable services and ask what the team thinks"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Check for facts you did not know",
+      "Keep disagreement with ideas, not people",
+      "Explain the family's next steps without pressure"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record what changed and what did not",
+      "Have a mentor assess your respect and use of data",
+      "Follow up on the promised support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 70,
+     "can_dos": [
+      "special-education-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-080-6",
+   "name": "No Student Lost in the Calendar",
+   "summary": "Build and maintain a caseload calendar whose evaluation, IEP and progress dates reconcile with every student record.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "List each legal deadline from official records, not from an old spreadsheet",
+      "Add consent, staffing, interpreter and service dates",
+      "Keep the list in a protected system"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Look for weeks with too many meetings",
+      "Start evaluations early enough for families and specialists",
+      "Plan coverage before therapy or teacher absences occur"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check every date weekly against completed documents",
+      "Record a cause when anything moves",
+      "Ask who will notice an error before the deadline"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have another case manager audit ten records with identities hidden",
+      "Correct every mismatch",
+      "Show on-time action and usable progress reports across the term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 80,
+     "can_dos": [
+      "special-education-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-080-7",
+   "name": "Evidence Before the Program Name",
+   "summary": "Compare two reading or behavior programs for a student who has not responded and defend one adapted choice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "State the skill gap, prior instruction and data",
+      "Rule out programs aimed at a different age or problem",
+      "Write what the student would actually experience"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Read evidence reviews and at least one original study",
+      "Note group size, trained staff, outcome and missing groups",
+      "Separate company claims from independent evidence"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose what must be kept, what can be adapted and what progress will count",
+      "Arrange teacher training and time",
+      "Set a date to stop if it does not help"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend the choice before the team",
+      "Describe the student's preference and one uncertainty",
+      "Have a colleague check that the program matches the measured need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 80,
+     "can_dos": [
+      "special-education-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-080-8",
+   "name": "Draft Under the Red Pencil",
+   "summary": "Test an AI-written goal, report paragraph and lesson against a protected invented record and reject every unsupported claim.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use only the school's approved tool and invented data",
+      "Write the facts you know",
+      "Predict likely errors before opening its answer"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Mark invented history, wrong norms, biased words, illegal decisions and missing family input",
+      "Trace each useful sentence to evidence",
+      "Test its reading level"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Change the goal into observable performance",
+      "Remove private information",
+      "Decide which work should never go to the tool"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give both drafts to a colleague without saying which came first",
+      "Have them check law, accuracy and fairness",
+      "Teach three rejected examples to the staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 80,
+     "can_dos": [
+      "special-education-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-080-9",
+   "name": "A Transition Plan With Its Owner",
+   "summary": "Write a transition plan that connects a student's own adult goals to courses, community practice and services.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Use the student's communication method",
+      "Ask about work, study, home, travel and support",
+      "Meet family members the student wants involved"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Observe tasks and use more than one transition assessment",
+      "Check the current state age rule and the federal rule to begin by age sixteen",
+      "Name strengths that a test missed"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write measurable goals and needed courses",
+      "Invite outside agencies only through the correct consent process",
+      "Assign the next action to a named team role"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the student explain or show what each goal is for",
+      "Change a goal they do not own",
+      "Check progress and services before the next yearly review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 80,
+     "can_dos": [
+      "special-education-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-080-11",
+   "name": "Disagreement With Every Door Open",
+   "summary": "Practice helping a family that rejects a proposed IEP while keeping accurate options and a respectful next step.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use an invented disagreement",
+      "List requests for another meeting, mediation, a state complaint and a due process complaint under current rules",
+      "Get the state's official notice"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Repeat the family's concern before giving an answer",
+      "Ask what evidence they want considered",
+      "Never call refusal unreasonable because it is hard for staff"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Identify what the team can change now, what needs notice and what belongs with a supervisor",
+      "Explain mediation as voluntary",
+      "Arrange an interpreter if needed"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a family representative rate whether each choice was clear",
+      "Let a compliance leader correct the law",
+      "Revise the script for a real meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 80,
+     "can_dos": [
+      "special-education-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-090-6",
+   "name": "Three Staggered Starts",
+   "summary": "Design and run a single-case multiple-baseline study that can show whether one intervention changed three related behaviors.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Get school permission and family consent when required",
+      "Choose behaviors likely to change only when each receives the intervention",
+      "Define measurement and staff training before the first point"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Gather stable baselines without withholding required help",
+      "Begin one intervention at a time",
+      "Collect agreement and fidelity data in every phase"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Show level, trend, spread, delay and overlap without hiding a poor graph",
+      "Consider another event that happened at the same time",
+      "Make a keep, change or stop decision"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent reviewer confirm that changes followed each staggered start",
+      "Explain what one student cannot prove about everyone",
+      "Share findings with the student and family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 90,
+     "can_dos": [
+      "special-education-90-head-1",
+      "special-education-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-090-7",
+   "name": "The Group Result Under Examination",
+   "summary": "Critique a group study and a single-case study of similar interventions and state what each can honestly tell a school.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the question, participants, assignment, missing data and outcomes",
+      "Look for harm and staff burden",
+      "Check whether the authors sold the program they studied"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Explain randomization, a baseline and replication",
+      "Rank the main threats to each study",
+      "Note who was excluded"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Compare your local students with the study samples",
+      "Decide what would need a pilot",
+      "Keep average change separate from one student's result"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Brief two colleagues with neither misleading certainty nor vague doubt",
+      "Answer how the conclusion could be wrong",
+      "Revise your summary for a family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 90,
+     "can_dos": [
+      "special-education-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-090-8",
+   "name": "Lead the Hard Data Review",
+   "summary": "Lead a team that reviews progress for students receiving intensive help and turns weak plans into dated decisions.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Clean the data and hide identities in the presentation",
+      "List missing measures and equipment barriers",
+      "Ask who has seen the student work"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Compare change with the goal, not with another student",
+      "Ask what teaching was actually delivered",
+      "Resist adding services before checking what failed"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Match each question to a new assessment, teaching change or no change",
+      "Name the person and time to review",
+      "Protect a role for the family"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an outside reviewer find a different explanation",
+      "Show three completed follow-ups",
+      "Retire a plan the evidence does not support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 90,
+     "can_dos": [
+      "special-education-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-090-9",
+   "name": "Four Colleagues, One Blind Decision",
+   "summary": "Test your judgment by having colleagues interpret the same hidden student graph before they hear your view.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose an invented graph with an outlier and a possible change in trend",
+      "Include the exact skill and phase labels",
+      "Ask each colleague to write a decision alone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Count matching decisions",
+      "Discuss what information caused the difference",
+      "Do not explain your own favorite answer first"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Reread the measure and missing data",
+      "Change your decision if the evidence warrants it",
+      "Publish the reasons kept and rejected"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat with a fresh graph and a team that includes a family advocate",
+      "Compare the first and second discussions",
+      "Write the rule you now use for outside review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 90,
+     "can_dos": [
+      "special-education-90-heart-1",
+      "special-education-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-090-10",
+   "name": "Reverse Only When It Is Right",
+   "summary": "Choose between three single-case designs for a real intervention question and defend why one could harm the student or answer nothing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write whether the behavior can return to its starting level, whether several skills exist and whether withdrawal is ethical",
+      "Add school and research permission rules"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Plan a reversal, multiple baseline and changing criterion design",
+      "Show measurement before each phase change",
+      "List what a result would not mean"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Select the least harmful design",
+      "Write a stop rule and family explanation",
+      "Test it with a mock data set before asking to run it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let an independent specialist reject one plan",
+      "Repair its confounder or choose another design",
+      "State the final decision without pretending approval has been granted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 90,
+     "can_dos": [
+      "special-education-90-head-1",
+      "special-education-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-6",
+   "name": "A Co-Taught Course by Design",
+   "summary": "Design a year of co-teaching in which students receive specially designed instruction, not merely a second adult in the room.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Combine attendance, progress, inclusion, family views and class observations",
+      "List students whose needs the general lesson leaves out",
+      "Find law and staffing limits"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Choose teaching models by lesson purpose",
+      "Plan what each educator teaches",
+      "Protect weekly planning time and a direct service that remains visible"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Test one unit with observers",
+      "Record access, responses and specially designed teaching",
+      "Change the weakest part before expanding it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run the year and compare measures with a planned comparison",
+      "Have students and families judge access",
+      "Publish unfavorable results and the changes they caused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-head-1",
+      "special-education-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-7",
+   "name": "The Student Board That Sets the Agenda",
+   "summary": "Give students with disabilities a real role in deciding how a transition program is changed for the next year.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Use communication and transport support that people request",
+      "Pay or grant recognition by school rules",
+      "Make clear which decisions the students can actually make"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Have students choose the questions",
+      "Examine work, travel, independence and belonging as separate matters",
+      "Protect minority views when most agree"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change one service, budget choice or measure from the board's decision",
+      "Give a reason whenever leadership cannot do another"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have students check whether staff used their choice",
+      "Compare access and outcomes with the previous year",
+      "Let the board publish its own judgment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-heart-1",
+      "special-education-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-8",
+   "name": "One Complex Case, Held Together",
+   "summary": "Lead an IEP team through a contested case with multiple services and leave a plan every member can carry out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Invite the legally required people and an interpreter if needed",
+      "Sort evidence into current needs, disputed facts and missing data",
+      "Offer the student ways to speak"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Settle shared goals before service arguments",
+      "Name the power differences in the room",
+      "Make decision rights and disagreement routes plain"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Connect each support to a need and staff time",
+      "Test whether schedules can deliver it",
+      "Write notice and review dates without soft promises"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an outside mentor compare evidence, decision and written plan",
+      "Ask the family whether their view was recorded accurately",
+      "Check delivery after thirty school days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-hands-2",
+      "special-education-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-9",
+   "name": "Mentor Through the First Two Years",
+   "summary": "Mentor two new special educators until they can lead a sound meeting and defend a teaching change without you supplying the answer.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Watch each teach and lead",
+      "Ask what they found hardest",
+      "Agree on one skill and a private feedback method"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Think aloud through one decision, then let them make the next",
+      "Observe the whole lesson or meeting",
+      "Return with one evidence-based question"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Connect them with another expert and paperwork help",
+      "Protect time to recover after hard cases",
+      "Invite them to observe your own mistake and repair"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent leader review records and practice near the end of each year",
+      "Ask students and families for permitted feedback",
+      "Let the new teacher coach someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-10",
+   "name": "The Tool Must Earn Its Place",
+   "summary": "Lead a school decision about AI and assistive tools with tests of access, bias, privacy and actual benefit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Name the problem before the tool",
+      "Involve students, families, security staff and educators",
+      "List decisions the tool may never make"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use invented cases across language, disability and race",
+      "Check wrong confidence and access with assistive technology",
+      "Compare the result with a simple non-AI option"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Set human review, record storage, consent and appeal steps",
+      "Train users to stop unsuitable output",
+      "Remove a tool that needs hidden student data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run a small approved trial",
+      "Publish uneven outcomes and complaints after the school checks that no one can be recognized",
+      "Continue only where a planned benefit is real and the people affected agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-hands-3",
+      "special-education-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-special-education-100-11",
+   "name": "When a Program Loses Its Funding",
+   "summary": "Practice a yearlong scenario in which special education services must continue despite a serious loss of staff or money.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Choose an invented school with current legal duties, staffing, caseloads and results",
+      "Remove one resource at a time",
+      "Write who would be harmed first"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Compare schedule, training, partnership and service options",
+      "Keep required services outside the savings list",
+      "Ask students to rank what independence would be lost"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Brief a pretend school board made of a parent, finance leader and specialist",
+      "Answer the unfairness you did not see",
+      "Revise one choice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show a plan with service hours and trigger points",
+      "Have a legal expert identify an impossible promise",
+      "Repair it and explain the ethical line you would not cross"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "special-education",
+     "rung": 100,
+     "can_dos": [
+      "special-education-100-head-1",
+      "special-education-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

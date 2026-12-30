@@ -1,0 +1,888 @@
+{
+ "ladder": "logic-puzzles",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-logic-puzzles-first-grids-1",
+   "name": "Four to Six Grid Climb",
+   "summary": "The learner learns the rules of a number-placement grid, solves four-by-four grids in pencil until they come easily, then climbs to six-by-six. They finish by solving a fresh six-by-six without guessing and checking it against every rule in front of a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules on four-by-four",
+     "do": [
+      "Get beginner grids from a library puzzle book or a free printable set",
+      "Say the rule out loud: each number once in every row, every column and every box",
+      "Solve three four-by-four grids in pencil, writing a number only when you are sure"
+     ]
+    },
+    {
+     "name": "Step up to six-by-six",
+     "do": [
+      "Look at a six-by-six grid and say what has changed in the rules and what has not",
+      "Solve three six-by-six grids in pencil without guessing",
+      "Check each finished grid row by row, column by column and box by box"
+     ]
+    },
+    {
+     "name": "Solve one in front of someone",
+     "do": [
+      "State the rules to a grown-up before you start a fresh six-by-six",
+      "Solve it while they watch, with no guesses",
+      "Show them your check of every row, column and box"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "first-grids",
+     "can_dos": [
+      "logic-puzzles-1-hands-1",
+      "logic-puzzles-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-first-grids-3",
+   "name": "Hidden Picture Grid Wall",
+   "summary": "The learner learns to read the clue numbers of a small picture-logic grid and solves four of them, marking the cells that must stay empty as well as the shaded ones. The four finished pictures are mounted as a wall display with a rules card the learner wrote.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the clue numbers",
+     "do": [
+      "Get small picture-logic grids, five-by-five to start, from a library puzzle book or a free printable set",
+      "Work out with a grown-up what the clue numbers mean: the runs of shaded cells in that row or column, in order",
+      "Choose your mark for a cell you know is empty, such as a dot or a small cross"
+     ]
+    },
+    {
+     "name": "Solve four grids",
+     "do": [
+      "Solve four small picture grids in pencil",
+      "Mark every cell you know is empty as soon as you know it",
+      "Check each finished grid against every row clue and every column clue"
+     ]
+    },
+    {
+     "name": "Mount the wall and explain it",
+     "do": [
+      "Color the shaded cells and mount the four pictures on a poster",
+      "Write a rules card for the poster in your own words",
+      "Use one picture to show a grown-up how a clue told you where an empty cell had to be"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "first-grids",
+     "can_dos": [
+      "logic-puzzles-1-hands-2",
+      "logic-puzzles-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-first-grids-4",
+   "name": "The Eraser Pact",
+   "summary": "For a season the learner solves a few small grids each week under one pact: pencil only, a tick beside every sure step, and when a grid goes wrong, rub out back to the last tick and carry on. No guessing to the end and no peeking at the answer; the logbook counts rescues, not mistakes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Write the pact on the first page of a logbook: pencil only, tick every sure step, rub back to the last tick, no peeking",
+      "Clip or fold the answer pages of your puzzle book shut",
+      "Choose three puzzle days a week and mark them on the calendar"
+     ]
+    },
+    {
+     "name": "Solve and rescue through the season",
+     "do": [
+      "Solve a four-by-four or six-by-six grid on each puzzle day",
+      "Put a small tick beside each number you are sure of as you write it",
+      "When a grid goes wrong, rub out back to your last tick and carry on from there",
+      "Write a line in the logbook for each grid: solved clean, or rescued"
+     ]
+    },
+    {
+     "name": "Show a rescue",
+     "do": [
+      "Count your rescues for the season and tell your family the number",
+      "Show a grown-up one rescued grid and where you rubbed back to",
+      "Tell them what you used to do when a puzzle went wrong and what you do now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "first-grids",
+     "can_dos": [
+      "logic-puzzles-1-heart-1",
+      "logic-puzzles-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-1",
+   "name": "The Solver's Commentary",
+   "summary": "The learner solves a nine-by-nine number grid using pencil marks and writes a short step-by-step booklet about its hardest stretch, with small grid drawings. Another solver follows the booklet to get through the same stretch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Solve it with pencil marks",
+     "do": [
+      "Choose a nine-by-nine grid of medium difficulty from a library puzzle book",
+      "Make a clean copy of the starting grid and keep it for later",
+      "Solve it using small pencil marks for the possible values in a cell",
+      "Put a star in the margin where you got stuck longest"
+     ]
+    },
+    {
+     "name": "Write the commentary",
+     "do": [
+      "Draw the grid as it looked at the start of the hardest stretch",
+      "Write each step as one sentence: which cell, which value and the reason",
+      "Add a small drawing wherever a step is hard to picture"
+     ]
+    },
+    {
+     "name": "Test it on another solver",
+     "do": [
+      "Give another solver the grid drawn at the start of the stretch, and your booklet",
+      "Watch quietly while they follow your steps",
+      "Rewrite any step they could not follow and show a grown-up the before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-2",
+   "name": "Three Technique Field Notes",
+   "summary": "The learner learns three named deduction techniques: the only place left for a value, the only value left for a cell, and the pair of cells that share the same two possible values. They collect a real example of each from puzzles they solve and explain all three on a grid to a mentor.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the three techniques",
+     "do": [
+      "Read how each technique works in a library puzzle book and give each a name you will remember",
+      "Try each one on a worked example",
+      "Say in your own words why a pair of cells holding the same two values keeps those values out of the rest of the row, column or box"
+     ]
+    },
+    {
+     "name": "Hunt real examples",
+     "do": [
+      "Solve nine-by-nine grids with pencil marks until you have used each technique at least twice",
+      "Each time, copy the part of the grid that mattered into a notebook",
+      "Label the note with the technique's name and one sentence of why it worked"
+     ]
+    },
+    {
+     "name": "Explain all three",
+     "do": [
+      "Pick your clearest field note for each technique",
+      "Explain each one to a grown-up or another solver, pointing at the cells as you go",
+      "Find and name one of the techniques in a fresh grid while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-head-1"
+     ]
+    },
+    {
+     "ladder": "logic-puzzles",
+     "rung": "first-grids",
+     "can_dos": [
+      "logic-puzzles-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-3",
+   "name": "First Wrong Step Hunt",
+   "summary": "A family weekend game: each player half-solves a grid in steps numbered in the order they were made, plants one wrong step, and passes it on. The learner hunts down the first wrong step in each grid handed to them and says which rule it broke.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the grids",
+     "do": [
+      "Print or copy the same six-by-six or nine-by-nine grid for each player",
+      "Show everyone how to write a small step number beside each value they add"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plant and swap",
+     "do": [
+      "Each player solves about half of their grid, numbering every step",
+      "Each player adds one wrong value somewhere in the middle, then two or three more steps that follow from it",
+      "Write the planted step's number on a folded slip of paper, then swap grids"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt the first wrong step",
+     "do": [
+      "Check the grid you were handed step by step until you find a place where a rule is broken",
+      "Trace back to the first wrong step, not just the place where the trouble showed up",
+      "Say which rule that step broke, then unfold the slip to see if you were right",
+      "Do the same on a grid of your own that went wrong this week and show a grown-up the step you found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-logic-grids-and-if-then-1",
+   "name": "Clue Ledger Logic Grids",
+   "summary": "The learner solves three logic grid puzzles from written clues and keeps a clue ledger beside each grid, so every yes and every no has the number of the clue that gave it. At the end a mentor points at any mark and the learner names the clue and the reasoning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the grid",
+     "do": [
+      "Get three logic grid puzzles from a library puzzle book or a free printable set, easiest first",
+      "Draw the grid for the first one with every category along the top and side",
+      "Number the clues and agree your marks: a cross for no, a dot or circle for yes"
+     ]
+    },
+    {
+     "name": "Solve with a ledger",
+     "do": [
+      "Write a ledger line for each mark: the cell, yes or no, and the clue number",
+      "When one yes rules out the rest of its row and column, write which yes did it",
+      "Solve all three puzzles without guessing"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Hand a mentor one finished grid and its ledger",
+      "Let them point at any three marks and name the clue behind each one",
+      "Explain one mark that needed two clues together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "logic-grids-and-if-then",
+     "can_dos": [
+      "logic-puzzles-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-logic-grids-and-if-then-2",
+   "name": "Truth Table Wall Chart",
+   "summary": "The learner builds truth tables for not, and, or and if-then on a wall chart, then uses the if-then table to show when \"if it rains, the game is off\" is false. They finish by explaining to a mentor why the backwards version and the flipped-and-negated version do or do not mean the same thing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the tables",
+     "do": [
+      "Draw a table with every true and false mix for two statements, P and Q",
+      "Fill in the columns for not P, P and Q, P or Q",
+      "Fill in if P then Q, and circle the one row where it is false"
+     ]
+    },
+    {
+     "name": "Test an everyday rule",
+     "do": [
+      "Write \"if it rains, the game is off\" as P and Q",
+      "Say which of the four days would make the rule a lie: rain and game on, rain and game off, dry and game on, dry and game off",
+      "Write one more if-then rule from home and find the row that breaks it"
+     ]
+    },
+    {
+     "name": "Explain it to a mentor",
+     "do": [
+      "Write the backwards version, if Q then P, and the flipped version, if not Q then not P",
+      "Show with the table which one always agrees with the rule",
+      "Explain both to a mentor with an everyday example of each, and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "logic-grids-and-if-then",
+     "can_dos": [
+      "logic-puzzles-3-head-1",
+      "logic-puzzles-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-logic-grids-and-if-then-3",
+   "name": "Backwards Rule Notebook",
+   "summary": "For a few weeks the learner carries a notebook and collects if-then claims from signs, adverts, game rules and everyday talk, checking each one for a missing case or an if-then read backwards. At the end they have a notebook of caught claims and one calm, polite conversation about a real one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Write the four forms on the first page: if P then Q, if Q then P, if not P then not Q, if not Q then not P",
+      "Mark which one always means the same as the first",
+      "Choose four days a week to collect a claim"
+     ]
+    },
+    {
+     "name": "Collect and check",
+     "do": [
+      "Copy one if-then claim each collecting day from a sign, an advert, a game rule or something said at home",
+      "Write the claim as if P then Q",
+      "Note whether anyone read it backwards or left a case out, and what the missing case is"
+     ]
+    },
+    {
+     "name": "Point one out politely",
+     "do": [
+      "Pick the clearest catch from the notebook",
+      "Practice a kind way to say it, such as \"I think that rule leaves out one case\"",
+      "Talk it through with a grown-up, or with the family member or friend it came from, and write down how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "logic-grids-and-if-then",
+     "can_dos": [
+      "logic-puzzles-3-heart-1",
+      "logic-puzzles-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-logic-grids-and-if-then-4",
+   "name": "Truth Teller Family Night",
+   "summary": "The learner solves truth-teller and liar puzzles by testing every case in a table, then turns one into a family game where relatives play the islanders and read out their statements. At the end the learner shows on a case table that only one answer fits every statement.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Solve with case tables",
+     "do": [
+      "Read the rules of truth-teller and liar puzzles from a library puzzle book",
+      "For a two-person puzzle, list all four cases in a table: both truthful, both lying, and the two mixes",
+      "Cross out each case that makes a statement break the rules, and solve three puzzles this way"
+     ]
+    },
+    {
+     "name": "Stage a family round",
+     "do": [
+      "Write each player's statement on a card for a three-person puzzle",
+      "Each player reads their card aloud in character",
+      "Everyone else tries to solve it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the table",
+     "do": [
+      "Draw the case table for the family puzzle with all eight cases",
+      "Cross out each case and say which statement it breaks",
+      "Show that exactly one case is left, and answer any challenge from the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "logic-grids-and-if-then",
+     "can_dos": [
+      "logic-puzzles-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-logic-grids-and-if-then-5",
+   "name": "Clear Rules for a Game",
+   "summary": "The learner takes the rules sheet of a game their family, class or club plays, checks every if-then rule for missing cases and backwards readings, and writes a clearer version with a small truth table for the trickiest rule. At the end the group's leader or the family has a fixed rules sheet and the learner has explained each change politely.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the gaps",
+     "do": [
+      "With the leader's or a parent's agreement, choose a game whose rules cause arguments",
+      "Write each rule that has an if or an unless as if P then Q",
+      "For each rule, list the cases it does not cover"
+     ]
+    },
+    {
+     "name": "Rewrite the sheet",
+     "do": [
+      "Rewrite each unclear rule so every case has an answer",
+      "Make a small truth table for the trickiest rule to show when it is broken",
+      "Keep the old wording beside the new so people can compare"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the new sheet to the leader or the family at the group's meeting or at home",
+      "Explain each change in a sentence, without saying anyone was wrong",
+      "Play one round with the new rules and note any case still missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "logic-grids-and-if-then",
+     "can_dos": [
+      "logic-puzzles-3-heart-1",
+      "logic-puzzles-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-6",
+   "name": "If This Were a Three",
+   "summary": "Write four clean proofs by contradiction from real puzzle positions, each short enough to fit on a card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the spots",
+     "do": [
+      "Solve until you are stuck at a cell with two candidates",
+      "Copy the grid before you test one"
+     ]
+    },
+    {
+     "name": "Suppose",
+     "do": [
+      "Write \"if this cell were...\" and follow only forced steps",
+      "Stop at the first row, column or box that cannot be completed"
+     ]
+    },
+    {
+     "name": "Write the card",
+     "do": [
+      "Give the supposition, the chain and the broken rule in at most four lines",
+      "Add cell addresses such as row 4, column 7"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have someone follow the card on the grid",
+      "Cut any step they did not need and add the one they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-head-2",
+      "logic-puzzles-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-7",
+   "name": "Naked Pairs at the Doctor's Desk",
+   "summary": "Diagnose six stuck grids for a mentor by naming the one technique that frees each and pointing to its cells.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather patients",
+     "do": [
+      "Print six nine-by-nine grids part solved",
+      "Include two that need a pair, two a hidden single and two a naked single"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Write every candidate in pencil",
+      "Look for the only place, the only value and two cells that share the same two values"
+     ]
+    },
+    {
+     "name": "Prescribe",
+     "do": [
+      "Name the technique, the cells and what it removes",
+      "Then make the move and see whether the grid runs"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Tell the mentor why a pair clears its row but not a different one",
+      "Let them point to a false pair and refuse it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-head-1",
+      "logic-puzzles-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-explaining-deductions-8",
+   "name": "Two Roads Through One Grid",
+   "summary": "Solve the same puzzle as a partner in separate rooms, then trace each other's route and find what was clever in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Solve apart",
+     "do": [
+      "Number each entry in the order you make it",
+      "Note where you slowed down"
+     ]
+    },
+    {
+     "name": "Swap papers",
+     "do": [
+      "Follow the partner's numbers on a blank grid",
+      "Mark the first place your routes part"
+     ]
+    },
+    {
+     "name": "Praise exactly",
+     "do": [
+      "Name the deduction they saw earlier or more simply than you",
+      "Say what clue led there"
+     ]
+    },
+    {
+     "name": "Check for luck",
+     "do": [
+      "Look for any entry that was right but not yet proven",
+      "Write together the shortest path that uses both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "explaining-deductions",
+     "can_dos": [
+      "logic-puzzles-2-heart-1",
+      "logic-puzzles-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-6",
+   "name": "Take One Clue Away",
+   "summary": "Show on a small grid exactly how a puzzle with one answer becomes a puzzle with two.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start full",
+     "do": [
+      "Fill a four-by-four number grid with one to four in each row, column and box",
+      "Remove clues one at a time"
+     ]
+    },
+    {
+     "name": "Check each time",
+     "do": [
+      "Solve from the clues left and write down every completed grid that fits",
+      "Stop when a second one appears"
+     ]
+    },
+    {
+     "name": "Find the swap",
+     "do": [
+      "Color the cells that differ between the two answers",
+      "See that they trade values in a closed loop"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Put back one clue inside the loop and show the puzzle is single again",
+      "Tell someone why a clue outside it would not help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-7",
+   "name": "Forced All the Way Down",
+   "summary": "Make an original grid-deduction puzzle and prove it with a written path in which no step is a guess.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the answer first",
+     "do": [
+      "Choose five people, places and things and write the finished table",
+      "Keep it sealed"
+     ]
+    },
+    {
+     "name": "Write clues",
+     "do": [
+      "Mix direct, either-or, order and \"not\" clues",
+      "Aim for each to do work with another"
+     ]
+    },
+    {
+     "name": "Solve it as a stranger",
+     "do": [
+      "Begin with a blank grid the next day",
+      "Write each step with the clue numbers it uses"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Remove any clue your path never used and solve again",
+      "Stop when taking away one more gives two answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-8",
+   "name": "Hardest Step Ladder",
+   "summary": "Rank five puzzles by the hardest deduction each one needs and defend the order against someone who ranked by size.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set your scale",
+     "do": [
+      "Order the techniques you know from single candidates to contradiction chains",
+      "Give each a level"
+     ]
+    },
+    {
+     "name": "Solve all five",
+     "do": [
+      "Note the highest level you needed in each and how many times",
+      "Include one big easy grid and one small vicious one"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Put them in order with one sentence each",
+      "Predict the solving time of a friend for the first and last"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Time that friend and compare",
+      "Change the scale if one step was harder than you thought"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-9",
+   "name": "Test Solver Silence",
+   "summary": "Watch at least three people solve your puzzle without helping and let their notes decide what gets repaired.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Print it with rules, one worked example and space for notes",
+      "Ask them to write the time at every sticking point"
+     ]
+    },
+    {
+     "name": "Sit still",
+     "do": [
+      "Watch where the pencil stops, erases or guesses",
+      "Answer nothing but questions about the rules"
+     ]
+    },
+    {
+     "name": "Sort the faults",
+     "do": [
+      "Mark each as unclear rule, second solution, too hard a step or dull stretch",
+      "Run a solver program to count solutions if you have one"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Change one thing and give it to a fresh person",
+      "Keep each version with its number and the reason it changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-10",
+   "name": "Eight-Page Puzzle Booklet",
+   "summary": "Edit and print a small booklet of your own puzzles for a club, class or waiting room, in order of difficulty and with solutions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Gather eight of your own tested puzzles in at least two known types",
+      "Cut the one that is only a copy of another"
+     ]
+    },
+    {
+     "name": "Order them",
+     "do": [
+      "Rank by hardest deduction and put an easy one first and after each hard one",
+      "Label the levels"
+     ]
+    },
+    {
+     "name": "Proof",
+     "do": [
+      "Have someone solve from the printed page, not your file",
+      "Check every clue number, grid line and solution"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Name the type's origin where you can find it and any puzzle that gave you an idea",
+      "Deliver copies and ask for errors in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-hands-1",
+      "logic-puzzles-4-head-2",
+      "logic-puzzles-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-logic-puzzles-making-puzzles-11",
+   "name": "Puzzle Hour at the Library",
+   "summary": "Host an hour where visitors solve your original puzzle on a poster and teach you what is wrong with it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Agree the time, table and adult in charge with the librarian",
+      "Go together and stay nearby"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make it big",
+     "do": [
+      "Draw the grid large enough to read from across a table",
+      "Bring small copies for shy solvers"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Let people write one entry only if they can say why",
+      "Leave a wrong entry for the group to find"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "List where groups stuck and which clue they misread",
+      "Fix the puzzle and send the library the better version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "logic-puzzles",
+     "rung": "making-puzzles",
+     "can_dos": [
+      "logic-puzzles-4-hands-2",
+      "logic-puzzles-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "ladder": "equestrian",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-equestrian-080-6",
+   "name": "True Cost of One Stall",
+   "summary": "You find what one boarded horse costs per month to the dollar and set board, lesson and training fees that keep the barn alive.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Weigh hay and bedding used",
+      "Add labor minutes, repairs, manure removal, insurance, land and equipment wear"
+     ]
+    },
+    {
+     "name": "Allocate",
+     "do": [
+      "Split shared costs by stall, ride or hour with a stated rule",
+      "Separate what each service earns"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the budget with three empty stalls and hay up by a third",
+      "Find the break-even number of horses"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have an accountant check it",
+      "Write how the change will be told to clients"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-080-7",
+   "name": "Biosecurity Before the Next Outbreak",
+   "summary": "You write a disease control plan with your veterinarian and test it on paper with a made-up fever case after a show.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw horse groups, shared water, tools, hands and trailers",
+      "Find where one sick horse would touch all the others"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Fix the vet's isolation period for new arrivals, twice-a-day temperatures, separate gear and who enters last",
+      "Write the temperature at which the vet is called"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Release the case facts an hour apart",
+      "Make staff decide on isolation, calls, visitors and records"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Put boots, bins and signs where the drill failed",
+      "Ask the vet to sign the plan and set its review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-head-1",
+      "equestrian-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-080-8",
+   "name": "Two Seats, One Horse Sense",
+   "summary": "You build a cross-discipline coaching syllabus that takes one skill to advanced level in two seats and have a specialist in each assess it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a skill such as collection, straightness or adjustability",
+      "Trace it through dressage, jumping, reining or ranch work"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write exercises, common faults and measures for each seat",
+      "Mark where a cue means something different"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Try the unmounted and video parts with advanced riders from both",
+      "Note where words got in the way"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Have both specialists judge content against BHS Stage 4 or CHA Master Instructor standards",
+      "Rewrite the weaker half"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-080-9",
+   "name": "Whole Barn Health Round",
+   "summary": "You lead a monthly herd review with staff, veterinarian and farrier records and show that small problems are found sooner.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give each horse one line for condition score, weight, hooves, teeth, vaccines, egg counts, work and worry",
+      "Agree who fills in each part and by which day"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Take the five horses that changed most",
+      "Decide one action, owner and date for each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "See whether last month's actions happened and worked",
+      "Look for a pattern by field, feed or saddle"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Chart days from first sign to first call over a year",
+      "Share it with owners in plain words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-080-10",
+   "name": "Liability Papers Plain Language Review",
+   "summary": "You bring a stable's contracts, releases, insurance and warning signs together and take a list of gaps to a lawyer and an insurer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find boarding, lease, training and lesson agreements, the policy and your state's equine activity statute",
+      "Put them in date order and mark what has expired"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check required warning words and sign size",
+      "Match what the barn really does with what the policy covers"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Write ten what-ifs, such as a volunteer hurt while leading",
+      "Take them to the professionals and do not guess at law"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Put approved papers into use",
+      "Train staff on what they may never promise a client"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-080-11",
+   "name": "Instructor in the Middle",
+   "summary": "You mentor a junior instructor or barn lead through a season of observed lessons and set the standard they will hold others to.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Observe",
+     "do": [
+      "Watch three lessons without speaking",
+      "Score safety, eye, clarity, horse use and warmth"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Choose one aim at a time",
+      "Let them review film before you give your view"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have them plan, teach and debrief an unmounted day alone",
+      "Then let them coach someone newer while you watch"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write the welfare and safety standard together",
+      "Check whether staff follow it on a day you are absent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 80,
+     "can_dos": [
+      "equestrian-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-6",
+   "name": "Journal Club at the Barn",
+   "summary": "You run a monthly reading group on equitation science and change one training practice when the evidence earns it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick papers on nosebands, turnout, learning theory or rider weight",
+      "Mix one with a result you dislike"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Find sample size, control, blinding, breed and level",
+      "Say which horses it does not speak for"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try one low-risk change with a measure and a date",
+      "Keep a horse or period for comparison"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep, drop or test again",
+      "Post what changed and why for every rider"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-7",
+   "name": "Overrule the Dashboard",
+   "summary": "You run fitness and gait data across a string of horses and document each time you followed it, questioned it or overruled it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Collect six weeks per horse at rest and in standard work",
+      "Set limits from each horse's own spread, not a group average"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Write your eye's judgment before opening the data",
+      "Record the decision when the two conflict"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look at soundness, performance and vet findings weeks later",
+      "Count false alarms and misses"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show riders three cases where the horse was right",
+      "Drop any measure that never changed a decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-8",
+   "name": "Upper Level Test Breakdown",
+   "summary": "You analyze a national upper-level test, course or pattern movement by movement and build the training route to it for one real pair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break down",
+     "do": [
+      "List what each movement demands in strength, balance and understanding",
+      "Use published score sheets to find where points are lost"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Compare the pair's recent film and results",
+      "Separate horse, rider and partnership gaps"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Lay out two years with entry tests for each stage",
+      "Include the results that would mean staying lower"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take it to a senior judge or national coach",
+      "Revise and set the first three checks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-9",
+   "name": "Coach the Coaches Clinic",
+   "summary": "You run a two-day clinic for working instructors where they coach, get watched and leave with one changed habit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Collect a problem and short film from each coach with riders' permission",
+      "Group them by coaching skill, not discipline"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have each coach teach a short unmounted or video segment",
+      "Train observers to describe before they judge"
+     ]
+    },
+    {
+     "name": "Focus",
+     "do": [
+      "Work on questions, timing and feedback",
+      "Limit each person to one change"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Watch new film after six weeks",
+      "Tell the group what lasted and what faded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-10",
+   "name": "Welfare Standard Under Challenge",
+   "summary": "You draft a welfare rule for your discipline, test it against evidence and rivals, and take it to the people who can adopt it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose one problem, such as noseband tightness or horses worked while sore",
+      "Write a rule that a steward can measure"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Collect studies, rule texts from other bodies and the view of riders who will object",
+      "Try the measure on photos and willing barns"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Remove words like excessive",
+      "Work out cost, training and appeals"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Take it to the rules group",
+      "Record the vote or the changes asked for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-heart-1",
+      "equestrian-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-equestrian-090-11",
+   "name": "National Level Debrief Room",
+   "summary": "You watch a full national-level class with two peers and rank the training behind the rides rather than the ribbons.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get the start list, judging criteria and test or course",
+      "Choose three signs of sound training, such as steady rhythm and quiet mouth"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Judge ten rides without talking",
+      "Note recovery, tension, straightness and rider influence"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your order beside the official one",
+      "Explain the two largest gaps without excuses for either side"
+     ]
+    },
+    {
+     "name": "Take home",
+     "do": [
+      "Write one exercise and one warning for your own horses",
+      "Check after a month whether you used them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "equestrian",
+     "rung": 90,
+     "can_dos": [
+      "equestrian-90-hands-1",
+      "equestrian-90-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

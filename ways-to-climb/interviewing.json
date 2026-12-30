@@ -1,0 +1,295 @@
+{
+ "ladder": "interviewing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-interviewing-good-questions-1",
+   "name": "The Question Sorting Game",
+   "summary": "In one weekend the learner writes a deck of question cards, sorts them into open, yes-or-no and leading, and tries each kind on the family to hear how different the answers are. At the end there is a sorted deck and a child who can show how a leading question puts words in someone's mouth.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and sort the deck",
+     "do": [
+      "Write fifteen questions about one topic, such as pets or holidays, one on each card",
+      "Sort the cards into three piles: open, yes-or-no, and leading (a question that hints at the answer you want)",
+      "Rewrite three yes-or-no cards so they become open questions"
+     ]
+    },
+    {
+     "name": "Try them on real people",
+     "do": [
+      "Ask one family member five yes-or-no cards and count how many words you get back",
+      "Ask the same person five open cards and count the words again",
+      "When an answer is short or surprising, ask a follow-up such as 'What happened next' or 'Why was that'"
+     ]
+    },
+    {
+     "name": "Show what you found",
+     "do": [
+      "Ask someone one leading card and its fair version, and notice how the answers differ",
+      "Explain to the family, with that pair of cards, why a leading question can put words in a person's mouth",
+      "Deal five mixed cards to a parent and name which kind each one is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "good-questions",
+     "can_dos": [
+      "interviewing-1-head-1",
+      "interviewing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-good-questions-2",
+   "name": "One Page Profile",
+   "summary": "The learner interviews a relative, or a family friend with a parent there, about one thing, such as their first job or a game they played when they were small, and takes notes. At the end there is a one-page profile with a drawing or photo and one exact quote, read back to the person it is about.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose a relative you know, or a family friend your parent will sit in with, and one topic to ask them about",
+      "Write six open questions that start with words like how, what or tell me about",
+      "Ask the person for twenty minutes of their time and tell them what the interview is for"
+     ]
+    },
+    {
+     "name": "Do the interview",
+     "do": [
+      "Ask your questions one at a time and listen to each whole answer without cutting in",
+      "Write down key words as they talk, not every word",
+      "Pick one sentence you like, ask them to say it again slowly, and write it exactly",
+      "Thank them before you leave"
+     ]
+    },
+    {
+     "name": "Make the page",
+     "do": [
+      "Turn your notes into a one-page profile with a picture and the exact quote in speech marks",
+      "Read the page aloud to the person and ask if you got anything wrong",
+      "Fix what they point out and give them a copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "good-questions",
+     "can_dos": [
+      "interviewing-1-hands-1",
+      "interviewing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-experts-and-officials-1",
+   "name": "Ground Rules Card",
+   "summary": "The learner makes a pocket card explaining on the record, on background and off the record, and practices agreeing terms at the start of a pretend interview with a parent. At the end the learner can explain each term and what they would say if someone asked to go off the record.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read how a newsroom defines on the record, background and off the record",
+      "Write each one in your own words with an example"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Make a pocket card with the three terms",
+      "Add the line you will use to agree terms before an interview starts"
+     ]
+    },
+    {
+     "name": "Role-play",
+     "do": [
+      "Have a parent play a source who asks to go off the record halfway through",
+      "Practice what you say and how you note it",
+      "Explain the card to the parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "experts-and-officials",
+     "can_dos": [
+      "interviewing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-experts-and-officials-2",
+   "name": "Ask an Expert",
+   "summary": "The learner interviews an expert, such as a scientist, a nurse or an engineer, for a school or club project, in person at a public place or workplace with a parent, or on a video call a parent or teacher joins. At the end there is a write-up where every technical term is explained in plain words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Ask a parent or teacher to find and contact an expert for your topic; all contact goes through them",
+      "Agree the place or call, with your adult there"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Read up on the topic and list the terms you do not understand",
+      "Write questions, including one follow-up for an answer that avoids the question"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Say who you are, what the interview is for and how it will be used, and agree the terms",
+      "Ask the expert to explain each technical term in plain words",
+      "If an answer slides past the question, ask again politely"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Write up the interview with each term explained",
+      "Send it to the expert through your adult to check facts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "experts-and-officials",
+     "can_dos": [
+      "interviewing-3-hands-1",
+      "interviewing-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-experts-and-officials-3",
+   "name": "Three Accounts of One Day",
+   "summary": "The learner interviews three people about the same event, such as a big storm, a school change or a family move, and compares their accounts side by side. The people are relatives or are arranged by a parent or teacher who is there. At the end there is a chart of where the accounts agree and differ, and a short piece that says so fairly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Pick an event that at least three people you can reach remember",
+      "Agree the three people with your parent; anyone outside the family is arranged by your adult, who sits in"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask each person the same core questions and one follow-up",
+      "Write down exact quotes and the details each one gives"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make a chart of what all three agree on and where they differ",
+      "Write a short piece that reports the differences fairly without deciding who is lying",
+      "Show it to your parent and each person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "experts-and-officials",
+     "can_dos": [
+      "interviewing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-experts-and-officials-4",
+   "name": "Student Paper Official Interview",
+   "summary": "As a reporter for a school or student newspaper, the learner interviews a local official, such as a parks manager or a member of the town board, by phone or video arranged by the paper's adviser, who is in the room. At the end the paper runs the story with the terms of the interview kept.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pitch it",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pitch a story to the paper's adviser that needs an official's answer",
+      "Let the adviser contact the official's office and set the call"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "With the adviser in the room, say who you are and what the story is for",
+      "Agree on the record before you start, and get a clear yes to record",
+      "Press politely when an answer avoids the question"
+     ]
+    },
+    {
+     "name": "File",
+     "do": [
+      "Write the story, check every quote against the recording, and keep the agreed terms",
+      "Hand it to the adviser, who decides on publishing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "experts-and-officials",
+     "can_dos": [
+      "interviewing-3-hands-1",
+      "interviewing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interviewing-experts-and-officials-5",
+   "name": "Be Upfront Every Time",
+   "summary": "Across several interviews, the learner opens every one by saying who they are, what the interview is for and how it will be used, and tells young or nervous people plainly that their words may be published and stay online. At the end a parent or adviser who heard the openings signs off.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Write a short opening: your name, what the piece is for, where it will appear, and how long it may stay online",
+      "Add a line for younger or nervous people saying their words may be kept online"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Use it at the start of at least three interviews, with your parent or adviser present for anyone outside the family",
+      "Answer the person's questions about the piece before you start. If they are under 18, have your parent or adviser get a yes from that person's own parent first, and again before anything is published"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Ask each person if anything about the piece surprised them",
+      "Ask your parent or adviser to sign off once they have heard you open three times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interviewing",
+     "rung": "experts-and-officials",
+     "can_dos": [
+      "interviewing-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

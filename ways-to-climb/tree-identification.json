@@ -1,0 +1,419 @@
+{
+ "ladder": "tree-identification",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tree-identification-local-trees-native-and-invasive-5",
+   "name": "Key It Out",
+   "summary": "The learner names an unknown tree by following a key step by step.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and follow",
+     "do": [
+      "With an adult who knows the plants to avoid, find a tree away from roads and water with leaves or twigs you can reach from the ground",
+      "Look before you touch and taste nothing",
+      "Write each choice and clue"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with a guide",
+      "Go back to any step you guessed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "local-trees-native-and-invasive",
+     "can_dos": [
+      "tree-identification-4-hands-2",
+      "tree-identification-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-first-trees-3",
+   "name": "Our Block Tree Map",
+   "summary": "The learner learns the names of several common trees on their own street, schoolyard or nearby park and draws a simple map showing where each one stands and the feature that gives it away. Copies go to neighbors or classmates, and the learner leads a short tree walk using the map.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet the trees",
+     "do": [
+      "Walk your street, schoolyard or a nearby park with a grown-up, who checks for poison ivy before you touch any tree or leaf, and choose five trees",
+      "Use a library book about local trees, or go with a grown-up to ask a neighbor who knows trees, to find each name",
+      "For each tree write the one feature that gave it away, such as the leaf shape, the needles, the bark or the seeds"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw the street or park on one page and mark where each of the five trees stands",
+      "Beside each tree write its name and draw its giveaway feature",
+      "Add a small box with the rule: enjoy the trees, pick up only fallen leaves, never break branches"
+     ]
+    },
+    {
+     "name": "Share it and lead the walk",
+     "do": [
+      "Make copies and, with a grown-up, give them to at least three neighbors, classmates or relatives",
+      "With a grown-up along, lead your family or a friend along the map, staying on the sidewalk, and name each tree without looking at your notes",
+      "At each tree, point to the feature that gave it away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "first-trees",
+     "can_dos": [
+      "tree-identification-1-hands-2",
+      "tree-identification-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-first-trees-4",
+   "name": "Green All Winter Watch",
+   "summary": "The family picks one broadleaf tree and one conifer near home and visits both every two weeks from the end of summer into the cold season, or across the dry season where winters are mild. The learner draws each visit and ends with a two-tree picture strip that shows what changed and what stayed green.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick the pair",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find one broadleaf tree and one tree with needles or scales that you can both walk to easily",
+      "Look closely at a fallen leaf and a fallen needle and say how they are different",
+      "Put a visit day on the family calendar every two weeks"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the visits",
+     "do": [
+      "On each visit, draw both trees side by side and write the date",
+      "Color in what you really see: leaf color, bare twigs, green needles, cones",
+      "Keep every drawing in order in one folder"
+     ]
+    },
+    {
+     "name": "Tell the story of two trees",
+     "do": [
+      "Lay the drawings in a row to make one picture strip for each tree",
+      "Show the strips to someone outside the family and explain which tree is a broadleaf and which is a conifer",
+      "Explain what most broadleaf trees do in places with cold winters and what most conifers do instead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "first-trees",
+     "can_dos": [
+      "tree-identification-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-keys-and-winter-twigs-1",
+   "name": "Winter Twig Board",
+   "summary": "In the cold season the learner gathers fallen twigs from under five local trees, finds the end bud, side buds, bud scales, leaf scars and bundle scars on each with a hand lens, and mounts them on a labeled board. At the end the board shows which twigs have opposite buds and the learner can name each tree from its twig.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather fallen twigs",
+     "do": [
+      "Check the place's rules first with your grown-up: ask the owner on private land, and take nothing where collecting is not allowed",
+      "With your grown-up, pick up only fallen twigs from under five trees. Leave every vine and any twig you two can't name, because bare poison ivy, poison oak and poison sumac can still cause a rash",
+      "Write down which tree each twig fell from"
+     ]
+    },
+    {
+     "name": "Find the parts",
+     "do": [
+      "With a hand lens, find the end bud, the side buds and the bud scales on each twig",
+      "Find a leaf scar and count the tiny bundle scars inside it",
+      "Look at the broken end of one twig and describe the pith in the middle"
+     ]
+    },
+    {
+     "name": "Mount and name",
+     "do": [
+      "Tape each twig to stiff card and label its parts with small arrows",
+      "Mark which twigs have buds in pairs across from each other and which have them one at a time",
+      "With your grown-up along, show the board to someone who knows trees, name each tree from its twig, and name the common trees near you with opposite branching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "keys-and-winter-twigs",
+     "can_dos": [
+      "tree-identification-3-head-2",
+      "tree-identification-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "forestry",
+     "rung": 15,
+     "can_dos": [
+      "forestry-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-keys-and-winter-twigs-2",
+   "name": "Build a Family Leaf Key",
+   "summary": "The learner builds a two-choice key that sorts ten tree leaves traced from library books, then tests it on family members. At the end the key works for everyone and the learner can show how one wrong early choice leads to a wrong name.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design the pairs",
+     "do": [
+      "Trace ten different tree leaves from library books onto cards and write the tree name on the back",
+      "Write a first pair of statements that splits the cards into two groups, such as leaves in pairs or leaves one at a time",
+      "Keep splitting each group with a new pair of statements until every card has its own end"
+     ]
+    },
+    {
+     "name": "Test it on the family",
+     "do": [
+      "Hand a family member one card, name hidden, and watch them work your key out loud",
+      "Write down any step where someone went wrong and why",
+      "Rewrite any pair of statements that confused people"
+     ]
+    },
+    {
+     "name": "Explain the key",
+     "do": [
+      "Show on your key how a wrong choice at the first step sends you to a wrong name at the end",
+      "Say what to do when neither statement fits: go back and try the other choice, or stop at the level you are sure of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "keys-and-winter-twigs",
+     "can_dos": [
+      "tree-identification-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-keys-and-winter-twigs-3",
+   "name": "Opposite Branch Winter Walk",
+   "summary": "On a cold-season walk with a grown-up, the learner hunts for trees whose buds and twigs grow in pairs, then names at least five trees with no leaves to help, from twigs, buds, bark, shape and any fruit or cones left on the tree. The learner comes home with twig-tip sketches and a list of names.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the cold walk",
+     "do": [
+      "Child: choose a nearby park or trail with mixed trees and tell someone at home the route and when you will be back",
+      "Child: dress in layers with a hat and gloves, and pack a hand lens, a notebook and a winter tree guide for your region",
+      "Parent: check the forecast and pick a daylight window with no storm or high wind"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Find the opposite trees",
+     "do": [
+      "Look along the branches for buds and twigs set in pairs across from each other",
+      "For each one, decide from buds, bark and any leftover fruit whether it is a maple, an ash, a dogwood or something else",
+      "Sketch the twig tip of each one"
+     ]
+    },
+    {
+     "name": "Name them with no leaves",
+     "do": [
+      "Name at least five trees on the walk from twigs, buds, bark, shape and any fruit or cones still hanging",
+      "Show your grown-up the feature that settled each name, and mark any you are not sure of as unsure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "keys-and-winter-twigs",
+     "can_dos": [
+      "tree-identification-3-head-2",
+      "tree-identification-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "forestry",
+     "rung": 15,
+     "can_dos": [
+      "forestry-15-head-1",
+      "forestry-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-keys-and-winter-twigs-5",
+   "name": "Winter Tree Sign-off",
+   "summary": "On a cold-season walk with a mentor who knows trees, such as a naturalist leading a public tree walk, and a parent along, the learner names trees from twigs, buds and bark and keys out one unknown tree aloud. The mentor sees the learner stop honestly where they are unsure, and signs the learner off for winter tree naming.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Review your notes or twig board on the buds, scars and branching of common local trees",
+      "Pack a hand lens, a winter key for your region, a notebook and warm layers"
+     ]
+    },
+    {
+     "name": "Find the walk and the mentor",
+     "do": [
+      "Parent: find a public winter tree walk led by a naturalist, or a neighbor who knows trees, and come along",
+      "Child: ask the leader at the start whether you may show what you can do on the walk"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show it in the cold",
+     "do": [
+      "Name several trees from twigs, buds, bark and shape while the mentor watches",
+      "Work one tree you do not know through the key out loud, writing each choice",
+      "Say plainly where you stopped being sure, ask the mentor what they see, and ask them to sign your notebook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "keys-and-winter-twigs",
+     "can_dos": [
+      "tree-identification-3-hands-2",
+      "tree-identification-3-hands-1",
+      "tree-identification-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "forestry",
+     "rung": 15,
+     "can_dos": [
+      "forestry-15-hands-1",
+      "forestry-15-hands-2"
+     ]
+    },
+    {
+     "ladder": "tree-identification",
+     "rung": "local-trees-native-and-invasive",
+     "can_dos": [
+      "tree-identification-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-local-trees-native-and-invasive-6",
+   "name": "Winter Twig Evidence Board",
+   "summary": "Identify five leafless trees from twigs and fallen clues with a key and show which features still work in winter.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With an adult and permission, take only short fallen twigs or photograph standing ones",
+      "Record place, date and habitat",
+      "Leave thorny pieces, hairy vines and any twig the adult cannot rule out as poison ivy, oak or sumac"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Note opposite or alternate buds, bud shape, scales, leaf scars, bark and any fruit",
+      "Use a hand lens"
+     ]
+    },
+    {
+     "name": "Key",
+     "do": [
+      "Choose each branch of a regional twig key aloud",
+      "Write the clue beside the choice",
+      "Stop at genus if the species clue is missing"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a tree expert or field guide check one",
+      "List which summer clues you missed and which winter one you trust most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "local-trees-native-and-invasive",
+     "can_dos": [
+      "tree-identification-4-head-1",
+      "tree-identification-4-hands-2",
+      "tree-identification-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tree-identification-local-trees-native-and-invasive-7",
+   "name": "Ailanthus or Sumac, Before the Report",
+   "summary": "Compare one suspected invasive tree with two lookalikes and prepare a report only after the app, leaf and twig agree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Use your Extension office's page for one local invader",
+      "List its leaf edge, smell or fruit clues and two native lookalikes",
+      "Do not crush, taste or pull it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "With an adult on public land, photograph leaf, twig, bark and habitat without touching unknown plants",
+      "Run the app but hide its answer until you have made your own"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Follow a regional key",
+      "Mark confirmed, probable or unsure",
+      "Have an Extension or experienced naturalist review the photos"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "With a parent, fill in the agency's required place, date and evidence only",
+      "Leave out your home route",
+      "Explain what harm the species causes and what should not be done by an amateur"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tree-identification",
+     "rung": "local-trees-native-and-invasive",
+     "can_dos": [
+      "tree-identification-4-head-2",
+      "tree-identification-4-hands-3",
+      "tree-identification-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

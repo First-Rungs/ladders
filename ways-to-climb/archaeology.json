@@ -1,0 +1,1553 @@
+{
+ "ladder": "archaeology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-archaeology-020-3",
+   "name": "Trash Layers Mystery",
+   "summary": "The learner reads layers in a clean wastebasket and says what they show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and read",
+     "do": [
+      "Fill a basket over a few days with clean, safe paper items",
+      "Lift items out in order",
+      "Record each layer"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Tell the story",
+      "Say what you can't know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 20,
+     "can_dos": [
+      "archaeology-20-head-1",
+      "archaeology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-020-4",
+   "name": "Grid a Tabletop Site",
+   "summary": "The learner sets up a small grid and maps objects before moving them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and map",
+     "do": [
+      "Mark squares with string over a tray or table",
+      "Record each object to scale",
+      "Add north"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Clear it",
+      "Have someone rebuild it from your map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 20,
+     "can_dos": [
+      "archaeology-20-hands-2",
+      "archaeology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-020-5",
+   "name": "Local Site Story Visit",
+   "summary": "The family visits a historic or ancient site and looks at how evidence was used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read about it",
+      "Write one question"
+     ]
+    },
+    {
+     "name": "Look and sort",
+     "do": [
+      "Find three pieces of evidence",
+      "Ask how people know",
+      "Mark what is known, likely and unknown"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 20,
+     "can_dos": [
+      "archaeology-20-hands-1",
+      "archaeology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-000-1",
+   "name": "Mystery Bag Sort",
+   "summary": "A grown-up fills a bag with everyday objects and the learner sorts them into groups, explains the groups, then finds a second and a third way to sort the same things. By the end the learner can sort a new bag and say why each thing belongs where they put it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fill the bag",
+     "do": [
+      "Put about fifteen safe everyday objects in a cloth bag with no drawstring, each too big to fit in a small child's mouth: spoons, lids, socks and big blocks",
+      "Leave out coins, buttons, marbles, batteries, balloons, caps and anything with small parts or pieces that could break or come off. Fill a second cloth bag with different objects the same way"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort one way",
+     "do": [
+      "Tip the bag out and look at everything",
+      "Put things that go together into groups",
+      "Tell a grown-up why each group goes together",
+      "Sort with your grown-up sitting beside you"
+     ]
+    },
+    {
+     "name": "Sort two new ways",
+     "do": [
+      "With your grown-up beside you each time, mix everything up and sort again a different way, such as by what it is made of",
+      "On another day, sort by who in the family would use each thing",
+      "Say which way of sorting was the hardest"
+     ]
+    },
+    {
+     "name": "Sort a fresh bag",
+     "do": [
+      "Sort the second bag into groups your own way, with your grown-up sitting beside you",
+      "Give each group a name",
+      "Explain your groups to someone who was not watching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 0,
+     "can_dos": [
+      "archaeology-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-000-2",
+   "name": "Look Leave Tell Walk",
+   "summary": "The learner goes on a walk with a grown-up to look for old things outside, such as an old wall, a worn step or a piece of old pottery, and practices the rule: look, leave it where it is, tell a grown-up. They come home with photos the grown-up took and nothing in their pockets.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn look, leave, tell",
+     "do": [
+      "Learn the three words: look, leave, tell",
+      "Talk with a grown-up about why old things stay where they are found",
+      "Practice at home with a toy on the floor: look at it, leave it, tell a grown-up"
+     ]
+    },
+    {
+     "name": "Walk and spot old things",
+     "do": [
+      "Walk with a grown-up beside you somewhere with old things, such as an old street or trail. At a shore, your grown-up checks the tide times first and you both leave before the water comes in",
+      "Point to anything that looks old and tell your grown-up, without picking it up",
+      "Ask the grown-up to take a photo of each thing you spot"
+     ]
+    },
+    {
+     "name": "Share the photos",
+     "do": [
+      "Show the photos to someone at home",
+      "Tell them what you found and that you left each thing where it was",
+      "Say the rule: look, leave, tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 0,
+     "can_dos": [
+      "archaeology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-000-3",
+   "name": "Object Detective Night",
+   "summary": "In one family evening everyone brings an everyday object that belongs to someone else in the home, and the learner plays detective: what does this cup, shoe or bag tell about the person who uses it? At the end the learner has solved at least five objects and drawn their favorite clue.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and look",
+     "do": [
+      "Each person secretly picks an everyday object that someone in the home uses, such as a plastic cup, a shoe or a hat",
+      "A grown-up empties any bag or pocket, takes away anything sharp, breakable or small enough to fit in a child's mouth, then puts the objects on a table under a cloth",
+      "Take the cloth off and let the detective look closely at each one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt for clues",
+     "do": [
+      "Pick up one object and say what you notice: big or small, new or worn, clean or muddy",
+      "Say what each clue tells about the person who uses it",
+      "Guess who the owner is, then find out if you were right"
+     ]
+    },
+    {
+     "name": "Draw the best clue",
+     "do": [
+      "Do the same for at least five objects",
+      "Draw the object that told you the most",
+      "Tell the family what that object says about its owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 0,
+     "can_dos": [
+      "archaeology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-010-1",
+   "name": "Read a Room",
+   "summary": "The learner studies one room at home the way an archaeologist would study a site, listing the objects, where each one sits and what they say about the people who use the room. At the end there is a site report poster with a sketch plan, an object list and the learner's conclusions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Record the site",
+     "do": [
+      "Choose one room and ask the people who use it if you may study it without moving anything",
+      "Draw a simple plan of the room from above",
+      "List twenty objects and mark where each one is on your plan"
+     ]
+    },
+    {
+     "name": "Work out what they say",
+     "do": [
+      "For each object, write one guess about who uses it and what for",
+      "Find three objects whose place tells you something, such as a book beside a bed or shoes by a door",
+      "Write what you would lose if all twenty objects were tipped into one box"
+     ]
+    },
+    {
+     "name": "Make the site report",
+     "do": [
+      "Put your plan, your list and your three best conclusions on one poster",
+      "Present it to the family as if they had never seen the room",
+      "Explain why where an object is found matters as much as the object"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 10,
+     "can_dos": [
+      "archaeology-10-hands-1",
+      "archaeology-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-010-3",
+   "name": "The Moved Object Mystery",
+   "summary": "In one afternoon the family runs an experiment: the same set of objects is studied once laid out as a scene and once jumbled in a bag, and the learner compares how much each version can tell. At the end the learner has a two-column results sheet that shows what is lost when objects are moved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set a secret scene",
+     "do": [
+      "A family member secretly sets up a tabletop scene that tells a small story, such as a snack being made or a game left half played",
+      "The same person fills a bag with objects from a different story, all jumbled together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Study both",
+     "do": [
+      "Draw the scene and note where each object sits and what is next to what",
+      "Write what you think happened there and which clues told you",
+      "Tip out the bag, list the objects and write what you think happened there"
+     ]
+    },
+    {
+     "name": "Compare the two",
+     "do": [
+      "Check both of your stories against what the scene-setter really had in mind",
+      "Make two columns: what the scene told you and what the bag could not",
+      "Explain to the family why an archaeologist records where a thing is before lifting it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 10,
+     "can_dos": [
+      "archaeology-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-020-1",
+   "name": "The Paper Site Investigation",
+   "summary": "The learner works through a classroom-style site investigation on paper, using site maps, artifact cards and records to answer a question about how the people there lived. By the end there is a written answer backed by evidence, with a separate list of what the evidence cannot tell.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the pack and the question",
+     "do": [
+      "With a grown-up, find a classroom archaeology site investigation from a teacher, a librarian or a museum education desk",
+      "Read the background and write the main question in your own words",
+      "Lay out the site map, the artifact cards and the records so you can see them all"
+     ]
+    },
+    {
+     "name": "Study maps and records",
+     "do": [
+      "Plot where each artifact was found on the site map",
+      "Group the artifacts by where they were found and by layer, if layers are given",
+      "Write an observation for each group before you write any conclusion"
+     ]
+    },
+    {
+     "name": "Answer from the evidence",
+     "do": [
+      "Write your answer to the main question, with the evidence for each claim beside it",
+      "Mark each claim as sure, likely or a guess",
+      "List three things you want to know that the evidence cannot tell you",
+      "Present the answer to a grown-up and, when they ask for a detail the evidence does not give, say so instead of making one up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 20,
+     "can_dos": [
+      "archaeology-20-hands-1",
+      "archaeology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-025-6",
+   "name": "Whose Land, Whose Law Map",
+   "summary": "Make a color-coded map of five places near home that shows who manages each one and which law protects the sites on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the owners",
+     "do": [
+      "Use public land maps to mark federal, tribal, state, city and private land",
+      "Choose one place of each that you can find"
+     ]
+    },
+    {
+     "name": "Match the law",
+     "do": [
+      "Write where the Archaeological Resources Protection Act applies, where state law applies and where the landowner's permission matters",
+      "Add who issues permits"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Take three questions, such as \"Can I pick up an arrowhead here?\"",
+      "Answer each for all five places"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask a park or state office with a parent to correct the map",
+      "Label it as a learning aid, not legal advice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 25,
+     "can_dos": [
+      "archaeology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-025-7",
+   "name": "Found on the Trail Report",
+   "summary": "Practice a complete site report on a planted object in your own yard so that a real one would be useful and private.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plant the find",
+     "do": [
+      "Place an old cup or a tile with smooth edges in the yard without saying where",
+      "Put a scale card and phone within reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record without touching",
+     "do": [
+      "Photograph it with the scale, then from farther back with a landmark",
+      "Write date, location, what it is and what it is not certain to be"
+     ]
+    },
+    {
+     "name": "Address it",
+     "do": [
+      "Find the right land manager or state historic preservation office for a real find near you",
+      "Write the report with the location kept off all public posts"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a parent find the spot from your report alone",
+      "Mark every detail they still needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 25,
+     "can_dos": [
+      "archaeology-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-025-8",
+   "name": "Two Stop Work Stories",
+   "summary": "Draw a two-lane flow chart of what happens when human remains turn up on federal or tribal land and on private or state land.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Look up the Native American Graves Protection and Repatriation Act and your state's burial law with a parent",
+      "Note who must be called first in each"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Begin both lanes with stop, leave everything and tell the authorities",
+      "Add coroner or police, land manager, tribes and archaeologist where each belongs"
+     ]
+    },
+    {
+     "name": "Say no",
+     "do": [
+      "Write and speak a polite refusal to a friend who wants to keep digging",
+      "Give the law and the human reason"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Walk an adult through both lanes",
+      "Use no photos of remains, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 25,
+     "can_dos": [
+      "archaeology-25-head-2",
+      "archaeology-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-050-6",
+   "name": "Seriation With Strips of Paper",
+   "summary": "Put eight pottery collections in order through time using only the changing share of each type.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get counts",
+     "do": [
+      "Take a published table of types by site or level, or build one from a report",
+      "Turn every count into a percentage"
+     ]
+    },
+    {
+     "name": "Make strips",
+     "do": [
+      "Draw centered bars for each type on one paper strip per collection",
+      "Slide the strips until each type swells and shrinks smoothly"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare your order with the published dates or layers",
+      "Explain any strip that refuses to fit"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the order, the evidence and the weakest placement on one page",
+      "Say what else besides time could change the shares"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 50,
+     "can_dos": [
+      "archaeology-50-head-1",
+      "archaeology-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-050-7",
+   "name": "Nails, Glass and a Date Range",
+   "summary": "Date a small historic assemblage from what its nails, bottles and ceramics can and cannot say.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find a set",
+     "do": [
+      "Work with a museum teaching collection or published photo catalog",
+      "Use only pieces the owner allows you to handle"
+     ]
+    },
+    {
+     "name": "Classify",
+     "do": [
+      "Separate hand-wrought, cut and wire nails, bottle seams and finishes, and ceramic wares with a regional guide",
+      "Count unknowns honestly"
+     ]
+    },
+    {
+     "name": "Date it",
+     "do": [
+      "Chart the start and end of manufacture for each type",
+      "Find the latest start date and explain why the deposit cannot be older than that"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a date range with counts and a chart",
+      "Name one way old objects could mislead you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 50,
+     "can_dos": [
+      "archaeology-50-hands-1",
+      "archaeology-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-050-8",
+   "name": "Short Report, Full Citations",
+   "summary": "Write a six to eight page assemblage report that a curator could file and another student could check.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "State one question the collection can answer",
+      "Read at least five published works on comparable sites"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write context, methods, results and discussion separately",
+      "Number every table and photo and explain each category"
+     ]
+    },
+    {
+     "name": "Cite",
+     "do": [
+      "Use the style guide of a national archaeology journal",
+      "Check that each source is in both text and list"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Ask an archaeologist to mark any sentence that outruns its evidence",
+      "Revise and keep both versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 50,
+     "can_dos": [
+      "archaeology-50-hands-2",
+      "archaeology-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-050-9",
+   "name": "Other Reading of the Evidence",
+   "summary": "Take three confident claims from popular archaeology and write the strongest fair alternative for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick claims about a building's purpose, a trade route and a sudden collapse",
+      "Find the original report behind each"
+     ]
+    },
+    {
+     "name": "Take apart",
+     "do": [
+      "Separate what was found, how it was dated and what was inferred",
+      "Write the sample size where given"
+     ]
+    },
+    {
+     "name": "Offer another reading",
+     "do": [
+      "Build an alternative that uses the same evidence",
+      "Name the find that would settle it"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Present both readings to a reader without revealing your favorite",
+      "Record which evidence moved them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 50,
+     "can_dos": [
+      "archaeology-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-070-7",
+   "name": "Flaked by People or Not",
+   "summary": "Sort a mixed teaching collection into cultural flakes, tools and natural breakage, and explain every call from the stone itself.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the marks",
+     "do": [
+      "Find the platform, bulb, ripples and flake scars on known pieces",
+      "Note which can appear in nature"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Classify 50 pieces without labels",
+      "Measure and describe edge wear or retouch with a hand lens"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check against the specialist's list",
+      "Work out which trait led you wrong each time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain ten uncertain pieces to the specialist",
+      "Use \"indeterminate\" where it is the true answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 70,
+     "can_dos": [
+      "archaeology-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-070-8",
+   "name": "Site Description That Holds Up",
+   "summary": "Draft the site description and artifact tables for one project report from the original field records.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Gather forms, maps, photos and catalog",
+      "List every conflict in counts, depths or location before writing"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Describe setting, boundaries, layers, features and disturbance in the agency's required order",
+      "Keep interpretation in its own section"
+     ]
+    },
+    {
+     "name": "Table",
+     "do": [
+      "Total artifacts by unit and level, then by class",
+      "Make both totals agree with the catalog"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Give the principal investigator the draft with open questions marked",
+      "Revise and log each correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 70,
+     "can_dos": [
+      "archaeology-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-070-10",
+   "name": "Stop Work Tabletop Drill",
+   "summary": "Lead a crew through a tabletop exercise on a possible human bone and leave with a call list that works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the case",
+     "do": [
+      "Write a bone found at 3 p.m. beside a waiting excavator, with an impatient foreman",
+      "Use a drawing, not real remains"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Have the crew say who stops, who guards the spot and who phones",
+      "Check the order against the project's discovery plan and state law"
+     ]
+    },
+    {
+     "name": "Press harder",
+     "do": [
+      "Add a social media photo and a claim that it is only animal bone",
+      "Practice the exact refusal"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Check each role and number on the call list with the office",
+      "Get the plan corrected in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 70,
+     "can_dos": [
+      "archaeology-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-080-6",
+   "name": "Question Before Trowel Design",
+   "summary": "Write a research design in which each field and lab method earns its place by answering one part of the question.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "State one regional question and two competing answers",
+      "List what evidence would look different under each"
+     ]
+    },
+    {
+     "name": "Match methods",
+     "do": [
+      "Tie sampling, screen size, dating and special studies to that evidence",
+      "Delete anything that feeds no answer"
+     ]
+    },
+    {
+     "name": "Plan limits",
+     "do": [
+      "Include budget, curation, permits, consultation and stopping points",
+      "Set what you will not excavate"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Submit it to a specialist and a descendant community representative",
+      "Revise and record why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 80,
+     "can_dos": [
+      "archaeology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-080-8",
+   "name": "Technical Report From Title to Curation",
+   "summary": "Write one complete technical report that passes agency review and can stand alone without you there to explain it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Outline to the standard",
+     "do": [
+      "Pull the state or agency report guidelines",
+      "Assign every table, map and appendix before drafting"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Keep methods repeatable and results separate from meaning",
+      "Report areas not reached and finds not analyzed"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Remove restricted locations and sensitive cultural details from the public version",
+      "Confirm curation numbers"
+     ]
+    },
+    {
+     "name": "Answer review",
+     "do": [
+      "Log each comment, response and page",
+      "Count how many arose from unclear writing and fix your template"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 80,
+     "can_dos": [
+      "archaeology-80-hands-1",
+      "archaeology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-080-9",
+   "name": "Register Application Dossier",
+   "summary": "Assemble the evidence for registration as a professional archaeologist and have a registered colleague test it for gaps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the standard",
+     "do": [
+      "List the current degree, experience, written-work and ethics requirements",
+      "Write the evidence you hold beside each"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Document supervised weeks by field, lab and analysis",
+      "Obtain letters from people who saw the work"
+     ]
+    },
+    {
+     "name": "Show authorship",
+     "do": [
+      "Mark which parts of the thesis or report are yours",
+      "Fix any vague claim of credit"
+     ]
+    },
+    {
+     "name": "Submit for review",
+     "do": [
+      "Have a registered archaeologist read the full packet",
+      "File it or set dates for the missing pieces"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 80,
+     "can_dos": [
+      "archaeology-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-080-10",
+   "name": "Listening Before the Site Plan",
+   "summary": "Consult a descendant community and a landowner early enough that what they say changes the fieldwork plan.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the community's own consultation process and official contact",
+      "Send a plain two-page summary, not a finished plan"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Meet where and how they ask",
+      "Write concerns in their words and confirm the notes with them"
+     ]
+    },
+    {
+     "name": "Work the conflict",
+     "do": [
+      "Lay out what law requires, what is flexible and what you can choose not to do",
+      "Offer real changes"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Show each party what changed, what did not and why",
+      "Put the agreement in the project file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 80,
+     "can_dos": [
+      "archaeology-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-080-11",
+   "name": "Harris Matrix Rescue",
+   "summary": "Rebuild a site's sequence from another team's records and find where the published story breaks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Choose an archived site with context sheets, plans and profiles",
+      "List every cut, fill and layer with its stated neighbors"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Build a Harris matrix from physical relationships only",
+      "Remove redundant lines and mark loops that cannot be true"
+     ]
+    },
+    {
+     "name": "Date",
+     "do": [
+      "Add coins, ceramics or radiocarbon after the sequence is fixed",
+      "Test whether any date contradicts it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write a two-page note to the archive on corrections and doubts",
+      "Have another archaeologist retrace three disputed relationships"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 80,
+     "can_dos": [
+      "archaeology-80-hands-1",
+      "archaeology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-6",
+   "name": "Criteria and Integrity Decision",
+   "summary": "Write a National Register evaluation that a reviewer who doubts it could follow from evidence to conclusion.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the context",
+     "do": [
+      "Define the theme, place and period",
+      "Compare the site with others of its kind"
+     ]
+    },
+    {
+     "name": "Apply the test",
+     "do": [
+      "Argue each of Criteria A through D separately",
+      "Judge the seven aspects of integrity that matter for this property"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "State eligible, not eligible or needs more testing, with boundaries",
+      "Propose avoidance before data recovery"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have a state-office reviewer or peer write the opposing case",
+      "Answer it in the final text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-7",
+   "name": "Principal Investigator's Budget Ledger",
+   "summary": "Direct a small project's money, permits and reporting so the final accounts reconcile to the cent and nothing is left uncurated.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Estimate",
+     "do": [
+      "Price field days, travel, lab hours, dating, report and curation from past projects",
+      "Write the assumption behind each"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Compare hours and spending with work completed each week",
+      "Act when one task passes three quarters of its budget too early"
+     ]
+    },
+    {
+     "name": "Clear the gates",
+     "do": [
+      "Track permits, consultation, insurance and deliverables with owner and due date",
+      "Allow no fieldwork before permission is in hand"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Reconcile invoices to the cent and explain each large difference",
+      "File the lessons for the next estimate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-8",
+   "name": "Same Dig, Two Audiences",
+   "summary": "Present one project at a professional meeting and to the people who live beside it, with neither talk a watered-down copy.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the point",
+     "do": [
+      "Write the one result scholars can use and the one question residents ask",
+      "Build each talk from its own point"
+     ]
+    },
+    {
+     "name": "Show evidence",
+     "do": [
+      "Use one plan, one profile and one table for peers",
+      "Use objects or drawings with a clear story for residents"
+     ]
+    },
+    {
+     "name": "Clear it",
+     "do": [
+      "Check images, names and locations with the community and landowner",
+      "Leave out what they ask to keep private"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Keep questions from both rooms",
+      "Use at least two of the residents' questions in the final paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-9",
+   "name": "When Not to Dig Memo",
+   "summary": "Make the strongest professional case for redesigning a project around a site and take it to the people who can decide.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "State the harm",
+     "do": [
+      "Describe what would be lost, using context and comparison with sites already destroyed",
+      "Separate certain from likely"
+     ]
+    },
+    {
+     "name": "Offer choices",
+     "do": [
+      "Sketch at least three designs, such as rerouting, fill or a smaller footprint, with engineers",
+      "Estimate cost and delay"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Put the memo before the client and agency",
+      "Stay factual when schedule pressure arrives"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Document the decision and your advice",
+      "Follow up whether the agreed avoidance was built"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-heart-1",
+      "archaeology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-10",
+   "name": "Technician to Author Year",
+   "summary": "Mentor a technician or student through a year that ends with their own section, talk or article under their name.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose the gap",
+     "do": [
+      "Compare their field, lab and writing record with the next job's demands",
+      "Pick one serious piece of work"
+     ]
+    },
+    {
+     "name": "Coach the draft",
+     "do": [
+      "Meet monthly and ask for the evidence before editing prose",
+      "Leave decisions they can own in their hands"
+     ]
+    },
+    {
+     "name": "Open the room",
+     "do": [
+      "Introduce them to a specialist and rehearse hard questions",
+      "Give credit in the report and program"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have them review the year without you first",
+      "Confirm what they can now lead alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-090-11",
+   "name": "Permit Season War Room",
+   "summary": "Run three overlapping projects for a season from one board that shows permits, crews, analysis and reports before any falls late.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Lay it out",
+     "do": [
+      "List every project from proposal to curation",
+      "Draw the dependencies, such as dates awaiting results"
+     ]
+    },
+    {
+     "name": "Meet weekly",
+     "do": [
+      "Have each lead report done, blocked and next",
+      "Settle clashes over the same specialist or crew"
+     ]
+    },
+    {
+     "name": "Watch the back end",
+     "do": [
+      "Hold protected writing and lab weeks when new fieldwork is offered",
+      "Count reports unfinished for more than 90 days"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare promised and actual dates",
+      "Change the rule that caused the worst delay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 90,
+     "can_dos": [
+      "archaeology-90-hands-1",
+      "archaeology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-100-6",
+   "name": "New Method, Old Museum Drawers",
+   "summary": "Apply a method new to your region to an existing collection and show whether it changes an accepted account.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name the account",
+     "do": [
+      "State the view most reports repeat and the evidence beneath it",
+      "Choose a method such as residue, isotope or neural-network classification that could challenge it"
+     ]
+    },
+    {
+     "name": "Clear the ethics",
+     "do": [
+      "Get curator and descendant community approval, especially before any destructive sampling",
+      "Set the smallest sample that can answer"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Include controls, blind repeats and known examples",
+      "Publish error rates with results"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write what changed, what stayed and where the method should not be used",
+      "Invite a second lab to repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 100,
+     "can_dos": [
+      "archaeology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-100-8",
+   "name": "Shared Authority Agreement",
+   "summary": "Negotiate a written agreement that gives a descendant community real decisions over study, storage, images and display.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin with them",
+     "do": [
+      "Ask for the decision-making process and pace the community uses",
+      "Pay for expert time where the budget allows"
+     ]
+    },
+    {
+     "name": "List decisions",
+     "do": [
+      "Go through excavation, sampling, names, photographs, data and exhibits one by one",
+      "Mark who decides, who advises and who is told"
+     ]
+    },
+    {
+     "name": "Plan disagreement",
+     "do": [
+      "Write how work pauses and how either side can end it",
+      "Test the wording on two past disputes"
+     ]
+    },
+    {
+     "name": "Live by it",
+     "do": [
+      "Review the first year together",
+      "Publish what authority actually moved, with the community's consent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 100,
+     "can_dos": [
+      "archaeology-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-100-9",
+   "name": "Regional Synthesis From Gray Reports",
+   "summary": "Combine at least 40 unpublished technical reports into a synthesis other archaeologists can search, dispute and extend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Request reports through proper state or agency access",
+      "Record survey area, method, dates and gaps in one coded table"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Make types, periods and measurements comparable",
+      "Show how differing screens or survey methods skew the pattern"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Test two regional questions on the combined evidence",
+      "Map results only at a scale that protects sites"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Release the paper and permitted data with a guide",
+      "Invite three contributors to challenge your use of their sites"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 100,
+     "can_dos": [
+      "archaeology-100-hands-2",
+      "archaeology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-100-10",
+   "name": "Field Methods Course by Evidence",
+   "summary": "Teach a field methods course of your own design in the classroom and lab and prove what students can do at the end.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set outcomes",
+     "do": [
+      "Name ten performances, such as a closed level form or a correct matrix",
+      "Write the pass standard before the lessons"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use soil columns, mapped rooms and archived records before anyone needs a site",
+      "Invite a descendant community speaker with an agreed role and fee"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Give the same recording task at start and finish",
+      "Have a colleague grade both without knowing which is which"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Share the syllabus, tasks and results",
+      "Revise the outcome most students missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 100,
+     "can_dos": [
+      "archaeology-100-hands-2",
+      "archaeology-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archaeology-100-11",
+   "name": "Ten Year Preservation Program",
+   "summary": "Set up a program for an agency, tribe or museum that monitors threatened sites and will keep working after you leave.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Rank the threats",
+     "do": [
+      "Combine erosion, looting, development and fire data with community priorities",
+      "Show why the first ten sites come first"
+     ]
+    },
+    {
+     "name": "Set the system",
+     "do": [
+      "Write the condition form, photo points, response times and restricted-data rules",
+      "Train two staff to run it from the desk"
+     ]
+    },
+    {
+     "name": "Fund it",
+     "do": [
+      "Secure a base budget and partner roles beyond one grant",
+      "Report cost per site honestly"
+     ]
+    },
+    {
+     "name": "Test handover",
+     "do": [
+      "Step away for a full reporting cycle",
+      "Revise the parts that waited for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archaeology",
+     "rung": 100,
+     "can_dos": [
+      "archaeology-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

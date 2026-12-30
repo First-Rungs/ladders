@@ -3,7 +3,7 @@ name: Sales
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: sales
 summary: >
   Selling as a profession: from telling the truth about something one likes
@@ -64,6 +64,8 @@ scope: >
   door-to-door, money, online selling and youth employment safety. The
   Selling skill ladder is the short, person-to-person first step and feeds
   this ladder; Negotiation is a skill ladder that counts toward it. Running
+  an online store as a business (storefront, catalog, payments, fulfilment
+  and its numbers) is E-commerce. Running
   a venture of one's own (pricing for profit, permits, the venture's books)
   is Entrepreneurship and Starting a Small Business; brand, advertising and
   market research as whole fields are Marketing; household money is
@@ -82,7 +84,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [selling, entrepreneurship, public-speaking, personal-finance]
-  feeds: [marketing, management]
+  feeds: [marketing, management, e-commerce]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

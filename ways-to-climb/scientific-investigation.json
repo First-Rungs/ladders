@@ -1,0 +1,448 @@
+{
+ "ladder": "scientific-investigation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-scientific-investigation-questions-and-observations-2",
+   "name": "Why to What If Wall",
+   "summary": "A learner catches every question they have for a week on sticky notes, then learns to sort them into ones a test could answer and ones it could not. At the end there is a wall of sorted questions and three why questions rewritten as what happens if questions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Catch the questions",
+     "do": [
+      "Carry a small pad for a week and write or draw every question that pops into your head",
+      "Aim for at least fifteen, including questions about things you noticed outdoors and at home",
+      "Stick them all on a wall or door where the family can see them"
+     ]
+    },
+    {
+     "name": "Sort the wall",
+     "do": [
+      "Make two headings: a test could answer this, and a test could not",
+      "Move each question under a heading and talk over the tricky ones with a parent",
+      "Say out loud why two of the questions could not be settled by a test"
+     ]
+    },
+    {
+     "name": "Rewrite and explain",
+     "do": [
+      "Pick three why questions, like why do some puddles dry faster",
+      "Rewrite each as a what happens if question, like what happens if a puddle is in the sun or the shade",
+      "Show the wall to someone and explain what makes a question testable",
+      "Keep the pad going and add any new questions that came up while sorting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "questions-and-observations",
+     "can_dos": [
+      "scientific-investigation-1-head-2",
+      "scientific-investigation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-fair-tests-1",
+   "name": "Playground Bounce Test",
+   "summary": "A learner writes a full plan for a ball drop test, takes it to a hard outdoor surface, and runs several trials at each drop height. At the end there is a written plan, a filled-in results table, and an honest note on whether the prediction held.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the plan first",
+     "do": [
+      "Write the question: how does drop height change bounce height",
+      "Write your prediction and the reason you think so",
+      "List the materials and the steps, and show the list to a parent to approve",
+      "Draw a blank results table with three drop heights you can reach with both feet on the ground and room for five trials at each, with units"
+     ]
+    },
+    {
+     "name": "Run the trials outdoors",
+     "do": [
+      "Go with a parent to a hard, flat spot away from traffic, like a playground, with one ball, a measuring tape and a helper",
+      "Tape the measure to a wall or post and drop, not throw, the ball from the first height",
+      "Have your helper read the bounce height at eye level and write it in the table straight away",
+      "Do five drops at each of the three heights, using the same ball and the same spot"
+     ]
+    },
+    {
+     "name": "Face the results",
+     "do": [
+      "Read across each row and say what pattern you see",
+      "Write whether the results matched your prediction, and change no numbers even if they did not",
+      "Show your plan and table to a parent and say what a surprising result might mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "fair-tests",
+     "can_dos": [
+      "scientific-investigation-2-hands-1",
+      "scientific-investigation-2-hands-2",
+      "scientific-investigation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-fair-tests-2",
+   "name": "Unfair Test Fix-It Cards",
+   "summary": "A learner makes a deck of cards, each describing a test with something unfair hidden in it, with the fix on the back. At the end they play it with the family and can name, for any card, the one thing changed, the thing measured and the things kept the same.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to spot it",
+     "do": [
+      "Ask a parent to describe three unfair tests, like two plants given different pots as well as different light",
+      "For each one, say what was changed that should have stayed the same",
+      "Say how you would fix each test so only one thing changes"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Invent eight tests of your own, such as paper planes, toy cars on ramps or melting ice, each with one unfair thing hidden in it",
+      "Write or draw each test on the front of a card",
+      "On the back write the unfair part, the fix, and the three labels: changed, measured, kept the same"
+     ]
+    },
+    {
+     "name": "Play it and explain",
+     "do": [
+      "Play the deck with the family: read a card, and they hunt for what is unfair",
+      "Pick one card and act out the fixed version for real with household things a parent okays, leaving out anything hot, sharp or from the cleaning cupboard",
+      "Explain why changing two things at once means you cannot tell which one made the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "fair-tests",
+     "can_dos": [
+      "scientific-investigation-2-head-2",
+      "scientific-investigation-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-measuring-and-recording-1",
+   "name": "Five Tools Measuring Table",
+   "summary": "A learner gathers the household measuring tools and measures one thing with each: a length, a mass, a volume, a temperature and a time, three times over. At the end there is a measuring card for each tool, every reading with its unit, and a short talk on why three readings beat one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out the tools",
+     "do": [
+      "Find a ruler or tape, a kitchen scale, a measuring jug, a thermometer and a stopwatch, with a parent's okay",
+      "For each tool, write what it measures and the unit it uses, like centimeters or grams",
+      "Pick one thing to measure with each tool, such as a book, an apple, a glass of cold water and a song"
+     ]
+    },
+    {
+     "name": "Read the scales right",
+     "do": [
+      "Bend down so your eyes are level with the line on the jug and the thermometer before you read them",
+      "Measure each thing three times, starting fresh each time, and write the unit every time",
+      "Use cold tap water or ice water for the temperature, never hot water"
+     ]
+    },
+    {
+     "name": "Show the card",
+     "do": [
+      "Make one card per tool with its three readings and what you measured",
+      "Circle any reading that differs from the other two and write why it might be off",
+      "Explain to a parent which tool you would choose for five new things, and why three readings are worth more than one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "scientific-investigation-3-head-1",
+      "scientific-investigation-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-measuring-and-recording-2",
+   "name": "Three Weeks in Ink",
+   "summary": "For three weeks a child reads an outdoor thermometer and a homemade rain gauge at the same time each day and writes every reading in an ink notebook, crossing out mistakes with one line. At the end the notebook holds three weeks of honest raw readings, including the odd ones, with notes on what went wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the station",
+     "do": [
+      "With a parent, choose a shady spot at home for a thermometer and a clear, straight-sided plastic jar for rain, away from roofs and paths",
+      "Start the notebook with the date, your plan and the time you will read the station each day",
+      "Use a pen, not a pencil, and agree never to tear out a page"
+     ]
+    },
+    {
+     "name": "Read it every day",
+     "do": [
+      "Each day write the date, the time, the temperature with its unit and the rain in millimeters. If you hear thunder or see lightning, stay inside until 30 minutes after the last thunder, then note that the reading was late",
+      "If you make a mistake, cross it out with one line so it can still be read, and write the right reading beside it",
+      "Write a note on anything that went wrong, like a missed day or leaves in the jar"
+     ]
+    },
+    {
+     "name": "Look back honestly",
+     "do": [
+      "Find any reading that looks wrong and leave it exactly as you wrote it",
+      "Write one reason why it might be off, instead of changing it",
+      "Show the notebook to a parent and explain why a scientist never erases a reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "scientific-investigation-3-hands-2",
+      "scientific-investigation-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-measuring-and-recording-3",
+   "name": "Paper Spinner Timing Check",
+   "summary": "A learner builds paper spinners with different wing lengths, times each one falling from the same height five times, and fills a clean results table. At the end a mentor, such as a parent or teacher, checks the notebook and table and trusts the learner to record their own tests from then on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan before testing",
+     "do": [
+      "Write the question in your notebook: does wing length change how long a paper spinner takes to fall",
+      "Draw a table with labeled columns for wing length in centimeters, trial number and time in seconds",
+      "Leave room for five trials for each of three wing lengths"
+     ]
+    },
+    {
+     "name": "Time the drops",
+     "do": [
+      "Make three spinners that differ only in wing length",
+      "Stand on the floor, never on a chair, and drop each from the same height while a helper times it",
+      "Write each time into the table straight away, in ink, before the next drop"
+     ]
+    },
+    {
+     "name": "Get it checked",
+     "do": [
+      "Ask a parent or teacher to look over your notebook and table",
+      "Point out the units, the repeats and any reading you crossed out with one line",
+      "Explain which reading you trust least and why, without changing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "scientific-investigation-3-hands-3",
+      "scientific-investigation-3-hands-2",
+      "scientific-investigation-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-measuring-and-recording-4",
+   "name": "Measure It for the Household",
+   "summary": "A learner takes on a real measuring job the family needs, such as measuring a shelf space before a purchase or weighing out ingredients for a recipe a parent will cook. At the end the family uses the learner's written measurements, units and all, and the learner notes any measurement they had to repeat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask a parent what needs measuring this week, and agree what they need and by when",
+      "Choose the right tool and unit for the job and say why",
+      "Agree with the parent that anything high up or near the stove is measured by them, not you"
+     ]
+    },
+    {
+     "name": "Measure it twice",
+     "do": [
+      "Measure each thing twice from the floor or at the counter, reading the scale at eye level",
+      "If the two readings differ, measure a third time and write all three",
+      "Write every number with its unit on one clear job sheet"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the job sheet to the parent and explain any reading you were unsure of",
+      "Watch the family use your numbers, and note whether they worked",
+      "Say what you would do differently on the next measuring job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "scientific-investigation-3-hands-1",
+      "scientific-investigation-3-head-1",
+      "scientific-investigation-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-making-sense-of-data-5",
+   "name": "The Outlier Hearing",
+   "summary": "Hold a fair hearing for one odd result from your own repeated trials and decide in the open whether to repeat it or keep it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Drop a ball from one meter ten times and record the first bounce height each time",
+      "Keep every number, even the strange one"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Find the average with and without the farthest result",
+      "Say how much one trial moved it"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "Look for a cause you can point to, such as a tilted ball or misread ruler",
+      "\"it looks wrong\" does not count"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write repeat, keep or leave out with the reason",
+      "Show both averages",
+      "Tell a mentor how sure you are and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "making-sense-of-data",
+     "can_dos": [
+      "scientific-investigation-4-hands-1",
+      "scientific-investigation-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-making-sense-of-data-6",
+   "name": "Cut Axis, Honest Axis",
+   "summary": "Draw the same data twice, once so it misleads and once so it does not, and test both on real readers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get data",
+     "do": [
+      "Use at least five averages you measured yourself",
+      "Have a spreadsheet draw its automatic bar graph"
+     ]
+    },
+    {
+     "name": "Bend it",
+     "do": [
+      "Start the bar axis near the lowest value",
+      "Keep every number true",
+      "Write what the eye now believes"
+     ]
+    },
+    {
+     "name": "Mend it",
+     "do": [
+      "Start bars at zero",
+      "Add title, labeled axes, units and an even scale",
+      "Check each bar against the raw table"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Show five people only one version each",
+      "Ask how much bigger the tallest is",
+      "Compare their guesses with the real ratio"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "making-sense-of-data",
+     "can_dos": [
+      "scientific-investigation-4-hands-2",
+      "scientific-investigation-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-scientific-investigation-making-sense-of-data-7",
+   "name": "Bar or Line Sorting Bench",
+   "summary": "Choose the right graph for eight data sets and stop each conclusion at the exact point where the data end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Mark each set as separate groups or a quantity that changes smoothly, such as pets by type or a plant's height by day",
+      "Choose bar or line"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw two of them by hand with units",
+      "Explain why joining dots between dog and cat makes no sense"
+     ]
+    },
+    {
+     "name": "Trim claims",
+     "do": [
+      "For each set write one sentence it supports and one that goes too far",
+      "Underline the word that overreaches, such as \"always\" or \"causes\""
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a mentor offer three new conclusions",
+      "Accept or trim each on the spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "scientific-investigation",
+     "rung": "making-sense-of-data",
+     "can_dos": [
+      "scientific-investigation-4-head-1",
+      "scientific-investigation-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

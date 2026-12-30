@@ -1,0 +1,203 @@
+{
+ "ladder": "local-history",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-local-history-then-and-now-1",
+   "name": "Marker Hunt Near Home",
+   "summary": "The learner walks the streets near home with a grown-up to find a historical marker, an old building or a monument, and works out what it remembers and when. It ends with a find card that also holds one question the sign does not answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Guess three spots near home where a marker, monument or very old building might be",
+      "Walk to them with a grown-up and choose the one you like best",
+      "Read every word on it, or look for a date stone on the building, and draw or photograph it"
+     ]
+    },
+    {
+     "name": "Make the find card",
+     "do": [
+      "Write what it remembers and when, in your own words",
+      "Write one thing the sign leaves out and one question it does not answer",
+      "Show the card to someone at home and tell them what the marker is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "local-history",
+     "rung": "then-and-now",
+     "can_dos": [
+      "local-history-1-head-1",
+      "local-history-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-local-history-then-and-now-2",
+   "name": "Same Spot Then and Now",
+   "summary": "The learner finds an old photo or postcard of a local street, stands as close as is safe to where the photographer stood and takes the same view today. The two pictures go side by side on a board with a list of what changed and what stayed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the old view",
+     "do": [
+      "Look for an old photo or postcard of a nearby street in a family album or on the local shelf of the library",
+      "Pick one where you can still recognize something, such as a roofline, a corner or a tree",
+      "Make a copy you can carry and write down the year if it is given"
+     ]
+    },
+    {
+     "name": "Take the new view",
+     "do": [
+      "Go to the street with a grown-up and move along the sidewalk until the view is close to the old picture",
+      "Take the photo from the sidewalk, never the road, while the grown-up watches for cars"
+     ]
+    },
+    {
+     "name": "Build the board",
+     "do": [
+      "Put the old and new pictures side by side",
+      "List at least three things that changed and three that stayed",
+      "Show the board to the family and point out each change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "local-history",
+     "rung": "then-and-now",
+     "can_dos": [
+      "local-history-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-local-history-then-and-now-3",
+   "name": "One Memory a Month",
+   "summary": "Once a month for a season the learner asks an older relative, or a neighbor the family knows with a parent there, what the area was like when they were young. Each talk adds one noted change to a growing page called How Our Place Changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get ready to ask",
+     "do": [
+      "With a parent, list three older relatives or neighbors the family knows well",
+      "Write three questions, such as what stood here, where you played and what the shops were",
+      "Ask the first person when would be a good time to talk, and tell them what the page is for and who will see it"
+     ]
+    },
+    {
+     "name": "Hold the talks",
+     "do": [
+      "Ask your questions, one person each month, with a parent there for any talk with someone outside the family, and listen without hurrying",
+      "Write down one change each person describes, with their first name and the rough years",
+      "Thank each person and read your note back to check you got it right"
+     ]
+    },
+    {
+     "name": "Share the page",
+     "do": [
+      "Copy the changes neatly onto one page in order of time",
+      "Read the page to the family and say which change surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "local-history",
+     "rung": "then-and-now",
+     "can_dos": [
+      "local-history-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-local-history-then-and-now-4",
+   "name": "A Marker Guide for Neighbors",
+   "summary": "The learner visits three markers, monuments or old buildings near home and makes a one-page guide for neighbors and younger children. Each entry says what the thing remembers, when, and one question the sign leaves open.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Visit the three stops",
+     "do": [
+      "Choose three markers, monuments or old buildings you can walk to with a grown-up",
+      "At each one, note what it remembers and the date it gives",
+      "At each one, ask who or what is not mentioned and write it as a question"
+     ]
+    },
+    {
+     "name": "Write the guide",
+     "do": [
+      "Draw a simple map showing the three stops",
+      "Write two short lines and one open question for each stop",
+      "Ask a parent to read it and fix anything that is unclear"
+     ]
+    },
+    {
+     "name": "Hand it out",
+     "do": [
+      "Make a few copies and, with a parent, give them to neighbors the family knows",
+      "With a grown-up along, walk one person round a stop and tell them what the sign leaves out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "local-history",
+     "rung": "then-and-now",
+     "can_dos": [
+      "local-history-1-head-1",
+      "local-history-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-local-history-then-and-now-5",
+   "name": "Lead the Family History Walk",
+   "summary": "The learner plans and leads a short family walk to a marker or monument and to the spot where an old photo of the street was taken, explaining each stop. It ends with a grown-up agreeing the learner can be trusted to guide visitors on that walk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the route",
+     "do": [
+      "Choose a marker, monument or old building and a street with an old photo you have found, both within a short walk",
+      "Draw the route on sidewalks with the crossings marked, and check it with a grown-up",
+      "Write what the marker remembers and when, and one question it leaves open"
+     ]
+    },
+    {
+     "name": "Lead the walk",
+     "do": [
+      "Lead the family along your route, crossing only at the crossings with a grown-up",
+      "At the marker, say what it remembers and when, and ask the family your open question",
+      "At the street, hold up the old photo where it was taken and point out what changed and what stayed"
+     ]
+    },
+    {
+     "name": "The grown-up's word",
+     "do": [
+      "Ask the grown-up what you explained well and what was unclear",
+      "Fix the unclear part and tell it again on the way home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "local-history",
+     "rung": "then-and-now",
+     "can_dos": [
+      "local-history-1-head-1",
+      "local-history-1-hands-1",
+      "local-history-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

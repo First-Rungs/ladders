@@ -1,0 +1,1382 @@
+{
+ "ladder": "aviation-maintenance",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-aviation-maintenance-020-4",
+   "name": "Read the Plan, Find the Part",
+   "summary": "The learner practices finding parts and sizes on simple drawings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Choose a kit or drawing",
+      "Circle each size"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Measure five real parts",
+      "Match each to the drawing"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone point to one at random",
+      "Explain where it goes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 20,
+     "can_dos": [
+      "aviation-maintenance-20-head-1",
+      "aviation-maintenance-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-020-5",
+   "name": "Nothing Left Behind",
+   "summary": "The learner keeps an exact tool count during real bike or home repairs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count and work",
+     "do": [
+      "Watch an adult do the repair and stay beside them",
+      "Write every tool before the job",
+      "Use the right size",
+      "Return each tool as you go"
+     ]
+    },
+    {
+     "name": "Count again",
+     "do": [
+      "Stop until every tool is found",
+      "Explain why aircraft crews do this"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 20,
+     "can_dos": [
+      "aviation-maintenance-20-heart-1",
+      "aviation-maintenance-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-1",
+   "name": "Build and Label a Cardboard Airplane",
+   "summary": "The learner builds a cardboard airplane big enough to hold, with wings, fuselage, tail, a propeller and landing gear, then labels every part with a paper flag. At the end there is a labeled model they can point their way around.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look at real airplanes",
+     "do": [
+      "Find three pictures of small propeller airplanes in a library book about airplanes",
+      "Point to the wings, the body, the tail, the propeller and the wheels in each picture",
+      "Learn the grown-up word for the body of an airplane: fuselage"
+     ]
+    },
+    {
+     "name": "Build the airplane",
+     "do": [
+      "Use a cardboard tube or box for the fuselage and flat cardboard for the wings and tail",
+      "Add a propeller with a brass fastener so it spins, and wheels made from bottle caps",
+      "Ask a parent to poke the holes, help cut thick cardboard and keep the small parts away from babies and toddlers"
+     ]
+    },
+    {
+     "name": "Label it and give the tour",
+     "do": [
+      "Make a paper flag for each part: wings, fuselage, tail, propeller, landing gear",
+      "Stick each flag on the right part",
+      "With the flags taken off, point to each part as a family member calls out its name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-head-1"
+     ]
+    },
+    {
+     "ladder": "ground-school",
+     "rung": "how-airplanes-fly",
+     "can_dos": [
+      "ground-school-1-head-2"
+     ]
+    },
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-4",
+   "name": "Airplane Parts Quiz Show",
+   "summary": "In one afternoon the learner makes a set of picture cards of different airplanes and hosts a family quiz show where players race to point to the wing, fuselage, tail, engine or propeller and landing gear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the quiz cards",
+     "do": [
+      "Draw or cut out pictures of at least eight different airplanes: small, big, old, jets and propeller planes",
+      "Glue each picture on a card",
+      "On the back, write which parts are easy to see on that airplane"
+     ]
+    },
+    {
+     "name": "Host the quiz show",
+     "do": [
+      "Call out a part, flip a card, and let players race to point to it",
+      "Check each answer yourself before saying it is right",
+      "Finish with a round where you point to every part on the hardest card yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-head-1"
+     ]
+    },
+    {
+     "ladder": "ground-school",
+     "rung": "how-airplanes-fly",
+     "can_dos": [
+      "ground-school-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-5",
+   "name": "Weekly Safe Flying Question",
+   "summary": "Each week for a few weeks the learner picks one question about how airplanes are kept safe, finds the answer with a parent in a library book or by asking someone who knows, and adds it to a question-and-answer booklet.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the booklet",
+     "do": [
+      "Fold paper into a small booklet and decorate the cover",
+      "Write your first question, like why do people check an airplane before it flies"
+     ]
+    },
+    {
+     "name": "Ask and listen each week",
+     "do": [
+      "Each week, ask your question to a parent, a library book read together, or, with a parent beside you, a neighbor who knows about airplanes or engines",
+      "Listen to or read the whole answer before asking the next thing",
+      "Draw or write the answer on its own page"
+     ]
+    },
+    {
+     "name": "Share what you learned",
+     "do": [
+      "After four questions, read the booklet aloud to the family",
+      "Tell which answer surprised you most and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-010-1",
+   "name": "The Hardware Sort Station",
+   "summary": "The learner takes the household's jumbled jar of screws, bolts, nuts and washers and sorts it into a labeled station by type and size, using a ruler, so anyone can find the right one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the types",
+     "do": [
+      "With a parent beside you if you're under 8, pick out one wood screw, one machine screw, one bolt, one nut and one washer and say how each is different",
+      "Learn to measure a screw's length with a ruler, from under the head to the tip, or from the top of the head if the screw is made to sit level with the surface"
+     ]
+    },
+    {
+     "name": "Sort the jar",
+     "do": [
+      "With a parent beside you if you're under 8, tip the jar onto a tray and sort everything by type first",
+      "Sort each type by size, measuring with the ruler when two look alike",
+      "Put each group in its own container with a lid, pick up any dropped pieces and store it all out of reach of babies and toddlers"
+     ]
+    },
+    {
+     "name": "Label it and pass the test",
+     "do": [
+      "Label each container with the type and size",
+      "Have a parent ask for three fasteners and find each one in under a minute",
+      "Explain why mixing up sizes could matter on a machine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 10,
+     "can_dos": [
+      "aviation-maintenance-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-010-2",
+   "name": "Pilot Walkaround Versus Mechanic Inspection",
+   "summary": "The learner learns why a pilot walks around and checks an airplane before every flight and how that is different from the deeper inspections a certificated mechanic does, then writes a walkaround checklist for the family bicycle and explains the difference to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the pilot's walkaround",
+     "do": [
+      "Read in a library book about flying what a pilot checks before every flight",
+      "List five things a pilot looks at, like tires, fuel, control surfaces and the propeller"
+     ]
+    },
+    {
+     "name": "Learn the mechanic's inspection",
+     "do": [
+      "Find out what a yearly inspection by a certificated mechanic includes, like opening panels and looking inside the engine",
+      "Make a two-column chart: pilot checks and mechanic checks",
+      "Write one sentence on why both are needed"
+     ]
+    },
+    {
+     "name": "Walkaround and explain",
+     "do": [
+      "Write a short walkaround checklist for a family bicycle: tires, brakes, chain, bolts",
+      "Do the walkaround in front of a parent before a ride",
+      "Explain to the family how a pilot's check and a mechanic's inspection are different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 10,
+     "can_dos": [
+      "aviation-maintenance-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-020-2",
+   "name": "Measure Twice, Build Once",
+   "summary": "The learner learns to read a steel rule and a digital or dial caliper, measures a set of real parts and writes each reading correctly, then builds a small kit using only its instruction sheet and checks parts against their listed sizes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the tools",
+     "do": [
+      "Learn to zero a caliper and read it to the smallest mark it shows",
+      "Measure the same bolt with a steel rule and with the caliper and compare"
+     ]
+    },
+    {
+     "name": "Measure a parts set",
+     "do": [
+      "Measure ten parts, like bolts, washers and dowels, for length and width",
+      "Write each reading with its unit in a measurement log",
+      "Have a parent re-measure three parts and check your readings match"
+     ]
+    },
+    {
+     "name": "Build from the drawing",
+     "do": [
+      "Pick a small kit with a drawing or instruction sheet, like a birdhouse or a model",
+      "Find each part on the sheet, check its size with the caliper and say where it goes",
+      "Build the kit and show a mentor one part you checked against the drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 20,
+     "can_dos": [
+      "aviation-maintenance-20-head-1",
+      "aviation-maintenance-20-hands-2"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-6",
+   "name": "Flashlight Apart and Back",
+   "summary": "You take a flashlight apart on a numbered tray and put it back together until it lights with nothing left over.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Pick a plain flashlight that takes AA, C or D batteries, never button or coin batteries, and keep the batteries, springs and tiny parts away from anyone under three",
+      "Draw numbered circles on a tray"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Take it down",
+     "do": [
+      "Unscrew or slide off each part and put it in the next circle",
+      "Stop and ask if something will not turn"
+     ]
+    },
+    {
+     "name": "Build it back",
+     "do": [
+      "Work from the highest number down to one",
+      "Turn screws until snug and no harder"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Switch it on",
+      "Look for an empty tray and tell your grown-up why a leftover part would be a problem on an airplane"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-7",
+   "name": "Fence Line Airplane Spotting",
+   "summary": "You and a grown-up watch small airplanes from a public viewing area and mark the parts you can see on a picture card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Draw an airplane with a wing, tail, fuselage, propeller and wheels",
+      "Leave a box beside each part"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Stay on the public side with your grown-up",
+      "Check a box when you see each part",
+      "Notice whether the third wheel is under the nose or the tail"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Choose one thing that moved, such as a flap or the rudder",
+      "Look up at home what it does and who checks it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-000-8",
+   "name": "Preflight Helper Walkaround",
+   "summary": "You act as the inspector for a toy or cardboard airplane and find the faults a grown-up has hidden on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hide three faults",
+     "do": [
+      "Put tape over one window, a paper \"leak\" under the engine and a loose wheel",
+      "Keep the list to yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Walk around it",
+     "do": [
+      "Start at the nose and go all the way around the same direction",
+      "Point to each part and say its name",
+      "Mark what looks wrong"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell your grown-up each fault and where it is",
+      "Say \"not ready\" until every one is fixed",
+      "Ask one question about how real airplanes are checked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "aviation-maintenance-00-head-1",
+      "aviation-maintenance-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-020-6",
+   "name": "Salt, Steel and Aluminum Jars",
+   "summary": "You run a three-week corrosion test on metal strips and report which conditions ate the metal fastest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up with an adult",
+     "do": [
+      "Put matching strips of steel and aluminum in dry air, tap water and salt water",
+      "Clamp a steel bolt to one aluminum strip in salt water",
+      "Label each jar"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Photograph each strip every three days in the same light",
+      "Record color, powder, pits and where it starts"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Wipe the strips and look with a magnifier",
+      "Explain why two different metals touching in salt water did worse"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show your findings to a mentor",
+      "Name three places on an airplane where salt, trapped water or mixed metals could meet and one way to protect them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 20,
+     "can_dos": [
+      "aviation-maintenance-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-020-7",
+   "name": "No Rounded Corners Fastener Test",
+   "summary": "You choose the right driver, wrench and socket for ten fasteners and turn each without a mark on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort them",
+     "do": [
+      "Have an adult mount ten used fasteners on a board, including Phillips, slotted and hex heads in inch and metric",
+      "Measure across the flats"
+     ]
+    },
+    {
+     "name": "Fit first",
+     "do": [
+      "Try the tool and feel for wobble",
+      "Pick a six-point socket or box end over an open end where it fits",
+      "Press straight in on a screw"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Pull the wrench toward you with your knuckles clear",
+      "Loosen and snug each one",
+      "Stop if the tool climbs out"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Have your mentor look at every head under a lamp",
+      "Repeat any that shows a burr and explain the misfit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 20,
+     "can_dos": [
+      "aviation-maintenance-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-030-6",
+   "name": "Judge Twenty Rivets",
+   "summary": "You inspect twenty finished rivets on scrap panels and match the instructor's accept or reject on at least eighteen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the standard",
+     "do": [
+      "Copy the limits for shop head width, height, edge distance and spacing from the reference the instructor names",
+      "Choose the right rivet gauge"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Number each rivet",
+      "Check for tipped, cracked or cut heads, gaps under the head and dents in the sheet",
+      "Write accept or reject and the reason"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open the instructor's sheet",
+      "Measure each disagreement again together"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which rejects should be replaced",
+      "Say which should be left because drilling them out would do more harm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 30,
+     "can_dos": [
+      "aviation-maintenance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-030-7",
+   "name": "Where That Torque Came From",
+   "summary": "You trace the torque for six fasteners back to its source and show why feel is not good enough.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look them up",
+     "do": [
+      "Find each value in manufacturer's data or the standard table the instructor names",
+      "Record thread, dry or lubricated and the page"
+     ]
+    },
+    {
+     "name": "Work the hard cases",
+     "do": [
+      "Add the measured run-on torque of a self-locking nut when the data says to",
+      "Calculate the wrench setting with an extension from the two lengths"
+     ]
+    },
+    {
+     "name": "Test your hand",
+     "do": [
+      "Have six people tighten the same practice bolt by feel",
+      "Read each with a torque wrench and plot the spread"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the instructor the chart",
+      "Say what too little and too much torque do to a joint"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 30,
+     "can_dos": [
+      "aviation-maintenance-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-030-8",
+   "name": "Safety Wire Practice Board",
+   "summary": "You torque and double-twist safety wire bolt pairs on a board until every pair passes the instructor's look and tug.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Wear eye protection, since clipped wire ends fly",
+      "Get wire size and torque from the data the instructor gives",
+      "Reset the click wrench to its low end afterward"
+     ]
+    },
+    {
+     "name": "Torque",
+     "do": [
+      "Pull smoothly to one click",
+      "Do not back off to line up a hole",
+      "Swap the bolt or washer only as the data allows"
+     ]
+    },
+    {
+     "name": "Wire it",
+     "do": [
+      "Run the wire so it pulls the next bolt tighter",
+      "Twist about six to eight turns an inch for .032 wire",
+      "Bend the pigtail back"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Reject nicked, slack or loosening-direction wire",
+      "Cut it all off and redo it",
+      "Pass five pairs in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 30,
+     "can_dos": [
+      "aviation-maintenance-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-030-10",
+   "name": "Redo Shelf in the Shop",
+   "summary": "You start a shelf where learners show a failed part beside its redo, beginning with your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Go first",
+     "do": [
+      "Choose a part you spoiled",
+      "Write what happened, when you knew and what the drawing asked for"
+     ]
+    },
+    {
+     "name": "Redo it on the record",
+     "do": [
+      "Work out the cause and change one step",
+      "Tag the second part with the measurement that passed"
+     ]
+    },
+    {
+     "name": "Invite others",
+     "do": [
+      "Ask the instructor for a rule that nobody is mocked",
+      "Write a card with fault, cause and fix for each pair"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Lead a five-minute talk on the commonest cause",
+      "Ask the instructor whether learners now report mistakes sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 30,
+     "can_dos": [
+      "aviation-maintenance-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-030-11",
+   "name": "Museum Skin Panel Survey",
+   "summary": "You survey one panel of a museum airplane from behind the barrier and draw how its structure carries load.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose a panel",
+     "do": [
+      "Find a wing root, door edge or tail joint you can see closely",
+      "Ask staff before you photograph"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Count rivet rows, note flush or domed heads and estimate spacing against a ruler in the photo",
+      "Look for doublers and patches"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Sketch where ribs, spars, stringers or frames must run under the rivet lines",
+      "Mark where loads enter"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare with a cutaway drawing at home",
+      "Show the instructor one repair you spotted and what edge distance you would check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 30,
+     "can_dos": [
+      "aviation-maintenance-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-040-6",
+   "name": "Find the Center of Gravity",
+   "summary": "You work an airplane's empty weight and center of gravity from scale readings by hand and then catch any difference from the software.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the record",
+     "do": [
+      "List the scale readings, tare, arms and datum",
+      "Write what was on board, such as unusable fuel and full oil"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Subtract tare",
+      "Multiply each weight by its arm and divide total moment by total weight",
+      "Keep the signs right for arms ahead of the datum"
+     ]
+    },
+    {
+     "name": "Load it",
+     "do": [
+      "Add pilot, passengers, fuel and bags for two flights",
+      "Plot takeoff and landing on the envelope from the aircraft's data"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run the same case in a weight-and-balance program",
+      "Explain any gap over rounding and show the instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 40,
+     "can_dos": [
+      "aviation-maintenance-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-040-8",
+   "name": "Flare Without a Crack",
+   "summary": "You cut, deburr and flare tubing in the training shop until five ends in a row pass inspection.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the standard",
+     "do": [
+      "Find why aircraft fittings use a 37-degree flare and car tools make 45",
+      "Get the flare width limits from the instructor's reference"
+     ]
+    },
+    {
+     "name": "Prepare the tube",
+     "do": [
+      "Cut square with a tube cutter in light turns",
+      "Deburr inside and out",
+      "Slide the sleeve and nut on before you flare"
+     ]
+    },
+    {
+     "name": "Form it",
+     "do": [
+      "Set the tube to the right height in the tool",
+      "Turn until formed and no more",
+      "Clean out every chip"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Look with a magnifier for cracks, scratches, thin or lopsided flares",
+      "Tag each reject with its cause",
+      "Pass five to the instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 40,
+     "can_dos": [
+      "aviation-maintenance-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-040-9",
+   "name": "Planted Fault Meter Hunt",
+   "summary": "You find three faults the instructor hides on a low-voltage training board and prove each with meter readings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict first",
+     "do": [
+      "Draw the circuit",
+      "Write the voltage you expect at five test spots with the switch open and closed"
+     ]
+    },
+    {
+     "name": "Measure properly",
+     "do": [
+      "Check the leads on a known source",
+      "Read voltage across, current in series, and resistance with power off"
+     ]
+    },
+    {
+     "name": "Split it",
+     "do": [
+      "Test the middle of the circuit and drop the good half",
+      "Use voltage drop to find a high-resistance connection that continuity misses"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write fault, evidence and repair",
+      "Restore the board and show the instructor the reading that proves it is fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 40,
+     "can_dos": [
+      "aviation-maintenance-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-040-10",
+   "name": "Tired Hands Tag",
+   "summary": "You bring a stop-when-unfit check to your class, built on the twelve common human-factors causes of maintenance error.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the twelve",
+     "do": [
+      "Read the \"dirty dozen,\" including fatigue, pressure, distraction and complacency",
+      "Match three to your own close calls"
+     ]
+    },
+    {
+     "name": "Make the check",
+     "do": [
+      "Write four questions to ask before a shift",
+      "Design a tag that marks a job left partway and states the last step finished"
+     ]
+    },
+    {
+     "name": "Go first",
+     "do": [
+      "Use it for three weeks",
+      "Tell the instructor each time you stopped and what you handed over"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Report to the class how often each cause came up with no names",
+      "Ask the instructor to keep, change or drop the tag"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 40,
+     "can_dos": [
+      "aviation-maintenance-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-040-11",
+   "name": "Reading an Old Logbook",
+   "summary": "You visit a maintenance shop or school records room and reconstruct an aircraft's life from its retired logbooks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Arrange it through the instructor",
+      "Agree to handle the books only as shown and photograph nothing without permission"
+     ]
+    },
+    {
+     "name": "Reconstruct",
+     "do": [
+      "Build a timeline of total time, annual inspections, engine overhauls and major repairs",
+      "Match each repair to its form"
+     ]
+    },
+    {
+     "name": "Question it",
+     "do": [
+      "Find an entry too vague to rely on, a gap in time and a signature missing a certificate number",
+      "Say what a buyer or mechanic could not know"
+     ]
+    },
+    {
+     "name": "Write it better",
+     "do": [
+      "Redraft the weakest entry with description, data, date and signature lines",
+      "Have the mechanic there judge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 40,
+     "can_dos": [
+      "aviation-maintenance-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-075-9",
+   "name": "Never Done It List",
+   "summary": "You keep a live list of tasks you have never performed and turn each down until you have done it under someone who has.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write the list",
+     "do": [
+      "Go through your shop's jobs of the last year",
+      "Mark done alone, done under supervision, seen or never"
+     ]
+    },
+    {
+     "name": "Plan the first time",
+     "do": [
+      "Choose the three most likely to come up",
+      "Ask who can supervise and what data to read before"
+     ]
+    },
+    {
+     "name": "Say no well",
+     "do": [
+      "Practice \"I have not done that one, I need you there for it\"",
+      "Record each time you said it and the reply"
+     ]
+    },
+    {
+     "name": "Move the line",
+     "do": [
+      "After each supervised task write what surprised you",
+      "Have the supervisor agree before it leaves the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 75,
+     "can_dos": [
+      "aviation-maintenance-75-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-090-6",
+   "name": "Approved Data Decision File",
+   "summary": "You decide five proposed repairs or alterations as major or minor and assemble the approved data each would need.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take varied cases",
+     "do": [
+      "Include a skin repair near a pressure boundary, an antenna and an engine change",
+      "Add a seat swap and a repair beyond the manual's limits"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Read the type certificate data sheet, supplemental certificates, directives and structural repair manual",
+      "Check that each applies to the serial number and to earlier alterations"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State major or minor with the regulation",
+      "Name the data as approved or only acceptable and who could approve what is missing"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Give the file to an inspection authorization holder or engineer",
+      "Reverse any case the evidence does not carry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 90,
+     "can_dos": [
+      "aviation-maintenance-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-090-7",
+   "name": "Reliability Meeting Verdicts",
+   "summary": "You take a predictive-maintenance report into a review and rule on each recommended action with reasons a regulator could read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test the report",
+     "do": [
+      "Check fleet size, removal rate, time base and data errors",
+      "Ask what the model has never seen"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Mark each item schedule, defer or reject",
+      "Check deferral limits, required inspection items and directives that no model may move"
+     ]
+    },
+    {
+     "name": "Write the reason",
+     "do": [
+      "Give consequence, evidence and the date you will look again",
+      "Keep a list of rejections as carefully as approvals"
+     ]
+    },
+    {
+     "name": "Answer for it",
+     "do": [
+      "Defend three verdicts to quality and planning",
+      "Compare them with findings after 90 days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 90,
+     "can_dos": [
+      "aviation-maintenance-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-090-8",
+   "name": "Three Handover Audit",
+   "summary": "You audit three shift handovers during a heavy check and repair the weakest link before a step is lost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch them",
+     "do": [
+      "Compare what was said, what was written and the state of the aircraft",
+      "Mark open panels, disconnected lines and half-torqued joints"
+     ]
+    },
+    {
+     "name": "Trace one job",
+     "do": [
+      "Follow it over all three shifts",
+      "Find where a new person would have guessed"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Set a face-to-face handover at the aircraft with a written status, open steps and who inspects next",
+      "Limit it to what gets used"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Audit three more",
+      "Show the manager the change in missing information and in delay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 90,
+     "can_dos": [
+      "aviation-maintenance-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-090-9",
+   "name": "Not Tonight Conversation",
+   "summary": "You prepare for and review every release you hold through a season, so managers and customers hear the same calm facts each time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Write what was found, what the data requires, what could happen and the earliest honest time",
+      "Keep blame out"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague play an angry customer with passengers waiting",
+      "Hold the decision through offers, titles and silence"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Speak in person where you can",
+      "Follow with a written note",
+      "Log what was asked of you and by whom"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check whether each hold was right and could have been seen sooner",
+      "Give managers the two planning causes behind most of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 90,
+     "can_dos": [
+      "aviation-maintenance-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-100-7",
+   "name": "Rules for the Predicting Machine",
+   "summary": "You write your operation's policy on what AI and predictive tools may flag or schedule and what a certificated person must check.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List the tools",
+     "do": [
+      "Include trend alerts, records scanning, image inspection and planning",
+      "Write what decision each one touches"
+     ]
+    },
+    {
+     "name": "Draw the limits",
+     "do": [
+      "Bar any tool from approving return to service or closing a finding",
+      "Name the human check and its evidence for each output"
+     ]
+    },
+    {
+     "name": "Catch mistakes",
+     "do": [
+      "Plant known faults in copied data only, never on an aircraft or in its live records. Sample \"no defect\" results and track misses by aircraft type",
+      "Set the number that switches a tool off"
+     ]
+    },
+    {
+     "name": "Put it to work",
+     "do": [
+      "Take it through quality and the regulator's representative",
+      "Report the first quarter's errors to the people on the floor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 100,
+     "can_dos": [
+      "aviation-maintenance-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-100-8",
+   "name": "Rewrite One Inspection Item",
+   "summary": "You revise one checklist item, procedure or reliability rule that people get wrong and show from records that the new one works.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose from evidence",
+     "do": [
+      "Search audits, repeat write-ups and close calls",
+      "Watch three people carry out the present wording"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "State condition, access, tool, limit and record",
+      "Put warnings before the step",
+      "Test it with someone new to the type"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Check it against the maintenance program and manufacturer's data",
+      "Take it through the revision process and brief every shift"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare errors, time and findings before and after",
+      "Withdraw it if it only moved the problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 100,
+     "can_dos": [
+      "aviation-maintenance-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aviation-maintenance-100-9",
+   "name": "From Helper to Release Authority",
+   "summary": "You train three mechanics from close supervision to independent work and leave a written path others can follow.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Watch each do a familiar job and an unfamiliar one",
+      "Set goals in hands, data, judgment and records"
+     ]
+    },
+    {
+     "name": "Release in steps",
+     "do": [
+      "Move from beside, to check at stops, to sampling",
+      "Write the evidence for each move and be willing to reverse it"
+     ]
+    },
+    {
+     "name": "Build judgment",
+     "do": [
+      "Give each a hold decision and an error to investigate",
+      "Ask what they would tell the customer"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have another inspector evaluate all three",
+      "Pass on the plan with what you got wrong as a trainer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aviation-maintenance",
+     "rung": 100,
+     "can_dos": [
+      "aviation-maintenance-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

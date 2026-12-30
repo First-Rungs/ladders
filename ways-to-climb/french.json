@@ -1,0 +1,3229 @@
+{
+ "ladder": "french",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-french-000-1",
+   "name": "Hello and Thank You in French",
+   "summary": "The learner learns to say hello and thank you in French and uses them for real.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hear a speaker say each word three times",
+      "Copy the tune of it as well as the sounds"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Greet a toy, a pet and a person",
+      "Add a wave, bow or handshake that fits"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "With a parent, say both words to someone who speaks French",
+      "Tell the family what they said back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-000-2",
+   "name": "Song in French",
+   "summary": "The family learns one children's song in French and sings it together until nobody needs the recording.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose it",
+     "do": [
+      "Find a song with a short chorus",
+      "Learn what it's about"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sing daily",
+     "do": [
+      "Hum it first",
+      "Add one line every couple of days"
+     ]
+    },
+    {
+     "name": "Add movements",
+     "do": [
+      "Make up an action for each line",
+      "Sing it for a visitor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-000-3",
+   "name": "Language Detective Walk",
+   "summary": "The learner hunts for French in the neighborhood, on signs, labels, books and in voices.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick a place",
+     "do": [
+      "Choose a shop, library or street where you might find it",
+      "Bring a notebook"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Stay beside a grown-up and copy or draw three words you find",
+      "Guess what they mean from the pictures"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look them up at home",
+      "Keep one word to use this week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-000-4",
+   "name": "Picture Word Cards",
+   "summary": "The learner draws cards for favorite things and learns to say each one in French.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose words",
+     "do": [
+      "Pick eight things you love",
+      "Ask a speaker or a dictionary for each"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture per card",
+      "Keep the word on the back"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Spread them out and grab the one you hear",
+      "Let the learner call the words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-010-1",
+   "name": "Label the House",
+   "summary": "The learner labels twenty things at home in French and says each word whenever they touch it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make labels",
+     "do": [
+      "Look up each word with care",
+      "Copy it neatly"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Name an item aloud each time you use it",
+      "Ask family to join in"
+     ]
+    },
+    {
+     "name": "Peel them off",
+     "do": [
+      "Remove a label once you know the word",
+      "Finish when all are gone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-010-2",
+   "name": "Order in French",
+   "summary": "The learner practices and then orders food or drink from someone who speaks French.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Learn hello, \"I would like\", please and thank you",
+      "Act it out at home"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Choose a place where the staff speak French",
+      "Pick a calm time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Say it yourself",
+      "Thank them and write down one new word you heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-010-3",
+   "name": "My First Self-Introduction",
+   "summary": "The learner learns to say their first name, age, town and one thing they like, without notes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Build four short sentences",
+      "With a parent, check them with a speaker or teacher your parent knows"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say it to a mirror, then to family",
+      "Slow down for hard sounds"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "With a parent beside you, introduce yourself to a speaker your parent knows, and leave out your last name and address",
+      "Answer one question back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-conversation",
+     "rung": "greetings-and-introductions",
+     "can_dos": [
+      "english-conversation-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-french-010-4",
+   "name": "Five New Words at Dinner",
+   "summary": "The learner brings five words to dinner each week and the family uses them all evening.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick words you can use at the table",
+      "Learn to say them well"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Say each one and have everyone repeat it",
+      "Use it instead of the usual word"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Play a quick game with old words on weekends",
+      "Count how many still come easily"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-020-2",
+   "name": "Ten Minute Chat",
+   "summary": "Once a week the learner has a short talk with the same speaker, growing from memorized lines to real questions.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find a partner",
+     "do": [
+      "Choose a relative, teacher or trusted friend",
+      "Agree on a time and stay nearby"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring three questions each week",
+      "Keep a list of rescue lines such as \"please say that again\""
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Talk a minute longer each week",
+      "Write one thing you understood by surprise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-020-3",
+   "name": "Shopping List Trip",
+   "summary": "The learner writes the shopping list in French and uses it to find everything at the store.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "List ten items",
+      "Add how many of each"
+     ]
+    },
+    {
+     "name": "Shop",
+     "do": [
+      "Read each item aloud",
+      "Find it without translating for the family unless they're stuck"
+     ]
+    },
+    {
+     "name": "Pay and thank",
+     "do": [
+      "Practice the numbers in the total",
+      "Use a thank-you if the clerk speaks it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-020-4",
+   "name": "Picture Book for a Younger Child",
+   "summary": "The learner writes and draws an eight-page book with simple sentences and reads it to a beginner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Choose a pattern that repeats on each page",
+      "Write it with words you know"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask a speaker to mark mistakes",
+      "Fix and copy it out"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Read slowly and point",
+      "Help the listener say the repeating line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-030-1",
+   "name": "A Day Told in French",
+   "summary": "The learner records a three-minute account of an ordinary day, with past and future in it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Outline",
+     "do": [
+      "List what you did, are doing and will do",
+      "Choose linking words"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Speak from notes, not a script",
+      "Try again only once"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Listen with a speaker or teacher",
+      "Rerecord one part more clearly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-030-2",
+   "name": "Series Club",
+   "summary": "The learner watches a short show in French several times a week and moves from home-language captions to none.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose it",
+     "do": [
+      "Pick something that suits your age",
+      "Watch the first one together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch twice",
+     "do": [
+      "First for the story, then for words",
+      "Write three useful lines"
+     ]
+    },
+    {
+     "name": "Drop the help",
+     "do": [
+      "Turn captions off for the last week",
+      "Tell someone the plot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-030-3",
+   "name": "Host an Evening in French",
+   "summary": "The learner plans a small gathering where French is spoken for one hour with food and games.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "With a parent, invite two or three speakers or learners your family knows, and ask each one about food allergies",
+      "Choose easy games"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a card of helpful phrases for each seat",
+      "Prepare one topic, and make the food with a parent, leaving out anything a guest is allergic to"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "With a parent there the whole time, welcome everyone and keep the hour",
+      "Ask what they'd like next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-040-2",
+   "name": "Read a Short Book Unaided",
+   "summary": "The student reads a whole short book or graphic novel and learns to keep going without looking up every word.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Open to any page",
+      "Pick one where you miss fewer than one word in ten"
+     ]
+    },
+    {
+     "name": "Read daily",
+     "do": [
+      "Guess first",
+      "Look up only words that come back"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Write a short review",
+      "Recommend it or not to another learner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-040-3",
+   "name": "Helper at a Community Event",
+   "summary": "The student volunteers at an event where French is spoken and does a real job in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask an organizer how you can help",
+      "Go with a parent or a group"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the words for your job",
+      "Practice giving directions"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Work the whole shift",
+      "Note three moments you had to find another way to say it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "nonprofit-and-community-service",
+     "rung": 10,
+     "can_dos": [
+      "nonprofit-and-community-service-10-hands-1",
+      "nonprofit-and-community-service-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-french-040-4",
+   "name": "Placement Test Practice",
+   "summary": "The student takes a practice test at this level in all four skills and makes a plan from the results.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find one",
+     "do": [
+      "Use a free sample from an official exam body",
+      "Set a real time limit"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Do listening, reading, writing and speaking",
+      "Ask a teacher to score the last two"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose the weakest skill",
+      "Practice it four times a week for a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-1",
+   "name": "Opinion Talk With Questions",
+   "summary": "The student gives a five-minute talk that argues a view and then answers questions in French.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Choose a topic you care about",
+      "Give two reasons and one honest objection"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Speak from five key words",
+      "Learn phrases for agreeing and disagreeing"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give it to speakers or a class",
+      "Answer three questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-2",
+   "name": "News Two Ways",
+   "summary": "The student follows one news story in two languages and compares what each reports.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose a story",
+     "do": [
+      "Find it in a serious source in each language",
+      "Read or listen daily"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Note facts, tone and what's left out",
+      "Collect new words by topic"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Explain the story in French",
+      "Say which report was clearer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-3",
+   "name": "Weekend Without Your First Language",
+   "summary": "The student spends a full weekend using only French wherever people around them agree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Decide who takes part and what counts as an exception",
+      "Plan two outings"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Live it",
+     "do": [
+      "Cook, shop, text and rest in French",
+      "Carry a small notebook"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Write a page about the hardest moment",
+      "Choose ten words to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-4",
+   "name": "Homework Help for Newcomers",
+   "summary": "The student helps younger children who speak French with schoolwork at a library or school program.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Complete the program's helper steps",
+      "Ask what subjects they need"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Explain first in their language, then the school's",
+      "Praise effort"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask the children to correct you",
+      "Keep a list of what they taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-060-1",
+   "name": "Research Paper in French",
+   "summary": "The student researches a question using sources in French and writes a structured paper.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose a question local sources answer best",
+      "Find six good ones"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make an outline and draft",
+      "Cite every source"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a teacher correct it",
+      "Explain your findings aloud in ten minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-060-2",
+   "name": "Official Exam, Start to Finish",
+   "summary": "The student registers for, prepares and takes a recognized exam at this level.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose it",
+     "do": [
+      "Compare exams and dates",
+      "Check which ones colleges accept"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Study each section on a weekly plan",
+      "Sit two timed practice tests"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Go in rested",
+      "Note what surprised you, whatever the score"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-060-3",
+   "name": "Sit In on a University Lecture",
+   "summary": "The student attends a public lecture in French, in person or online, and takes usable notes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Look for one on a topic you know a little",
+      "Read a page about it first"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write key points, not sentences",
+      "Mark what you missed"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Write a summary from your notes",
+      "Check it with a recording or classmate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-060-4",
+   "name": "Translate for a Club or School",
+   "summary": "The student translates a flyer, form or web page for a school or club and has a skilled speaker check it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask who will read it and by when",
+      "Settle hard terms first"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write for meaning, not word by word",
+      "Read it aloud"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a fluent speaker edit it",
+      "List what you'd do faster next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-1",
+   "name": "Host a Panel in French",
+   "summary": "The student organizes and moderates a discussion with three speakers who see an issue differently.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a question without an easy answer",
+      "Invite the speakers and share the format"
+     ]
+    },
+    {
+     "name": "Moderate",
+     "do": [
+      "Keep time and draw out quiet voices",
+      "Sum up each view fairly"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Write a balanced report",
+      "Thank the speakers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "public-speaking",
+     "rung": 80,
+     "can_dos": [
+      "public-speaking-80-hands-1",
+      "public-speaking-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-2",
+   "name": "Novel in a Season",
+   "summary": "The student reads a full novel written for adults and discusses it with someone who has read it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask two readers for a suggestion",
+      "Learn a little about the writer"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Set weekly pages",
+      "Note style as well as story"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Bring four passages",
+      "Defend your reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-3",
+   "name": "Internship or Job in French",
+   "summary": "The student works where French is used daily and grows from careful to at ease.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Look for a role with real conversation",
+      "Prepare your resume in French"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Learn the field's words in week one",
+      "Ask a coworker to correct you"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask your supervisor about your language",
+      "Write three examples of growth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-4",
+   "name": "Explain Something Hard",
+   "summary": "The student explains a complex subject they know well to a fluent listener who doesn't know it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick something from work, science or art",
+      "Plan the order"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Use examples and comparisons",
+      "Check understanding along the way"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have the listener explain it back",
+      "Fix the part that got lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-080-1",
+   "name": "Seminar Paper and Presentation",
+   "summary": "The learner writes and presents original analysis in French at university standard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read scholarship in French",
+      "Find a gap or disagreement"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft with proper register",
+      "Get an academic reader's comments"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Speak from notes",
+      "Handle questions without switching languages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-080-2",
+   "name": "Term Abroad or Immersion Program",
+   "summary": "The learner studies in a setting where French is the only common one and sets goals beyond class.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose an accredited program",
+      "Settle housing, money and safety contacts"
+     ]
+    },
+    {
+     "name": "Live it",
+     "do": [
+      "Join one local group outside school",
+      "Keep a weekly language log"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give a talk about what you misunderstood at first",
+      "Stay in touch with two people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-080-3",
+   "name": "Dialect and Register Notebook",
+   "summary": "The learner studies how speech changes by region, age and situation and learns to adjust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Gather short clips from different speakers",
+      "Write what differs"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say one message to a friend, a boss and a stranger",
+      "Have a speaker rate the fit"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose the right tone in three real situations",
+      "Note the response"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-080-4",
+   "name": "Mentor a Beginner's First Semester",
+   "summary": "The learner guides a beginner through a first semester of French with weekly meetings.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Learn why they want it",
+      "Set two goals they can reach"
+     ]
+    },
+    {
+     "name": "Meet weekly",
+     "do": [
+      "Practice talking more than explaining",
+      "Bring something real to read"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Celebrate with a short talk in French",
+      "Help them plan the next step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-100-1",
+   "name": "Consecutive Interpreting Practice Log",
+   "summary": "The interpreter-in-training logs regular practice in note-taking and memory with recorded feedback.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Gather talks of growing length",
+      "Build your own note symbols"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Interpret in both directions",
+      "Record every session"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Mark additions, gaps and errors",
+      "Ask a working interpreter to score one a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "translation-and-interpreting",
+     "rung": 50,
+     "can_dos": [
+      "translation-and-interpreting-50-hands-1",
+      "translation-and-interpreting-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-french-060-5",
+   "name": "Club That Speaks French",
+   "summary": "The student starts a weekly club for learners and speakers and keeps it running for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Find a room and an adult sponsor",
+      "Invite both learners and fluent speakers"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Plan one topic and one game a week",
+      "Pair people at different levels"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Train a second leader",
+      "Write down what kept people coming"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-5",
+   "name": "Debate Practice Partner",
+   "summary": "The student argues one side of an issue each week, then switches sides, with a fluent partner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set topics",
+     "do": [
+      "Choose six questions",
+      "Agree on time limits"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Speak for three minutes without notes",
+      "Answer directly"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Defend the other side the next time",
+      "Note phrases that made the case stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-080-5",
+   "name": "University-Level Exam Sitting",
+   "summary": "The learner prepares for and takes the highest or second-highest level of a recognized exam.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study the format",
+     "do": [
+      "Read the scoring rules",
+      "Find where points are usually lost"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write weekly under time",
+      "Discuss hard topics with an educated speaker"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Take it",
+      "Use the report to choose your next reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-100-5",
+   "name": "Mentor New Interpreters",
+   "summary": "The experienced interpreter guides newcomers to the profession with practice, ethics talks and honest comments.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Match with one or two trainees",
+      "Agree goals and confidentiality"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Observe them",
+      "Talk through one hard ethical case each month"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Help them find a first assignment",
+      "Stay available for questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "german",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "spanish",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "mandarin-chinese",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "japanese",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "korean",
+     "rung": 100,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-000-5",
+   "name": "Bakery Words Play Shop",
+   "summary": "The learner sets up a pretend French bakery at home and learns the words for bread, cake, please and thank you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the shop",
+     "do": [
+      "With a grown-up beside you, shape big breads from play dough or paper, and keep them out of mouths",
+      "Make a sign that says \"boulangerie\""
+     ]
+    },
+    {
+     "name": "Learn the words",
+     "do": [
+      "Practice \"bonjour\", \"s'il vous plaît\" and \"merci\" with a speaker or recording",
+      "Say each one to a toy customer"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Greet every customer in French",
+      "Swap jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-020-5",
+   "name": "Playground Games in French",
+   "summary": "The learner learns a French counting rhyme and a simple playground game and plays them outdoors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the rhyme",
+     "do": [
+      "Say it slowly",
+      "Clap the strong beats"
+     ]
+    },
+    {
+     "name": "Learn the game",
+     "do": [
+      "Read or hear the rules",
+      "Act them out"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Teach two friends or cousins",
+      "Count only in French"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "french",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-030-5",
+   "name": "Market Day in French",
+   "summary": "The learner does a small market errand or a staged one with speakers, asking about price, amount and freshness in French.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn how to ask \"how much\" and for a half kilo",
+      "Practice numbers up to one hundred"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Find a stall or friend who speaks French",
+      "Let the learner do the talking"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Cook",
+     "do": [
+      "Use what you bought in a snack, with a parent beside you for any cutting or heat",
+      "Label it with a French name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-040-5",
+   "name": "French From Three Places",
+   "summary": "The student compares French spoken in three parts of the world and presents what stays the same and what changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Find clips from Africa, Europe and North America",
+      "Write three words or sounds that differ"
+     ]
+    },
+    {
+     "name": "Learn why",
+     "do": [
+      "Read a short history of French in one place",
+      "Ask a speaker if you can"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Play the clips and explain",
+      "Avoid calling any one of them the only right way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-5",
+   "name": "Letter of Complaint, Nicely Put",
+   "summary": "The student writes a formal letter in French that solves a made-up problem, using the right opening and closing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read two real examples",
+      "Copy the set phrases"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State the problem, the facts and what you want",
+      "Keep it polite"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a teacher grade it for register",
+      "Rewrite the closing if it's too casual"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-000-6",
+   "name": "Thumb Is Un in Paris",
+   "summary": "Count to five in French the way many French families do, starting with the thumb, and use it to serve toy guests.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Learn the five sounds from a native recording",
+      "Place five large cups and toy guests on the floor",
+      "Keep other counting words welcome"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Hold up your thumb for \"un\", then one finger for \"deux\"",
+      "Do \"trois, quatre, cinq\" slowly together"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Give one cup to each toy",
+      "Let a helper say \"merci\"",
+      "Answer \"voilà\" if you can"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Raise a hand with one, two or three fingers",
+      "Tell the number or let the grown-up say it while you match it with cups"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-040-6",
+   "name": "Background, Then the Doorbell",
+   "summary": "Tell one small mishap in French with a scene in the imparfait and events in the passé composé.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch a calm room for five lines of background",
+      "Add five action pictures, such as someone rang, the cup fell and the lights went out"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Use il faisait, j'étais and il y avait for the scene",
+      "Use sonner, tomber and s'éteindre for events",
+      "Check être and agreement for the last two"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Record it once without notes",
+      "Stop where every action sounds like background",
+      "Change one form and hear how the story moves"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a French speaker hold up a blue or red card for scene or event",
+      "Explain two choices they question",
+      "Retell it with a new ending"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-050-6",
+   "name": "Doubt, Wish, Fact",
+   "summary": "Sort twenty French sentences by what the speaker thinks and use the subjunctive only where the meaning asks for it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take examples of vouloir que, il faut que, douter que, penser que and il est vrai que from a reliable grammar",
+      "Add ten from real articles"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark wish, need, doubt, feeling or claimed fact",
+      "Write why \"je pense qu'il vient\" and \"je ne pense pas qu'il vienne\" can take different forms"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a six-line family disagreement",
+      "Use four different triggers and one normal indicative clause",
+      "Look up après que, where the grammar rule and everyday speech often disagree"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let a teacher remove the first half of each sentence",
+      "Give two possible beginnings",
+      "Repair a mood you chose only because the word que was there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-070-6",
+   "name": "Thesis, Antithesis, Way Through",
+   "summary": "Write a French dissertation on a public or literary question whose third part solves the conflict instead of repeating both sides.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Problem",
+     "do": [
+      "Turn a broad prompt into one exact problématique",
+      "Define two words that have more than one meaning",
+      "Choose sources you can cite"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write thesis, strongest answer and a new distinction for part three",
+      "Give each two reasons and one example",
+      "Make every heading a full idea"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use one linked introduction, reasoned transitions and a conclusion that answers without repeating",
+      "Keep quotations short"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read only the introduction and three headings to a teacher",
+      "Have them predict your answer",
+      "Revise any part three that only says \"it depends\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-090-6",
+   "name": "Note de Synthèse, Six Documents",
+   "summary": "Turn six French documents with different views into a one-page briefing a professional reader can use without adding your opinion.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Gather a statistic, law or policy extract, article, interview, chart and short letter",
+      "Mark date, author, purpose and claim",
+      "Exclude private work files"
+     ]
+    },
+    {
+     "name": "Group",
+     "do": [
+      "Make three shared questions across the six, not six summaries",
+      "Note agreement, disagreement and missing evidence",
+      "Keep one source number beside each idea"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use a clear title, short introduction and two-level plan",
+      "Keep direct quotation rare",
+      "Name the source of any fact that could surprise the reader"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a French-speaking colleague answer four questions from the page alone",
+      "Remove a sentence that cannot be traced and one that smuggles in your view"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-french-100-6",
+   "name": "False Friend at the Podium",
+   "summary": "Build an interpreter's risk list of twenty French and English false friends and control them in live speech without stopping the message.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a trainer, use words such as éventuel, assister, demander, déception and contrôler",
+      "Add register, common phrase and one dangerous wrong meaning"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Hear each in five short speeches",
+      "Keep a natural lag",
+      "Say the intended idea, not the look-alike",
+      "Note when the false friend is the right word in another field"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Add numbers, names and a passive French sentence",
+      "Practice a clean correction once",
+      "Do not explain the language joke to listeners"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Interpret ten unseen extracts both ways",
+      "Have the trainer score sense, completeness and correction",
+      "Publish your list without copying any client's words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "french",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

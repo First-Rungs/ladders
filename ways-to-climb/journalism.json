@@ -1,0 +1,1728 @@
+{
+ "ladder": "journalism",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-journalism-005-4",
+   "name": "Three Questions at Dinner",
+   "summary": "The reporter gets a real story from someone's ordinary day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and remember",
+     "do": [
+      "Use three different question words",
+      "Say the answers back"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Report it to someone who wasn't there",
+      "Let the person check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 5,
+     "can_dos": [
+      "journalism-05-hands-1",
+      "journalism-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-005-5",
+   "name": "Exactly What They Said",
+   "summary": "The reporter practices keeping someone's words the way they said them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and write",
+     "do": [
+      "Hear one short answer",
+      "Don't interrupt",
+      "Put down the exact words you can remember"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read it back",
+      "Fix even one changed word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 5,
+     "can_dos": [
+      "journalism-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-1",
+   "name": "Bedtime News Report",
+   "summary": "Every night for two weeks, the learner gives the family one news report about their day: who was there, what happened and where. A grown-up helps with the three questions until the learner can give the report alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the questions",
+     "do": [
+      "Make three cards with a grown-up: a face for who, a star for what and a house for where",
+      "Practice one report about breakfast using the cards"
+     ]
+    },
+    {
+     "name": "Report every night",
+     "do": [
+      "At bedtime, pick one thing you saw that day and answer the three cards",
+      "Do it every night for two weeks"
+     ]
+    },
+    {
+     "name": "Report alone",
+     "do": [
+      "Give a report without the cards and without help",
+      "Have a grown-up check you said who, what and where"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-2",
+   "name": "Really Happened or Pretend",
+   "summary": "The family plays a dinner game where each person tells a short story, and the others guess whether it really happened or is pretend. The learner takes turns telling both kinds and always says honestly which one it was at the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Real or pretend",
+     "do": [
+      "Look at a picture book with a grown-up and say which parts could really happen and which are pretend",
+      "Talk about why news reporters only tell things that really happened"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "At dinner, tell one short story that really happened and one that is pretend, on different nights",
+      "Let the family guess, then say which one it was",
+      "Play at least four times"
+     ]
+    },
+    {
+     "name": "Show you can tell",
+     "do": [
+      "Listen to a grown-up's story and say whether it really happened or is pretend",
+      "Tell a grown-up one thing that really happened today and say how you know it is real"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-3",
+   "name": "Little Reporter at the Park",
+   "summary": "The learner goes to a nearby park or playground as a little reporter with a toy microphone, watching what happens. Back home they report the news to the family: who was there, what happened and where in the park.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Make a toy microphone from a paper roll and a ball of foil",
+      "Practice saying who, what and where with a grown-up"
+     ]
+    },
+    {
+     "name": "Go and watch",
+     "do": [
+      "At the park, stay with your grown-up and watch for something interesting happening",
+      "Say quietly to your grown-up what you see as it happens"
+     ]
+    },
+    {
+     "name": "Report the news",
+     "do": [
+      "At home, hold your microphone and tell the family who was there, what happened and where",
+      "Answer one question from the family about your report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-4",
+   "name": "Our Fridge News Wall",
+   "summary": "The learner makes a news wall on the fridge where they tape a drawing of something that happened in the family each few days, with a caption they tell a grown-up to write underneath. At the end the wall is a picture newspaper of the family's week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the wall",
+     "do": [
+      "Decorate a title card that says Family News",
+      "With a grown-up, stick it on the fridge with tape, not magnets, and leave space underneath for pictures"
+     ]
+    },
+    {
+     "name": "Draw and caption",
+     "do": [
+      "Draw something real that happened, such as a visitor or a rainy walk",
+      "Tell a grown-up one sentence to write under it",
+      "Tape up at least four pictures with a grown-up over two weeks"
+     ]
+    },
+    {
+     "name": "Read the wall",
+     "do": [
+      "Show a visitor or family member the wall",
+      "Tell them about each picture using the caption"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-5",
+   "name": "Picture News for Grandma",
+   "summary": "The learner sends picture news to a grandparent or relative who lives far away: a drawing of something real that happened, with a caption they tell a grown-up to write. They send one every week for a few weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick real news",
+     "do": [
+      "Choose something that really happened this week that the relative would like to hear",
+      "Tell a grown-up whether it is real or pretend before you draw it"
+     ]
+    },
+    {
+     "name": "Draw and caption",
+     "do": [
+      "Draw the news picture",
+      "Tell a grown-up the caption to write under it"
+     ]
+    },
+    {
+     "name": "Send it",
+     "do": [
+      "Put it in an envelope, help with the stamp and post it",
+      "Send a new picture each week for three weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-hands-1",
+      "journalism-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-005-1",
+   "name": "Reporter's Question Dice",
+   "summary": "The learner makes a paper die with who, what, when, where, why and how on its faces, then rolls it to ask family members about their day. At the end they report one person's answers to someone else in the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the die",
+     "do": [
+      "Fold a paper cube from a template and write one question word on each face",
+      "Say each question word and what it asks about"
+     ]
+    },
+    {
+     "name": "Roll and ask",
+     "do": [
+      "Roll the die three times and ask a family member a question about their day with each word",
+      "Remember or jot down their answers"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Tell another family member what you found out, like a reporter",
+      "Check with the first person that you got it right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 5,
+     "can_dos": [
+      "journalism-05-head-1",
+      "journalism-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-005-3",
+   "name": "News for Someone Who Missed It",
+   "summary": "After a family event such as a birthday or a big game, the learner asks a family member who was there three reporter's questions, then reports the answers to a relative who could not come, by phone or in a card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the questions",
+     "do": [
+      "Pick a relative who will miss an upcoming family event",
+      "Write three questions using who, what, when, where, why or how"
+     ]
+    },
+    {
+     "name": "Ask at the event",
+     "do": [
+      "Ask a family member your three questions",
+      "Write or draw short notes of their answers"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Call or write to the relative who missed it and tell them the answers",
+      "Say who told you each answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 5,
+     "can_dos": [
+      "journalism-05-hands-1",
+      "journalism-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-010-1",
+   "name": "Fact or Opinion Sort",
+   "summary": "The learner cuts sentences out of old children's magazines, flyers and cereal boxes and sorts them into two piles: facts that can be checked and opinions that say what someone thinks. At the end they write three facts and three opinions about the same thing and test the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cut and sort",
+     "do": [
+      "Cut out twenty sentences from old magazines, flyers and boxes",
+      "Sort them into a fact pile and an opinion pile",
+      "For each fact, say how someone could check it"
+     ]
+    },
+    {
+     "name": "Check the tricky ones",
+     "do": [
+      "Go through the piles with a grown-up and talk about any you disagree on",
+      "Glue the final piles on a poster with the headings fact and opinion"
+     ]
+    },
+    {
+     "name": "Write your own",
+     "do": [
+      "Write three facts and three opinions about your street or school",
+      "Read them to the family in a mixed-up order and see if they can sort them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 10,
+     "can_dos": [
+      "journalism-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-010-2",
+   "name": "Cover the School Event",
+   "summary": "The learner goes to a real school or neighborhood event, such as a sports day, fair or clean-up, as a reporter with a notebook. At home they write a short report that answers who, what, when and where, with a headline that says what happened.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose an event you will attend with a grown-up beside you and write who, what, when and where at the top of a notebook page",
+      "Write two things you want to find out there"
+     ]
+    },
+    {
+     "name": "Report at the event",
+     "do": [
+      "Take notes on what happens and who is involved",
+      "Write down the time and place exactly"
+     ]
+    },
+    {
+     "name": "Write it up",
+     "do": [
+      "Write a short report that answers who, what, when and where",
+      "Write a headline that says what happened, not just the name of the event",
+      "Read it to a grown-up who was not there and check they could follow it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 10,
+     "can_dos": [
+      "journalism-10-hands-1",
+      "journalism-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-010-3",
+   "name": "Headline Weekend",
+   "summary": "Over one weekend the learner writes a headline for everything that happens at home, from a burnt pancake to a lost sock, and pins them up. The family judges which headlines best say what happened, and the learner rewrites the weakest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study headlines",
+     "do": [
+      "Look at five headlines in a children's newspaper and say what happened in each",
+      "Notice which words they use and which they leave out"
+     ]
+    },
+    {
+     "name": "Write all weekend",
+     "do": [
+      "Write a headline on a sticky note for at least eight things that happen at home",
+      "Stick them on a door or wall as you go"
+     ]
+    },
+    {
+     "name": "Judge and rewrite",
+     "do": [
+      "Ask the family to vote for the headline that best tells what happened",
+      "Rewrite the three weakest so they say what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 10,
+     "can_dos": [
+      "journalism-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-010-4",
+   "name": "Weekly Report and Corrections",
+   "summary": "Once a week for a few weeks, the learner writes a short report about something real at home and hands it to a parent acting as editor, who checks it for mistakes. The learner fixes each mistake, thanks the editor and keeps a corrections box like a real newspaper.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write each week",
+     "do": [
+      "Write a short report of something real that happened at home that week",
+      "Hand it to your editor"
+     ]
+    },
+    {
+     "name": "Fix and thank",
+     "do": [
+      "Fix each mistake the editor finds, such as a wrong day or name",
+      "Say thank you to the editor for each one",
+      "Write each fix in a Corrections box at the bottom of the report"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After four reports, count your mistakes and see if they got fewer",
+      "Tell the editor what kind of mistake you will watch for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 10,
+     "can_dos": [
+      "journalism-10-heart-1",
+      "journalism-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-000-6",
+   "name": "Breaking News From the Kitchen",
+   "summary": "Every evening for two weeks you stand behind a cardboard TV frame and report one true thing that happened at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Help cut a big window in a box with a grown-up",
+      "Choose a wooden spoon for a microphone"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say who was there, what happened and where",
+      "Tell what happened first and what happened last"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask someone who was there if you got it right",
+      "Say correction and fix it if you did not"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Tell one pretend story at the end of the week",
+      "Have your family guess which report was pretend and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 0,
+     "can_dos": [
+      "journalism-00-head-1",
+      "journalism-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-015-5",
+   "name": "Her Words, Not Mine",
+   "summary": "You listen to one short thing a family member says each day and write it down exactly, with quotation marks in the right place.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask a family member to say one sentence about their day",
+      "Write it before you talk again"
+     ]
+    },
+    {
+     "name": "Read back",
+     "do": [
+      "Read it aloud and let them fix any word",
+      "Put quotation marks only around words they really said"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Write the same thing in your own words with no quotation marks",
+      "Say why both are fair and which one is exact"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "After ten days cover the names and marks",
+      "Ask your family which lines are quotes and check your answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 15,
+     "can_dos": [
+      "journalism-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-015-6",
+   "name": "Five Open Questions for Grandpa",
+   "summary": "You interview an older relative with five open questions and write a half-page story that uses one exact quote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write questions that start with how, why or tell me about",
+      "Cross out any that a yes could finish"
+     ]
+    },
+    {
+     "name": "Ask first",
+     "do": [
+      "Say you want to write about them and who will read it",
+      "Stop or skip a topic if they say no"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Write key words and circle the best sentence",
+      "Ask them to say it again slowly so you get it right"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Tell who, what and when, then drop the quote where it adds feeling",
+      "Read it to them before anyone else sees it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 15,
+     "can_dos": [
+      "journalism-15-hands-1",
+      "journalism-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-015-7",
+   "name": "The Quote That Got Bent",
+   "summary": "You act out how moving or cutting words changes what a person meant and make a rule card for fair quoting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask a parent to say two sentences about a food they like and one thing they do not like",
+      "Write all of it"
+     ]
+    },
+    {
+     "name": "Bend it",
+     "do": [
+      "Copy only half so it sounds like the opposite",
+      "Read it to them and watch what they say"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Use the full sentence or explain the missing part in your own words",
+      "Ask if it now matches what they meant"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Write three rules, such as exact words, right speaker and nothing cut that changes the meaning",
+      "Test them on a quote in a newspaper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 15,
+     "can_dos": [
+      "journalism-15-head-1",
+      "journalism-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-015-8",
+   "name": "Two Reports, One Page",
+   "summary": "You and a partner make a one-page newsletter with a name, two short reports and a headline for each, and give it to your household.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Fold a sheet into columns",
+      "Choose two true events from this week that both of you can check"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Split the jobs",
+      "Ask one person who was there for each story and copy a quote exactly"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Write headlines with a strong verb",
+      "Put the bigger news at the top and leave a corrections box at the bottom"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Check names, spelling and permission before it is copied",
+      "Keep it inside the family"
+     ],
+     "who": "parent"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 15,
+     "can_dos": [
+      "journalism-15-hands-2",
+      "journalism-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-015-9",
+   "name": "Permission Slip Reporter",
+   "summary": "You show a parent three times that you can ask before writing about someone and drop the story kindly when the answer is no.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the ask",
+     "do": [
+      "Say what you are writing, who will read it and that no is a fine answer",
+      "Practice with a parent playing shy, busy and cross"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Ask two family members for a small true story",
+      "Let each one choose if their name is used"
+     ]
+    },
+    {
+     "name": "Take the no",
+     "do": [
+      "Have someone turn you down",
+      "Say thank you and cross out your notes in front of them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain to your parent why a no counts even for a funny story",
+      "Ask the people you wrote about if you kept your word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 15,
+     "can_dos": [
+      "journalism-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-6",
+   "name": "When We Will Hide a Name",
+   "summary": "You write a one-page policy on verification and anonymous sources and test it on six hard requests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Compare the public standards of three news outlets",
+      "Note who must know the source's identity"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Say when a name may be withheld and who approves",
+      "Set how many sources a claim needs and how readers are told why"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try a bullied student, a teacher with a grudge, a leaked memo and three more",
+      "Rewrite where two editors reach different answers"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take it to staff and adviser",
+      "Record the first real use and what the page failed to foresee"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-7",
+   "name": "Budget Meeting at Eight",
+   "summary": "You run a student publication's weekly news meeting and get a balanced plan out on time across print, web and social.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Keep a budget line for each story with slug, reporter, length, art and deadline",
+      "Hold one evergreen story in reserve"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Limit pitches to one sentence and one question",
+      "Say no to weak ones with a reason"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Read big stories at the outline stage",
+      "Leave an hour between final proof and publish for names, numbers and headlines"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Track what missed deadline and why",
+      "Have the adviser compare the plan with what readers got"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-8",
+   "name": "Contest Entry, Judge's Chair",
+   "summary": "You raise one published story to contest standard by scoring it as a judge would and reporting what it lacked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read rules",
+     "do": [
+      "Get the current criteria of a state or national student contest",
+      "Score last year's winners before your own"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Mark your story on reporting, sources, writing and impact",
+      "Find the weakest point a judge would circle"
+     ]
+    },
+    {
+     "name": "Rework",
+     "do": [
+      "Do the missing interview or document work for a follow-up",
+      "Cut a tenth of the words without losing a fact"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Check date, length and category limits",
+      "Have two outside editors score it blind and enter only if it meets the winners' mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-9",
+   "name": "Principal on Line One",
+   "summary": "You handle three staged complaints about a hard story and show your adviser you can listen, hold firm and correct in the right cases.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the story",
+     "do": [
+      "List each disputed fact with its proof",
+      "Mark which choices were judgment"
+     ]
+    },
+    {
+     "name": "Take the calls",
+     "do": [
+      "Have adults play a school leader, an angry parent and a hurt student",
+      "Let each finish before you answer"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose stand, clarify or correct",
+      "Give the reason in two sentences and a time for your reply"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write each response",
+      "Have the adviser say where you gave way too soon or dug in too long"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-heart-1",
+      "journalism-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-10",
+   "name": "Staff Boot Camp, Three Afternoons",
+   "summary": "You train new staff in interviewing, verification and headlines and give each their first edited clip.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Build each session around one real story from your archive",
+      "Prepare one fact sheet with three hidden errors"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have pairs interview, check quotes and write a lead in twenty minutes",
+      "Show your own worst first draft"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Sit with every newcomer for ten minutes",
+      "Pick the one habit they should fix first"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Assign a small true story through the adviser",
+      "Check in a month who is still filing and ask the rest why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-hands-1",
+      "journalism-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-060-11",
+   "name": "Same Story, Three Shapes",
+   "summary": "You lead one story across print, web and social so that each version stands alone and none overstates it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a story with a number, a person and a place",
+      "Agree on the one fact every version must carry"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Give print the full account, web links and updates, and social one checked fact with a clear image",
+      "Write alt text for each picture"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Compare each headline and post with the story's strongest proof",
+      "Ban the word that promises more"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Look at time read and questions asked, not only clicks",
+      "Ask five readers of each version what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 60,
+     "can_dos": [
+      "journalism-60-hands-1",
+      "journalism-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-6",
+   "name": "Press Law Field Guide, Your State",
+   "summary": "You write a working guide to the press law of your state and have a media lawyer or law teacher mark it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Find the statutes and leading cases on defamation, privacy, recording, records, meetings and source protection",
+      "Note time limits and exemptions"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put each on one page as rule, example and danger sign",
+      "Say where federal law differs"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Draft a records request and an appeal of a denial",
+      "Write the sentence you would read aloud if a meeting were closed improperly"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Get the lawyer's marks",
+      "Test the guide on two reporters with a live question and fix what misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-7",
+   "name": "Four Formats Before Sunday",
+   "summary": "You report one local issue and produce a text story, an audio piece, a short video and a chart that each carry something the others cannot.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Decide which part needs a voice, which needs to be seen and which is a number",
+      "List shots and sounds before you go"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Working only in offices, homes and other calm indoor places where you are invited, gather natural sound, wide, medium and tight shots, and the source data",
+      "Get names and permission each time"
+     ]
+    },
+    {
+     "name": "Produce",
+     "do": [
+      "Cut video to action, not talking heads",
+      "Label the chart with source and date and caption every clip"
+     ]
+    },
+    {
+     "name": "File",
+     "do": [
+      "Have an editor check that all four agree",
+      "Publish or pitch and log what you would drop next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-8",
+   "name": "Invite Me When There Is No News",
+   "summary": "You spend a season meeting people in a community that is not yours and let them mark up your coverage of it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read first",
+     "do": [
+      "Collect a year of your outlet's stories on the community",
+      "Mark who speaks and what the topic always is"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Attend open public events with an introduction from someone there",
+      "Ask what is misunderstood before you ask for a quote"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write a story they proposed",
+      "Include people who disagree with one another"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Take the printed story back",
+      "Record what they say was wrong and what you now ask differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-9",
+   "name": "The Promise Ledger",
+   "summary": "You keep a secure record of every promise made to a source and close each one when the story runs.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Log",
+     "do": [
+      "Write terms, date, callback and what was agreed about naming, using codes for sensitive people",
+      "Keep it apart from story notes"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Read the terms back at the end of each talk",
+      "Ask your editor before you promise anything you cannot keep alone"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Call before publication on facts and timing",
+      "Tell sources who were cut"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Review it each quarter",
+      "Fix any broken promise with a call, not a message, and tell your editor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-10",
+   "name": "Originality and Proof Audit",
+   "summary": "You hand an editor a finished story with a footnote for every fact and pass a line-by-line check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Annotate",
+     "do": [
+      "Tie each sentence to a recording, document, link or named witness",
+      "Highlight any line you only believe"
+     ]
+    },
+    {
+     "name": "Trace words",
+     "do": [
+      "Compare your paraphrases with the source text",
+      "Credit any other outlet that had it first"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Call back on titles, ages and sequence",
+      "Open every document again instead of trusting your notes"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have the editor choose thirty facts",
+      "Fix or cut each one that fails and send the file with the story"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-heart-1",
+      "journalism-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-080-11",
+   "name": "Public Meeting for People Who Work Nights",
+   "summary": "You cover a public body for readers who can never attend and make the coverage useful before the vote, not after.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ahead",
+     "do": [
+      "Read the packet the day it posts",
+      "Publish what is proposed, what it costs and how to comment"
+     ]
+    },
+    {
+     "name": "During",
+     "do": [
+      "Track motion, amendment and vote by name",
+      "Get reaction from someone affected and someone in favor"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Say what happens next and when",
+      "Give the records behind the main number"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask night-shift readers what they could use",
+      "Have your editor compare questions before and after the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 80,
+     "can_dos": [
+      "journalism-80-hands-1",
+      "journalism-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-090-6",
+   "name": "Hypothesis, Documents, Kill Date",
+   "summary": "You write a full plan for an investigation that states what would prove it wrong and when the newsroom should stop.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "State",
+     "do": [
+      "Write the smallest and largest story the facts could support",
+      "List what evidence would sink each"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Make a timeline, a people chart and a records list with request dates",
+      "Mark the documents that exist even if people deny it"
+     ]
+    },
+    {
+     "name": "Weigh risk",
+     "do": [
+      "List danger to sources, reporters and subjects",
+      "Set secure channels, legal review points and who can call a halt"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Give the editor a budget, checkpoints and a kill date",
+      "Have a reporter outside the team attack the premise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 90,
+     "can_dos": [
+      "journalism-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-090-8",
+   "name": "Threat Model for One Source",
+   "summary": "You build a protection plan for a sensitive source and have a digital security trainer try to break it on paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Say what must be protected, from whom and what they could do to get it",
+      "Include phones, travel, printers and shared calendars"
+     ]
+    },
+    {
+     "name": "Reduce",
+     "do": [
+      "Collect less and keep identities out of notes",
+      "Choose encrypted contact, separate devices and a way to verify each other"
+     ]
+    },
+    {
+     "name": "Plan failure",
+     "do": [
+      "Decide what happens after a subpoena, a lost phone or a leak",
+      "Name the lawyer and editor to call"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk the trainer through first contact to storage",
+      "Fix each hole before the source shares anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 90,
+     "can_dos": [
+      "journalism-90-heart-1",
+      "journalism-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-090-9",
+   "name": "When Our Story Was Wrong",
+   "summary": "You lead an open review of a flawed story, from first tip to final edit, and publish what the newsroom will change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Reconstruct",
+     "do": [
+      "Gather drafts, notes and messages with a lawyer's advice",
+      "Interview each person alone before any group talk"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Mark the doubt someone raised and where it stopped",
+      "Tell a reporting fault from an editing fault"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Meet those harmed and hear them out",
+      "Correct or retract in words as prominent as the error"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Set two specific new checks with owners",
+      "Report in six months if they caught anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 90,
+     "can_dos": [
+      "journalism-90-heart-1",
+      "journalism-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-090-10",
+   "name": "Records Clinic for Small Newsrooms",
+   "summary": "You help three small newsrooms plan records-based investigations and edit each one from request to finished draft.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask each for a question its readers keep raising",
+      "Help pick one with records that must exist"
+     ]
+    },
+    {
+     "name": "Request",
+     "do": [
+      "Narrow each request by office, date and record type",
+      "Teach how to track replies, fees and appeals"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Meet weekly on proof, not prose",
+      "Ask for the strongest document and the largest hole"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Let each newsroom publish as its own",
+      "Collect their request letters and results for others to reuse"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 90,
+     "can_dos": [
+      "journalism-90-hands-2",
+      "journalism-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-100-6",
+   "name": "From Ida B. Wells to the Algorithm",
+   "summary": "You design and teach a course on journalism's craft, law and ethics built on five works that changed what reporters do.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pair works such as Southern Horrors and Ten Days in a Mad-House with recent investigations",
+      "Ask what each method would face today"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Give each class a decision to make before the outcome is known",
+      "Add units on business models and AI with current evidence"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students report, verify and correct in public",
+      "Bring in a lawyer and a person once covered badly"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Judge by revised reporting, not essays",
+      "Share the syllabus and what failed with other teachers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 100,
+     "can_dos": [
+      "journalism-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-100-7",
+   "name": "The Desk That Can Say Stop",
+   "summary": "You lead an investigative desk for a year under written standards that any member can use to hold a story.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree on proof levels, response time, source approval and AI use",
+      "Write who can stop publication, including the newest reporter"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Keep a mix of quick, medium and long work",
+      "Kill weak projects early and say why without blame"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Track hours, stress and safety",
+      "Take the heat from outside yourself"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Report corrections, holds and outcomes to the newsroom",
+      "Have an outside editor audit two published stories"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 100,
+     "can_dos": [
+      "journalism-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-100-8",
+   "name": "Stand Up for a Barred Reporter",
+   "summary": "You take up one press freedom problem affecting other journalists and see it through to a documented result.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose closed records, a seized device or a barred reporter",
+      "Get the reporter's consent and a media lawyer's reading"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Gather the facts and like cases",
+      "Join with other newsrooms, rivals included"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Support a letter, testimony, court brief or policy change",
+      "Keep your advocacy out of your own news coverage of it"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Publish what was won, lost or delayed",
+      "Leave a file the next reporter can use on the first day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 100,
+     "can_dos": [
+      "journalism-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-100-9",
+   "name": "Ten Reporters, Ten First Leads",
+   "summary": "You mentor new journalists for a year each and measure the help by the work they lead without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Ask what story they are afraid to pitch",
+      "Look at their notes and raw interviews, not only finished copy"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Meet every two weeks on one live choice",
+      "Let them hear you make a hard call and doubt a story"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Introduce them to editors and give the byline room",
+      "Speak up about pay and safety where they cannot"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask each what you should stop doing",
+      "Pass on the method to one who now mentors another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 100,
+     "can_dos": [
+      "journalism-100-heart-1",
+      "journalism-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-journalism-100-10",
+   "name": "Did It Change What People Know",
+   "summary": "You put your own body of work before an outside panel and test whether it changed public understanding or only won notice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "List the series, corrections, citations, laws and lawsuits that followed",
+      "Mark what would have happened anyway"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview people covered, officials and rival reporters through someone other than you",
+      "Include those who say it did harm"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check what readers believed before and after where surveys exist",
+      "State where there is no evidence"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Defend it to the panel",
+      "Publish their judgment and the next question your work left open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "journalism",
+     "rung": 100,
+     "can_dos": [
+      "journalism-100-hands-1",
+      "journalism-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

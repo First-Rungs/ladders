@@ -1,0 +1,662 @@
+{
+ "ladder": "amateur-radio",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-amateur-radio-guest-operator-1",
+   "name": "First Contact with a Licensed Operator",
+   "summary": "With a licensed operator in charge, the learner talks to someone far away by radio.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask a parent to find a licensed operator",
+      "Decide what you'll say"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Keep your parent with you the whole time, and listen first",
+      "Speak when the operator says",
+      "Share no last name, school or home address"
+     ]
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Mark on a map where the other person was",
+      "Thank the operator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-guest-operator-2",
+   "name": "Letters Over the Air",
+   "summary": "The learner learns the radio alphabet and uses it to spell words clearly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and use",
+     "do": [
+      "Study five letters a day",
+      "Say them aloud",
+      "Spell your name from another room"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Write down words someone spells",
+      "Check them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    },
+    {
+     "ladder": "air-transport-operations",
+     "rung": 10,
+     "can_dos": [
+      "air-transport-operations-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-guest-operator-3",
+   "name": "Radio Club Visit",
+   "summary": "The family visits a radio club or public radio day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose an event with a parent",
+      "Learn when it's okay to talk"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Ask to see two radios",
+      "Learn what each can reach"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out how members got started",
+      "Write one next step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-guest-operator-4",
+   "name": "How Radio Travels",
+   "summary": "The learner explains how a voice gets from one antenna to another.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and test",
+     "do": [
+      "Show voice, radio, waves and another radio",
+      "Listen to a weather or broadcast radio in three places",
+      "Compare the sound"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what blocked it",
+      "Name what you still wonder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    },
+    {
+     "ladder": "broadcasting-and-podcasting",
+     "rung": 15,
+     "can_dos": [
+      "broadcasting-and-podcasting-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-guest-operator-5",
+   "name": "Log Your Listening",
+   "summary": "The learner listens to public radio signals and keeps a careful log.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up and listen",
+     "do": [
+      "Use a receiver with a parent",
+      "Choose a quiet time",
+      "Write date, time and what you heard"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Try morning and evening",
+      "Find when signals travel farther"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "guest-operator",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-first-licence-1",
+   "name": "First License Study Plan",
+   "summary": "The learner studies steadily for the entry radio exam.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Use the current question pool",
+      "Pick topics for each week"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Learn the reason behind answers",
+      "Build one small example"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Take practice tests",
+      "Focus on weak areas"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "first-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-first-licence-2",
+   "name": "Exam Day",
+   "summary": "The learner takes the entry exam and gets ready to operate legally.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find a session",
+      "Check what identification you need, and let a parent choose the mailing address, because it becomes public"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Read each question twice",
+      "Review your doubts"
+     ]
+    },
+    {
+     "name": "Next",
+     "do": [
+      "Wait until your license is active",
+      "Learn how to identify your station"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "first-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-first-licence-3",
+   "name": "First Calls on Your Own",
+   "summary": "The new operator makes and logs contacts with good manners.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Do this with a parent beside you",
+      "Pick an allowed frequency",
+      "Listen first"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Identify properly",
+      "Ask a simple question"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record five contacts",
+      "Keep private details off the air"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "first-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-upgraded-licence-1",
+   "name": "Upgrade Exam Climb",
+   "summary": "The operator studies for the next license by linking each topic to real use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start and connect",
+     "do": [
+      "Take a practice exam",
+      "Choose three weak topics",
+      "See each topic in a radio, diagram or signal"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Pass three practice tests in a row",
+      "Take the exam"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "upgraded-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-upgraded-licence-2",
+   "name": "Across the World Log",
+   "summary": "The operator makes long-distance contacts and studies when they work best.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan and call",
+     "do": [
+      "Keep a parent nearby and home details private",
+      "Check the band and time",
+      "Know your limits",
+      "Log ten distant contacts or attempts"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look for a pattern in time and sun",
+      "Explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "upgraded-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-upgraded-licence-4",
+   "name": "Digital Message Night",
+   "summary": "The operator sends a digital message by radio and explains how it works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Connect the computer and radio",
+      "With a parent there and a licensed radio operator in charge, test at low power"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "With the parent and licensed operator still there, make one contact and keep your full name, address and school out of the message",
+      "Save the result"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare it with voice",
+      "Show someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "upgraded-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-upgraded-licence-5",
+   "name": "Help a New Operator",
+   "summary": "The operator helps a beginner go from license to first contact.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and help",
+     "do": [
+      "Learn what they want to do",
+      "Set up a handheld radio together with an adult beside you, and leave outdoor antennas to adults",
+      "Let them do each step"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Join their first call",
+      "Check in after a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "upgraded-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-full-licence-1",
+   "name": "Top License Study Group",
+   "summary": "The operator studies the hardest topics with others.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Divide and practice",
+     "do": [
+      "Give each person a topic to teach",
+      "Solve problems together",
+      "Explain each step"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Take practice tests",
+      "Go to the exam when ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "full-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-full-licence-5",
+   "name": "Teach an Exam Topic",
+   "summary": "The operator teaches one difficult exam topic to a public class or club.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one topic",
+      "Make a hands-on example"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let people solve one",
+      "Correct misunderstandings"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Leave a one-page guide",
+      "Ask what to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "full-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-first-licence-5",
+   "name": "Band Plan Bookmark",
+   "summary": "Make a one-card guide to where a new licensee may transmit, listen and call, checked against your country's current rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Get the official privileges for your license class and a national band plan",
+      "Note which is law and which is good practice"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a strip for each band you can use",
+      "Mark frequency limits, modes, power and calling spots",
+      "Write wavelength as 300 divided by megahertz"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Put ten frequencies on slips",
+      "Sort into allowed, allowed in another mode and not mine",
+      "Explain edge cases, since a signal has width"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a licensed operator try to catch two mistakes",
+      "Carry the card when listening and transmit only with the license or control operator the rules require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "first-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-upgraded-licence-6",
+   "name": "Gray Line Listening Log",
+   "summary": "Track shortwave paths at dawn, noon, dusk and night for three weeks and match what you hear to the ionosphere.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick two bands and three time beacons or far stations with known locations",
+      "Use only an existing receiver or a remote one a parent approves"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Spend ten minutes at each set time",
+      "Log frequency, time in UTC, signal strength, fading and place"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Add solar flux and disturbance numbers from a space-weather office",
+      "Plot which paths open when sunrise or sunset lies along them"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Predict the last three days before you listen",
+      "Show a licensed mentor the hits, misses and one path the D layer would explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "upgraded-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-full-licence-6",
+   "name": "Antenna Model Against the Wire",
+   "summary": "Model a half-wave antenna and compare the prediction with measured data from a mentor's existing station.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Use free antenna software",
+      "Enter wire length, height, ground and feed point",
+      "Record impedance, standing-wave ratio and take-off angle"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Vary height in four steps",
+      "Graph the angle and resonance",
+      "Explain why a longer wire resonates lower"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Get analyzer readings and real dimensions from the station's owner",
+      "Do no climbing and touch no feed line",
+      "Plot both curves"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Name three reasons they differ, such as sagging wire, wet ground or feed line",
+      "Have the mentor change one input and predict which way the curve moves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "full-licence",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-amateur-radio-volunteer-examiner-6",
+   "name": "Exam Room Accessibility Audit",
+   "summary": "Improve one exam site's instructions, room and accommodation process so that a disabled applicant knows what will happen before arriving.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get your coordinator's current rules on accommodation and exam security",
+      "Separate what you must do, may do and may not do"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check announcement text, parking, door width, light, noise, seating and large-print or read-aloud options with someone who uses access tools",
+      "Write what blocked them first"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Add how to ask, how early, what private facts are not needed and who replies",
+      "Script how a reader gives questions without hints"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk through one invented request from email to signed paperwork with your examiner team",
+      "Close each delay and file the improved form"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "amateur-radio",
+     "rung": "volunteer-examiner",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

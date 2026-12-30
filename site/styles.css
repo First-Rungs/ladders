@@ -348,6 +348,12 @@ details.check p{margin:var(--space-1) 0 0;color:var(--text)}
 .gate-label svg{color:var(--safety-gate-label)}
 .note-badge{--accent-icon:var(--text-muted);background:var(--surface-sunken);border-color:var(--border);color:var(--text)}.note-badge .gate-label,.note-badge .gate-label svg{color:var(--text-muted)}
 details.more{margin:var(--space-1) 0 0;font-size:var(--font-size-sm)}details.more>summary{color:var(--link);font-weight:var(--font-weight-bold)}details.more p{margin:var(--space-1) 0 0}
+.waylist{list-style:none;margin:var(--space-3) 0 0;padding:0}
+.way{border-top:var(--border-hairline) solid var(--accordion-border)}
+.way summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);min-height:var(--size-touch);cursor:pointer;list-style:none}.way summary::-webkit-details-marker{display:none}
+.way summary:hover b{color:var(--link)}.way summary .hint{flex:none}.way details>p{margin:0}.way details[open]{padding-bottom:var(--space-4)}
+.rv-ways{margin-top:var(--space-4)}.rv-way{border-top:var(--border-hairline) solid var(--border);padding:var(--space-3) 0}.rv-way p{margin:var(--space-1) 0}.rv-steps summary{cursor:pointer;color:var(--link);padding:var(--space-2) 0}
+.waysteps{margin:var(--space-2) 0 0;padding-left:var(--space-5);color:var(--text)}.waysteps>li{margin-top:var(--space-2)}.waysteps ul{margin:var(--space-1) 0 0;padding-left:var(--space-4)}
 details.acc{margin-top:var(--space-8);border-top:var(--border-hairline) solid var(--accordion-border);border-bottom:var(--border-hairline) solid var(--accordion-border)}
 details.acc+details.acc{margin-top:0;border-top:0}
 details.acc>summary{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-1) var(--space-3);min-height:var(--size-touch);padding:var(--space-3) 0;cursor:pointer;list-style:none}
@@ -648,6 +654,7 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .orgbanner.haslogo{display:flex;align-items:center;justify-content:center;background:var(--org-logo-band)}
 .orglogo{display:flex;align-items:center;justify-content:center;width:var(--org-logo-tile);height:var(--org-logo-tile);border-radius:var(--org-logo-radius);background:var(--org-logo-tile-bg);border:var(--border-hairline) solid var(--org-logo-tile-border)}
 .orglogo img{display:block;width:var(--org-logo-icon);height:var(--org-logo-icon)}
+.orglogo.full{overflow:hidden;background:none;border:0}.orglogo.full img{width:100%;height:100%}
 .orgbody{display:flex;flex-direction:column;gap:var(--space-1-5);padding:var(--space-4) var(--space-5);flex:1}
 .orgbody p{margin:0;color:var(--text-muted);font-size:var(--font-size-sm)}
 .orgmeta{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}
@@ -776,3 +783,10 @@ a.cmp-sub{color:var(--link)}
 .news h2{margin:0}
 .news .hint{margin:var(--space-1) 0 var(--space-2)}
 .news p:last-child{margin:0}
+/* Rung search on /ladders/ (site/rung-search.mjs): rung titles that match, under the search box. */
+.rung-hits{margin:0 0 var(--space-5)}
+.rung-hits h2{margin:0 0 var(--space-1)}
+.rung-hits .hint{margin:0 0 var(--space-2)}
+.rung-hits .results{margin-bottom:var(--space-2)}
+.rung-hits .results span{display:flex;flex-direction:column;min-width:0}
+.rung-hits .results small{color:var(--text-muted);font-size:var(--font-size-xs)}

@@ -3,7 +3,7 @@ name: Entrepreneurship
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.4
 icon: entrepreneurship
 summary: >
   Starting and growing ventures that people pay for: from spotting a need and
@@ -48,8 +48,9 @@ scope: >
   and books, legal setup, hiring and leading a team, raising money, growing,
   and ending or handing over a venture well. Social ventures that sell what
   they make count. Household money (earning, saving, budgeting, investing) is
-  the Personal Finance ladder. Marketing, sales, accounting, management and
-  leadership as whole fields are their own ladders; this ladder asks for only
+  the Personal Finance ladder. Marketing, sales, e-commerce, accounting,
+  management and leadership as whole fields are their own ladders; this
+  ladder asks for only
   what a founder needs of each. Skill ladders such as Starting a Small
   Business, Selling, Bookkeeping and Inventing count toward rungs here. Risky
   work a venture does (cooking, tools, driving, outdoor work) belongs to that
@@ -66,7 +67,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [personal-finance, leadership, public-speaking, writing]
-  feeds: [management, marketing, sales, accounting]
+  feeds: [management, marketing, sales, accounting, e-commerce]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -107,9 +108,9 @@ credential_crosswalk:
     note: About this rung for knowledge; a foundation-level exam, not proof of a venture run. Proposal until the issuer or a maintainer confirms.
   - credential: Kauffman FastTrac (completed)
     issuer: Ewing Marion Kauffman Foundation
-    rung: 60
+    rung: 50
     url: https://www.kauffman.org/operating-programs/
-    note: About this rung; training for working entrepreneurs, not proof of results. Proposal until the issuer or a maintainer confirms.
+    note: About this rung; the course ends with a tested plan and is not proof of results. Proposal until the issuer or a maintainer confirms.
   - credential: NSF I-Corps Teams (completed)
     issuer: U.S. National Science Foundation
     rung: 70
@@ -140,7 +141,7 @@ sources:
   - title: Operating programs (Kauffman FastTrac, 1 Million Cups, Real World Learning)
     publisher: Ewing Marion Kauffman Foundation
     url: https://www.kauffman.org/operating-programs/
-    used_for: rungs 60 to 90 (programs for working founders) and ways to learn
+    used_for: rungs 50 to 90 (programs for working founders) and ways to learn
   - title: About I-Corps Teams
     publisher: U.S. National Science Foundation
     url: https://www.nsf.gov/funding/initiatives/i-corps/about-teams

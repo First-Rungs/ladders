@@ -1,0 +1,2069 @@
+{
+ "ladder": "software-development",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-software-development-020-5",
+   "name": "Break My Program Table",
+   "summary": "The coder invites people to enter strange answers and fixes what breaks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and watch",
+     "do": [
+      "Plan normal, edge and wrong inputs",
+      "Let three people try without help"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Handle the worst case",
+      "Test every earlier one again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-hands-2",
+      "software-development-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-2",
+      "coding-basics-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-030-4",
+   "name": "Go Back in Time",
+   "summary": "The coder proves they can return to an earlier working version.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Save and break",
+     "do": [
+      "Make three small changes with clear messages",
+      "Add one bad change on purpose"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Go back safely",
+      "Explain which message helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 30,
+     "can_dos": [
+      "software-development-30-hands-3"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "first-text-program",
+     "can_dos": [
+      "coding-basics-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-030-5",
+   "name": "Error Message Collection",
+   "summary": "The coder keeps a personal guide to error messages they've solved.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Save and explain",
+     "do": [
+      "Copy each message and the line that caused it",
+      "Write it in plain words"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Sort them by cause",
+      "Help someone else solve one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 30,
+     "can_dos": [
+      "software-development-30-hands-2",
+      "software-development-30-head-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "first-text-program",
+     "can_dos": [
+      "coding-basics-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-000-2",
+   "name": "Step Cards for a Little One",
+   "summary": "The learner makes a set of picture step cards for an everyday job a younger sibling or cousin is learning, like brushing teeth or packing a school bag, then watches the little one use them and fixes any step that was missing or out of order. At the end the cards hang where the job happens.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch the job",
+     "do": [
+      "Choose a job a younger child is learning and watch someone do it from start to finish",
+      "List every step in order, even the tiny ones like turning off the tap"
+     ]
+    },
+    {
+     "name": "Draw the step cards",
+     "do": [
+      "Draw one picture card for each step with a number in the corner",
+      "Lay the cards out and check that none is missing or in the wrong place"
+     ]
+    },
+    {
+     "name": "Test and fix",
+     "do": [
+      "Watch the younger child do the job using only your cards",
+      "Note where they got stuck and say what went wrong with that card",
+      "Add or swap cards to fix it, test again, then hang the finished set where the job happens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 0,
+     "can_dos": [
+      "software-development-00-head-1",
+      "software-development-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "project-management",
+     "rung": 0,
+     "can_dos": [
+      "project-management-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-020-1",
+   "name": "Build the Family Chore Picker",
+   "summary": "The learner plans and builds a small program that fairly hands out the week's chores to the people in the house, using a procedure that takes a person and a list of chores. They test it with ordinary, edge and wrong inputs, and the family uses it for a real week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Ask the family what makes chore sharing fair to them",
+      "Draw a flowchart of the program and name its parts, such as get the people, get the chores, hand them out and show the list"
+     ]
+    },
+    {
+     "name": "Build the procedure",
+     "do": [
+      "Write a procedure that takes a person and a list of chores and gives that person their share",
+      "Use the same procedure for every person instead of copying code",
+      "Reuse it in a second place, such as a weekend chore list"
+     ]
+    },
+    {
+     "name": "Test the strange cases",
+     "do": [
+      "Write a test list with ordinary inputs, edge inputs like one person or zero chores, and wrong inputs like a blank name",
+      "Run every test, mark which fail and fix them"
+     ]
+    },
+    {
+     "name": "Run the real week",
+     "do": [
+      "Use the learner's program to hand out a real week of chores",
+      "The learner shows the flowchart, the procedure and the test list to a parent or mentor and explains one fix"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-head-1",
+      "software-development-20-hands-1",
+      "software-development-20-hands-2"
+     ]
+    },
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-head-1",
+      "app-making-3-hands-1",
+      "app-making-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-head-1",
+      "coding-basics-3-hands-1",
+      "coding-basics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-020-4",
+   "name": "Recipe Scaler for the Family Cook",
+   "summary": "The learner builds a program for the person who cooks most in the family that scales a recipe up or down: a procedure takes an amount and the number of servings and gives the new amount, reused for every ingredient. The cook uses it for a real meal, and the learner fixes what they found.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan with the cook",
+     "do": [
+      "Ask the family cook which recipe they often make for more or fewer people",
+      "Copy the recipe on paper and draw a flowchart: read the servings, scale each amount, show the new list"
+     ]
+    },
+    {
+     "name": "Build the procedure",
+     "do": [
+      "Write one procedure that takes an amount, the recipe's servings and the servings wanted, and gives the new amount",
+      "Use the same procedure for every ingredient instead of copying code"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Test with ordinary inputs, edge inputs like one serving, and wrong inputs like zero or a word instead of a number",
+      "Fix every test that fails and test again"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Give it to the cook for a real meal and watch them use it without helping",
+      "Change one thing because of what they found, and show them the new version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-hands-1",
+      "software-development-20-hands-2",
+      "software-development-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-head-1",
+      "coding-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-000-6",
+   "name": "Robot Parent Sandwich Test",
+   "summary": "Tell a very literal robot parent how to make a jam sandwich, then fix the steps until the sandwich comes out right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Be the robot",
+     "do": [
+      "Do only what the words say, such as setting the whole jar on the bread if told \"put jam on\"",
+      "Use a butter knife and do the spreading yourself"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Give steps",
+     "do": [
+      "Say one step at a time",
+      "Watch where the robot does something silly"
+     ]
+    },
+    {
+     "name": "Fix the steps",
+     "do": [
+      "Name the missing step, such as \"open the lid\"",
+      "Say the whole list again from the start"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a different grown-up be the robot",
+      "Get a finished sandwich with no extra hints"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 0,
+     "can_dos": [
+      "software-development-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-000-7",
+   "name": "Floor Tile Repeat Dance",
+   "summary": "Build a dance from arrow cards on the floor, using one \"repeat\" card in place of a long row of the same moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw step, turn, clap and jump cards on paper",
+      "Draw a repeat card with a blank box for a number"
+     ]
+    },
+    {
+     "name": "Lay the program",
+     "do": [
+      "Put eight or more moves in a row",
+      "Find the part that happens again and again"
+     ]
+    },
+    {
+     "name": "Shrink it",
+     "do": [
+      "Swap the copies for one repeat card and a number",
+      "Check that the dance has not changed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand the cards to someone who has not seen the dance",
+      "See whether they dance it the same way you did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 0,
+     "can_dos": [
+      "software-development-00-hands-1",
+      "software-development-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-000-8",
+   "name": "Three Planted Bugs",
+   "summary": "Hunt for the mistake a grown-up has hidden in your working block program, on three different days.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant one bug",
+     "do": [
+      "Change a single block while the player looks away, such as a wrong turn, a repeat of 3 made into 4 or two blocks swapped",
+      "Keep a note of what you changed"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch it run",
+     "do": [
+      "Say what the character should do",
+      "Say what it did instead and at which block it went wrong"
+     ]
+    },
+    {
+     "name": "Try one change",
+     "do": [
+      "Change just one thing and run it again",
+      "Put it back if it did not help"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Fix a turn bug, a number bug and an order bug",
+      "Say in one sentence what each bug was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 0,
+     "can_dos": [
+      "software-development-00-hands-2",
+      "software-development-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-000-9",
+   "name": "Password Whisper and Log Out",
+   "summary": "Show a grown-up that you can ask first, sign in without giving away the password and log out when you are done.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Say what you want to do online and for how long",
+      "Wait for a yes"
+     ]
+    },
+    {
+     "name": "Guard it",
+     "do": [
+      "Type a made-up practice password while your pretend friend asks to hear it",
+      "Say \"I keep that secret\" and tell the grown-up who asked"
+     ]
+    },
+    {
+     "name": "Leave it clean",
+     "do": [
+      "Find the log out button and press it",
+      "Open the page again and check that it asks for the password"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do all of it on a shared device with no reminders",
+      "Say who is allowed to know the real password"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 0,
+     "can_dos": [
+      "software-development-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-030-7",
+   "name": "Whose Code Is This",
+   "summary": "Trace every borrowed piece in one of your programs to its license and write the credits file each license asks for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List the borrowed parts",
+     "do": [
+      "Note each library, snippet, sound and picture",
+      "Write where each one came from"
+     ]
+    },
+    {
+     "name": "Read the terms",
+     "do": [
+      "Find the license file or notice",
+      "Sort them as MIT, GPL, Creative Commons or \"none found\", and treat \"none found\" as not allowed to reuse"
+     ]
+    },
+    {
+     "name": "Do what it asks",
+     "do": [
+      "Copy in the copyright notice an MIT license requires",
+      "Replace any piece you have no right to use"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand a mentor the credits file",
+      "Answer what would change if you shared the program with a GPL part inside"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 30,
+     "can_dos": [
+      "software-development-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-030-8",
+   "name": "Quiz Program for Someone's Test",
+   "summary": "Write a flash-card quiz in Python that a brother, sister or classmate uses to study for a real test.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get twenty question and answer pairs from the person",
+      "Ask whether spelling and capital letters should count"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Keep the pairs in a list",
+      "Loop through them, compare the typed answer after strip and lower, and ask missed ones again"
+     ]
+    },
+    {
+     "name": "Save as you go",
+     "do": [
+      "Commit each time a feature works, with a message such as \"Ask missed cards again\"",
+      "Keep at least six commits"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Watch the person use it for one study session",
+      "Go back to an earlier commit and return, then explain what differed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 30,
+     "can_dos": [
+      "software-development-30-hands-1",
+      "software-development-30-hands-3",
+      "software-development-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-040-7",
+   "name": "Red Green Refactor Fortnight",
+   "summary": "Write a failing test first, make it pass, then tidy the code, once a day for two weeks on your own project.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose the test runner made for your language",
+      "Make one command run every test"
+     ]
+    },
+    {
+     "name": "Work the loop",
+     "do": [
+      "Write one small test and see it fail for the right reason",
+      "Write just enough code to pass",
+      "Clean up while it stays green"
+     ]
+    },
+    {
+     "name": "Hunt edges",
+     "do": [
+      "Test the empty list, zero, the longest name and the wrong type",
+      "Turn each bug you meet into a test before you fix it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Break one line on purpose in front of a mentor",
+      "Let the tests name the broken function"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 40,
+     "can_dos": [
+      "software-development-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-040-8",
+   "name": "Unplug the Mouse Audit",
+   "summary": "Use your own app for an hour with only the keyboard, measure its contrast and fix every barrier you find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tab through",
+     "do": [
+      "Reach every control with Tab, Shift Tab, Enter and Space",
+      "Mark where focus vanishes, jumps out of order or gets trapped"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check text against its background with a contrast tool",
+      "Flag normal-size text under the 4.5 to 1 ratio in the Web Content Accessibility Guidelines"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Use real buttons and labels in place of clickable boxes",
+      "Bring back a focus outline you can see"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a mentor finish the app's main task with no mouse",
+      "Show the before and after ratios"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 40,
+     "can_dos": [
+      "software-development-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-040-9",
+   "name": "The Shortest Data Notice",
+   "summary": "List every piece of data your app keeps, delete what it does not need and write a notice a ten-year-old can follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take inventory",
+     "do": [
+      "Open the stored file or database and list every field",
+      "Include logs, crash reports and anything a library sends out"
+     ]
+    },
+    {
+     "name": "Question each",
+     "do": [
+      "Write what breaks if the field is gone",
+      "Remove it if the answer is \"nothing\", or swap a birth date for a yes or no"
+     ]
+    },
+    {
+     "name": "Tell people",
+     "do": [
+      "Write what is kept, where, for how long and how to erase it",
+      "Put the notice where a user sees it before typing anything"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a mentor compare the notice with the real stored data",
+      "Delete one user's record and prove it is gone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 40,
+     "can_dos": [
+      "software-development-40-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-040-10",
+   "name": "Scoreboard for the Club",
+   "summary": "Build a scoring or sign-in tool that a real club, class or team uses in place of its paper sheet for three meetings.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch the paper",
+     "do": [
+      "Sit through one meeting with an adult you know who runs it",
+      "Note who writes what and when it gets messy"
+     ]
+    },
+    {
+     "name": "Build the thin version",
+     "do": [
+      "Make entry, correction and a printed total work first",
+      "Keep the paper sheet running beside it"
+     ]
+    },
+    {
+     "name": "Guard the sums",
+     "do": [
+      "Write tests for ties, a late entry and a corrected score",
+      "Run them before every change you hand over"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare the tool with the paper after three meetings",
+      "Get the leader's word on whether to keep it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 40,
+     "can_dos": [
+      "software-development-40-hands-1",
+      "software-development-40-head-1",
+      "software-development-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-040-11",
+   "name": "Module Map Defense",
+   "summary": "Draw your project as boxes and arrows and defend to a mentor why each module exists and what it is not allowed to know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make one box for each module or class",
+      "Draw an arrow wherever one calls or imports another"
+     ]
+    },
+    {
+     "name": "Look for trouble",
+     "do": [
+      "Circle two boxes that point at each other",
+      "Circle any box whose job needs the word \"and\""
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Move a function to where it belongs",
+      "Run the tests before and after to prove nothing else changed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Let the mentor ask \"what if we stored this somewhere else\"",
+      "Name the only module that would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 40,
+     "can_dos": [
+      "software-development-40-head-1",
+      "software-development-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-6",
+   "name": "Vague Request to Done List",
+   "summary": "Turn a one-line request such as \"we need a sign-up thing\" into written requirements the person signs off line by line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask who uses it, how often and what happens today when it goes wrong",
+      "Ask to see the current form or sheet"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put each need as a user story with \"given, when, then\" checks",
+      "List what is out of scope on the same page"
+     ]
+    },
+    {
+     "name": "Test the words",
+     "do": [
+      "Replace \"fast\" and \"easy\" with a number or an action you can watch",
+      "Sketch the screens and walk the person through them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Get the person's yes on each check",
+      "Record the one requirement you had wrong and how you found out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-7",
+   "name": "Thirty Days of Uptime",
+   "summary": "Deploy a small database-backed service for a group you know and keep it up, backed up and patched for thirty days.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build and deploy",
+     "do": [
+      "Put schema changes in migration files",
+      "Script the deployment so that one command does it"
+     ]
+    },
+    {
+     "name": "Watch it",
+     "do": [
+      "Add a health check that runs every few minutes from another machine",
+      "Have it alert you before a user does"
+     ]
+    },
+    {
+     "name": "Break it in practice",
+     "do": [
+      "Restore last night's backup into an empty database and time it",
+      "Restart the server and see what fails to come back"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give a mentor the uptime figure, each outage with its cause and the timed restore",
+      "Name what the service still cannot do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-hands-1",
+      "software-development-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-8",
+   "name": "Lost in Someone's Code",
+   "summary": "Take a real user's bug report on a program you did not write and follow it to a tested fix.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Reproduce",
+     "do": [
+      "Get the exact steps, version and input from the report",
+      "Shrink it to the smallest case that still fails"
+     ]
+    },
+    {
+     "name": "Narrow",
+     "do": [
+      "Read the stack trace from your own code down",
+      "Use git bisect or a debugger breakpoint to find the change or line at fault"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Write a test that fails for this bug",
+      "Change as little as you can and run the whole suite"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Write the reporter a plain reply on what happened and which version fixes it",
+      "Walk a mentor through how you ruled out two other causes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-9",
+   "name": "Attack Your Own Input Boxes",
+   "summary": "Test every input in a service you built, on your own machine, and close each hole with a test that keeps it closed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fence it",
+     "do": [
+      "Run a copy on your own computer with made-up data",
+      "Write that you test only systems you own or have written permission to test"
+     ]
+    },
+    {
+     "name": "Probe",
+     "do": [
+      "Try a quote mark in a search, a script tag in a name, a negative quantity, a giant upload and another user's record number in the address",
+      "Write down exactly what came back each time"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Switch to parameterized queries, output escaping, size limits and an ownership check on each record",
+      "Move secrets out of the code and replace any that were ever committed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run a test for each hole that fails on the old code and passes on the new",
+      "Have a mentor search the history for leftover secrets"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-hands-3",
+      "software-development-60-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-10",
+   "name": "Plain Words Risk Talk",
+   "summary": "Explain your service in ten minutes to a grown-up who does not code, and have them say back what it cannot do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write three things it does, three it does not do yet and three risks",
+      "Swap every technical word for an everyday one"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Sketch where a person's data goes from the button to the backup",
+      "Mark who can see it at each stop"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Say what you would do if the data leaked or the service was down on a busy day",
+      "Ask what worries them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have the listener explain the limits back without notes",
+      "Fix the part they got wrong and tell it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-heart-1",
+      "software-development-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-060-11",
+   "name": "Report the Hole Properly",
+   "summary": "Write a security contact page for your own service and a model report for a hole you planted in a practice copy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read two published vulnerability disclosure policies",
+      "Note what testing each allows, forbids and promises in return"
+     ]
+    },
+    {
+     "name": "Write yours",
+     "do": [
+      "With a grown-up, set up an email address just for this that they read too, and list it. Say what may be tested and when you will answer. Keep your name, phone and home address off the page and file",
+      "Add a security.txt file in the place the standard names"
+     ]
+    },
+    {
+     "name": "Draft a report",
+     "do": [
+      "Describe the planted hole with steps, impact and a suggested fix",
+      "Leave out any real person's data and stop at the first proof"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand the report to a mentor playing the owner",
+      "Answer what you would do if the hole were in a system you had no permission to touch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 60,
+     "can_dos": [
+      "software-development-60-heart-2",
+      "software-development-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-6",
+   "name": "Two Page Design Note",
+   "summary": "Write a design note for a feature that touches the screen, the service and the database, with two options you turned down.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "State the problem, who has it and the non-goals",
+      "Give the expected load as numbers"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay out three designs with their effect on data shape, failure and effort",
+      "Say what each makes hard to change later"
+     ]
+    },
+    {
+     "name": "Plan the edges",
+     "do": [
+      "Cover old clients during rollout and the migration order",
+      "Write what a user sees if one part is down"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hold a review with at least two engineers",
+      "Mark in the note each decision that changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-7",
+   "name": "Expand and Contract Release",
+   "summary": "Rename or split a column in a live system through the expand and contract pattern, with every step able to roll back until the old column is dropped.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the steps",
+     "do": [
+      "Add the new column, write to both, backfill, switch reads, stop writing to the old one, make a backup and test that it restores, and then drop the old one",
+      "Put each step in its own release"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Put the read switch behind a feature flag",
+      "Backfill in small batches and watch lock time and errors"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run the whole sequence on a staging copy",
+      "Roll back from the middle and check that no write was lost"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Finish in production with the error rate flat",
+      "Give the reviewer the pipeline runs and the rollback command for each step before the drop, plus how to restore the backup after it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-hands-1",
+      "software-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-8",
+   "name": "Merged Upstream After Review",
+   "summary": "Land a change of real substance in an established open source project, from the first design discussion to the merge.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Earn context",
+     "do": [
+      "Fix two small issues in the area first",
+      "Read the last ten merged changes there to learn what reviewers ask for"
+     ]
+    },
+    {
+     "name": "Propose first",
+     "do": [
+      "Open an issue with the problem, a sketch and the compatibility risk",
+      "Wait for a maintainer's agreement before the large patch"
+     ]
+    },
+    {
+     "name": "Split and answer",
+     "do": [
+      "Send it as a series of commits that each build and pass",
+      "Answer every review point with a change or a reason"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Point to the merged commits, tests and documentation",
+      "Name the design point the maintainers changed and why they were right or wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-9",
+   "name": "Thirty Reviews With Labels",
+   "summary": "Review thirty code changes over a season, marking each comment as blocking, a question or a small suggestion.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read in order",
+     "do": [
+      "Start with the description and tests, then the interface, then the details",
+      "Run the change yourself when behavior is unclear"
+     ]
+    },
+    {
+     "name": "Write it well",
+     "do": [
+      "Talk about the code and never \"you always\"",
+      "Give the reason and an example with every blocking comment"
+     ]
+    },
+    {
+     "name": "Learn from misses",
+     "do": [
+      "Note any bug that got past you and what would have caught it",
+      "Ask two authors which comment helped most"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give a mentor your three hardest reviews",
+      "Have them check that each comment is specific, kind and right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-10",
+   "name": "Data Diet for One Feature",
+   "summary": "Redesign one existing feature so that it collects less, locks down what is left and deletes it on a schedule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Follow each field from the form through logs, analytics, backups and exports",
+      "Find the copies nobody listed"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Drop fields with no use",
+      "Shorten an exact birth date to an age range and an exact place to a region where that is enough"
+     ]
+    },
+    {
+     "name": "Protect and expire",
+     "do": [
+      "Limit which roles can read it and log each read",
+      "Write a job that deletes records past the agreed age"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run the job on test data and prove the rows are gone",
+      "State how long a deleted record lives on in backups"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-heart-2",
+      "software-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-070-11",
+   "name": "Rollback Drill Sign-Off",
+   "summary": "Ship a harmless change to staging, declare it bad and get back to the last good version while a reviewer holds the clock.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the trigger",
+     "do": [
+      "Name the measure and the number that mean \"roll back\", such as errors above one percent for five minutes",
+      "Name who decides"
+     ]
+    },
+    {
+     "name": "Stage it",
+     "do": [
+      "Send the change through tests, review and the pipeline",
+      "Release it to a small slice of traffic first"
+     ]
+    },
+    {
+     "name": "Reverse",
+     "do": [
+      "Roll back by the written steps only",
+      "Check the version, the error rate and any data written meanwhile"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Beat the time target you wrote down",
+      "Fix the step in the runbook that was missing or out of date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 70,
+     "can_dos": [
+      "software-development-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-6",
+   "name": "Prove the Slow Query",
+   "summary": "Trace one slow page to its cause with metrics, traces and a query plan, fix it and prove the gain at the 95th percentile.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure first",
+     "do": [
+      "Record the median, 95th and 99th percentile times and the request rate",
+      "Pick one slow trace and find the longest span"
+     ]
+    },
+    {
+     "name": "Test the cause",
+     "do": [
+      "Read the query plan for a full scan or count queries for an N plus one pattern",
+      "Write the guess down before touching code"
+     ]
+    },
+    {
+     "name": "Fix one thing",
+     "do": [
+      "Add the index, batch the calls or cache with an expiry",
+      "Check what the change costs on writes"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put the before and after percentiles at the same load on one chart",
+      "Explain why an average would have hidden the problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-7",
+   "name": "Threat Model on a Whiteboard",
+   "summary": "Draw the data flow of a service you know well and walk it through the six STRIDE threats with its team.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Map users, services, data stores and the trust boundaries between them",
+      "Include the admin tool and the build pipeline"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Go through spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege at each boundary",
+      "Add misuse by a real, signed-in user"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark each threat as reduce, remove, transfer or accept",
+      "Give every \"reduce\" an owner and a date"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present the top five to someone from security",
+      "Add the threat they found that your team had missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-8",
+   "name": "Blameless Review Follow Through",
+   "summary": "Lead the review of a real incident and stay with it until every follow-up is closed or openly dropped.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the timeline",
+     "do": [
+      "Pull alerts, deploys and chat into one clock",
+      "Mark detection, first response, relief and full recovery"
+     ]
+    },
+    {
+     "name": "Ask how, not who",
+     "do": [
+      "Write what each person could see at the time",
+      "List several contributing causes in place of one \"root\""
+     ]
+    },
+    {
+     "name": "Choose fixes",
+     "do": [
+      "Prefer a guard in the system over \"be more careful\"",
+      "Keep to a few, each with an owner and a due date"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish the review and report on the follow-ups a month later",
+      "Have the person nearest the mistake confirm it reads fairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-9",
+   "name": "Release Notes People Trust",
+   "summary": "Look after a shared library for at least a season, with weekly triage and releases that never surprise the people who depend on it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Triage weekly",
+     "do": [
+      "Label, reproduce or close each new issue with a reason",
+      "Answer first-time contributors within the time you promised"
+     ]
+    },
+    {
+     "name": "Version honestly",
+     "do": [
+      "Follow semantic versioning",
+      "Mark a function as deprecated, with a replacement, before a major release removes it"
+     ]
+    },
+    {
+     "name": "Ship",
+     "do": [
+      "Automate the build and the signed tag",
+      "Write notes by what changes for the user, with upgrade steps"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Upgrade one real project that depends on the library using only the notes",
+      "Fix whatever the notes left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-10",
+   "name": "Say Stop With a Plan",
+   "summary": "Write and deliver the case for holding back a risky release, using a past launch you worked on or a published failure.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "State the harm, who it reaches and how likely it is",
+      "Separate what you know from what you guess"
+     ]
+    },
+    {
+     "name": "Offer paths",
+     "do": [
+      "Give three, such as ship without the risky part, release to one percent or slip by a named number of days",
+      "Cost each"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Brief a mentor who plays the hurried manager in five minutes",
+      "Keep the point clear without blaming anyone"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Get a written decision with a named owner of the risk",
+      "Explain when you would take it to the next person up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-heart-1",
+      "software-development-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-080-11",
+   "name": "On-Call Shadow to Primary",
+   "summary": "Shadow two on-call rotations, take one with a senior engineer behind you, then be cleared to carry the pager alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Shadow",
+     "do": [
+      "Sit in on every alert",
+      "Write down which dashboard and log query the primary opened first"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Work through a game day in which someone breaks staging without telling you how",
+      "Practice declaring an incident and handing over command"
+     ]
+    },
+    {
+     "name": "Carry it",
+     "do": [
+      "Restore service before hunting for the cause",
+      "Post an update at a set interval even when nothing has changed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand over with a written log of pages, actions and noisy alerts",
+      "Have the senior sign that you escalated at the right moments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 80,
+     "can_dos": [
+      "software-development-80-hands-1",
+      "software-development-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-090-6",
+   "name": "Riskiest Piece First Plan",
+   "summary": "Break one large, fuzzy project into slices others can build, with the scariest unknown tested in the first two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the unknowns",
+     "do": [
+      "Write what would sink the project, such as a partner's interface, a data volume or a legal limit",
+      "Rank them by cost of finding out late"
+     ]
+    },
+    {
+     "name": "Slice",
+     "do": [
+      "Cut vertical slices that each reach a user",
+      "Avoid a plan where nothing works until the last piece lands"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Put a spike or walking skeleton first",
+      "Draw which slices block others and where two people can work apart"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk the team through it and have them estimate",
+      "Explain which slice you would cut if half the time vanished"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 90,
+     "can_dos": [
+      "software-development-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-090-8",
+   "name": "Team Rules for AI Code",
+   "summary": "Write the team's working agreement on AI coding tools with the people who must live by it, then test it for a month.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the facts",
+     "do": [
+      "Ask how each person uses the tools now",
+      "Look at recent defects and review times before deciding anything"
+     ]
+    },
+    {
+     "name": "Set the bar",
+     "do": [
+      "Say what may never be pasted in and which changes need a human-written test",
+      "Make the submitter answer for every line"
+     ]
+    },
+    {
+     "name": "Build checks",
+     "do": [
+      "Put linting, tests, dependency and secret scanning in the pipeline",
+      "Keep review size small enough to read"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Sample twenty merged changes against the agreement",
+      "Change one rule that the sample shows is not working"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 90,
+     "can_dos": [
+      "software-development-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-090-9",
+   "name": "First Solo Ship Mentorship",
+   "summary": "Mentor one newer developer from paired work to a change they design, ship and watch in production without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask what they want to learn",
+      "Pick a string of tasks where you do less each time"
+     ]
+    },
+    {
+     "name": "Pair well",
+     "do": [
+      "Let them type while you ask questions",
+      "Hold back for a full minute before giving an answer"
+     ]
+    },
+    {
+     "name": "Step away",
+     "do": [
+      "Review their design note, not their every line",
+      "Let them run the release and be the first one asked about it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have them explain the change and its rollback to the team",
+      "Ask them what you did that slowed them down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 90,
+     "can_dos": [
+      "software-development-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-090-10",
+   "name": "People Who Never Signed Up",
+   "summary": "Go and see how a system you work on touches people who are not its users, and change the design for one group of them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Name them",
+     "do": [
+      "List bystanders, such as people in uploaded photos, couriers on a timed route or neighbors of a rental",
+      "Choose the group with least say"
+     ]
+    },
+    {
+     "name": "Go and listen",
+     "do": [
+      "Visit where it happens with a colleague and the host's permission",
+      "Ask what they would change and write down their exact words"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Turn one harm into a requirement with a test",
+      "Weigh what it costs the paying user and say so"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ship or formally propose the change",
+      "Return to the group and tell them what you did and did not do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 90,
+     "can_dos": [
+      "software-development-90-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-090-11",
+   "name": "Quality Bar Calibration Day",
+   "summary": "Have the whole team review the same three code changes alone, compare results and settle what \"good enough to merge\" means.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one clean change, one with a hidden race condition and one that is correct but hard to read",
+      "Remove the authors' names"
+     ]
+    },
+    {
+     "name": "Review apart",
+     "do": [
+      "Give everyone the same half hour",
+      "Collect the comments before anyone talks"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find where people disagreed on blocking or not",
+      "Write the rule that settles each split and automate what a tool can check"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish a one-page bar with examples",
+      "Run a fourth change through it and see whether the verdicts now agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 90,
+     "can_dos": [
+      "software-development-90-hands-2",
+      "software-development-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-100-6",
+   "name": "Architecture Review Under Fire",
+   "summary": "Defend a written design that spans several services before senior reviewers who were asked to break it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "State the load, reliability target, data ownership and threat assumptions",
+      "Give the yearly cost and the hours of upkeep"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Carry two real alternatives as far as the favorite",
+      "Say under what conditions each one would win"
+     ]
+    },
+    {
+     "name": "Face the failures",
+     "do": [
+      "Walk through a lost region, a slow dependency, a poisoned message and a stolen credential",
+      "Show what the user sees each time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Record each objection as accepted, answered or open",
+      "Get sign-off and state what evidence would reopen the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 100,
+     "can_dos": [
+      "software-development-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-100-8",
+   "name": "Plan and Ship With Six",
+   "summary": "Lead a group of engineers through a significant launch on a plan you set, and stay until it has been maintained for a full quarter.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the plan",
+     "do": [
+      "Name the outcome, the milestones and who owns each part",
+      "Write what would make you stop or change course"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give the hardest design piece to someone growing into it",
+      "Report slips in the week you learn of them"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Run a readiness review of dashboards, runbooks, load test and rollback",
+      "Release in stages"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare the plan with the result",
+      "Hand upkeep to a named owner and show three months of fixes landing on time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 100,
+     "can_dos": [
+      "software-development-100-hands-2",
+      "software-development-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-100-9",
+   "name": "Would You Run This Code",
+   "summary": "Judge five sizable changes, some written by people and some by AI tools, and write an opinion on each that a team could act on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read for truth",
+     "do": [
+      "Check each against its requirement",
+      "Look for made-up library calls, swallowed errors and tests that only repeat the code"
+     ]
+    },
+    {
+     "name": "Read for harm",
+     "do": [
+      "Look at authorization, injection, race conditions, unbounded growth and new dependencies",
+      "Run it under load and with hostile input"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write \"run it\", \"run it with these changes\" or \"do not run it\"",
+      "Give the evidence and how sure you are"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare with a second senior reviewer who judged alone",
+      "Explain each split and what you would now look for sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 100,
+     "can_dos": [
+      "software-development-100-head-2",
+      "software-development-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-100-10",
+   "name": "Reviewers You Grew",
+   "summary": "Bring two engineers to the point where they lead work and review others' code, with your own approval no longer needed.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the edge",
+     "do": [
+      "Ask each what they avoid",
+      "Choose a project where that very thing is the work"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Let them run the design review and make the call",
+      "Give your opinion last and only once"
+     ]
+    },
+    {
+     "name": "Grow reviewers",
+     "do": [
+      "Have them review in pairs, then alone",
+      "Go through one missed defect together without taking the review back"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Point to a project each led and reviews each gave",
+      "Have the people they now mentor say what they learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 100,
+     "can_dos": [
+      "software-development-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-software-development-100-11",
+   "name": "Design Paper Worth Citing",
+   "summary": "Publish a paper, talk or reference implementation about a hard production problem, with the numbers and the failures left in.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a problem where the common advice failed you",
+      "Read what has already been written and say what you add"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the workload, method and measurements so that someone could repeat them",
+      "Clear customer data and get your employer's written yes"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a skeptical peer try to reproduce the main result",
+      "Correct or narrow any claim that does not hold"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present it to working engineers and publish it with its limits",
+      "Answer questions for a season and log each correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "software-development",
+     "rung": 100,
+     "can_dos": [
+      "software-development-100-head-1",
+      "software-development-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

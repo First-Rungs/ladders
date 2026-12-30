@@ -1,0 +1,1459 @@
+{
+ "ladder": "heavy-equipment-operation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-heavy-equipment-operation-000-2",
+   "name": "Sandbox Dig Site",
+   "summary": "A learner builds a pretend work site in a sandbox or a tub of dirt, with toy machines each doing their real job and a fence around it for the toy people. At the end they give a tour and name every machine.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the site",
+     "do": [
+      "Ask a grown-up to check that every toy and lid is too big to fit in your mouth, and to stay with you while you play.",
+      "Gather toy machines, or make them from boxes and lids",
+      "Dig a hole with the digger, fill the dump truck and flatten a road with the roller",
+      "Build a fence from sticks or blocks and stand the toy people outside it"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Show the family each machine and say its name",
+      "Say what job each machine does on a real site",
+      "Explain why the toy people are standing behind the fence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 0,
+     "can_dos": [
+      "heavy-equipment-operation-00-head-1"
+     ]
+    },
+    {
+     "ladder": "general-construction",
+     "rung": 0,
+     "can_dos": [
+      "general-construction-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-000-3",
+   "name": "Big Machine Name Cards",
+   "summary": "A learner makes a set of picture cards of big machines and learns the name and job of each one through matching games. They pass when they can name six machines and say what each does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Look through a library book about construction machines with a grown-up",
+      "Draw six machines, one on each card",
+      "Draw six job cards that show digging, pushing, lifting, carrying, scooping and flattening"
+     ]
+    },
+    {
+     "name": "Play and pass",
+     "do": [
+      "Play a matching game that pairs each machine with its job",
+      "Play it on three different days",
+      "Hold up each card and tell a grown-up the machine's name and what it does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 0,
+     "can_dos": [
+      "heavy-equipment-operation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-4",
+   "name": "Stay Clear Crew Captain",
+   "summary": "A learner teaches younger children why to stay clear of working machines, using a toy digger, a rope circle and a game they invent. At the end the younger children can show where to stand, and the learner has a stay-clear sign ready for the next time a machine works near home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Pick the three rules younger children most need, in words they will understand",
+      "Invent a game with a toy digger in a rope circle that shows the swing area",
+      "Try the game on a parent and fix what was confusing"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Run the game with younger siblings, cousins or neighbors you know",
+      "Praise them when they stand in the right place",
+      "Ask each one to show you where the driver can and cannot see"
+     ]
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Make a stay-clear sign for the gate or door for days when machines work nearby",
+      "If a younger child heads toward a truck or mower, stay back yourself, shout stop and call an adult at once",
+      "Tell a parent what you said and how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-heart-1",
+      "heavy-equipment-operation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-000-6",
+   "name": "Behind the Rope Parade",
+   "summary": "Practice staying behind a rope line at home while a grown-up moves toy diggers past, so you know what to do near a real one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Lay a rope across the floor",
+      "Keep big toy trucks on the far side",
+      "Hold your child's hand for the first round"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Stand with toes behind the rope",
+      "Wave to each truck as it goes by",
+      "Keep your hands on your side"
+     ]
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Stand still until the driver says all stopped",
+      "Tell a stuffed animal where to stand",
+      "Ask before you step over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 0,
+     "can_dos": [
+      "heavy-equipment-operation-00-hands-1",
+      "heavy-equipment-operation-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-000-7",
+   "name": "Dig, Push, Lift, Roll",
+   "summary": "Act out four big machines with your body and show a grown-up which job each one does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Dig",
+     "do": [
+      "Be an excavator and scoop pillows with one long arm",
+      "Be a dozer and push a box along the floor with flat hands"
+     ]
+    },
+    {
+     "name": "Lift and roll",
+     "do": [
+      "Be a crane and raise a soft toy slowly",
+      "Be a roller and flatten paper with a rolled towel"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Act one out without a word",
+      "Let your family say its name",
+      "Say what it would do at a new road"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 0,
+     "can_dos": [
+      "heavy-equipment-operation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-000-8",
+   "name": "Tracks or Wheels Hunt",
+   "summary": "Look at working machines from behind a fence and find out which ride on tracks, which on wheels and which on a drum.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a street or lot with a solid fence and a public sidewalk",
+      "Stand well back from the gate where trucks turn",
+      "Hold hands"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Spot",
+     "do": [
+      "Point to a track, a tire or a smooth drum",
+      "Say the machine's name or ask",
+      "Copy the beep it makes when it backs up"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Scribble the one you liked best at home",
+      "Draw the fence in front",
+      "Tell where you stood and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 0,
+     "can_dos": [
+      "heavy-equipment-operation-00-head-1",
+      "heavy-equipment-operation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-6",
+   "name": "Paint Marks on the Street",
+   "summary": "Find real utility paint marks on a sidewalk and learn to read the color code like a digging crew.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go along",
+     "do": [
+      "Walk quiet streets with your child",
+      "Stay on the sidewalk",
+      "Stop near fresh paint or small flags"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Draw each mark",
+      "Match red to electric, yellow to gas, orange to phone and cable, blue to drinking water and green to sewer",
+      "Look for letters and arrows"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say who you call before you dig, which is 811",
+      "Tell why it matters even for a fence post or a tree",
+      "Show someone a mark they had never noticed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-9",
+   "name": "Swing Circle on the Driveway",
+   "summary": "Chalk a full-size swing circle for an excavator and use it to teach a younger child where nobody ever stands.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a driveway or court closed to cars",
+      "Help your child look up a mini excavator's reach in its maker's sheet",
+      "Hold the center of the string"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Tie chalk to the string and make the arm's circle",
+      "Draw the smaller tail circle behind the cab",
+      "Color the pinch space between the tail and a wall"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have a younger child stand outside while you turn like a machine",
+      "Ask them to find a spot where the driver can see them",
+      "Repeat until they choose it alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-head-1",
+      "heavy-equipment-operation-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-10",
+   "name": "Little Site Rules Tour",
+   "summary": "Run a five-minute talk with toy machines that gets younger children to stay back and wait at a real fence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set out a toy digger, truck and fence on a tray of rice or sand",
+      "Choose three rules",
+      "Practice with a parent"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Move the toy arm around and knock over a block it could not see",
+      "Ask where the block should have stood",
+      "Let each child place it there"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Walk past a real or pretend fence with an adult",
+      "See whether they stop without being told",
+      "Praise the exact thing they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-heart-1",
+      "heavy-equipment-operation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-6",
+   "name": "Model Built From Paper",
+   "summary": "Build a small grading surface from plan sheets and prove it before a machine follows it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Enter control, alignment and cross sections from the plans",
+      "Make break lines at curbs, ditches and toes",
+      "Note every place where the sheets disagree"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check twenty points by hand",
+      "Look at contours for spikes and flat triangles",
+      "Calculate cut and fill and compare with a section method"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Stake three points in the field",
+      "Name the file with date and version",
+      "Have the surveyor or engineer accept it before you load it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-9",
+   "name": "Nobody Watching Audit",
+   "summary": "Audit your own habits from machine data and unannounced checks, and close the gap between what you say and do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "List six standards, such as belt use, bucket down when parked, walk-around, idle time, bench checks and haul road speed",
+      "Guess your score for each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Pull telematics or logbook records",
+      "Ask a laborer to note what they see on days you do not know",
+      "Compare with your guess"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Fix the worst gap for two weeks",
+      "Show the crew your numbers first",
+      "Ask the foreman to repeat the check later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-080-6",
+   "name": "Bank, Loose and Packed",
+   "summary": "Plan a mass earthwork phase in the three volumes that soil really has, and show where the trucks and the money go.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Take cut and fill from the plan",
+      "Use the soil report to set swell and shrink",
+      "Keep bank, loose and compacted yards in separate columns"
+     ]
+    },
+    {
+     "name": "Haul",
+     "do": [
+      "Draw a mass haul diagram",
+      "Match trucks to the loader's cycle",
+      "Test the plan for a wet week and a longer road"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show the balance point and the borrow or waste",
+      "Have an estimator attack the shrink factor",
+      "Correct it after the first field density tests"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 80,
+     "can_dos": [
+      "heavy-equipment-operation-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-080-10",
+   "name": "Any Hand Can Stop It",
+   "summary": "Build a stop-work habit in which the newest laborer uses it and hears thanks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Ask each worker in private about the last time they kept quiet",
+      "Report the themes without names",
+      "Say what will happen after a stop, and keep your word"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Rehearse a stop each week with a different person calling it",
+      "Restart only with a spoken all clear",
+      "Fix the cause that same day when you can"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Log stops and what each found",
+      "Look for people or shifts with none",
+      "Ask an outside supervisor to interview the crew at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 80,
+     "can_dos": [
+      "heavy-equipment-operation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-6",
+   "name": "One Yard, Five Numbers",
+   "summary": "Build a single page that lets five jobs be compared fairly on safety, cost and production every week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick five measures, such as cost per bank yard, hours per unit, rework, hazard reports closed and machine availability",
+      "Write how each can be gamed"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Collect them from field logs and payroll in the same units",
+      "Adjust for soil and haul distance",
+      "Leave blanks blank"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Ask foremen to explain the odd ones before you do",
+      "Make one decision from it",
+      "Drop any measure that nobody used in a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-8",
+   "name": "Operator to Foreman Course",
+   "summary": "Design a training course that turns skilled operators into leaders, and judge it by what their crews do later.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Watch three good foremen and list what they do that operators do not",
+      "Ask new foremen what surprised them",
+      "Pick six skills"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use real plans, delay reports and hard talks",
+      "Have trainees run a morning meeting and a look-ahead",
+      "Pair each with a foreman on another job"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Visit crews three months on",
+      "Compare planning, stops and rework with before",
+      "Rewrite the weakest session with the graduates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-9",
+   "name": "First Season Phone Line",
+   "summary": "Mentor one new foreman through a hard first season with a fixed weekly talk and no rescue unless safety needs it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Agree on a time, on privacy and on what you must pass up the line",
+      "Ask which part they dread",
+      "Share a mistake from your own first year"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Talk weekly over one decision about machines, grade or operators",
+      "Visit twice and watch in silence for a morning",
+      "Help them plan the talk they are putting off"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have them write what they would tell the next new foreman",
+      "Let them question your advice",
+      "Help them choose who mentors them next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-10",
+   "name": "Near Miss Across Five Jobs",
+   "summary": "Lead an inquiry into one serious near miss and show that the fix reached every job and not only the first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Protect the scene and people",
+      "Take statements the same day",
+      "Collect photos, machine data and the plan as it was"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Build a timeline",
+      "Ask why each barrier was missing or weak until you reach planning, training or buying",
+      "Test the story with the crew involved"
+     ]
+    },
+    {
+     "name": "Spread",
+     "do": [
+      "Choose one strong physical or planning control",
+      "Put it on every job with a date",
+      "Inspect it yourself later and report where it had not held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-head-1",
+      "heavy-equipment-operation-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-6",
+   "name": "Heavy Civil Study, Field Proof",
+   "summary": "Take a question from construction research, test it on a new type of project and write what practice should change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Choose a question such as loading crew balance, schedule reliability or autonomous haulage",
+      "Read at least ten studies",
+      "Name the gap for your soil, size or climate"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Set a baseline and one change",
+      "Agree on data and privacy with the crew",
+      "Run it long enough to include bad weather"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Report the effect and its spread",
+      "Explain why it may not hold elsewhere",
+      "Have an academic and a superintendent both criticize the draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-9",
+   "name": "Public Side of the Fence",
+   "summary": "Put the safety of people outside the job first by redesigning one worksite edge with those who live beside it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Walk the edge with neighbors, a school or shop owner, and someone who uses a wheelchair",
+      "Watch crossings at the busiest hour",
+      "Collect complaints and near misses"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Move the gate, haul hours, path or lighting",
+      "Check it against the traffic control standard",
+      "Pay for the change from the job and not from goodwill"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count conflicts again at the same hour",
+      "Report the result to neighbors",
+      "Make it part of your standard for the next site"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-10",
+   "name": "Automation Stop Clause",
+   "summary": "Write the company rule for when automated machines must stop or give way to people, and pass a hard outside review.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Collect failure reports, maker limits and operator doubts",
+      "Map each way a person could meet the machine",
+      "Rank by harm and not by likelihood alone"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Name who may start, watch, override and restart",
+      "Set what happens on lost signal or changed ground",
+      "Give any worker the power to stop it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take it to a safety professional, an operator and a lawyer",
+      "Walk through a drill they design, with the safety professional in charge and every machine switched off",
+      "Show what you would give up in output to keep the rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-heart-1",
+      "heavy-equipment-operation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-11",
+   "name": "Superintendents' Lessons Exchange",
+   "summary": "Host a working exchange where leaders from other heavy civil jobs open one failed plan each and leave with a tool to use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Invite six leaders from dams, roads, ports or utilities",
+      "Ask for one plan and what really happened",
+      "Agree on what stays in the room"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Walk your own failure first on the actual site or drawings",
+      "Have each table find the earliest sign",
+      "Turn the signs into one checklist"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Get each person to use it on a live job",
+      "Hold a call after a month",
+      "Publish the version that changed and credit those who changed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-hands-2",
+      "heavy-equipment-operation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-11",
+   "name": "Swings, Backs Up, Drops Book",
+   "summary": "You make a picture book of big machines that shows which part of each one moves and where nobody should stand.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose an excavator, a dump truck, a loader and a roller from library books with a grown-up",
+      "Draw one on each page"
+     ]
+    },
+    {
+     "name": "Color",
+     "do": [
+      "Paint red wherever a part can swing, back up, drop or squeeze",
+      "On the excavator, color behind the cab too, because its back end swings around"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Be each machine on the living room rug with your arms and feet",
+      "Have someone say which red place they would get out of"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Read the book to a younger child",
+      "Finish every page together with the words stay far back with a grown-up, even if the driver waves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-head-1",
+      "heavy-equipment-operation-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-010-12",
+   "name": "Yarn Pipes Under the Sand",
+   "summary": "You bury yarn utility lines in a tub of sand and practice uncovering them without a scratch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bury",
+     "do": [
+      "Have someone lay red, yellow and blue yarn in a tub of damp sand and mark only the top with matching flags",
+      "Learn that red means electric, yellow gas and blue drinking water"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Look up your state's tolerance zone, the width on each side of a mark where only careful hand digging is allowed",
+      "Draw it on the sand to scale"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Start beside the line and work in sideways with a plastic spoon",
+      "Stop if the yarn moves, for that would be a hit"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Measure how far each line lay from its flag",
+      "Explain to an adult why the marks give no promise of depth and why the free 811 request always comes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 10,
+     "can_dos": [
+      "heavy-equipment-operation-10-hands-1",
+      "heavy-equipment-operation-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-12",
+   "name": "Which Version Is in the Cab",
+   "summary": "You design the control that keeps an old grade file from being built by a machine that never got the update.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one design change from the engineer to every machine, rover and drone",
+      "List each copy made on the way"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Set a file name with date and revision, one person who releases it and a check point with a known elevation",
+      "Add how old files are removed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Take two sample surfaces that differ by three tenths at a curb",
+      "Show which stakes or check shots would catch the wrong one"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Walk a foreman through the sheet",
+      "Have them find the hole, such as a rented machine that arrives halfway through the day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-13",
+   "name": "Rock Where the Boring Said Clay",
+   "summary": "You write the notice an operator's crew needs when the ground is not what the contract showed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the differing site conditions clause in a sample contract",
+      "Mark the days allowed and what must not be disturbed"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Build the record from sample photographs, depths, locations, machine hours and the boring log",
+      "Keep facts apart from blame"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State what was expected, what was found, the effect on time and method and what you need from the owner",
+      "Attach a sketch with stations"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a project manager play the owner who says you should have known",
+      "Answer from the documents and mend the weakest paragraph"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-14",
+   "name": "Idle Hours Into Dollars",
+   "summary": "You read the engine data of a small fleet and find what it costs when nobody is watching the machine run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "Take a month of telematics or a sample set for five machines",
+      "List running, working and idle hours, and fuel"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Separate needed idle, such as cooling a turbo or keeping hydraulics warm, from trucks late and habit",
+      "Ask operators before judging any number"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Work out fuel, service hours and warranty hours spent idling",
+      "Choose the one cause worth fixing"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Show your own machine's figures first at a table talk",
+      "Agree on one change and have the foreman compare the next month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-heart-1",
+      "heavy-equipment-operation-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-070-15",
+   "name": "Say It So Hands Understand",
+   "summary": "You collect the cues that good operators teach with and rewrite them until an apprentice can act on them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Interview four experienced operators at a table about finishing grade, loading trucks and tracking on a slope",
+      "Write their exact words"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each under where to look, what to feel, when to start or what to stop",
+      "Strike any cue such as be smooth that tells nobody what to do"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Turn ten into under eight words with one sketch",
+      "Ask two apprentices to explain each back"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Keep only the cues both explained rightly",
+      "Give the card to an instructor and let them say which belongs too late or too early in training"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 70,
+     "can_dos": [
+      "heavy-equipment-operation-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-080-13",
+   "name": "Rain Coming at Noon Plan",
+   "summary": "You plan the order that lets an earthwork crew close up a site before a storm and restart without losing days.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw low spots, open cuts, stockpiles, haul roads, inlets and the erosion controls from a sample site plan",
+      "Mark where water leaves"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "List what gets sealed, sloped, covered and pumped, with hours and machines",
+      "Work backward from noon"
+     ]
+    },
+    {
+     "name": "Restart",
+     "do": [
+      "Write the checks before work resumes, trench inspection by the competent person, moisture tests, road condition and permit records",
+      "Name who releases each area"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Make the storm two hours early",
+      "Have a superintendent say what you left exposed and rebuild the first hour"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 80,
+     "can_dos": [
+      "heavy-equipment-operation-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-080-14",
+   "name": "Lost Signal Tabletop",
+   "summary": "You run a paper emergency for a remote-controlled machine and write the rules that must hold when the link fails.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Collect the maker's limits on range, delay, stop behavior and restart",
+      "Mark every answer that is missing"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Lay out a site map and deal event cards, lost video, a person inside the line, a second radio and a blocked camera",
+      "Let four people play operator, spotter, foreman and visitor"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set the boundary, who can stop it, how a stop is proved and who allows restart",
+      "Make the machine's normal answer to doubt a stop"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Give the rules to a safety manager with the event that beat you",
+      "Say plainly which work this machine should not be given yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 80,
+     "can_dos": [
+      "heavy-equipment-operation-80-hands-2",
+      "heavy-equipment-operation-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-080-15",
+   "name": "Extra Work Ticket by Sundown",
+   "summary": "You build the daily ticket that gets an equipment crew paid for work the contract never included.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the changed work and force account terms in a sample contract",
+      "List rates, markups, notice and signatures"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Set out labor, machine hours with standby kept apart, materials, place, reason and photographs",
+      "Leave a line for the owner's inspector to agree on hours but not on blame"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Fill it in for three invented days, one with a broken machine and one with a split crew",
+      "Reconcile hours with the time cards to the quarter hour"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hand it to a cost engineer to pick apart",
+      "Fix whatever they would have refused to pay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 80,
+     "can_dos": [
+      "heavy-equipment-operation-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-12",
+   "name": "Own It, Lease It, Rent It",
+   "summary": "You make the case for how a company should get its next large excavator, using hours and not pride.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "List price, expected resale, finance, insurance, fuel, repairs and tires or tracks",
+      "Add lease and rental quotes for the same class"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Work out hourly cost at 500, 1,000 and 1,500 hours a year",
+      "Find where owning passes renting"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Set the numbers beside the next two years of work, mechanics on hand and what a breakdown costs a crew",
+      "Include what the present machine would fetch"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Write one page with the number that would change your mind",
+      "Have the finance lead and the shop foreman attack it from both sides"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-090-13",
+   "name": "Foremen Own the Forecast",
+   "summary": "You hold a weekly desk meeting in which each foreman predicts cost and quantity before the report arrives.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Pick four work items on each job and show how earned hours are worked out",
+      "Let the foremen choose the unit they trust"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Every week have each one write hours and yards for the next",
+      "Compare with the last forecast before anyone explains"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Use one question for a miss, what did you learn that you did not know last week",
+      "Record the help you promised and do it first"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Plot the gap over the season",
+      "Have the newest foreman lead the final meeting and tell you which of your habits made honesty harder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 90,
+     "can_dos": [
+      "heavy-equipment-operation-90-hands-1",
+      "heavy-equipment-operation-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-12",
+   "name": "Delay Claim Pulled Apart",
+   "summary": "You analyze a published heavy civil dispute about late work and write what the field record should have proved.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a board or court decision on an earthwork or bridge delay",
+      "Draw the planned and the real schedule with the critical path"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Apply two recognized delay analysis methods from the research, such as a windows analysis and a time impact analysis",
+      "Explain why they give different days"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "List the daily reports, notices and equipment logs that won or lost each point",
+      "Mark facts that were known on site and never written"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Write a two-page record standard for a new project",
+      "Have a scheduler and a construction lawyer challenge it and publish the final reasoning to the project team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-head-1",
+      "heavy-equipment-operation-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-heavy-equipment-operation-100-13",
+   "name": "Risk Ranges for a First Bridge",
+   "summary": "You lead a risk workshop for a type of project your company has never built and turn opinions into ranges that can be checked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one new kind of work, such as a bridge slide or a tidal cofferdam",
+      "Read three case studies and the research on overconfidence in expert estimates"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Have each superintendent give a low, likely and high value alone for ten risks",
+      "Compare before anyone speaks"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Run a simple Monte Carlo simulation for cost and time",
+      "Show which three risks drive the spread and who owns each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Coach the superintendents to run the next update without you",
+      "Score the ranges against what happened and add the lesson to the company's record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "heavy-equipment-operation",
+     "rung": 100,
+     "can_dos": [
+      "heavy-equipment-operation-100-head-1",
+      "heavy-equipment-operation-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

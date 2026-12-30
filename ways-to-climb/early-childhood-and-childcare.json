@@ -1,0 +1,574 @@
+{
+ "ladder": "early-childhood-and-childcare",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-early-childhood-and-childcare-000-2",
+   "name": "Peekaboo, Ball and Blocks",
+   "summary": "The learner learns three simple games little ones love, peekaboo, rolling a ball and stacking blocks, and plays each one with a younger child while an adult is nearby, staying gentle when things get grabby.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Learn from a parent how to play peekaboo, roll a ball back and forth, and stack blocks for a little one to knock down",
+      "Agree what you do if the little one grabs, cries or knocks something over: stay calm, use a soft voice, and get the adult",
+      "Agree with the adult that you play on the floor and do not lift or carry the little one or give them any food or small thing"
+     ]
+    },
+    {
+     "name": "Play the games",
+     "do": [
+      "With an adult nearby, play each game with a baby or toddler you know",
+      "Let them knock the blocks down as many times as they like, and laugh with them",
+      "Tell a grown-up which game the little one liked best and one time you stayed gentle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 0,
+     "can_dos": [
+      "early-childhood-and-childcare-00-hands-1",
+      "early-childhood-and-childcare-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "parenting",
+     "rung": 0,
+     "can_dos": [
+      "parenting-00-hands-1",
+      "parenting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-000-3",
+   "name": "Baby Can, Baby Can't Yet",
+   "summary": "In a weekend game, the family sorts picture cards into things a baby can do and cannot do yet, and the learner turns it into a small picture book about why little ones need help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play the sorting game",
+     "do": [
+      "Draw cards of things like walking far, talking in sentences, knowing what is hot, eating, smiling, climbing stairs",
+      "The learner sorts them into 'a baby can' and 'a baby can't yet' and says why",
+      "Add danger cards, like a hot mug on a low table or an open door, and the learner says what they would do"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the helper book",
+     "do": [
+      "Draw a page for three things a baby cannot do yet and how a big child or grown-up helps",
+      "Read the book to a grown-up and explain why little ones need help with each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 0,
+     "can_dos": [
+      "early-childhood-and-childcare-00-head-1",
+      "early-childhood-and-childcare-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-010-2",
+   "name": "Baby, Toddler, Preschooler Guide",
+   "summary": "The learner visits the library's picture book area and a toy shelf to find the right books and toys for babies, toddlers and preschoolers, and makes a guide poster explaining what each stage can do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the stages",
+     "do": [
+      "Read a library book about how little children grow, or ask a parent who has raised one",
+      "Write down how babies, toddlers and preschoolers move, talk and play"
+     ]
+    },
+    {
+     "name": "Go and pick",
+     "do": [
+      "At the library, find one book that fits each stage, such as a cloth or board book for a baby",
+      "Look at toys at home or in a shop and choose one that fits each stage"
+     ]
+    },
+    {
+     "name": "Make and present the guide",
+     "do": [
+      "Make a poster with a column for each stage: what they can do, a good book and a good toy",
+      "Explain to a parent of a little one why each choice fits that stage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 10,
+     "can_dos": [
+      "early-childhood-and-childcare-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-010-6",
+   "name": "Toddler Handwashing Song Helper",
+   "summary": "Help a younger brother, sister or cousin wash hands before snack every day until they can do all the steps with only your song.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch the parent",
+     "do": [
+      "See how they lift, wet, soap and dry",
+      "Copy the order they use and keep the water lukewarm"
+     ]
+    },
+    {
+     "name": "Hand over one step",
+     "do": [
+      "Let the little one pump the soap first",
+      "Add rinsing and drying as each part gets easy"
+     ]
+    },
+    {
+     "name": "Sing for twenty seconds",
+     "do": [
+      "Make up a verse for backs, thumbs and between fingers",
+      "Say \"you got your thumbs\" instead of just \"good job\""
+     ]
+    },
+    {
+     "name": "Show the parent",
+     "do": [
+      "Stand back while the learner washes with your song only",
+      "Tell them which step still needs a hand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 10,
+     "can_dos": [
+      "early-childhood-and-childcare-10-hands-2",
+      "early-childhood-and-childcare-10-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-010-7",
+   "name": "Two Coats, You Pick",
+   "summary": "Practice giving a young child real choices during a daily routine and find out which kind of choice ends the tug-of-war.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the limits",
+     "do": [
+      "Ask the parent what is not up for choosing, such as car seats and bedtime",
+      "Write down three things that are"
+     ]
+    },
+    {
+     "name": "Offer two",
+     "do": [
+      "Hold up two choices you can truly accept",
+      "Wait ten slow seconds before saying anything else"
+     ]
+    },
+    {
+     "name": "Keep the rule when they beg",
+     "do": [
+      "Say the parent's rule in five words or fewer",
+      "Offer a choice inside it, such as hop or walk to the door"
+     ]
+    },
+    {
+     "name": "Tell the truth after",
+     "do": [
+      "Tell the parent what worked and one thing you got wrong",
+      "Pick tomorrow's routine together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 10,
+     "can_dos": [
+      "early-childhood-and-childcare-10-heart-2",
+      "early-childhood-and-childcare-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-010-8",
+   "name": "One Basket for Each Age",
+   "summary": "Pack three play baskets, one each for a baby, a toddler and a preschooler, and explain what each toy lets that age practice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch real play",
+     "do": [
+      "See what a baby, toddler or preschooler you know does with one toy",
+      "Write what hands, feet and mouth were doing"
+     ]
+    },
+    {
+     "name": "Fill the baskets",
+     "do": [
+      "Put grasping and mouthing things in the first and push, stack and dump things in the second",
+      "Put pretend and sorting things in the third"
+     ]
+    },
+    {
+     "name": "Do the tube test",
+     "do": [
+      "Try to drop each item from all three baskets into a toilet paper tube",
+      "Take out anything that fits, plus strings, magnets and batteries, and have a parent check"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Offer each basket with the parent there",
+      "Swap one item that was too hard or too easy and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 10,
+     "can_dos": [
+      "early-childhood-and-childcare-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-010-9",
+   "name": "Parent's Extra Hands at Playdate",
+   "summary": "Be the helper for one whole playdate at home, with a story, a snack routine and tidying, while a parent stays in charge.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it with the parent",
+     "do": [
+      "Choose two picture books and one cleanup song",
+      "Ask which rooms, foods and toys are off limits"
+     ]
+    },
+    {
+     "name": "Lead the story",
+     "do": [
+      "Hold the book so all can see and give each character a voice",
+      "Stop at a page and ask what might happen next"
+     ]
+    },
+    {
+     "name": "Run the routine",
+     "do": [
+      "Line up the children for handwashing before snack",
+      "Carry nothing hot and leave cutting food to the parent"
+     ]
+    },
+    {
+     "name": "Close it down",
+     "do": [
+      "Turn tidying into sorting by color or shape",
+      "Tell the parent honestly about any bump, tears or broken toy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 10,
+     "can_dos": [
+      "early-childhood-and-childcare-10-hands-1",
+      "early-childhood-and-childcare-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-6",
+   "name": "Evidence Hearing on a New Curriculum",
+   "summary": "Judge a new curriculum, method or claim against research and policy at master's depth and defend your verdict before colleagues.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the real studies",
+     "do": [
+      "Separate independent trials from publisher reports",
+      "Note sample, comparison group, effect size and who was left out"
+     ]
+    },
+    {
+     "name": "Set it against policy",
+     "do": [
+      "Check fit with the Head Start Program Performance Standards, your state's quality rating system and national position statements",
+      "Mark every place where the claim goes past what those documents support"
+     ]
+    },
+    {
+     "name": "Weigh the cost",
+     "do": [
+      "Count training hours, materials and what it would push out of the day",
+      "Name the families it might serve badly"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Give a ten-minute verdict of adopt, adapt or refuse",
+      "Answer questions from someone who wants the opposite"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-7",
+   "name": "Birth to Five, One Thread",
+   "summary": "Design the curriculum and assessment approach for a whole program, from infants to pre-kindergarten, and train the staff who will use it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write the core",
+     "do": [
+      "State what the program believes about play, relationships, culture and rigor",
+      "Tie each belief to research and standards"
+     ]
+    },
+    {
+     "name": "Thread it",
+     "do": [
+      "Follow four skills from the infant room to pre-kindergarten",
+      "Mark who assesses what, when and with which tool"
+     ]
+    },
+    {
+     "name": "Pilot it",
+     "do": [
+      "Run two rooms for a term",
+      "Collect teacher logs and child evidence and cut a third of what they did not use"
+     ]
+    },
+    {
+     "name": "Train and hand on",
+     "do": [
+      "Teach every room team through practice and feedback",
+      "Publish the guide with sources and a date for its next revision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-8",
+   "name": "Self-Study to Site Visit",
+   "summary": "Lead a program through national accreditation, the top state quality level or a measured improvement project, and show the before and after.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Take the baseline",
+     "do": [
+      "Score every room with the standard's own tool",
+      "Have an outside observer score two rooms to check your eye"
+     ]
+    },
+    {
+     "name": "Pick the few",
+     "do": [
+      "Choose three gaps that touch children most",
+      "Give each an owner, a budget and a measure"
+     ]
+    },
+    {
+     "name": "Keep it honest",
+     "do": [
+      "Collect evidence monthly as rooms really are, not staged",
+      "Report slips to staff and families as well as gains"
+     ]
+    },
+    {
+     "name": "Stand the visit",
+     "do": [
+      "Host the assessors or the final review",
+      "Publish the results with what did not improve and what comes next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-9",
+   "name": "Coaching Cycles That Show",
+   "summary": "Coach three teachers through repeated cycles of goal, observation, feedback and practice until an outsider could see the change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set one goal each",
+     "do": [
+      "Choose with the teacher something visible, such as open questions per ten minutes",
+      "Take a baseline together, and record only after the program, the teacher and the family of every child who may be seen or heard say yes in writing to recording and to who will watch"
+     ]
+    },
+    {
+     "name": "Watch and script",
+     "do": [
+      "Write only words and actions",
+      "Agree on what the numbers mean before you offer an idea"
+     ]
+    },
+    {
+     "name": "Practice, not just talk",
+     "do": [
+      "Rehearse the new move in the meeting or model it live",
+      "Set the next visit within two weeks"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone who does not know the order rate an early and a late recording at the program, with the program's okay, then delete all the recordings",
+      "Ask each teacher what coaching should stop doing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-10",
+   "name": "Red Pen on the AI Draft",
+   "summary": "Test the digital and AI writing tools a program uses for notes, plans and assessments, and set the rules for when a person overrules them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Follow the data",
+     "do": [
+      "List what each tool stores, where and for how long",
+      "Stop any use of names, photos or health details that families did not agree to"
+     ]
+    },
+    {
+     "name": "Test with known cases",
+     "do": [
+      "Feed in invented children whose needs you know",
+      "Mark errors, stock phrases, biased wording and plans that miss the learner"
+     ]
+    },
+    {
+     "name": "Write the rules",
+     "do": [
+      "Say what a tool may draft, what it may never decide and who signs",
+      "Train staff on three bad outputs you found"
+     ]
+    },
+    {
+     "name": "Check in use",
+     "do": [
+      "Sample twenty records a term",
+      "Report how many needed real correction and drop the tool that costs more than it saves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-early-childhood-and-childcare-100-11",
+   "name": "Three Minutes at the Hearing",
+   "summary": "Take one issue that touches young children in your area, such as ratios, pay or screening, to the people who decide it, with evidence and families' own words.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the ask",
+     "do": [
+      "Name one change a named body can make",
+      "Read the current rule, budget line and its critics"
+     ]
+    },
+    {
+     "name": "Build the case",
+     "do": [
+      "Gather local numbers and two sources of research",
+      "Invite families and teachers to speak and help them choose what to keep private"
+     ]
+    },
+    {
+     "name": "Say it short",
+     "do": [
+      "Write a one-page brief and a three-minute statement",
+      "Practice until you can answer cost and \"who pays\" calmly"
+     ]
+    },
+    {
+     "name": "Stay on it",
+     "do": [
+      "Track the vote or decision and send thanks and corrections",
+      "Teach two newer educators how you did it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "early-childhood-and-childcare",
+     "rung": 100,
+     "can_dos": [
+      "early-childhood-and-childcare-100-heart-1",
+      "early-childhood-and-childcare-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

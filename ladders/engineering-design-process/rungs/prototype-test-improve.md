@@ -34,7 +34,10 @@ safety:
   - can_do: engineering-design-process-4-hands-1
     why: Building uses hand tools (scissors, a hand saw, a craft knife with a cutting mat) with an adult nearby, as on Mechanical Engineering rung 20. Power tools, hot glue, soldering and lithium battery charging are done or supervised by a qualified adult until the learner passes Mechanical Engineering rung 35. Load tests keep weights small and low, with no one under or beside the load; anything that can fling or snap is tested behind a clear zone.
     tier: gate
-credentials: []
+credentials:
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    url: https://www.scouting.org/merit-badges/engineering/
 ways_to_learn:
   - kind: website
     title: Middle School Engineering Design performance expectations (Next Generation Science Standards)
@@ -78,4 +81,5 @@ Changes several things at once; tests once and calls it done; leaves failed test
 - `engineering-design-process-4-heart-1`: The learner stops an unsafe test at once and calls the supervising adult.
 
 ## Credentials
-None at this rung.
+- Engineering merit badge (Scouting America), about this rung.
+Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.

@@ -1,0 +1,2458 @@
+{
+ "ladder": "creative-writing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-creative-writing-000-5",
+   "name": "Join In Story Hour",
+   "summary": "The learner helps tell a favorite story by joining in on the parts they know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and join",
+     "do": [
+      "Choose a story with repeating lines",
+      "Say the lines each time they come"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Make up one silly new line",
+      "Tell it to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-heart-1",
+      "creative-writing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-010-5",
+   "name": "Never Mind the Spelling",
+   "summary": "The writer gets a whole story down without stopping to ask how to spell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tell and write",
+     "do": [
+      "Say the story aloud first",
+      "Sound out each word",
+      "Circle the unsure ones"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Fix three circled words later",
+      "Read the story to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 10,
+     "can_dos": [
+      "creative-writing-10-heart-1",
+      "creative-writing-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-020-5",
+   "name": "Guess Who's Talking",
+   "summary": "The writer creates talk so clear that readers know the speaker without names.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and write",
+     "do": [
+      "Invent two very different characters",
+      "Give each six lines",
+      "Remove the names"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask someone to guess who says what",
+      "Sharpen the mixed-up lines"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 20,
+     "can_dos": [
+      "creative-writing-20-head-1",
+      "creative-writing-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-040-5",
+   "name": "Cut It in Half",
+   "summary": "The writer cuts a finished piece to half its length without losing its heart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark and cut",
+     "do": [
+      "Underline what the piece can't live without",
+      "Remove, join and reorder",
+      "Save the old draft"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read both to someone",
+      "Put back one thing if it's missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-000-1",
+   "name": "Bedtime Story Jar",
+   "summary": "The learner draws little picture cards of characters, places and things that could happen, keeps them in a jar, and pulls three each night to make up a story aloud while an adult writes it down. It ends with a stapled book of the learner's own told stories.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the story jar",
+     "do": [
+      "Draw six someone cards, like a dog, a dragon or a baby",
+      "Draw six somewhere cards and six something-happens cards, like rain or a lost shoe",
+      "Fold them all and put them in a jar"
+     ]
+    },
+    {
+     "name": "Tell a story each night",
+     "do": [
+      "Pull one card of each kind and make up a story that uses them",
+      "Say who is in it and what happens, while an adult writes your words down",
+      "Tell five stories over the week"
+     ]
+    },
+    {
+     "name": "Make the story book",
+     "do": [
+      "With an adult, staple your five written-down stories together with a cover you draw",
+      "Choose your favorite and tell it again to the family while they follow along in the book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-000-2",
+   "name": "Silly Rhyme Walk",
+   "summary": "On walks around the neighborhood or a nearby trail, the learner plays rhyme games with everything they see and makes up silly words. It ends with a family rhyme poster of the learner's best rhymes and made-up words, and the learner saying them aloud.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rhyme on the go",
+     "do": [
+      "On a walk with an adult, pick things you see, like a tree or a cat, and say a word that rhymes with each",
+      "Play I-spy with rhymes: say 'I spy something that rhymes with log'",
+      "Go on three rhyme walks with an adult, holding hands near roads and water"
+     ]
+    },
+    {
+     "name": "Invent silly words",
+     "do": [
+      "Make up a silly name for a bird or a bug you see, like a fluffle-wump",
+      "Make up a two-line rhyme about it with an adult's help"
+     ]
+    },
+    {
+     "name": "Show the rhyme poster",
+     "do": [
+      "Tell an adult your best rhymes and silly words so they can write them on a big sheet",
+      "Draw a picture next to each one",
+      "Say your rhymes aloud to the family and let them guess the missing rhyming word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "word-games",
+     "rung": "word-play",
+     "can_dos": [
+      "word-games-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-000-3",
+   "name": "Real or Made Up Night",
+   "summary": "For one cozy evening, each person tells a short story and the learner guesses whether it really happened or was made up, then tells one of their own. It ends with the learner telling a made-up story of their own that an adult writes down and hangs up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up story night",
+     "do": [
+      "Make a cozy corner with blankets and a flashlight",
+      "Think of two true stories from family life and two made-up ones to tell"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Real or made up",
+     "do": [
+      "Listen to each story and hold up a thumb for real or a wiggly hand for made up",
+      "Say how you could tell, like 'pigs can't fly, so it's made up'"
+     ]
+    },
+    {
+     "name": "Tell your own",
+     "do": [
+      "Make up a short story with someone in it and something that happens",
+      "Tell it while an adult writes it down",
+      "Say whether your story is real or made up, and hang it on the wall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-head-1",
+      "creative-writing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-005-1",
+   "name": "My First Comic Strip",
+   "summary": "The learner invents a character and draws a four-box comic strip about something that happens to them, with a word or label in each box and a title on top. It ends with a finished comic strip the learner explains box by box.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invent your character",
+     "do": [
+      "Draw a made-up character and give them a name",
+      "Decide one thing that happens to them, like losing a hat"
+     ]
+    },
+    {
+     "name": "Draw the strip",
+     "do": [
+      "Fold a page into four boxes",
+      "Draw what happens first, next, next and last, one box each",
+      "Add a word, a label or a speech bubble to each box"
+     ]
+    },
+    {
+     "name": "Title and tell",
+     "do": [
+      "Write or dictate a title across the top",
+      "Show the strip to an adult and say what happens first, next and last and who it is about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-hands-1",
+      "creative-writing-05-hands-2",
+      "creative-writing-05-head-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-hands-1",
+      "comics-and-cartooning-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 10,
+     "can_dos": [
+      "comics-and-cartooning-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-005-3",
+   "name": "Picture Story Swap",
+   "summary": "The learner makes picture stories to share with younger children, such as a little sibling, cousins or a younger class with its teacher, and listens to the stories the little ones tell back. It ends with a story-swap visit where the learner shares a story and listens to one in return.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make stories to share",
+     "do": [
+      "Draw two short picture stories, four pictures each",
+      "Write or dictate a title for each and say who it is about"
+     ]
+    },
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Arrange a time to visit younger children you know, such as cousins at a family visit or a younger class with its teacher there",
+      "Bring paper and crayons so the little ones can draw a story too"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Swap stories",
+     "do": [
+      "Show your picture story and tell it to the younger children",
+      "Listen quietly while one of them tells you their story",
+      "Say one thing you liked about their story"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-heart-1",
+      "creative-writing-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-005-4",
+   "name": "A Story Every Week",
+   "summary": "For a season, the learner draws one short picture story a week in a story notebook, and the family has a weekly story share. It ends with a full notebook and the learner choosing a favorite to tell in order.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Decorate a notebook cover with your name and the words Story Notebook",
+      "Choose the day each week for story share"
+     ]
+    },
+    {
+     "name": "Draw every week",
+     "do": [
+      "Each week, draw a three-picture story with a word or label under each picture",
+      "Give each story a title",
+      "Share it at the weekly story share"
+     ]
+    },
+    {
+     "name": "Pick your best",
+     "do": [
+      "Look back through the notebook and pick your favorite story",
+      "Tell it to the family, saying what happens first, next and last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-hands-1",
+      "creative-writing-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-005-5",
+   "name": "Story Card Shop",
+   "summary": "The learner makes folded greeting cards that each tell a tiny three-picture story inside, with a title on the front, and sells them to family friends and relatives. It ends with a small stack of sold cards and the learner explaining one card's story to a buyer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design the card",
+     "do": [
+      "Fold card paper in half and draw a three-picture story inside",
+      "Write a title and the name of who it is about on the front"
+     ]
+    },
+    {
+     "name": "Make the stock",
+     "do": [
+      "Make eight cards, each with a different story",
+      "Add a word or label under each picture",
+      "Agree a price for each card with an adult and write it on a sign, so every buyer knows it before they choose"
+     ]
+    },
+    {
+     "name": "Open the shop",
+     "do": [
+      "With a parent beside you, show your cards to relatives or family friends",
+      "Tell each buyer the story in their card, first, next and last",
+      "Count the money with the parent and give each buyer the right change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 5,
+     "can_dos": [
+      "creative-writing-05-hands-1",
+      "creative-writing-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-010-1",
+   "name": "Pocket Story Book",
+   "summary": "The learner folds a tiny eight-page book from one sheet of paper and writes a made-up story in it, a sentence a page, spelling words by their sounds and fixing them afterwards. It ends with a finished pocket book the learner reads aloud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fold and plan",
+     "do": [
+      "Fold one sheet of paper into an eight-page mini book",
+      "Decide who is in your story and what happens to them"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Write one sentence on each page, sounding out words you are not sure of",
+      "Underline any word you guessed and keep going without stopping",
+      "Draw a small picture on each page"
+     ]
+    },
+    {
+     "name": "Check and share",
+     "do": [
+      "Go back to each underlined word and check it with an adult or a children's dictionary",
+      "Read the finished book aloud to someone and tell them who it is about and what happens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 10,
+     "can_dos": [
+      "creative-writing-10-hands-1",
+      "creative-writing-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-2",
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-010-2",
+   "name": "Poem Wall Pact",
+   "summary": "For a season, the learner writes a short list poem each week about something they love, from a favorite food to the family dog, and adds it to a poem wall. It ends with a wall of poems and a short reading of the best three.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the list poem",
+     "do": [
+      "Read two list poems with an adult from a library book of poems for children",
+      "Pick a topic you love and list five things about it, one per line"
+     ]
+    },
+    {
+     "name": "Write every week",
+     "do": [
+      "Write one list poem each week on a card",
+      "Give each poem a title and tape it to the poem wall",
+      "Try starting every line the same way in one poem, like 'I love…'"
+     ]
+    },
+    {
+     "name": "Poem reading",
+     "do": [
+      "Choose your three favorite poems from the wall",
+      "Read them aloud to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 10,
+     "can_dos": [
+      "creative-writing-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-010-3",
+   "name": "Backyard Story Hunt",
+   "summary": "The learner goes outside to a backyard, park or nearby trail to hunt for a story setting, invents a character who lives there and a problem they face, and writes the story. It ends with a short written story and the learner naming its characters, place and problem.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the setting",
+     "do": [
+      "Walk around outside with an adult and pick one spot that could be a story place, like under a bush or by a big rock",
+      "Draw a quick map or sketch of it"
+     ]
+    },
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Read a short picture book or early reader with an adult",
+      "Name its characters, where it happens and the problem"
+     ]
+    },
+    {
+     "name": "Write your story",
+     "do": [
+      "Write a few sentences about a made-up character in your spot and something that goes wrong",
+      "Read it to an adult and name your characters, your place and your problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 10,
+     "can_dos": [
+      "creative-writing-10-head-1",
+      "creative-writing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-010-4",
+   "name": "Family Story Sprint",
+   "summary": "In one afternoon, the whole family draws silly story prompts from a hat and writes for ten minutes without stopping, spelling by sound and fixing words afterward. It ends with each person reading their sprint story aloud and the learner showing the words they went back to fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the hat",
+     "do": [
+      "Write ten silly story starters on slips, like 'A frog finds a key'",
+      "Fold them into a hat or bowl"
+     ]
+    },
+    {
+     "name": "Sprint",
+     "do": [
+      "Pull a starter and write for ten minutes without stopping",
+      "When you're unsure how to spell a word, write it how it sounds, circle it and keep going",
+      "Do two sprints"
+     ]
+    },
+    {
+     "name": "Fix and share",
+     "do": [
+      "Go back to every circled word and check its spelling",
+      "Read your favorite sprint story aloud to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 10,
+     "can_dos": [
+      "creative-writing-10-heart-1",
+      "creative-writing-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-015-6",
+   "name": "Three Tries Story Strip",
+   "summary": "Draw and write a six-box story in which a character wants one thing, tries three times and ends up changed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the want",
+     "do": [
+      "Choose a character and one thing they want badly today, such as getting a kite off a roof",
+      "Write why it matters to them"
+     ]
+    },
+    {
+     "name": "Block the way",
+     "do": [
+      "List three things that go wrong, each worse than the last",
+      "Make the third one the character's own fault"
+     ]
+    },
+    {
+     "name": "Fill six boxes",
+     "do": [
+      "Use one for the want, three for the tries, one for the hardest moment and one for the end",
+      "Write two or three sentences under each picture"
+     ]
+    },
+    {
+     "name": "Try it on a reader",
+     "do": [
+      "Read it aloud and ask what did they want and what got in the way",
+      "Fix the box your listener could not explain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 15,
+     "can_dos": [
+      "creative-writing-15-head-1",
+      "creative-writing-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-015-7",
+   "name": "Pocket Notebook Month",
+   "summary": "Carry a small notebook for a month and fill it with sights, sounds, smells and overheard words you can use in stories later.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a notebook that fits a pocket",
+      "Give pages to words I like, things people say and places"
+     ]
+    },
+    {
+     "name": "Catch one a day",
+     "do": [
+      "Write one exact detail, such as the sound of a wet umbrella opening",
+      "Leave out nice, big and good"
+     ]
+    },
+    {
+     "name": "Go looking",
+     "do": [
+      "Sit still for ten minutes in one place each week",
+      "Write two sounds and one smell before you write what you see"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose three notes that do not belong together",
+      "Write a half page that needs all three and show a parent which notes you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 15,
+     "can_dos": [
+      "creative-writing-15-heart-1",
+      "creative-writing-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-025-5",
+   "name": "Real Talk Into Dialogue",
+   "summary": "Listen to one minute of family talk, then turn it into a punctuated story scene that sounds real but moves faster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask your family if you may write down one minute of dinner talk",
+      "Copy it with every um and interruption"
+     ]
+    },
+    {
+     "name": "Shape it",
+     "do": [
+      "Cut it to eight lines",
+      "Make one speaker want something the other will not give",
+      "Add two actions in place of he said angrily"
+     ]
+    },
+    {
+     "name": "Punctuate",
+     "do": [
+      "Put quotation marks around spoken words",
+      "Keep the comma inside before the tag",
+      "Start a new paragraph for each new speaker"
+     ]
+    },
+    {
+     "name": "Test and fix",
+     "do": [
+      "Have two people read it aloud with no help",
+      "Rewrite each line where they mixed up who was talking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 25,
+     "can_dos": [
+      "creative-writing-25-hands-3",
+      "creative-writing-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-040-6",
+   "name": "One Scene in Three Voices",
+   "summary": "Write the same half-page event in first person, close third and an all-knowing voice, then defend the one the story needs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the event",
+     "do": [
+      "Pick something small with a secret in it, such as a boy returning a broken borrowed bike",
+      "Decide who knows what"
+     ]
+    },
+    {
+     "name": "Write three",
+     "do": [
+      "Keep the facts the same",
+      "Let first person get something wrong",
+      "Let the all-knowing voice tell what nobody there could know"
+     ]
+    },
+    {
+     "name": "Shift the tense",
+     "do": [
+      "Rewrite the best one in present tense",
+      "Mark what became tenser and what became harder to do"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read all three to a listener without naming them",
+      "Say which you will keep and what each choice cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-040-7",
+   "name": "Borrow the Move",
+   "summary": "Study one technique a week in published stories and poems and try it at once on a subject of your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read like a builder",
+     "do": [
+      "Choose a short work, such as Kate Chopin's The Story of an Hour",
+      "Mark the place that struck you and ask how it was made"
+     ]
+    },
+    {
+     "name": "Name the move",
+     "do": [
+      "Write it as an instruction, such as delay the main fact until the last line",
+      "Count sentences or lines to see its size"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Use the move on your own material in under a page",
+      "Copy none of the author's words"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "After three weeks show a teacher three pairs",
+      "Have them say which move is now yours and which still looks borrowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-040-8",
+   "name": "Line Break Laboratory",
+   "summary": "Break one draft poem four different ways and learn what line, image and sound each do to the reader's breath.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start plain",
+     "do": [
+      "Write eighty words about one object as a paragraph",
+      "Replace two general words with things you can touch"
+     ]
+    },
+    {
+     "name": "Break it four ways",
+     "do": [
+      "Try long lines, very short lines, breaks at each pause and breaks against the pause",
+      "Change no words"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Read each aloud with a tiny stop at the line end",
+      "Mark where a break gave a word a second meaning"
+     ]
+    },
+    {
+     "name": "Build the final",
+     "do": [
+      "Choose one pattern and three sounds that echo each other",
+      "Explain any five breaks to a teacher or fellow writer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-040-9",
+   "name": "Two Hundred Words Before Noon",
+   "summary": "Keep a season of small daily writing sessions and finish two pieces nobody assigned.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the floor",
+     "do": [
+      "Choose a time, a place and a goal of 200 words that you can meet on a bad day",
+      "Mark each day done or missed"
+     ]
+    },
+    {
+     "name": "Leave a thread",
+     "do": [
+      "Stop in the middle of a sentence you know how to finish",
+      "Write one line on what comes next"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Choose two starts at midseason",
+      "Give each its own finish date and stop starting new things until they are done"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count days, words and finished pages",
+      "Show both pieces to a teacher and name the habit that rescued a bad week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-050-6",
+   "name": "Portfolio for a Tough Reader",
+   "summary": "Build a portfolio of finished work in two genres that a selective youth writing program would read with attention.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read the standard",
+     "do": [
+      "Study work the program or contest has published",
+      "Write three things its pieces do that yours do not yet"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Lay out ten pieces",
+      "Keep the four that differ most from each other and are strongest in the first ten lines"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Take each through one pass for structure, one for scene and one for sentence",
+      "Retype it instead of patching"
+     ]
+    },
+    {
+     "name": "Order and proof",
+     "do": [
+      "Open with the best and close with the second best",
+      "Have a teacher mark the first place they wanted to stop reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 50,
+     "can_dos": [
+      "creative-writing-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-050-7",
+   "name": "Autopsy of a Machine Story",
+   "summary": "Take apart a story written by an AI tool and state exactly what it lacks beside a story by a person.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the pair",
+     "do": [
+      "If you are under 18, ask a parent to have an AI tool write 500 words from a prompt on their own account",
+      "Find a published short story on a like subject"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Circle every detail that could be in any story, every feeling that is named and not shown and each ending that sums up a lesson",
+      "Count the circles on each page"
+     ]
+    },
+    {
+     "name": "Set your standard",
+     "do": [
+      "Write five tests of your own, such as one detail only this person would notice",
+      "Score both"
+     ]
+    },
+    {
+     "name": "Answer it",
+     "do": [
+      "Write your own 500 words from the same prompt",
+      "Have a reader pick out the lived detail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 50,
+     "can_dos": [
+      "creative-writing-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-050-8",
+   "name": "Guidelines to the Letter",
+   "summary": "Send finished work to a youth contest or magazine with every rule met and a record that proves it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose with a parent",
+     "do": [
+      "Compare three contests or youth magazines for age, rights, fees and who sees your name",
+      "Drop any that takes all rights or feels wrong"
+     ]
+    },
+    {
+     "name": "Make a checklist",
+     "do": [
+      "Write word limit, format, file name, deadline and whether names are banned from the pages",
+      "Add what rights you give up if they print it"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Format it exactly",
+      "Write a three-sentence cover note with no plot summary",
+      "Have someone else check it against the rules"
+     ]
+    },
+    {
+     "name": "Send and log",
+     "do": [
+      "Record title, place, date and expected answer",
+      "Go on to the next piece the same day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 50,
+     "can_dos": [
+      "creative-writing-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-050-9",
+   "name": "Scene and Summary Color Map",
+   "summary": "Color-code a published story and one of your own to see how each spends its time, then repace yours.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark both",
+     "do": [
+      "Color scene, summary, description and thought differently",
+      "Write how much story time each section covers"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out the share of each color",
+      "Find where the published story slows down and why there"
+     ]
+    },
+    {
+     "name": "Hunt subtext",
+     "do": [
+      "Choose one dialogue in each",
+      "Write under every line what the speaker really wants"
+     ]
+    },
+    {
+     "name": "Repace",
+     "do": [
+      "Turn one summary into a scene and one scene into two sentences",
+      "Explain the change to a workshop partner in craft terms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 50,
+     "can_dos": [
+      "creative-writing-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-050-10",
+   "name": "The Two Day Critique Drawer",
+   "summary": "Train yourself to take harsh notes and rejections by waiting two days, sorting the advice and then deciding.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask three readers, one of them known to be tough, for notes on one piece",
+      "Say only thank you"
+     ]
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Put the notes in a drawer for two days",
+      "Write down the one that stung most"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark each as true, half true or not for this story",
+      "Look hard at any point two readers share, even if their fixes differ"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Use at least three and refuse at least one with a reason",
+      "Tell a mentor how you chose and send the piece out again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 50,
+     "can_dos": [
+      "creative-writing-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-060-6",
+   "name": "How Four Stories End",
+   "summary": "Study the endings of four stories in your genre and write a short paper on how each writer solved the same problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Choose two older and two recent stories, such as one each by James Joyce and Flannery O'Connor and two from current magazines",
+      "Read each twice before you take a note"
+     ]
+    },
+    {
+     "name": "Work backward",
+     "do": [
+      "Mark the last scene, last image and last sentence",
+      "Find where each was planted earlier"
+     ]
+    },
+    {
+     "name": "Name the kind",
+     "do": [
+      "Say whether it turns, opens, circles back or stops short",
+      "Write what a weaker ending would have explained"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Write three endings to a story of yours after these models",
+      "Present the paper and your choice to a workshop with page numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 60,
+     "can_dos": [
+      "creative-writing-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-060-7",
+   "name": "Seven Poems on One Spine",
+   "summary": "Write a linked set of seven poems that gain by standing together and revise it from order down to syllable.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the spine",
+     "do": [
+      "Choose what links them, such as one job, one house or one unanswered letter",
+      "Write what changes from first to last"
+     ]
+    },
+    {
+     "name": "Draft wide",
+     "do": [
+      "Write ten",
+      "Vary form, length and speaker",
+      "Include one that argues with the rest"
+     ]
+    },
+    {
+     "name": "Revise from the top",
+     "do": [
+      "Set the order",
+      "Cut three",
+      "Then fix openings, line breaks and single words in that sequence"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a reader take one poem away at random and say what is lost",
+      "Replace any poem nobody misses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 60,
+     "can_dos": [
+      "creative-writing-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-060-8",
+   "name": "Three Page Critique Letter",
+   "summary": "Write a full critique of a classmate's manuscript that names its strengths, its central problem and a way forward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read twice",
+     "do": [
+      "Read once for pleasure with no pen",
+      "Read again and write what the piece is trying to be"
+     ]
+    },
+    {
+     "name": "Describe first",
+     "do": [
+      "Quote two passages that work and say exactly how",
+      "Do not say I liked it"
+     ]
+    },
+    {
+     "name": "Find the center",
+     "do": [
+      "Name the one problem that causes the others",
+      "Show it on two pages",
+      "Offer two possible roads and not a rewrite"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give it with time to read before you talk",
+      "Ask the writer what was useful and whether the story you described was theirs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 60,
+     "can_dos": [
+      "creative-writing-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-060-9",
+   "name": "Real People on the Page Test",
+   "summary": "Review a personal essay for everyone in it who is real and decide what to change, ask about or leave out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List them",
+     "do": [
+      "Name each living person",
+      "Write what a stranger or employer could learn about them from your pages"
+     ]
+    },
+    {
+     "name": "Test each",
+     "do": [
+      "Ask whether the detail is yours to tell, whether the piece needs it and whether they could be harmed",
+      "Treat health, crime and other people's secrets as needing a strong reason"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change identifying facts and say so if needed",
+      "Ask permission where you can",
+      "Cut one true thing you wanted to keep"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show a teacher your list and choices before anyone else reads the essay",
+      "Hold it back if a serious doubt is left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 60,
+     "can_dos": [
+      "creative-writing-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-060-10",
+   "name": "Reverse Outline Month",
+   "summary": "Rebuild one long story or essay by outlining what is really on the page and revising in layers for four weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Outline what exists",
+     "do": [
+      "Write one line per scene saying what changes",
+      "Mark any scene where nothing does"
+     ]
+    },
+    {
+     "name": "Week one",
+     "do": [
+      "Move, merge and cut scenes until each causes the next",
+      "Write the missing one"
+     ]
+    },
+    {
+     "name": "Weeks two and three",
+     "do": [
+      "Rework each scene's opening, turn and exit",
+      "Then check paragraphs for speed and point of view"
+     ]
+    },
+    {
+     "name": "Week four",
+     "do": [
+      "Fix sentences last",
+      "Read it aloud",
+      "Have a workshop leader compare the first and final outline and name what still sags"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 60,
+     "can_dos": [
+      "creative-writing-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-6",
+   "name": "Ten Magazines Cover to Cover",
+   "summary": "Read ten literary magazines in full and write a guide to what each one truly publishes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a library and a writers' directory",
+      "Mix print and online, famous and small, with a parent approving any for older readers"
+     ]
+    },
+    {
+     "name": "Read whole issues",
+     "do": [
+      "Note length, voice, risk, endings and who is new",
+      "Ignore what the magazine claims about itself"
+     ]
+    },
+    {
+     "name": "Profile each",
+     "do": [
+      "Write one paragraph on what its editors seem to love",
+      "Add response time, rights, pay and fees from its guidelines"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Name one finished piece of yours that fits each, or none",
+      "Have a published writer test two of your matches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-7",
+   "name": "The Right Home for One Piece",
+   "summary": "Take one piece from finished draft to publication by editors who do not know you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Be sure it is done",
+     "do": [
+      "Leave it a month",
+      "Read it aloud",
+      "Have two outside readers mark any place they skimmed"
+     ]
+    },
+    {
+     "name": "Choose a first five",
+     "do": [
+      "Rank by fit and by how much you would like to see it there",
+      "Note which allow sending to several at once"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Follow the rules exactly",
+      "Use a plain cover letter of under a hundred words",
+      "Have a parent read any agreement if you are a minor"
+     ]
+    },
+    {
+     "name": "See it through",
+     "do": [
+      "Answer edits within the time asked",
+      "Question any change that alters the sense",
+      "Withdraw it elsewhere the day it is taken"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-hands-1",
+      "creative-writing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-8",
+   "name": "First Reader for a Magazine",
+   "summary": "Read submissions for a regional literary magazine or one outside your school and help choose what appears.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the taste",
+     "do": [
+      "If you are a minor, have a parent meet the editor, agree which submissions suit your age and be copied on all messages",
+      "Read three back issues",
+      "Ask the editor what they are tired of and what they never see"
+     ]
+    },
+    {
+     "name": "Read fairly",
+     "do": [
+      "Give each piece at least two pages",
+      "Write two sentences on what it does",
+      "Hide the name if you know the writer and pass it to someone else"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Bring your top three to the meeting",
+      "Make the case from the page",
+      "Note when you were wrong"
+     ]
+    },
+    {
+     "name": "Edit one",
+     "do": [
+      "Work with an accepted writer through the editor",
+      "Suggest no more changes than you can justify and get the writer's final yes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-9",
+   "name": "Thirty Submissions Ledger",
+   "summary": "Send out finished work thirty times and keep a record that turns rejection into the next decision.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Make columns for piece, place, date, rule on sending elsewhere, answer and any personal note",
+      "Give a parent a look at it if you are a minor"
+     ]
+    },
+    {
+     "name": "Keep it moving",
+     "do": [
+      "Send a returned piece out again within a week unless a note gives you a real reason to revise",
+      "Choose its next place before you send it the first time"
+     ]
+    },
+    {
+     "name": "Read the pattern",
+     "do": [
+      "After ten returns ask whether the fault is the piece, the opening or the match",
+      "Change only one"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "At thirty show a mentor the numbers, the best refusal and the best match so far",
+      "Say what you learned about where your work belongs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-10",
+   "name": "Galley Proof Marks",
+   "summary": "Proofread a set of typeset pages against the author's final manuscript and be trusted with the next set.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the marks",
+     "do": [
+      "Study standard proofreading symbols and the magazine's style sheet",
+      "List its rules on commas, numbers and dashes"
+     ]
+    },
+    {
+     "name": "Read against copy",
+     "do": [
+      "Compare line by line with a ruler under each",
+      "Check line breaks in poems by counting syllables or words in both"
+     ]
+    },
+    {
+     "name": "Query",
+     "do": [
+      "Write a question to the author for anything unclear",
+      "Change no style because you prefer it"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have the managing editor recheck two pages at random",
+      "Miss no dropped word and no wrong line break"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-070-11",
+   "name": "Five Reader Evening",
+   "summary": "Curate and host a literary reading that gives at least two unpublished writers their first audience.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Invite five readers through a library, school or bookstore with an adult host",
+      "Read their work first",
+      "Set a time limit of eight minutes each"
+     ]
+    },
+    {
+     "name": "Edit with them",
+     "do": [
+      "Help each find a passage that works aloud",
+      "Cut any opening that explains"
+     ]
+    },
+    {
+     "name": "Shape the night",
+     "do": [
+      "Order by tone and length",
+      "Put a new writer in the middle and a strong one last",
+      "Check the microphone and the light"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Introduce each in two true sentences",
+      "Start and end on time",
+      "Send every reader one line on what the room responded to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 70,
+     "can_dos": [
+      "creative-writing-70-hands-2",
+      "creative-writing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-080-6",
+   "name": "Book Map on Index Cards",
+   "summary": "Lay out the whole structure of a book-length work on cards and test whether it can hold a reader to the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study a model",
+     "do": [
+      "Map a published book in your genre with one card for each chapter, story or poem",
+      "Mark the turns and where tension rests"
+     ]
+    },
+    {
+     "name": "Lay yours out",
+     "do": [
+      "Write what changes on each card",
+      "Use a color for each thread, character or form"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Remove any card and ask what breaks",
+      "Look for three cards in a row that do the same work",
+      "Find the point of no return"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Walk an experienced writer through it in ten minutes",
+      "Mark where they grew lost and move the cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 80,
+     "can_dos": [
+      "creative-writing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-080-7",
+   "name": "Draft to the Last Page",
+   "summary": "Complete a full-length first draft of a book by weekly page counts, without going back to polish.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the number",
+     "do": [
+      "Work out total pages for your genre",
+      "Divide by weeks",
+      "Leave one week in five for trouble"
+     ]
+    },
+    {
+     "name": "Write forward",
+     "do": [
+      "Keep a list of fixes for later",
+      "Leave a bracket such as find the street name and move on"
+     ]
+    },
+    {
+     "name": "Meet your keeper",
+     "do": [
+      "Send the count, not the pages, to one person every week",
+      "Say what is next"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Write the last scene or poem even if the middle has holes",
+      "Print it, date it and let a mentor confirm that it has a beginning, middle and end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 80,
+     "can_dos": [
+      "creative-writing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-080-8",
+   "name": "Six Session Beginner Workshop",
+   "summary": "Lead a short workshop for younger or newer writers in which everyone finishes and shares one page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Give each session one skill, one model of under a page and one ten-minute exercise",
+      "Have a library, school or club host it with an adult in the room"
+     ]
+    },
+    {
+     "name": "Set the custom",
+     "do": [
+      "Teach readers to say what they noticed and what they wondered",
+      "Hold advice until the writer asks for it"
+     ]
+    },
+    {
+     "name": "Write with them",
+     "do": [
+      "Do the exercise yourself",
+      "Read your rough version first",
+      "Give each writer one strength and one next step"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Hold a reading by choice",
+      "Ask what exercise unlocked something and change the weakest one before you teach it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 80,
+     "can_dos": [
+      "creative-writing-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-080-9",
+   "name": "Fact Queries Without a Ghostwriter",
+   "summary": "Use AI and research tools to test the facts and logic in three chapters while every sentence stays your own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set your rule",
+     "do": [
+      "Write what a tool may do, such as list errors of date, and what it may not, such as supply a line",
+      "Keep a log of each use"
+     ]
+    },
+    {
+     "name": "Ask narrow questions",
+     "do": [
+      "Check a tide, a train timetable or a medical detail",
+      "Confirm each answer in a primary source or with a person who knows"
+     ]
+    },
+    {
+     "name": "Pressure the plot",
+     "do": [
+      "Have the tool list holes and implausible steps",
+      "Decide each yourself and fix them in your own words"
+     ]
+    },
+    {
+     "name": "Say so",
+     "do": [
+      "Write an honest note on your methods",
+      "Show a mentor the log beside the pages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 80,
+     "can_dos": [
+      "creative-writing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-080-10",
+   "name": "Collection Order on the Floor",
+   "summary": "Set the order of a story, essay or poetry collection by laying it on the floor and defending each neighbor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study three",
+     "do": [
+      "List the order of published collections",
+      "Note the first, last and middle pieces and any sections"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Write first line, last line, speaker, length and mood on a sheet for each piece",
+      "Walk along and read only endings into beginnings"
+     ]
+    },
+    {
+     "name": "Try three orders",
+     "do": [
+      "Arrange by time, by argument and by contrast",
+      "Leave each a day"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have two readers go through different orders",
+      "Explain to a mentor why the opener opens and which piece you had to leave out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 80,
+     "can_dos": [
+      "creative-writing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-6",
+   "name": "Craft Essay Across Four Books",
+   "summary": "Write a craft essay on how four writers solve one problem that is also a problem in your own manuscript.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask a narrow question",
+     "do": [
+      "Choose one such as how to skip ten years or how to make a silent character vivid",
+      "Write how your own draft fails at it"
+     ]
+    },
+    {
+     "name": "Gather evidence",
+     "do": [
+      "Copy passages at length",
+      "Count, measure and time them",
+      "Find a book where the method fails"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Build the essay on a claim about how the thing works, not a tour of examples",
+      "Quote only what you analyze"
+     ]
+    },
+    {
+     "name": "Place it",
+     "do": [
+      "Test it on working writers",
+      "Revise where they said I do not see it on the page",
+      "Send it to a craft journal or conference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-7",
+   "name": "Whole Book Second Draft",
+   "summary": "Rebuild a book-length manuscript after outside critique, changing its structure before its sentences.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Gather readers",
+     "do": [
+      "Choose three who read your genre",
+      "Ask where they were bored, lost or did not believe"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Map the draft scene by scene",
+      "Write the one-page account of what is wrong before you touch it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Cut, combine and write new sections in a fresh file",
+      "Allow whole threads to go"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Give the new draft to one old reader and one new",
+      "Compare where each now slows and list what is left for the final pass"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-8",
+   "name": "Ten Week Manuscript Course",
+   "summary": "Teach a course in which each writer has a whole manuscript read and answered.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Set the aim, reading and pages due for ten weeks",
+      "Order lessons from structure to sentence",
+      "Cap the class at the number of manuscripts you can truly read"
+     ]
+    },
+    {
+     "name": "Prepare the room",
+     "do": [
+      "Agree on how work is described, what the writer may ask and how hard subjects are flagged",
+      "Put it in writing before week one"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Write each person two pages",
+      "Name the book they are writing and not the one you would write"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare first and last pages",
+      "Have a colleague sit in once",
+      "Rewrite the week that did not land"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-9",
+   "name": "Editorial Letter for Another's Book",
+   "summary": "Give another writer's manuscript a full editorial read and ask for nothing in return.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask what kind of help they want, by when and what is off limits",
+      "Read the whole before you comment"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Open with what the book is and why it matters",
+      "Treat no more than four large points, each with pages and a possible road"
+     ]
+    },
+    {
+     "name": "Mark ten pages closely",
+     "do": [
+      "Show the sentence habits once",
+      "Do not mark every case"
+     ]
+    },
+    {
+     "name": "Stay with it",
+     "do": [
+      "Answer their questions a month later",
+      "Keep your name out of it unless they choose to give thanks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-10",
+   "name": "Cut a Tenth Without a Scar",
+   "summary": "Cut ten percent from a finished manuscript in daily sessions so well that a reader cannot find where it went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the sum",
+     "do": [
+      "Count the words",
+      "Write the target for each chapter or section"
+     ]
+    },
+    {
+     "name": "Cut by kind",
+     "do": [
+      "Take out scenes that repeat a point first",
+      "Then second examples, entrances and exits",
+      "Then filler such as began to and seemed"
+     ]
+    },
+    {
+     "name": "Heal",
+     "do": [
+      "Rewrite the sentence on each side of a cut",
+      "Read across the join aloud"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give two chapters to a reader who knew the old version",
+      "Ask what is missing and restore only what they truly miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-090-11",
+   "name": "Craft Talk With Live Pages",
+   "summary": "Give a forty-minute craft talk that takes passages apart in front of an audience of writers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose three passages",
+     "do": [
+      "Print them on one sheet",
+      "Include one that breaks the rule you are teaching"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Open with the problem and not your biography",
+      "Show the draft or a rewritten weaker version beside the real one"
+     ]
+    },
+    {
+     "name": "Make them work",
+     "do": [
+      "Stop twice for a five-minute exercise",
+      "Use what someone in the room wrote, with their leave"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Take questions for ten minutes",
+      "Have the host report what listeners could repeat a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 90,
+     "can_dos": [
+      "creative-writing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-6",
+   "name": "Manuscript Defense Among Peers",
+   "summary": "Defend the craft choices of your book for an hour before three expert readers who have read all of it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write what you set out to do, the three largest choices and what each cost",
+      "Name the books you are answering"
+     ]
+    },
+    {
+     "name": "Invite trouble",
+     "do": [
+      "Ask each reader for the page where they stopped trusting you",
+      "Read those pages again before you meet"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Point to the text",
+      "Say when a choice was instinct and what you now see in it",
+      "Do not explain what the page should have shown"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Write which choices stand and which will change",
+      "Send the readers the revised pages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-7",
+   "name": "Publication Ready Book",
+   "summary": "Bring a book in your main genre to the state where an editor could send it to a typesetter.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Final reading",
+     "do": [
+      "Read the whole aloud within a week",
+      "Keep a list of repeated words, gestures and images",
+      "Fix them in one pass"
+     ]
+    },
+    {
+     "name": "Style sheet",
+     "do": [
+      "Record spellings, names, ages, dates and rules of punctuation",
+      "Check time and weather from start to end"
+     ]
+    },
+    {
+     "name": "Clear it",
+     "do": [
+      "Get written permission for every quoted lyric, poem or image",
+      "Have a lawyer or publisher look at real people who could object"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Format to standard manuscript form",
+      "Have a professional copyeditor test twenty pages and mend the kind of error they find throughout"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-8",
+   "name": "Fellowship Application Round",
+   "summary": "Prepare and send a full round of applications for fellowships, residencies or book prizes and place work where selection is hard.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study the field",
+     "do": [
+      "Read recent winners",
+      "Choose six with rules, dates and judges that suit your work",
+      "Note fees and what each asks of you"
+     ]
+    },
+    {
+     "name": "Choose the sample",
+     "do": [
+      "Use the ten pages that need no introduction",
+      "Test them on a reader who has not seen the book"
+     ]
+    },
+    {
+     "name": "Write the plan",
+     "do": [
+      "Say what you will make, why now and what is already done",
+      "Cut every abstract noun you can"
+     ]
+    },
+    {
+     "name": "Send and learn",
+     "do": [
+      "Log each answer",
+      "Ask a past juror or winner to read one failed application and rebuild it for the next round"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-9",
+   "name": "One Apprentice for a Year",
+   "summary": "Mentor one newer writer for a year toward a finished piece and a working life that does not depend on you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin with their aim",
+     "do": [
+      "Read their work and what they love to read",
+      "Agree on pages, dates and how blunt to be"
+     ]
+    },
+    {
+     "name": "Meet monthly",
+     "do": [
+      "Spend half the time on their page and half on how a writer lives, such as money, time and refusal",
+      "Let them set the agenda after the third meeting"
+     ]
+    },
+    {
+     "name": "Open doors",
+     "do": [
+      "Introduce them to one editor or group when the work is ready and not before",
+      "Tell them honestly when it is not"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Read their final piece as you would a peer's",
+      "Ask them to take on someone newer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-10",
+   "name": "Anthology From Unheard Voices",
+   "summary": "Edit an anthology that brings a missing group of writers into print on fair terms.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Name the absence",
+     "do": [
+      "Show whose work is not being published and why you may be the right or wrong person to edit it",
+      "Bring in a coeditor from that group"
+     ]
+    },
+    {
+     "name": "Call for work",
+     "do": [
+      "Write clear rules, rights and pay",
+      "Reach writers who do not follow magazines",
+      "Offer help with forms"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Accept by discussion",
+      "Revise with each writer and keep their speech",
+      "Get signed approval of the final text"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Give the microphone to contributors",
+      "Report sales, payments and what readers said to everyone in the book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-writing-100-11",
+   "name": "Selective Editor's Yes",
+   "summary": "Place a new piece with a highly selective magazine or press and work through its editing to print.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Aim",
+     "do": [
+      "Study two years of what the editor chose",
+      "Send only work that equals it in the opinion of two honest readers"
+     ]
+    },
+    {
+     "name": "Persist",
+     "do": [
+      "Keep three finished pieces moving",
+      "Treat a personal refusal as an invitation and answer with new work, not a complaint"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Work through queries line by line",
+      "Hold firm on two points at most and say why"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Compare the accepted draft with the printed one",
+      "Write what the editor saw that you did not and use it in teaching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-writing",
+     "rung": 100,
+     "can_dos": [
+      "creative-writing-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

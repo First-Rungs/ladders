@@ -3,7 +3,7 @@ name: Music Composition and Songwriting
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: music-composition
 summary: >
   Making new music and getting it heard: from making up a sound pattern and a
@@ -114,9 +114,9 @@ credential_crosswalk:
     note: About this rung when the learner chose the badge's option of composing a short scored piece (at least twelve bars) and playing it; that option reads between rungs 15 and 20 here, below the finished, revised and performed work of rung 30. The badge as a whole sits at Music Performance rung 30. No requirement text reused. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ABRSM Music Theory Grade 3
     issuer: ABRSM
-    rung: 30
+    rung: 20
     url: https://www.abrsm.org/en-gb/music-theory
-    note: Mapped by grade name only, in step with ABRSM practical Grade 3 at Music Performance rung 30. Theory, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: Mapped by grade name only. Theory, not composing, so it sits below rung 30, which asks for a finished original piece, and below ABRSM practical Grade 3 at Music Performance rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ABRSM Music Theory Grade 5
     issuer: ABRSM
     rung: 40
@@ -204,5 +204,5 @@ sources:
   - title: Music Performance (field ladder) and Music Reading (skill ladder)
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
-    used_for: calibration (degree audition at 60, college study at 70, bachelor's at 80, master's at 100; merit badge and ABRSM Grade 3 at 30, with the badge's composition option alone at 20 here)
+    used_for: calibration (degree audition at 60, college study at 70, bachelor's at 80, master's at 100; merit badge and ABRSM practical Grade 3 at 30, with the badge's composition option alone and ABRSM Music Theory Grade 3 at 20 here)
 license: CC-BY-4.0

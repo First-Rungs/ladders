@@ -1,0 +1,1123 @@
+{
+ "ladder": "geography",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-geography-000-1",
+   "name": "Bedroom Picture Map",
+   "summary": "The learner draws a simple picture map of their bedroom showing where the big things are, then uses it to send a family member to a hidden toy. At the end there is a map on the bedroom door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and say",
+     "do": [
+      "Stand in the doorway and name the big things in your room, such as the bed, the window and the shelf",
+      "Say where each one is using words like near, far, left, right, under and next to"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw the shape of the room on a big sheet of paper",
+      "Draw the door first, then add the bed, the window and two more big things where they really are",
+      "Walk around with your map and fix anything that is in the wrong spot"
+     ]
+    },
+    {
+     "name": "Use the map",
+     "do": [
+      "Hide a toy and mark its spot on the map with an X",
+      "Give the map to a family member and see if they can find the toy",
+      "Hang the map on your door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 0,
+     "can_dos": [
+      "geography-00-hands-1",
+      "geography-00-head-1"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "gis-and-mapping",
+     "rung": 0,
+     "can_dos": [
+      "gis-and-mapping-00-hands-1",
+      "gis-and-mapping-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-000-2",
+   "name": "Land or Water Globe Game",
+   "summary": "The learner gets to know a globe: that it is a small model of the Earth, which parts are land and which are water. The learner practices with a spin-and-point game and then shows a family member.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Meet the globe",
+     "do": [
+      "Hold a globe, or look at a photo of the Earth from space, with a grown-up",
+      "With a grown-up holding your hand, hold a toy car next to a real car that is parked, turned off and away from traffic, and talk about how a model is a small copy of a big thing",
+      "Say in your own words that the globe is a small model of the Earth"
+     ]
+    },
+    {
+     "name": "Play spin and point",
+     "do": [
+      "Find which color on the globe means water and which colors mean land",
+      "Spin the globe, stop it with one finger and call out land or water",
+      "Play ten rounds and count how many times you landed on water"
+     ]
+    },
+    {
+     "name": "Show someone",
+     "do": [
+      "Point to land and to water for a family member",
+      "Tell them what a globe is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 0,
+     "can_dos": [
+      "geography-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-000-3",
+   "name": "Near and Far Treasure Hunt",
+   "summary": "At a nearby park or in a yard, the learner follows spoken clues made of place words to find a hidden treasure, then hides it again and gives the clues to a grown-up. At the end the learner can lead someone to a spot using only place words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Follow the clues",
+     "do": [
+      "Warm up by standing near, far from, behind and beside a tree when your grown-up calls the word",
+      "Listen to three clues, such as it is under something left of the bench, and find the treasure",
+      "Stay where your grown-up can see you the whole time, and if you lose sight of them, stop and hug a tree until they come"
+     ]
+    },
+    {
+     "name": "Give the clues",
+     "do": [
+      "Hide the treasure in a new spot while your grown-up looks away",
+      "Give three clues using place words, with no pointing",
+      "Say where the treasure was using two place words once it is found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 0,
+     "can_dos": [
+      "geography-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-000-4",
+   "name": "Faraway Place Question Jar",
+   "summary": "Each week for a season the family picks one faraway place from a library book, a story or a video, and the learner asks questions about it that go into a jar. Together they find the answers, and by the end there is a wall of places the learner has wondered about.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the jar",
+     "do": [
+      "Choose a jar and a spot on the wall for pictures",
+      "Borrow a library book with pictures of a faraway place",
+      "Look at the pictures together and let the learner ask the first question"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ask every week",
+     "do": [
+      "Each week, look at a new faraway place in a book, a story or a video",
+      "Ask at least two questions, such as what the weather is like or what people eat there",
+      "Have a grown-up write each question on a slip for the jar, then look for the answer together"
+     ]
+    },
+    {
+     "name": "Fill the wonder wall",
+     "do": [
+      "Draw one thing you learned about each place and put it on the wall",
+      "After eight places, pull three slips from the jar and tell a family member the question and the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 0,
+     "can_dos": [
+      "geography-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-000-5",
+   "name": "Blanket World Play Day",
+   "summary": "In one afternoon or weekend the family builds a pretend world on the floor, with blue blankets for water and cushions for land, and the learner places toy animals and boats where they belong. At the end the learner gives a tour using place words and matches the floor world to a globe.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the world",
+     "do": [
+      "Spread blue blankets or towels on the floor for water",
+      "Add cushions or brown paper for land",
+      "Let the learner put boats and fish on the water and land animals on the land"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Match and tour",
+     "do": [
+      "Look at a globe or a picture of the Earth and point to its water and its land",
+      "Say how your floor world and the globe are both small models of something big",
+      "Give a tour: say which toy is on the land, in the water, near the shore and far from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 0,
+     "can_dos": [
+      "geography-00-head-2",
+      "geography-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-005-2",
+   "name": "Map Leader for a Day",
+   "summary": "On a family visit to a zoo, a museum or a big park that hands out a visitor map, the learner holds the map and leads the way to three things they chose. The grown-up follows, and the learner says where the group is going before each leg.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the map first",
+     "do": [
+      "Find the you-are-here mark or the entrance on the visitor map",
+      "Use the key to find three things you want to see and circle them",
+      "Agree with your grown-up that you will stay together, and that if you get split up you stay put and ask a staff member for help"
+     ]
+    },
+    {
+     "name": "Lead the way",
+     "do": [
+      "Before each leg, tell your grown-up where you are heading next",
+      "Lead to each of your three places using the map, with your grown-up beside you",
+      "When you are unsure, stop and match something on the map to something you can see"
+     ]
+    },
+    {
+     "name": "Trace the route",
+     "do": [
+      "At the end, draw on the map the way you walked",
+      "Show someone at home the map and tell them how you found each place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 5,
+     "can_dos": [
+      "geography-05-hands-2",
+      "geography-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-005-3",
+   "name": "My Address Small to Large",
+   "summary": "The learner learns the four main directions and the places their home sits inside, from town or city up to continent, and makes a set of nested paper circles to show it. At the end the learner can say the whole chain from small to large and point north, south, east and west.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four directions",
+     "do": [
+      "With a compass or a grown-up's help, find north in your main room",
+      "Put a label on each wall for north, south, east and west",
+      "Play a game where someone calls a direction and you point to it"
+     ]
+    },
+    {
+     "name": "Build the nested circles",
+     "do": [
+      "Cut five paper circles, each one bigger than the last",
+      "Label them home, town or city, state or province, country and continent, with your own place names",
+      "Find each place on a map or a globe with a grown-up, then stack the circles"
+     ]
+    },
+    {
+     "name": "Say it from memory",
+     "do": [
+      "Without the circles, say where you live from small to large",
+      "Point north, south, east and west when a family member asks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 5,
+     "can_dos": [
+      "geography-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-010-1",
+   "name": "Giant World Map Weekend",
+   "summary": "In one weekend the learner draws a giant world map on taped-together paper or in chalk on a driveway, labels the seven continents, the five oceans, the equator and the poles, and marks where they live. It ends with a jump-to-it quiz the learner runs for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and draw",
+     "do": [
+      "Find the seven continents and the five oceans on a globe and on a flat world map",
+      "Draw the outline of each continent on your giant map, copying from the flat map; if you use chalk on a driveway, a grown-up first makes sure no car will use it",
+      "Draw the equator and mark the two poles"
+     ]
+    },
+    {
+     "name": "Label it",
+     "do": [
+      "Write the name of every continent and ocean",
+      "Mark where you live and say which two hemispheres it is in",
+      "Check every label against the globe and fix any mistakes"
+     ]
+    },
+    {
+     "name": "Run the quiz",
+     "do": [
+      "Call out continents and oceans for your family to jump or point to",
+      "Swap places: point to each continent, each ocean, the equator and the poles when they are called, on your map and on the globe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 10,
+     "can_dos": [
+      "geography-10-head-1"
+     ]
+    },
+    {
+     "ladder": "international-relations",
+     "rung": 10,
+     "can_dos": [
+      "international-relations-10-head-1"
+     ]
+    },
+    {
+     "ladder": "world-geography",
+     "rung": "the-world-map",
+     "can_dos": [
+      "world-geography-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-6",
+   "name": "Moran's I on Graph Paper",
+   "summary": "Calculate spatial autocorrelation by hand on a small grid and learn what the number does and does not say.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the grid",
+     "do": [
+      "Fill a five by five grid three ways, clustered, scattered and like a checkerboard",
+      "Decide that cells sharing an edge are neighbors"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Subtract the mean",
+      "Multiply neighboring pairs",
+      "Follow the formula for Moran's I for each grid"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Shuffle one grid's values 99 times by program",
+      "See where the real value falls"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Check your results in software",
+      "Tell a teacher why changing the neighbor rule changes the answer and why it finds no single hot spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-7",
+   "name": "The Smallest Counties Always Win",
+   "summary": "Show that the highest and lowest rates on a disease or accident map often belong to the places with the fewest people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map the raw rate",
+     "do": [
+      "Use public county counts and populations",
+      "Shade by rate",
+      "List the top and bottom ten"
+     ]
+    },
+    {
+     "name": "Find the trap",
+     "do": [
+      "Plot rate against population",
+      "Describe the funnel shape",
+      "Explain it by chance alone"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Pool several years, hide rates based on very small counts or use a smoothing method",
+      "Map again and see who drops out"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put both maps on one page",
+      "Have a statistics or health teacher check the words you use for the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-8",
+   "name": "Workflow a Stranger Can Run",
+   "summary": "Script one GIS analysis so that another person gets your exact map from the raw data.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the steps from download to map",
+      "Name each input with its source, date and version"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write a script or model with no hand edits",
+      "Put file paths and distances at the top",
+      "Add a check after each step, such as feature count and total area"
+     ]
+    },
+    {
+     "name": "Prove the code",
+     "do": [
+      "Run it on a tiny made-up data set whose answer you know",
+      "Do the same for any part an AI tool wrote"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give a classmate only the folder and a one-page readme",
+      "Fix every place they had to ask you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-9",
+   "name": "Error Matrix for Your Own Map",
+   "summary": "Classify land cover from a satellite image and report its accuracy with an error matrix that a reviewer accepts.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Classify",
+     "do": [
+      "Choose five classes with written definitions",
+      "Collect training areas spread over the image",
+      "Run a supervised method"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Draw at least fifty reference points per class at random, kept apart from the training areas",
+      "Judge them from finer imagery"
+     ]
+    },
+    {
+     "name": "Tabulate",
+     "do": [
+      "Fill the matrix",
+      "Compute overall, user's and producer's accuracy",
+      "Say which class is stolen from and which one steals"
+     ]
+    },
+    {
+     "name": "Improve and defend",
+     "do": [
+      "Change one thing and test again",
+      "Have an instructor ask why overall accuracy alone could mislead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-10",
+   "name": "Pole to Equator Transect Season",
+   "summary": "Build an illustrated transect of climate, soil, vegetation and landform along one meridian, one stop at a time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the line",
+     "do": [
+      "Pick a meridian that crosses much land",
+      "Mark ten stops"
+     ]
+    },
+    {
+     "name": "Study one stop a week",
+     "do": [
+      "Plot its climate graph",
+      "Name its climate class, soil order, biome and main landform process from a university text"
+     ]
+    },
+    {
+     "name": "Ask why here",
+     "do": [
+      "Explain each by sun angle, pressure belts, ocean currents, mountains or rock",
+      "Mark any stop that breaks the simple pattern"
+     ]
+    },
+    {
+     "name": "Bring in people",
+     "do": [
+      "Add how people farm or settle there",
+      "Test one theory, such as von Thünen's rings",
+      "Defend three stops to an instructor from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-060-11",
+   "name": "Whose Lines Are These",
+   "summary": "Study one map that helped shut people out and write the ethics rules your own project will follow because of it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the case",
+     "do": [
+      "Use a source such as a 1930s mortgage-risk map, a colonial boundary map or a reservation survey",
+      "Read a historian on it"
+     ]
+    },
+    {
+     "name": "Read it critically",
+     "do": [
+      "Note who drew it, for whom, which words describe people and what was left blank",
+      "Quote its legend exactly"
+     ]
+    },
+    {
+     "name": "Trace the effect",
+     "do": [
+      "Compare it with later data and state what the match proves",
+      "State what it does not"
+     ]
+    },
+    {
+     "name": "Turn it on yourself",
+     "do": [
+      "List what your project could reveal about people",
+      "Set rules for consent, grouping and small numbers",
+      "Teach the case to a class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 60,
+     "can_dos": [
+      "geography-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-080-6",
+   "name": "Unfamiliar Problem in Two Days",
+   "summary": "Take a problem you have never studied and show in two days how the whole of geography would approach it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the problem",
+     "do": [
+      "Have an instructor hand you one, such as where a shrinking town should close schools or why a delta is sinking",
+      "Restate it as one question with a place and a date"
+     ]
+    },
+    {
+     "name": "Lay out the parts",
+     "do": [
+      "Write what physical, human, regional and technical geography each ask",
+      "Mark which one carries most weight"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Find three data sources and one theory",
+      "Make one quick map",
+      "State your best answer and how sure you are"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present for fifteen minutes",
+      "Have examiners from two branches say which part of the field you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 80,
+     "can_dos": [
+      "geography-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-080-7",
+   "name": "Same Data Three Boundaries",
+   "summary": "Show how one data set tells different stories when its boundaries or scale change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose data",
+     "do": [
+      "Use small-area census counts for two variables, such as income and rent",
+      "Predict the correlation before you compute it"
+     ]
+    },
+    {
+     "name": "Regroup",
+     "do": [
+      "Combine the units into tracts, districts and a grid of equal cells",
+      "Compute the correlation each time"
+     ]
+    },
+    {
+     "name": "Shift",
+     "do": [
+      "Keep the number of zones but redraw them ten ways",
+      "Plot the spread of results"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write which finding survives every version",
+      "Have a spatial statistics teacher check that you separate the scale effect from the zoning effect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 80,
+     "can_dos": [
+      "geography-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-080-8",
+   "name": "Capstone Another Person Can Repeat",
+   "summary": "Complete a senior study with an original geographic question and a package from which another student rebuilds your main map.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Write what is known, what is missing and why place matters to it",
+      "Get an adviser to agree on what counts as an answer"
+     ]
+    },
+    {
+     "name": "Collect and analyze",
+     "do": [
+      "Log every source and decision",
+      "Run one test that could prove you wrong"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Show maps that carry the argument, not decoration",
+      "State error, scale and limits beside each finding"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give data, code and readme to a student who was not involved",
+      "Publish the result only after they reach the same map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 80,
+     "can_dos": [
+      "geography-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-080-9",
+   "name": "Broken Pipeline Repair",
+   "summary": "Find and fix the faults in a mapping pipeline that someone else or an AI tool built, and prove that it now works.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Reproduce",
+     "do": [
+      "Run it as given",
+      "Compare feature counts, areas and extremes at each stage with the raw data"
+     ]
+    },
+    {
+     "name": "Hunt the usual faults",
+     "do": [
+      "Check for mixed coordinate systems, area measured in degrees, duplicate joins, and missing values read as zero",
+      "Check whether training points were reused for testing"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fix one fault at a time",
+      "Write a small test that fails before and passes after"
+     ]
+    },
+    {
+     "name": "Return it",
+     "do": [
+      "Send the owner a list of faults by effect on the conclusion",
+      "Have them rerun it and confirm the changed result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 80,
+     "can_dos": [
+      "geography-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-080-11",
+   "name": "Ethics Casebook for Mappers",
+   "summary": "Work through ten real or realistic cases against a professional GIS code of ethics and write what you would do in each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Include a client who wants a color scale changed, a map of endangered nests, location data bought from phones and a sacred site",
+      "Ask two working analysts for a case of their own"
+     ]
+    },
+    {
+     "name": "Decide first",
+     "do": [
+      "Write your answer before you read the code",
+      "Then cite the clause that applies or say none does"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Take one case a week to a colleague who disagrees",
+      "Note when duty to client, public and the people mapped collide"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Write five rules of your own",
+      "Have a working professional tell you which would be hardest to keep on the job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 80,
+     "can_dos": [
+      "geography-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-6",
+   "name": "Theory Chapter That Takes a Side",
+   "summary": "Write a theory and methods chapter that criticizes current work in your subfield and builds a position of your own.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Lay out the ground",
+     "do": [
+      "Explain two rival frameworks in terms their authors would accept",
+      "Show what each makes visible and invisible"
+     ]
+    },
+    {
+     "name": "Find the strain",
+     "do": [
+      "Take a published case that neither handles well",
+      "Show the exact step where each gives out"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set out your own position, its terms and a method that follows from it",
+      "Say what evidence would sink it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give it as a seminar",
+      "Have one scholar from each camp reply and answer both in the final text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-7",
+   "name": "Thesis Defense With an Open Archive",
+   "summary": "Complete and defend original geographic research with an archive from which others can check every result.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Carry it out",
+     "do": [
+      "Follow the approved methods",
+      "Join field records already collected by others, spatial analysis and imagery only where the question needs each"
+     ]
+    },
+    {
+     "name": "Doubt it",
+     "do": [
+      "Rerun the main result with another scale, date or method",
+      "Report the version that weakens your claim"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the contribution in three minutes",
+      "Answer on error, ethics and other causes",
+      "Make the required corrections"
+     ]
+    },
+    {
+     "name": "Archive",
+     "do": [
+      "Deposit data, code and maps with private details removed",
+      "Have an outsider rebuild one figure from the archive alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-8",
+   "name": "Stress Tests for a Mapping Pipeline",
+   "summary": "Design a large automated mapping pipeline and the tests that decide when its output may be released.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the promise",
+     "do": [
+      "Write who will use the map, and for what choice",
+      "Set the largest error that choice can stand"
+     ]
+    },
+    {
+     "name": "Direct the build",
+     "do": [
+      "Split the area into tiles",
+      "Log versions and seeds",
+      "Compare any AI-written part with a separate method"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Test cloudy scenes, steep slopes, rare classes, tile edges and a region the model never saw",
+      "Keep the failures in a file that goes out with the map"
+     ]
+    },
+    {
+     "name": "Release or refuse",
+     "do": [
+      "Publish accuracy by region with confidence intervals",
+      "Have an independent analyst try to break it and state where the map must not be used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-9",
+   "name": "Blocks Not Random Points",
+   "summary": "Compare random and spatially blocked validation on several of your own models and set a rule for when to believe a score.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Explain the leak",
+     "do": [
+      "Draw why a test point beside a training point is not truly new",
+      "Measure the range of autocorrelation with a variogram"
+     ]
+    },
+    {
+     "name": "Run both",
+     "do": [
+      "Validate three models with random splits, then with blocks wider than that range",
+      "Record the drop in accuracy"
+     ]
+    },
+    {
+     "name": "Look at the map",
+     "do": [
+      "Mark areas whose conditions lie outside the training data",
+      "Mask or flag them"
+     ]
+    },
+    {
+     "name": "Set the rule",
+     "do": [
+      "Write one page of guidance for your lab",
+      "Have a spatial statistician check the block size and the claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-10",
+   "name": "One Finding Three Audiences",
+   "summary": "Present the same finding to experts, a decision maker and the public without its meaning changing between them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix the core",
+     "do": [
+      "Write the finding, its uncertainty and its limit in three sentences",
+      "Let no version alter them"
+     ]
+    },
+    {
+     "name": "Make three forms",
+     "do": [
+      "Write an abstract, a two-page brief and a public map with a short talk",
+      "Change words, scale and length only"
+     ]
+    },
+    {
+     "name": "Deliver each",
+     "do": [
+      "Note the first question from every group",
+      "Correct any reader who took away more than you claimed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have a colleague set the three side by side and mark any drift",
+      "Follow the professional code on credit, funding and privacy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-geography-100-11",
+   "name": "Reviewer for a Geography Journal",
+   "summary": "Review a submitted geographic study fairly and return a report that serves both the editor and the author.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Accept with care",
+     "do": [
+      "Tell the editor of any conflict or method you cannot judge",
+      "Keep the manuscript private and out of public AI tools"
+     ]
+    },
+    {
+     "name": "Read for the join",
+     "do": [
+      "Ask whether the data, scale and analysis can answer the question",
+      "Redo one calculation or map"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Summarize in five sentences",
+      "Separate what must change from what would be nice",
+      "Cite what is missing without promoting yourself"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read the other reviews when the editor shares them",
+      "Note what you missed and ask a senior reviewer about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "geography",
+     "rung": 100,
+     "can_dos": [
+      "geography-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

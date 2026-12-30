@@ -1,0 +1,990 @@
+{
+ "ladder": "crop-farming",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-crop-farming-005-5",
+   "name": "A Year of the Crop Cards",
+   "summary": "The learner puts a crop's whole year in order and plays through surprises.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and order",
+     "do": [
+      "Draw cards for prepare, plant, grow, harvest and store",
+      "Lay them out",
+      "Say about when each happens nearby"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Add a dry month or late frost",
+      "Tell what the farmer might do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 5,
+     "can_dos": [
+      "crop-farming-05-head-2",
+      "crop-farming-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-005-6",
+   "name": "Five Seeds and What They Become",
+   "summary": "You and a grown-up match five untreated crop seeds in taped clear bags to the plants and products they become.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Seal untreated corn, wheat, soybean, sunflower and cotton seeds in clear bags",
+      "Tape the bags shut and keep them away from little brothers and sisters"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Put each bag beside a picture of its plant",
+      "Hunt your kitchen and closet for flour, cereal, oil and a cotton shirt"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Choose one seed and act out its trip to the finished thing",
+      "Say which ones feed animals too"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Mix the bags up and match them again",
+      "Ask your grown-up to fool you with one wrong pair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 5,
+     "can_dos": [
+      "crop-farming-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-005-7",
+   "name": "Corn Year in Five Hats",
+   "summary": "You act out a corn grower's whole year in order and make a picture strip that shows what happens in each part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Look at pictures of soil being prepared, planting, growing, harvesting and grain going into storage",
+      "Lay them in order"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Use a different hat or prop for each part",
+      "Be the seed, the plant and the grower"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Fold a long strip into five boxes",
+      "Draw one job and the weather in each box"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone cut and shuffle a copy",
+      "Put it back in order and say why harvest cannot come before drying down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 5,
+     "can_dos": [
+      "crop-farming-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-005-8",
+   "name": "Keep Out Farm Map",
+   "summary": "You build a floor map of a farm and use red markers to show the places where a learner never goes and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Draw a barn, field, road, pond, grain bin, chemical shed and machine yard on big paper",
+      "Use toys for a tractor and wagon"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put a red marker at moving machines, grain wagons and bins, the chemical shed and the pond",
+      "Say what could happen at each one"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Move a toy child from the house to the garden without crossing a red place",
+      "Have the toy stop and call for an adult when a ball rolls there"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show another person the map",
+      "Ask them why grain is not a place to play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 5,
+     "can_dos": [
+      "crop-farming-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-6",
+   "name": "One Crop Break Even Grid",
+   "summary": "You build an enterprise budget for one crop and a grid that shows profit or loss at five yields and five prices.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Start with an Extension budget",
+      "Replace seed, fertilizer, crop protection, fuel, machinery, land and labor with local numbers"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Put costs into variable and fixed",
+      "Include depreciation and your own hours"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Divide total cost by expected yield for break-even price and by expected price for break-even yield",
+      "Fill the grid"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Raise fertilizer by a third and cut yield by a fifth",
+      "Ask a farmer or lender which number they do not believe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-7",
+   "name": "Basis Tracker and Sale Plan",
+   "summary": "You follow cash and futures prices for one crop all season and make paper sales by a plan you wrote in advance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Define basis as cash price minus futures price",
+      "Compare cash sale, forward contract and storage"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set price targets and dates that sell a share each time",
+      "Never promise more than the insured bushels before harvest"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Record two local bids and the futures price each week",
+      "Make paper sales only when the plan says to"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare your average with one single harvest sale",
+      "Explain one time you wanted to break the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-8",
+   "name": "Yield Map Ground Truth",
+   "summary": "You find three odd patches on a yield map or field image and walk to each one to learn what really caused it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Look for false lows from start-up, turns and a bad sensor",
+      "Compare with a second year or a soil map"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Mark one low, one high and one strange patch",
+      "Write your guess before you go"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Ask the grower when the field was last sprayed, wait until the label's re-entry time has passed, then go on foot with their permission",
+      "Dig a small hole, check roots, drainage, pests and stand against a good spot nearby"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "State cause, evidence and doubt",
+      "Suggest one test before anyone spends money"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-9",
+   "name": "Field Conservation Plan Draft",
+   "summary": "You write a conservation plan for one field using the soil health principles and review it with a conservation office.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "With a grown-up and the grower's OK, ask what was sprayed and when, stay out until the label's re-entry time has passed, then map soils, slope, drainage, water and wildlife",
+      "Run a slake test and time how fast an inch of water soaks in"
+     ]
+    },
+    {
+     "name": "Set goals",
+     "do": [
+      "Rank soil loss, compaction, runoff and low organic matter",
+      "Choose no more than three"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Match less disturbance, more cover, more diversity and living roots to the crop calendar",
+      "Put a cost and a date on each step"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Take it to a conservation planner with a grown-up",
+      "Revise and choose one measurement to repeat every year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-10",
+   "name": "Insurance Claim Paper Drill",
+   "summary": "You work three made-up crop losses through a policy and show when it pays, how much and what the grower had to do on time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the crop provisions for yield protection and revenue protection",
+      "Define actual production history, coverage level and projected price"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Calculate the guarantee for a drought, a price fall and a late planting",
+      "Show the shortfall and the payment"
+     ]
+    },
+    {
+     "name": "Watch dates",
+     "do": [
+      "List sales closing, acreage reporting and notice of loss deadlines from the current county documents",
+      "Put each on the farm calendar two weeks early"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask a crop insurance agent or grower to mark your sums",
+      "Write one risk that no policy covers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-060-11",
+   "name": "Season Report to the Landlord",
+   "summary": "You write an honest one-page season report for the person who owns the land or shares the crop, and present it face to face.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect yields, rainfall, soil tests, inputs, income and work done on fences or drains",
+      "Check each figure against a record"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the result against the plan",
+      "Give one full paragraph to a mistake, its cost and what will change"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Bring maps and photos",
+      "Ask what the owner worries about before you ask for anything"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Send what was agreed within a week",
+      "Note any promise and its date in the farm calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 60,
+     "can_dos": [
+      "crop-farming-60-heart-1",
+      "crop-farming-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-6",
+   "name": "Four Exam Areas, Four Teach Ins",
+   "summary": "You prepare for the Certified Crop Adviser exams by teaching one hard topic in each of the four competency areas.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get the current international and state performance objectives",
+      "Rate yourself on nutrient, soil and water, pest and crop management"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain a weak topic in each, such as cation exchange, water-holding capacity, resistance groups or grain fill",
+      "Take questions from growers or advisers"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Write ten calculation problems and solve them under time",
+      "Review each miss to its source"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have a certified adviser quiz you",
+      "Book the exam once you hold eighty percent on practice sets twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-7",
+   "name": "Purple Leaves Diagnosis File",
+   "summary": "You diagnose a real field problem by ruling causes out one at a time and write a recommendation the grower can use this week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Take field history, hybrid, dates, weather, chemicals and drainage",
+      "Map where good meets bad"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Pull paired soil and tissue samples from good and poor areas at the same crop stage",
+      "Dig roots and look for compaction, disease and insects"
+     ]
+    },
+    {
+     "name": "Rule out",
+     "do": [
+      "Make a table of possible causes with evidence for and against",
+      "Keep more than one until the lab report settles it"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give the action, cost, chance of payback and what to do if you are wrong",
+      "Return to see the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-8",
+   "name": "Overrule the Software",
+   "summary": "You audit ten recommendations from farm software, sensors or drone imagery and confirm, change or reject each from field evidence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Open it up",
+     "do": [
+      "Find the inputs, model age and what the tool never measured",
+      "Check units and field boundaries"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Get the grower's OK and ask what was sprayed, when, and where private lines run. Wait out the label's re-entry time. Call 811 a few days before digging and wait for the marks",
+      "Check three points per recommendation, away from all lines. Record your finding before looking at the confidence figure"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write accept, adjust or reject with one line of proof",
+      "Estimate cost of a wrong call either way"
+     ]
+    },
+    {
+     "name": "Feed back",
+     "do": [
+      "Report errors to the farm and vendor",
+      "Keep a chart of where the tool is dependable and where it is not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-9",
+   "name": "Conflict of Interest Clinic",
+   "summary": "You work through eight ethical cases with other advisers and write how you disclose who pays you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the Certified Crop Adviser code of ethics",
+      "Pick cases on sales bonuses, unneeded inputs, private data and a neighbor's trial"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write your answer before the group meets",
+      "Speak for the grower, the land, the employer and the person downstream"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Agree the least that must be told to the client",
+      "Spot one case where the right answer is to walk away"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Put a disclosure in your own recommendations",
+      "Ask two clients whether it is clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-10",
+   "name": "Winter Meeting on One Decision",
+   "summary": "You run a one-hour grower meeting that helps people make a single decision with local data.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask five growers which decision keeps them up at night",
+      "Find replicated local or state trials on it"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Show yields with the least significant difference and the cost",
+      "Admit where data are thin"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give each table a sample field and have them decide",
+      "Compare answers and draw out why they differ"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Call three growers after planting",
+      "Record what they did and whether your evidence helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-head-1",
+      "crop-farming-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-080-11",
+   "name": "In Season Client Notebook",
+   "summary": "You serve one consenting grower for a full season with weekly field reports and an honest scorecard of your advice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set fields, fee or volunteer terms, privacy and what you will not advise on, starting with whether or what to spray",
+      "Define success with the grower"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Before each visit, ask the grower what was sprayed and when, and stay out until the label's re-entry time has passed. Scout weekly and send stage, counts, non-spray advice and next visit on one page",
+      "Separate facts from your opinion"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Mark each recommendation followed, changed or ignored",
+      "Record cost and outcome"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Review it together after harvest",
+      "Name your best call, worst call and one habit to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 80,
+     "can_dos": [
+      "crop-farming-80-hands-1",
+      "crop-farming-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-6",
+   "name": "Three Statements, One Farm",
+   "summary": "You tie a farm's balance sheet, income statement and cash flow together and explain its health to its owner and lender.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Value stored grain, prepaid inputs, land and debts at one date",
+      "Turn tax records into accrual income"
+     ]
+    },
+    {
+     "name": "Tie",
+     "do": [
+      "Show that the change in net worth matches earnings, draws and value changes",
+      "Find any gap to the dollar"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Work out current ratio, debt to assets, operating margin and term debt coverage",
+      "Compare with a farm business association's averages"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Test five years with low prices, one new machine and lost rented land",
+      "Write the first three moves in the bad case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-7",
+   "name": "Six Strip Randomized Trial",
+   "summary": "You run a replicated strip trial across a real field and report whether the difference is bigger than chance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "State one question",
+      "Use at least four to six blocks with treatments randomized in each and strips as wide as the harvester"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Log soil, stand, pests and any mishap by strip",
+      "Do not move a treatment to the good ground"
+     ]
+    },
+    {
+     "name": "Harvest",
+     "do": [
+      "Weigh each strip and correct for moisture",
+      "Leave out border rows"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Run analysis of variance with block as a factor",
+      "Report the least significant difference, profit per acre and what one year cannot tell you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-8",
+   "name": "Audit Trail for One Load",
+   "summary": "You trace one sold load back through the season and hand an outside reviewer proof for every number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Let the reviewer choose the ticket",
+      "Start a clock"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Link contract, scale ticket, field, harvest date, pesticide records, seed lot, soil test and invoice",
+      "Reconcile bushels sold, stored and harvested"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Mark each step that rests on memory",
+      "Repair the system instead of the past record"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Get the reviewer's written gaps",
+      "Repeat with a second load after a month and halve the time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-9",
+   "name": "Land Rent and Machine Size Study",
+   "summary": "You decide whether a farm should rent more land, trade a machine or stay put, using hours, cost and risk.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Calculate field capacity from width, speed and field efficiency",
+      "Count suitable field days in ten years of weather"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Work out ownership and operating cost per acre at three farm sizes",
+      "Compare with custom hire"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Add a wet spring, a price fall and a lost operator",
+      "Find the rent at which the deal stops paying"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present a one-page choice to the owners",
+      "Set the number that would make you reopen it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-head-1",
+      "crop-farming-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-10",
+   "name": "Beginning Farmer Kitchen Table Year",
+   "summary": "You mentor a beginning farmer or newer adviser through one full crop year with monthly meetings at their table.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Walk their land and read their numbers",
+      "Agree on one production goal and one money goal"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Bring questions instead of orders",
+      "Work through seed, credit, marketing and safety in the month before each is due"
+     ]
+    },
+    {
+     "name": "Open doors",
+     "do": [
+      "Introduce a lender, a buyer and a neighbor you trust",
+      "Let them speak for themselves"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Compare the year with the two goals",
+      "Ask what advice of yours was wrong for their farm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-crop-farming-090-11",
+   "name": "Field Day With Bad News",
+   "summary": "You host a field day around a trial that did not work and give growers the full data.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a product, cover crop or practice that failed on your ground",
+      "Check the analysis with a researcher"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Call 811, which may not mark the farm's own lines, so have those located too. Once all are marked, take cores or dig a root pit with sloped sides, no deeper than your waist, or just use photos",
+      "Post cost, yield and weather at each stop"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what you expected, what happened and what you would try again",
+      "Let people who had success speak"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Ask other farms for results they are okay with sharing and collect them on one sheet",
+      "Send all who came a summary with the failures left in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "crop-farming",
+     "rung": 90,
+     "can_dos": [
+      "crop-farming-90-heart-1",
+      "crop-farming-90-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

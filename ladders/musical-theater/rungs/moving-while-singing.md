@@ -39,10 +39,7 @@ safety:
   - can_do: musical-theater-4-hands-3
     why: "Group numbers are staged on a floor or stage the program's responsible adult has checked (edges, steps, platforms, room for the formation). Spacing marks keep dancers apart; no one is pulled, carried or lifted."
     tier: note
-credentials:
-  - credential: "Trinity College London Musical Theatre, Initial (solo)"
-    issuer: "Trinity College London"
-    url: https://www.trinitycollege.com/resource?id=8856
+credentials: []
 ways_to_learn:
   - kind: program
     title: "National Dance Institute (dance programs for children in schools)"
@@ -69,7 +66,7 @@ The learner dances and sings at once, as a musical asks. They know the first ste
 In a jungle number, the learner is a monkey in the ensemble: knees bent, quick head turns, a scratch on the count of seven. The choreographer teaches an eight-count phrase of step-touches, a jazz square and a kick ball change; the learner counts it under their breath, dances it on the right foot, and at the next rehearsal has it clean. They sing the second verse while dancing, breathing at the two places marked with the music director. On the last note the whole group freezes in the picture, and the learner holds still on their spike mark until the lights change.
 
 ## Evidence
-A choreographer, director, dance teacher or mentor watches the learner name and count the steps, learn a combination, sing a verse while dancing it, and run a group number (mentor-attested). A pass at Trinity Musical Theatre Initial, which includes a movement or dance option, is about this rung (credentialed; a proposal until a maintainer confirms).
+A choreographer, director, dance teacher or mentor watches the learner name and count the steps, learn a combination, sing a verse while dancing it, and run a group number (mentor-attested).
 
 ## Not yet
 Cannot count the steps; watches a neighbour to find the next move; the voice goes breathless or flat once the feet start; drops character in the dance; drifts off the mark; wobbles or waves in the final picture; arrives having forgotten the combination.
@@ -84,6 +81,3 @@ Cannot count the steps; watches a neighbour to find the next move; the voice goe
 ## Safety
 - `musical-theater-4-hands-1`: Dance after a warm-up the teacher or choreographer leads, in a clear space, on a floor that is not slippery (no socks on smooth floors), with jumps on a sprung or wooden floor rather than concrete or tile over concrete. No one presses a dancer into splits, turnout or a stretch. Lifts, aerials, flips, cartwheels and other acrobatic tricks are outside every rung of this ladder: acrobatic tricks are learned only from a qualified teacher with mats and spotting (Dance field ladder, rung 30), and lifts and partnering only from a qualified teacher, with spotters, on a sprung floor (Dance field ladder, rung 50). Pain means stopping and telling the adult in charge.
 - `musical-theater-4-hands-3`: Group numbers are staged on a floor or stage the program's responsible adult has checked (edges, steps, platforms, room for the formation). Spacing marks keep dancers apart; no one is pulled, carried or lifted.
-
-## Credentials
-- Trinity College London Musical Theatre, Initial (solo) (Trinity College London)

@@ -1,0 +1,1421 @@
+{
+ "ladder": "allied-health-technology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-allied-health-technology-000-5",
+   "name": "Machine Helper Pretend Clinic",
+   "summary": "The learner runs a pretend clinic with homemade machines and gentle words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and help",
+     "do": [
+      "Build a pretend heart monitor or scanner from boxes",
+      "Tell the patient what will happen",
+      "Check a stuffed animal"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Say who runs the real machine",
+      "Let someone else be the helper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-heart-1",
+      "allied-health-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-5",
+   "name": "Heartbeat Before and After",
+   "summary": "The learner counts heartbeats at rest and after moving.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and test",
+     "do": [
+      "Find your pulse with an adult",
+      "Practice counting",
+      "Count at rest, after walking and after jumping"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say where the blood goes",
+      "Draw a pretend heart tracing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-head-1",
+      "allied-health-technology-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-000-1",
+   "name": "Super Scrub Fortnight",
+   "summary": "The learner learns a full handwash, covering the backs, between the fingers and under the nails, and the whole family promises to wash that way before eating and after the bathroom for two weeks. A chart by the sink shows the learner's washes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See the missed spots",
+     "do": [
+      "Rub a little cooking oil and a pinch of cocoa powder on your hands as pretend germs",
+      "Rinse quickly with water only and look at where the pretend germs are still hiding",
+      "Wash again with soap, scrubbing the backs, between the fingers and under the nails, and look again"
+     ]
+    },
+    {
+     "name": "Learn the full wash",
+     "do": [
+      "Practice the steps in order: wet, soap, palms, backs, between fingers, under nails, rinse, dry",
+      "Choose a short song to hum so the scrubbing lasts about twenty seconds",
+      "Draw the steps on a card and stick it by the sink"
+     ]
+    },
+    {
+     "name": "Two weeks of washing",
+     "do": [
+      "Everyone agrees to wash the full way before eating and after using the bathroom",
+      "The learner puts a mark on the chart after each wash",
+      "At the end, the learner shows a grown-up a full wash from start to finish and names the three spots people miss"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-000-2",
+   "name": "Helpers Beside the Doctor",
+   "summary": "The learner makes three helper cards for people who care for patients but are not doctors or nurses, such as a respiratory therapist, a surgical technologist and a sleep technologist. Each card shows the helper with the tool or machine they use, and the learner can say one thing each one does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet three helpers",
+     "do": [
+      "Look through a library book about hospitals or people who work in health with a grown-up",
+      "Choose three helpers who are not doctors or nurses",
+      "Find out one thing each does, such as helping people breathe, getting tools ready for an operation or watching over someone's sleep"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw each helper on a big card",
+      "Draw the tool or machine they use beside them",
+      "Write or tell a grown-up to write the helper's job name and one thing they do"
+     ]
+    },
+    {
+     "name": "Tell about them",
+     "do": [
+      "Hold up each card for your family and say who it is and what they do",
+      "Play a guessing game: act out a helper's job and see who can name the helper",
+      "Name all three helpers with the cards face down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-000-3",
+   "name": "Brave Checkup Question",
+   "summary": "Before the learner's next ordinary visit to the doctor or clinic, they play checkup at home and choose a question to ask. At the visit they stay calm while the nurse or technician checks them and ask what one machine or tool is for, then draw it at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Play checkup",
+     "do": [
+      "Take turns with a grown-up being the nurse and the patient, with a soft toy as an extra patient",
+      "Practice sitting still for a pretend listen to the chest and a pretend arm squeeze",
+      "Practice three slow breaths to use if you feel wobbly"
+     ]
+    },
+    {
+     "name": "At the visit",
+     "do": [
+      "Practice your question at home: what is that for?",
+      "At your next ordinary visit, stay as still and calm as you can while you are checked, with your grown-up beside you",
+      "Point to one machine or tool and ask the nurse or technician what it is for"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Draw the machine or tool you asked about",
+      "Tell someone at home what it is for",
+      "Say what helped you stay calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-000-4",
+   "name": "My Heart and Lungs Map",
+   "summary": "A grown-up traces around the learner on a big sheet of paper, and the learner adds a paper heart and two paper lungs in the right places. They feel their own heartbeat and breathing, and end by pointing to each on their own body and saying what it does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel them working",
+     "do": [
+      "Put a hand on the middle of your chest, a little to the left, and feel for your heartbeat after jumping ten times",
+      "Put both hands on your ribs and feel them move out and in as you breathe",
+      "Listen to a grown-up's chest through a cardboard tube"
+     ]
+    },
+    {
+     "name": "Make the map",
+     "do": [
+      "Lie on a big sheet of paper while a grown-up draws around you",
+      "Draw a paper heart about the size of your fist and two lungs, color them and cut them out with child scissors or a grown-up's help",
+      "Stick the lungs on each side of the chest and the heart between them, a little to the left"
+     ]
+    },
+    {
+     "name": "Point and tell",
+     "do": [
+      "Point to where your heart and lungs sit in your own body",
+      "Say in your own words that the heart pushes blood around the body and the lungs bring air in and out",
+      "Show the map to someone who has not seen it and tell them both jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-head-2"
+     ]
+    },
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 0,
+     "can_dos": [
+      "physiology-and-pharmacology-00-head-1",
+      "physiology-and-pharmacology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-005-1",
+   "name": "Match the Pulse Count",
+   "summary": "The learner learns to find their own pulse at the wrist and count it for a full minute by the clock, while a grown-up counts the same pulse on the other wrist. They practice until the two counts come out close, three times in a row.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Rest your arm palm up and lay two fingertips, not your thumb, on the thumb side of your wrist",
+      "Press lightly and move your fingers until you feel a steady tap",
+      "Find it again on three different days until it takes you only a few seconds"
+     ]
+    },
+    {
+     "name": "Count a full minute",
+     "do": [
+      "Sit quietly for two minutes first",
+      "Watch a clock with a second hand, or have someone say start and stop, and count every tap for one full minute",
+      "Write the number down, and start over if you lose count"
+     ]
+    },
+    {
+     "name": "Match the grown-up",
+     "do": [
+      "Count your pulse on one wrist while a grown-up counts on your other wrist over the same minute",
+      "Say your numbers at the same moment and write both down",
+      "Keep going on different days until your counts are within five of each other three times in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-005-2",
+   "name": "Jump and Count Breaths",
+   "summary": "The learner counts their own breaths for a minute at rest and again straight after a short spell of jumping, on three different days. They put the numbers in a simple table, turn it into a poster and explain what changed and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run the test",
+     "do": [
+      "Keep a grown-up nearby",
+      "Draw a table with rows for three days and columns for breaths at rest and breaths after jumping",
+      "Sit still for two minutes, then count each breath in for one minute while someone times you",
+      "Jump on the spot for one minute, sit down and count your breaths for a minute straight away",
+      "Write both numbers in the table and repeat on two more days"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw two bars for each day, one for rest and one for after jumping",
+      "Write one sentence saying what changed",
+      "Add a drawing that shows the heart pushing blood and the body asking for more air during exercise"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the poster to a family member and read them your table",
+      "Explain that a pulse is the heart pushing blood through the body",
+      "Say why breathing and pulse speed up with exercise and slow down with rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-hands-2",
+      "allied-health-technology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-005-3",
+   "name": "Family Health Privacy Promise",
+   "summary": "The family talks about why what we hear about someone's health is theirs to share, and the learner writes a short privacy promise everyone signs. Over the next few weeks they practice with what-would-you-do cards and check in on how the promise is going.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the promise",
+     "do": [
+      "Talk about how it would feel if friends heard about your own illness before you were ready",
+      "The learner writes the promise in their own words: we do not tell friends or post what we hear about someone's illness",
+      "Add who it is fine to talk to, such as a parent, and that a worry about someone's safety always goes to a trusted adult",
+      "Everyone signs it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice the tricky ones",
+     "do": [
+      "Make six cards with made-up situations, such as a friend asking why your grandpa was in hospital",
+      "For each card, say what you would do and what you could say that is kind and keeps the secret",
+      "Act out two of them with a grown-up playing the curious friend"
+     ]
+    },
+    {
+     "name": "Keep it and check in",
+     "do": [
+      "Keep the promise for three weeks",
+      "At each weekly check-in, tell your family about any time it was hard, without giving the private details",
+      "Explain to a grown-up why people who work in health care keep patients' information private"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-005-4",
+   "name": "Pulse on the Trail",
+   "summary": "On a walk at a nearby park or trail, the learner takes their own wrist pulse at four moments: sitting at the start, after an easy walk, after a fast climb or a run, and after ten minutes of rest. A trail card records the four counts and the learner explains the story they tell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Make a trail card with four boxes: rest, easy walk, hard burst, after resting",
+      "Pack a watch or timer with seconds, a pencil and water",
+      "Practice finding your wrist pulse quickly while standing up"
+     ]
+    },
+    {
+     "name": "Count along the way",
+     "do": [
+      "Sit for two minutes at the start and count your pulse for a full minute",
+      "Walk at an easy pace for ten minutes, stop and count again",
+      "Run or climb a hill fast for a minute or two, at a pace that feels fine for you, then stop and count",
+      "Sit and rest for ten minutes and count one last time"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Line up the four numbers and say which was highest and which was lowest",
+      "Explain to your family what your heart was doing at each stop and why",
+      "Guess what the number would be after sleeping, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-hands-1",
+      "allied-health-technology-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-2",
+   "name": "Walk the Blood Loop",
+   "summary": "The learner chalks or tapes a giant map of the heart, the lungs and the body on the ground and walks it as a drop of blood, swapping a blue card for a red one at the lungs and back to blue out in the body. Then they draw the loop as a diagram and explain it from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the route",
+     "do": [
+      "Find a diagram of the heart and blood flow in a library book about the body",
+      "Trace the route with a finger: heart to lungs, back to the heart, out to the body, back to the heart",
+      "Note where the blood picks up oxygen and where it drops it off"
+     ]
+    },
+    {
+     "name": "Build and walk the loop",
+     "do": [
+      "Chalk on a path or tape on a floor a big heart in the middle, lungs on one side and a body on the other",
+      "Draw arrows for the two loops",
+      "Walk the route holding a blue card, swap it for red at the lungs and back to blue in the body",
+      "Lead a family member around it, telling them what is happening at each stop"
+     ]
+    },
+    {
+     "name": "Draw and explain",
+     "do": [
+      "Draw the loop on paper with red and blue arrows and labels",
+      "Close the book and explain the diagram to a grown-up from start to finish",
+      "Answer this: why does blood go to the lungs before it goes to the rest of the body?"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-3",
+   "name": "Catch That Cough Campaign",
+   "summary": "The learner shows how far a sneeze can travel with a water spray bottle and a paper target, then turns what they learn into posters and a short lesson for younger children, a class or the household. The campaign teaches covering coughs and sneezes and keeping your distance when sick, and why that protects other people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run the spray test",
+     "do": [
+      "Outdoors or over a bath, spray plain water from a spray bottle toward a sheet of paper and measure how far the drops reach",
+      "Spray again into the bend of an elbow sleeve or a tissue and see what reaches the paper",
+      "Write down both distances"
+     ]
+    },
+    {
+     "name": "Make the campaign",
+     "do": [
+      "Write the three habits in your own words: cover coughs and sneezes, wash hands after, keep your distance when you are sick",
+      "Make two posters that show a habit and say who it protects",
+      "Plan a five-minute lesson that uses your spray test"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Ask a parent or teacher for a chance to teach younger children, your class or your household, with them in the room",
+      "Show the spray test, teach the elbow cover and explain how it protects other people",
+      "Put the posters up where people will see them, with permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-head-1",
+      "public-health-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-4",
+   "name": "Wires and Wavy Lines",
+   "summary": "In one afternoon the learner finds out how the heart's and the brain's tiny electrical signals are picked up from the skin, and builds a paper patient to show it: sticker pads on the chest joined by wool wires to a drawn heart tracing, and pads on the head joined to a brain-wave tracing. They present the model and explain what an ECG and an EEG each record.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Read about the heart's and the brain's electrical signals in a library book about the body",
+      "Find a picture of an ECG tracing and an EEG tracing and notice how they differ",
+      "Ask a family member who has had either test what it was like, if they are happy to say"
+     ]
+    },
+    {
+     "name": "Build the paper patient",
+     "do": [
+      "Draw a person on card and stick round stickers on the chest and on the head as sensor pads",
+      "Tape wool from the chest pads to a paper strip and draw a heart tracing on it",
+      "Tape wool from the head pads to a second strip and draw a brain-wave tracing"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Show the model to your family and say which test is which",
+      "Explain that the pads only pick up signals the body already makes and put no electricity in",
+      "Say what the ECG records and what the EEG records"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-005-5",
+   "name": "Teach the Family Pulse Check",
+   "summary": "The learner teaches each family member who wants to learn how to find and count their own wrist pulse, at rest and after a minute of marching on the spot. Everyone counts on their own wrist, and the learner makes a family chart and explains why the numbers went up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to teach",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find your own wrist pulse and count it for a full minute twice, to be sure you can",
+      "Draw a simple picture showing where two fingertips go on the thumb side of the wrist",
+      "Make a chart with each person's name, a rest count and an after-marching count"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Show each person where to put two fingertips on their own wrist, without touching them yourself",
+      "Time a full minute while they count, and help them start again if they lose count",
+      "Have everyone march on the spot for one minute at an easy pace, then count again"
+     ]
+    },
+    {
+     "name": "Explain the chart",
+     "do": [
+      "Fill in the chart and point out who went up the most",
+      "Explain that a pulse is the heart pushing blood, and that it speeds up with exercise and slows with rest",
+      "Ask everyone to count once more after five minutes sitting and say what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 5,
+     "can_dos": [
+      "allied-health-technology-05-head-1",
+      "allied-health-technology-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-hands-1",
+      "physiology-and-pharmacology-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-000-6",
+   "name": "Hum, Tap and Snap",
+   "summary": "You make a sound book of the noises hospital machines make, so a checkup or a scan is less of a surprise.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask about noises",
+     "do": [
+      "With a grown-up, ask what a blood pressure cuff, a finger clip and a scanner sound like",
+      "Choose three for your book"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Draw each machine and the helper who runs it",
+      "Copy the noise with your voice or a cardboard tube"
+     ]
+    },
+    {
+     "name": "Practice being still",
+     "do": [
+      "Lie flat and stay like a statue while your grown-up hums the scanner noise and counts to 20",
+      "Say one question you would ask the technologist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 0,
+     "can_dos": [
+      "allied-health-technology-00-head-1",
+      "allied-health-technology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-6",
+   "name": "Breathing Bottle Demonstration",
+   "summary": "You build a bottle-and-balloon lung and use it to show an adult how the diaphragm pulls air in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Do the cutting",
+     "do": [
+      "Cut the bottom off a clear plastic bottle and tape the edge",
+      "Stay beside the learner the whole time balloons are out and throw away scraps at once, because children under 8 can choke on them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Hang one balloon inside from the neck as the lung",
+      "Stretch a cut balloon over the open bottom as the diaphragm",
+      "Seal any leaks with tape"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Pull the bottom balloon down gently and watch the lung fill",
+      "Let go and watch it empty",
+      "Put your hand below your ribs and feel your own belly move"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Say which part is the lung and which the diaphragm",
+      "Draw where blood goes next to pick up the oxygen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-hands-1",
+      "allied-health-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-010-7",
+   "name": "Two Loops Floor Map",
+   "summary": "You tape a giant heart with four rooms on the floor and carry red and blue cards through both loops of the blood in the right order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark the floor",
+     "do": [
+      "Tape four boxes for the right and left atria and ventricles",
+      "Add a lungs corner and a body corner",
+      "Check left and right as if the heart were in someone facing you"
+     ]
+    },
+    {
+     "name": "Set the doors",
+     "do": [
+      "Put a paper arrow where each valve lets blood go one way",
+      "Test that no arrow points backward"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Carry a blue card from body to right side to lungs",
+      "Trade it for red and go to the left side and out",
+      "Say each room's name as you enter"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone start you in any room",
+      "Finish the loop from there and explain why the left ventricle has the thicker wall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 10,
+     "can_dos": [
+      "allied-health-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-6",
+   "name": "Word Part Domino Set",
+   "summary": "You make a set of 40 dominoes from prefixes, roots and suffixes that only join into real medical words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect parts",
+     "do": [
+      "Write roots such as cardi-, pneum-, encephal-, my- and angi-",
+      "Write endings such as -gram, -graph, -graphy, -itis and -scopy with meanings"
+     ]
+    },
+    {
+     "name": "Build the tiles",
+     "do": [
+      "Put one part on each half",
+      "Test at least 20 joins in a medical dictionary and drop the ones that do not exist"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Score a join only if the player says the meaning",
+      "Explain why -gram is the record and -graphy is the process"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Break down electrocardiogram, electroencephalogram and polysomnogram for an adult",
+      "Decode three words you have never seen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-7",
+   "name": "Six Second Strip Count",
+   "summary": "You count heart rates on ten printed sample ECG strips by two methods until your answers agree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the paper",
+     "do": [
+      "Check that a small box is 0.04 second and a large box is 0.20 second at standard speed",
+      "Mark six seconds as 30 large boxes"
+     ]
+    },
+    {
+     "name": "Spot the beats",
+     "do": [
+      "Put a dot over each tall QRS spike",
+      "Have a teacher check your dots on the first two strips"
+     ]
+    },
+    {
+     "name": "Count two ways",
+     "do": [
+      "Count beats in six seconds and multiply by ten",
+      "On an even strip divide 300 by the large boxes between beats"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write both rates for ten strips",
+      "Explain why the 300 method fails when the spacing is uneven"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-8",
+   "name": "Organ System Career Wall",
+   "summary": "You draw a life-size body outline and pin each organ system to the technologist who works with it and the test they run.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the systems",
+     "do": [
+      "Trace a body on paper",
+      "Place lungs, heart, brain, stomach and intestines, bones and kidneys on the correct side"
+     ]
+    },
+    {
+     "name": "Match the workers",
+     "do": [
+      "Add respiratory therapist, cardiovascular technologist, neurodiagnostic technologist, sleep technologist, radiologic technologist and dialysis technician",
+      "Write one machine for each"
+     ]
+    },
+    {
+     "name": "Check the tricky ones",
+     "do": [
+      "Find which roles touch more than one system",
+      "Draw a string from sleep technologist to brain, lungs and heart"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Ask a visitor to name a symptom-free body part",
+      "Tell which system it belongs to and who records or images it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-9",
+   "name": "Script for a Scared Patient",
+   "summary": "You write and act out what a technician says before a loud, tight or sticky test, and an adult playing the patient grades it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose three fears",
+     "do": [
+      "Pick a mask over the face, wires glued to the scalp and a tight space",
+      "Write what each patient might be thinking"
+     ]
+    },
+    {
+     "name": "Write the words",
+     "do": [
+      "Say what they will feel, how long it lasts and how to ask for a stop",
+      "Cut \"relax\" and \"don't worry\""
+     ]
+    },
+    {
+     "name": "Act it",
+     "do": [
+      "Sit at eye level with an adult who asks awkward questions",
+      "Show the clip or wire on yourself first with a pretend one"
+     ]
+    },
+    {
+     "name": "Get graded",
+     "do": [
+      "Ask whether they knew what came next and how to stop it",
+      "Rewrite the line that helped least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-10",
+   "name": "Three Tests, Three Traces",
+   "summary": "You visit a library's health section with an adult and come home able to tell an ECG, an EEG and a sleep study apart by looking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find examples",
+     "do": [
+      "Look in anatomy or physiology books for a printed trace of each",
+      "Copy a short piece of each by hand"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Note how many lines run at once and what each line records",
+      "Mark that a sleep study includes brain, eye, muscle, breathing and heart lines"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Cover the titles and have the adult shuffle your copies",
+      "Name each and give the clue you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-020-11",
+   "name": "Plain Words Test Leaflet",
+   "summary": "You write a one-page leaflet that explains one common test to a nervous eight-year-old and have a health worker correct it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and read",
+     "do": [
+      "Pick an ECG, EEG or sleep study",
+      "Read a hospital or library patient guide with an adult"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Explain the long name by its parts",
+      "Answer what it is for, what it feels like and what to bring",
+      "Keep sentences under 15 words"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Show where stickers or bands go",
+      "Add a box for the patient's own question"
+     ]
+    },
+    {
+     "name": "Have it checked",
+     "do": [
+      "Ask a parent to pass it to a nurse or technologist your family knows",
+      "Fix the errors and give them the clean copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 20,
+     "can_dos": [
+      "allied-health-technology-20-head-1",
+      "allied-health-technology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-025-6",
+   "name": "Glow Lotion Glove Check",
+   "summary": "You coat gloves with training lotion, take them off glove-to-glove and skin-to-skin, and prove your hands are clean under a black light.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask about latex allergy and choose nitrile if unsure",
+      "Set out washable glow lotion or glitter gel and a UV-A black light, never a germ-killing UV-C lamp and never pointed at eyes"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Put on and coat",
+     "do": [
+      "Check for tears and size",
+      "Rub lotion over the outside of both gloves"
+     ]
+    },
+    {
+     "name": "Take off",
+     "do": [
+      "Pinch the outside at one palm and peel it inside out",
+      "Hold it in the gloved hand",
+      "Slide a bare finger under the other cuff and roll it off over the first"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check hands and wrists under the lamp",
+      "Write where any glow shows",
+      "Repeat until three in a row are clean and then wash your hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-025-7",
+   "name": "Break the Chain Case File",
+   "summary": "You work out how one stomach bug crossed a pretend classroom and mark which simple step would have stopped it at each link.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the chain",
+     "do": [
+      "Write the six links: germ, where it lives, way out, how it travels, way in and the next person",
+      "Put an everyday example beside each"
+     ]
+    },
+    {
+     "name": "Build the case",
+     "do": [
+      "Invent ten people, a shared marker, a door handle and a snack table",
+      "Draw arrows for each handoff"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Place hand washing, gloves, cleaning and staying home at the link each one cuts",
+      "Show one place where gloves alone would spread germs"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Give the case to a teacher and ask them to add a new spread",
+      "Say which link you would break first and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-025-8",
+   "name": "Clean Side, Used Side",
+   "summary": "You set up and strike a practice table for a class or club activity three times without mixing clean and used items.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the surface",
+     "do": [
+      "Clean and dry the table first",
+      "Mark a clean zone, a work zone and a used zone with tape",
+      "Set the trash on the used side"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Wash hands",
+      "Place wrapped supplies in the order they will be used",
+      "Keep food, phones and sleeves out"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have the adult in charge do a bandaging demonstration while you hand over items",
+      "Call out any item that crosses back"
+     ]
+    },
+    {
+     "name": "Strike it",
+     "do": [
+      "Throw away used items, clean in one direction and wash hands",
+      "Have the adult mark each crossing and get to zero by the third time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-025-9",
+   "name": "Found Sharp Freeze Plan",
+   "summary": "You make a stop-and-tell plan for a found needle and teach it to a class or club, using only a drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the facts",
+     "do": [
+      "Ask a school nurse or parent who removes sharps where you live",
+      "Learn why nobody should pick one up, even with a tissue"
+     ]
+    },
+    {
+     "name": "Write four lines",
+     "do": [
+      "Put stop, do not touch, keep others back and tell an adult now",
+      "Add that anyone who is pricked washes with soap and water and gets medical help at once"
+     ]
+    },
+    {
+     "name": "Teach with a drawing",
+     "do": [
+      "Lay a paper needle on the floor",
+      "Have each person show where they stand and who they call"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask three listeners a week later",
+      "Rewrite any line they forgot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-025-10",
+   "name": "I Broke the Field Drill",
+   "summary": "You practice saying at once that something clean was touched, until owning up takes under five seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the scene",
+     "do": [
+      "Lay a clean sheet with six wrapped craft items",
+      "Agree with the adult in charge on words such as \"stop, I touched it\""
+     ]
+    },
+    {
+     "name": "Plant mistakes",
+     "do": [
+      "Have the adult draw secret cards that tell you to brush the edge, drop an item or scratch your nose",
+      "Carry on until your card comes up"
+     ]
+    },
+    {
+     "name": "Speak and fix",
+     "do": [
+      "Say what happened and what it touched",
+      "Replace the item or start the field again",
+      "Thank whoever spotted one you missed"
+     ]
+    },
+    {
+     "name": "Track it",
+     "do": [
+      "Time the gap from touch to telling over ten rounds",
+      "Tell the adult what made you want to stay quiet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 25,
+     "can_dos": [
+      "allied-health-technology-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-030-6",
+   "name": "Four Roles, Four Credentials",
+   "summary": "You build a comparison sheet of four allied health careers with the training, exam and credential each needs, all from official sources.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick four",
+     "do": [
+      "Choose from respiratory therapist, cardiovascular, surgical, sleep and neurodiagnostic technologist",
+      "Write what each does in the first hour of a shift"
+     ]
+    },
+    {
+     "name": "Find the path",
+     "do": [
+      "Look up program length, accreditor and prerequisites",
+      "Match RRT, RCIS, CST, RPSGT or R. EEG T. to its credentialing body",
+      "Note whether your state licenses the role"
+     ]
+    },
+    {
+     "name": "Compare fairly",
+     "do": [
+      "Add night shifts, lifting, radiation and patient contact",
+      "Mark what you could start in high school"
+     ]
+    },
+    {
+     "name": "Defend a choice",
+     "do": [
+      "Tell a counselor or parent which one you would shadow first",
+      "Correct any fact they can disprove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 30,
+     "can_dos": [
+      "allied-health-technology-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-030-9",
+   "name": "A Technologist's Real Tuesday",
+   "summary": "You interview a working allied health professional and write a one-page account of an ordinary shift that they agree is accurate.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Find the person through a school career office, a parent or a hospital education department",
+      "Sit in on the call or visit if the learner is a minor"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the role's job outline first",
+      "Write eight questions, such as which alarm is usually false and what goes wrong at 3 a.m",
+      "Tell them you want no patient details"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Take notes by hour of the shift",
+      "Ask what the training did not prepare them for"
+     ]
+    },
+    {
+     "name": "Write and check",
+     "do": [
+      "Draft the page with tasks, machines and hard parts",
+      "Send it to them for corrections and add a thank-you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 30,
+     "can_dos": [
+      "allied-health-technology-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-030-10",
+   "name": "One Term, No Missed Shift",
+   "summary": "You take a named job in a health club or HOSA chapter for a term and keep a record that shows you did it every time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose a job",
+     "do": [
+      "Ask the adviser for work that others depend on, such as supply manager or event timer",
+      "Write what done looks like each week"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Log date, task and minutes",
+      "Tell the adviser a day ahead if you cannot come and arrange who covers"
+     ]
+    },
+    {
+     "name": "Improve it",
+     "do": [
+      "Ask at midterm what is harder because of how you do it",
+      "Fix that one thing"
+     ]
+    },
+    {
+     "name": "Hand it on",
+     "do": [
+      "Write a one-page guide for the next person",
+      "Have the adviser confirm the attendance and sign it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 30,
+     "can_dos": [
+      "allied-health-technology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-allied-health-technology-030-11",
+   "name": "Career Table for Middle Graders",
+   "summary": "You run a table at a school event that shows younger students the health technology jobs they have never heard of.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with the host",
+     "do": [
+      "Ask the teacher in charge for time, space and numbers",
+      "Keep a teacher or parent at the table with you"
+     ]
+    },
+    {
+     "name": "Build four stops",
+     "do": [
+      "Lay out a printed ECG strip to count, a photo of an instrument tray to memorize, a sleep trace and a paper lung-volume chart",
+      "Write one question for each"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Ask before you tell",
+      "Link each stop to the role and its credential"
+     ]
+    },
+    {
+     "name": "Measure it",
+     "do": [
+      "Have visitors write one role they had not known",
+      "Give the teacher the count and the best questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "allied-health-technology",
+     "rung": 30,
+     "can_dos": [
+      "allied-health-technology-30-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

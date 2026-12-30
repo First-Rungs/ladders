@@ -1,0 +1,236 @@
+{
+ "ladder": "3d-printing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-3d-printing-slice-and-prepare-6",
+   "name": "Turn It, Slice It",
+   "summary": "Slice one bracket in three orientations and pick the one that is strongest where it will be pulled.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark the load",
+     "do": [
+      "Draw an arrow where weight pulls",
+      "Note that prints split most easily between layers"
+     ]
+    },
+    {
+     "name": "Slice three ways",
+     "do": [
+      "Lay it flat, on its side and upright",
+      "Write time, support grams and direction of the layers"
+     ]
+    },
+    {
+     "name": "Fix the machine's guess",
+     "do": [
+      "Compare the automatic choice with yours",
+      "Add a brim or change supports only where the preview shows a need"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Show a staff member the layers against the arrow",
+      "Name the tradeoff you accepted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-printing",
+     "rung": "slice-and-prepare",
+     "can_dos": [
+      "3d-printing-2-hands-1",
+      "3d-printing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-printing-slice-and-prepare-7",
+   "name": "Infill Is Not Everything",
+   "summary": "Compare extra walls with extra infill on matching test bars and learn which one buys more strength for the same plastic.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Slice the set",
+     "do": [
+      "Make bars with two or four walls and low or high infill",
+      "Adjust until two rivals use nearly equal grams"
+     ]
+    },
+    {
+     "name": "Get them printed",
+     "do": [
+      "Have staff check and run the files",
+      "Label each bar and its settings"
+     ]
+    },
+    {
+     "name": "Bend them",
+     "do": [
+      "Support both ends and hang water in a bucket near the floor",
+      "Add it slowly and record grams at the break, with glasses on"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Compare strength per gram",
+      "Say what this test does not tell about pulling or heat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-printing",
+     "rung": "slice-and-prepare",
+     "can_dos": [
+      "3d-printing-2-head-1",
+      "3d-printing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-printing-slice-and-prepare-8",
+   "name": "Preview Scrub for Faults",
+   "summary": "Find five faults planted in sliced files by scrubbing the preview layer by layer, before a gram of plastic is used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the files",
+     "do": [
+      "Ask a mentor to hide a floating island, missing thin wall, unsupported overhang, seam on a face and poor bed contact",
+      "Keep the answers sealed until you finish"
+     ]
+    },
+    {
+     "name": "Scrub slowly",
+     "do": [
+      "Run the preview from the first layer",
+      "Watch travel moves, wall lines and where supports touch"
+     ]
+    },
+    {
+     "name": "Fix each",
+     "do": [
+      "Change orientation, wall setting, supports or model",
+      "Write why, not only what"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Give staff the time, grams, material and nozzle size",
+      "Let them check before it is printed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-printing",
+     "rung": "slice-and-prepare",
+     "can_dos": [
+      "3d-printing-2-hands-2",
+      "3d-printing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-printing-slice-and-prepare-9",
+   "name": "Layer Height Side by Side",
+   "summary": "Prepare the same curved shape at three layer heights and decide when a finer print is worth the wait.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose three",
+     "do": [
+      "Use the nozzle size to find the slicer's allowed range",
+      "Pick coarse, middle and fine"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Write time and where stair steps will show",
+      "Check the curved top in the preview"
+     ]
+    },
+    {
+     "name": "Compare prints",
+     "do": [
+      "Have staff run them after a file check",
+      "Feel each with eyes closed and look under slanted light"
+     ]
+    },
+    {
+     "name": "Make a rule",
+     "do": [
+      "Say which height you would use for a toy, a shelf bracket and a display piece",
+      "Give the hours saved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-printing",
+     "rung": "slice-and-prepare",
+     "can_dos": [
+      "3d-printing-2-head-1",
+      "3d-printing-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-3d-printing-slice-and-prepare-10",
+   "name": "Slicer Desk Volunteer",
+   "summary": "Help newcomers at a school or library space prepare files before staff review, and learn which mistakes keep coming back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the house rules",
+     "do": [
+      "Get a parent's okay, then ask staff for allowed materials, time limits and file names",
+      "Get staff to check your first three files"
+     ]
+    },
+    {
+     "name": "Ask before clicking",
+     "do": [
+      "Stay at the open desk with staff in sight, and find out what the part must do",
+      "Let the newcomer move the model and explain each choice"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "List orientation, supports, material and time",
+      "Send every file to staff for the final yes"
+     ]
+    },
+    {
+     "name": "Improve the desk",
+     "do": [
+      "Count the common faults",
+      "Make a one-page pre-check from the top three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "3d-printing",
+     "rung": "slice-and-prepare",
+     "can_dos": [
+      "3d-printing-2-hands-1",
+      "3d-printing-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

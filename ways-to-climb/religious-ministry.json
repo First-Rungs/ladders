@@ -1,0 +1,287 @@
+{
+ "ladder": "religious-ministry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-religious-ministry-100-6",
+   "name": "Formation Curriculum From the Graduate Back",
+   "summary": "Design a two-year program for forming lay leaders or candidates, starting from what supervisors must see a graduate do.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define the end",
+     "do": [
+      "Write ten observable abilities with three supervisors in the field",
+      "Cover heritage, context, personal formation and leadership"
+     ]
+    },
+    {
+     "name": "Use the evidence",
+     "do": [
+      "Cite research on congregations and spiritual care for each major choice",
+      "Note where the evidence is thin"
+     ]
+    },
+    {
+     "name": "Lay the sequence",
+     "do": [
+      "Place coursework, field placement, mentor meetings and self-reflection so each ability is taught, practiced and judged at least twice",
+      "Put the first field placement early enough to change someone's mind"
+     ]
+    },
+    {
+     "name": "Put it to the test",
+     "do": [
+      "Have an outside educator map every session to an ability",
+      "Cut what maps to none",
+      "Pilot one module and publish the changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-head-1",
+      "religious-ministry-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-ministry-100-7",
+   "name": "Pastoral AI Rulebook",
+   "summary": "Write the rules for AI tools in a faith community or training program and test them against thirty real requests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the work",
+     "do": [
+      "List thirty tasks from a normal month",
+      "Place each under \"may draft\", \"person decides\" or \"never enters a tool\"",
+      "Put care notes and prayer requests in the last"
+     ]
+    },
+    {
+     "name": "Write the reasons",
+     "do": [
+      "Explain each limit in one sentence about the person affected",
+      "Name who answers for every published text"
+     ]
+    },
+    {
+     "name": "Try to break it",
+     "do": [
+      "Feed a tool an invented question on scripture",
+      "Check each citation by hand",
+      "Record the invented ones as training examples"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Teach staff with your examples",
+      "Set who grants exceptions",
+      "Review the log of uses after three months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-ministry-100-8",
+   "name": "Theory Paper for an Educator Panel",
+   "summary": "Write the statement of how you educate leaders that a certifying panel or your tradition's seniors could examine you on.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "State your ground",
+     "do": [
+      "Set out your theology or worldview, your theory of how adults learn and your view of groups",
+      "Name the thinkers you draw on"
+     ]
+    },
+    {
+     "name": "Show it at work",
+     "do": [
+      "Describe three learners, with permission and disguised, where the theory guided you and one where it failed",
+      "Quote your own words from each session"
+     ]
+    },
+    {
+     "name": "Match the standard",
+     "do": [
+      "Read the current certification manual of your body",
+      "Mark evidence beside each requirement and list what remains"
+     ]
+    },
+    {
+     "name": "Sit the panel",
+     "do": [
+      "Hold a mock examination with two certified educators",
+      "Revise the places where your practice and your theory part company"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-hands-2",
+      "religious-ministry-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-ministry-100-9",
+   "name": "Supervision of Supervisors Circle",
+   "summary": "Lead a monthly circle for people who now form others, using their own supervision records as the text.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Invite four to six supervisors",
+      "Agree in writing on confidentiality, its limits and how records are disguised"
+     ]
+    },
+    {
+     "name": "Work the parallel",
+     "do": [
+      "Have one bring a session transcript",
+      "Ask how the trainee's struggle with a parishioner is being replayed between trainee and supervisor"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Name favoritism, rescue and avoidance when you hear them",
+      "Give your own failures first"
+     ]
+    },
+    {
+     "name": "Look for fruit",
+     "do": [
+      "After a year, observe each member supervise once",
+      "Ask their trainees what changed",
+      "Decide who is ready to lead a circle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-heart-1",
+      "religious-ministry-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-ministry-100-10",
+   "name": "Ten-Year Trace of Leaders Formed",
+   "summary": "Follow up the people your program formed over the last ten years and publish what actually lasted.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "Build the list from program records, including those who dropped out",
+      "Get consent and an ethics review where your institution requires it"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Use one short survey and eight interviews",
+      "Ask what they use weekly, what they had to unlearn and why some left ministry"
+     ]
+    },
+    {
+     "name": "Analyze honestly",
+     "do": [
+      "Report how many could not be reached",
+      "Compare supervisors' ratings then with service now",
+      "Look for who the program failed"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Name three changes to the program with the evidence for each",
+      "Present at a meeting of educators and share the instrument"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-hands-1",
+      "religious-ministry-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-ministry-100-11",
+   "name": "Mentor Through a Failed Year",
+   "summary": "Accompany one leader for a year after a serious setback, such as a split congregation or a failed placement, until they can form others from it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Contract",
+     "do": [
+      "Agree on meetings, limits, who else must know and when to bring in a counselor",
+      "Ask for their account before you give yours"
+     ]
+    },
+    {
+     "name": "Study the failure",
+     "do": [
+      "Draw the timeline together",
+      "Separate what was done to them, what they did and what they avoided"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Set one hard conversation and one repaired practice each quarter",
+      "Ask a colleague of theirs, with permission, what has changed"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Have them teach one part of the lesson to a newer leader",
+      "Sit at the back",
+      "Step down from the mentoring on the agreed date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-ministry",
+     "rung": 100,
+     "can_dos": [
+      "religious-ministry-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1493 @@
+{
+ "ladder": "gaming-and-recreation-operations",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-gaming-and-recreation-operations-000-5",
+   "name": "Line Up Like a Pro",
+   "summary": "The learner practices waiting for a turn without pushing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Say why one goes at a time",
+      "Wait behind a line",
+      "Let the person ahead finish"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Try it at a playground",
+      "Tell what helped you wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-hands-1",
+      "gaming-and-recreation-operations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-010-4",
+   "name": "Teach the New Player",
+   "summary": "The learner welcomes someone new and helps them enjoy a game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Say hello",
+      "Ask what they've played before"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show one turn slowly",
+      "Let them try"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask if anything was confusing",
+      "Cheer for a good try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 10,
+     "can_dos": [
+      "gaming-and-recreation-operations-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-010-5",
+   "name": "Ticket Count Match",
+   "summary": "The helper counts tickets and pretend money until two counts agree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and count",
+     "do": [
+      "Mix fifty tickets and some play coins",
+      "Do it twice",
+      "Have someone else check"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Give right change to ten pretend customers",
+      "Fix any mistake openly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 10,
+     "can_dos": [
+      "gaming-and-recreation-operations-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-000-1",
+   "name": "Playground Rule Walk",
+   "summary": "The learner visits a nearby playground with a grown-up, learns one rule for each piece of equipment and why it keeps people safe, and waits in line for a turn. At the end the learner tells the rules to someone who was not there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk the playground",
+     "do": [
+      "Before you play, check with your grown-up that the ground under the equipment is soft and the slide isn't hot",
+      "Walk around with your grown-up and stop at the slide, the swings and one more thing",
+      "At each stop, say one rule, such as one person on the slide at a time",
+      "Say what could happen if nobody followed that rule"
+     ]
+    },
+    {
+     "name": "Wait and tell",
+     "do": [
+      "Line up for the slide or a swing and wait for your turn with your hands to yourself",
+      "Do it again at a second piece of equipment",
+      "At home, tell someone two playground rules and why each one keeps people safe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-head-1",
+      "gaming-and-recreation-operations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-000-2",
+   "name": "Tidy-Up Crew Captain",
+   "summary": "For a few weeks the learner is the one who helps put the toys and game gear away after every game at home. At the end every game has a labeled home and the learner can tidy up after a game without being asked twice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Give every game a home",
+     "do": [
+      "Pick a shelf or bin for balls, a shelf for board games, a spot out of a toddler's reach for anything with small pieces or batteries, and a spot for outdoor toys",
+      "Draw a picture label for each spot and stick it on",
+      "Show the learner each spot and say together what lives there"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tidy after every game",
+     "do": [
+      "When a game ends, a grown-up puts away small pieces, marbles and batteries first, then the learner carries the rest back to its spot",
+      "With a grown-up looking first for small things, check under the table and around the yard for anything left behind",
+      "Look at each spot the learner can reach and check every piece is back, while a grown-up checks the one out of reach"
+     ]
+    },
+    {
+     "name": "Show the shelf",
+     "do": [
+      "After a few weeks, show a family member where each game lives",
+      "After a grown-up puts away small pieces, marbles and batteries, tidy up the rest of one game while they watch, without being asked twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-000-3",
+   "name": "Good Sport Game Night",
+   "summary": "The learner learns what a good sport says and does, then plays short turn-taking games with the family and practices losing kindly. By the end the learner can lose a game, say good game and keep playing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the good-sport words",
+     "do": [
+      "Practice saying good game and your turn out loud",
+      "Talk with a grown-up about how it feels to lose and what you can do with that feeling",
+      "Make up a family good-game handshake"
+     ]
+    },
+    {
+     "name": "Play quick games",
+     "do": [
+      "Play three short games where everyone takes turns",
+      "Wait for your turn each time without grabbing the pieces",
+      "Follow the rules even when breaking one would help you win"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Lose one kindly",
+     "do": [
+      "When you lose a game, do the handshake and say good game",
+      "Say one nice thing about how the winner played",
+      "Ask to play again or help put the game away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 0,
+     "can_dos": [
+      "gaming-and-recreation-operations-00-heart-1",
+      "gaming-and-recreation-operations-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-010-1",
+   "name": "Ride Rules Detective",
+   "summary": "The learner visits a place with rides, such as a fair or a small amusement area, reads the rule signs and looks at how riders are held in. Back home the learner runs a toy-car test and explains to the family why each ride rule exists.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the signs at the rides",
+     "do": [
+      "Before you go in, agree with your grown-up on a meeting spot, like the information booth, if you get separated",
+      "With your grown-up, find the rule sign at three rides and read each one",
+      "Write down the height rule for each ride and what kind of ride it is",
+      "Watch one ride load and spot the seat belt or lap bar being checked"
+     ]
+    },
+    {
+     "name": "Run the toy-car test",
+     "do": [
+      "Sit a small toy figure on a toy car and roll it down a ramp into a book",
+      "Hold the figure on with a rubber band and roll it again",
+      "Try a figure that is too small for the band and see what happens"
+     ]
+    },
+    {
+     "name": "Explain the rules",
+     "do": [
+      "Draw a rider in a seat and label the seat belt, the lap bar and the height line",
+      "Explain to your family why rides have height rules, belts and bars",
+      "Explain why riders keep hands and feet inside"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 10,
+     "can_dos": [
+      "gaming-and-recreation-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-010-6",
+   "name": "Shoebox Lap Bar Test",
+   "summary": "Build a shoebox ride car and show with a stuffed animal what a seat belt, a lap bar and a height rule each do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Cut a seat into a shoebox",
+      "Tie a string to pull it",
+      "Tape a ribbon belt and a cardboard lap bar that can open and close"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Pull and stop fast with no belt, then with the belt, then with the bar",
+      "Try a very small toy and see whether it slips under"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the line a toy must reach to ride",
+      "Show why an arm sticking out would hit a wall you hold beside the car",
+      "Tell someone the reason for each rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 10,
+     "can_dos": [
+      "gaming-and-recreation-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-010-7",
+   "name": "Living Room Ring Toss Host",
+   "summary": "Set up and host a ring toss for your family so that a brand-new player can play after one short explanation.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Stand five full water bottles in a triangle",
+      "Make rope rings big enough to drop over with a finger to spare",
+      "Tape a near line and a far line"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Throw ten rings from each line",
+      "Move the lines until about half go on",
+      "Pick up everything someone could trip on"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Say hello, show one throw and tell the one rule",
+      "Let a younger player use the near line",
+      "Count their rings out loud and set up again for the next person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 10,
+     "can_dos": [
+      "gaming-and-recreation-operations-10-hands-2",
+      "gaming-and-recreation-operations-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-060-7",
+   "name": "Schedule Against the Hour Curve",
+   "summary": "Run one area's schedule for a season so that staffing follows guest demand and no required post is ever empty.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Plot guests by hour and weather for past weeks",
+      "Mark minimum posts set by safety rules",
+      "Add breaks, training and minors' hour limits"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Share the plan with security, maintenance and guest services",
+      "Name who can call in help",
+      "Post changes early"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare planned and used hours, overtime and longest wait weekly",
+      "Ask staff about unfair patterns",
+      "Change one rule and record the effect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 60,
+     "can_dos": [
+      "gaming-and-recreation-operations-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-060-8",
+   "name": "Lost Child Tabletop",
+   "summary": "Lead your team through a timed lost-child exercise on a floor plan and rewrite the procedure from what went wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the venue's plan",
+      "List exits, cameras, meeting place and police call point",
+      "Write a case with one false sighting"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Get a description, time and last place",
+      "Give posts and exits by radio script",
+      "Keep the parent with one staff member",
+      "Do not broadcast the name publicly"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Mark delays by the minute",
+      "Decide when police are called and who releases the learner to whom",
+      "Have security approve the revised card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 60,
+     "can_dos": [
+      "gaming-and-recreation-operations-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-060-9",
+   "name": "Five Fact Incident Report",
+   "summary": "Write one incident report a week from training footage or a scripted case until a claims or safety reviewer needs to ask nothing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Give who, what, where, when and action taken in order",
+      "Quote words exactly",
+      "Mark what you saw and what you were told"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Remove blame, guesses about cause, medical labels and private details not needed",
+      "Attach times, photos and witness contacts as the policy says"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the reviewer list open questions",
+      "Rewrite",
+      "Aim for three reports in a row with none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 60,
+     "can_dos": [
+      "gaming-and-recreation-operations-60-hands-2",
+      "gaming-and-recreation-operations-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-060-10",
+   "name": "Abusive Guest Backup Plan",
+   "summary": "Write and rehearse a plan that lets any staff member get backup from a supervisor within one minute when a guest turns abusive.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask staff in private what they put up with now",
+      "Sort insults, threats, touching and stalking by response",
+      "Include harassment by regulars"
+     ]
+    },
+    {
+     "name": "Set it",
+     "do": [
+      "Agree on a code phrase, who steps in, when service ends and when police are called",
+      "State that no sale outweighs it"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Act out three cases with security present",
+      "Time the backup",
+      "Check in with the staff member afterward",
+      "Review reports each month for repeats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 60,
+     "can_dos": [
+      "gaming-and-recreation-operations-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-060-11",
+   "name": "Ride Inspector Shadow Morning",
+   "summary": "Follow a qualified inspector's paperwork review and guest-side walk of an attraction that is closed and locked out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask the safety manager and inspector",
+      "Agree to stay outside the fence and touch nothing",
+      "Read the last report first"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Note which records they open first",
+      "Ask how they choose components to examine and what makes them refuse to sign",
+      "Compare with your area's checklist"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "List each finding with owner and due date",
+      "Close the ones in your area",
+      "Ask the inspector which early sign supervisors usually miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 60,
+     "can_dos": [
+      "gaming-and-recreation-operations-60-head-1",
+      "gaming-and-recreation-operations-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-6",
+   "name": "Per Capita and Throughput Brief",
+   "summary": "Explain a department's business in a ten-minute brief using revenue per guest, labor cost, capacity and contribution.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull the figures",
+     "do": [
+      "Find attendance, revenue, labor hours and cost of goods for a year",
+      "Work out per-guest spending and labor percentage by month"
+     ]
+    },
+    {
+     "name": "Read them",
+     "do": [
+      "Compare theoretical and actual guests served each hour",
+      "Show what one more staffed register or shorter reset would earn",
+      "Separate price from volume"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present to a finance or operations manager",
+      "Answer what happens with ten percent fewer guests",
+      "Correct your weakest assumption"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-7",
+   "name": "Zero-Based Department Budget",
+   "summary": "Build a department budget from zero and manage it through a season with a forecast you update each month.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Start each line from guests, hours, wage rates and required posts",
+      "List training, licenses, repairs and fees",
+      "Protect safety lines in writing"
+     ]
+    },
+    {
+     "name": "Manage",
+     "do": [
+      "Compare actual with plan",
+      "Explain gaps as price, volume or usage",
+      "Reforecast before asking for more"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Show what you cut and what harm it caused",
+      "Keep evidence for next season",
+      "Have the general manager review the full trail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-8",
+   "name": "Hire Eight, Keep Seven",
+   "summary": "Hire and train a small intake of seasonal staff and keep at least seven of eight through the season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Hire",
+     "do": [
+      "Write what the job truly involves, including weather and weekends",
+      "Ask every applicant the same work-based questions",
+      "Check license and labor-law limits"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Set a day one, week one and week four skill check",
+      "Name a buddy",
+      "Give required safety topics paid time"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Ask each person in week two what almost made them quit",
+      "Fix one cause",
+      "Compare who left, why and what replacement cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-9",
+   "name": "Fraud Alert Floor Check",
+   "summary": "Compare thirty software alerts or schedule suggestions with floor evidence and decide which rules to change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "With approval, choose alerts from refunds, player accounts, ticket scans or pricing",
+      "Add ten ordinary transactions the tool passed"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Match with receipts, camera notes kept by surveillance and what trained staff know",
+      "Count true, false and unprovable",
+      "Look for bias against groups of guests"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Raise, lower or drop one threshold",
+      "Write what a person must check before accusing anyone",
+      "Report results after a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-10",
+   "name": "Responsible Gaming Under Pressure",
+   "summary": "Run a responsible gaming or guest-welfare program for a year and hold its line in one documented conflict with revenue.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set measures",
+     "do": [
+      "Track staff training, help offered, self-exclusion errors and time to respond",
+      "Never set a goal that rewards fewer reports"
+     ]
+    },
+    {
+     "name": "Hold the line",
+     "do": [
+      "When a promotion targets heavy losers or a closed area is pushed to open, write the risk, the rule and your recommendation",
+      "Take it to the person who can stop it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish results to leaders with failures included",
+      "Ask a problem-gambling or guest-welfare specialist to review them",
+      "Change one practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-070-11",
+   "name": "Mystery Guest Swap",
+   "summary": "Visit a comparable venue with friends or family as paying guests and rebuild its operating model from what you can see.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose one department like yours",
+      "List what to watch, such as posts, waits, prices, cleanliness and how staff solve problems",
+      "Use only public areas"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Give each person a guest role, such as first-timer or grandparent",
+      "Note times and spending",
+      "Ask for help once and see what happens"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Estimate hourly guests, labor posts and revenue",
+      "Mark guesses",
+      "Bring your department one idea with its likely cost and test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 70,
+     "can_dos": [
+      "gaming-and-recreation-operations-70-head-1",
+      "gaming-and-recreation-operations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-6",
+   "name": "Whole Venue on One Page",
+   "summary": "Build one weekly page that shows safety, compliance, guest experience and money together and use it to run a leadership meeting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick two early signs and one result for each area, such as overdue inspections beside injuries per guest visit",
+      "Define every number"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Write how a change in one could show up in another, such as cut maintenance hours leading to longer closures and refunds",
+      "Check two of those links against last year's figures"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Run six weekly meetings from the page",
+      "Record decisions with owners",
+      "Drop a number that never changes a decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-7",
+   "name": "Department Head Weekly Rhythm",
+   "summary": "Lead a venue through a full season with a weekly rhythm that keeps department heads solving shared problems early.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Fix a short daily brief, a weekly review and one private meeting per head",
+      "Write what each head can decide without you"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk one department at a different hour each day",
+      "Settle conflicts by guest safety, law, then service and money",
+      "Follow up in writing"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Review targets, turnover and overdue actions each month",
+      "Ask heads to rate how useful the meetings are",
+      "Cancel or change one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-8",
+   "name": "Mock Audit, Real Fixes",
+   "summary": "Lead an internal audit of one regulated area and close every serious finding with proof before the outside auditor comes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Choose cash cage, key control, food, pool records or ride paperwork",
+      "Use the current checklist",
+      "Send someone who does not work there"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Sample records, interview staff and watch the control happen",
+      "Write condition, rule, cause and effect for each finding"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Give each one an owner and date",
+      "Verify with a second sample, not a promise",
+      "Send the owner an honest report of what stays open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-9",
+   "name": "Neighbor Evening on Noise and Traffic",
+   "summary": "Host an open evening for people living near the venue and return within a month with an answer to each problem they raised.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect complaints, traffic counts and sound readings",
+      "Invite local groups, the regulator and transport staff",
+      "Choose a neutral host"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Put problems on a map",
+      "Ask when and how often",
+      "Explain what the permit allows without hiding behind it"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Report done, will do and cannot do with reasons",
+      "Name a contact who answers",
+      "Measure one problem before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-10",
+   "name": "Problem-Gambling Service Partnership",
+   "summary": "Meet a problem-gambling service every quarter and let its counselors test how your venue sends people to help.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Where the venue has gaming, set privacy rules, training and referral steps in writing",
+      "Keep the service free to criticize you"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have counselors review signs, staff words and self-exclusion from start to finish",
+      "Note each place someone could give up"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix the biggest barrier between meetings",
+      "Share figures without names",
+      "Report progress to regulator or board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-heart-1",
+      "gaming-and-recreation-operations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-080-11",
+   "name": "Dark Day Walkdown",
+   "summary": "Lead department heads through the venue on a closed day with equipment shut off and choose the ten repairs that matter most.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Confirm with maintenance that rides and machines are locked out",
+      "Map a route from parking to the back exit",
+      "Give each head another department to inspect"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Look for blocked exits, worn surfaces, poor sight lines, broken lights and barriers for disabled guests",
+      "Photograph each with its location"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Score by harm, law, guest effect and cost",
+      "Agree on ten with dates",
+      "Recheck in thirty days and post what is late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 80,
+     "can_dos": [
+      "gaming-and-recreation-operations-80-hands-1",
+      "gaming-and-recreation-operations-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-090-6",
+   "name": "Severe Event Plan Stress Test",
+   "summary": "Test a venue's plan against a serious ride accident, a fire and a security threat and rewrite the parts that depend on luck.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Check alarms, command roles, evacuation, shelter, first aid, family reunion and message approval for each event",
+      "Include power and phone failure"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "On paper only, remove the usual leader, block the main exit and add guests who cannot use stairs",
+      "Find the first point where nobody has authority"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Put the first ten minutes on one page, starting with getting people to safety and calling 911",
+      "Align terms with local responders",
+      "Have the fire and security leads mark the plan as workable or not before anyone uses it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 90,
+     "can_dos": [
+      "gaming-and-recreation-operations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-090-8",
+   "name": "Supervisor to Manager Year",
+   "summary": "Develop three supervisors into managers over a year with harder assignments, honest coaching and proof that they can run a department.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Compare each person with the manager's real decisions",
+      "Let them name a gap",
+      "Choose one stretch task in people, money and compliance"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Meet every two weeks",
+      "Ask for their plan before giving yours",
+      "Let small errors happen and step in on law or safety"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have each run the department for two weeks",
+      "Collect staff, finance and compliance feedback",
+      "Decide ready, not yet or a different path"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 90,
+     "can_dos": [
+      "gaming-and-recreation-operations-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-090-9",
+   "name": "First Statement in Fifteen Minutes",
+   "summary": "Practice writing and speaking a truthful first public statement within fifteen minutes of a simulated crisis.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw a case",
+     "do": [
+      "Use an injury, evacuation, data breach or staff misconduct",
+      "Get only the facts someone would have at that moment"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what is confirmed, what is not known, what people need to do and when you will speak again",
+      "Put care for the injured before the brand"
+     ]
+    },
+    {
+     "name": "Face questions",
+     "do": [
+      "Have a trained communicator press you for ten minutes",
+      "Correct speculation at once",
+      "Repeat monthly and compare how often you guessed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 90,
+     "can_dos": [
+      "gaming-and-recreation-operations-90-heart-1",
+      "gaming-and-recreation-operations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-090-10",
+   "name": "Hot Wash Library",
+   "summary": "Study six official reports on serious venue events and turn them into teaching cases for your leadership team.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Include a crowd crush, a fire, a ride accident and a severe storm",
+      "Use findings from investigators, not news alone"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Build a timeline",
+      "Mark warnings, missed authority, poor signs and message failures",
+      "Treat victims with respect"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lead a one-hour case each month",
+      "Ask what in your venue looks the same",
+      "Record one change and check that it happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 90,
+     "can_dos": [
+      "gaming-and-recreation-operations-90-head-1",
+      "gaming-and-recreation-operations-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-090-11",
+   "name": "Family Liaison Training Visit",
+   "summary": "Learn from an experienced emergency or hospital family-support worker how to tell families hard truth and build your venue's liaison role.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Request a training talk at their workplace",
+      "Bring your current family reunion plan",
+      "Ask what families remember years later"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Practice sitting down, using the person's name, giving known facts and avoiding false comfort",
+      "Learn who alone may confirm a death"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write the liaison's duties, private room, transport, language help and handover",
+      "Choose two people suited to it",
+      "Have the expert correct the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 90,
+     "can_dos": [
+      "gaming-and-recreation-operations-90-heart-1",
+      "gaming-and-recreation-operations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-6",
+   "name": "Industry Futures Paper",
+   "summary": "Write and defend a master's-level paper on where attractions, recreation or gaming is heading and what operators should stop doing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Combine peer-reviewed studies, regulator data and operating reports",
+      "Compare three sectors on demand, labor, technology and harm"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Make one claim that could be proved wrong",
+      "Give the strongest evidence against it",
+      "Model two futures with stated assumptions"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face an academic, an operator and a frontline worker",
+      "Revise",
+      "Submit it to a journal, conference or trade body"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-7",
+   "name": "Operating Model on Trial",
+   "summary": "Design a new operating model, safety program or responsible gaming program and test it at one site before leaders decide.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "State the problem, evidence, duties, cost, risk and what must not get worse",
+      "Ask staff who would do the work to redesign one part"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Choose a comparison site or period",
+      "Set start, stop and success rules in advance",
+      "Measure guest harm, staff load and cost"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present results with failures to experienced leaders",
+      "Recommend adopt, change or end",
+      "Publish the method so another operator can repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-8",
+   "name": "Algorithm Rulebook for the Floor",
+   "summary": "Set the rules for AI and automated tools in pricing, staffing, surveillance and fraud detection across an operation.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List each tool, its data, decision, owner and who can be harmed",
+      "Mark uses you ban, such as targeting guests who show signs of gambling harm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check error rates by guest and staff group",
+      "Try to override each tool on a busy day",
+      "Check law on privacy, biometrics and notice"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Require a human decision before exclusion, accusation or discipline",
+      "Set audits, appeals and shutdown rules",
+      "Report the first audit to the board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-9",
+   "name": "Seat at the Standards Table",
+   "summary": "Serve on an industry, safety standards or responsible gaming committee and carry one change from evidence to vote.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Learn the committee's scope, voting and conflict rules",
+      "Declare your employer's interests",
+      "Read the last two years of comments"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Gather incident data and views from small operators",
+      "Draft exact wording",
+      "Answer each negative comment on its merits"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Explain the vote and its cost to operators",
+      "Build the change into your own procedures",
+      "Bring a younger colleague to the next cycle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-heart-1",
+      "gaming-and-recreation-operations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-10",
+   "name": "Operator Case Seminar",
+   "summary": "Teach an eight-week seminar for rising operators built on real decisions with incomplete facts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write eight cases across safety, labor, access, gaming harm and money",
+      "Get consent or remove identities",
+      "Stop each before the choice"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Make students decide, cost it and face the person affected",
+      "Bring in a regulator and a line worker",
+      "Talk less than half the time"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Have students redesign a real procedure",
+      "Judge with a published rubric",
+      "Ask their managers three months later what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-heart-1",
+      "gaming-and-recreation-operations-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gaming-and-recreation-operations-100-11",
+   "name": "Ten Venue Learning Tour",
+   "summary": "Study ten operations over a year, from a town recreation center to a licensed casino or major park, and publish what each does better than the rest.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Include public, nonprofit, tribal or private operators where they welcome you",
+      "Send one question set ahead",
+      "Agree on what can be shared"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Spend time with frontline staff as well as leaders",
+      "Compare training, incident learning, access and staff turnover",
+      "Never compare what was measured differently"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write one practice from each with its conditions",
+      "Have the host check facts",
+      "Invite hosts and your mentees to discuss the draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gaming-and-recreation-operations",
+     "rung": 100,
+     "can_dos": [
+      "gaming-and-recreation-operations-100-head-1",
+      "gaming-and-recreation-operations-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

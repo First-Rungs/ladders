@@ -1,0 +1,1393 @@
+{
+ "ladder": "plastics-and-rubber-processing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-plastics-and-rubber-processing-000-1",
+   "name": "Plastic and Rubber Hunt",
+   "summary": "The learner goes room by room with a grown-up hunting for things made of plastic and things made of rubber, and ends with a picture chart showing at least five of each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel the difference",
+     "do": [
+      "Hold a plastic cup and a rubber band and say how each one feels",
+      "Squeeze, bend and gently stretch each one with a grown-up and say what happens"
+     ]
+    },
+    {
+     "name": "Hunt room by room",
+     "do": [
+      "Walk through three rooms with a grown-up and point to things made of plastic",
+      "Find things made of rubber, like boot soles, a ball, a bath plug or a tire on a toy",
+      "Ask the grown-up about anything you are not sure of"
+     ]
+    },
+    {
+     "name": "Chart and tell",
+     "do": [
+      "Draw or stick pictures of five plastic things on one side of a big sheet and five rubber things on the other",
+      "Show the chart to the family and name each thing and what it is made of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 0,
+     "can_dos": [
+      "plastics-and-rubber-processing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-000-3",
+   "name": "The Feel-and-Guess Box",
+   "summary": "The learner builds a guessing game: a decorated box filled with clean plastic and rubber things from around the home. Family members reach in without looking, and the learner tells them whether they are holding plastic or rubber.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the box",
+     "do": [
+      "Decorate a cardboard box and ask a grown-up to cut a hand-sized hole in the side",
+      "Choose four clean plastic things and four rubber things that are too big to swallow",
+      "Say the name and the material of each thing as it goes in"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Invite two family members to reach in and guess what they are holding",
+      "Tell each player whether the thing is plastic or rubber",
+      "Swap in two new things you found yourself and play again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 0,
+     "can_dos": [
+      "plastics-and-rubber-processing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-000-4",
+   "name": "How Was This Made",
+   "summary": "The learner picks a favorite plastic toy and an empty bottle, asks how each was made, and hunts for the answer with a grown-up in a library book about how things are made. It ends with a drawing of the toy with its making clues circled.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and look",
+     "do": [
+      "Pick one plastic toy and one empty bottle and ask a grown-up how they were made",
+      "Find the thin line where two halves of a mold met, and the dot or ring on the bottom",
+      "Think of one more question about how it was made and say it out loud"
+     ]
+    },
+    {
+     "name": "Find out",
+     "do": [
+      "Borrow a library book about how everyday things are made and read the plastic pages together",
+      "Ask someone you know who makes or fixes things what they know about it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw your toy and circle the line and the dot you found",
+      "Tell the family, in your own words, how the toy got its shape"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 0,
+     "can_dos": [
+      "plastics-and-rubber-processing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-010-1",
+   "name": "Resin Code Roundup",
+   "summary": "In one weekend sprint the learner rounds up fifteen plastic items from the home, reads the number in the triangle on each, names the plastic and checks whether the local program takes it. The result is a code chart taped up beside the recycling bin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the codes",
+     "do": [
+      "Find the triangle with a number on the bottom of three plastic items",
+      "Use a library book or the local recycling leaflet to write the name of the plastic for each number from 1 to 7",
+      "Find out from the local program's rules which numbers it takes"
+     ]
+    },
+    {
+     "name": "Round up and read",
+     "do": [
+      "With a grown-up, collect fifteen clean, empty food, drink and shampoo packages, never a bottle that holds or held cleaner, medicine or car and garden chemicals",
+      "Write each item, its code number and the name of its plastic in a list",
+      "Mark any item with no code and say what you would do with it"
+     ]
+    },
+    {
+     "name": "Post the chart",
+     "do": [
+      "Make a chart of the seven codes with a real example and a yes or no for local recycling",
+      "Tape it beside the bin and read three codes aloud to a family member, naming each plastic"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 10,
+     "can_dos": [
+      "plastics-and-rubber-processing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-010-2",
+   "name": "Float Bend Stretch Lab",
+   "summary": "The learner sets up a kitchen-table test lab and puts six different plastic and rubber items through three tests at room temperature: does it float, does it bend, does it stretch. Guesses go in the table before each test, and the finished table shows what really happened.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the lab",
+     "do": [
+      "Keep a grown-up nearby",
+      "Gather six clean items such as a bottle cap, a carrier bag, a yoghurt tub, a rubber band, a drinking straw and a foam tray",
+      "Rule a table with a row for each item and columns for floats, bends, stretches, with a guess box beside each",
+      "Write your guess for every box before you test anything"
+     ]
+    },
+    {
+     "name": "Run the tests",
+     "do": [
+      "Drop each item in a bowl of cold tap water and record float or sink",
+      "Put on safety glasses, then bend each item slowly by hand and record snaps back, stays bent or cracks",
+      "Pull each item gently and record whether it stretches and whether it goes back",
+      "Write down what you saw even when it does not match your guess"
+     ]
+    },
+    {
+     "name": "Report the results",
+     "do": [
+      "Circle every result that surprised you",
+      "Show the table to a family member and repeat one surprising test in front of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 10,
+     "can_dos": [
+      "plastics-and-rubber-processing-10-hands-1",
+      "plastics-and-rubber-processing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-010-3",
+   "name": "Two Families of Plastic",
+   "summary": "The learner learns from books that some plastics soften when heated and can be shaped again while others set hard once and never soften, then finds real examples of each at home without heating anything. They finish by teaching the difference with a set of example cards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and note",
+     "do": [
+      "Read a library book section about plastics that soften with heat and plastics that set for good",
+      "Write one sentence in your own words for each family",
+      "Write why a pan handle must be the kind that does not soften"
+     ]
+    },
+    {
+     "name": "Find examples",
+     "do": [
+      "Find three things at home made of plastic that softens with heat, such as a drink bottle, a food tub and a milk jug",
+      "With an adult, find two things made of plastic that does not soften, such as the handle of a cool pan off the stove or a melamine plate",
+      "Do all of this by looking and reading only, with no heating"
+     ]
+    },
+    {
+     "name": "Teach the difference",
+     "do": [
+      "Make a card for each example with a drawing, its family and the reason",
+      "Explain the difference to a family member using one example from each family, then answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 10,
+     "can_dos": [
+      "plastics-and-rubber-processing-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-010-4",
+   "name": "Fix the Family Bin",
+   "summary": "For two weeks the learner checks the plastic the household puts out for recycling against the local rules, finds the items that keep going in the wrong place, and makes a one-page guide for the family. A second check shows whether the guide worked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check week one",
+     "do": [
+      "Read the local recycling rules and list which resin codes and shapes are accepted",
+      "Each evening, look with a grown-up at the rinsed plastic waiting to go out and read the code on every item, leaving any bottle that held cleaner, medicine, or car or garden chemicals for the grown-up to handle",
+      "Count right place and wrong place, and note which items are the usual mistakes"
+     ]
+    },
+    {
+     "name": "Make the guide",
+     "do": [
+      "Draw a one-page guide showing the three most common mistakes and where each really goes",
+      "Show the guide at a family meal and name the plastic behind each code on it"
+     ]
+    },
+    {
+     "name": "Check week two",
+     "do": [
+      "Count right place and wrong place again for a week with a grown-up, who still handles the cleaner, medicine and chemical bottles",
+      "Put the two counts side by side and tell the family what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 10,
+     "can_dos": [
+      "plastics-and-rubber-processing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-010-5",
+   "name": "Shelf Code Safari",
+   "summary": "On a family shopping trip the learner turns a food shop into a field site, reading the resin code on twenty packages across four aisles without buying anything extra. Back home the notes become a bar chart of which plastics are most common and which the local program cannot take.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the safari",
+     "do": [
+      "Write down which code number you think will be most common, and why",
+      "Rule a notebook page with columns for product type, code number and plastic name"
+     ]
+    },
+    {
+     "name": "Read the shelves",
+     "do": [
+      "Stay with your adult and pick five packages in each of four aisles",
+      "Read the code on each and write it down exactly, including packages with no code at all",
+      "Put every package back where you found it"
+     ]
+    },
+    {
+     "name": "Chart and share",
+     "do": [
+      "Draw a bar chart of how many packages carried each code",
+      "Color the bars the local program does not recycle",
+      "Show the chart to the family and say whether your guess was right, even if it was not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 10,
+     "can_dos": [
+      "plastics-and-rubber-processing-10-head-1",
+      "plastics-and-rubber-processing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-040-6",
+   "name": "Three Data Sheets Side by Side",
+   "summary": "Compare the maker's data sheets for a polypropylene, an ABS and a nylon and write what each would need before molding.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find one full sheet for each",
+      "Copy the melt flow rate with its test temperature and load, never the number alone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "List shrinkage as a percent",
+      "Write the drying temperature and hours",
+      "Note which one takes up water from the air"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Say why two flow rates measured under different conditions cannot be ranked",
+      "Choose which part would come out smallest from the same mold"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hand a mentor a one-page comparison",
+      "Answer from the sheets when they ask why wet nylon gives trouble"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 40,
+     "can_dos": [
+      "plastics-and-rubber-processing-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-040-8",
+   "name": "Balloon Drawing First Article",
+   "summary": "Inspect the first five parts of a school shop's batch against its drawing and hand over a filled-in first article report.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Number",
+     "do": [
+      "Put a numbered balloon beside every dimension and note on the print",
+      "List the tolerance and the tool you will use for each"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Zero the calipers",
+      "Let parts reach room temperature",
+      "Measure each feature in the same place on all five"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark pass or fail without rounding in the part's favor",
+      "Circle results within a tenth of the tolerance from a limit"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Ask the teacher about any odd reading before you change it",
+      "Hand over the report with the failed balloons on top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 40,
+     "can_dos": [
+      "plastics-and-rubber-processing-40-hands-1",
+      "plastics-and-rubber-processing-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-040-10",
+   "name": "Go and No-Go Slot Gauge",
+   "summary": "Make a card or plastic slot gauge that sorts a batch of washers or tags by thickness faster than calipers can.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Read the allowed thickness from a drawing",
+      "Make the go slot at the upper limit and the no-go slot at the lower limit"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Cut the slots with school scissors and a file or have them printed",
+      "Measure each slot in three places"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Try thirty parts, which must enter go and stop at no-go",
+      "Measure the same thirty with calipers"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count every disagreement",
+      "Show which slot has worn or was cut wrong",
+      "Write when the gauge must be checked again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 40,
+     "can_dos": [
+      "plastics-and-rubber-processing-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-040-11",
+   "name": "Odd Reading Help Log",
+   "summary": "Measure one molded part a day for three weeks and practice asking a clear question whenever the number looks wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Choose one part and one dimension",
+      "Write the drawing limits",
+      "Check the calipers read zero and match a block of known size"
+     ]
+    },
+    {
+     "name": "Daily",
+     "do": [
+      "Take three readings",
+      "Write them all",
+      "Circle any day that differs by more than your usual spread"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "For each circled day write what you expected, what you saw and what you already checked",
+      "Take that note to a mentor before you repeat it"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Plot the days in order",
+      "Explain the cause of two odd readings",
+      "Name one that stayed unsolved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 40,
+     "can_dos": [
+      "plastics-and-rubber-processing-40-heart-1",
+      "plastics-and-rubber-processing-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-070-6",
+   "name": "Cure Curve Reading Clinic",
+   "summary": "Read rheometer curves for three rubber compounds and choose a press time for each from the numbers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Get released moving-die rheometer charts",
+      "Mark minimum torque, maximum torque, scorch time ts2 and t90 on each"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Say which compound is stiffest cured, which risks scorching in a long runner and which loses torque with time as it reverts",
+      "Rank them by how much warning they give"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set a cure time for a thin part from t90",
+      "Explain why a thick part needs extra time for heat to reach its center"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take the picks to a rubber chemist",
+      "Note where hardness or compression set tests would change your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 70,
+     "can_dos": [
+      "plastics-and-rubber-processing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-070-8",
+   "name": "The Defect That Came Back",
+   "summary": "Own one repeat complaint from first evidence to a proven fix that holds for thirty days on every shift.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Pick a fault that has been closed before",
+      "Write what, where, when and how many, and also where it does not happen"
+     ]
+    },
+    {
+     "name": "Contain",
+     "do": [
+      "Agree with quality which stock to hold",
+      "Interview each shift separately",
+      "Line up the dates against resin lots, tools and setups"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Use five whys only where data backs each why",
+      "Have authorized staff turn the fault on and off at the machine while you compare cold parts at a bench"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Change the control plan and training",
+      "Check scrap weekly for thirty days",
+      "Hand over the closed 8D report with the failed ideas left in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 70,
+     "can_dos": [
+      "plastics-and-rubber-processing-70-hands-1",
+      "plastics-and-rubber-processing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-070-9",
+   "name": "Three Families One Comparison",
+   "summary": "Take apart a kitchen's worth of dead goods and explain why each part was thermoplastic, thermoset or rubber.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Choose a bottle, an old pan handle, a jar gasket, a plug body and a shoe sole",
+      "Use only broken, unplugged items"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write how each was shaped and set, whether its scrap can be remelted and what the mold does, cooling the part or heating it",
+      "Put the five in a table"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Pick one part and argue what would fail if it changed family",
+      "Use heat, creep and compression set in the reasoning"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give a coworker the comparison with labels hidden",
+      "Have a mentor check that they place every part correctly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 70,
+     "can_dos": [
+      "plastics-and-rubber-processing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-070-10",
+   "name": "Cross-Shift Problem Handoff",
+   "summary": "Run a daily written handoff on one open quality problem until three shifts work from the same facts.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Fit problem, facts, change made, result and next test onto half a page",
+      "Leave no room for blame"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Write it before leaving",
+      "Speak with the next technician for five minutes",
+      "Read all three entries each morning"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Phone or visit the shift that left a blank",
+      "Agree on one change at a time across shifts"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "After three weeks count repeat tests avoided and entries missed",
+      "Let the off-shift lead judge whether they could take over cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 70,
+     "can_dos": [
+      "plastics-and-rubber-processing-70-heart-1",
+      "plastics-and-rubber-processing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-070-11",
+   "name": "Four-Step Technician Training",
+   "summary": "Train two people on a process they have not run, using a job breakdown and an outside check of what they learned.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Break down",
+     "do": [
+      "List major steps, key points and the reason for each key point from an experienced operator's own words",
+      "Cut any step the learner does not need yet"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Prepare the learner, present, let them try and follow up",
+      "Use cold parts and a switched-off machine only, and leave all live press work to the plant's authorized trainer"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give each learner a cold defect set and a written process change",
+      "Ask them to choose the first check and say why"
+     ]
+    },
+    {
+     "name": "Sign",
+     "do": [
+      "Have a different technician judge them",
+      "Update the skills matrix",
+      "Rewrite the key point both learners missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 70,
+     "can_dos": [
+      "plastics-and-rubber-processing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-080-6",
+   "name": "Eight Runs Two Levels",
+   "summary": "Design a two-level, three-factor experiment for one molded dimension and turn its results into a process window.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick melt temperature, hold pressure and cooling time with levels the maker's sheet allows",
+      "Name the response and its gauge error"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write all eight combinations",
+      "Randomize the run order",
+      "Add center points to look for curvature"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Use trial data from the plant or a published set",
+      "Compute main effects and interactions",
+      "Plot what stays inside tolerance"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Mark the window's edges and the set point",
+      "Tell a senior engineer which conclusion three factors at two levels cannot support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 80,
+     "can_dos": [
+      "plastics-and-rubber-processing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-080-9",
+   "name": "Capability Before the Launch",
+   "summary": "Judge whether a molded dimension is ready for production from its control chart and capability index.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Confirm the gauge study first",
+      "Chart subgroups in time order",
+      "Look for shifts before computing anything"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Find Cp and Cpk",
+      "Explain why a high Cp with a low Cpk points to centering",
+      "Compare with the customer's own requirement"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "For a two-cavity mold plot cavities apart",
+      "Decide between a steel change and a process change"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Recommend launch, launch with checks or hold",
+      "Defend it before the quality manager with the raw data open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 80,
+     "can_dos": [
+      "plastics-and-rubber-processing-80-head-1",
+      "plastics-and-rubber-processing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-080-10",
+   "name": "Technicians on the Title Slide",
+   "summary": "Rebuild a finished project's report so that every idea and trial is credited to the person whose work it was.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Go through trial logs and handoffs",
+      "Write who first noticed, suggested, built or proved each step"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Check with each technician how they want to be named and what the report got wrong",
+      "Correct facts before praise"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give two technicians the part of the talk they know best",
+      "Answer to managers with their names, not \"the team\""
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "File the corrected report",
+      "Ask one contributor in private whether the credit is fair",
+      "Fix what they raise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 80,
+     "can_dos": [
+      "plastics-and-rubber-processing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-080-11",
+   "name": "Failure Modes at the Gate",
+   "summary": "Meet weekly with a cross-shift group to build a process FMEA for one molding line and act on its worst risks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List steps from resin receiving to packing",
+      "Write how each can fail and what the customer would feel"
+     ]
+    },
+    {
+     "name": "Rate",
+     "do": [
+      "Score severity, occurrence and detection from records, using the plant's scale",
+      "Never let a low detection score hide a severe fault"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Give the top three an owner, a date and an error-proofing idea",
+      "Rescore only after evidence arrives"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk a manager from one failure mode to its control plan line and its real check sheet",
+      "Close any break in that chain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 80,
+     "can_dos": [
+      "plastics-and-rubber-processing-80-head-1",
+      "plastics-and-rubber-processing-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-090-6",
+   "name": "Kilowatt-Hours per Kilogram",
+   "summary": "Build an energy baseline for a molding plant and cut the energy used per kilogram of good parts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Pair meter readings with good kilograms shipped, not shots made",
+      "Separate the load that runs when nothing is molded"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Rank dryers, chillers, compressed air, hydraulics and barrel heat",
+      "Ask the crew what is left on between jobs"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Approve one low-cost change, such as idle setback or leak repair",
+      "Have qualified maintenance staff do the work",
+      "Hold part quality limits"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Compare energy against output on a scatter plot before and after",
+      "Report the saving with weather and product mix stated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 90,
+     "can_dos": [
+      "plastics-and-rubber-processing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-090-7",
+   "name": "Bottle Built to Come Back",
+   "summary": "Redesign one bottle and its label on paper so sorting and washing plants can really recycle it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take apart",
+     "do": [
+      "List body, cap, liner, label, glue, ink and pigment by material",
+      "Weigh each part"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Use the current published design-for-recycling guide",
+      "Check sorting by infrared, sink-float separation and label removal"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Remove one harmful feature, such as carbon-black pigment or a full sleeve that hides the body",
+      "Check the bottle still does its job"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Rate old and new for mechanical recycling",
+      "State what chemical recycling could add and its yield and energy limits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 90,
+     "can_dos": [
+      "plastics-and-rubber-processing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-090-8",
+   "name": "Escapes and False Rejects Trial",
+   "summary": "Test a vision inspection station against a known set of good and bad parts before the plant trusts it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Have two skilled inspectors agree on a hidden set",
+      "Include borderline parts, every defect type and normal color variation"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Let the authorized technician run the set three times",
+      "Count escapes and false rejects by defect",
+      "Repeat after a light or lens change"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Weigh what one escape would do to a customer",
+      "Say which defects a person must still judge and who can change the threshold"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Write a daily challenge test with reject samples",
+      "Show management the results beside the seller's claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 90,
+     "can_dos": [
+      "plastics-and-rubber-processing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-090-10",
+   "name": "Scrap Pareto Every Week",
+   "summary": "Lead a weekly scrap review that moves a plant from arguing over totals to removing its largest cause.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Agree what counts as scrap, startup loss and regrind",
+      "Report by weight and cost for each line"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Put causes in order each week",
+      "Pick one",
+      "Let the shift that runs it speak first"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Assign one test and one owner",
+      "Refuse a second project until the first has a result",
+      "Log changes that failed"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show a season of charts with the cause that dropped",
+      "Confirm with quality that the loss did not simply become customer returns"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 90,
+     "can_dos": [
+      "plastics-and-rubber-processing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-6",
+   "name": "Viscosity Model to Plant Choice",
+   "summary": "Use a fitted viscosity model to decide whether a product should move to a new resin, press size or gate design.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Fit",
+     "do": [
+      "Get capillary data at three temperatures",
+      "Correct it for entrance loss and shear rate",
+      "Fit a Cross-WLF model and show the misfit"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Simulate fill pressure and shear at the gate",
+      "Run the worst lot and the coldest melt as well as the normal case"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare one prediction with a pressure trace from the plant",
+      "Explain the gap by physics before you tune anything"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Turn the result into a recommendation with cost, scrap and risk",
+      "Defend it to process and finance leaders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-7",
+   "name": "Stop Authority Review",
+   "summary": "Find out whether people in your plants truly can stop a machine for safety, and fix what discourages them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Compare stops, near misses and output pressure across shifts",
+      "Treat a line with no reports as a question, not a success"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Arrange private talks led by someone outside the reporting line",
+      "Ask what happened to the last person who stopped a job"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Remove one bonus or target that rewards running through a hazard",
+      "Tell every shift in person why"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Track reports, response time and guard-bypass findings for a quarter",
+      "Have a safety professional audit the result and publish it inside"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-heart-1",
+      "plastics-and-rubber-processing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-8",
+   "name": "Polymer Study Fit to Publish",
+   "summary": "Lead an original processing study from an open question to a manuscript another laboratory could repeat.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Review the journals on one narrow gap, such as property loss over repeated extrusion of mixed-source polypropylene",
+      "State a testable claim"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Preregister runs, lots and tests inside the group",
+      "Include virgin controls",
+      "Keep hazardous lab work under trained staff"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Report molecular weight or melt flow beside tensile and impact results",
+      "Show uncertainty and the runs that failed"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Get a hard internal review from outside the project",
+      "Send the manuscript and data to a peer-reviewed journal",
+      "Answer each reviewer point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-head-1",
+      "plastics-and-rubber-processing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-9",
+   "name": "Next Process Leader Year",
+   "summary": "Prepare one engineer and one technician to lead a line by giving them real decisions and fading your help.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Watch each through one live problem under the plant's rules",
+      "Name gaps in science, method and people skills"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Assign tooling, material, quality and cost work in turn",
+      "Have them lead a review while you sit silent"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Meet every two weeks over their own data",
+      "Ask what evidence would change their mind",
+      "Let small errors stand long enough to teach"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hand over one line for a quarter",
+      "Judge scrap, safety reports and the crew's view",
+      "Record what they now decide without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-10",
+   "name": "Five-Year Resin Strategy",
+   "summary": "Write and defend a five-year material strategy that faces supply, recycled content, substance rules and worker exposure together.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List every resin family by weight, margin, supplier and end of life",
+      "Flag flame retardants, plasticizers and additives under legal review"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Model keep, substitute, reduce and redesign for the top five",
+      "Use low, middle and high supply cases"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Set targets with a baseline year and method",
+      "State one claim you will not make and one product you would stop selling"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to operations, safety and an outside polymer scientist",
+      "Publish the changes their questions forced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-head-1",
+      "plastics-and-rubber-processing-100-hands-1",
+      "plastics-and-rubber-processing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-plastics-and-rubber-processing-100-11",
+   "name": "Referee a Recycling Breakthrough",
+   "summary": "Write a fair technical review of a published chemical recycling claim for people who must decide about it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take the full paper or patent",
+      "Draw its mass balance from bale to usable polymer",
+      "Mark material burned for heat or lost as char"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check feedstock purity, scale, run hours and energy basis",
+      "Ask whether the product replaced new resin or became fuel"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Compare it with mechanical recycling on the same functional unit",
+      "Say what would be a real advance even with the limits"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Write one page free of slogans",
+      "Have the authors' critics and supporters check your facts",
+      "Correct errors in public"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "plastics-and-rubber-processing",
+     "rung": 100,
+     "can_dos": [
+      "plastics-and-rubber-processing-100-head-1",
+      "plastics-and-rubber-processing-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

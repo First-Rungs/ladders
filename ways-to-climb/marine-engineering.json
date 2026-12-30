@@ -1,0 +1,614 @@
+{
+ "ladder": "marine-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-marine-engineering-010-7",
+   "name": "Raise the Clay Wreck",
+   "summary": "Turn a sinking ball of clay into a loaded boat through ten recorded versions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start sunk",
+     "do": [
+      "Drop a golf-ball-size lump of modeling clay in a clear tub",
+      "Pinch the same lump into a bowl",
+      "Float it"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Alter wall height, wall thickness or width each time",
+      "Draw the cross-section",
+      "Write how many marbles it held and how it failed"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Line up the ten drawings",
+      "Circle the change that helped most and the one that hurt",
+      "Have someone check the count on your best boat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 10,
+     "can_dos": [
+      "marine-engineering-10-hands-1",
+      "marine-engineering-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-010-8",
+   "name": "Overflow Can Proof",
+   "summary": "Catch the water a floating boat pushes aside and show that it weighs the same as the boat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Cut a spout-shaped notch in a paper cup or use a can with a spout",
+      "Fill it until it just stops dripping",
+      "Put a dry, weighed cup underneath"
+     ]
+    },
+    {
+     "name": "Float",
+     "do": [
+      "Lower a small loaded boat in slowly",
+      "Catch every drop",
+      "Weigh the water and then the dried boat on a kitchen scale"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat with a heavier load",
+      "Write both pairs of weights",
+      "Explain to a mentor why the boat sat lower the second time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 10,
+     "can_dos": [
+      "marine-engineering-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-6",
+   "name": "Owner's Requirements to Costed Concept",
+   "summary": "Lead a team from one page of owner's needs to a costed ship concept that outside reviewers accept.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Challenge the brief",
+     "do": [
+      "Separate what the owner needs from what they asked for",
+      "Study routes, sea states, ports and crew",
+      "Agree on three measures of success"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Explore a range of dimensions before you pick",
+      "Carry structures, powering, seakeeping, maneuvering and emissions together",
+      "Hold margins openly and cost three finalists"
+     ]
+    },
+    {
+     "name": "Face review",
+     "do": [
+      "Give the package to class or industry reviewers",
+      "Answer every comment in a log",
+      "Brief the owner on the three risks that could sink the business case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-hands-1",
+      "marine-engineering-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-7",
+   "name": "Thesis on an Open Question",
+   "summary": "Carry out original research in naval architecture or marine engineering and defend it before experts.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Map what has been measured and what has only been assumed",
+      "Write a question that a result could answer no to",
+      "Get a supervisor or peer panel to attack it"
+     ]
+    },
+    {
+     "name": "Do the work",
+     "do": [
+      "Write the method before the main runs",
+      "Quantify uncertainty",
+      "Test against data you didn't use for tuning",
+      "Archive inputs so someone can repeat it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Submit to a journal or thesis committee",
+      "Answer the hardest reviewer in full",
+      "State plainly what the work doesn't show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-8",
+   "name": "When the Optimizer Lies",
+   "summary": "Build the checks your team must pass before any optimized, simulated or AI-generated design leaves the office.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect failures",
+     "do": [
+      "Gather cases where a tool exploited a gap, such as an optimizer that thinned a hull until wave load cases it never saw would break it",
+      "Note which check would have caught each"
+     ]
+    },
+    {
+     "name": "Write the gates",
+     "do": [
+      "Require units, limits, hand estimates, independent models and a named human for each result",
+      "Define where a learned model is outside its training range"
+     ]
+    },
+    {
+     "name": "Test the gates",
+     "do": [
+      "Hide five flaws in a sample package",
+      "Have the team review it",
+      "Fix the gates that let one through and publish the catch rate inside the firm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-9",
+   "name": "Refuse to Sign",
+   "summary": "Set and keep a personal sign-off practice that puts the crew's lives ahead of delivery dates.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define it",
+     "do": [
+      "Write what you must see before signing, including lightship evidence, open class comments and operating limits",
+      "Share it with managers before a crisis"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "At each approval, name the person who would be hurt if you are wrong",
+      "Ask one engineer to argue against release",
+      "Record a refusal and what would change it"
+     ]
+    },
+    {
+     "name": "Account for it",
+     "do": [
+      "Review your signed designs in service every year",
+      "Read incident and crew reports",
+      "Correct a past approval in writing when evidence turns against it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-11",
+   "name": "Seminar for the Next Designers",
+   "summary": "Create and teach an advanced seminar that takes graduate students through one ship's hardest decisions.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the case",
+     "do": [
+      "Get permission to use a real design",
+      "Assemble requirements, rejected options, test data and trial results",
+      "Include a decision you now think was wrong"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students commit to a choice before they see the outcome",
+      "Make them combine stability, structure, power and emissions",
+      "Bring in an operator to question them"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Grade by the quality of reasoning and checks",
+      "Publish the case with data for other schools",
+      "Revise it from a peer's trial teaching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-head-1",
+      "marine-engineering-100-head-2",
+      "marine-engineering-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-000-11",
+   "name": "Blue Tape Pond",
+   "summary": "You practice stopping at a line of blue tape on the floor, the way you will stop near real water.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the pond",
+     "do": [
+      "Stick a big ring of blue tape on a dry floor and put a soft toy inside",
+      "Say the rule in five words, \"Stop. Hand. Then we go\""
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Walk and freeze",
+     "do": [
+      "Walk up to the tape and freeze with your toes behind it",
+      "Reach for a grown-up's hand before one foot goes over"
+     ]
+    },
+    {
+     "name": "Try the tricky one",
+     "do": [
+      "See a ball roll into the pond and stay out",
+      "Call \"Help, please!\" and let the grown-up fetch it"
+     ]
+    },
+    {
+     "name": "Do it again tomorrow",
+     "do": [
+      "Play it a few times a week",
+      "Show a grandparent where your feet stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 0,
+     "can_dos": [
+      "marine-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-000-12",
+   "name": "Cork Dance, Stone Dance",
+   "summary": "You use your whole body to be things that float and things that sink, and guess which one comes next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn two dances",
+     "do": [
+      "Bob on your toes like a cork on top of the water",
+      "Curl down slowly to the floor like a stone"
+     ]
+    },
+    {
+     "name": "Listen and choose",
+     "do": [
+      "Hear a grown-up call \"stick\", \"rock\", \"rubber duck\" or \"spoon\"",
+      "Do the dance you think is right"
+     ]
+    },
+    {
+     "name": "Trade jobs",
+     "do": [
+      "Call the names while the grown-ups dance",
+      "Laugh and argue about a hard one, such as an apple"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Tell which two things you were surprised by",
+      "Show the apple's dance, because an apple floats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 0,
+     "can_dos": [
+      "marine-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-000-13",
+   "name": "Boat Shelf at the Library",
+   "summary": "You visit the library with a grown-up and hunt for five boats in picture books, each doing a different job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the shelf",
+     "do": [
+      "Ask the librarian for books about boats",
+      "Carry two to a cozy spot"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Look for a boat that pulls, one that carries people, one that fishes, one with sails and one that dives",
+      "Hold up a finger for each"
+     ]
+    },
+    {
+     "name": "Wonder",
+     "do": [
+      "Point to the water in the picture and to the part of the boat under it",
+      "Guess what would happen if the boat had a hole"
+     ]
+    },
+    {
+     "name": "Take one home",
+     "do": [
+      "Choose the book with your favorite boat",
+      "Tell someone at home what that boat does all day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 0,
+     "can_dos": [
+      "marine-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-000-14",
+   "name": "Bottle Sea With a Glued Lid",
+   "summary": "You tip a big sealed bottle and watch which thing rides on top and which thing drops, with no splashing at all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill and seal",
+     "do": [
+      "Put water, a large cork and a large smooth stone in a clear plastic bottle",
+      "Glue the lid, tape over it and check it for leaks each time it comes out"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Guess first",
+     "do": [
+      "Point to the thing that will stay up",
+      "Point to the thing that will go down"
+     ]
+    },
+    {
+     "name": "Tip it",
+     "do": [
+      "Turn the bottle on its side and upside down",
+      "Watch the cork climb back to the top each time"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Say \"float\" and \"sink\" as you point",
+      "Hand the bottle back to a grown-up when you are done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 0,
+     "can_dos": [
+      "marine-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-000-15",
+   "name": "Sock Tug Pulls the Barge",
+   "summary": "You make a tugboat from a stuffed sock and a barge from a shoebox and move cargo across a dry rug harbor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the boats",
+     "do": [
+      "Stuff a big sock for the tug and draw a face on it",
+      "Tie on a short ribbon no longer than your arm, with a grown-up keeping hold of the game"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Load up",
+     "do": [
+      "Put one teddy in the shoebox barge, then two",
+      "Give it a push each time and feel it get heavier"
+     ]
+    },
+    {
+     "name": "Tow",
+     "do": [
+      "Pull slowly from the couch dock to the chair dock",
+      "Say \"toot\" before you turn"
+     ]
+    },
+    {
+     "name": "Sink or float story",
+     "do": [
+      "Tell what could happen if ten teddies climbed on",
+      "Take some off until you say the barge is happy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 0,
+     "can_dos": [
+      "marine-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-010-10",
+   "name": "Samuel Plimsoll's Painted Line",
+   "summary": "You make a card ship with a load line on its side and tell the story of the man who fought to have that line painted on real ships.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the fight",
+     "do": [
+      "Read how Samuel Plimsoll spoke up in Parliament in the 1870s about overloaded \"coffin ships\"",
+      "Find out why some owners were against him"
+     ]
+    },
+    {
+     "name": "Draw the mark",
+     "do": [
+      "Copy the circle with a line through it on a card hull",
+      "Add the ladder of lines for summer, winter, tropical and fresh water from a picture of a real ship"
+     ]
+    },
+    {
+     "name": "Solve why they differ",
+     "do": [
+      "Slide the hull behind a strip of blue paper to show it lower in fresh water than in the sea",
+      "Explain that fresh water weighs less, so the ship must push more aside"
+     ]
+    },
+    {
+     "name": "Judge a loading",
+     "do": [
+      "Have someone set the water strip above or below the mark",
+      "Say \"sail\" or \"unload\" and give the reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 10,
+     "can_dos": [
+      "marine-engineering-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-marine-engineering-100-12",
+   "name": "Twenty-Five Year Carbon Ledger",
+   "summary": "You set out the emissions and costs of three versions of your ship design from steel to scrapyard and tell an owner which risks they are buying.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Bound it",
+     "do": [
+      "Count building steel, fuel from well to wake, refits and recycling",
+      "State the trading route, speed and days at sea behind every figure"
+     ]
+    },
+    {
+     "name": "Run three ships",
+     "do": [
+      "Compare a slower conventional hull, one ready for a later fuel and one built for a new fuel now",
+      "Carry weight, stability, tank space and range through each design"
+     ]
+    },
+    {
+     "name": "Shake the numbers",
+     "do": [
+      "Vary fuel price, carbon rules and fuel supply",
+      "Find which assumption flips the ranking"
+     ]
+    },
+    {
+     "name": "Face the owner",
+     "do": [
+      "Present the choice with the current carbon intensity rules and the main safety risk of each",
+      "Have an outside expert try to overturn the recommendation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "marine-engineering",
+     "rung": 100,
+     "can_dos": [
+      "marine-engineering-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

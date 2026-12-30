@@ -1,0 +1,506 @@
+{
+ "ladder": "snowboarding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-snowboarding-blue-runs-1",
+   "name": "How a Board Turns",
+   "summary": "The learner uses a skateboard deck or a stiff board on carpet and a shoe-box model to work out how shifting weight and twisting the board start a turn, then makes a short explainer with drawings. At the end there is an explainer a newer rider can follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch first",
+     "do": [
+      "Watch riders turning on a ski day, or study photos in a library book about snowboarding, and note what their knees, hips and shoulders do",
+      "Write down when they start the turn: weight moving, front foot twisting or both"
+     ]
+    },
+    {
+     "name": "Model it",
+     "do": [
+      "Bend a shoe-box lid gently, twisting the front and back in opposite directions, and see how the edge changes along its length",
+      "Stand on a board on carpet, no wheels, and show heel-side and toe-side weight shifts"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw a one-page guide: weight shift and twist for a heel-side turn and a toe-side turn",
+      "Teach it to a parent and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "blue-runs",
+     "can_dos": [
+      "snowboarding-3-head-1"
+     ]
+    },
+    {
+     "ladder": "snowboarding-field",
+     "rung": 20,
+     "can_dos": [
+      "snowboarding-field-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-8",
+   "name": "The Uphill Rider Yields",
+   "summary": "Act out who has the right of way on a slope with toy riders on a pillow hill, then point it out on real snow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the hill",
+     "do": [
+      "Drape a white sheet over pillows",
+      "Set four toy riders at different heights",
+      "Put one sitting low down"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play it out",
+     "do": [
+      "Slide the top rider toward the one below",
+      "Say who has to move and why",
+      "Try it with a rider starting off again who must look uphill first"
+     ]
+    },
+    {
+     "name": "Spot it for real",
+     "do": [
+      "Stand with a parent well off to the side of a beginner slope, away from where riders slide to a stop",
+      "Point to one rider giving way",
+      "Say the rule in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-10",
+   "name": "Three Clues to Your Front Foot",
+   "summary": "You collect clues on carpet about whether you ride regular or goofy, and take the answer to your first lesson.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Know the words",
+     "do": [
+      "Regular means left foot in front and goofy means right foot in front",
+      "Draw a board with each one"
+     ]
+    },
+    {
+     "name": "Gather clues",
+     "do": [
+      "Stand feet together and step forward ten times without thinking",
+      "Kick a soft ball and note which foot you balance on"
+     ]
+    },
+    {
+     "name": "Try both stances",
+     "do": [
+      "Stand sideways on a tape line with the left foot first, then the right",
+      "Say which feels steadier with bent knees"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark each clue L or R",
+      "Tell your family your best guess and that the instructor may change it on snow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-11",
+   "name": "Cardboard Board, Nose to Tail",
+   "summary": "You build a life-size snowboard from a big box and label every part you will hear about at the rental counter.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cut it out",
+     "do": [
+      "Cut a board shape about as tall as the learner's chin",
+      "Trim the corners round"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Add the bindings",
+     "do": [
+      "Make a highback, an ankle strap and a toe strap from card strips",
+      "Turn both toes slightly outward like a duck"
+     ]
+    },
+    {
+     "name": "Name it",
+     "do": [
+      "Label nose, tail, heel edge, toe edge, base and top sheet",
+      "Draw where the stomp pad and leash go if the board has them"
+     ]
+    },
+    {
+     "name": "Be the teacher",
+     "do": [
+      "Close your eyes while a family member points",
+      "Find heel edge and toe edge without looking at the labels"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-12",
+   "name": "Heel Statue, Toe Statue",
+   "summary": "You practice the two edge positions as still statues on a rug, with no board, so your body knows them before the snow does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark your feet",
+     "do": [
+      "Tape two foot shapes a little wider than your hips",
+      "Clear the furniture and wear bare feet"
+     ]
+    },
+    {
+     "name": "Learn heel side",
+     "do": [
+      "Bend the knees as if sitting on a tall stool and lift the toes",
+      "Look where your front shoulder points"
+     ]
+    },
+    {
+     "name": "Learn toe side",
+     "do": [
+      "Press the shins forward and lift the heels a little",
+      "Keep the chest up instead of folding at the waist"
+     ]
+    },
+    {
+     "name": "Play freeze",
+     "do": [
+      "Have a grown-up call heel or toe for one minute a day",
+      "Hold each for a slow five and say which edge would be in the snow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-head-1",
+      "snowboarding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-13",
+   "name": "Rental Counter Rehearsal",
+   "summary": "You prepare the facts a rental shop needs and act out getting boots that fit before anyone stands in a real line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather facts",
+     "do": [
+      "Write height, weight, shoe size, front foot and that this is your first day",
+      "Put wrist guards and helmet on the list"
+     ]
+    },
+    {
+     "name": "Play the shop",
+     "do": [
+      "Have one person be the clerk and ask in a hurry",
+      "Answer from your card"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check the fit in words",
+     "do": [
+      "Toes brush the front and ease back when the knees bend",
+      "The heel stays down and nothing pinches"
+     ]
+    },
+    {
+     "name": "Speak up",
+     "do": [
+      "Practice \"my heel lifts\" and \"please check my stance\"",
+      "Hand the finished card to the parent who will be there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-head-1",
+      "snowboarding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-first-day-14",
+   "name": "Grandpa Fell Nineteen Times",
+   "summary": "You interview someone in the family about learning a sliding or balancing sport and make a small book about their falls.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose a relative or family friend with a parent",
+      "Find out where they fell, how it felt and what made them get up"
+     ]
+    },
+    {
+     "name": "Draw the falls",
+     "do": [
+      "Make one page per good story",
+      "Add a page that shows landing on the seat or forearms with the hands closed, not on stretched-out hands"
+     ]
+    },
+    {
+     "name": "Find the lesson",
+     "do": [
+      "Ask what they wore wrong for the cold",
+      "Write one tip they wish they had known"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Share the book with them",
+      "Choose the line you will say to yourself after your own first fall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "first-day",
+     "can_dos": [
+      "snowboarding-1-heart-1",
+      "snowboarding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-blue-runs-9",
+   "name": "Paper Sidecut Radius",
+   "summary": "You cut a model board from stiff card and measure the circle hidden in its edge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw it",
+     "do": [
+      "Mark a board 30 centimeters long that is narrower at the waist than at the tips",
+      "Cut it out with one smooth curve on each side"
+     ]
+    },
+    {
+     "name": "Find the depth",
+     "do": [
+      "Lay a ruler from the widest point at the nose to the widest at the tail",
+      "Measure the gap at the waist"
+     ]
+    },
+    {
+     "name": "Do the sum",
+     "do": [
+      "Square the ruler length between those points and divide by eight times the gap",
+      "Compare with a maker's listed sidecut radius for a real board"
+     ]
+    },
+    {
+     "name": "Tip and bend",
+     "do": [
+      "Tilt the model on its edge and press the middle down until the whole edge touches",
+      "Explain why more tilt makes a tighter turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "blue-runs",
+     "can_dos": [
+      "snowboarding-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-blue-runs-10",
+   "name": "Where This Blue Goes Flat",
+   "summary": "You draw a side view of one blue run and mark the flats where a snowboarder loses speed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose a run",
+     "do": [
+      "Use a trail map and a topographic map of a ski area you may visit",
+      "Find the top and bottom elevations and the length"
+     ]
+    },
+    {
+     "name": "Plot it",
+     "do": [
+      "Mark distance and height every time a contour line crosses the run",
+      "Join the points into a profile"
+     ]
+    },
+    {
+     "name": "Read the slope",
+     "do": [
+      "Divide the drop by the horizontal distance for each section to get a percent grade",
+      "Shade the steepest part and every part close to level"
+     ]
+    },
+    {
+     "name": "Plan speed",
+     "do": [
+      "Mark where to let the board run and where a flat needs a straight, flat base",
+      "Show it to the person you ride with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "blue-runs",
+     "can_dos": [
+      "snowboarding-3-head-2",
+      "snowboarding-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-blue-runs-11",
+   "name": "Skid or Carve by Frame",
+   "summary": "You code twenty recorded turns as skidded, partly carved or carved by looking at the track, the spray and the board.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "A carve leaves a thin line and the tail follows the nose",
+      "A skid throws snow sideways and leaves a wide smear"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "With a parent's help, choose footage of riders on groomed snow",
+      "Pause each turn at the start, middle and end"
+     ]
+    },
+    {
+     "name": "Test yourself",
+     "do": [
+      "Recode the same twenty a week later without your notes",
+      "Aim to agree with yourself on at least sixteen"
+     ]
+    },
+    {
+     "name": "Teach the cause",
+     "do": [
+      "Show one clear example of each",
+      "Explain how edge angle and patience at the top of the turn changed the track"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "blue-runs",
+     "can_dos": [
+      "snowboarding-3-head-1",
+      "snowboarding-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-snowboarding-blue-runs-12",
+   "name": "Regroup Points for Slow and Fast",
+   "summary": "You plan the meeting spots for a mixed group on a real trail map, so the slowest rider is never lost at a junction.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map the choices",
+     "do": [
+      "Trace three blue runs from a printed trail map",
+      "Circle every place where trails split or merge"
+     ]
+    },
+    {
+     "name": "Place the stops",
+     "do": [
+      "Put a dot at the side, above the split and in clear view from up the hill",
+      "Reject any spot below a roll or on a landing"
+     ]
+    },
+    {
+     "name": "Write the rules",
+     "do": [
+      "Name who goes first and who goes last",
+      "Decide that nobody leaves until the last rider has arrived and rested"
+     ]
+    },
+    {
+     "name": "Try a story",
+     "do": [
+      "Read out a lost-rider case with a dead phone",
+      "Have each person point to where they would wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "snowboarding",
+     "rung": "blue-runs",
+     "can_dos": [
+      "snowboarding-3-heart-1",
+      "snowboarding-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

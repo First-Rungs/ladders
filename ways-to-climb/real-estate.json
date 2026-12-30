@@ -1,0 +1,2355 @@
+{
+ "ladder": "real-estate",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-real-estate-010-5",
+   "name": "Describe It With Respect",
+   "summary": "The learner writes about a home and area without judging who lives there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and write",
+     "do": [
+      "Use your own home or a pretend one",
+      "Describe size, light, transport and places nearby"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Remove words that judge people",
+      "Ask a reader if it feels fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-heart-1",
+      "real-estate-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-1",
+   "name": "Grand Tour of Our Home",
+   "summary": "The learner becomes the tour guide of their own home and leads a relative or a favorite toy from room to room, naming each one and saying what it is for. It ends with a picture map of the tour stops.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice the tour",
+     "do": [
+      "Walk through your home with your grown-up and say the name of each room",
+      "In each room, say one thing people do there",
+      "Choose the order for your tour, starting at the front door"
+     ]
+    },
+    {
+     "name": "Lead the tour",
+     "do": [
+      "Invite a guest, such as a grandparent, a neighbor or a family friend",
+      "Lead them to each room and tell them its name and what it is for",
+      "Draw a picture map of your tour stops and give it to your guest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-2",
+   "name": "A Letter to My House",
+   "summary": "The learner makes a drawing, puts it in an envelope and writes their own address on the front, with help where needed. They post it with a grown-up and wait for it to come back through their own door.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the envelope",
+     "do": [
+      "With your grown-up beside you, find your house or flat number on the door and your street name on a sign",
+      "Copy or write your address on a practice sheet, one line at a time",
+      "Write it on the envelope and put your drawing inside"
+     ]
+    },
+    {
+     "name": "Post it and catch it",
+     "do": [
+      "Walk to a postbox with your grown-up and post the letter yourself",
+      "Watch for the letter each day",
+      "When it arrives, read your address out loud from the envelope"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-3",
+   "name": "Keeper of One Spot",
+   "summary": "For one season the learner is in charge of keeping one small part of the home tidy, such as the shoe rack, a bookshelf or the toy corner. It ends with a chart of tidy days and before-and-after pictures the learner drew or took.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "The learner chooses one small spot that the whole family uses",
+      "Tidy it together once so the learner can see what finished looks like",
+      "The learner draws or photographs the tidy spot as the picture to match"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Check your spot every day at the same time and put things back where they go",
+      "Tick a chart on each day it matches the picture",
+      "Tell a grown-up if something is broken or does not have a place"
+     ]
+    },
+    {
+     "name": "Show the difference",
+     "do": [
+      "At the end of the season, show the family your chart",
+      "Say how looking after your spot helps look after the whole home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-4",
+   "name": "Address by Heart",
+   "summary": "The learner learns to say their full address from memory, a bit at a time, and learns who it is fine to tell it to. It ends with the learner saying it clearly to a trusted adult outside the household, on three different days.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it in pieces",
+     "do": [
+      "Say your house or flat number and your street name until you know them",
+      "Add the name of your town or city",
+      "Make up a clapping rhythm or a tune that helps you remember the whole thing"
+     ]
+    },
+    {
+     "name": "Know who to tell",
+     "do": [
+      "Talk about who is safe to tell your address to, such as a teacher, a police officer or a family friend your grown-up names",
+      "Talk about why you do not tell it to people you do not know"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Say it for real",
+     "do": [
+      "Say your whole address to your grown-up on three different days without help",
+      "Say it to a trusted adult outside your household, such as a grandparent, when your grown-up asks you to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-5",
+   "name": "Guest Ready Crew",
+   "summary": "Before a visitor comes to stay or to eat, the learner helps get the home ready for them. They tidy the rooms the guest will use and make picture labels for the doors so the guest can find everything.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tidy for the guest",
+     "do": [
+      "Ask your grown-up which rooms the guest will use",
+      "Pick up and put away everything on the floor in those rooms",
+      "Do one extra job your grown-up gives you, such as wiping the table with a damp cloth or lining up the shoes"
+     ]
+    },
+    {
+     "name": "Label and welcome",
+     "do": [
+      "Draw a picture label for each room the guest will use, showing what the room is for",
+      "Stick the labels on the doors at a height the guest can see",
+      "When the guest arrives, show them each room and tell them its name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-heart-1",
+      "real-estate-00-head-1"
+     ]
+    },
+    {
+     "ladder": "hospitality-management",
+     "rung": 10,
+     "can_dos": [
+      "hospitality-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-010-1",
+   "name": "Neighborhood Walk and Map",
+   "summary": "The learner walks the streets around home with a grown-up, noting everything a family might use, and turns the notes into a hand-drawn map with a key. It ends with the learner using the map to tell someone what the neighborhood offers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk and note",
+     "do": [
+      "Plan a loop of streets around your home with your grown-up",
+      "Walk it together and note every school, park, bus or train stop, shop and other useful place",
+      "Sketch the shape of the streets as you go"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw the streets on a large sheet with your home marked",
+      "Add a symbol for each place you found and a key that explains the symbols",
+      "Check the map against your notes and fix anything in the wrong place"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Show the map to someone and explain what the neighborhood offers a family",
+      "Name one thing a family might wish was closer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-hands-1",
+      "real-estate-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "urban-and-regional-planning",
+     "rung": 5,
+     "can_dos": [
+      "urban-and-regional-planning-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-010-2",
+   "name": "Pace It and Plan It",
+   "summary": "The learner learns to draw a floor plan in steps: one room, then one floor, then the whole home, measured in their own paces. It ends with a labeled floor plan that a visitor could use to find any room.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan one room",
+     "do": [
+      "Pace out the length and width of your bedroom and write the numbers down",
+      "Draw the room on squared paper, one square for each pace",
+      "Mark the door and the windows"
+     ]
+    },
+    {
+     "name": "Plan the whole home",
+     "do": [
+      "Pace out every other room and the hallways",
+      "Draw them joined together the way they really connect",
+      "Label each room and mark all the doors"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Hand the plan to someone and ask them to find a room you name, using only the plan",
+      "Fix anything that confused them",
+      "Explain what your plan shows and what it leaves out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "floor-plan-drawing",
+     "rung": "room-maps",
+     "can_dos": [
+      "floor-plan-drawing-1-hands-1",
+      "floor-plan-drawing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-010-3",
+   "name": "Who Pays for What",
+   "summary": "In one weekend the learner finds out how renting and owning a home differ by asking adults they know, then turns the answers into a card game. Each card names a cost, such as a broken boiler or the monthly payment, and players decide who pays when you rent and who pays when you own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and sort",
+     "do": [
+      "Ask an adult you know who rents their home what they pay for and what the landlord pays for",
+      "Ask an adult you know who owns their home the same question",
+      "Make a two-column chart of the costs, without writing down anyone's amounts"
+     ]
+    },
+    {
+     "name": "Make and run the game",
+     "do": [
+      "Write one cost on each of twelve cards, with the answer for renting and for owning on the back",
+      "Play the game with your family and talk through any card you disagree on",
+      "At the end, explain renting and owning in your own words and who pays for what in each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-010-4",
+   "name": "Welcome to the Neighborhood Guide",
+   "summary": "The learner writes a one-page guide for a family who has just moved in nearby. It covers where the schools, parks, transit stops and shops are and one good thing about each, written kindly about every street and home it mentions, and it is given to a real new neighbor.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List and write",
+     "do": [
+      "List the schools, parks, transit stops, shops and other places a new family would want to know about",
+      "Write one helpful sentence about each",
+      "Add a small sketch map"
+     ]
+    },
+    {
+     "name": "Check the words",
+     "do": [
+      "Read the guide and take out anything that judges a street, a home or the people who live there",
+      "Ask a grown-up to read it and say how it would feel to someone living in each place you mention",
+      "Rewrite it neatly"
+     ]
+    },
+    {
+     "name": "Give it away",
+     "do": [
+      "With your parent beside you, give the guide to a family who is new to the area at their door, staying on the doorstep, or leave copies where newcomers will find them, with permission",
+      "Tell a mentor how you described the different kinds of homes in your area and why you chose those words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-hands-2",
+      "real-estate-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-1",
+   "name": "Mortgage Words and Numbers",
+   "summary": "The learner learns what a down payment, a mortgage and interest are, and works one made-up example by hand with round numbers. They then add taxes, insurance and utilities to build a full monthly housing cost sheet and explain it to an adult.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the terms",
+     "do": [
+      "Read about down payments, mortgages and interest in a library book on money",
+      "Write each term in your own words with a one-line example",
+      "Ask a parent to check your meanings"
+     ]
+    },
+    {
+     "name": "Work a made-up loan",
+     "do": [
+      "Invent a home with a round price and work out a down payment as a share of it",
+      "Work out how much is left to borrow",
+      "Work out one year of simple interest on the loan and see how the rate changes the answer"
+     ]
+    },
+    {
+     "name": "Build the cost sheet",
+     "do": [
+      "Ask a parent what other costs come with a home every month, such as taxes, insurance and utilities",
+      "Add made-up amounts for each to your example and total the month",
+      "Explain the sheet line by line to an adult and say which costs a buyer might forget"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-2",
+   "name": "Three Homes Compared",
+   "summary": "In one weekend the learner picks three homes for sale from a local property paper, or from public listings viewed with a parent, and compares them like an analyst. They build a table of price, size, price per square foot and location, and recommend one for a made-up family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the listings",
+     "do": [
+      "With a parent, find three homes for sale in your area with the price and size shown, just reading the listings and never contacting the sellers or agents",
+      "Write down the price, the size and the number of rooms for each",
+      "Mark each one on a map and note what is nearby"
+     ]
+    },
+    {
+     "name": "Do the numbers",
+     "do": [
+      "Divide price by size to get the price per square foot or square meter for each home",
+      "Put all the numbers in one table",
+      "Check your sums a second time"
+     ]
+    },
+    {
+     "name": "Recommend one",
+     "do": [
+      "Invent a family with a budget and three needs",
+      "Choose the home that fits them best and write three reasons from your table",
+      "Present your pick to your own family and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-3",
+   "name": "Neighborhood Fact Sheet",
+   "summary": "The learner gathers public facts about one neighborhood, such as how many people live there, its parks and schools, its transit and the age of its buildings, and turns them into a one-page fact sheet. Every line is a fact with a source, and none of it judges the people who live there.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the data",
+     "do": [
+      "Choose a neighborhood and mark its edges on a map",
+      "Ask a librarian where to find public facts about it, such as census figures, local government reports and transit maps",
+      "Collect at least six facts and note where each came from"
+     ]
+    },
+    {
+     "name": "Summarize it fairly",
+     "do": [
+      "Write each fact as a plain sentence with its number",
+      "Cross out any word that gives an opinion of the people who live there, and keep to what the data shows",
+      "Add one small chart"
+     ]
+    },
+    {
+     "name": "Publish the sheet",
+     "do": [
+      "Lay it out on one page with the sources at the bottom",
+      "Give it to a mentor and explain what the data can and cannot tell you about living there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-hands-2",
+      "real-estate-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-5",
+   "name": "Home Cost Watch",
+   "summary": "For one season the learner keeps track of what it costs to run the family's home each month, using whichever bills the parent chooses to share. It ends with a chart of the monthly housing costs and the learner explaining which parts stay fixed and which change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree what to track",
+     "do": [
+      "Choose which housing costs to share with the learner, such as electricity, water and heating, and whether to show real amounts or rounded ones",
+      "Explain which costs you are leaving out and why"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record each month",
+     "do": [
+      "Make a table with a column for each cost and a row for each month",
+      "Fill in the row when the bills arrive",
+      "Note anything that might explain a change, such as cold weather or guests"
+     ]
+    },
+    {
+     "name": "Chart and explain",
+     "do": [
+      "Draw a chart of the season",
+      "Explain to the family which costs stayed the same and which moved",
+      "Explain where rent or a mortgage payment, taxes and insurance would sit beside these costs in a full monthly housing budget"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-000-6",
+   "name": "Shoebox Home With Five Rooms",
+   "summary": "Build a little home from shoeboxes and tell what happens in each room as a toy family spends a day there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put five open boxes side by side, and pick toy people, blocks and lids too big to fit in a toilet paper tube",
+      "Let your learner choose which is the kitchen, bathroom, bedroom, living room and hall"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Furnish",
+     "do": [
+      "With a grown-up beside you, use a folded cloth for a bed, a block for a stove and a lid for a bathtub",
+      "Put each in the room where it belongs"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "With a grown-up beside you, move the toy family from breakfast to bedtime",
+      "Say the room's name and what it is for",
+      "Put everything away in its own room at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 0,
+     "can_dos": [
+      "real-estate-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-010-6",
+   "name": "Listing Photos to Floor Plan",
+   "summary": "Work like a detective to draw a home's floor plan from its photographs, then check it against the real plan.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a home for sale that shows both photographs and a floor plan",
+      "Hide the plan",
+      "Give your learner graph paper"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Find the same door or window in two pictures to see which rooms join",
+      "Draw walls as double lines, doors as swings and windows as thin gaps",
+      "Mark what the pictures never show"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with the real plan",
+      "Circle one room that looked larger than it is and say how the camera did it"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Write three kind and true sentences about the home for a family",
+      "Leave out jokes about the owners' things"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 10,
+     "can_dos": [
+      "real-estate-10-hands-1",
+      "real-estate-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-6",
+   "name": "Where Payment Number One Goes",
+   "summary": "Follow an invented home loan payment by payment to see how much is interest, how much pays the house and what else the owner owes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose an invented price, down payment and yearly rate",
+      "With a loan calculator, find the fixed payment for 30 years"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Multiply the balance by the yearly rate and divide by 12 for the first interest",
+      "Subtract to find what reduces the loan",
+      "Repeat for twelve payments"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw payment 1, 180 and 360 as three split bars",
+      "Add taxes, insurance and utilities beside them",
+      "Try a 15-year loan"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a parent why the early payments shrink the loan slowly",
+      "Show where one extra payment would go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-020-7",
+   "name": "Say the Fact, Not the Verdict",
+   "summary": "Rewrite ten slanted neighborhood descriptions into facts that anyone could check and nobody could be hurt by.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a parent, collect or write ten phrases such as \"nice area,\" \"bad school\" or \"family street\"",
+      "Ask who each phrase praises or shuts out"
+     ]
+    },
+    {
+     "name": "Replace",
+     "do": [
+      "Use public figures such as minutes to a park, bus trips an hour, noise maps and median rent",
+      "Name the source and year",
+      "Describe places, never the kinds of people who live there"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let two people check each fact",
+      "Remove any sentence they cannot confirm"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have an adult pick the hardest phrase",
+      "Explain why a home seller should give facts and let buyers decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 20,
+     "can_dos": [
+      "real-estate-20-heart-1",
+      "real-estate-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-050-6",
+   "name": "Six Duties in Conflict",
+   "summary": "Explain an agent's duties to a client through six cases in which two duties seem to pull against each other.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Use your state's agency law",
+      "Study loyalty, obedience, disclosure, confidentiality, accounting and reasonable care",
+      "Note what a customer who is not a client is still owed"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Judge cases such as a seller who says \"Don't mention the leak\" and a buyer who tells you their top price",
+      "Name when written consent is needed"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write the words you would say to the client",
+      "Draw who represents whom in dual or designated agency"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have your supervising broker challenge each answer with one changed fact",
+      "Rewrite the reply that would have broken a duty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 50,
+     "can_dos": [
+      "real-estate-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-050-7",
+   "name": "Comparable Sales, Adjusted Toward the Subject",
+   "summary": "Prepare a market analysis from closed sales, making each adjustment to the comparable and showing why it is reasonable.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Verify the subject's facts",
+      "Choose at least three recent closed sales nearby that bracket its size and condition",
+      "Explain every sale you rejected"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Add to a comparable that lacks what the subject has and subtract where it is better",
+      "Draw support from paired sales or market data",
+      "Leave weak adjustments small and explained"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Weigh the best evidence instead of averaging",
+      "Give a likely range",
+      "List pending sales and active competition separately"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have your supervising broker or appraiser choose the shakiest adjustment",
+      "Recalculate without it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 50,
+     "can_dos": [
+      "real-estate-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-050-8",
+   "name": "Trainee Work File, Cold Read",
+   "summary": "Assemble an appraisal work file under your supervisor so complete that a stranger could see how the value was reached.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Keep the engagement, inspection notes, photographs, sales verification, analyses and signed certification",
+      "Label the source and date of each"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Trace ten numbers in the report back to the file",
+      "Explain what you did and what the supervisory appraiser did"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read the USPAP Record Keeping Rule for contents and retention",
+      "Back up the file securely"
+     ]
+    },
+    {
+     "name": "Cold read",
+     "do": [
+      "Once your supervisor has the client's written permission to share the file, have another appraiser ask why one comparable was used without speaking to you",
+      "Add what they could not find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 50,
+     "can_dos": [
+      "real-estate-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-050-10",
+   "name": "The Defect That Kills the Sale",
+   "summary": "Rehearse telling clients the truth about defects and bad bargains when silence would pay you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make five cases, such as a past flood, an unpermitted room and an overpriced house your client loves",
+      "Note what law requires and what honest advice adds"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Have someone push with \"They'll never find out\"",
+      "State the fact, the consequence and the next step",
+      "Offer to end the listing rather than hide it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draft a dated follow-up that confirms the talk",
+      "Correct an earlier statement that proved wrong"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an experienced agent grade it for candor and calm",
+      "Repeat the case where you softened a material fact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 50,
+     "can_dos": [
+      "real-estate-50-heart-1",
+      "real-estate-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-050-11",
+   "name": "Beside the Home Inspector",
+   "summary": "Follow a licensed inspector through one home with permission and learn which findings matter most to a buyer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get the inspector's, client's and seller's consent",
+      "Agree that you will not interrupt or enter roofs, crawl spaces or electrical panels"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note foundation, roof, water, wiring, heating and safety findings",
+      "Mark symptom, possible cause and which specialist would confirm it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read the seller's disclosure beside the report",
+      "Find one difference that may be honest and one that needs a question"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Rank five findings by danger, cost and urgency for a mock client",
+      "Have your broker check that you did not play engineer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 50,
+     "can_dos": [
+      "real-estate-50-heart-1",
+      "real-estate-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-060-6",
+   "name": "Rent Roll to Net Operating Income",
+   "summary": "Rebuild a small apartment building's income statement and show how value moves when income, vacancy or the cap rate changes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Test the rent roll against sample leases",
+      "Move from potential rent through vacancy and other income to effective gross income",
+      "Subtract operating costs, not loan payments"
+     ]
+    },
+    {
+     "name": "Value",
+     "do": [
+      "Divide net operating income by a supported capitalization rate",
+      "Show how a small rate change moves the price",
+      "Keep a reserve for roofs and boilers"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Find the owner's missing cost, one-time income or unreal tax bill",
+      "Restate it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the final range to a lender or senior manager",
+      "Tell what you would verify before relying on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 60,
+     "can_dos": [
+      "real-estate-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-060-8",
+   "name": "The Valuation Model Meets the House",
+   "summary": "Test automated estimates on twenty sold homes and write the conditions under which a person must overrule the number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Record each estimate before you look at the sale price",
+      "Add confidence score, size, condition and last remodel",
+      "Use public facts"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Calculate median absolute percentage error and bias",
+      "Separate odd homes, thin markets and wrong square footage"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Choose three misses",
+      "Verify the facts and explain the adjustment",
+      "Do not choose comparables to reach the answer you prefer"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write when to accept, inspect or reject an estimate",
+      "Have an appraiser test it on five unseen homes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 60,
+     "can_dos": [
+      "real-estate-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-060-9",
+   "name": "Screening Report, Wrong Person",
+   "summary": "Repair a rental screening process so that an applicant with a mixed-up report gets a fast and fair correction.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Use invented reports with a shared name, sealed case, old address and paid debt",
+      "List each fact that needs a second source"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Create a step that tells the applicant what was used and how to dispute it",
+      "Hold the decision while a plain error is checked where the law allows"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run the same criteria through the tool and by hand",
+      "Look for groups rejected more often",
+      "Bring the pattern to fair housing counsel"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a tenant advocate and manager follow one case to the end",
+      "Correct the notice that left them guessing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 60,
+     "can_dos": [
+      "real-estate-60-hands-2",
+      "real-estate-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-060-10",
+   "name": "Walkaway Point, Written First",
+   "summary": "Negotiate four mock leases or repairs, setting your limits beforehand and reaching terms that both sides can explain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List goals, facts, alternatives and a walkaway point",
+      "Estimate the other side's",
+      "Decide what you must disclose"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Ask what problem each demand solves",
+      "Trade across rent, term, repairs and dates",
+      "Never bluff about a fact or another offer"
+     ]
+    },
+    {
+     "name": "Pause",
+     "do": [
+      "Play an angry party, a silence and a last-minute demand",
+      "Take a break before you cross your limit"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Compare the deal with both alternatives",
+      "Ask the other side whether the process felt fair",
+      "Have a senior negotiator review the written terms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 60,
+     "can_dos": [
+      "real-estate-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-060-11",
+   "name": "Portfolio Walk and Capital Plan",
+   "summary": "Walk the public areas of several managed properties and join what you see to a five-year repair budget.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read work orders, inspections and reserve balances",
+      "Meet each manager",
+      "Keep out of roofs, plant rooms and occupied homes"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Rate paving, entries, lighting, drainage and accessibility in one format",
+      "Photograph no residents",
+      "Send any present danger to the manager immediately"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Rank by safety, law, damage and revenue",
+      "Get qualified bids",
+      "Spread the cost over five years with inflation"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show the owner what delay will cost",
+      "Explain the item you cut",
+      "Compare last year's plan with work completed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 60,
+     "can_dos": [
+      "real-estate-60-hands-1",
+      "real-estate-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-6",
+   "name": "Three-Way Match to the Cent",
+   "summary": "Reconcile a mock trust account so the adjusted bank balance, account journal and sum of client ledgers all agree.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the state's trust account rules",
+      "Load opening balances, deposits, checks and transfers",
+      "Separate the broker's permitted bank-charge money"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Clear each bank item",
+      "List deposits in transit and outstanding checks",
+      "Add every client ledger, including the small forgotten ones"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Trace a planted negative ledger, wrong client and bank error",
+      "Do not hide a difference in an adjustment line"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Sign and date the reconciliation",
+      "Have a broker, accountant or examiner follow three entries from receipt to closing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-hands-2",
+      "real-estate-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-7",
+   "name": "Ten Files Before the Auditor",
+   "summary": "Review ten transaction files as the supervising broker and turn repeated faults into training for the agents.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Build a checklist from state rules and office policy",
+      "Include agency form, signatures, dates, disclosures, deposit proof and advertising"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Choose files at random",
+      "Separate missing paper from late, wrong or misleading paper",
+      "Protect client information"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Meet each agent with the page open",
+      "Explain the harm",
+      "Set a correction date and check it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Chart faults by cause",
+      "Change one office step",
+      "Have another broker review two files and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-8",
+   "name": "Appraisal Review Without a Second Appraisal",
+   "summary": "Review another appraiser's report under the right standard and separate a weak conclusion from a missing fact.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Identify client, use, report and effective date",
+      "Read USPAP Standards 3 and 4 and your state's rules",
+      "Settle whether you will give your own value opinion"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check scope, highest and best use, sales, adjustments, math and reconciliation",
+      "Verify five facts from another source"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what is credible, what is not and why",
+      "Quote the page",
+      "Avoid motives and insults"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a certified appraiser argue for the original author",
+      "Correct any criticism that would not survive"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-hands-1",
+      "real-estate-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-9",
+   "name": "Supervision Plan for New Licensees",
+   "summary": "Write the plan by which a broker will supervise newly licensed agents before mistakes reach the public.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "List duties the broker cannot give away",
+      "Include advertising, trust money, unlicensed help, assistants and fair housing"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Require review of first contracts, observed client meetings and quick deposit delivery",
+      "Name a qualified person when the broker is away"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Walk through an agent texting a promise, holding a check overnight and using an AI ad that favors families",
+      "Show who would catch each and how soon"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Have a compliance lawyer or experienced broker find one gap",
+      "Date the plan and set how you will prove it was followed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-10",
+   "name": "Deposit Deadline Drill",
+   "summary": "Practice twenty trust money situations until every deposit, dispute and refund follows the law without improvising.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find your state's deposit times, record rules and dispute steps",
+      "Define commingling and conversion with one example of each"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Include a check on a holiday, two buyers claiming one deposit, an owner needing repairs and a tenant's refund",
+      "Answer from the written rule"
+     ]
+    },
+    {
+     "name": "Stop",
+     "do": [
+      "Practice saying \"I cannot release that yet\" to your best client",
+      "Call counsel or the regulator where the rule says so"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the trust account manager score each case",
+      "Add missed ones to the next office meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-heart-1",
+      "real-estate-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-070-11",
+   "name": "Reserve Study Night for Owners",
+   "summary": "As association manager, explain a reserve study to homeowners so they can vote on roofs and roads with open eyes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Check component list, remaining life, replacement cost, inflation and percent funded",
+      "Ask the reserve specialist about two weak assumptions"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Turn it into a thirty-year cash graph",
+      "Compare a steady increase, special assessment and delay",
+      "Include what a low-income owner may face"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Publish the full study and bank balances",
+      "Let owners question the board",
+      "Do not campaign for the choice you prefer"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Record the vote",
+      "Answer unanswered questions within a week",
+      "Confirm that reserve money stays separate and is spent as approved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 70,
+     "can_dos": [
+      "real-estate-70-hands-1",
+      "real-estate-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-6",
+   "name": "Ten-Year Cash Flow Under Stress",
+   "summary": "Build an investment model for a commercial property and show which three assumptions truly decide the deal.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Model leases, downtime, tenant improvements, leasing commissions, capital cost, debt and sale",
+      "Keep inputs separate from formulas"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Show going-in cap rate, debt service coverage, net present value and internal rate of return with and without a loan",
+      "Check one figure by hand"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Raise the exit cap rate, lose the main tenant and delay leasing",
+      "Find the point at which cash cannot cover debt"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an investment committee choose any cell to trace",
+      "Give a buy price or a clear no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-7",
+   "name": "Residual Land Value, Two Buildings",
+   "summary": "Compare two feasible uses for one site by working from finished value back to what the land is worth.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Limit",
+     "do": [
+      "Read zoning, access, utilities, title, soil reports and environmental records",
+      "Mark what only an engineer or lawyer can settle"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Estimate rent or sales, soft and hard cost, interest, profit and contingency",
+      "Subtract to reach residual land value"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Test legal, physical and financial feasibility before highest value",
+      "Add shadows, traffic, displaced tenants and public benefit"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show both uses to a developer and neighborhood reviewer",
+      "Revise one assumption each found weak"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-head-1",
+      "real-estate-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-8",
+   "name": "Asset Plan With Your Name on It",
+   "summary": "Lead a commercial property or large portfolio for a year by a written plan and report the result against the starting numbers.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Record occupancy, net operating income, tenant retention, deferred repairs and energy use",
+      "Choose four targets and the money allowed"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give leasing, operations and finance one shared plan",
+      "Review the lease expirations and largest tenants",
+      "Settle a conflict between speed and quality"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rework the plan when a tenant leaves or costs move",
+      "Write what you stopped"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Bridge last year's income to this year's cause by cause",
+      "Include what the market did for you",
+      "Have the owner verify the figures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-9",
+   "name": "Four-Fifths Is Only a First Look",
+   "summary": "Test a tenant screening or valuation tool for errors and unequal results before it touches another decision.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With fair housing counsel, define the decision, outcome and groups",
+      "Use lawful test data",
+      "Ask the vendor what the model uses"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare error and selection rates",
+      "Use a four-fifths ratio only as an early flag",
+      "Test close substitutes for protected traits, such as location"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Try a simpler rule that meets the same business need",
+      "Hear applicants and property staff",
+      "Document each less harmful choice"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Approve, limit or stop use",
+      "Name human review, appeal and monitoring",
+      "Have counsel and an independent analyst sign their findings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-10",
+   "name": "Tenants First, Drawings Second",
+   "summary": "Meet the tenants affected by a planned renovation before the design is fixed and show what their evidence changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Work with a tenant group",
+      "Offer several times, interpreters and written questions",
+      "Say plainly what is undecided and what is not"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Walk public areas together",
+      "Ask about stairs, school, work, medicine deliveries and past repairs",
+      "Record concerns without names unless allowed"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Publish rent, relocation, notice and noise effects",
+      "Change one real decision",
+      "Say no with a reason where you cannot"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Let tenants check your summary",
+      "Have the project team accept each promise with an owner and date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-080-11",
+   "name": "Forecast Autopsy Each Quarter",
+   "summary": "Compare a property forecast with reality every quarter and publish what your judgment keeps getting wrong.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Freeze",
+     "do": [
+      "Save the forecast, assumptions and confidence range before the quarter begins",
+      "Include rents, downtime, repairs and interest"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Divide the gap into rate, volume, timing and one-time causes",
+      "Do not blame \"the market\" without data"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Score your ranges over four quarters",
+      "Change one source or rule",
+      "Keep the old method beside it"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show the team your largest miss",
+      "Have an analyst argue that you learned the wrong lesson",
+      "Record the next prediction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 80,
+     "can_dos": [
+      "real-estate-80-hands-1",
+      "real-estate-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-6",
+   "name": "Claims File to Risk Register",
+   "summary": "Turn a real estate firm's complaints, claims and near misses into a risk register its managers use when they make decisions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Review anonymized disputes over disclosure, advertising, trust money, valuation, injury and data",
+      "Group them by cause rather than person"
+     ]
+    },
+    {
+     "name": "Rate",
+     "do": [
+      "Estimate likelihood, harm and speed",
+      "Show existing controls and evidence they work",
+      "Name an owner for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Walk the top three through the office from first warning to insurer notice",
+      "Find the point where bad news stops moving"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Fund two fixes",
+      "Accept one risk openly with leadership",
+      "Review the register at the next monthly close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-7",
+   "name": "Listing to Closing Funnel",
+   "summary": "Lead an office through honest leading numbers, helping managers coach the work instead of cheering last month's sales.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Define appointment, signed client, offer, accepted contract and closing",
+      "Add client complaints and file errors",
+      "Use one meaning for each"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare each person with their own trend",
+      "Listen to a call or read a file before you diagnose",
+      "Protect new agents from rich leads being hidden"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Help managers fix one skill at a time",
+      "Balance workloads",
+      "Remove unprofitable leads even when they look good on a chart"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare forecast closings with actual ones after two quarters",
+      "Tell the team which leadership choice failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-8",
+   "name": "First Ninety Days Curriculum",
+   "summary": "Build a first-ninety-day program in which new agents or property managers prove key work before they handle it alone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Study files, client feedback and early departures",
+      "Select eight skills, including fair housing, disclosures, money and personal safety"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use blank forms, recorded calls, field observation and role-play",
+      "Make each practice harder than a slide quiz"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Write a performance check for each skill",
+      "Allow another try",
+      "Keep passing standards equal for relatives and top recruits"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Compare the first group's errors, client reviews and stay rate with the past",
+      "Drop a lesson that changed nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-9",
+   "name": "Year One Manager Notebook",
+   "summary": "Mentor a new office or property manager through a hard year using their real decisions and your own mistakes.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Agree on meeting time, privacy, goals and what must be reported",
+      "Ask which former teammate is hardest to manage"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Rehearse an eviction decision, a dismissal and a refusal to a big client",
+      "Involve counsel where needed",
+      "Let the manager choose the final words"
+     ]
+    },
+    {
+     "name": "Stand back",
+     "do": [
+      "Ask what facts they need",
+      "Do not call their staff behind them",
+      "Share one decision you would change"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Read their notebook together",
+      "Name three judgments they now make without you",
+      "Ask what your advice made harder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-10",
+   "name": "Thirteen-Week Cash Run",
+   "summary": "Forecast a real estate company's cash week by week and act on a shortage before payroll or client service is at risk.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Enter commissions only when likely to close",
+      "Separate operating cash from trust money that can never be used",
+      "Include taxes, insurance and debt"
+     ]
+    },
+    {
+     "name": "Update",
+     "do": [
+      "Compare last week with actual every Monday",
+      "Move late closings openly",
+      "Add a slow-market case"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Set the balance that triggers a hiring pause, credit call or expense cut",
+      "Protect wages and required repairs"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an accountant test the forecast",
+      "Report how far week four missed over the season",
+      "Correct the habit behind it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-head-1",
+      "real-estate-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-090-11",
+   "name": "Matched-Pair Fairness Audit",
+   "summary": "Commission a lawful self-test of your office's treatment of home seekers and act on what the matched pairs reveal.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Work with counsel and an experienced fair housing testing group",
+      "Let its trained testers do any contacts",
+      "Compare offers, facts, fees and follow-up"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Agree beforehand on privacy, evidence and what happens if a violation is found",
+      "Do not warn chosen staff"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Bring results to the owner",
+      "Repair harm as counsel advises",
+      "Change supervision and retrain, then measure again"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Report the method, limits and action to the leadership team",
+      "Never use one pass as proof that every client is treated fairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 90,
+     "can_dos": [
+      "real-estate-90-hands-1",
+      "real-estate-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-6",
+   "name": "Hedonic Price Model on a New Market",
+   "summary": "Use real estate research to estimate what separate features add to prices in an unfamiliar market and publish the limits.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Compare hedonic and repeat-sales methods in at least six papers",
+      "Write how each handles quality change and homes that rarely sell"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Clean public sales data",
+      "Test size, age, location and time",
+      "Check omitted variables, outliers and neighboring homes that move together"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Hold back later sales",
+      "Compare errors by price and area",
+      "Show where you would not use the model"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer an economist and a local appraiser",
+      "Revise a claim that sounds causal without evidence",
+      "Share code and data notes where allowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-7",
+   "name": "Enter, Wait or Stay Out",
+   "summary": "Research a new market in person and write an entry decision that would survive the enthusiasm of the people proposing it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Link jobs, households, vacancy, rents, construction and interest rates",
+      "Use the four-quadrant model of space and asset markets",
+      "Compare two cycles"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Speak with an appraiser, lender, planner, tenant advocate and competing manager",
+      "Travel at rush hour and after work",
+      "Record what data missed"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Estimate absorption and the price that makes entry sensible",
+      "Write three stop signs and an exit"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have one colleague argue \"never\" and one \"now\"",
+      "Bring the board your answer with a date to revisit it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-head-1",
+      "real-estate-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-8",
+   "name": "One Company, Two States of Law",
+   "summary": "Lead an operation across two markets with common duties, local law and results that can be compared honestly.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Set licensing, deposits, disclosure, fair housing and eviction rules side by side",
+      "Keep the stricter standard only where it makes sense and is lawful"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Name local decision makers",
+      "Agree on shared measures and what may differ",
+      "Visit both without turning either into a copy"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Sample files, repairs and client complaints",
+      "Investigate a market with too few reports as carefully as one with many"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Show a year of service, financial and compliance results",
+      "Tell the board which market you have not earned the right to expand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-hands-1",
+      "real-estate-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-9",
+   "name": "The Broker's Hard Case Seminar",
+   "summary": "Create a three-session seminar in which leaders of brokerages and portfolios practice decisions with money, law and people in conflict.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Use disguised cases on a failing manager, a biased pricing tool and a cash shortage",
+      "Attach realistic figures with one missing fact"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have participants write a decision before talking",
+      "Ask for the strongest rejected choice",
+      "Keep your own answer until last"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Observe or interview each leader sixty days later",
+      "Look for one changed practice, not praise of the class"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Publish a teaching note",
+      "Coach another leader to run a session and correct your blind spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-10",
+   "name": "Shared Data, Separate Prices",
+   "summary": "Set and defend rules that stop pricing software from becoming secret coordination with competitors or a route to unfair housing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "With antitrust and fair housing counsel, map whose data enters, how a price is suggested and when staff may reject it",
+      "Ask the vendor in writing which data came from competitors"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Bar nonpublic competitor data and pressure to follow the tool, and ask counsel what your state says about using public competitor data",
+      "Set human review for renewals and sudden jumps",
+      "Test effects across groups"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Run a tight market, a bad data feed and a tenant complaint",
+      "Prove staff can explain a price without saying \"the system did it\""
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Bring the policy to the board",
+      "Publish the plain rules to tenants",
+      "Have an outside reviewer choose the first audit sample"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-heart-1",
+      "real-estate-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-real-estate-100-11",
+   "name": "Successor's Dry Run",
+   "summary": "Prepare a leader to run a brokerage or portfolio by giving them your real authority for longer and longer periods.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose decisions, budget and legal limits",
+      "Tell staff and owners who is in charge",
+      "Name the few events that call you back"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Begin with a week, then two weeks and a full quarter-end",
+      "Stay away from meetings",
+      "Send questions back with \"What will you do?\""
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Study cash, clients, files and staff after each run",
+      "Compare what they chose with what you would have done without calling yours right"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have the board and staff assess readiness",
+      "Transfer the relationships only you hold",
+      "Write what fair dealing must never depend on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "real-estate",
+     "rung": 100,
+     "can_dos": [
+      "real-estate-100-hands-2",
+      "real-estate-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

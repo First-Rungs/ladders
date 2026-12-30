@@ -1,0 +1,593 @@
+{
+ "ladder": "english-as-an-additional-language",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-english-as-an-additional-language-000-1",
+   "name": "Hello Book",
+   "summary": "The learner makes a small book with photos or drawings of people they'll meet and an English greeting for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make pages",
+     "do": [
+      "Draw a teacher, neighbor and friend",
+      "Write or stick on what to say"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say each greeting with a helper",
+      "Add a wave"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Greet one real person",
+      "Put a star on the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-010-1",
+   "name": "Help Words Card",
+   "summary": "The learner learns the English words for getting help and shows they can use them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Practice \"I need help\", \"I don't understand\" and \"Where is the bathroom?\"",
+      "Say your full name"
+     ]
+    },
+    {
+     "name": "Make a card",
+     "do": [
+      "Write a parent's name for your bag, with a contact number the family chooses",
+      "Keep it with you"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Practice three scenes",
+      "Use one phrase for real this week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-020-1",
+   "name": "Library Card Day",
+   "summary": "The learner gets a library card and asks for a book in English.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Learn how to ask for a kind of book",
+      "Practice spelling your name aloud"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Bring what the library asks for",
+      "Let the learner speak first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Choose one easy book in English and one in your home language",
+      "Read both at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-030-1",
+   "name": "Make the Phone Call",
+   "summary": "The learner makes a simple phone call in English, such as asking about opening hours, with a parent beside them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write your question and what they might say",
+      "Learn \"Could you repeat that?\""
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice with someone in another room so you can't see lips",
+      "Try it once with a surprise question"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Ask, repeat the answer back and say thanks",
+      "Write it down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-040-1",
+   "name": "Two Language Story Hour",
+   "summary": "The student reads one story in English and the home language to younger children at a library or school.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a story with a version in both",
+      "Agree a time with the staff"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Mark where to stop and show pictures",
+      "Learn hard words"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Teach the children three words from your language",
+      "Ask what they noticed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-050-1",
+   "name": "Idiom Collector",
+   "summary": "The student collects English idioms heard in real life and learns when they fit and when they don't.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write one a day with who said it and where",
+      "Guess before asking"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a speaker if it sounds friendly, old or rude",
+      "Make your own sentence"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Make a guide to your best fifteen",
+      "Give it to another newcomer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-000-2",
+   "name": "Clap the Beats of English Names",
+   "summary": "Hear the loud beat in English words by clapping family names, foods and animals with one big clap and little claps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose six words your child already sees at home, such as banana, water and rabbit",
+      "Keep your home language in the game too"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Clap",
+     "do": [
+      "Say the word slowly",
+      "Clap once for each beat",
+      "Make the strong beat a stamp, as in ba-NA-na"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Clap a word with no voice",
+      "Let your child touch the right toy or picture",
+      "Trade jobs"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Clap one new word from a song or story",
+      "Tell the family the same thing's name in your home language"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-010-2",
+   "name": "Ship or Sheep Picture Duel",
+   "summary": "Train your ear on five pairs of English sounds that your first language may treat as one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a teacher or fluent speaker, pick five pairs you mix up, such as ship and sheep or fan and van",
+      "Draw each word large"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Have the partner say one word from the pair",
+      "Touch its picture",
+      "Do ten a day before you try to say any"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Watch the partner's lips, tongue and voice",
+      "Say one word and let them touch the picture",
+      "Change your mouth until they choose the right one"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Get eight of ten right hearing and seven of ten right speaking",
+      "Tell the teacher which pair needs more work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-020-2",
+   "name": "A, The, or Nothing at the Store",
+   "summary": "Collect real shopping sentences and learn when English wants a, an, the or no small word at all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With an adult if you are young, copy fifteen short phrases from signs, labels or a flyer",
+      "Underline each noun and the word before it"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make four columns",
+      "Ask whether the noun is one of many, already known, or something you cannot count, such as rice"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write a six-line talk between a shopper and a clerk",
+      "Use \"a bag\" the first time and \"the bag\" the second"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a fluent speaker remove all the small words",
+      "Put them back and give a reason for each",
+      "Keep the two that surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-060-1",
+   "name": "Hedge It Like a Researcher",
+   "summary": "Rewrite ten overconfident sentences in academic English so each claim is exactly as strong as its evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Read two short research articles",
+      "Underline verbs and phrases such as \"suggests\", \"is likely to\" and \"in this sample\""
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Place twelve hedges on a line from weak to strong",
+      "Mark where \"proves\" belongs and why it is rarely used"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Take ten bold claims",
+      "Match each to its data",
+      "Avoid stacking two hedges where one will do, as in \"may possibly\""
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read them to a teacher who asks \"how sure are you?\"",
+      "Answer in speech with the same strength",
+      "Correct any that sounds stronger aloud than on paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-070-1",
+   "name": "Stress Shift Speech Lab",
+   "summary": "Change the meaning of the same English sentence by moving its stress, and carry that control into a two-minute talk.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Try",
+     "do": [
+      "Record \"I didn't say he took it\" six times, stressing a different word each time",
+      "Write what each one implies"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Choose a speech you may use",
+      "Mark thought groups, the main stress in each and the fall or rise at the end",
+      "Reduce small words such as \"to\" and \"of\""
+     ]
+    },
+    {
+     "name": "Shadow",
+     "do": [
+      "Speak along with it for ten minutes a day",
+      "Compare your recording by rhythm first and single sounds second"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give your own talk",
+      "Have a listener underline the words they heard as most important",
+      "Match at least eight of ten to your plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-080-1",
+   "name": "Four Voices in One Literature Review",
+   "summary": "Write a two-page English synthesis of four studies in which reporting verbs show who agrees, who doubts and what you think.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Put the studies in a grid by question, method, finding and limit",
+      "Group by idea and not by author"
+     ]
+    },
+    {
+     "name": "Choose verbs",
+     "do": [
+      "Separate neutral, supportive and doubtful verbs, such as \"reports\", \"demonstrates\" and \"claims\"",
+      "Check the noun and preposition each one takes in a corpus or learner's dictionary"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Open each paragraph with your own point",
+      "Bring at least two studies into it",
+      "Keep tense consistent for findings and for what is still accepted"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a teacher color your voice and the sources' voices",
+      "Rewrite any sentence whose owner is unclear",
+      "Read the result aloud for one long noun chain to break"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-090-1",
+   "name": "Bad News Email in Three Tones",
+   "summary": "Write one piece of bad news to a client, a colleague and a senior manager and control directness, blame and next step in each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the case",
+     "do": [
+      "Choose a late delivery or a mistake with no real names",
+      "List facts, who is affected and what you can offer"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the news in the first two lines",
+      "Use passive voice once where naming a person would only blame",
+      "Give a new date and one clear action"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Compare \"we need\", \"could you\" and \"would it be possible\"",
+      "Cut empty apologies",
+      "Check what your first language's polite form becomes when put into English"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have three fluent coworkers say what they must do, when and how they feel",
+      "Rewrite any that was clear but cold, or warm but unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-english-as-an-additional-language-100-1",
+   "name": "Retour Into English, Accent and All",
+   "summary": "Build interpreting out of your first language and into English until listeners can use the English without effort.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "With a trainer, record four six-minute speeches interpreted into English",
+      "Mark articles, tense, collocation, unfinished sentences and sense errors separately"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Make short English sentence plans for common moves, such as concession, cause and a long list",
+      "Learn whole collocations and not single words"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Work three times a week from new speeches",
+      "Shorten your lag for numbers and lengthen it for heavy sentences",
+      "Finish every sentence you open"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have two English-only listeners answer eight questions from the output alone",
+      "Have the trainer compare it with the source",
+      "Report comprehension and accuracy, not accent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "english-as-an-additional-language",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

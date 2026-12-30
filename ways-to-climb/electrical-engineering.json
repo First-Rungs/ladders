@@ -1,0 +1,466 @@
+{
+ "ladder": "electrical-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-electrical-engineering-005-1",
+   "name": "Paper Clip Switch Lantern",
+   "summary": "The learner lights an LED from a battery holder with wires, then makes a switch from a paper clip and two brass fasteners and builds it all into a paper lantern. The finished lantern switches on and off, and the learner explains the loop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Light it",
+     "do": [
+      "Keep a grown-up nearby",
+      "With your grown-up, connect an LED and a 100-ohm resistor in one loop to a two-AA battery holder (never coin batteries) with clip wires and get it to light",
+      "Flip the LED round and see what happens, then flip it back"
+     ]
+    },
+    {
+     "name": "Add a switch",
+     "do": [
+      "Push two brass fasteners through card and hook a paper clip to one so it can swing onto the other",
+      "With your grown-up, wire the switch into the loop, never straight from one battery end to the other, and turn the light on and off",
+      "If anything feels warm, let go and tell your grown-up. If it does not work, try a fix and write down what you tried"
+     ]
+    },
+    {
+     "name": "Build and explain",
+     "do": [
+      "Build the circuit into a paper lantern with the switch on the outside",
+      "Draw the loop from the battery, through the LED and back",
+      "Show your family how the switch opens and closes the loop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "electrical-engineering-05-hands-1",
+      "electrical-engineering-05-head-1"
+     ]
+    },
+    {
+     "ladder": "basic-circuits",
+     "rung": "closed-loop",
+     "can_dos": [
+      "basic-circuits-1-head-1",
+      "basic-circuits-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "electronics",
+     "rung": 5,
+     "can_dos": [
+      "electronics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-005-3",
+   "name": "Broken Circuit Rescue",
+   "summary": "A family member sets up six broken battery circuits, each with one hidden fault such as a gap, a flipped LED or a flat battery. The learner works through them in one afternoon, logging every try, until all six light up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the challenge",
+     "do": [
+      "Stay nearby while the learner works",
+      "Use AA batteries only, never coin or 9-volt. Build six bulb or LED circuits, with a resistor for every LED, each with one fault: loose wire, gap, flipped LED, flat battery, open switch, missing wire",
+      "Write the answers down and keep them hidden"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rescue the circuits",
+     "do": [
+      "With a grown-up beside you, work on one circuit at a time and write each thing you try",
+      "Never join the two battery ends with just a wire, and if anything feels warm, let go and tell your grown-up. Keep going when a try fails and mark what you learned from it",
+      "Get all six to light"
+     ]
+    },
+    {
+     "name": "Explain the faults",
+     "do": [
+      "Explain each fault using the idea of a complete loop",
+      "Show your log and say which fault took the most tries"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "electrical-engineering-05-heart-1",
+      "electrical-engineering-05-head-1"
+     ]
+    },
+    {
+     "ladder": "basic-circuits",
+     "rung": "closed-loop",
+     "can_dos": [
+      "basic-circuits-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "electronics",
+     "rung": 5,
+     "can_dos": [
+      "electronics-05-head-1",
+      "electronics-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-005-6",
+   "name": "Ten Ways to Miss, One to Light",
+   "summary": "Draw ten ways to join one battery, one small bulb and one wire, then test each to find what every working one has in common.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Use one AA or D battery, a flashlight bulb and a short wire with bare ends",
+      "Keep away coin batteries",
+      "Tell them to let go if the wire feels warm"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Draw ten arrangements",
+      "Mark each \"lights\" or \"dark\" before testing",
+      "Include one with both ends of the wire on the same end of the battery"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Touch each one together for a second or two",
+      "Write what happened",
+      "Skip any drawing where the wire joins the two battery ends with no bulb, and mark it \"short circuit\""
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Trace the loop with a finger on every one that lit",
+      "Find the two places on the bulb that must be touched",
+      "Explain one dark one to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "electrical-engineering-05-head-1",
+      "electrical-engineering-05-hands-1",
+      "electrical-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-005-7",
+   "name": "Map a Magnet You Cannot See",
+   "summary": "Find where a hidden bar magnet lies, and which end is north, using only a small compass and pencil marks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hide",
+     "do": [
+      "Tape one large bar magnet under a sheet of cardboard",
+      "Put steel things and phones well away",
+      "Do not say which way it points"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Place the compass on a grid of dots",
+      "Draw a small arrow at each showing where the needle points",
+      "Move it slowly so that the needle can settle"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Join the arrows into curves",
+      "Find the two places they crowd into",
+      "Mark which pole the needle's north end points toward"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Draw the magnet with its poles before lifting the card",
+      "Explain why the north end of a needle points to the magnet's south pole",
+      "Find north again with the magnet put away across the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 5,
+     "can_dos": [
+      "electrical-engineering-05-head-2",
+      "electrical-engineering-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-090-6",
+   "name": "Model Against the Disturbance",
+   "summary": "Validate a system model against a recorded event it was not tuned on and publish the limits of what it may be used for.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use recorded data from a grid disturbance, drive or link with permission",
+      "Split it into fitting and testing events",
+      "Check time stamps, filtering and sensor limits"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Estimate only parameters the data can reveal",
+      "Use a sensitivity study",
+      "Keep physical limits on every value"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the unseen event",
+      "Compare size, frequency, damping and timing, not one overall score",
+      "Push the model until it is wrong"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Write a statement of valid range and known failures",
+      "Have an independent engineer rerun it",
+      "Refuse in writing one use that lies outside it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "electrical-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-090-7",
+   "name": "Red Pen on a Finished Design",
+   "summary": "Review a colleague's complete design and find the few errors that matter without burying them under style comments.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the requirements before the design",
+      "List what would hurt people, miss the specification or cost a rebuild",
+      "Predict three weak places"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Redo the critical calculation independently",
+      "Check ratings at worst temperature, tolerance and aging",
+      "Look at what is missing from the drawing"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Sort findings into must fix, should discuss and preference",
+      "Give evidence and location",
+      "Ask when you may have misunderstood"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Meet with the designer and close every must-fix item",
+      "Count which of your comments were wrong",
+      "Ask whether the design and the designer both came out better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "electrical-engineering-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-090-8",
+   "name": "Where the Method Stops Working",
+   "summary": "Write a graduate-level tutorial on one method in your specialty that shows exactly where its answer becomes false.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a method such as averaged converter models, phasor analysis, a linearized controller or a far-field approximation",
+      "State each assumption as an inequality"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Build three cases, inside, at and beyond the limit",
+      "Compare with a fuller model or measurement",
+      "Show the first sign that a user would see"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Name the next method up and what it costs in time and data",
+      "Say when the simple one is still the right choice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Teach it to other specialists",
+      "Have one attack the boundary with a new case",
+      "Correct the paper and credit them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "electrical-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-090-10",
+   "name": "Assistant's Circuit on Trial",
+   "summary": "Test AI-made designs in your specialty each week and build a map of the errors an expert reviewer must expect.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write ten problems with solutions you have checked, from routine to subtle",
+      "Include a missing requirement and an impossible one",
+      "Use no confidential design"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask for reasoning, part ratings and limits",
+      "Check every cited standard and part against the source",
+      "Repeat to see whether the answer changes"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Separate arithmetic, invented source, wrong regime and unsafe omission",
+      "Measure how long it takes to find each",
+      "Note where the tool truly saved time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the failure map to your team with two worked examples",
+      "Have a colleague find an error using it",
+      "Retire any claim that a newer test no longer supports"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "electrical-engineering-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-electrical-engineering-090-11",
+   "name": "Credit Where the Idea Began",
+   "summary": "Mentor two newer engineers through a shared technical problem and leave a clear and fair account of who contributed what.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Ask what each wants to become good at",
+      "Give a real problem with room to be wrong",
+      "Agree at the outset how authorship, patents and presentation will be handled"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask for their estimate before giving yours",
+      "Let them lead the review",
+      "Send criticism of the work in private and praise with its exact reason"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Keep a dated note of ideas, tests and decisions",
+      "Correct the record when a quiet person's idea is retold by a louder one",
+      "Include your own dead ends"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have each mentee present their part without you",
+      "Ask them privately whether the credit is right",
+      "Change the paper, slide or patent form if it is not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "electrical-engineering",
+     "rung": 90,
+     "can_dos": [
+      "electrical-engineering-90-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

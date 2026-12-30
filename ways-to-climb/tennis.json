@@ -1,0 +1,1883 @@
+{
+ "ladder": "tennis",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tennis-000-2",
+   "name": "Racket Pet",
+   "summary": "The learner spends a few minutes daily balancing, rolling and bouncing a soft ball on a small racket.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Balance",
+     "do": [
+      "Walk with the ball on the strings",
+      "Keep your eyes up"
+     ]
+    },
+    {
+     "name": "Bounce",
+     "do": [
+      "Tap it down to the floor, then up",
+      "Count without rushing"
+     ]
+    },
+    {
+     "name": "Course",
+     "do": [
+      "Weave around cushions",
+      "Do it without dropping twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-000-3",
+   "name": "Watch the Ball, Watch the Feet",
+   "summary": "The family watches a tennis match in person and the learner studies one player's feet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Look for a school or park match",
+      "Sit quietly outside the court fence"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Follow only the ball for five points",
+      "Then only one player's feet"
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Do the small hop players do before each hit",
+      "Show someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-000-4",
+   "name": "Homemade Net Games",
+   "summary": "The learner sets up a low net from string or chairs and invents a rolling and tossing game with rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Hang bright ribbons on the string and nobody crosses it",
+      "Stretch a string at knee height",
+      "Mark two sides"
+     ]
+    },
+    {
+     "name": "Invent",
+     "do": [
+      "Decide how to score",
+      "Test the rules with a partner"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Teach it to two people",
+      "Change a rule that isn't fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-000-5",
+   "name": "Try-Out Session Ready",
+   "summary": "The learner gets ready for a first beginner session and shows good listening and safe racket spacing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack and practice space",
+     "do": [
+      "Bring water, a hat and shoes that grip",
+      "Swing only when nobody is within two giant steps"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Go with a parent who stays to watch, and listen for the coach's stop word",
+      "Tell the family one thing you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-1",
+   "name": "Bounce, Hit, Freeze",
+   "summary": "The learner practices a simple forehand with a soft ball: let it bounce, hit gently, freeze to check balance.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Drop and hit",
+     "do": [
+      "Drop the ball yourself",
+      "Hit it up and over a line"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Hold your finish for two seconds",
+      "Check that you're not tipping"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "See how many of ten land in",
+      "Write it once a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-2",
+   "name": "Partner Toss Ten",
+   "summary": "Two people work together, one tossing and one hitting, until ten in a row go over the net.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Toss well and hit",
+     "do": [
+      "Learn to toss so it bounces waist high",
+      "Send it back to the tosser's hands",
+      "Swap after five"
+     ]
+    },
+    {
+     "name": "Ten in a row",
+     "do": [
+      "Start over after a miss",
+      "Cheer the tosser too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-3",
+   "name": "Learn the Lines",
+   "summary": "The learner learns the court lines and basic scoring and proves it by walking and calling them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk it and score",
+     "do": [
+      "Step along each line and say its name",
+      "Learn how points, games and calls work",
+      "Practice with a pretend match"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Watch someone play and keep the score aloud",
+      "Check it with them at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-4",
+   "name": "Ball Crew Helper",
+   "summary": "The learner helps at a beginners' session by gathering balls safely and setting out cones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Offer to the coach",
+      "Learn when it's safe to go on court"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Clear balls so nobody trips",
+      "Set cones where shown"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Count equipment",
+      "Ask the coach for one tip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-5",
+   "name": "Red or Orange Ball Play Day",
+   "summary": "The learner joins a play day with softer balls and a smaller court and meets other beginners.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sign up and play",
+     "do": [
+      "Choose one that fits age and level",
+      "Introduce yourself",
+      "Try every station"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Pick a favorite game",
+      "Play it at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-1",
+   "name": "Rally to Twenty",
+   "summary": "The learner and a partner build a slow cooperative rally, raising the record a little at a time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start close and step back",
+     "do": [
+      "Stand near the net and hit softly",
+      "Move farther only after ten in a row"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the best each day",
+      "Aim for twenty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-2",
+   "name": "Serve Rhythm",
+   "summary": "The learner builds a simple serve in four parts and films it to see what changed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Toss and add the swing",
+     "do": [
+      "Send the ball up to the same spot ten times",
+      "Start from a short motion",
+      "Then use the full one"
+     ]
+    },
+    {
+     "name": "Film",
+     "do": [
+      "Compare first and last day",
+      "Pick one thing to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-3",
+   "name": "Backhand Friend",
+   "summary": "The learner gives the weaker side extra time every session until it stops being scary.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the grip and practice",
+     "do": [
+      "Have a coach or player show one that suits you",
+      "Hit twenty easy ones first at each session"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "In a game, don't run around it",
+      "Count how many go in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-4",
+   "name": "Court Clean-Up Morning",
+   "summary": "The learner and family tidy a public court, with permission, so that it's safe to play on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Check with the park about what you may do",
+      "Bring gloves"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Sweep leaves and pick up litter in gloves with a grown-up beside you, leaving glass, needles and anything sharp to them",
+      "Report cracks or a torn net"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Use the court",
+      "Leave a broom idea or thanks for the park staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-5",
+   "name": "See a Coach for a Checkup",
+   "summary": "The learner takes one lesson or clinic to check grip, balance and swing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Book it and learn",
+     "do": [
+      "Look for a low-cost clinic",
+      "Tell the coach what you find hard",
+      "Repeat each tip in your own words"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Work on one tip for two weeks",
+      "Show the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-1",
+   "name": "Honest Line Calls",
+   "summary": "The learner plays matches without an umpire and calls every ball fairly, giving the benefit of the doubt.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read how players call their own lines",
+      "Practice clear hand signs"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Call quickly and kindly",
+      "If unsure, it's good"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Ask your opponent if calls felt fair",
+      "Note one hard one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-2",
+   "name": "First Match Season",
+   "summary": "The learner enters beginner match play and learns to handle a whole match alone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find green ball or entry-level events",
+      "Plan rides"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play and learn",
+     "do": [
+      "Bring a small plan, water and towel",
+      "Shake hands",
+      "Write one thing that worked and one to practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-3",
+   "name": "Target Towel Practice",
+   "summary": "The learner practices hitting toward a towel to turn swings into aimed shots.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Lay a towel deep on one side",
+      "Choose a color for each corner"
+     ]
+    },
+    {
+     "name": "Hit",
+     "do": [
+      "Do ten forehands and ten backhands",
+      "Count near misses too"
+     ]
+    },
+    {
+     "name": "Move it",
+     "do": [
+      "Change the target weekly",
+      "Keep a chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-4",
+   "name": "Teach a Friend to Rally",
+   "summary": "The learner helps a friend who has never played get to a five-shot rally.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start easy and teach",
+     "do": [
+      "Use soft balls and a short court",
+      "Show, then toss",
+      "Give one tip at a time"
+     ]
+    },
+    {
+     "name": "Celebrate",
+     "do": [
+      "Rally to five",
+      "Plan the next game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-5",
+   "name": "Footwork Course",
+   "summary": "The learner designs a short footwork course and times safe, balanced runs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and practice",
+     "do": [
+      "Place cones for side steps, small steps and a stop",
+      "Go slowly with good balance",
+      "Add speed later"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Time three runs",
+      "Have a friend try it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-1",
+   "name": "Crosscourt Consistency",
+   "summary": "The student works on steady crosscourt rallies and measures them weekly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set a pattern and count",
+     "do": [
+      "Rally only crosscourt with a partner",
+      "Aim for ten, then twenty",
+      "Restart after errors"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Use it in a set",
+      "Note who missed first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-2",
+   "name": "Second Serve You Trust",
+   "summary": "The student builds a safe second serve and proves it under a little pressure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the spin and practice",
+     "do": [
+      "Ask a coach for the grip and brushing motion",
+      "Hit fifty across the week",
+      "Stop if your shoulder hurts"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Make seven of ten when losing means starting over",
+      "Use it in a set and count double faults"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-3",
+   "name": "Doubles Partners",
+   "summary": "Two players learn simple doubles positions and talk, then enter a friendly event.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn and talk",
+     "do": [
+      "Practice who covers the middle and when to switch",
+      "Agree on short words",
+      "Use them on every ball"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Enter a doubles day",
+      "Review with your partner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-4",
+   "name": "Junior Clinic Assistant",
+   "summary": "The student assists a coach with a beginner group and follows the program's rules.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Ask what helpers may do",
+      "Learn names"
+     ]
+    },
+    {
+     "name": "Help and reflect",
+     "do": [
+      "Feed balls, set targets and keep space between swings",
+      "Tell the coach which child improved and how"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-5",
+   "name": "Stringing Shop Visit",
+   "summary": "The student learns how string and grip choices change the way a racket plays.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it and learn",
+     "do": [
+      "Go with a parent",
+      "Ask a shop if you may watch a racket being strung",
+      "Ask about tension, string wear and grip size"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Inspect your own racket",
+      "Write when to restring"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-1",
+   "name": "Approach and Volley Plan",
+   "summary": "The student learns to come forward at the right time and finish points at the net.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn and plan",
+     "do": [
+      "Practice split step, volley and overhead with a coach",
+      "Choose the ball that says \"go\"",
+      "Practice that pattern"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Come in at least five times a set",
+      "Count points won"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-head-1",
+      "tennis-strokes-4-hands-1",
+      "tennis-strokes-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-2",
+   "name": "Chart a Match",
+   "summary": "The student charts a match point by point and finds two patterns that decided it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a chart and watch",
+     "do": [
+      "Track serve, winner, error and rally length",
+      "Record a full match with permission"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the player two patterns",
+      "Suggest one drill for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-3",
+   "name": "Practice Partner Schedule",
+   "summary": "The student runs a weekly practice plan with two partners of different styles.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "With a parent, pick a court and partners your family or coach knows",
+      "Agree on times"
+     ]
+    },
+    {
+     "name": "Practice and review",
+     "do": [
+      "Spend half on drills and half on points",
+      "Change the plan monthly to match your errors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-4",
+   "name": "Community Tennis Day",
+   "summary": "The student helps organize a free try-tennis day at a public court.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Get permission and a lead adult",
+      "Borrow soft balls and rackets"
+     ]
+    },
+    {
+     "name": "Run and follow up",
+     "do": [
+      "Set stations by age",
+      "Keep swings apart",
+      "Share where to play at low cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-5",
+   "name": "Tournament Weekend",
+   "summary": "The student plays a tournament and manages warm-up, food, breaks and nerves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and play",
+     "do": [
+      "Know the site, times and heat rules",
+      "Follow one routine between points"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Write three facts and one feeling for each match",
+      "Choose one thing to practice next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-1",
+   "name": "Both Wings Under Pressure",
+   "summary": "The student strengthens the weaker side with pressure games until it holds in matches.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure and train",
+     "do": [
+      "Chart errors on each side for two matches",
+      "Play games that begin with a ball to the weaker side"
+     ]
+    },
+    {
+     "name": "Measure again",
+     "do": [
+      "Chart two more",
+      "Compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-2",
+   "name": "Return of Serve Project",
+   "summary": "The student studies and improves returns against different serves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch and train",
+     "do": [
+      "Learn to read toss and grip",
+      "Practice blocks, drives and positions"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Set a goal for returns in play",
+      "Track it in three matches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-3",
+   "name": "Officiating for a Day",
+   "summary": "The student assists at a junior event as a roving helper or trainee official.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the code and scoring rules",
+      "Get the organizer's briefing"
+     ]
+    },
+    {
+     "name": "Work and reflect",
+     "do": [
+      "Help settle scores calmly",
+      "Call for the referee when needed",
+      "Write how it changed your own behavior on court"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "sports-officiating",
+     "rung": "rules-signals-and-the-table",
+     "can_dos": [
+      "sports-officiating-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-4",
+   "name": "Mentor a Middle School Player",
+   "summary": "The student supports a younger player through one season with adults aware and nearby.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Ask about their goals",
+      "Agree on a schedule"
+     ]
+    },
+    {
+     "name": "Support and close",
+     "do": [
+      "Hit weekly",
+      "Attend a match",
+      "Write them a page about what you saw them do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-5",
+   "name": "Fitness Test and Plan",
+   "summary": "The student tests movement and stamina, then follows a plan from a qualified coach.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Test and train",
+     "do": [
+      "Measure a few simple things with a coach",
+      "Follow the plan three times a week",
+      "Report pain early"
+     ]
+    },
+    {
+     "name": "Retest",
+     "do": [
+      "Compare",
+      "Decide what tennis needs next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-070-1",
+   "name": "Build a Game Plan Around a Weapon",
+   "summary": "The player shapes patterns around their strongest shot and proves them in matches.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find it and build",
+     "do": [
+      "Use charts to see what wins points",
+      "Design three patterns that set it up",
+      "Drill them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track how often they work in five matches",
+      "Replace the one that works least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-070-2",
+   "name": "Spin on Purpose",
+   "summary": "The player learns to change spin, height and pace to solve problems, not to show off.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Work with a coach on topspin, slice and flat",
+      "Hit one target three ways"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Choose spin by score and position",
+      "Explain each choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-070-3",
+   "name": "Scout and Adjust",
+   "summary": "The player scouts an opponent, plans and makes one clear change during the match.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scout",
+     "do": [
+      "Watch or ask fairly",
+      "List habits"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Pick two patterns",
+      "Choose a backup"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Change something at a set point",
+      "Review whether it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-070-5",
+   "name": "Rackets for New Players",
+   "summary": "The player gathers used rackets, has them checked and lends them through a school or park.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find a partner and collect",
+     "do": [
+      "Ask where rackets are needed",
+      "Sort by size and grip",
+      "Replace worn grips"
+     ]
+    },
+    {
+     "name": "Lend",
+     "do": [
+      "Keep a simple list",
+      "Run one free session with a school or park adult there, and keep players well apart when they swing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-1",
+   "name": "Season Schedule and Budget",
+   "summary": "The player plans a competitive season with travel, rest, costs and goals in one document.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan and budget",
+     "do": [
+      "Choose events by surface, points and distance",
+      "Count entry, travel, coaching and stringing"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare plan and results each month",
+      "Move or drop events when rest runs short"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-2",
+   "name": "Video Match Review Habit",
+   "summary": "The player reviews every match on video with a coach and turns it into training.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Film and review",
+     "do": [
+      "Get permission and a good angle",
+      "Mark patterns under pressure"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Choose two themes for the next two weeks",
+      "Film again and look for the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-3",
+   "name": "Performance Test With Specialists",
+   "summary": "The player gets a full check of movement, strength and injury risk and acts on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test and plan",
+     "do": [
+      "See qualified specialists who know the sport",
+      "Set priorities with your coach"
+     ]
+    },
+    {
+     "name": "Recheck",
+     "do": [
+      "Repeat the tests in eight weeks",
+      "Tell your coach what changed in play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-4",
+   "name": "Clinic for a Public Program",
+   "summary": "The player leads a free clinic for juniors in a public program.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and lead",
+     "do": [
+      "Agree on numbers, safety and helpers",
+      "Demonstrate, then get everyone hitting"
+     ]
+    },
+    {
+     "name": "Leave something",
+     "do": [
+      "Share a practice sheet",
+      "Answer questions about the path"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-5",
+   "name": "Hitting Partner or Teaching Pro Work",
+   "summary": "The player earns income in tennis while training, with clear terms and safe practice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms and work",
+     "do": [
+      "Agree on hours, pay and insurance",
+      "Adapt to each player",
+      "Keep notes"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Check that training and rest still fit",
+      "Adjust"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-010-6",
+   "name": "Balloon Rally Contact Point",
+   "summary": "Learn to meet a balloon in front of your body with an open palm and keep it in the air with a partner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Clear a room",
+      "Blow up one balloon yourself",
+      "Pick up any broken pieces at once so no little one puts them in a mouth"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Stand sideways",
+      "Put your hitting palm behind the balloon",
+      "Say \"bounce\" as it drops and \"hit\" as you touch it"
+     ]
+    },
+    {
+     "name": "Rally",
+     "do": [
+      "Tap it to your partner",
+      "Count each touch",
+      "Step to it with small feet and keep watching it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Reach ten touches with the hand in front each time",
+      "Swap to the other side of your body and tell which felt harder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-020-6",
+   "name": "Score a Game With Coins",
+   "summary": "Learn fifteen, thirty, forty, deuce and tiebreak scoring by umpiring written games on a tabletop court.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make a court with service boxes",
+      "Put a coin for server and receiver",
+      "Mark right and left sides"
+     ]
+    },
+    {
+     "name": "Umpire",
+     "do": [
+      "Read twenty point results from a list",
+      "Call the server's score first",
+      "Move the server to the correct side after every point"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Play one game through three deuces",
+      "Score a tiebreak to seven by two and show when players change ends"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a tennis player interrupt with \"what's the score?\" at five points",
+      "Answer at once with who serves and from which side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-030-6",
+   "name": "Racket Grip Angle Map",
+   "summary": "Number the eight bevels of a racket handle and record the grip for each stroke so you can find it without looking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Label",
+     "do": [
+      "Hold the racket on edge",
+      "Number bevels one to eight from the top",
+      "Use small removable tape marks"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Ask a coach for your forehand, one- or two-handed backhand, volley and serve grips",
+      "Write where the index knuckle rests, such as bevel two for continental"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Sit down and change from forehand to volley grip twenty times",
+      "Look only after the change",
+      "Count misses"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the racket face angle each grip gives at waist height",
+      "Have the coach call four strokes and check your hand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-040-6",
+   "name": "Rally Length by the Numbers",
+   "summary": "Chart 60 points from recorded club or public matches and learn how many shots most points at your level really last.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Film or find",
+     "do": [
+      "Use a match with players' permission or a published one near your level",
+      "Record server, shots over the net and how the point ended"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group points into one to four shots, five to eight and nine or more",
+      "Mark winner, forced error and unforced error"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Guess the shares before you add them",
+      "Compare first-serve and second-serve points"
+     ]
+    },
+    {
+     "name": "Train from it",
+     "do": [
+      "With a coach, split one hour of practice to match the results",
+      "Explain why the serve and return earned the minutes you gave them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-050-6",
+   "name": "Volley Position Geometry",
+   "summary": "Use string and a scale court to show why closing to the net and shading to one side cuts off passing shots.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Mark a singles court to scale",
+      "Place an opponent at three spots behind the baseline",
+      "Stretch strings to the farthest good angles"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Put a coin where you would split-step after an approach",
+      "Measure how wide the gap is on each side",
+      "Move it forward and compare"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change the approach from crosscourt to down the line",
+      "Bisect the angle again",
+      "Mark where the lob becomes the danger"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a coach place five approaches",
+      "Put your coin within half a racket length of the best spot and explain the side you gave away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-060-6",
+   "name": "Tie-Break Pressure Script",
+   "summary": "Build a between-point routine and measure whether it holds in ten practice tiebreaks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Watch two calm players between points in recordings",
+      "List release, breathing, plan and ritual",
+      "Keep it inside the time rule"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Choose one physical cue, one slow breath out and one plan, such as \"body serve, forehand first\"",
+      "Drop anything about the result"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Play ten tiebreaks to seven over three weeks with a regular partner in ordinary lessons or practice",
+      "Mark each point done, rushed or skipped"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare points after the full routine with rushed ones",
+      "Tell the coach honestly if ten tiebreaks are too few to prove much",
+      "Revise one part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-070-6",
+   "name": "String Bed Blind Trial",
+   "summary": "Test three string setups without knowing which is which and choose by depth, spin and arm comfort and not by reputation.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With a stringer, prepare three similar frames or restring one",
+      "Change only tension or only string type",
+      "Let them code the labels"
+     ]
+    },
+    {
+     "name": "Hit",
+     "do": [
+      "At normal coached practice, play the same forty-ball pattern with each",
+      "Record balls landing past the service line, height over net and arm feel",
+      "Stop at any elbow or wrist pain"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Repeat on another day in a different order",
+      "Graph depth and misses"
+     ]
+    },
+    {
+     "name": "Unmask",
+     "do": [
+      "Choose before the codes are opened",
+      "Explain to the stringer how tension and string type matched or broke your expectation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-080-1",
+   "name": "Serve Pattern Probability Sheet",
+   "summary": "Turn 200 charted serves into a plan for which side, spin and place to use on each score.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use your own recorded matches",
+      "Mark score, side, wide, body or T, first or second and who won the point",
+      "Include double faults"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Find win rate for each place with the count beside it",
+      "Ignore any cell with fewer than ten serves",
+      "Compare pressure points with the rest"
+     ]
+    },
+    {
+     "name": "Counter",
+     "do": [
+      "Write what a smart returner would now expect",
+      "Mix places so the plan is not readable"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Bring two patterns to the coach",
+      "Use them in the next three matches",
+      "Report whether results changed and how weak the evidence still is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-090-6",
+   "name": "Load Plan From Junior to Pro Week",
+   "summary": "Design a twelve-week competition block that balances hitting, strength, travel and rest, and test it against your own load log.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Log",
+     "do": [
+      "Record court minutes times effort from one to ten, serves, sleep and soreness for four weeks",
+      "Keep the raw data"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "With coach and strength specialist, set heavy, medium and light weeks",
+      "Cap serves",
+      "Put recovery after travel and more than one match a day"
+     ]
+    },
+    {
+     "name": "Set stops",
+     "do": [
+      "With a sports clinician, write which pains or changes end practice and who gives clearance",
+      "Plan heat and fluids by event policy"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare planned and real load every week",
+      "Explain to the coach one week where winning tempted you to ignore the plan and what you did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-100-1",
+   "name": "Opponent Model Before a Final",
+   "summary": "Create a two-page scouting model on a high-level opponent from public footage and test its predictions during another of their matches.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Chart at least three matches on relevant surfaces",
+      "Mark serve place by score, return depth, rally direction and reply to short balls"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Write three tendencies with counts",
+      "Add the situation in which each disappears",
+      "Avoid gossip and injury rumors"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Before a fourth match, seal ten statements, such as \"backhand goes crosscourt after a high ball\"",
+      "Score them live from the stand or video"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Revise with your coach into two patterns and one early test",
+      "Explain what you would abandon after four games if the player has changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

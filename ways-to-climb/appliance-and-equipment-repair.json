@@ -1,0 +1,1757 @@
+{
+ "ladder": "appliance-and-equipment-repair",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-appliance-and-equipment-repair-000-1",
+   "name": "Home Appliance Hunt",
+   "summary": "The learner goes room by room with a grown-up, finds every appliance in the home and says what each one does. At the end there is a picture map of the home with a small drawing for every machine found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the rooms",
+     "do": [
+      "With a grown-up, draw a simple box for each room in your home",
+      "Talk about what an appliance is: a machine that does a job for the family",
+      "Guess how many you will find"
+     ]
+    },
+    {
+     "name": "Hunt room by room",
+     "do": [
+      "Walk through each room and point to every appliance, without touching plugs or cords",
+      "Say the name of each one, or ask if you do not know it",
+      "Draw a small picture of each one on your map"
+     ]
+    },
+    {
+     "name": "Tell the tour",
+     "do": [
+      "Take someone in your family on a tour with your map",
+      "At each appliance, say its name and the job it does",
+      "Count how many you found and see how close your guess was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 0,
+     "can_dos": [
+      "appliance-and-equipment-repair-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-000-3",
+   "name": "Something's Wrong Drill Week",
+   "summary": "For one week the family plays a pretend drill each day: a grown-up says an appliance smells hot, is sparking or is making a new noise, and the learner steps back and tells a grown-up right away. At the end the learner knows the three warning signs and what to do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three signs",
+     "do": [
+      "Learn the three signs that an appliance needs a grown-up: a hot smell, a spark, or a new noise",
+      "Learn the two things to do: step back and tell a grown-up straight away",
+      "Draw the three signs on a card for the fridge"
+     ]
+    },
+    {
+     "name": "A pretend drill each day",
+     "do": [
+      "Each day, when a grown-up says a pretend sign, step back from the appliance",
+      "Find a grown-up and tell them which appliance and which sign",
+      "Leave the appliance alone and do not try to turn it off yourself"
+     ]
+    },
+    {
+     "name": "Show the whole drill",
+     "do": [
+      "Name the three signs without looking at your card",
+      "Do one last drill for the family from start to finish",
+      "Tell a grown-up why you tell them even if you are not sure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 0,
+     "can_dos": [
+      "appliance-and-equipment-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-000-4",
+   "name": "My Book of Machines",
+   "summary": "The learner makes a picture book with a page for each of six appliances at home: a drawing, its name, its job and the sound it makes when it is working well. At the end there is a book the learner can read to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick and listen",
+     "do": [
+      "Choose six appliances in your home",
+      "Stand back with a grown-up and listen to each one while it runs",
+      "Make up a word for its normal sound, like hum, whirr or click"
+     ]
+    },
+    {
+     "name": "Make the pages",
+     "do": [
+      "Draw one appliance on each page",
+      "Tell a grown-up its name and its job so they can help you write the words",
+      "Add its normal sound word to the page"
+     ]
+    },
+    {
+     "name": "Read the book",
+     "do": [
+      "Read your book to someone at home",
+      "Say what each appliance does",
+      "Say what you would do if one made a sound that is not in your book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 0,
+     "can_dos": [
+      "appliance-and-equipment-repair-00-head-1",
+      "appliance-and-equipment-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-010-1",
+   "name": "Model Number Hunt",
+   "summary": "In one weekend the learner tracks down the model number plate on the family's appliances and builds a household register. At the end there is a one-page list of every appliance, its maker's model number and where its manual is kept.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn where plates hide",
+     "do": [
+      "Ask a grown-up to show you the model number plate on one appliance",
+      "Learn the usual hiding spots: inside the door, on the door edge, underneath or on the back",
+      "Make a register sheet with columns for appliance, model number, plate location and manual"
+     ]
+    },
+    {
+     "name": "Hunt six appliances",
+     "do": [
+      "With a grown-up beside you, and only on machines that are switched off and cool, find the plate on at least six appliances and copy each model number exactly",
+      "Ask a grown-up to check any plate that is behind or under a machine instead of moving it yourself",
+      "Read each number back to check you copied it right"
+     ]
+    },
+    {
+     "name": "Match and hand over",
+     "do": [
+      "Find the paper manual for each appliance, or note that it is missing",
+      "Check that the model number on the manual matches the plate",
+      "Give the finished register to a grown-up and find any model number they ask for within a minute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 10,
+     "can_dos": [
+      "appliance-and-equipment-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-010-2",
+   "name": "The Manual Has the Answer",
+   "summary": "The learner becomes the family's manual reader: family members ask real questions about the appliances and the learner finds each answer in the use-and-care manual. By the end they have answered five questions and can show the page for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the layout",
+     "do": [
+      "Pick one appliance manual and find the contents page, the safety pages, the care section and the troubleshooting chart",
+      "Find the model number in the manual and match it to the plate on the appliance",
+      "Read the care section all the way through"
+     ]
+    },
+    {
+     "name": "Find five answers",
+     "do": [
+      "Ask family members for five real questions, such as what a light means or how often to clean a filter",
+      "Find each answer in the right manual",
+      "Write the answer in your own words with the page number beside it"
+     ]
+    },
+    {
+     "name": "Answer one live",
+     "do": [
+      "Have a grown-up ask a new question you have not seen",
+      "Find the model number, pick the right manual and find the answer while they watch",
+      "Show them the page and explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 10,
+     "can_dos": [
+      "appliance-and-equipment-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-010-4",
+   "name": "Care Cards for Every Machine",
+   "summary": "The learner turns the care pages of the manuals into short picture cards and fixes one near each appliance. At the end four appliances each have a card that tells anyone in the family what care to do and how often.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull the care steps",
+     "do": [
+      "Choose four appliances and find the care section in each manual",
+      "Copy the routine jobs and how often each is due",
+      "Note any job the manual says only a service person should do, and leave it off your card"
+     ]
+    },
+    {
+     "name": "Draft the cards",
+     "do": [
+      "Write each job as short numbered steps, starting with unplug it or switch it off",
+      "Add a small drawing of the part to clean",
+      "Write the model number and the manual page on the back"
+     ]
+    },
+    {
+     "name": "Test and put up",
+     "do": [
+      "Ask a grown-up to follow one card while you watch, with the machine unplugged and cool, and fix any step that confused them",
+      "Fix each card inside a cupboard or on a wall near its appliance, away from heat and water",
+      "Walk a grown-up through all four cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 10,
+     "can_dos": [
+      "appliance-and-equipment-repair-10-head-1",
+      "appliance-and-equipment-repair-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-000-6",
+   "name": "Hum, Whirr, Slosh or Click",
+   "summary": "Learn the everyday sounds of six home machines by copying them so a new noise is easy to notice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Stand with a grown-up near the fridge, washer, fan, vacuum, dishwasher and microwave as each one runs",
+      "Make its sound with your mouth",
+      "Say what job it is doing"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Turn your back while the grown-up copies a sound",
+      "Name the machine",
+      "Point to where it lives"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Have the grown-up tap a spoon for a pretend new noise",
+      "Say \"that sounds different!\"",
+      "Stay back and fetch a grown-up instead of touching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 0,
+     "can_dos": [
+      "appliance-and-equipment-repair-00-head-1",
+      "appliance-and-equipment-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-10",
+   "name": "Hard Case at the Tuesday Table",
+   "summary": "Turn one hard case a month into a lesson your team can use in ten minutes, wrong turns included.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Use complaint, conditions, tests, false trail, cause and proof on one page",
+      "Add the photo or trace that decided it",
+      "Remove customer details"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give the team the first three facts and let them call for tests",
+      "Admit the part you replaced for nothing",
+      "Ask a newer technician to sum up"
+     ]
+    },
+    {
+     "name": "Store",
+     "do": [
+      "File it by symptom and model, not only by part",
+      "Add the maker's bulletin if one exists",
+      "Correct it if a later case proves you wrong"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count when a teammate solves a call from the file",
+      "Ask them what was missing",
+      "Hand the next session to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-070-10",
+   "name": "Replacement Honesty Log",
+   "summary": "Record every time you advise replacement for a season and let a colleague check if repair truly did not pay.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Log",
+     "do": [
+      "Write age, fault, part supply, repair cost, expected life and what the company earns from each choice",
+      "Add the customer's own reason"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Give a colleague ten cases with your advice hidden",
+      "Have them choose",
+      "Talk through each disagreement"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Call a customer if you now think your advice was wrong",
+      "Tell the manager if a sales target is pulling the answers",
+      "Change your cut-off in writing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare your replacement rate with others on like machines",
+      "Show a case where you turned down the better sale",
+      "Publish the test the team will use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 70,
+     "can_dos": [
+      "appliance-and-equipment-repair-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-070-11",
+   "name": "Warranty Claim Without Rework",
+   "summary": "Submit twenty warranty claims that pay the first time and coach two technicians to do the same.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the maker's labor codes, time limits, photo rules and returned part rules",
+      "Study five refused claims and why"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Collect model, serial, sale date, complaint, reading, cause and correction",
+      "Make the words match the evidence",
+      "Never bend a cause to fit the coverage"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Have two technicians write their next claims",
+      "Send back only a question, not a rewrite",
+      "Show them what a claims reviewer sees"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count paid, returned and refused",
+      "Fix the line that fails most",
+      "Keep customers informed when the answer is no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 70,
+     "can_dos": [
+      "appliance-and-equipment-repair-70-head-1",
+      "appliance-and-equipment-repair-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-6",
+   "name": "Second Visit Teardown",
+   "summary": "Find out why jobs need a second visit and raise the first-time fix rate with one change you can prove.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Count a job as fixed once only if nobody returns within thirty days",
+      "Pull three months of calls",
+      "Check fifty by hand for hidden returns"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Split the misses into no part, wrong diagnosis, no time, no access and new fault",
+      "Add drive time and lost bookings to each"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Pick the costliest cause",
+      "Try one fix, such as model numbers before dispatch or a new van stock list",
+      "Run it with half the crew"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare both halves on the same kinds of jobs",
+      "Note parts money tied up",
+      "Keep it only if the whole cost falls"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-7",
+   "name": "True Cost of One Service Call",
+   "summary": "Work out what one service call really costs and rebuild rates so repair, warranty and goodwill work are each understood.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Pull wages, taxes, benefits, vans, insurance, training, office and parts carrying cost from the books",
+      "Reconcile to the ledger"
+     ]
+    },
+    {
+     "name": "Divide",
+     "do": [
+      "Count hours truly billed, not paid",
+      "Work out cost per billable hour and per stop",
+      "Add drive time by zone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the margin for customer-paid, warranty and contract work after returned parts and unpaid time",
+      "Name what is losing money"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Set a rate a customer can understand",
+      "Test it on last season's jobs",
+      "Have an accountant and a technician each find one flaw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-9",
+   "name": "Dispatch Board, Eight Weeks",
+   "summary": "Run dispatch for eight weeks and get more promised arrivals kept without pushing technicians into unsafe hurry.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Match calls to skill, certificate, parts and place",
+      "Hold two slots a day for no-cool and danger calls",
+      "Agree a real lunch"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Check the board at fixed times",
+      "Call the customer before the window is missed",
+      "Move the job, not the blame"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask each technician weekly which booking was wrong before they left",
+      "Fix the questions the phone asks"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Chart kept windows, hours, miles and callbacks together",
+      "Look for one that got worse while another improved",
+      "Hand over a written routine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-10",
+   "name": "Slow Season Pay Plan",
+   "summary": "Write a plan for a lean stretch that treats technicians, customers and suppliers fairly and share it before money is short.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Forecast thirteen weeks of cash in and out",
+      "Mark payroll, tax and supplier dates",
+      "Choose the point that starts the plan"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Write what gets cut first, such as owner's draw and unused subscriptions, and what does not, such as wages earned, test gear and guarantees",
+      "Check wage law"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell the crew the facts and options, such as shared hours or training days",
+      "Let them propose others",
+      "Give customers no rushed or invented repairs"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Test the plan on your worst past quarter",
+      "Have an accountant and a crew member approve it",
+      "Review who carried the burden when it ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-11",
+   "name": "Fix Fund With a Community Partner",
+   "summary": "Set up repairs for families who cannot afford them, run through a trusted community group and paid for in a way that lasts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Let the partner decide who qualifies and keep that information",
+      "Set limits on machines, age and parts",
+      "Put guarantee and liability in writing"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Book the jobs in normal slots with normal quality",
+      "Pay technicians for their time",
+      "Use tested refurbished parts only where allowed"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Give each family the same choices and respect as any customer",
+      "Say honestly when a machine is not worth fixing and help find a sound one"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Report jobs, cost, working after ninety days and waste avoided with no names",
+      "Ask the partner what felt unkind",
+      "Set next year's budget"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-hands-1",
+      "appliance-and-equipment-repair-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-7",
+   "name": "Failure Pareto to Design Change",
+   "summary": "Use a year of field failures to get one design changed and follow it until fewer machines come back.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Join claims, parts and call notes",
+      "Fix wrong part codes",
+      "Work out failures per thousand units in service, not raw counts"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Rank by safety, cost and lost use",
+      "Compare age at failure and build batch",
+      "Have returned parts examined to prove the cause"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Meet design, quality and buying with the parts on the table",
+      "Give the cost of doing nothing",
+      "Agree a change and test that would fail today's part"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track units built after the change against those before at the same age",
+      "Publish the result inside the company",
+      "Reopen it if a new failure appears"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-8",
+   "name": "Parts Shelf Ten Years On",
+   "summary": "Plan how a product will still have its critical parts and software ten years after the last one is sold.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rank",
+     "do": [
+      "List parts by failure rate, safety and whether anything else fits",
+      "Mark sole suppliers, dated chips, seals that age and locked software"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Use units in service, retirement and failure by age to give a low and high demand",
+      "Compare last-time buys, redesign, reuse and shared drawings"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read repair-right, warranty and parts-supply duties where it is sold",
+      "Have counsel confirm them",
+      "Price access for owners and independent shops"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present a plan with stock, trigger points and release of information at the end",
+      "Test it on a product that is already ten years old"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-9",
+   "name": "Remote Diagnosis Scorecard",
+   "summary": "Judge a remote diagnostic tool for a season against technicians' proven findings and draw the line where a person must go.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose what counts as right before you look",
+      "Log the tool's and technician's answers separately. At any sign of gas or fire, tell the customer: everyone out, then call 911 from outside. For heat or shock, tell them and the technician: hands off"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Count correct, false alarm, missed fault and no answer by product and fault",
+      "Weigh a missed gas, heat or shock hazard far above a wasted trip"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Feed back the worst group",
+      "Retest on new cases",
+      "Check it works for old software, poor connections and customers with little English"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write what it can close, what it can only suggest and what always sends a technician",
+      "Give customers a way to say no",
+      "Review it yearly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-10",
+   "name": "Plain Testimony on Repair Rights",
+   "summary": "Give public testimony or a published comment on a repair rule that states your interest, your evidence and what the other side gets right.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the whole bill or proposed rule",
+      "Mark who must provide parts, tools and manuals, for what price and with which safety limits",
+      "Find how it treats trade secrets"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Bring repair times, refused parts and safety incidents from your own records",
+      "Include a case that cuts against you",
+      "Ask an attorney to check legal claims"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Say who pays you in the first line",
+      "Use one real machine to explain",
+      "Answer in plain words and offer exact wording for a fix"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish sources and the text",
+      "Correct any figure that is challenged and wrong",
+      "Report back to technicians and customers on what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-heart-1",
+      "appliance-and-equipment-repair-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-11",
+   "name": "Engineers Ride the Van",
+   "summary": "Take product engineers on real service calls and turn what they saw into dated design actions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get customers' agreement",
+      "Choose machines the engineers designed",
+      "Brief them on shoe covers, privacy and hands off"
+     ]
+    },
+    {
+     "name": "Ride",
+     "do": [
+      "Let them watch the whole job, including the cramped cabinet and the broken clip",
+      "Have the technician think aloud",
+      "Ask the customer what the fault cost them"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Put photos and minutes in order",
+      "Separate annoyance from pattern with field data",
+      "Let each engineer choose one thing to change"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hold a review at ninety days",
+      "Check drawings or manuals that changed",
+      "Send a technician to test the new version",
+      "Tell the customers what came of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-hands-1",
+      "appliance-and-equipment-repair-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-6",
+   "name": "Weibull Curve to Service Strategy",
+   "summary": "Use life data on one product to set its warranty, maintenance, parts and end-of-life strategy and defend it to skeptics.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect failure ages and the machines still running, since leaving out survivors makes a product look worse",
+      "Separate failure modes"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Fit a Weibull distribution for each mode",
+      "Read the shape to tell early faults, chance faults and wear-out",
+      "Show confidence bounds"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare a design fix, burn-in, planned replacement and run-to-failure by cost, safety and waste",
+      "State who bears each"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hold back the latest year of data and test your forecast on it",
+      "Let a reliability engineer and a finance lead challenge it",
+      "Write what would reverse the choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-7",
+   "name": "Stop-Sale and Recall Drill",
+   "summary": "Lead a full recall exercise that shows how fast your operation can stop a dangerous product and reach every owner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write a scenario from real failure types, such as an overheating heater control",
+      "Name who can stop sales without asking marketing",
+      "Have counsel confirm reporting duties"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Trace units by serial number through stores, vans, parts bins and homes",
+      "Draft the owner notice in plain words",
+      "Book the remedy capacity"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Add a false report, a missing batch record and a news call",
+      "Keep safety decisions apart from cost",
+      "Protect the technician who raised it first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Time notice, stop and trace",
+      "Count units you could not find",
+      "Fix the three worst gaps and repeat the hardest part within a quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-hands-1",
+      "appliance-and-equipment-repair-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-8",
+   "name": "Helper to Trainer Curriculum",
+   "summary": "Design a training path that takes a helper to certified technician and a technician to trainer, and prove both steps work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Watch expert, average and new technicians on the same jobs",
+      "List the decisions that differ",
+      "Tie each stage to a performance test and outside certificate"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Mix bench faults, supervised calls and short theory",
+      "Pay for learning time",
+      "Write lockout, live test, gas and refrigerant sign-offs that nobody can skip"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Run it in two places with different trainers",
+      "Score with people who did not teach",
+      "Ask those who left why"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare time to competence, callbacks, injuries and pay with the old way",
+      "Have a graduate teach the next group while you only observe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-9",
+   "name": "Twelve Shops, One Standard",
+   "summary": "Lead a network of repair shops through a year to one shared standard for safety, quality and cost without flattening what works locally.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Use the same definitions for callbacks, injuries, first-time fixes, wait and cost",
+      "Audit a random sample",
+      "Expect early numbers to look worse as reporting improves"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Have shop leads write the few rules that are the same everywhere",
+      "Leave the rest to them",
+      "Fund the shop with the hardest start"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Visit each shop every quarter",
+      "Pair a strong one with a weak one on a single problem",
+      "Publish misses, your own office's included"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare shops after adjusting for product mix and distance",
+      "Have an outsider check three claims",
+      "Keep, change or drop each rule in the open"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-10",
+   "name": "Sales Pressure Red Line",
+   "summary": "Review every quarter whether targets and bonuses are bending repair advice, and remove any that do.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write lines nobody crosses, such as hiding a hazard, inventing a fault or refusing to quote a repair",
+      "Put them above revenue in the pay plan"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Compare replacement advice before and after a promotion",
+      "Send a test machine with a known small fault to random shops",
+      "Hear technicians through a private route"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Tell and repay affected customers",
+      "Change the target before you blame a person",
+      "Protect whoever reported it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish the number of cases and what changed",
+      "Have an independent reviewer test the next quarter",
+      "Report it to the owners beside profit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-000-8",
+   "name": "Cardboard Washer Day",
+   "summary": "You turn a big box into a washing machine and play a repair shop where strange noises mean \"stop and tell\".",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Draw a round door and big buttons on a cardboard box",
+      "Put real socks in the drum"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Push the button, spin around and make the swish and hum",
+      "Say what goes in dirty and comes out clean"
+     ]
+    },
+    {
+     "name": "Hear trouble",
+     "do": [
+      "Let a grown-up make a clunk, a buzz or a \"hot smell\" sign",
+      "Take your hands away and call \"Come and see!\""
+     ]
+    },
+    {
+     "name": "Trade machines",
+     "do": [
+      "Turn the box into a fridge, then a fan",
+      "Say what each one does for the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 0,
+     "can_dos": [
+      "appliance-and-equipment-repair-00-head-1",
+      "appliance-and-equipment-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-010-9",
+   "name": "Spray Arm Loading Map",
+   "summary": "You use the dishwasher's manual to draw a loading map that shows how water reaches every dish.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the pages",
+     "do": [
+      "Look up the loading pictures for your exact model",
+      "Note where the spray arms are and which way the water flies"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Sketch both racks from above",
+      "Place cutouts for plates, bowls, cups, pans and sharp knives, which the adult loads"
+     ]
+    },
+    {
+     "name": "Spot the shadows",
+     "do": [
+      "Find where one dish hides another or a tall pan would stop the arm from turning",
+      "Move the cutouts until each dirty face sees the spray"
+     ]
+    },
+    {
+     "name": "Post and test",
+     "do": [
+      "Tape the map near the machine for a week",
+      "Ask the family which dish still came out dirty and use the manual to say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 10,
+     "can_dos": [
+      "appliance-and-equipment-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-010-11",
+   "name": "Wash Tag to Washer Dial",
+   "summary": "You make a matching chart that links the little symbols on clothing tags to the settings on your own washer and dryer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the symbols",
+     "do": [
+      "Find the tub, triangle, square, iron and circle and what dots and bars add",
+      "Copy eight tags from your own closet"
+     ]
+    },
+    {
+     "name": "Read the machine",
+     "do": [
+      "Use the manual to find what each cycle does to water, spin and heat",
+      "Write the name exactly as it appears on the dial"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Draw a line from each tag to one washer setting and one dryer setting",
+      "Mark the \"never\" ones, such as a wool sweater and high heat"
+     ]
+    },
+    {
+     "name": "Try the chart",
+     "do": [
+      "Have someone hand you five clothes and set the pretend dial on paper",
+      "Check your answers with the person who does the most laundry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 10,
+     "can_dos": [
+      "appliance-and-equipment-repair-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-12",
+   "name": "Three-Week Fault Diary Form",
+   "summary": "You design the diary a customer keeps when a machine fails only sometimes, then test whether it catches the pattern.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List the suspects",
+     "do": [
+      "Think of heat, vibration, humidity, load, voltage dips, time since start and other appliances running",
+      "Turn each into something a customer can see and tick"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Fit it on one page with no trade words",
+      "Leave a box for photos of the display and the exact time"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Have three households track anything intermittent, such as a dropped internet connection or a noisy pipe",
+      "See which boxes stay empty"
+     ]
+    },
+    {
+     "name": "Read it back",
+     "do": [
+      "Plot the failures against each column and name the leading suspect",
+      "Show a colleague what test you would bring on the visit because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-13",
+   "name": "Waveform Captures, Blind",
+   "summary": "You learn to read saved oscilloscope pictures from appliance circuits until a sick signal looks wrong at first sight.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect captures",
+     "do": [
+      "Get at least twenty from training files or a senior technician",
+      "Include clean and noisy speed sensors, motor drive output, ripple on a supply and a bouncing contact"
+     ]
+    },
+    {
+     "name": "Note the scale",
+     "do": [
+      "Write volts and time per division before you look at the shape",
+      "Work out frequency from one cycle"
+     ]
+    },
+    {
+     "name": "Call it blind",
+     "do": [
+      "State normal or faulty and what part could make that picture",
+      "Record where a fault code would have pointed instead"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Go over your misses with the person who took the captures",
+      "Write a one-line rule for each trap, such as a probe setting that made a good signal look bad"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-14",
+   "name": "Control Board Schematic Walk",
+   "summary": "You color and annotate the schematic of one appliance control board until you can say what each block does and how it could fail.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the blocks",
+     "do": [
+      "Mark mains input, power supply, processor, relay or triac drivers, sensors and display",
+      "Circle the isolation gap between high and low voltage"
+     ]
+    },
+    {
+     "name": "Follow one output",
+     "do": [
+      "Trace a pump command from processor to driver to relay to connector",
+      "Write the expected state at each point on and off"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Fail a capacitor, a relay contact, a driver transistor and a connector pin on paper",
+      "Say what the owner sees and which test separates them"
+     ]
+    },
+    {
+     "name": "Choose the level",
+     "do": [
+      "Decide for each whether to reseat, repair the part, swap the board or fix the harness",
+      "Have a bench technician argue for a different answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-15",
+   "name": "What the Code Really Measured",
+   "summary": "You rewrite a manufacturer's fault code list so each code says what the board sensed, not which part to buy.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick a model",
+     "do": [
+      "Get the tech sheet's codes and test conditions",
+      "Choose the twelve seen most often"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Turn \"drain pump error\" into \"water level did not fall in the set time\"",
+      "List every cause that could make that true, including a kinked hose"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Put the free checks first and parts last",
+      "Mark codes that can be set by a second, earlier fault"
+     ]
+    },
+    {
+     "name": "Challenge the software",
+     "do": [
+      "Compare your list with a diagnostic app's suggested part on six closed cases",
+      "Report to the team where it was right and where it would have cost a customer a good board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-060-16",
+   "name": "Case File for Night Techs",
+   "summary": "You turn one stubborn solved fault into a file that a tired colleague could find and use in three minutes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the case",
+     "do": [
+      "Pick one that took more than one visit",
+      "Get the original notes, readings and photographs together"
+     ]
+    },
+    {
+     "name": "Strip it down",
+     "do": [
+      "Write symptom, conditions, false trails, the test that cracked it and the fix",
+      "Keep the wrong turn that cost the most time"
+     ]
+    },
+    {
+     "name": "Make it findable",
+     "do": [
+      "Title it with model family and symptom in the words a customer uses",
+      "Add codes, part numbers and which other models share the design"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Give a colleague only the original complaint and see whether they reach the file",
+      "Cut anything they skipped and post the final version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 60,
+     "can_dos": [
+      "appliance-and-equipment-repair-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-070-12",
+   "name": "Comeback Turned Into a Lesson",
+   "summary": "You take one repair that failed twice and build a forty-minute lesson that would have stopped it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the real gap",
+     "do": [
+      "Read both tickets and interview the technicians without blame",
+      "Decide whether it was knowledge, a skipped check, a bad part or a rushed schedule"
+     ]
+    },
+    {
+     "name": "Write the target",
+     "do": [
+      "State what a learner will do at the end and how you will see it",
+      "Tie it to the shop's written standard"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use photographs, a diagram and one decision with a tempting wrong answer",
+      "Plan where they talk and where you stay quiet"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Give the same five-question case before and two weeks after",
+      "Show the service manager the scores and whether that comeback has returned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 70,
+     "can_dos": [
+      "appliance-and-equipment-repair-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-070-14",
+   "name": "Two Seniors, One Score Sheet",
+   "summary": "You and another senior technician grade the same photographed repairs separately and keep fixing the standard until your scores agree.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick ten jobs",
+     "do": [
+      "Use closed jobs with before and after photographs, readings and notes",
+      "Remove the technicians' names"
+     ]
+    },
+    {
+     "name": "Score apart",
+     "do": [
+      "Grade wiring, fasteners, leaks, test readings, cleanup and paperwork from your current checklist",
+      "Write a reason for each lost mark"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "List every item where you differ",
+      "Rewrite \"neat wiring\" into something visible, such as clipped every so many inches and clear of heat"
+     ]
+    },
+    {
+     "name": "Try again",
+     "do": [
+      "Grade ten more with the new sheet and find the share that match",
+      "Teach it to one newer technician and see whether they score their own work the same way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 70,
+     "can_dos": [
+      "appliance-and-equipment-repair-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-080-12",
+   "name": "Maintenance Plan Priced Honestly",
+   "summary": "You design a yearly maintenance plan, price it from your own failure records and decide whether you could sell it with a clear conscience.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Pull two years of tickets and count faults that a planned visit would truly have caught",
+      "Drop any task the owner's manual lets a customer do for free"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Add travel, minutes, supplies, scheduling and missed visits",
+      "Compare first-time fix rate and labor rate with and without the plan"
+     ]
+    },
+    {
+     "name": "Write the terms",
+     "do": [
+      "State in plain words what is covered, what is not and how to cancel",
+      "Take out any line that works only if the customer forgets"
+     ]
+    },
+    {
+     "name": "Judge it",
+     "do": [
+      "Show ten sample customers' costs with and without the plan",
+      "Have your bookkeeper and one technician say who loses, then change or drop it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 80,
+     "can_dos": [
+      "appliance-and-equipment-repair-80-head-1",
+      "appliance-and-equipment-repair-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-090-12",
+   "name": "Service Manual Access Audit",
+   "summary": "You test how hard it is for an independent shop, an owner and an authorized shop to get repair information for the same twenty products.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Choose twenty models across four makers and a list of eight items, such as schematic, fault codes, parts diagram, service mode and software reset",
+      "Write one fair request script"
+     ]
+    },
+    {
+     "name": "Ask three ways",
+     "do": [
+      "Record what each kind of asker is given, how long it took and what it cost",
+      "Keep every reply and note the date"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Separate \"not made\", \"made but refused\" and \"available only with a paid tool\"",
+      "Check the results against repair laws where you work"
+     ]
+    },
+    {
+     "name": "Publish carefully",
+     "do": [
+      "Send each maker its results to correct before release",
+      "Present the three changes that would help repairs most and the makers' best argument against each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 90,
+     "can_dos": [
+      "appliance-and-equipment-repair-90-head-1",
+      "appliance-and-equipment-repair-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-appliance-and-equipment-repair-100-12",
+   "name": "Last-Time Buy for an Old Model",
+   "summary": "You decide how many control boards to order when a supplier ends production, so that owners are not left with scrap or you with a warehouse of dust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use units sold by year, survival curve, board failure rate and share that owners choose to repair",
+      "Mark where the data stops and a guess begins"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Project yearly demand to the end of your support promise",
+      "Give a low, middle and high case, not a single number"
+     ]
+    },
+    {
+     "name": "Find other routes",
+     "do": [
+      "Compare a redesigned board, repaired returns and parts taken from scrapped machines",
+      "Check safety approval and quality testing for each"
+     ]
+    },
+    {
+     "name": "Decide and own it",
+     "do": [
+      "Present the order, the cost of being wrong in each direction and what owners will be told",
+      "Name the date and signal that would reopen the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "appliance-and-equipment-repair",
+     "rung": 100,
+     "can_dos": [
+      "appliance-and-equipment-repair-100-head-1",
+      "appliance-and-equipment-repair-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

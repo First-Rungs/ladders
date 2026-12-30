@@ -1,0 +1,1961 @@
+{
+ "ladder": "engineering-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-engineering-science-005-5",
+   "name": "Whose Idea Was It Wall",
+   "summary": "The builder improves a design with help and gives each helper credit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and ask",
+     "do": [
+      "Make a paper bridge",
+      "Test it with coins with a grown-up beside you, keep the coins out of your mouth and away from any other child under five, and put them all away afterward",
+      "Try one idea from each of three people"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Put names beside the changes",
+      "Show which one helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 5,
+     "can_dos": [
+      "engineering-science-05-heart-1",
+      "engineering-science-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-030-4",
+   "name": "Three Systems, One Fault",
+   "summary": "The builder shows how one small fault spreads through a device.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and break",
+     "do": [
+      "Map the mechanical, electrical and software parts",
+      "With an adult, use a small battery device and disconnect one thing while it is off"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what each system did next",
+      "Name the best place to check first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 30,
+     "can_dos": [
+      "engineering-science-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-030-5",
+   "name": "Practice Judges Night",
+   "summary": "The builder presents a device to friendly judges who ask hard questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and present",
+     "do": [
+      "Choose tests and pictures to show",
+      "Speak for three minutes",
+      "Answer from evidence"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Write down each critique",
+      "Change one thing before the contest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 30,
+     "can_dos": [
+      "engineering-science-30-hands-2",
+      "engineering-science-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-1",
+   "name": "Tallest Tower Challenge",
+   "summary": "In one family tower hour, the learner builds a block tower that stands on its own, marks its height, and builds it again taller each time it falls. The marks on a strip of paper show every tower getting taller.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "First tower",
+     "do": [
+      "Build a tower from big blocks on the floor, with a grown-up beside you, that stands with nobody holding it",
+      "Stand a strip of paper beside it and, with help, mark how tall it is",
+      "Add blocks until it falls"
+     ]
+    },
+    {
+     "name": "Taller every time",
+     "do": [
+      "When it falls, take a breath and start again without stopping the game",
+      "Try a wider bottom or bigger blocks low down and see what happens",
+      "Build a tower taller than your first mark, let it stand for a count of ten, and show a grown-up both marks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-hands-1",
+      "engineering-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-2",
+   "name": "Paper Tower Workshop",
+   "summary": "The learner turns flat paper into a tower by rolling, folding and taping it, first as tall as a shoe and then as tall as their knee. The finished tower stands on its own on the table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make paper stand up",
+     "do": [
+      "Try to stand a flat sheet on its edge and see what happens",
+      "Roll one sheet into a tube and fold another into a zigzag, and stand them up",
+      "Tape a few pieces together into a tower as tall as your shoe"
+     ]
+    },
+    {
+     "name": "Go knee-high",
+     "do": [
+      "Add more tubes or folds to make the tower as tall as your knee",
+      "If it leans or falls, change one part and stand it up again",
+      "Let go, count to ten, and show someone the tower standing on its own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-3",
+   "name": "Material Hunt Walk",
+   "summary": "On a walk around the block or a playground, the learner finds things made of wood, metal, plastic and paper, touches them, and says why each was made of that. They come home with a rubbing or drawing of each material.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet the materials",
+     "do": [
+      "At home, hold something made of wood, metal, plastic and paper and say each name",
+      "Tap each one, feel if it is cold, hard or bendy, and say one thing you notice"
+     ]
+    },
+    {
+     "name": "Hunt outside",
+     "do": [
+      "Walk together and find each of the four materials doing a job, like a metal railing or a wooden bench",
+      "Make a crayon rubbing or a quick drawing of each one",
+      "Talk about why a slide is not made of paper"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell what each is good for",
+     "do": [
+      "Lay out your rubbings and name the material in each",
+      "Tell a grown-up one thing each material is good for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-head-1"
+     ]
+    },
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-4",
+   "name": "Try Again Picture Wall",
+   "summary": "For two weeks, every time a build falls down and the learner builds it again, they draw a quick picture of the comeback and stick it on the wall. At the end the learner tells the story of their best comeback.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the wall",
+     "do": [
+      "Pick a spot on a wall or the fridge for comeback pictures",
+      "Choose a calm thing to do when a build collapses, like three slow breaths",
+      "Use blocks too big to fit in a mouth, with a grown-up beside you"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Two weeks of building",
+     "do": [
+      "Build something most days from big blocks, cups, boxes or cushions",
+      "When it falls, do your calm thing and build it again",
+      "Draw a quick picture of each build you started again and put it on the wall"
+     ]
+    },
+    {
+     "name": "Comeback story",
+     "do": [
+      "Look at the pictures with a grown-up",
+      "Tell the family about the build that fell the most and what you did to make it stand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-005-1",
+   "name": "Paper Bridge Coin Test",
+   "summary": "The learner builds a bridge from one sheet of paper across a gap between two books, counts how many coins it holds, then changes one thing and tests again. A results strip shows both counts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "First bridge",
+     "do": [
+      "Keep a grown-up beside you while the coins are out, and have them put the coins away each time you stop",
+      "Set two stacks of books a hand's length apart and lay one sheet of paper across",
+      "Add coins one at a time in the middle until the bridge drops, and keep the coins out of your mouth and away from any other child under five",
+      "Write down how many coins it held"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Pick one change, such as folding the paper into a fan or rolling up its sides",
+      "Keep the gap, the paper and the coins the same and test again",
+      "Write the new count next to the old one"
+     ]
+    },
+    {
+     "name": "Explain the test",
+     "do": [
+      "Try one more change the same way",
+      "Show someone your best bridge holding coins and tell them why you only changed one thing each time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 5,
+     "can_dos": [
+      "engineering-science-05-head-1",
+      "engineering-science-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-head-1",
+      "bridge-building-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "materials-engineering",
+     "rung": 10,
+     "can_dos": [
+      "materials-engineering-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-005-3",
+   "name": "One Change a Week",
+   "summary": "For four weeks the learner runs one fair test a week on a paper or cardboard design, changing only one thing each time, and at least once tries an idea from someone else and says whose it was. A test log shows every week's change and result.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Pick a paper design to improve, such as a paper plane, a paper bridge or a cup tower",
+      "Make a log with a column for the week, the one thing you changed, and the result",
+      "Test the design as it is and write down the first result"
+     ]
+    },
+    {
+     "name": "Test once a week",
+     "do": [
+      "Each week, change one thing only and say out loud what you kept the same",
+      "Test it three times and write down the results",
+      "Ask someone in the family for an idea, try it one week, and write their name next to it in the log"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Show a grown-up the log and point to the change that helped most",
+      "Explain why changing two things at once would have spoiled the test",
+      "Thank the person whose idea you used and say what it did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 5,
+     "can_dos": [
+      "engineering-science-05-head-1",
+      "engineering-science-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "fair-tests-and-flight-logs",
+     "can_dos": [
+      "paper-airplanes-4-head-1",
+      "paper-airplanes-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-010-1",
+   "name": "Kitchen Measuring Lab",
+   "summary": "The learner measures length with a ruler, mass with a kitchen scale and time with a timer, three things each, and records every result in a neat table with its unit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the tools",
+     "do": [
+      "Find the zero mark on the ruler and measure a pencil from zero",
+      "Set the kitchen scale to zero and weigh a piece of fruit",
+      "Start and stop the timer for how long a spoonful of rice takes to pour"
+     ]
+    },
+    {
+     "name": "Measure and record",
+     "do": [
+      "Draw a table with columns for what, how much and unit",
+      "Measure the length of three things, the mass of three things and the time of three things",
+      "Write every result with its unit"
+     ]
+    },
+    {
+     "name": "Table check",
+     "do": [
+      "Ask a grown-up to pick two rows and measure them again in front of them",
+      "Show that every row in your table has a unit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 10,
+     "can_dos": [
+      "engineering-science-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "scientific-investigation",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "scientific-investigation-3-hands-1",
+      "scientific-investigation-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-010-2",
+   "name": "Guess Then Measure Night",
+   "summary": "The learner runs a family estimate night: everyone writes an estimate for ten measurements before the learner takes each one. The estimate sheet shows every guess beside the real result and how far off it was.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the night",
+     "do": [
+      "Choose ten things to measure: some lengths, some masses and some times",
+      "Make an estimate sheet with a column for each person's estimate and one for the result",
+      "Write your own estimate for all ten before measuring anything"
+     ]
+    },
+    {
+     "name": "Run estimate night",
+     "do": [
+      "Collect everyone's estimate with its unit for each item",
+      "Measure each one with the ruler, scale or timer and write the result",
+      "Work out how far off each estimate was"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Circle your best estimate and your worst",
+      "Tell the family whether everyone's estimates got closer as the night went on and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 10,
+     "can_dos": [
+      "engineering-science-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-010-3",
+   "name": "The Units Mix-Up Comic",
+   "summary": "The learner measures a shelf in both centimeters and inches, then draws a short comic in which a builder leaves the unit off and the shelf comes out the wrong size. The comic ends with the rule engineers follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Two units, one shelf",
+     "do": [
+      "Measure a shelf or table with the centimeter side of a ruler or tape and write the number and unit",
+      "Measure it again with the inch side and write that number and unit",
+      "Cut a paper strip that is the first number long in the wrong unit and hold it against the shelf"
+     ]
+    },
+    {
+     "name": "Draw the comic",
+     "do": [
+      "Plan four to six boxes: the order, the missing unit, the wrong-size shelf, the fix",
+      "Draw and letter the comic",
+      "Read it to someone and explain why engineers always write units"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 10,
+     "can_dos": [
+      "engineering-science-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-010-4",
+   "name": "Park Path Survey",
+   "summary": "The learner surveys a stretch of a nearby park or trail: the length of a bench, the distance between two trees, the time to walk between them and the mass of the day pack before and after the snack. Each is estimated first, then measured.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack and plan",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pack a tape measure, a timer and a notebook with a table drawn in it",
+      "Weigh the packed day pack on the kitchen scale and record it with its unit",
+      "List four things you will measure on the walk"
+     ]
+    },
+    {
+     "name": "Survey the path",
+     "do": [
+      "At each spot the learner writes an estimate first",
+      "The learner measures lengths with the tape and times with the timer while a family member holds the other end or walks",
+      "The learner records each result with its unit beside the estimate"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Survey table",
+     "do": [
+      "At home, weigh the pack again and record the change",
+      "Write how far off each estimate was",
+      "Show the table to someone and point out your closest estimate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 10,
+     "can_dos": [
+      "engineering-science-10-hands-1",
+      "engineering-science-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-010-5",
+   "name": "Honest Number Week",
+   "summary": "Every day for a week the learner measures the same thing, such as a sprouting bean, and writes the number exactly as read, in pen. When a number looks strange, it stays, with a note and a second measurement beside it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Choose something that changes day to day: a sprouting bean, a melting ice cube's time, the mass of the fruit bowl",
+      "Draw a log with day, result, unit and notes",
+      "Agree the pact with a grown-up: pen only, nothing rubbed out"
+     ]
+    },
+    {
+     "name": "Seven days of readings",
+     "do": [
+      "Measure at the same time each day and write the number exactly as you read it",
+      "If a number surprises you, leave it, write a note and measure once more beside it",
+      "Do not skip a day because the number looks boring"
+     ]
+    },
+    {
+     "name": "Share the log",
+     "do": [
+      "Show the full log to someone, with every unit written",
+      "Point to the reading that surprised you most and say what you did about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 10,
+     "can_dos": [
+      "engineering-science-10-hands-1",
+      "engineering-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-6",
+   "name": "Pillow and Box Tower Mornings",
+   "summary": "Stack big light boxes and cushions into a tower each morning, let it fall and build it again a different way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clear",
+     "do": [
+      "Move hard furniture back",
+      "Gather six empty boxes and cushions too big to swallow or trip on",
+      "Take the tape and staples off"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Stack",
+     "do": [
+      "Put the biggest at the bottom",
+      "Add one at a time",
+      "Take your hand away and see if it stands"
+     ]
+    },
+    {
+     "name": "Fall and fix",
+     "do": [
+      "Say \"it fell!\"",
+      "Point to the piece that slipped",
+      "Put a wider one there and go one higher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-hands-1",
+      "engineering-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-000-7",
+   "name": "Which One Keeps Bear Dry",
+   "summary": "Try paper, cloth, foil and a plastic lid as a roof for a toy bear and pick the one that did its job best.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Put the four roofs and a small jug of water in a tray",
+      "Use a big lid, never a plastic bag",
+      "Stay beside your child the whole time and empty the tray at the end"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Touch each one",
+      "Say soft, bendy, shiny or crinkly",
+      "Guess which keeps rain out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hold a roof over the bear",
+      "Pour a little water",
+      "Feel if the bear is wet"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Put the best roof on top",
+      "Name a different job the soft one is good for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 0,
+     "can_dos": [
+      "engineering-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-005-6",
+   "name": "Bridge Shape Vote and Verdict",
+   "summary": "Fold one sheet of paper three ways, have the family vote on the strongest and let coins decide.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hold things fair",
+     "do": [
+      "Set two book piles a hand-length apart",
+      "Use the same paper, the same gap and the same kind of large coins each time",
+      "Keep coins away from little brothers and sisters"
+     ]
+    },
+    {
+     "name": "Vote and test",
+     "do": [
+      "Make a flat strip, a U shape and a pleated fan",
+      "Have each person vote",
+      "Add coins to the middle one by one until it sags to the table"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask someone else for an idea",
+      "Change only that one thing",
+      "Count again and write their name beside the new number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 5,
+     "can_dos": [
+      "engineering-science-05-head-1",
+      "engineering-science-05-hands-1",
+      "engineering-science-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-6",
+   "name": "Winds Against Distance Chart",
+   "summary": "Build a rubber-band car and find how far it goes for five, ten, fifteen and twenty winds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Fix axles so the wheels spin freely",
+      "Hook the band to the back axle",
+      "Check that it runs straight",
+      "Point it away from faces"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run each number of winds three times on the same floor",
+      "Measure from the same line to the front wheels"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Put winds across and distance up",
+      "Plot every run",
+      "Draw the pattern, not a dot-to-dot"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say where the line stops climbing, such as wheels slipping or the band slackening",
+      "Predict twelve winds and test it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-hands-1",
+      "engineering-science-15-hands-2",
+      "engineering-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-7",
+   "name": "Where Did the Energy Go Hunt",
+   "summary": "Follow the energy in three wound or stretched toys from the first twist to the last sound.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try",
+     "do": [
+      "Run a wind-up toy, a rubber-band car and a dropped ball",
+      "Listen, watch and feel for warmth and shaking"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make an arrow picture from stored energy to motion to sound and heat",
+      "Make the arrow thinner at each loss"
+     ]
+    },
+    {
+     "name": "Reduce one loss",
+     "do": [
+      "Straighten an axle or try a smoother floor",
+      "Measure whether it goes farther"
+     ]
+    },
+    {
+     "name": "Tell a mentor",
+     "do": [
+      "Name where energy was stored",
+      "Name the biggest loss and how you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-8",
+   "name": "Ramp Height Race Log",
+   "summary": "Run one ball down a ramp each week at new heights and build a chart good enough to predict the next run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix the test",
+     "do": [
+      "Use the same ball, start mark and floor",
+      "Let go without pushing",
+      "Measure where it stops"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Do four heights, five runs each",
+      "Keep the odd runs and circle them"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Plot the middle value for each height",
+      "Describe the pattern in one sentence with numbers"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Choose a new height",
+      "Write the distance first",
+      "See if you land within a hand's width"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-9",
+   "name": "Two Listeners, One Launcher",
+   "summary": "Design a cotton-ball launcher with a partner under one rule: say their idea back before you answer it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Whoever speaks holds a spoon",
+      "The other says \"you mean...\" and is told if it is right"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw both ideas",
+      "Pick one part from each",
+      "Decide where the energy will be stored"
+     ]
+    },
+    {
+     "name": "Build and aim",
+     "do": [
+      "Use craft sticks, a spoon and one band",
+      "Shoot only cotton balls at a paper target, never at people"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Name one part that came from your partner",
+      "Say what you would have missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-heart-1",
+      "engineering-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-10",
+   "name": "Playground Force Safari",
+   "summary": "Visit a playground with a grown-up and find pushes, pulls and stored energy in five pieces of equipment.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Watch the swing, slide, seesaw, spring rider and merry-go-round",
+      "Use each the ordinary way with your grown-up beside you, and stand well clear of anything moving when you watch"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Point to where you are highest and slowest, and lowest and fastest on the swing",
+      "Show it with your arm"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Slide in smooth and in rough clothes",
+      "Say which felt slower and why"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture with arrows for push, pull and rubbing",
+      "Explain it at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-015-11",
+   "name": "Fix-the-Wobble Help Desk",
+   "summary": "Take in a friend's or sibling's slow rubber-band car, find the fault by testing and hand it back with a repair note.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what it does wrong",
+      "Say it back before you touch anything",
+      "Run it twice and measure"
+     ]
+    },
+    {
+     "name": "Check in order",
+     "do": [
+      "Spin each wheel",
+      "Look for a rubbing body, crooked axle, slipping band and wheels too smooth to grip"
+     ]
+    },
+    {
+     "name": "Repair one thing",
+     "do": [
+      "Change it, test again",
+      "Only then change another"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write old distance, new distance and what you changed",
+      "Let the owner make the last run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 15,
+     "can_dos": [
+      "engineering-science-15-hands-1",
+      "engineering-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-030-6",
+   "name": "Interface Map of One Gadget",
+   "summary": "Map how the mechanical, electrical and software parts of a contest device lean on each other, then predict three chain failures.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make three columns for the parts",
+      "Add an arrow for each need, such as motor needs current, code needs sensor, sensor needs a steady mount"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Write what crosses each arrow: force, volts, a number or time",
+      "Add the unit wherever you can"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Change one thing, such as a heavier arm",
+      "Follow the arrows and write what else must change"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with a real device or a teammate's build",
+      "Add the arrow you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 30,
+     "can_dos": [
+      "engineering-science-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-030-7",
+   "name": "Contest Rulebook to Test Plan",
+   "summary": "Turn an invention or engineering contest's rules into numbered tests your original design must pass, before you build.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mine the rules",
+     "do": [
+      "Highlight size, weight, cost, material and notebook rules",
+      "Mark each must or may",
+      "Ask the organizers through a parent about unclear ones"
+     ]
+    },
+    {
+     "name": "Write tests",
+     "do": [
+      "Give each must a measurement, tool and pass number",
+      "Add two for the problem your device solves"
+     ]
+    },
+    {
+     "name": "Sketch to fit",
+     "do": [
+      "Draw three original ideas",
+      "Check every one against the tests on paper",
+      "Search for existing devices like yours"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Have a mentor pick any rule",
+      "Show the test, the page and who will run it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 30,
+     "can_dos": [
+      "engineering-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-030-8",
+   "name": "Judge's Critique Into Version Two",
+   "summary": "Take the written comments from a judge or practice panel and answer every one in your next version and your next talk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Copy each comment word for word",
+      "Mark design, evidence or explaining",
+      "Cross out nothing"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the two that matter most to the user",
+      "Write what test would show they are fixed"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Redraw or rebuild that part",
+      "Run the old test and the new one",
+      "Put both results on one page"
+     ]
+    },
+    {
+     "name": "Present again",
+     "do": [
+      "Open with \"you told us, we changed\"",
+      "Answer three questions with a number or a drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 30,
+     "can_dos": [
+      "engineering-science-30-heart-1",
+      "engineering-science-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-6",
+   "name": "Grid Convergence Before Color",
+   "summary": "Verify a flow, stress or heat simulation on three meshes and report a numerical error instead of a pretty picture.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Separate",
+     "do": [
+      "Write what verification asks and what validation asks",
+      "Choose one output that a decision depends on"
+     ]
+    },
+    {
+     "name": "Refine",
+     "do": [
+      "Run three systematically finer meshes",
+      "Find the observed order",
+      "Estimate the error by Richardson extrapolation"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Solve one case with an exact answer",
+      "Look at conservation and residuals, not only the plot"
+     ]
+    },
+    {
+     "name": "State",
+     "do": [
+      "Give the output with numerical and input uncertainty",
+      "Say which decision it can bear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-7",
+   "name": "Validation Against Blind Data",
+   "summary": "Predict existing test results before you are shown them and accept the verdict on your simulation.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Have a colleague hold back measured data",
+      "Agree on the comparison metric and pass limit in writing"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Propagate input uncertainty by sampling",
+      "Lock the file with a date"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Compare distributions, not two curves by eye",
+      "Separate model error from test error"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write the range of conditions where the team may use it",
+      "Refuse the point outside it that someone will ask for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-hands-1",
+      "engineering-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-8",
+   "name": "Hand Check of an AI Bracket",
+   "summary": "Audit an AI-generated part or simulation script with hand calculations and write what the tool missed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Receive",
+     "do": [
+      "Collect the design, prompt, loads and claimed results",
+      "List requirements that never reached the tool"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find the load path",
+      "Do bending, bearing and buckling by hand",
+      "Check units, constraints and minimum wall for the process"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Try reversed load, missing bolt and fatigue",
+      "Look for a stress peak sitting on a sharp corner"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Rank misses by consequence",
+      "Approve, reject or restrict",
+      "Add the case to the team's test set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-9",
+   "name": "Not Good Enough Yet Memo",
+   "summary": "For one project season, give a written fitness verdict on your model at each gate, including at least one plain \"not yet\" when it is true.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the bar early",
+     "do": [
+      "Agree on accuracy needed for each decision before anyone sees results",
+      "Have the manager sign the figure"
+     ]
+    },
+    {
+     "name": "Write each gate",
+     "do": [
+      "Use one page: what it can support, what it cannot and what would fix it",
+      "Add how long that takes"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Rehearse the talk with a manager who has a launch date",
+      "Offer a bounded choice, such as a test or a larger margin"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Compare your verdicts with later tests",
+      "Note when you were too soft and when too strict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-10",
+   "name": "Sensitivity Workshop for the Team",
+   "summary": "Teach your project team to see which three inputs drive a simulation, using their own live design decision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put honest ranges on ten inputs with their sources",
+      "Build a fast version they can run at the table"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have each person bet on the top driver",
+      "Run one-at-a-time, then vary all together",
+      "Compare the rankings"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Spend the next test money on the input that matters",
+      "Freeze the ones that do not"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Write a one-page method",
+      "Check a month later that the team used it without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-hands-1",
+      "engineering-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-080-11",
+   "name": "Digital Twin Maintenance Contract",
+   "summary": "Set up the rules that keep a design model honest after the product changes and the author leaves.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "Record version, inputs, validation cases, owner and known limits",
+      "Archive a run anyone can repeat"
+     ]
+    },
+    {
+     "name": "Set triggers",
+     "do": [
+      "List changes that void it, such as a new material or speed",
+      "Name who must revalidate"
+     ]
+    },
+    {
+     "name": "Monitor",
+     "do": [
+      "Compare predictions with service or test data each quarter",
+      "Plot drift with a limit line"
+     ]
+    },
+    {
+     "name": "Test the rules",
+     "do": [
+      "Hand it to a new engineer for a week",
+      "Fix everything they had to ask you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 80,
+     "can_dos": [
+      "engineering-science-80-hands-1",
+      "engineering-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-6",
+   "name": "Literature Map of a Specialty",
+   "summary": "Map the current literature of one interdisciplinary specialty and find where its two parent fields talk past each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Search in both fields' terms",
+      "Keep fifty papers",
+      "Follow citations backward and forward"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make a table of question, model, data, scale and limit",
+      "Mark claims resting on one lab"
+     ]
+    },
+    {
+     "name": "Find the clash",
+     "do": [
+      "Show one word or assumption the fields use differently, such as \"failure\" in bone and in steel",
+      "Trace one dispute that came from it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give a twenty-minute talk to people from each field",
+      "Correct the map from their objections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-7",
+   "name": "Graduate Project With a Kill Date",
+   "summary": "Carry a graduate project from question to defended result, with stated points where you would stop or turn.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Write the question, novelty and method",
+      "Set three dates with the evidence that must exist by each"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Keep code and data under version control",
+      "Repeat the key result from scratch before believing it"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "At each date decide in writing to go on, change or stop",
+      "Tell your adviser the reason"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give it to engineers in the specialty",
+      "Publish data, limits and the route that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-8",
+   "name": "Office Hours on One Beam",
+   "summary": "Mentor three newer engineers or students through a design problem for a season without ever drawing the answer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Have each explain a load path aloud",
+      "Find the first wrong idea, not the last wrong number"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Ask for a sketch, units and a rough size",
+      "Give a simpler problem that breaks the wrong idea"
+     ]
+    },
+    {
+     "name": "Withdraw",
+     "do": [
+      "Answer fewer questions each week",
+      "Have them check one another",
+      "Keep a list of what you nearly gave away"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Set an unseen problem",
+      "Read their reasoning",
+      "Pass each on only when they can find their own error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-9",
+   "name": "Two-Page Peer Review",
+   "summary": "Review a paper or design package in your specialty so that its authors could improve it even if they disagree with you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "State the contribution in your own words",
+      "Declare any conflict",
+      "Check one central calculation yourself"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Separate errors, missing evidence and preference",
+      "Cite page and figure for each point"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give major points first, each with what would satisfy you",
+      "Name real strengths, not padding"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Compare with an experienced reviewer's report on the same work",
+      "Note where you were unfair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-10",
+   "name": "Conference Session for Outsiders",
+   "summary": "Organize and speak in a session where people from three disciplines must solve one shared engineering problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Choose a case, such as an ankle brace or a heat pump in an old house",
+      "Write a one-page brief with real data"
+     ]
+    },
+    {
+     "name": "Recruit",
+     "do": [
+      "Invite speakers from each field",
+      "Ask each for one method and one thing they cannot do"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Give half the time to mixed tables",
+      "Have each table draw its model and assumptions",
+      "Collect the disagreements"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write up the three best questions",
+      "Send them to everyone who came with credit to the tables"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-hands-1",
+      "engineering-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-090-11",
+   "name": "Oral Exam Across the Border",
+   "summary": "Face examiners from two parent disciplines and answer each in their own language and in the other's.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List twenty questions each field would ask",
+      "Work the ten you fear, by hand"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Restate one result as a mechanics problem, then as a biology, energy or control problem",
+      "Have a student from each field say where you lost them"
+     ]
+    },
+    {
+     "name": "Sit",
+     "do": [
+      "Answer for an hour at a board",
+      "Say \"I do not know, and here is how I would find out\" when true"
+     ]
+    },
+    {
+     "name": "Mend",
+     "do": [
+      "Write a page on the weakest answer within a week",
+      "Send it to the examiner who asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 90,
+     "can_dos": [
+      "engineering-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-6",
+   "name": "Ill-Defined to Shall",
+   "summary": "Take a messy real complaint that crosses disciplines and turn it into requirements, a first model and a decisive test.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Interview five people touched by the problem",
+      "Write what they do, not the solution they ask for"
+     ]
+    },
+    {
+     "name": "Bound",
+     "do": [
+      "Draw the system and what lies outside it",
+      "Name the conflicts between users",
+      "Choose three measures of success"
+     ]
+    },
+    {
+     "name": "Specify",
+     "do": [
+      "Write requirements with numbers and sources",
+      "Build the simplest model that links them"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Design one cheap test that could prove your framing wrong",
+      "Review it with the people you interviewed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-7",
+   "name": "Integrated System Design Record",
+   "summary": "Lead an integrated product from requirements to release and keep the record another engineer could be questioned on.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Architect",
+     "do": [
+      "Divide functions",
+      "Write interfaces with owners and margins for mass, power, cost and time"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Run reviews at concept, design and release",
+      "Track margin use on one page",
+      "Change requirements only in writing"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Approve test plans and read raw results at the desk",
+      "Put any safety concern in writing to the person who can stop release"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Sign a statement of what is proven and what is limited",
+      "List what will be watched in service"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-hands-1",
+      "engineering-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-8",
+   "name": "AI Tool Boundary Map",
+   "summary": "Decide where automated design, simulation and AI tools sit in your team's work and build the checks that catch them when they fail.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map the flow",
+     "do": [
+      "List each task from requirement to drawing",
+      "Mark the harm if the output is wrong and nobody notices"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Choose no tool, tool with check or tool alone",
+      "Bar it from any final safety sign-off"
+     ]
+    },
+    {
+     "name": "Seed",
+     "do": [
+      "Plant known faults in marked copies of twelve inputs, kept apart from real work",
+      "Measure what your checks catch and how long they take"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Name an owner, a log and a rule for new versions",
+      "Rerun the seeded set after every update"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-9",
+   "name": "Judgment Clinic for Engineers",
+   "summary": "Run a monthly clinic where your team practices judgment on real past decisions until their work holds without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Use old projects, including your own mistakes",
+      "Give only what was known on the day"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have each write a decision and a confidence before anyone talks",
+      "Compare",
+      "Then reveal what happened"
+     ]
+    },
+    {
+     "name": "Teach the moves",
+     "do": [
+      "Estimate first, find the load path and ask what is missing",
+      "State what would change your mind"
+     ]
+    },
+    {
+     "name": "Withdraw",
+     "do": [
+      "Hand over the chair",
+      "Audit ten decisions made without you",
+      "Name what still needs a second look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-10",
+   "name": "Dissent in Writing Exercise",
+   "summary": "Prepare and defend a written safety objection to a schedule, using a past case where the warning was too weak to be heard.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read how the cold-weather warning on the Challenger seals was presented",
+      "Mark where the key data and temperature were hard to see"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Make one page with the claim, the graph and the risk",
+      "Finish with the action you ask for"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Write the same page for a concern in a sample project",
+      "Address the person with authority",
+      "Give a date"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hold it before a panel playing cost and schedule",
+      "Accept new evidence but not pressure",
+      "List your next step if ignored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-engineering-science-100-11",
+   "name": "Tool for the Whole Discipline",
+   "summary": "Contribute one lasting thing to integrated engineering, such as an open test case, a teaching lab or a standard's draft clause.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask ten practicing engineers what they rebuild again and again",
+      "Choose the one with no good shared version"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Write it with worked example, limits and license",
+      "Keep it small enough to maintain"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Have three groups outside your organization use it",
+      "Count where each got stuck",
+      "Revise"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Place it with a society, committee or open repository",
+      "Name the maintainer",
+      "Answer the first year's questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "engineering-science",
+     "rung": 100,
+     "can_dos": [
+      "engineering-science-100-head-1",
+      "engineering-science-100-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

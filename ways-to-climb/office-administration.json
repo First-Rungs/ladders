@@ -1,0 +1,2287 @@
+{
+ "ladder": "office-administration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-office-administration-000-5",
+   "name": "What's Tomorrow",
+   "summary": "The learner tells the family what's happening tomorrow and what's needed for it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and say",
+     "do": [
+      "Check the calendar or papers after dinner",
+      "Tell the first two things"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Hand over anything to sign",
+      "Put what you need by the door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-head-1",
+      "office-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-010-3",
+   "name": "Whole Term Calendar",
+   "summary": "The student keeps one calendar for a full term and trusts it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set and update",
+     "do": [
+      "Add every date you know",
+      "Check it each evening",
+      "Enter changes the same day"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look back monthly",
+      "Fix whatever made you miss something"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 10,
+     "can_dos": [
+      "office-administration-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-010-4",
+   "name": "Name That File",
+   "summary": "The student creates a file-naming rule that makes anything easy to find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design and rename",
+     "do": [
+      "Use date, subject and version",
+      "Do twenty of your own files",
+      "Save a backup first"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone ask for five",
+      "Improve the rule if one is slow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 10,
+     "can_dos": [
+      "office-administration-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-010-5",
+   "name": "Answer the Grown-Ups",
+   "summary": "The student replies to adults' messages on time and clearly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set and reply",
+     "do": [
+      "Choose a daily time with a parent, who sees every message",
+      "Say what you can do and by when"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Mark each answer",
+      "Send a short apology for any late one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 10,
+     "can_dos": [
+      "office-administration-10-heart-1",
+      "office-administration-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-060-5",
+   "name": "Meeting Book Before Dawn",
+   "summary": "The assistant prepares everything leaders need for one important meeting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather and send",
+     "do": [
+      "Confirm agenda, papers and decisions",
+      "Give people time to read"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Record decisions",
+      "Keep private matters private"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 60,
+     "can_dos": [
+      "office-administration-60-head-1",
+      "office-administration-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-000-1",
+   "name": "The Tomorrow Board",
+   "summary": "The learner makes a small board by the door that shows what they have to do tomorrow, in words or pictures, and fills it in each evening for a week. By the end they can say what tomorrow holds and point to where it is written.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the board",
+     "do": [
+      "Make a board from card or a small whiteboard with the heading Tomorrow",
+      "Make picture or word cards for the things you often have to do, such as school, sports kit, library book and a club",
+      "Hang the board where you will see it on your way out"
+     ]
+    },
+    {
+     "name": "Fill it in each evening",
+     "do": [
+      "Ask a parent each evening what is happening tomorrow",
+      "Put up the right cards or write the list yourself",
+      "Look at the board each morning before you leave"
+     ]
+    },
+    {
+     "name": "Tell tomorrow from the board",
+     "do": [
+      "Fill in the board for seven evenings",
+      "When a parent asks 'What do you have tomorrow?', answer and point to where it is written",
+      "Fill it in one evening before anyone reminds you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-000-2",
+   "name": "One Folder for School Papers",
+   "summary": "The learner sets up one folder with a 'take home' side and a 'bring back' side and gives every school paper a home in it. After two weeks of emptying the bag into the folder each day, no paper is loose at the bottom of the bag.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the folder",
+     "do": [
+      "Tip out your school bag and gather every loose paper",
+      "Choose one folder and label one side 'take home' and the other 'bring back'",
+      "Sort the papers into the folder and recycle the ones a parent says are finished"
+     ]
+    },
+    {
+     "name": "Empty the bag daily",
+     "do": [
+      "Put every new paper into the folder before you leave school",
+      "Open the folder at the same spot at home each day and show a parent what came home",
+      "Check your bag each evening, and if a loose paper turned up, note where it came from so you can stop it next time"
+     ]
+    },
+    {
+     "name": "Pass the paper hunt",
+     "do": [
+      "Keep it up for ten school days",
+      "Let a parent ask for any paper from this week and find it in under a minute",
+      "Show that the bottom of your bag is empty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-000-3",
+   "name": "Every Form Home on Time",
+   "summary": "For three weeks the learner hands over every form that needs signing on the day it comes home, with no reminders. A sheet on the fridge shows each form and the day it went back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree what counts",
+     "do": [
+      "Agree with a parent what counts: any form, slip or note that needs a grown-up to read or sign",
+      "Set up a signing spot with a pen and put a sheet on the fridge to note each form"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hand over every form",
+     "do": [
+      "Check your folder for forms as soon as you get home",
+      "Hand each one to a parent and say when it is due back",
+      "Put the signed form straight back in your bag and note it on the sheet"
+     ]
+    },
+    {
+     "name": "Look back after three weeks",
+     "do": [
+      "Go three weeks with every form handed over on the day it came home and no reminders",
+      "Show the sheet to your family",
+      "Say which part of the habit was hardest and how you kept it going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-000-4",
+   "name": "Ready for Library Day",
+   "summary": "The learner gets a family trip to the library ready the evening before: writing down what is happening tomorrow and what to bring, and taking the card form or any slip that needs signing to a parent themselves. On the day they run the list and the trip happens with nothing forgotten.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write tomorrow's list",
+     "do": [
+      "Ask a parent what time you are going and what you need",
+      "Write or draw the list: books to return, library card, bag",
+      "Put the list by the door"
+     ]
+    },
+    {
+     "name": "Get the form signed",
+     "do": [
+      "Find anything that needs a grown-up's signature, such as a library card form or a reading club slip",
+      "Take it to a parent yourself the evening before",
+      "Put the signed form with the books"
+     ]
+    },
+    {
+     "name": "Run the list on the day",
+     "do": [
+      "Tell a parent in the morning what is happening today and show where it is written",
+      "Check off each thing on the list as it goes in the bag",
+      "Hand the form and the books over at the library desk yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-head-1",
+      "office-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-010-1",
+   "name": "Three Real Emails",
+   "summary": "The learner learns the parts of a clear, polite email and sends three real ones to adults they already know, such as a teacher, a coach or a librarian, each saying what they need and by when. A parent sees every email before it goes and every reply that comes back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Look with a parent at a good email they have received and name its parts: subject, greeting, what is needed, by when, thanks, name",
+      "Make a paper checklist of those parts",
+      "List three real things you need to ask or tell an adult you already know"
+     ]
+    },
+    {
+     "name": "Draft on paper",
+     "do": [
+      "Write each email on paper first, with a subject line that says what it is about",
+      "Say what you need and by when in the first two sentences",
+      "Check each draft against your checklist and read it aloud for tone"
+     ]
+    },
+    {
+     "name": "Send three and answer the replies",
+     "do": [
+      "Type and send each email from an account your parent has set up or approved, after your parent has read it",
+      "Answer every reply within a day, even if only to say thank you",
+      "Show your parent the three threads and say which email worked best and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 10,
+     "can_dos": [
+      "office-administration-10-hands-2",
+      "office-administration-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-010-2",
+   "name": "Trusted With Your Own Inbox",
+   "summary": "The learner shows they can be trusted to manage their own messages from teachers, coaches and relatives by proving it for a month: every message from these adults answered within a day and every date it mentions put on their calendar. A simple log shows when each message came and when they replied.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the standard",
+     "do": [
+      "Agree with a parent which adults and messages count and what 'in good time' means for your family, such as within one day",
+      "Agree what you will be trusted with after the month, such as checking your own messages without a parent passing them on, in an inbox a parent can still open any time",
+      "Set a daily time to check messages and start a log: who, when it came, when you replied"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Reply and log for a month",
+     "do": [
+      "Check your messages at the set time every day",
+      "Reply politely to each adult on your agreed list, answering the question they actually asked, and show a parent before replying to anyone else or to any message that asks for a secret or feels wrong",
+      "Put any date or deadline from the message straight onto your calendar",
+      "Fill in the log, including any reply that was late"
+     ]
+    },
+    {
+     "name": "Review and decide",
+     "do": [
+      "Go through the log with a parent and count the replies sent in good time",
+      "Show that your calendar holds every date the messages mentioned",
+      "Agree together whether you are ready to manage your own inbox or need two more weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 10,
+     "can_dos": [
+      "office-administration-10-heart-1",
+      "office-administration-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-000-6",
+   "name": "Backpack Mail Run",
+   "summary": "Be the family's mail carrier after school, moving every paper from your backpack to the right place each day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put out one folder with a pen picture for papers to sign and one with a house picture for papers to keep",
+      "Choose the spot where the mail run ends"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Empty the paper pocket yourself",
+      "Ask about any paper you cannot read",
+      "Hand the pen papers straight to a parent"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Put the signed paper back in your bag",
+      "Show the empty pocket",
+      "Do it for ten school days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 0,
+     "can_dos": [
+      "office-administration-00-hands-1",
+      "office-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-6",
+   "name": "Red Pen on a Machine Draft",
+   "summary": "Check an AI-written meeting summary against the source and show every invented, missing or softened fact before anyone uses it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a public meeting recording or an invented script",
+      "Write your own list of decisions, names, figures and dates first",
+      "Put nothing private into the tool"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Underline each claim and find its place in the source",
+      "Use separate colors for wrong, missing and not supported",
+      "Look hard at who agreed to do what"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write a six-point check for drafts, summaries and suggested meeting times",
+      "Include time zone, tone and confidential content"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand a supervisor or teacher the marked draft and the corrected one",
+      "Explain which error would have cost the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-7",
+   "name": "Four Calendars and Two Time Zones",
+   "summary": "Schedule a week for four invented people with real limits and finish with no clash, no missed break and no wrong time zone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write each person's fixed appointments, working hours and travel time",
+      "Place two of them in a different time zone",
+      "Add eight meetings to fit"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Rank which meetings may move",
+      "Protect lunch and ten minutes between back-to-back calls",
+      "State both local times in every invitation"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Have a partner cancel a flight and move the director's meeting",
+      "Repair the week with the fewest changes",
+      "Write the notes you would send"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask someone else to audit for clashes",
+      "Explain the choice that disappointed one person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-8",
+   "name": "Two-City Trip Folder",
+   "summary": "Plan a three-day, two-city work trip for someone and deliver an itinerary that still works when one connection fails.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Learn the traveler's limits, meeting addresses, budget rules and access needs",
+      "Confirm the exact name on their identification"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Compare total door-to-door time, not only flight time",
+      "Leave a sensible connection margin",
+      "Put the last workable backup beside each leg"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give each day in order with local times, addresses, confirmation numbers and contacts",
+      "Keep identification numbers out of the shared version"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Reconcile receipts with the budget to the cent",
+      "Ask what the traveler had to look up alone",
+      "Fix the template"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-9",
+   "name": "Styles, Not Space Bars",
+   "summary": "Turn a messy ten-page document into the organization's style with a template that stays right when the text changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the style guide for fonts, headings, dates and numbers",
+      "List everything in the draft that was formatted by hand"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set real heading, body, caption and list styles",
+      "Add page numbers and an automatic contents page",
+      "Write alt text and check text contrast of at least 4.5 to 1"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Make one spreadsheet table and one slide in the same style",
+      "Repeat the header row on every printed page",
+      "Let totals come from formulas"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Change one heading and delete two pages",
+      "Update the contents",
+      "Have a colleague or teacher add a section without breaking the look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-10",
+   "name": "What the Calendar Told You",
+   "summary": "Train yourself to keep a straight face and the right words about private things an assistant sees in calendars and files.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write ten things a calendar can reveal, such as a medical visit, a job interview or a layoff meeting",
+      "Say who could be hurt if each were known"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Learn how to mark appointments private, limit file sharing and clear a printer",
+      "Review who still has access to three shared folders"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a friend fish for news in a chatty way",
+      "Answer with one friendly sentence that neither lies nor hints",
+      "Change the subject to work"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Keep a two-week private log of urges to tell, without the secrets themselves",
+      "Ask a senior assistant which situation still catches people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-040-11",
+   "name": "Board Meeting, Packed and Followed Up",
+   "summary": "Give a small nonprofit one complete cycle of meeting support, from finding a date to closing the last action.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Ask the chair for the purpose and required people",
+      "Poll dates",
+      "Confirm the quorum rule in the bylaws"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect reports by a deadline",
+      "Combine them in agenda order with page numbers",
+      "Send the packet a week ahead"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Test the room, call-in line and accessibility",
+      "Record decisions and actions",
+      "Pass confidential papers only to those entitled"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Send draft minutes to the chair",
+      "Track actions until the next meeting",
+      "Leave a two-page checklist for whoever helps next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 40,
+     "can_dos": [
+      "office-administration-40-hands-1",
+      "office-administration-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-050-7",
+   "name": "The Stranger Can Do It Test",
+   "summary": "Write a procedure for one recurring office task and prove it by having someone who has never done it succeed alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Observe the task done twice",
+      "Write trigger, steps, screens, decisions and finish",
+      "Note what the expert does without saying"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use one action per numbered step",
+      "Give a sample of the finished result",
+      "Add what to do when the usual person or system is missing"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand it to a newcomer and stay silent",
+      "Mark each pause and wrong turn",
+      "Rewrite those lines and test with a second person"
+     ]
+    },
+    {
+     "name": "Keep it alive",
+     "do": [
+      "Add owner, version and review date",
+      "Store it where people look first",
+      "Remove the old copies"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 50,
+     "can_dos": [
+      "office-administration-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-050-8",
+   "name": "One List, No Orphans",
+   "summary": "Run every supply order, deadline and request through one list for a season until nothing is lost and old items are explained.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Give each item a date in, requester, owner, next step and due date",
+      "Set a reorder point from weekly use times delivery weeks plus a cushion"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Enter requests the same day, even hallway ones",
+      "Sort by age each morning",
+      "Tell the requester when it is received, delayed and done"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write how each item ended",
+      "Reopen it if the requester disagrees",
+      "Never delete an embarrassing one"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Chart median days to close and the oldest open item",
+      "Show the manager one cause of delay you removed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 50,
+     "can_dos": [
+      "office-administration-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-050-9",
+   "name": "New Clerk, Signed to Work Alone",
+   "summary": "Train a new clerk with a task checklist and release them only when accuracy, not time served, says they are ready.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Break the job into tasks with a standard for each",
+      "Put daily and risky tasks first",
+      "Ready a practice set with planted errors"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show and explain, then show again with key points",
+      "Have the clerk do it while telling you why",
+      "Let them make a harmless mistake and find it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Sample twenty items they did alone",
+      "Set the pass mark before you look",
+      "Retrain on the pattern, not on every slip"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Both sign the checklist by task",
+      "Tell the office what the clerk may now handle",
+      "Return in two weeks and sample again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 50,
+     "can_dos": [
+      "office-administration-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-050-10",
+   "name": "No, and Here Is Who Can",
+   "summary": "Practice refusing ten improper requests for records so that each refusal is right, brief and leaves the person knowing the proper way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Include a parent asking for a college student's grades, a manager curious about a sick note and a caller claiming to be the police",
+      "Add the rule that applies to each"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Check which rights pass to a student at 18 or on entering college",
+      "Find the exceptions",
+      "Mark what your privacy officer must decide"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Say no in one sentence, give the proper route in the next",
+      "Hold steady through flattery, hurry and rank",
+      "Do not debate"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write how you would record the request",
+      "Ask a privacy officer or senior administrator to grade three role-plays"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 50,
+     "can_dos": [
+      "office-administration-50-heart-1",
+      "office-administration-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-050-11",
+   "name": "Rescue the Nonprofit's Back Office",
+   "summary": "Bring order to a small charity's shared files, supplies and deadlines and leave volunteers able to keep it that way.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Agree with the director on the worst three problems and on what you may see",
+      "Sign its confidentiality form",
+      "Back up before moving anything"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Set a short folder plan with clear names and dates",
+      "Move live files first",
+      "List doubtful ones for the director instead of deleting"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Put grant reports, renewals, insurance and supply orders on one deadline list",
+      "Assign each a person and a backup"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write a two-page guide",
+      "Watch two volunteers find six files and add one deadline",
+      "Come back in a month and fix what slipped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 50,
+     "can_dos": [
+      "office-administration-50-hands-1",
+      "office-administration-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-060-6",
+   "name": "Motion, Second, Minutes",
+   "summary": "Observe a public board meeting with its packet in hand and write formal minutes good enough to compare with the official ones.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the agenda, bylaws and last minutes",
+      "Find the quorum",
+      "Learn how a consent agenda and a main motion work under Robert's Rules of Order"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Record attendance, exact motions, movers, votes and times",
+      "Leave out debate and opinions",
+      "Note when the board enters a closed session"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft minutes within a day",
+      "Attach reports by title",
+      "Mark every point where you were unsure"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set yours beside the approved version when it is published",
+      "Explain three differences to a board secretary or senior assistant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 60,
+     "can_dos": [
+      "office-administration-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-060-7",
+   "name": "Friday Look-Ahead for One Executive",
+   "summary": "Prepare a weekly two-week look-ahead that lets an executive protect the work only they can do.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask for this quarter's three priorities and what drains the week",
+      "Find out who always gets through and what may be delegated"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Compare booked hours with the priorities",
+      "Decline, shorten or hand off meetings within the authority you were given",
+      "Guard preparation and travel time"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Send one page each Friday with decisions due, papers to read and clashes to settle",
+      "List what you moved and why"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Chart the share of hours spent on the priorities for eight weeks",
+      "Ask what your page missed",
+      "Change the format once, not weekly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 60,
+     "can_dos": [
+      "office-administration-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-060-8",
+   "name": "Inbox Triage in Another Voice",
+   "summary": "Sort and draft replies to sixty invented messages for a busy leader, matching the leader's voice without overstepping your authority.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "With an experienced assistant, define act, delegate, decide and file",
+      "List words that always go to the leader at once, such as legal, press or safety"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Clear sixty messages in one hour",
+      "Attach the background each decision needs",
+      "Note any promise already made"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write ten replies after studying five public letters by the same kind of leader",
+      "Match length and warmth",
+      "Mark every fact to confirm"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the assistant count wrong calls and risky promises",
+      "Repeat with a new set until no urgent item is buried"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 60,
+     "can_dos": [
+      "office-administration-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-060-9",
+   "name": "Three Leaders, One Open Hour",
+   "summary": "Resolve a live scheduling clash between three senior people in a role-play, keeping each one's reasons private and your tone even.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write a case where a finance deadline, a client visit and a staff complaint all need the same hour",
+      "Give each player a private fact"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find what each truly needs, by when and who else could attend",
+      "Do not reveal one leader's reason to another",
+      "State the organization's priority rule"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Propose one plan and a fallback",
+      "Take it to the chief of staff only when it exceeds your authority",
+      "Write three short notes with the same facts"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Ask each player what they learned that they should not have",
+      "Have an executive assistant judge your discretion and calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 60,
+     "can_dos": [
+      "office-administration-60-heart-1",
+      "office-administration-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-6",
+   "name": "Budget to Actual, Explained",
+   "summary": "Build a twelve-period office budget and write a variance report that a finance director could question line by line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Separate fixed, variable and one-time costs",
+      "Base rent, licenses and supplies on contracts and past use",
+      "Phase each into the period it falls due"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Load actual costs and add accruals for bills not yet received",
+      "Show each variance in money and percent",
+      "Set the threshold that needs an explanation"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Sort causes into price, volume, timing and error",
+      "Correct a miscoded cost",
+      "Forecast the year end"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer a finance colleague's questions",
+      "Name one saving you reject because it would cost more elsewhere"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-7",
+   "name": "Three Bids on One Scorecard",
+   "summary": "Choose an office vendor by criteria fixed before the bids are opened and give every bidder the same fair treatment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write the need as results and service levels",
+      "Give weights to quality, cost, risk and support",
+      "Have finance approve the method"
+     ]
+    },
+    {
+     "name": "Invite",
+     "do": [
+      "Send the same document and answers to at least three bidders",
+      "Log any gift, friendship or conflict",
+      "Refuse late changes for one only"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Have two people score separately",
+      "Compare total cost over the term, including exit and renewal",
+      "Call references with the same questions"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Read the auto-renewal, notice and data clauses with counsel or purchasing",
+      "Tell the losers promptly and give one useful reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-head-1",
+      "office-administration-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-8",
+   "name": "Thirty-Day Coaching Plan",
+   "summary": "Coach a team member who is falling short with clear facts, real help and an honest decision at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Compare the duty as written with three dated examples",
+      "Ask whether training, tools or workload is the cause",
+      "Check the approach with human resources"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "State the gap and the standard",
+      "Listen for what you missed",
+      "Agree on two goals that can be counted"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Meet weekly for fifteen minutes",
+      "Remove one obstacle that is yours",
+      "Praise the exact thing that improved"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare the results with the goals",
+      "Record it fairly",
+      "Have human resources or your own manager review whether you kept your side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-hands-1",
+      "office-administration-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-9",
+   "name": "Policy With an Owner and an Expiry",
+   "summary": "Write or replace one office policy so that staff can follow it, managers apply it alike and somebody must review it on a set date.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Gather real questions and disputes on the subject",
+      "Read the law, contract and old policy",
+      "Mark where practice and paper differ"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give purpose, who it covers, the rule, exceptions and who decides",
+      "Move how-to steps into a separate procedure",
+      "Keep it to two pages"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give six staff the same four cases",
+      "Rewrite wherever their answers split",
+      "Have legal and staff representatives comment"
+     ]
+    },
+    {
+     "name": "Keep current",
+     "do": [
+      "Log version, owner and review date",
+      "Withdraw the old copies",
+      "Explain the change in person before it takes effect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-10",
+   "name": "Invoices Paid on the Day Promised",
+   "summary": "Track every vendor invoice for a season and pay on the agreed terms, fixing the causes of any delay.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "List each contract's terms, approver and renewal notice date",
+      "Make an aging report in 30-day bands",
+      "Match purchase order, receipt and invoice"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Query a wrong invoice within two days",
+      "Tell the vendor who has it and when it will be settled",
+      "Never stretch a small supplier to help the numbers"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Chart where late ones waited",
+      "Change the approval limit or backup that causes most of it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the share paid on time, credits recovered and one apology made",
+      "Have finance confirm the figures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-heart-1",
+      "office-administration-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-070-11",
+   "name": "Facilities Walk With a Clipboard",
+   "summary": "Walk the whole office with the building contact and turn what you find into a ranked and costed maintenance plan.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the lease to see who repairs what",
+      "Pull open work orders, inspection dates and the emergency plan"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Check exits and exit signs, extinguisher tags, trip hazards, lighting, restrooms and wheelchair routes",
+      "Photograph faults without staff or screens in view",
+      "Touch no wiring or plant"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Put danger and legal duties first",
+      "Get the landlord's or a qualified contractor's figure for each repair",
+      "Add service dates to the calendar"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Brief your manager on cost, risk and deadline",
+      "Post staff a list of what will be fixed when",
+      "Walk again in thirty days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 70,
+     "can_dos": [
+      "office-administration-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-080-7",
+   "name": "Legal Hold by Noon",
+   "summary": "Run a mock legal hold from first notice to release and show that no covered record was destroyed in between.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trigger",
+     "do": [
+      "With counsel, write a mock dispute and its date range",
+      "Name the custodians, systems and record types",
+      "Note any automatic deletion that must stop"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Send a plain notice the same morning",
+      "Suspend disposal",
+      "Get a dated acknowledgment from each custodian"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask an information technology colleague to try deleting a covered sample",
+      "Interview two custodians about texts and personal devices",
+      "Log every gap"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have counsel end it in writing",
+      "Restart normal disposal",
+      "Revise the hold procedure and show the audit trail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 80,
+     "can_dos": [
+      "office-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-080-8",
+   "name": "Sit Beside the Paper",
+   "summary": "Spend time beside the people who do the work before designing anything, and let what they show you change the design.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask three clerks in different teams for two hours each",
+      "Explain that you are studying the process, not grading them"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Follow one request from arrival to finish",
+      "Time work and waiting separately",
+      "Collect every workaround, sticky note and private spreadsheet"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find what each workaround protects",
+      "Ask what they fear losing",
+      "Read your notes back and correct them"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Show the group a process map with their fixes marked",
+      "Publish what you accepted, what you did not and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 80,
+     "can_dos": [
+      "office-administration-80-heart-1",
+      "office-administration-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-080-9",
+   "name": "One Intake Across Three Teams",
+   "summary": "Design, pilot and roll out one request system for several teams and prove it beats what it replaced.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Measure volume, median time to finish and rework for four weeks",
+      "Draw the current path in swim lanes",
+      "Agree on two results that matter"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Ask only for facts someone will use",
+      "Route by type",
+      "Plan for a person who cannot use the form"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Run it with one team beside the old way",
+      "Fix weekly",
+      "Set in advance what result would stop the rollout"
+     ]
+    },
+    {
+     "name": "Roll out",
+     "do": [
+      "Move teams one at a time",
+      "Train a local helper in each",
+      "Compare the baseline at ninety days and turn the old channel off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 80,
+     "can_dos": [
+      "office-administration-80-hands-1",
+      "office-administration-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-080-10",
+   "name": "What a Person Must Still Check",
+   "summary": "Write the rules for AI and automation in an administrative department, with a named human check matched to the harm of each error.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Record every use, including unofficial ones",
+      "Note the data it sees, the decision it touches and who would be hurt by a mistake"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Divide uses into free, checked, approved in advance and forbidden",
+      "Keep decisions about a person's pay, job or benefits with a person",
+      "Name the check, not just \"review it\""
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Test fifty outputs in one checked use",
+      "Count errors by kind",
+      "Set the error rate that pauses the tool"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take comments from staff and privacy counsel",
+      "Write how to report a failure and work without the tool",
+      "Set a six-month review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 80,
+     "can_dos": [
+      "office-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-080-11",
+   "name": "Ninety-Day Workaround Watch",
+   "summary": "Follow a new administrative system for ninety days and use its workarounds to finish the design.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose measures at launch, such as share of requests entered correctly and time to finish",
+      "Name one user in each team who will tell you the truth"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "At 30, 60 and 90 days, observe real use",
+      "Search for shadow lists",
+      "Compare old and new teams with the same measure"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix the cause of the commonest workaround",
+      "Remove one field or approval",
+      "Announce each change by naming the staff who raised it"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write what the system does worse than before",
+      "Hand it to a permanent owner with a budget and a change log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 80,
+     "can_dos": [
+      "office-administration-80-hands-1",
+      "office-administration-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-6",
+   "name": "Same Measure, Every Site",
+   "summary": "Build a comparison of administrative service across several sites in which a request, a day and a cost mean the same thing everywhere.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write rules for when the clock starts, what counts as closed and which labor is included",
+      "Test them on thirty requests from each site"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Choose speed, first-time accuracy, cost per request and user satisfaction",
+      "Adjust for size and mix of work",
+      "Show the spread as well as the average"
+     ]
+    },
+    {
+     "name": "Explore",
+     "do": [
+      "Visit the best and worst figures to see whether they are real",
+      "Separate a better method from easier work"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Give managers their own data first",
+      "Agree on one practice to copy and one measure to retire"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-7",
+   "name": "Quarterly Review Through Site Managers",
+   "summary": "Lead several offices through their managers with a quarterly review that surfaces trouble early and leaves decisions where they belong.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree with each manager on three results, a budget and what they may decide alone",
+      "Use one page for every site"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Read the pages beforehand",
+      "Ask what they are worried about that is still green",
+      "Spend the hour on two problems, not a tour of numbers"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Work a morning at each site",
+      "Talk with staff who do not report to you",
+      "Bring nothing back that breaks a confidence"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Publish decisions and owners",
+      "Let one site teach the others",
+      "Check next quarter whether you did what you promised"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-8",
+   "name": "Clerk to Manager Pathway",
+   "summary": "Create a development program that takes administrative staff from reliable clerk to ready office manager through real work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Interview strong people in each role",
+      "Write the skills that truly differ, such as budget, conflict and records law",
+      "Set evidence for each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Pair short classes with stretch assignments, job rotation and a mentor",
+      "Plan for part-time and remote staff",
+      "Budget cover for their desks"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Open applications with published criteria",
+      "Review the first group's work every six weeks",
+      "Adjust the program, not only the people"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare who applied, finished and was promoted",
+      "Look for unfair gaps",
+      "Show leaders results after a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-9",
+   "name": "First Budget, First Firing, First Year",
+   "summary": "Mentor a new office manager through their first year, being near for the hard firsts without taking the job back.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "List the year's likely firsts, such as budget season, a complaint and a dismissal",
+      "Ask which one keeps them awake",
+      "Agree on what stays private"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Rehearse one hard talk before it happens",
+      "Share your own old notes, including what went wrong",
+      "Send them to human resources or counsel when the matter needs it"
+     ]
+    },
+    {
+     "name": "Hold back",
+     "do": [
+      "Let them decide",
+      "Ask three questions before giving advice",
+      "Step in only for harm or law"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Write separately what changed over the year",
+      "Compare the pages",
+      "Ask their team, with their consent, what they now do well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-10",
+   "name": "Two-Site Improvement Trial",
+   "summary": "Test one administrative change at one site against a matched site and spread it only if the evidence holds.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a measured problem and predict the size of the gain",
+      "Match two sites on volume and staff",
+      "Collect eight weeks of baseline"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Change one thing at the trial site",
+      "Keep a log of what else happened",
+      "Protect the comparison site from half-copies"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Use run charts",
+      "Look for a real shift rather than two end points",
+      "Count new errors and staff time"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Adopt, adapt or drop it",
+      "Write the result even if it failed",
+      "Have an analyst or fellow director challenge your conclusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-090-11",
+   "name": "The Manager Is Away",
+   "summary": "Prove that each site can run its essential administration when its manager is suddenly unavailable.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Identify",
+     "do": [
+      "With each site, name the duties that cannot wait three days, such as payroll, building access and incident reports",
+      "List who holds the only key or password"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Cross-train a deputy",
+      "Write delegation limits",
+      "Store access through the approved system, never a shared note"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Remove the manager for a day by agreement",
+      "Send in four ordinary problems and one urgent one",
+      "Observe without helping"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Score what stalled",
+      "Close single points of failure within thirty days",
+      "Repeat at the weakest site with leadership watching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 90,
+     "can_dos": [
+      "office-administration-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-6",
+   "name": "Weber Meets the Volunteer Fire Company",
+   "summary": "Use organization theory to analyze an unusual kind of organization and recommend an administrative design its members would recognize.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study Weber on bureaucracy, March and Simon on organizations, and contingency work such as Burns and Stalker on mechanistic and organic forms",
+      "Add five recent studies"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Choose a volunteer company, cooperative or research station",
+      "With permission, interview six members and trace two decisions"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Ask what each theory predicts and what it misses",
+      "Design the least administration that keeps the work accountable",
+      "List the evidence against your design"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a scholar and the organization together",
+      "Revise for the member who says it would never work here"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-7",
+   "name": "Administrative Blueprint for a Merger",
+   "summary": "Lead the design of the administrative systems for two large units joining into one, from first map to stable service.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Inventory services, systems, contracts, records duties and unwritten customs on both sides",
+      "Name what must not fail on the first day"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Compare central, shared and local delivery for each service",
+      "Cost the change as well as the end state",
+      "Protect records whose rules differ"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Put respected staff from both sides on each design team",
+      "Publish decisions and the reasons weekly",
+      "Stage the move with a way back"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare service, cost, errors and staff turnover before and after",
+      "Present the board with what became worse and who owns it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-8",
+   "name": "Teaching Case for Heads of Administration",
+   "summary": "Write and teach an original case that makes experienced administrative leaders practice a hard judgment instead of admiring an answer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Choose a real dilemma, change identifying facts and get permission",
+      "Stop the story before the decision",
+      "Add exhibits with one misleading number"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write three questions, a board plan and the arguments you expect",
+      "Decide what evidence would change a mind"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it with a dozen leaders",
+      "Talk less than a third of the time",
+      "Have them commit to a choice before discussion"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Follow up in three months on one decision they made differently",
+      "Revise the case and teaching note",
+      "Coach another person to teach it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-9",
+   "name": "Privacy and Fairness Before Go-Live",
+   "summary": "Carry out an impact assessment on a planned automated administrative system and defend a go, change or stop recommendation.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Describe",
+     "do": [
+      "Trace every item of personal data from collection to deletion",
+      "Name the decision the system influences and the people who cannot refuse it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare error rates across groups on past or synthetic cases",
+      "Try the appeal route yourself",
+      "Ask what happens to someone with no computer"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Hear staff, privacy counsel and people affected",
+      "Record objections in their own words",
+      "Set safeguards, an owner and a stopping point"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to an independent panel",
+      "Publish a plain summary",
+      "Return after launch to check whether each safeguard exists"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-heart-1",
+      "office-administration-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-10",
+   "name": "Fill In Your Own Forms",
+   "summary": "Take the public's side of your organization's five most-used forms and remove the burden that serves nobody.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Complete each form from start to answer using only public instructions",
+      "Count minutes, documents, visits and questions asked twice",
+      "Try it by phone and with a screen reader"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Observe consenting users with different languages and needs",
+      "Ask where they nearly gave up",
+      "Thank them without collecting private details"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Demand the legal basis for each question",
+      "Remove, prefill or explain it",
+      "Test the new wording for reading level"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare completion, errors and time before and after",
+      "Train the form owners to repeat the walk each year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-office-administration-100-11",
+   "name": "Replicate Before You Recommend",
+   "summary": "Repeat a published study of administrative work in your own organization and report whether its finding travels.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a paper with a clear method, such as interruptions and error rates or approval layers and delay",
+      "Write its claim, sample and limits"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Record your measures and analysis before collecting data",
+      "Get ethics or privacy approval where people are studied",
+      "Ask a statistician about sample size"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Gather the data as planned",
+      "Log every departure",
+      "Analyze it without peeking for the answer you want"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare effect sizes, not only significance",
+      "Explain why your setting differs",
+      "Share the result with peers even if it finds nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "office-administration",
+     "rung": 100,
+     "can_dos": [
+      "office-administration-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

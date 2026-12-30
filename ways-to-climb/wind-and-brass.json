@@ -1,0 +1,2086 @@
+{
+ "ladder": "wind-and-brass",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-wind-and-brass-000-1",
+   "name": "Straw Oboe",
+   "summary": "The learner trims a paper or soft plastic straw into a squeaky reed and discovers how a buzz becomes a note.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the reed",
+     "do": [
+      "A grown-up does all the snipping and clears up the pieces",
+      "Flatten one end of a straw",
+      "Have a grown-up snip it to a point"
+     ]
+    },
+    {
+     "name": "Find the buzz",
+     "do": [
+      "Close your lips gently past the point and blow",
+      "Move it until it sounds"
+     ]
+    },
+    {
+     "name": "Change the note",
+     "do": [
+      "Take the straw out of your mouth and have a grown-up snip it shorter",
+      "Blow again and listen",
+      "Make two that sound different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-000-2",
+   "name": "Balloon Belly Breathing",
+   "summary": "The learner practices slow, deep breaths that move the belly, the same kind wind players use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel it",
+     "do": [
+      "Lie down with a stuffed animal on your belly",
+      "Make it rise and sink"
+     ]
+    },
+    {
+     "name": "Grow it",
+     "do": [
+      "Breathe in for three counts and hiss out for five",
+      "Add a count every few days"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Say a long sentence in one breath",
+      "Hum one long steady note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-000-3",
+   "name": "Bottle Band",
+   "summary": "The family fills bottles with different amounts of water and blows across them to play a tune.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tune the bottles",
+     "do": [
+      "Use plastic bottles, or let a grown-up handle the glass ones",
+      "Fill each one to a different height",
+      "Blow across the top and order them low to high"
+     ]
+    },
+    {
+     "name": "Pick a tune",
+     "do": [
+      "Number the bottles",
+      "Find a tune with three or four notes"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Give each person a bottle",
+      "Point to whose turn it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-000-4",
+   "name": "Parade or Band Concert",
+   "summary": "The family goes to hear a band outdoors or at a school, and the learner learns to spot five wind and brass instruments.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a band",
+     "do": [
+      "Check for a school or town event",
+      "Bring ear protection for small ears"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot them",
+     "do": [
+      "Look for one with a slide, one with keys and one that's huge",
+      "See where the air goes in"
+     ]
+    },
+    {
+     "name": "Pick yours",
+     "do": [
+      "Tell why you'd choose one",
+      "Draw it from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-000-5",
+   "name": "Good Morning Fanfare",
+   "summary": "The learner invents a short wake-up tune on a whistle, bottle or voice and plays it to cheer up the household.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent it",
+     "do": [
+      "Make up four notes that sound like a sunrise",
+      "Repeat it until you know it"
+     ]
+    },
+    {
+     "name": "Ask first",
+     "do": [
+      "Check what time is welcome",
+      "Choose a gentle volume"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Wake the family with it one weekend",
+      "Let them vote on keeping it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-1",
+   "name": "First Clear Note",
+   "summary": "The learner works a few minutes a day toward one clear, steady note on a beginner wind or brass instrument.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up right",
+     "do": [
+      "Learn to put it together and hold it",
+      "Check your shoulders are loose"
+     ]
+    },
+    {
+     "name": "Find the note",
+     "do": [
+      "Buzz or blow on the mouthpiece alone",
+      "Add the instrument when it's steady"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Count how long it stays clear",
+      "Record your best on the last day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "bugling",
+     "rung": "first-sounds",
+     "can_dos": [
+      "bugling-1-hands-1",
+      "bugling-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-2",
+   "name": "Recorder or Whistle Songbook",
+   "summary": "The learner learns three tunes that use five notes or fewer and draws a small songbook with fingerings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the notes",
+     "do": [
+      "Cover each hole with the flat part of the finger",
+      "Play softly to avoid squeaks"
+     ]
+    },
+    {
+     "name": "Learn three tunes",
+     "do": [
+      "Say the notes, finger them, then play",
+      "Repeat the hard bars"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Draw the fingerings above each tune",
+      "Play from it for someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-3",
+   "name": "Clean and Pack Check",
+   "summary": "The learner shows they can empty, wipe, oil or swab and pack the instrument safely every time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn your instrument's routine",
+     "do": [
+      "Ask a teacher which parts need wiping, oil or grease",
+      "Write the steps"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do it after each time you play, with a grown-up doing any oiling for children under 8 and storing the oil out of reach",
+      "Check for loose parts"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Do the whole routine while a grown-up watches and does any oiling for children under 8",
+      "Keep it up for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-4",
+   "name": "Instrument Try-Out Day",
+   "summary": "The learner tries several wind and brass instruments with someone who knows how to clean mouthpieces between players.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask a band teacher or music shop about a try-out",
+      "Wash hands before you go"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try three",
+     "do": [
+      "Get one sound from each",
+      "Notice which feels natural to hold"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Rank them",
+      "Ask what it costs to borrow or rent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "wind-and-brass",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-5",
+   "name": "Tune for a Birthday Breakfast",
+   "summary": "The learner learns a short cheerful tune and surprises someone in the family with it on a special morning.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick it",
+     "do": [
+      "Choose a tune with notes you know",
+      "Mark where to breathe"
+     ]
+    },
+    {
+     "name": "Get steady",
+     "do": [
+      "Practice in one breath per line",
+      "Play it while standing"
+     ]
+    },
+    {
+     "name": "Surprise them",
+     "do": [
+      "Play it at the table",
+      "Make a card with the first line written out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-020-1",
+   "name": "Long Tones by Lamplight",
+   "summary": "The learner begins every practice with long, even notes and sees how tone grows from quiet work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set a target",
+     "do": [
+      "Time your longest steady note",
+      "Write it down"
+     ]
+    },
+    {
+     "name": "Do five a day",
+     "do": [
+      "Start soft, grow and fade",
+      "Keep the pitch from sagging"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Time it again after three weeks",
+      "Ask a listener if the sound is rounder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-020-3",
+   "name": "Band Buddies",
+   "summary": "Two children with any two instruments learn the same tune and play it together, dealing with different keys if they need to.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Compare instruments",
+     "do": [
+      "Play the same written note and hear if it matches",
+      "Ask a teacher which version you each need"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Learn it alone, then side by side",
+      "Breathe together to start"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play for both families",
+      "Try one verse each and one together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-020-4",
+   "name": "Play at a Neighbor's Gathering",
+   "summary": "The learner offers two or three tunes for a small neighborhood gathering with a parent along.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask the host if they'd like music",
+      "Choose cheerful tunes"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice outside so you know how it carries",
+      "Pin your music down"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Start when the host says",
+      "Say thank you and pack up safely"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-020-5",
+   "name": "Pass the Beginning Band Checklist",
+   "summary": "The learner works through a list of beginner band skills and gets each one signed by a teacher or experienced player.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the list",
+     "do": [
+      "Ask a band teacher what beginners should know",
+      "Mark what you already can do"
+     ]
+    },
+    {
+     "name": "Work on the gaps",
+     "do": [
+      "Choose two skills a week",
+      "Show them slowly first"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Play the last skill for the teacher",
+      "Keep the list in your case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-030-1",
+   "name": "Tune to the Drone",
+   "summary": "The learner learns to hear when a note is sharp or flat and to fix it with breath and lips.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear it",
+     "do": [
+      "Play against a steady note and listen for wobbles",
+      "Move until they stop"
+     ]
+    },
+    {
+     "name": "Map your notes",
+     "do": [
+      "Note which ones run high or low",
+      "Learn a fix for each"
+     ]
+    },
+    {
+     "name": "Test in pairs",
+     "do": [
+      "Play a slow tune with a friend",
+      "Stop on any chord and tune it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-030-2",
+   "name": "Solo for the Spring Concert",
+   "summary": "The learner prepares a short solo with expression and performs it at a class, studio or family concert.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one that shows your best range",
+      "Mark breaths"
+     ]
+    },
+    {
+     "name": "Shape it",
+     "do": [
+      "Decide the loudest point",
+      "Practice getting there gradually"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Rehearse with accompaniment once",
+      "Play it and take a bow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-030-4",
+   "name": "Carols or Songs on the Corner",
+   "summary": "The learner joins a few players to bring seasonal songs to neighbors at an agreed time with adults along.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan a route",
+     "do": [
+      "Let neighbors know the evening",
+      "Set a finish time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn four songs by heart",
+      "Practice in gloves if it's cold"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Keep it short at each stop",
+      "Ask if anyone has a request"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-030-5",
+   "name": "Backstage at a Band Hall",
+   "summary": "The learner visits a college, military or community band rehearsal and learns how a full band sorts out its sound.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Go with a parent",
+      "Write to the director for permission",
+      "Agree where to sit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen for layers",
+     "do": [
+      "Pick out the tune, the bass and the middle",
+      "Note what gets repeated"
+     ]
+    },
+    {
+     "name": "Bring it back",
+     "do": [
+      "Tell your own section one thing you heard",
+      "Try it at the next rehearsal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-1",
+   "name": "Range Ladder",
+   "summary": "The student stretches the usable range by small steps over a season without forcing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set a baseline",
+     "do": [
+      "Mark your highest and lowest good notes",
+      "Have a teacher check your approach"
+     ]
+    },
+    {
+     "name": "Add slowly",
+     "do": [
+      "Work a half step at a time",
+      "Rest as long as you play"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose a piece that needs the new notes",
+      "Play them in tune in context"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-2",
+   "name": "Jazz Head and Solo",
+   "summary": "The student learns a jazz tune, then builds a short improvised solo from its chords.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the tune",
+     "do": [
+      "Listen and sing it",
+      "Memorize the melody"
+     ]
+    },
+    {
+     "name": "Build ideas",
+     "do": [
+      "Improvise with three notes, then five",
+      "Borrow one idea from a recording"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Practice the change from solo back to tune",
+      "Perform the tune, solo and tune again with a backing group or track"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-3",
+   "name": "Concert for a Care Home",
+   "summary": "A small group prepares a half-hour program and performs where the residents live.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Agree on time, volume, songs and health rules with the staff",
+      "Go with adults, and stay home if you're sick"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose tunes across several decades",
+      "Write short introductions"
+     ]
+    },
+    {
+     "name": "Play and stay",
+     "do": [
+      "Perform",
+      "Spend time talking with listeners"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-4",
+   "name": "Solo and Ensemble Day",
+   "summary": "The student enters a festival or mock festival, performs for a judge and uses the comments.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Enter",
+     "do": [
+      "Choose a listed piece at the right level",
+      "Learn the schedule"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Number the measures for the judge if asked",
+      "Play it for three different people first"
+     ]
+    },
+    {
+     "name": "Perform and use it",
+     "do": [
+      "Play",
+      "Turn each comment into one practice task"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-5",
+   "name": "Repair Bench Visit",
+   "summary": "The student sees a repair technician at work and learns to spot trouble early.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask a shop if you may watch from a safe spot the technician chooses, away from flame and machines",
+      "Bring your instrument for a check"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask what causes most damage",
+      "See how pads, valves or slides are tested"
+     ]
+    },
+    {
+     "name": "Check yours",
+     "do": [
+      "Do a five-point check at home",
+      "Fix your storage habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-050-1",
+   "name": "Tone Colors Recording",
+   "summary": "The student records two contrasting pieces and shows full, controlled sound in both.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose contrast",
+     "do": [
+      "Pick one singing and one brilliant piece",
+      "Study two recordings of each"
+     ]
+    },
+    {
+     "name": "Shape the sound",
+     "do": [
+      "Practice each phrase in three colors",
+      "Choose one"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Test the room",
+      "Keep the best full take of each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-050-2",
+   "name": "Transcribe a Great Solo",
+   "summary": "The student learns a recorded solo by ear and writes it out for their instrument.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick it",
+     "do": [
+      "Choose a player on your instrument",
+      "Keep it under two minutes"
+     ]
+    },
+    {
+     "name": "Work by ear",
+     "do": [
+      "Sing each phrase before playing it",
+      "Write rhythm and pitch"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Play along with the recording",
+      "Have another player test your page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-050-4",
+   "name": "Breath and Body Routine",
+   "summary": "The student builds a daily warm-up that covers breath, flexibility and quiet playing and protects against strain.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design it",
+     "do": [
+      "Ask a teacher for exercises in each area",
+      "Keep it to twenty minutes"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Follow it before every session",
+      "Stop for pain and tell a teacher"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Review monthly",
+      "Drop what isn't helping"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-050-5",
+   "name": "Honor Band Try-Out",
+   "summary": "The student prepares and takes an audition for a selected band.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the materials",
+     "do": [
+      "Download the scales and studies early",
+      "Plan the weeks"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Record a full mock each weekend",
+      "Fix the first ten seconds most of all"
+     ]
+    },
+    {
+     "name": "Try out",
+     "do": [
+      "Play it",
+      "Write what you'd do earlier next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-060-2",
+   "name": "All Keys in Twelve Weeks",
+   "summary": "The student takes one key a week through scales, chords and a tune played by ear.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the order",
+     "do": [
+      "Begin with a comfortable key",
+      "Place the hardest in the middle"
+     ]
+    },
+    {
+     "name": "Live in the key",
+     "do": [
+      "Play scales, broken chords and one simple tune each day",
+      "Read a study in that key"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Let someone draw a key from a hat",
+      "Play all three parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-060-3",
+   "name": "Mock Audition With Recording",
+   "summary": "The student performs the full audition once for a panel, listens back and compares their own judgment with the panel's.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Ask two experienced players",
+      "Play in a room you don't know"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Perform in the order they ask",
+      "Read one unseen page"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write your own comments before reading theirs",
+      "Act on the overlap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-060-4",
+   "name": "Shadow a College Band Student",
+   "summary": "The student spends a day with a music major and sees the real mix of classes, practice and playing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "A parent stays on campus",
+      "Ask the department for a student host",
+      "Plan travel together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Follow the day",
+     "do": [
+      "Sit in on theory or rehearsal",
+      "Ask what surprised them in the first year"
+     ]
+    },
+    {
+     "name": "Think it over",
+     "do": [
+      "Write pros and cons",
+      "Talk them through at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-060-5",
+   "name": "Instrument Drive",
+   "summary": "The student collects unused band instruments and gets them repaired for a school that needs them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask a band teacher what's missing",
+      "Agree on where gifts go"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Ask families and clubs, with a parent or other trusted adult along for every pickup",
+      "Tag each instrument with its condition"
+     ]
+    },
+    {
+     "name": "Repair and deliver",
+     "do": [
+      "Raise funds with an adult for repairs",
+      "Hand them over ready to play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-070-1",
+   "name": "Diploma Program for Winds",
+   "summary": "The student prepares a full diploma recital that manages stamina, contrast and written notes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan stamina",
+     "do": [
+      "Alternate heavy and light works",
+      "Decide on breaks"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Rehearse with the pianist from the first month",
+      "Draft notes early"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play the program publicly",
+      "Adjust the order for the exam"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-070-2",
+   "name": "Reed or Mouthpiece Journal",
+   "summary": "The student tests equipment methodically and learns what truly changes their sound.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Choose one variable at a time",
+      "Use the same passage each day"
+     ]
+    },
+    {
+     "name": "Log it",
+     "do": [
+      "Record short clips",
+      "Note response, tuning and comfort"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Do a blind test with a listener",
+      "Settle on one setup for the season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-070-3",
+   "name": "Quintet Residency",
+   "summary": "The student's ensemble spends several visits at one school, performing and helping its players.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with the teacher",
+     "do": [
+      "Ask what the students need",
+      "Agree on helper rules"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Play, then sit beside students in their band",
+      "Coach one passage"
+     ]
+    },
+    {
+     "name": "Finish together",
+     "do": [
+      "Perform a joint piece",
+      "Leave the parts with the school"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-070-4",
+   "name": "Excerpt Test With a Pro",
+   "summary": "The student plays a list of orchestral or band excerpts for a professional player.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn each excerpt inside its full work",
+      "Practice in shuffled order"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "If you're under 18, have a parent or teacher with you for the whole session, in person or online. Offer two interpretations when asked",
+      "Repeat at the new tempo"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the pro's top three points",
+      "Build next month around them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-070-5",
+   "name": "Pit Orchestra Job",
+   "summary": "The student plays a show run as a dependable pit musician.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get hired",
+     "do": [
+      "Audition or offer",
+      "Agree on pay, calls and dress"
+     ]
+    },
+    {
+     "name": "Prepare the book",
+     "do": [
+      "Practice doubles and quick switches",
+      "Mark vamps and cuts"
+     ]
+    },
+    {
+     "name": "Play the run",
+     "do": [
+      "Be early every night and wear musician's earplugs in the pit",
+      "Rest your ears between shows and keep the same quality at the last show as the first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-080-1",
+   "name": "Recital With New Music",
+   "summary": "The performer gives a full recital that includes at least one work written in the last twenty years.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Read through ten recent works",
+      "Choose one you believe in"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn new techniques with a coach",
+      "Balance the program around it"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Introduce the new work",
+      "Ask listeners what they heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-080-3",
+   "name": "Daily Fundamentals at Pro Level",
+   "summary": "The performer keeps an hour of fundamentals a day for a season and measures results.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose measures",
+     "do": [
+      "Pick three, such as softest entry, tuning and speed",
+      "Test on day one"
+     ]
+    },
+    {
+     "name": "Keep the hour",
+     "do": [
+      "Rotate the focus",
+      "Protect one rest day"
+     ]
+    },
+    {
+     "name": "Measure again",
+     "do": [
+      "Repeat the test each month",
+      "Share the results with a teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-080-4",
+   "name": "Side-by-Side Concert",
+   "summary": "The performer helps run a concert where students sit beside experienced players.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Organize",
+     "do": [
+      "Pair each student with a player",
+      "Send parts early"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Show, don't lecture",
+      "Let students take a solo line"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Share the stage",
+      "Collect one learning from each pair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-080-5",
+   "name": "Conducted Chamber Exam",
+   "summary": "The performer prepares and leads a wind chamber work and is evaluated on both playing and leadership.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare the score",
+     "do": [
+      "Mark cues and balance",
+      "Plan two rehearsals"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Run them on time",
+      "Keep every player busy"
+     ]
+    },
+    {
+     "name": "Perform and review",
+     "do": [
+      "Play it for faculty",
+      "Compare your plan with what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-090-1",
+   "name": "Solo Repertoire Study",
+   "summary": "The performer researches and performs a little-known part of the repertoire for their instrument.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Search libraries and archives",
+      "List works worth reviving"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Edit unclear parts",
+      "Choose three to perform"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give a recital with notes",
+      "Place the list where others can use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-090-2",
+   "name": "Extended Technique Lab",
+   "summary": "The performer studies new playing techniques daily and builds a small reference of what works.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose five",
+     "do": [
+      "Learn each from a specialist or a score's instructions",
+      "Note any strain"
+     ]
+    },
+    {
+     "name": "Practice briefly",
+     "do": [
+      "Spend ten minutes a day",
+      "Record clean examples"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Label the clips",
+      "Give them to a composer or student"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-090-4",
+   "name": "Doctoral-Style Lecture Recital",
+   "summary": "The performer presents original findings on a work or technique through talk and playing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the claim",
+     "do": [
+      "Say it in one sentence",
+      "Gather proof from scores and sources"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Match slides or handouts to live examples",
+      "Rehearse the timing"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Take questions from experts",
+      "Publish the corrected notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-1",
+   "name": "Found an Ensemble",
+   "summary": "The musician starts a wind or brass group with its own sound and gives its first season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define it",
+     "do": [
+      "Write what makes it different",
+      "Choose founding players"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Create or commission music",
+      "Settle legal and money matters"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Give three concerts",
+      "Ask presenters for honest feedback"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-2",
+   "name": "Professional Audition Round",
+   "summary": "The musician trains for and takes a professional band or orchestra audition.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Get the list",
+      "Map twelve weeks of work"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Hold mock rounds behind a screen",
+      "Practice waiting between rounds"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Take the audition",
+      "Review it with a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-3",
+   "name": "Studio and School Partnership",
+   "summary": "The musician builds a long partnership that brings lessons to a school's young wind and brass players.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree it",
+     "do": [
+      "Settle safety, space, pay and scholarships with the school",
+      "Choose a start date"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Offer small-group lessons",
+      "Track attendance and growth"
+     ]
+    },
+    {
+     "name": "Sustain",
+     "do": [
+      "Train college students as assistants",
+      "Report yearly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-4",
+   "name": "Concerto Commission",
+   "summary": "The musician raises support for a new solo work and performs it with an ensemble.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assemble it",
+     "do": [
+      "Find a composer and several ensembles to share the cost",
+      "Sign clear terms"
+     ]
+    },
+    {
+     "name": "Shape it",
+     "do": [
+      "Advise on what the instrument does best",
+      "Test drafts"
+     ]
+    },
+    {
+     "name": "Premiere",
+     "do": [
+      "Perform and record it",
+      "Make the parts easy to rent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-5",
+   "name": "Clinic Day for Directors",
+   "summary": "The musician leads a paid training day for band teachers on teaching their instrument.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Survey what teachers struggle with",
+      "Build the day around it"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have every teacher play the instrument",
+      "Give a one-page fix-it guide"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Answer questions for a month",
+      "Improve the guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-010-6",
+   "name": "Mouthpiece Siren and Steady Air",
+   "summary": "Learn to start, hold and stop one sound on a flute headjoint, reed mouthpiece or brass mouthpiece with air and not pressure.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With your teacher, wash your hands, rinse your mouth and use only your own mouthpiece or head joint",
+      "Have an adult fit any reed"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hear the teacher's model",
+      "Form the mouth and breathe low",
+      "Start with a tongue touch or breath as shown",
+      "Stop if lips hurt or you feel dizzy"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Do five sounds of four beats",
+      "Compare a steady one with a wobbly one",
+      "On brass, make a small siren without pushing harder on the lips"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play three clean starts and one eight-beat sound",
+      "Name what your tongue, lips and air each did",
+      "Dry and put the part away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-020-6",
+   "name": "Transposed Tune Swap",
+   "summary": "Find why two instruments reading the same note may sound different and write one folk tune so they can play together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "With a teacher, play written C on your instrument and compare it with a piano",
+      "Name the note that sounds and your instrument's key"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Use a five-note tune",
+      "Move each note by the right interval",
+      "Draw a small chart for a B flat, E flat or F instrument as needed"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Play one line at a time against the piano",
+      "Fix a wrong key signature or octave before both play"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play the tune with one different instrument",
+      "Swap who has the melody",
+      "Explain to the teacher what each page says and what the room hears"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-040-6",
+   "name": "Cresc Without Going Sharp",
+   "summary": "Control a crescendo and diminuendo on six notes while keeping pitch and tone inside a small, recorded target.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Warm up",
+      "Choose two low, two middle and two high notes",
+      "Record a six-second soft-loud-soft shape on each beside a tuner"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Write whether loud goes sharp, flat or unstable",
+      "Ask the teacher which air, voicing, embouchure or hand adjustment suits your instrument"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do three notes a day",
+      "Use smaller changes before louder ones",
+      "Stop if lips lose response or breathing feels strained"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play a phrase with the same shapes for a teacher who cannot see the tuner",
+      "Have them point to the peak",
+      "Compare its pitch with the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-060-6",
+   "name": "Orchestral Solo in Three Rooms",
+   "summary": "Prepare one standard excerpt for your instrument and learn how a dry room, a hall and a recording change your choices.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Use the full score and part",
+      "Find who plays under you, key, rhythm and what comes two bars before the solo",
+      "Choose tempo from more than one performance"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Separate pitch, rhythm and phrase",
+      "Play from two bars early and through the entrance after the solo",
+      "Keep the original dynamics in relation, not absolute loudness"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Record in a small room, a large room and close to a microphone",
+      "Write where articulation blurred, tone hardened or rests lost pulse"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Play it cold once for a teacher in a chosen room",
+      "Name the room choice you made before they do",
+      "Send only one take to a mock panel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-080-6",
+   "name": "Rehearse a Wind Chord From the Bottom",
+   "summary": "Lead a wind quintet, brass quintet or trombone group through a passage by fixing root, fifth, third and color in that order.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Use the score to name ten chords, with inversion and doubling",
+      "Mark each major third, which must sit lower than the tuner says to sound pure"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Start with bass and root",
+      "Add fifth, then third",
+      "Have players match vowel and release as well as pitch",
+      "Use a tuner only for the reference"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give one short instruction and let the group play",
+      "Change balance before asking for more sound",
+      "Rehearse with no conductor"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record the chorale before and after",
+      "Have another player name three chords that became clearer",
+      "Explain one place where an expressive tendency beat a perfect number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-090-6",
+   "name": "Urtext, Ornaments and Breath",
+   "summary": "Prepare a scholarly performance of one early wind or brass work and defend tempo, ornaments, slurs and breathing from sources.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a professor, find a work with a reliable edition and at least one treatise or source close to its time",
+      "Check the instrument it was written for"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark differences between source and modern edition",
+      "Study trill start, appoggiatura, notes inégales or cadenza only where the style supports it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try two breathing plans and two articulations on your instrument",
+      "Record a slow movement and note which problems belong to the modern instrument"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Perform from a clean part",
+      "Give a short paper with bar numbers and sources",
+      "Answer why your choice is likely, possible or only personal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-wind-and-brass-100-6",
+   "name": "Wind Concert Built Around the Rests",
+   "summary": "Build and direct a themed wind concert whose repertoire, rests and seating protect the players while telling one clear musical story.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Program",
+     "do": [
+      "Choose five works by at least three composers",
+      "Graph range, demand, solos, instruments, rental, duration and what the audience hears between large pieces"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Check parts, permissions, player hearing protection and a rehearsal plan",
+      "Seat by balance and sightlines",
+      "Name a substitute for every irreplaceable chair"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Use the first rehearsal for transitions and ensemble questions, not a run-through",
+      "Record one full rehearsal",
+      "Count minutes of talk against minutes of playing and cut the talk by a third"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Play it for a real audience",
+      "Ask three players and three listeners what stayed with them",
+      "Publish a one-page plan another small town band could adapt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "wind-and-brass",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

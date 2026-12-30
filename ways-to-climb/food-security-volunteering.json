@@ -1,0 +1,552 @@
+{
+ "ladder": "food-security-volunteering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-6",
+   "name": "Mock Food Bank Site Review",
+   "summary": "Have a colleague inspect your pantry with the food bank's own form and close every finding before the real visit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Pull the partner agreement, temperature logs and pest logs",
+      "Add food handler cards, sign-in records and civil rights training dates"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Check that food is off the floor, in date and away from cleaners",
+      "Look for locks and the required nondiscrimination poster"
+     ]
+    },
+    {
+     "name": "Follow one item",
+     "do": [
+      "Trace a federal food case from receipt to shelf to count",
+      "Find any number that does not match"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Give each finding an owner and date",
+      "Pass a second walk with nothing repeated and explain one privacy rule to the reviewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-head-1",
+      "food-security-volunteering-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-7",
+   "name": "Six-Week Par Level Inventory",
+   "summary": "Set stock levels from real use so that shelves stay filled without food going past its date.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Record opening stock, deliveries, distribution and waste for two weeks",
+      "Separate federal foods if your agreement asks"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Divide use by households served",
+      "Set a minimum, a maximum and a reorder day for twenty core items"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Place three food bank orders from the numbers",
+      "Check cold space and volunteer hours before accepting a bulk load"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Compare empty-shelf days and waste before and after",
+      "Have a volunteer place the next order correctly from your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-8",
+   "name": "SNAP and WIC Warm Handoff Desk",
+   "summary": "Open a help desk where people can start benefit applications with trained partners and leave knowing the next step.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Partner",
+     "do": [
+      "Find the state's outreach agency, WIC clinic and a legal aid contact",
+      "Write who may advise and who may only refer"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Set up a private table, consent form and rules for documents",
+      "Train volunteers never to guess at eligibility or ask immigration questions"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Book interpreters and offer times beyond office hours",
+      "Walk each person to the partner or call together"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Count started, finished and stuck without keeping needless details",
+      "Ask the partner to review the desk after a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-hands-2",
+      "food-security-volunteering-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-9",
+   "name": "Twelve-Month Pantry Run Book",
+   "summary": "Run the program for a full year from one calendar and leave a book another coordinator could work from.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build the year",
+     "do": [
+      "Enter orders, reports, training, inspections, pest control, holidays and budget dates",
+      "Add a backup person for each"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Reconcile stock and household counts every month",
+      "File reports before their due dates and write why any number moved"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Practice a broken freezer, a missing truck and half the volunteers out",
+      "Write the fix into the book"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Let a deputy run two weeks from the book alone",
+      "Correct every page they had to ask about and present the year's results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-hands-1",
+      "food-security-volunteering-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-10",
+   "name": "Hours, Language and Choice Survey",
+   "summary": "Ask the people you serve what gets in their way, change something real and tell them what you did.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write six short questions about hours, wait, food, language, privacy and respect",
+      "Have two clients improve the wording"
+     ]
+    },
+    {
+     "name": "Ask fairly",
+     "do": [
+      "Offer paper, spoken and translated versions on different days",
+      "Keep it unsigned and unlinked to service"
+     ]
+    },
+    {
+     "name": "Decide with them",
+     "do": [
+      "Invite clients to read the results and pick two changes",
+      "Set aside money or hours for them"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Post what we heard, what changed and what could not",
+      "Ask again after eight weeks and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-program-coordinator-11",
+   "name": "Behind the Food Bank Dock",
+   "summary": "Spend a morning at your regional food bank and trace how a case gets from a donor or federal program to your shelf.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring your last order, invoice and questions about shortages",
+      "Ask what footwear and vest the warehouse requires"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Stay with a food bank staff member and watch receiving, inspection, storage, order picking and loading from where they say to stand, clear of forklifts, raised loads and dock edges",
+      "Note how recalled food is found and held"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn how allocations, handling fees, civil rights rules and records fit together",
+      "Find the three mistakes agencies make most"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Change one ordering or receiving habit",
+      "Brief your volunteers with a one-page flow chart and have the food bank contact check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "program-coordinator",
+     "can_dos": [
+      "food-security-volunteering-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-6",
+   "name": "Client Choice Evidence Brief",
+   "summary": "Write a brief comparing choice and prepacked pantries that a board could use to decide.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Explain food insecurity by the federal survey's terms",
+      "Note what its 18-question and 6-question forms can and cannot show"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare several studies on choice, diet, waste, time and dignity",
+      "Record place, size, method and who was left out"
+     ]
+    },
+    {
+     "name": "Measure reach",
+     "do": [
+      "Set out households, visits, pounds and people never reached",
+      "Show why pounds alone mislead"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give one option with cost, space and staff",
+      "Have a client, a coordinator and a researcher each challenge a page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-7",
+   "name": "AI Rules for Pantry Records",
+   "summary": "Set written rules for AI tools that protect clients, keep eligibility in human hands and catch bad translations.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map uses",
+     "do": [
+      "List scheduling, signs, letters, forecasts and chat help",
+      "Mark any that touch names, health, income or immigration facts"
+     ]
+    },
+    {
+     "name": "Draw limits",
+     "do": [
+      "Ban client data in unapproved tools",
+      "State that no tool decides, ranks or hints at eligibility"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a fluent speaker check three translated notices",
+      "Record errors in dates, allergens or rights"
+     ]
+    },
+    {
+     "name": "Put in force",
+     "do": [
+      "Name an owner, an appeal route and a yearly review",
+      "Train two partner sites with cases and have legal or data staff approve it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-8",
+   "name": "Partner Pantry Trainer Series",
+   "summary": "Teach leaders from four partner pantries a series on food safety, records, dignity and choice, and see it used on their floors.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Visit each site and note its strongest habit and biggest risk",
+      "Ask leaders what they need instead of reading them rules"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use a real log with errors, a sorting table and a client choice walk",
+      "Let leaders practice briefing volunteers"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Go to each site within a month and watch one trained task",
+      "Coach on the spot and thank staff by name"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare temperature logs, count errors and client comments before and after",
+      "Share what failed as well as what worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-hands-1",
+      "food-security-volunteering-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-9",
+   "name": "First-Year Coordinator Mentorship",
+   "summary": "Mentor a new coordinator from first order to first annual report and step back a little each quarter.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Map the job into orders, people, records, money and clients",
+      "Have the coordinator mark each as steady, shaky or new"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Visit weekly, then every two weeks, then monthly",
+      "Bring one real problem and let them propose the answer first"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Watch them run a site review, a hard staffing talk and a client meeting",
+      "Give one note to keep and one to change"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Review the year's records together",
+      "Write what they now do alone and connect them with two peers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-10",
+   "name": "Go Through the Line Yourself",
+   "summary": "Visit a pantry you train as a client would experience it, with its leader's knowledge, and report where dignity slips.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Agree with the leader on the date and how to avoid taking food or time from clients",
+      "Bring someone who uses a wheelchair or another language if they wish to take part"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Time the wait, count questions and note who could overhear",
+      "Look at signs, seats, choices and faces"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Write what you felt at the door, desk and shelf",
+      "Ask two clients in private, with consent, whether it matches"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Give the leader three changes ranked by effort",
+      "Return to see one in place and hear what clients say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-heart-1",
+      "food-security-volunteering-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-security-volunteering-food-security-trainer-11",
+   "name": "Correcting a Judging Volunteer",
+   "summary": "Train volunteers to answer a remark about people taking advantage, and show your supervisor that you can do it on a live shift.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Name it",
+     "do": [
+      "Write common remarks about cars, phones, choices or repeat visits",
+      "Pair each with a fact or a program rule"
+     ]
+    },
+    {
+     "name": "Build the talk",
+     "do": [
+      "Open in private with what you heard, say why it harms and ask for a different action",
+      "Agree on when a volunteer must stop serving"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Play it three ways with a defensive, tearful and joking volunteer",
+      "Keep it under three minutes"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a supervisor watch you coach a trainee through a real or staged remark",
+      "Follow up a week later and note what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-security-volunteering",
+     "rung": "food-security-trainer",
+     "can_dos": [
+      "food-security-volunteering-5-heart-1",
+      "food-security-volunteering-5-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

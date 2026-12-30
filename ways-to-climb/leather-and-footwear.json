@@ -1,0 +1,1283 @@
+{
+ "ladder": "leather-and-footwear",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-leather-and-footwear-000-1",
+   "name": "Draw and Label My Shoe",
+   "summary": "The learner traces one of their own shoes, draws in the details and labels the parts they can see: sole, heel, upper, laces and tongue. At the end there is a labeled shoe poster and the learner can point to each part on the real shoe.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "Pick one of your own shoes and turn it over in your hands",
+      "Find the sole, the heel, the upper, the laces and the tongue with a grown-up",
+      "Say each part's name as you touch it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Trace and draw",
+     "do": [
+      "Lay the shoe on its side on big paper and trace round it",
+      "Draw in the laces, the tongue and the line where the sole starts",
+      "Color it to match the real shoe"
+     ]
+    },
+    {
+     "name": "Label and point",
+     "do": [
+      "Draw a line from each part to the edge of the paper",
+      "Write the name at the end of each line, or tell a grown-up what to write",
+      "Hold up the real shoe and point to all five parts for someone in your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-000-3",
+   "name": "Shoe Parking Spot",
+   "summary": "The learner sets up a parking spot for the family's shoes by the door and, for three weeks, puts their own shoes away in pairs every time they come in. At the end the doorway is clear and the learner can match and park a jumbled pile of family shoes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the parking spot",
+     "do": [
+      "Choose a mat, a shelf or a box by the door with a grown-up",
+      "Draw a pair of footprints or a name tag for your own space",
+      "Practice matching left and right and setting a pair side by side"
+     ]
+    },
+    {
+     "name": "Park in pairs every day",
+     "do": [
+      "Sit down and take your shoes off with your hands instead of kicking them off",
+      "Put the pair in your space, side by side",
+      "Look at your spot each evening with a grown-up and fix any shoe that is not in its pair"
+     ]
+    },
+    {
+     "name": "Show how you do it",
+     "do": [
+      "After three weeks, talk with a grown-up about whether parking your shoes now happens without a reminder",
+      "Show a grown-up how you take your shoes off and park them",
+      "Match up and park a jumbled pile of five family pairs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-hands-1",
+      "leather-and-footwear-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-000-5",
+   "name": "Muddy Shoe Rescue",
+   "summary": "After a wet or muddy outing the learner looks after their own shoes: knocking off the mud outside, wiping them, stuffing them with paper and leaving them to dry. At the end the shoes are clean and dry, and from then on the learner is trusted to look after their own shoes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the rescue steps",
+     "do": [
+      "Watch a grown-up knock two muddy shoes together outside and brush off the dirt",
+      "Watch them wipe the shoes with a damp cloth and stuff them with scrunched paper",
+      "Learn that wet shoes dry in the air, away from heaters"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rescue your own pair",
+     "do": [
+      "Undo the laces and take your muddy shoes off with your hands at the door",
+      "Knock off the mud outside and wipe each shoe with a damp cloth",
+      "Stuff them with paper and stand them in their spot to dry"
+     ]
+    },
+    {
+     "name": "Do it on your own",
+     "do": [
+      "Check the shoes the next day and pull the paper out",
+      "Show a grown-up the clean, dry pair",
+      "Do the rescue again by yourself the next time your shoes get muddy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-010-1",
+   "name": "Shoe Material Detective",
+   "summary": "The learner visits a shoe shop and then the family shoe cupboard to sort shoes into leather, synthetic and fabric uppers by look, feel and the material label. At the end there is a sorting chart of ten shoes that also says how each kind is cleaned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three clues",
+     "do": [
+      "Find the material label inside a shoe, on the tongue, or on the sole sticker and learn what its symbols mean",
+      "Feel a shoe you know is leather and one you know is not, and compare the surface, the edge and the smell",
+      "Write your three clues: look, feel and label"
+     ]
+    },
+    {
+     "name": "Read labels at the shop",
+     "do": [
+      "Ask a shop worker if you may look at the labels on five shoes",
+      "Guess each upper by look and feel first, then check the label",
+      "Note which ones fooled you and what gave them away"
+     ]
+    },
+    {
+     "name": "Sort ten shoes at home and add the cleaning rules",
+     "do": [
+      "Sort ten family shoes into leather, synthetic and fabric on a chart",
+      "Find out how each kind is cleaned and write it at the top of each column",
+      "Test a family member with three shoes and explain the right answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-head-1"
+     ]
+    },
+    {
+     "ladder": "leatherwork",
+     "rung": 0,
+     "can_dos": [
+      "leatherwork-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-010-3",
+   "name": "Family Shoe Checkup",
+   "summary": "The learner inspects every pair of shoes in the house for early signs of trouble, such as worn heels, a sole starting to peel, or a torn lining, and writes a repair ticket for each problem. At the end the family has a stack of tickets sorted into fix at home, take to a repair shop and watch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the warning signs",
+     "do": [
+      "Find out from a library book, or from a shoe repairer if there is a shop near you, what wears out first on a shoe",
+      "List six signs to look for, such as a heel worn down on one side or stitching coming loose",
+      "Make a checklist with a box for each sign"
+     ]
+    },
+    {
+     "name": "Inspect every pair",
+     "do": [
+      "Ask each family member if you may check their shoes",
+      "Look at the heel, the sole edge, the stitching, the lining and the laces of each pair",
+      "Bend each shoe gently to see whether the sole is starting to come away"
+     ]
+    },
+    {
+     "name": "Write and sort the tickets",
+     "do": [
+      "Write a ticket for each problem: whose shoe, which shoe, what you found",
+      "Sort the tickets into fix at home, take to a repair shop, and watch",
+      "Hand the tickets to a parent and show them the worst one on the real shoe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-000-6",
+   "name": "Hands Off the Heel",
+   "summary": "Take your shoes off with your hands every day for two weeks and park them as a matching pair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Show",
+     "do": [
+      "Sit on the bottom stair together",
+      "Loosen the strap or lace first",
+      "Put your hand over your child's hand at the heel"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Sit down",
+      "Open the strap",
+      "Push the heel off with your hand and not with your other foot",
+      "Put both shoes side by side"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Feel the back of the shoe to see if it still stands up",
+      "Put a paper shoe on the wall for each day",
+      "Show a grown-up the two shoes looking the same way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-hands-1",
+      "leather-and-footwear-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-000-7",
+   "name": "Shoe Bottom Rubbings",
+   "summary": "Make paper rubbings of three family shoe soles and tell which print belongs to which shoe and where each part of the shoe is.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Wipe three soles together",
+      "Tape thin paper over each one",
+      "Peel the wrapper off a crayon"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rub",
+     "do": [
+      "Lay the crayon on its side and rub until the pattern shows",
+      "Find the heel and the toe in the picture",
+      "Say which shoe would grip best"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Mix the papers up and match each to its shoe",
+      "Point to the sole, heel, upper, laces and tongue on the real one",
+      "Tell someone what each is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 0,
+     "can_dos": [
+      "leather-and-footwear-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-010-6",
+   "name": "One Shoe Shined First",
+   "summary": "Restore a pair of smooth leather shoes one shoe at a time so that the finished one proves what cleaning, conditioning and polish each did.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Check by label and feel that it is leather and not coated synthetic or suede",
+      "Take out the laces",
+      "Brush the welt and wipe with a barely damp cloth"
+     ]
+    },
+    {
+     "name": "Feed",
+     "do": [
+      "Have a grown-up check the label says the conditioner is safe for you to use, then test it on a hidden spot",
+      "Rub in a thin coat",
+      "Let it dry away from any heater"
+     ]
+    },
+    {
+     "name": "Shine",
+     "do": [
+      "Have a grown-up check the polish is water-based and its label allows children to use it, then open a window and cover the table",
+      "Work a little polish in small circles",
+      "Brush until a white cloth rubbed on the toe stays clean"
+     ]
+    },
+    {
+     "name": "Lace",
+     "do": [
+      "Count the eyelet pairs and choose the right lace length",
+      "Lace both evenly",
+      "Compare the pair before you finish the second shoe and tell an adult which step changed most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 10,
+     "can_dos": [
+      "leather-and-footwear-10-hands-1",
+      "leather-and-footwear-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-060-9",
+   "name": "Leather and Sole for This Life",
+   "summary": "Specify upper leather, lining, sole and construction for four very different wearers and have them question your choices.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Interview a server, a hiker, an office walker and someone who works on wet concrete",
+      "Ask what failed in their last pair",
+      "Note floor, weather, hours and care they will really give"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Compare full grain, corrected grain and suede",
+      "Compare leather, rubber and polyurethane soles for grip, weight and wear",
+      "Choose the build that can be repaired"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Write what each choice gives up",
+      "Include cost across its whole life",
+      "Name one wearer who should buy something you do not make"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a supplier and another shoemaker challenge one each",
+      "Amend the sheet",
+      "Follow one wearer for a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 60,
+     "can_dos": [
+      "leather-and-footwear-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-060-11",
+   "name": "Name the Build in the Dark",
+   "summary": "Identify the construction and likely repair history of twelve unknown shoes by hand and eye before a panel of repairers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Study cutaway samples of cemented, welted, stitched-through, stitchdown and moccasin builds",
+      "Learn their telltale stitches",
+      "Learn common disguises"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Feel inside for a stitch ridge",
+      "Bend at the ball",
+      "Read age, old cement and replaced parts",
+      "Write certainty beside each"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain each to the panel and hear theirs",
+      "Get ten of twelve right",
+      "For the misses, name the sign you ignored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 60,
+     "can_dos": [
+      "leather-and-footwear-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-070-6",
+   "name": "Reading the Rub and Flex Report",
+   "summary": "Take a laboratory report on one upper leather and tell a designer in plain words what may happen to the shoe.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find the methods for abrasion, flexing, tear, color rubbing and adhesion",
+      "Write what each machine does to the sample",
+      "Note units, cycles and wet or dry"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare results with the brand's limits",
+      "Separate a fail from a weak pass",
+      "Ask how many samples were tested and from which part of the hide"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Say what a low wet-rub grade does to pale socks",
+      "Say what cracks at the flex line mean by the first winter",
+      "Suggest use, change or retest"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a lab technician correct your reading",
+      "Let the designer repeat it back",
+      "File it with the material card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 70,
+     "can_dos": [
+      "leather-and-footwear-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-070-8",
+   "name": "A Specification No Factory Can Misread",
+   "summary": "Take one shoe or bag from approved sample to a production specification that a stranger could build from.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "List every material with supplier, thickness, color and test limits",
+      "Draw each seam with allowance, thread and stitches per inch",
+      "Set tolerances"
+     ]
+    },
+    {
+     "name": "Grade",
+     "do": [
+      "Check pattern pieces at the smallest and largest size",
+      "Mark where proportions break",
+      "Fix hardware and logo positions by measurement"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Send it to someone who never saw the sample",
+      "Answer no questions for a day",
+      "Collect every wrong guess"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Approve a pre-production pair built only from the document",
+      "Sign and seal the reference sample",
+      "Log every later change with a date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 70,
+     "can_dos": [
+      "leather-and-footwear-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-070-9",
+   "name": "The Same Loose Toe Again",
+   "summary": "Stay with one defect that keeps returning until you can switch it on and off.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Chart it by line, size, shift, material lot and day",
+      "Look at the bad ones side by side",
+      "Go and stand where it happens"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "List causes and test the cheapest first",
+      "Ignore the one that everyone already believes until the data support it",
+      "Keep records of tests that failed"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Make the defect on purpose, then prevent it",
+      "Change the process and not just the inspection",
+      "Tell operators what you found"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hold the rate below the target for six weeks",
+      "Reopen it if one appears",
+      "Present the wrong turns as well as the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 70,
+     "can_dos": [
+      "leather-and-footwear-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-070-10",
+   "name": "Twenty Wearers, One Hundred Hours",
+   "summary": "Run a wear trial that finds what the laboratory missed before a style goes into production.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose twenty adult wearers across sizes, foot shapes and jobs, but never swap out safety shoes a job needs",
+      "Get written consent",
+      "Agree on hours, checks and how they can drop out"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Give left and right different upper or lining materials where that is fair, but keep the soles and heel heights the same",
+      "Inspect at 10, 50 and 100 hours, and tell wearers to stop right away if a pair slips or comes apart",
+      "Ask about rubbing, heat and grip in fixed words"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare lab ranking with wear ranking",
+      "Separate fit complaints from material ones",
+      "Look for a size where trouble gathers"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Change one thing in the specification",
+      "Retest with five wearers",
+      "Send every volunteer the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 70,
+     "can_dos": [
+      "leather-and-footwear-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-070-11",
+   "name": "Accept, Hold or Reject the Lot",
+   "summary": "Lead a final random inspection of a finished lot and make a decision that the maker and the buyer can both check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on defect classes and the sampling table",
+      "Choose cartons by random number",
+      "Bring the sealed reference sample and gauges"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Check pairing, size, symmetry, bond, sharp points and labels",
+      "Classify by the list and not by mood",
+      "Photograph each defect"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare counts with the acceptance number",
+      "Refuse to resample because the answer hurts",
+      "Write what must happen next"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a second inspector grade the same pairs",
+      "Explain every difference",
+      "Follow the lot's returns for a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 70,
+     "can_dos": [
+      "leather-and-footwear-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-080-6",
+   "name": "Every Cent in One Pair",
+   "summary": "Cost one style from hide to carton and find which three lines decide whether it makes money.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "List leather by net area and cutting waste, components, labor minutes, overhead, freight, duty and returns",
+      "Get real quotes",
+      "Keep guesses in another color"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Cost it at three order sizes",
+      "Find where tooling is paid back",
+      "Test a ten percent rise in leather"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one saving that does not touch fit, wear or wages",
+      "State the floor price you will refuse to go below",
+      "Show who loses if it is ignored"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare with actual costs after the run",
+      "Explain the biggest miss to the owner",
+      "Update the standard times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 80,
+     "can_dos": [
+      "leather-and-footwear-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-080-7",
+   "name": "Ninety Days on a Wall",
+   "summary": "Map the lead time for one style from order to delivery and cut it without asking anyone to work faster.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw tanning, components, lasts, cutting, closing, lasting and freight with days",
+      "Mark waiting apart from working",
+      "Find the longest chain"
+     ]
+    },
+    {
+     "name": "Shorten",
+     "do": [
+      "Book leather before the final colors",
+      "Approve two steps at once where failure is cheap",
+      "Add a buffer where the supplier is honest about risk"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Read it with each supplier",
+      "Let them move their own dates",
+      "Write what a late approval from you costs them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run one order by it",
+      "Compare planned and actual days",
+      "Share the result, your own delays included"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 80,
+     "can_dos": [
+      "leather-and-footwear-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-080-9",
+   "name": "A Repair Shop's Honest Year",
+   "summary": "Keep a repair or custom shop's books for a year so that any week can be explained from ticket to bank.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Number every ticket",
+      "Separate repairs, custom work and care products",
+      "Reconcile cash, cards and deposits to the cent each week"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Track returns, late jobs and repeat customers",
+      "Count work paid for but not finished as something you owe",
+      "Keep tax money apart"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Raise one price you have been afraid to raise",
+      "Drop one service that loses money",
+      "Tell regular customers why"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Close the year with an accountant",
+      "Compare it with your plan",
+      "Name the best and worst decision by its figures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 80,
+     "can_dos": [
+      "leather-and-footwear-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-080-10",
+   "name": "Sit on the Supplier's Side",
+   "summary": "Visit a tanner, component maker or outworker and rewrite your terms after seeing what they cost the other side.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring your last ten orders with changes, delays and payment dates",
+      "Ask what they want to show you",
+      "Agree on site rules and protective gear"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask which of your requests causes waste or overtime",
+      "Ask workers, with the supplier's agreement, about hours and breaks",
+      "Do not bargain that day"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix one term, such as late color changes or slow payment",
+      "Write what happens when you break it",
+      "Put it in the next order"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask them after two orders if it held",
+      "Compare quality and lead time",
+      "Report a missed payment as you would a missed delivery"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 80,
+     "can_dos": [
+      "leather-and-footwear-80-heart-1",
+      "leather-and-footwear-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-090-6",
+   "name": "Chrome, Vegetable and the Rest",
+   "summary": "Compare four tanning routes from raw hide to waste water and show why no single label settles which is cleanest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Follow chrome, vegetable, aldehyde and one newer route",
+      "List chemicals, water, time, wastes and leather properties",
+      "Mark figures by source and date"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Explain how badly controlled chrome tanning or aging can form chromium VI",
+      "Explain what heavy vegetable tanning loads into waste water",
+      "Include worker risks in soaking and liming"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Say which leathers suit shoe uppers, linings and soles",
+      "Link each risk to an audit or restricted substance limit",
+      "Note what audits do not see"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a leather chemist and an environmental specialist mark it",
+      "Fix each claim",
+      "Brief the buying team in fifteen minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 90,
+     "can_dos": [
+      "leather-and-footwear-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-090-8",
+   "name": "Two More Pairs From Each Hide",
+   "summary": "Raise cutting yield on one style without putting a weak piece where the foot bends.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Mark twenty hides for flaws, stretch and zones",
+      "List each pattern piece by the quality it needs",
+      "Measure present waste"
+     ]
+    },
+    {
+     "name": "Nest",
+     "do": [
+      "Lay large visible parts first",
+      "Fill with tongues and linings",
+      "Ask pattern makers for one small line change that opens the nest"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare an expert cutter's layout with software on the same hides",
+      "Flex-test pieces from the new zones",
+      "Record labor time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show square feet per pair before and after for a full order",
+      "Track returns from cracking",
+      "Put the cutter's name on the improved method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 90,
+     "can_dos": [
+      "leather-and-footwear-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-090-9",
+   "name": "What the Scanner Missed",
+   "summary": "Judge one automated tool, such as foot scanning, a knitted upper or an automatic cutter, against skilled hands on real work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Write what success means for fit, waste, speed and repair",
+      "Choose fifty feet, hides or uppers, with difficult ones among them",
+      "Hide which method made each"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have the skilled person and the tool do the same task",
+      "Record time, mistakes and corrections",
+      "Note who had to rescue the tool"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Give each step to the machine, the hand or both",
+      "Keep one skill in training even if the tool does it well",
+      "Protect foot scans as personal data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Repeat after an update",
+      "Show errors by foot shape or material",
+      "Change the split when the evidence moves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 90,
+     "can_dos": [
+      "leather-and-footwear-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-090-10",
+   "name": "Every Green Word Checked",
+   "summary": "Audit all the sourcing and environmental claims on one product and correct in public what cannot be proved.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Copy the claims on tag, box and sales pages",
+      "List the evidence, its date and what part of the supply chain it covers",
+      "Look up the current rule on green marketing"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark proved, partly true or remove",
+      "Challenge words such as natural, vegan, chrome-free and biodegradable",
+      "Check that a certificate names this leather and not just the tannery"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Rewrite with a number and a boundary",
+      "Tell sales what they can no longer say",
+      "Answer customers who relied on the old words"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an outside specialist test five claims",
+      "Publish the correction",
+      "Set who approves the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 90,
+     "can_dos": [
+      "leather-and-footwear-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-100-6",
+   "name": "A Five-Year Line in the Leather",
+   "summary": "Write a five-year strategy for a footwear or leather goods maker that begins with what its product must do on a foot or in a hand.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Tear down your product and three rivals",
+      "Study returns, margins, skills due to retire and supply risks",
+      "Interview the people who repair them"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Say what you will be best at and what you will stop making",
+      "Link materials, construction, plant and price",
+      "Set two dates when you would change course"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the plan against a leather shortage, a lost customer and a new trade rule",
+      "Ask the cutters and lasters what it gets wrong",
+      "Revise"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend it to owners and an outside master",
+      "Publish the measures inside the firm",
+      "Report against them each year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 100,
+     "can_dos": [
+      "leather-and-footwear-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-100-7",
+   "name": "Rebuild the Fit From the Last",
+   "summary": "Lead the remaking of a maker's core fit, from lasts to size range, and cut fit returns with proof.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Map returns by size and style",
+      "Measure a wide sample of adult feet with consent",
+      "Bring lasters, sellers and wearers into one room with the failed shoes"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Correct the last and grading",
+      "Make fitting sets",
+      "Keep the character that loyal customers bought"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Train sellers to fit by ball length and not only by number",
+      "Phase out old sizes openly",
+      "Watch early complaints daily"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare fit returns before and after across a full season",
+      "List who fits worse now",
+      "Fund the next correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 100,
+     "can_dos": [
+      "leather-and-footwear-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-100-10",
+   "name": "Refuse the Cheaper Lot",
+   "summary": "Write and test the rule by which your company turns down savings that put workers or honest claims at risk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Take three past decisions about cost",
+      "Hear from the worker, buyer and customer in each",
+      "Admit where price won"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "State the lines that no margin can cross, such as unknown chemical content, unsafe hours or false origin",
+      "Name who can stop an order",
+      "Protect the person who speaks up"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Give managers a cheap lot with one missing test report",
+      "See who stops it",
+      "Repair the pressure that made others go on"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record every refusal and its cost for a year",
+      "Show it to the owners and the staff",
+      "Let an outside reviewer pick two to examine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 100,
+     "can_dos": [
+      "leather-and-footwear-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-leather-and-footwear-100-11",
+   "name": "Open the Master's Notebook",
+   "summary": "Turn your working knowledge of materials, lasts and defects into a teaching archive that others correct and use.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Write one page a week on a problem you solved",
+      "Include measurements, photographs and the first wrong idea",
+      "Keep trade secrets that belong to others out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a trainee solve the same problem from your page",
+      "Mark where they had to ask",
+      "Let an older master dispute it"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Sort by symptom and not by date",
+      "Link to standards and samples",
+      "Keep the failed repairs with the good"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Teach a course from it",
+      "Track which pages get used at the bench",
+      "Hand editing rights to two successors"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "leather-and-footwear",
+     "rung": 100,
+     "can_dos": [
+      "leather-and-footwear-100-hands-2",
+      "leather-and-footwear-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,13 @@
 # Changelog — Energy Systems
 
+## 1.0.3 (28 Dec 2026)
+
+- Credential mapping: GWO Basic Safety Training moves from rung 70 to 50, because it is a short safety course taken before a first job on a wind site. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
+## 1.0.2 (25 Dec 2026)
+
+- The scope no longer calls Wind Turbine Technology "catalogued": that ladder is now drafted. No can-do changed.
+
 ## 1.0.1 (21 Dec 2026)
 
 - The scope no longer calls Solar Installation "catalogued": that ladder is now drafted. No can-do changed.

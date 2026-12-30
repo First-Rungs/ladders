@@ -1,0 +1,553 @@
+{
+ "ladder": "simple-machines",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-simple-machines-ramps-and-wedges-1",
+   "name": "Three Slopes Ramp Test",
+   "summary": "The learner builds a ramp from a board and a stack of books, pulls the same loaded box up it at three different slopes and measures the pull each time. At the end there is a table of pull and ramp length, and the learner can say what it shows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the ramp and the load",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find a smooth board and a stack of books to prop one end on",
+      "Load a small box or toy cart with something light, such as a bag of rice, and tie a string to it",
+      "Hook on a spring scale, or a rubber band next to a ruler, and practice reading it",
+      "Draw a table with columns for slope, ramp length and pull"
+     ]
+    },
+    {
+     "name": "Test three slopes",
+     "do": [
+      "Lift the load straight up to the height of the books and write down the pull",
+      "Pull the load slowly up a steep ramp to the same height, and write down the pull and the ramp length",
+      "Do the same with a medium slope and a long gentle slope, always reaching the same height",
+      "Run any reading that looks odd again instead of changing the number"
+     ]
+    },
+    {
+     "name": "Read the table",
+     "do": [
+      "Circle the smallest pull and the longest ramp in your table",
+      "Show the table to a family member and explain what you gain and what you pay with a gentle ramp",
+      "Point out any run you repeated and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "ramps-and-wedges",
+     "can_dos": [
+      "simple-machines-1-hands-1",
+      "simple-machines-1-heart-1",
+      "simple-machines-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-ramps-and-wedges-2",
+   "name": "Ramp Hunt Around Town",
+   "summary": "The family walks around the neighborhood hunting for ramps, such as a ramp beside steps or a zigzag path up a hill, and the learner compares the long gentle ones with the short steep ones. At the end there is a ramp log with a sketch, the steps counted and a verdict for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for five ramps",
+     "do": [
+      "Make a log sheet with spaces for a sketch, how many steps long the ramp is and how high it climbs",
+      "Walk the neighborhood with a parent and find five ramps or sloped paths on sidewalks and in parks, away from traffic",
+      "Pace out the length of each one and estimate the height it climbs"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Feel the difference",
+     "do": [
+      "With a parent, find a place with both steps and a ramp, or a steep path and a gentle path up the same hill",
+      "Pull an empty wagon, push an empty stroller or walk a bike up the gentle way, then carry or push something light up the steep way",
+      "Write down which felt easier and which was the longer trip"
+     ]
+    },
+    {
+     "name": "Explain the trade",
+     "do": [
+      "Rank the five ramps from gentlest to steepest in your log",
+      "Tell the family why builders make a ramp long when it has to be easy to climb",
+      "Say what you give up when you choose the gentle ramp"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "ramps-and-wedges",
+     "can_dos": [
+      "simple-machines-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-ramps-and-wedges-3",
+   "name": "Wedge Workshop Afternoon",
+   "summary": "In one afternoon the learner puts wedges to work: holding a door open, splitting blocks of modeling clay and comparing a thin wedge with a fat one. At the end there is a wedge poster with arrows that show which way each wedge pushes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather wedges and hold a door",
+     "do": [
+      "Keep a grown-up nearby",
+      "Collect wedge shapes that are not sharp, such as a rubber door stop, a triangle-shaped building block and a wedge cut from stiff cardboard",
+      "Push a wedge under an open door and try to close the door gently",
+      "Feel where the wedge pushes: up on the door and down on the floor"
+     ]
+    },
+    {
+     "name": "Split the clay",
+     "do": [
+      "Roll three blocks of modeling clay the same size",
+      "Press a thin wedge down into one block and a fat wedge into another, and watch the sides move apart",
+      "Try to split the third block by pressing with a flat block, and compare how hard you had to push"
+     ]
+    },
+    {
+     "name": "Draw the push arrows",
+     "do": [
+      "Draw the door wedge and the clay wedge on a poster",
+      "Add arrows for your push and for the way the wedge pushes on the door, the floor and the clay",
+      "Show a family member both wedges working and point out the directions on the real things"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "ramps-and-wedges",
+     "can_dos": [
+      "simple-machines-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-ramps-and-wedges-5",
+   "name": "Rubber Band Pull Meter",
+   "summary": "The learner builds their own pull meter from a rubber band, a paper clip and a ruler, checks that it gives the same reading twice, and uses it on a ramp. At the end there is a working meter and a notebook page that shows every run, including the ones that had to be done again.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the meter",
+     "do": [
+      "Keep a grown-up nearby",
+      "Fix a rubber band to the end of a ruler and hang a paper clip hook from it",
+      "Mark where the band ends with nothing on the hook",
+      "Hang one, two and three of the same small thing, such as small bags of ten coins each, and note how far the band stretches"
+     ]
+    },
+    {
+     "name": "Check it repeats",
+     "do": [
+      "Hang the same load five times and write down every reading",
+      "Circle any reading that is far from the others and work out what went wrong",
+      "Write a rule for yourself about what to do when a reading looks odd"
+     ]
+    },
+    {
+     "name": "Use it on a ramp",
+     "do": [
+      "Pull a small loaded box up a ramp at three slopes and record the stretch and the ramp length in a table",
+      "Run each slope twice, and a third time if the two readings do not agree",
+      "Show the notebook to a family member, with nothing rubbed out, and explain which runs you repeated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "ramps-and-wedges",
+     "can_dos": [
+      "simple-machines-1-heart-1",
+      "simple-machines-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-levers-and-balance-3",
+   "name": "House Lever Hunt",
+   "summary": "In one afternoon the learner hunts through the house, shed and garden for at least twelve levers and sorts them into three kinds by what sits in the middle. At the end there is a three-column lever poster with a drawing of each find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the three kinds",
+     "do": [
+      "Read about the three kinds of lever in a library book about simple machines, or ask a grown-up to explain them",
+      "Make a poster with three columns: fulcrum in the middle, load in the middle, push in the middle",
+      "Put one starter in each column: a seesaw, a wheelbarrow and a broom"
+     ]
+    },
+    {
+     "name": "Hunt and sort",
+     "do": [
+      "Find at least twelve levers, such as tongs, a bottle opener, a nutcracker, tweezers, a spade and a door handle, leaving sharp tools where they are",
+      "Work each one gently and find its fulcrum, its load and where you push",
+      "Draw each lever in the column where it belongs"
+     ]
+    },
+    {
+     "name": "Present the poster",
+     "do": [
+      "Pick one lever from each column and show the family its fulcrum, load and push on the real thing",
+      "Explain why a longer arm on the push side means less push",
+      "Ask the family to find one more lever and tell them which column it goes in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "levers-and-balance",
+     "can_dos": [
+      "simple-machines-2-head-2",
+      "simple-machines-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-levers-and-balance-4",
+   "name": "Predict Then Test Log",
+   "summary": "The learner works through ten balance puzzles on a meter stick lever, writing a prediction for each before testing it. At the end there is a full log with every guess and every result, right or wrong, and one puzzle solved live for a mentor.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build a bigger lever",
+     "do": [
+      "Balance a meter stick or a long straight piece of wood on a fulcrum such as a thick marker",
+      "Make weights that are the same, such as small bags with ten coins each",
+      "Draw a log with columns for the weights, your prediction, the result and right or wrong"
+     ]
+    },
+    {
+     "name": "Predict and test ten puzzles",
+     "do": [
+      "For each puzzle, choose two unequal weights and write down where you think each must sit to balance",
+      "Test the guess on the lever, then move one weight until it balances",
+      "Write down the distance of each weight from the fulcrum, and mark the guess right or wrong in pen",
+      "Do ten puzzles over a few sessions"
+     ]
+    },
+    {
+     "name": "Find the pattern and solve one live",
+     "do": [
+      "Look down the log and say what you notice about heavier weights and their distances",
+      "Ask a parent or another mentor to pick two weights you have not tried",
+      "Predict out loud, test it in front of them, and say plainly whether you were right and what the test showed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "levers-and-balance",
+     "can_dos": [
+      "simple-machines-2-hands-2",
+      "simple-machines-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-wheels-pulleys-and-screws-1",
+   "name": "Spool Winch Build",
+   "summary": "The learner builds a winch from a cardboard tube or spool, a dowel axle and a crank, winds up a string to lift a small load, and compares a short crank with a long one. At the end there is a working winch and a results card that shows which crank needed less force.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the winch",
+     "do": [
+      "Keep a grown-up nearby",
+      "Sketch a winch: a tube on a dowel axle held between two supports, with a crank handle at one end",
+      "Pick a small load, such as a cup of coins or a small bag of rice"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Build the supports from a sturdy box or blocks so the axle turns freely",
+      "Fix the string to the tube and make a short crank and a long crank that can be swapped"
+     ]
+    },
+    {
+     "name": "Test two cranks",
+     "do": [
+      "Wear safety glasses and lift the load with the short crank, feeling how hard you push",
+      "Swap to the long crank and lift again, and count the turns each time",
+      "Hook a spring scale or rubber band on the crank handle to measure the push for each"
+     ]
+    },
+    {
+     "name": "Explain the result",
+     "do": [
+      "Write a results card with the push and turns for each crank",
+      "Show a family member and explain why a doorknob or screwdriver handle works the same way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "wheels-pulleys-and-screws",
+     "can_dos": [
+      "simple-machines-3-hands-2",
+      "simple-machines-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-wheels-pulleys-and-screws-3",
+   "name": "Wheel and Screw Walk",
+   "summary": "The family goes on a walk to spot wheels, axles, cranks, pulleys and screws at work, such as a flagpole rope, a water tap, a bike's pedals, a window blind or a jar lid. At the end there is a field sheet of at least ten finds with a sketch and the learner has shown at home that a screw is a ramp wrapped around a post.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the field sheet",
+     "do": [
+      "Make columns for wheel and axle, crank, pulley and screw",
+      "Leave space for a sketch and where you saw each one"
+     ]
+    },
+    {
+     "name": "Walk and spot",
+     "do": [
+      "Walk with a parent on footpaths, in a park or around a shopping street",
+      "Sketch at least ten finds without climbing on or working anything that belongs to someone else"
+     ]
+    },
+    {
+     "name": "Roll a paper screw",
+     "do": [
+      "At home, cut a long paper triangle and color its sloping edge",
+      "Roll it around a pencil and trace the thread it makes",
+      "Compare it with a real screw from your sheet"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Show the family your sheet and the paper screw",
+      "Explain why a big wheel or long crank turning a small axle gives more force"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "wheels-pulleys-and-screws",
+     "can_dos": [
+      "simple-machines-3-head-1",
+      "simple-machines-3-head-2"
+     ]
+    },
+    {
+     "ladder": "brick-building",
+     "rung": "levers-and-pulleys",
+     "can_dos": [
+      "brick-building-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-wheels-pulleys-and-screws-4",
+   "name": "Screw and Crank Notebook",
+   "summary": "Once a week for a few weeks the learner tests one wheel-and-axle or screw at home, such as driving the same screw into soft wood with a thin and a fat screwdriver handle, or opening a jar with and without a grip. At the end there is a notebook of weekly tests, each with a prediction, a result and what it shows.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the weekly tests",
+     "do": [
+      "List four tests, such as two screwdriver handles, a screw with fine and coarse threads, a tap with and without a lever handle, and a pencil sharpener's crank",
+      "Agree the list with a parent"
+     ]
+    },
+    {
+     "name": "Predict and test each week",
+     "do": [
+      "Write which version you think will need less force and why",
+      "Do the test with a grown-up in earshot, driving screws only into a scrap block clamped to a table, with your free hand away from the screwdriver tip",
+      "Write what happened, right or wrong, in pen"
+     ]
+    },
+    {
+     "name": "Explain the pattern",
+     "do": [
+      "Look back over the weeks and say what big wheels, long cranks and fine threads have in common",
+      "Show a family member your best test and explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "wheels-pulleys-and-screws",
+     "can_dos": [
+      "simple-machines-3-head-2",
+      "simple-machines-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-levers-and-balance-6",
+   "name": "Three Kinds of Lever Museum",
+   "summary": "Set up nine household levers in three groups and guide a visitor to the fulcrum, load and push on each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With an adult, choose three with the fulcrum in the middle, such as pliers",
+      "Three with the load in the middle, such as a nutcracker",
+      "Three with the push in the middle, such as tongs"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put colored stickers for fulcrum, load and push",
+      "Draw arrows for which way each moves"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Say what the third group gains if it makes you push harder, which is distance and speed",
+      "Measure how far each end of the tongs moves"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Have a visitor place one new tool, such as a broom or bottle opener",
+      "Explain why the answer changes when hands move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "levers-and-balance",
+     "can_dos": [
+      "simple-machines-2-head-2",
+      "simple-machines-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-levers-and-balance-7",
+   "name": "Two Coins Against Five",
+   "summary": "Predict where coins must sit to balance on a ruler, then find the rule that makes your guesses come true.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Balance empty",
+     "do": [
+      "Rest the ruler on a round pencil at its middle",
+      "Tape the pencil down",
+      "Put equal coins at equal distances"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Put five coins at 4 centimeters",
+      "Write where two must go",
+      "Try it and slide until it holds"
+     ]
+    },
+    {
+     "name": "Look for the rule",
+     "do": [
+      "Record five balances with coins times distance on each side",
+      "Compare the products",
+      "Say why the ruler's own weight matters if you move the pencil"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a mentor choose new numbers",
+      "Mark your answer before you test",
+      "Say plainly how far off you were"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "levers-and-balance",
+     "can_dos": [
+      "simple-machines-2-hands-1",
+      "simple-machines-2-hands-2",
+      "simple-machines-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-simple-machines-machine-finder-6",
+   "name": "Screw Is a Wrapped Ramp",
+   "summary": "Prove with paper, pencil and a jar lid that a screw is an inclined plane and measure the trade it makes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Wrap",
+     "do": [
+      "Cut a paper right triangle",
+      "Roll it round a pencil from the tall side",
+      "Trace the sloping edge"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Mark a screw-top jar's lid",
+      "Turn it a full turn and measure how far it rises",
+      "Compare with the distance your finger traveled round the rim"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Wrap a steeper triangle",
+      "Say which would climb faster and which would turn more easily",
+      "Name where friction helps the lid stay shut"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Find a wedge, pulley, lever, wheel and axle and ramp near it",
+      "Tell a mentor what each asks you to trade for a smaller push"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "simple-machines",
+     "rung": "machine-finder",
+     "can_dos": [
+      "simple-machines-4-head-1",
+      "simple-machines-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

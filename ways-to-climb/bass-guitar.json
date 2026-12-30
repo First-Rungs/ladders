@@ -1,0 +1,360 @@
+{
+ "ladder": "bass-guitar",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bass-guitar-fretting-and-changes-4",
+   "name": "Quiet the Extra Strings",
+   "summary": "The player learns to stop strings that shouldn't be ringing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen and mute",
+     "do": [
+      "Play a slow line",
+      "Name each extra sound",
+      "Try the plucking hand and fretting hand"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Play it clean three times",
+      "Compare with the first try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "fretting-and-changes",
+     "can_dos": [
+      "bass-guitar-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-fretting-and-changes-5",
+   "name": "Riff from Memory",
+   "summary": "The player learns a short bass line from tab and plays it without looking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Say each string and fret",
+      "Clap the rhythm"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Join two notes at a time",
+      "Add the rest slowly"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Play it for someone",
+      "Keep going through a slip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "fretting-and-changes",
+     "can_dos": [
+      "bass-guitar-2-hands-3",
+      "bass-guitar-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-fretting-and-changes-1",
+   "name": "Four Chord Song Chart",
+   "summary": "The learner picks a four-chord song they like, writes out its chord chart by hand, finds every root note on the E or A string and plays along with the recording. At the end there is a chart on the music stand and a full play-through with no stops.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the chart",
+     "do": [
+      "Choose a song that uses only four chords, with help from a teacher or a beginner songbook from the library",
+      "Copy the chords in order onto paper, one box for each bar",
+      "Draw the first five frets of the E and A strings and mark where each chord's root note is"
+     ]
+    },
+    {
+     "name": "Clean up the notes",
+     "do": [
+      "Fret each root with your fingertip just behind the fret and your thumb behind the neck",
+      "Rest your spare fingers and your plucking hand on the other strings so only the note you want rings",
+      "Play each root four times and listen for buzzes or extra ringing, then fix your hand"
+     ]
+    },
+    {
+     "name": "Play it with the recording",
+     "do": [
+      "Play the roots in quarter notes along with the recording at a volume the house is fine with",
+      "Once that is steady, play the same roots in eighth notes",
+      "Play the whole song from your chart for a listener, changing chords in time and without stopping"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "fretting-and-changes",
+     "can_dos": [
+      "bass-guitar-2-head-1",
+      "bass-guitar-2-hands-1",
+      "bass-guitar-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-fretting-and-changes-2",
+   "name": "Kitchen Table Rhythm Club",
+   "summary": "The learner makes a deck of rhythm cards and runs a short clapping game with the family a few times a week for a month. No bass is needed, and by the end the learner can read and clap any card in the deck while counting out loud.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the rhythm deck",
+     "do": [
+      "Learn from a teacher or a library music book how whole, half, quarter and eighth notes and their rests look and how long each lasts",
+      "Draw twelve cards, each with one bar of four beats made from those notes and rests",
+      "Write the counting under each card, such as 1 and 2 and 3 and 4 and"
+     ]
+    },
+    {
+     "name": "Open the club",
+     "do": [
+      "Pick three short club times a week, such as after dinner",
+      "Deal a card to each person, then clap yours while counting out loud",
+      "Add the echo game: one person claps a short rhythm and everyone taps it straight back"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the final round",
+     "do": [
+      "Shuffle the deck and clap six cards in a row while counting aloud, with a family member checking each one",
+      "Tap back five short rhythms right after hearing them",
+      "Draw one new card that is harder than the rest and teach it to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "fretting-and-changes",
+     "can_dos": [
+      "bass-guitar-2-head-2"
+     ]
+    },
+    {
+     "ladder": "music-reading",
+     "rung": "beat-and-rhythm",
+     "can_dos": [
+      "music-reading-1-head-1",
+      "music-reading-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-patterns-and-bass-clef-6",
+   "name": "Two Shapes, Twelve Roots",
+   "summary": "Play root-fifth and root-octave shapes from twelve roots and know the note you land on every time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw the fifth as two frets up on the next higher string",
+      "Draw the octave as two frets up and two strings higher"
+     ]
+    },
+    {
+     "name": "Travel",
+     "do": [
+      "Follow the circle of fourths, C, F, B flat and on",
+      "Say the root and the fifth before you play them"
+     ]
+    },
+    {
+     "name": "Mute",
+     "do": [
+      "Use a loose fretting finger to quiet strings that ring on",
+      "Listen for clean silence between notes"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a teacher draw six roots from a hat",
+      "Play each shape in time at eighty with no more than one slip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "patterns-and-bass-clef",
+     "can_dos": [
+      "bass-guitar-3-head-1",
+      "bass-guitar-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-patterns-and-bass-clef-7",
+   "name": "Eight Bars Without Tab",
+   "summary": "Learn eight bars of bass clef cold and play them to a teacher with the tab nowhere in sight.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a short bass clef line with at least one dotted note and one rest",
+      "Mark the key and time signature"
+     ]
+    },
+    {
+     "name": "Name and clap",
+     "do": [
+      "Say each note, then clap the rhythm while you count eighths",
+      "Circle the two hardest beats"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Write only the first finger number of each position",
+      "Play four bars at half speed, then join the halves"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Set one steady tempo and play it once through without stopping",
+      "Allow only a few slips and name where they were"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "patterns-and-bass-clef",
+     "can_dos": [
+      "bass-guitar-3-hands-2",
+      "bass-guitar-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-patterns-and-bass-clef-8",
+   "name": "One Progression, Four Rhythms",
+   "summary": "Turn a four-chord chart into four different bass parts without using any notes beyond roots, fifths and octaves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Chart",
+     "do": [
+      "Pick a common progression such as G, D, E minor and C",
+      "Write each root and fifth beneath it"
+     ]
+    },
+    {
+     "name": "Invent",
+     "do": [
+      "Make one part in whole notes, one in dotted quarter and eighth, one in steady eighths and one with a rest on beat three",
+      "Count each one aloud before you play it"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Play each four times through with a drum loop",
+      "Keep the volume and the tempo the same"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Ask a listener which suits a quiet verse and which a chorus",
+      "Write the best two neatly for another bassist to read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "patterns-and-bass-clef",
+     "can_dos": [
+      "bass-guitar-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bass-guitar-patterns-and-bass-clef-9",
+   "name": "Teach the Fifth in Ten",
+   "summary": "Teach a new bassist how to find a fifth and an octave, using only one string dot and their own ears.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write three steps, a common mistake and a sound check, such as hearing the jump from the first word to the second in \"Twinkle, Twinkle\" for the leap of a fifth",
+      "Draw the string dots on a blank neck"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Put your learner on A at the fifth fret of the low string",
+      "Let them find both shapes and move them to C"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Have them sing the root, then the fifth, before they play",
+      "Say what changed after each try"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask what confused them",
+      "Write the one sentence you would use next time and what you must practice yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bass-guitar",
+     "rung": "patterns-and-bass-clef",
+     "can_dos": [
+      "bass-guitar-3-head-1",
+      "bass-guitar-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,7 @@ name: Baking and Pastry
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: baking-and-pastry
 summary: >
   Baking breads, cakes and pastries well and safely, from helping at home, to
@@ -82,16 +82,16 @@ credential_crosswalk:
     rung: 10
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
     note: About this rung (measuring, mixing and testing baked goods for doneness); the baking itself reaches into the rung 15 gate. Same placement as Culinary Arts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cooking merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/cooking
+    note: About this rung, lower than on Culinary Arts. It is a general cooking badge, not a baking one, so the baking can-dos still need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: 4-H Cooking 301 and 401
     issuer: Wisconsin 4-H (UW–Madison Extension)
     rung: 30
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
     note: About this rung (301 covers yeast bread, gluten and fats; 401 covers cakes, pies and pastries). Same placement as Culinary Arts. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Cooking merit badge
-    issuer: Scouting America
-    rung: 40
-    url: https://www.scouting.org/merit-badges/cooking
-    note: Same rung as Culinary Arts. It is a general cooking badge, not a baking one, so here it supports rung 40 rather than showing it; the baking can-dos still need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ServSafe Food Handler
     issuer: National Restaurant Association
     rung: 40
@@ -157,7 +157,7 @@ sources:
   - title: Cooking merit badge requirements
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/cooking
-    used_for: placing the badge at rung 40, as on Culinary Arts (baking is one of its cooking methods); no wording reused
+    used_for: placing the badge at rung 20 (baking is one of its cooking methods); no wording reused
   - title: "Fact Sheet #58, child labor rules for cooking and baking"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking

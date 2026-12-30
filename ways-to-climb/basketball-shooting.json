@@ -1,0 +1,365 @@
+{
+ "ladder": "basketball-shooting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-basketball-shooting-set-shots-and-free-throws-4",
+   "name": "Watch the Line",
+   "summary": "The family goes to a local school or recreation league game, and the learner watches every free throw: each shooter's routine, whether it stays the same after a miss, and whether the shot drops. Back home the learner compares that with their own routine and count.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the trip",
+     "do": [
+      "With a parent, find a local game that is open to watch",
+      "Pack a notebook, a pencil and a water bottle, and agree a meeting spot in case you get separated"
+     ]
+    },
+    {
+     "name": "Watch the line",
+     "do": [
+      "For every free throw, write the shooter's routine in a few words and whether the shot dropped",
+      "Mark the shooters who kept the same routine after a miss"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Tell the family which shooter's routine you would borrow and why",
+      "Compare their routine with yours and keep an honest count of your own next free-throw round"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "set-shots-and-free-throws",
+     "can_dos": [
+      "basketball-shooting-3-heart-1",
+      "basketball-shooting-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-first-shots-at-the-hoop-6",
+   "name": "Bounce, Gather, Push Up",
+   "summary": "Learn the three-part start of a shot at the coach's spot until your feet stay still from first bounce to push.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the spot",
+     "do": [
+      "Stand on the mark with feet as wide as your shoulders",
+      "Look at the front of the rim"
+     ]
+    },
+    {
+     "name": "Bounce and gather",
+     "do": [
+      "Bounce with one hand a few times",
+      "Bring your other hand to the ball and hold it by your chest"
+     ]
+    },
+    {
+     "name": "Push it up",
+     "do": [
+      "Bend your knees and push the ball high toward the hoop",
+      "Leave your hands up until the ball comes down"
+     ]
+    },
+    {
+     "name": "Show the coach",
+     "do": [
+      "Do five with your feet on the mark each time",
+      "Tell the coach which one felt best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "first-shots-at-the-hoop",
+     "can_dos": [
+      "basketball-shooting-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-first-shots-at-the-hoop-7",
+   "name": "Rainbow Over the Pool Noodle",
+   "summary": "Work with an adult to find the lowered hoop height and arc that let your ball reach the rim.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the hoop",
+     "do": [
+      "Lower it to a height the coach or maker allows for this age and check that the base is firm",
+      "Hold a pool noodle up between the learner and the hoop"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Shoot over",
+     "do": [
+      "Stand just in front and send the ball over the noodle",
+      "Use a smaller ball if it does not reach"
+     ]
+    },
+    {
+     "name": "Count touches",
+     "do": [
+      "Say rim, glass or air after each try",
+      "Put a sticker on a chart for every rim or glass"
+     ]
+    },
+    {
+     "name": "Find your place",
+     "do": [
+      "Move one small step back when you touch the rim five times",
+      "Stop at the place where you still reach it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "first-shots-at-the-hoop",
+     "can_dos": [
+      "basketball-shooting-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-first-shots-at-the-hoop-8",
+   "name": "Whistle Freeze Ball Hug",
+   "summary": "Pass the freeze test by hugging the ball still at ten whistles and keeping your place in the shooting line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice the hug",
+     "do": [
+      "Wrap both arms round the ball at your chest",
+      "Plant your feet and look at the coach"
+     ]
+    },
+    {
+     "name": "Do it moving",
+     "do": [
+      "Bounce the ball around the space while an adult blows a whistle at odd times",
+      "Freeze by the count of two"
+     ]
+    },
+    {
+     "name": "Line up",
+     "do": [
+      "Stand behind the shooter with your ball still",
+      "Go only when your name is called"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Get ten freezes in a practice",
+      "Stay in for the last game even when you are tired and tell the coach if something hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "first-shots-at-the-hoop",
+     "can_dos": [
+      "basketball-shooting-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-first-shots-at-the-hoop-9",
+   "name": "Hoop Guard for the Little Ones",
+   "summary": "Teach a younger friend or relative the four things nobody does to a hoop and how to dress to shoot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four",
+     "do": [
+      "Ask an adult why no one hangs on the rim, swings on the board, climbs the pole or sits on the base",
+      "Tip over a small toy hoop to show it"
+     ]
+    },
+    {
+     "name": "Teach by pointing",
+     "do": [
+      "Stand by a real hoop with an adult and say each rule",
+      "Have the little one shake their head or repeat it"
+     ]
+    },
+    {
+     "name": "Check shoes",
+     "do": [
+      "Show court shoes, laces and a bottle",
+      "Let them slide a sock on a smooth floor by hand and feel why it slips"
+     ]
+    },
+    {
+     "name": "Ask them back",
+     "do": [
+      "Point to the rim, board, pole and base",
+      "Clap when they say what never happens there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "first-shots-at-the-hoop",
+     "can_dos": [
+      "basketball-shooting-1-head-2",
+      "basketball-shooting-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-set-shots-and-free-throws-6",
+   "name": "Three Bounces, One Breath",
+   "summary": "Create a free-throw routine and keep it exactly the same for five hundred shots, on good days and bad.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Choose the bounces, breath and look at the rim",
+      "Time it with a parent and keep it under the limit your league allows"
+     ]
+    },
+    {
+     "name": "Shoot in twos",
+     "do": [
+      "Step off the line after every pair as in a game",
+      "Record makes out of ten"
+     ]
+    },
+    {
+     "name": "Keep it after misses",
+     "do": [
+      "When you miss three in a row, change nothing until the ten are done",
+      "Write what you wanted to change"
+     ]
+    },
+    {
+     "name": "Read the log",
+     "do": [
+      "Compare each week's percent and any skipped routine",
+      "Have a parent watch ten and call any that differed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "set-shots-and-free-throws",
+     "can_dos": [
+      "basketball-shooting-3-hands-2",
+      "basketball-shooting-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-set-shots-and-free-throws-7",
+   "name": "Five Tape Marks Form Check",
+   "summary": "Make six of ten set shots from five taped spots with the same form the coach can check from catch to follow-through.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the five",
+     "do": [
+      "Ask the coach to tape both blocks, both elbows and the front of the rim",
+      "Begin close enough to need no heave"
+     ]
+    },
+    {
+     "name": "Choose three check points",
+     "do": [
+      "Agree on feet, elbow and held finish",
+      "Have a partner call yes or no for each one"
+     ]
+    },
+    {
+     "name": "Move on",
+     "do": [
+      "Go to the next spot only after six good-form shots, made or not",
+      "Step in again when the form breaks"
+     ]
+    },
+    {
+     "name": "Pass it",
+     "do": [
+      "Shoot ten at each spot",
+      "Show the coach the makes and the form score and explain the weakest spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "set-shots-and-free-throws",
+     "can_dos": [
+      "basketball-shooting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-basketball-shooting-set-shots-and-free-throws-8",
+   "name": "Shot Arc Side Video",
+   "summary": "Film your set shot from the side and use drawn arcs to find out why your misses fall short or go long.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Film it",
+     "do": [
+      "Set a phone at the side with only the learner in view",
+      "Keep the clips in the family"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Trace ten",
+     "do": [
+      "Play each slowly and dot the ball's path on clear film over the screen",
+      "Use green for makes and red for misses"
+     ]
+    },
+    {
+     "name": "Look for the cause",
+     "do": [
+      "Compare height, knee bend and finish",
+      "Group misses as short, long, left and right before you guess"
+     ]
+    },
+    {
+     "name": "Change one",
+     "do": [
+      "Ask the coach for one cue and film ten more",
+      "Report honestly whether the red paths moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "basketball-shooting",
+     "rung": "set-shots-and-free-throws",
+     "can_dos": [
+      "basketball-shooting-3-hands-1",
+      "basketball-shooting-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1337 @@
+{
+ "ladder": "dental-and-optical-technology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-dental-and-optical-technology-000-2",
+   "name": "Trusted Glasses Helper",
+   "summary": "Using an old pair of glasses or sunglasses, the learner practices the steps of handling glasses like a pro: ask first, hold by the frame, fold the arms, case them without touching the lenses. It ends with the learner putting away a family member's glasses the right way while an adult watches, and being trusted to do it from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Learn the rule: always ask before you touch someone's glasses or brace",
+      "Learn to hold glasses by the frame, never the lenses"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Practice folding the arms of an old pair of glasses or sunglasses, one side then the other",
+      "Put them in the case lenses-up and close it gently",
+      "Practice five times"
+     ]
+    },
+    {
+     "name": "Show you can do it",
+     "do": [
+      "Ask a family member who wears glasses if you may put theirs away",
+      "Fold and case them without touching the lenses, then hand the case back with care"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 0,
+     "can_dos": [
+      "dental-and-optical-technology-00-hands-2",
+      "dental-and-optical-technology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-000-3",
+   "name": "Where Glasses Come From",
+   "summary": "The learner visits an eyeglass shop with an adult, looks at frames and lenses, and asks someone who works there where glasses get made. It ends with the learner telling the family that people make glasses for others in workshops called labs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a quiet time to visit an eyeglass shop and ask if the learner may look and ask a question",
+      "Help the learner think of one question, like 'Who makes the glasses?'"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Walk there holding the adult's hand at crossings, and agree a meeting spot inside the shop",
+      "Look at the wall of frames and find your favorite",
+      "Ask your question to someone who works there"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "Draw a picture of the glasses you liked",
+      "Tell the family who makes glasses and where, and that other labs make false teeth and crowns"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 0,
+     "can_dos": [
+      "dental-and-optical-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-000-4",
+   "name": "Teddy Bear Tooth Lab",
+   "summary": "In one afternoon, the learner sets up a pretend tooth lab where stuffed animals have lost teeth, and makes clay replacement teeth for them. It ends with each toy getting a new clay tooth and the learner explaining that real labs make teeth for people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the lab",
+     "do": [
+      "Make a lab sign and a table with clay, a tray and a picture of teeth",
+      "Line up three stuffed animals that need a new tooth"
+     ]
+    },
+    {
+     "name": "Make the teeth",
+     "do": [
+      "For each toy, pick a front tooth or back tooth from the picture",
+      "Shape it from clay to match the picture"
+     ]
+    },
+    {
+     "name": "Deliver and explain",
+     "do": [
+      "Give each toy its tooth",
+      "Tell an adult that real people make crowns, fillings and false teeth for others in labs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 0,
+     "can_dos": [
+      "dental-and-optical-technology-00-head-1",
+      "dental-and-optical-technology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-1",
+   "name": "Three-View Drawing Studio",
+   "summary": "The learner draws a model tooth (or a clay one they made) and a pair of glasses from the front, the side and the top, checking each view against the real object and redrawing any that don't match. It ends with two three-view drawing sheets pinned up next to the objects.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the tooth",
+     "do": [
+      "Set a model tooth or a clay tooth on the table at eye level",
+      "Draw it from the front, the side and the top in three boxes on one sheet"
+     ]
+    },
+    {
+     "name": "Draw the glasses",
+     "do": [
+      "Draw an old pair of glasses from the front, the side and the top",
+      "Label the lenses, the bridge and the arms"
+     ]
+    },
+    {
+     "name": "Check and redraw",
+     "do": [
+      "Hold each drawing beside the real object and mark anything that doesn't match",
+      "Redraw any view that is off without being asked twice",
+      "Show an adult your finished sheets beside the objects"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-hands-1",
+      "dental-and-optical-technology-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-2",
+   "name": "Measure Every Pair",
+   "summary": "In one afternoon, the learner measures every pair of glasses and sunglasses in the house to the nearest millimeter, then checks against the three numbers printed inside the arm. It ends with a measuring chart for the whole family's glasses with every mismatch rechecked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Ask each family member before borrowing their glasses or sunglasses",
+      "Make a chart with columns for owner, lens width, bridge and arm length"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Use a millimeter ruler to measure the width of one lens, the bridge gap and the arm length",
+      "Hold the glasses by the frame and keep fingers off the lenses",
+      "Write each measurement in the chart"
+     ]
+    },
+    {
+     "name": "Check the numbers",
+     "do": [
+      "Find the three numbers printed inside one arm of each pair and compare them with yours",
+      "Re-measure any that are more than two millimeters off and show an adult the final chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-hands-2",
+      "dental-and-optical-technology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-015-5",
+   "name": "Workshop Keeper Season",
+   "summary": "For a season, the learner takes charge of the family craft or hobby corner, setting up an outline board so every tool has a marked spot, and leaves it tidy after every project. It ends with a weekly check sheet kept all season and a spot check where every tool is in place.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the corner",
+     "do": [
+      "Clear out the craft corner and sort tools into keep and give away",
+      "Trace each tool's outline on a board or shelf liner so it has its own spot"
+     ]
+    },
+    {
+     "name": "Keep it tidy",
+     "do": [
+      "After every project, sweep up scraps and shavings and wipe the table",
+      "Put every tool back on its outline",
+      "Fill in a weekly check sheet"
+     ]
+    },
+    {
+     "name": "Spot check",
+     "do": [
+      "Have an adult do a surprise check at the end of the season",
+      "Explain why a lab keeps every tool in its place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 15,
+     "can_dos": [
+      "dental-and-optical-technology-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-5",
+   "name": "Sort Old Glasses for Giving",
+   "summary": "The learner gathers old glasses and sunglasses that relatives and family friends no longer use, measures each pair, and labels it with its lens, bridge and arm sizes so whoever sorts them next can match frames quickly. It ends with a packed, labeled box handed in, with a parent, at a used-glasses donation drop-off near you or at a collection run by the learner's school or neighborhood group.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find where to give",
+     "do": [
+      "Find a used-glasses donation drop-off or a group collection near you and check what it accepts",
+      "Stay with the learner while they sort and handle other people's glasses"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Collect the glasses",
+     "do": [
+      "Ask relatives and family friends, with a parent, if they have old glasses or sunglasses to give",
+      "Put any pair with a cracked lens or a snapped frame in a separate box for the parent, without handling the broken part",
+      "Wash your hands with soap for at least 20 seconds after handling the glasses"
+     ]
+    },
+    {
+     "name": "Measure and label",
+     "do": [
+      "Measure each pair to the nearest millimeter: lens width, bridge gap and arm length",
+      "Check your numbers against the ones printed inside the arm and re-measure any that don't match",
+      "Write the three sizes on a paper tag and tie it to each pair"
+     ]
+    },
+    {
+     "name": "Hand in the box",
+     "do": [
+      "Let an adult pick any three tagged pairs and check your measurements with their own ruler",
+      "Pack the pairs so they can't scratch each other and hand the box in with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-hands-2",
+      "dental-and-optical-technology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-000-6",
+   "name": "Pretend Lab, Picture Orders",
+   "summary": "Play a workshop where picture orders come in for a tooth or a pair of glasses, and you make each one and send it back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Send the orders",
+     "do": [
+      "Draw a big tooth or a pair of glasses on a card",
+      "Say who needs it, such as a teddy who chipped a tooth"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Shape the tooth from play dough or bend glasses from pipe cleaners",
+      "Hold it beside the picture and fix what does not match"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Pack it in a box and give it to the teddy's dentist or eye doctor",
+      "Say that a lab made it for someone who needed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 0,
+     "can_dos": [
+      "dental-and-optical-technology-00-head-1",
+      "dental-and-optical-technology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-6",
+   "name": "Slice, Tear, Crush, Grind",
+   "summary": "Eat four foods in front of a mirror to find out which teeth do which job, then make a labeled map of your own mouth.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bite and watch",
+     "do": [
+      "Sit down with a grown-up and take a small bite of a thin apple slice, a strip of bread crust, a cracker and a carrot stick cooked until soft",
+      "Notice which teeth you use for each, and swallow before you talk or take the next bite"
+     ]
+    },
+    {
+     "name": "Count them",
+     "do": [
+      "Look with a mirror and clean hands",
+      "Count the flat front teeth, the pointed ones and the wide back ones"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Color incisors, canines, premolars and molars four ways",
+      "Mark any kind you do not have yet, since younger children have no premolars"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone point to a tooth on the map",
+      "Name it and act out its job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-7",
+   "name": "Water Drop Lens",
+   "summary": "Turn a drop of water into a magnifier, then use it and a real lens to show how a curved surface bends light.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the drop",
+     "do": [
+      "Lay clear plastic wrap flat over a printed page",
+      "Put on one small drop and look at the letter below"
+     ]
+    },
+    {
+     "name": "Change the curve",
+     "do": [
+      "Make a bigger, flatter drop and a small round one",
+      "Say which makes the letter look larger"
+     ]
+    },
+    {
+     "name": "Compare with glass",
+     "do": [
+      "With a grown-up, indoors and out of the sunlight, slide a magnifying glass up from the page, and never look at the sun through it",
+      "Find where the letter is biggest and where it flips upside down, then put the glass away out of the sun"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw the light bending through a fat middle",
+      "Tell someone where a pair of glasses does the same thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-010-8",
+   "name": "Overlay Until It Matches",
+   "summary": "Draw a model tooth or a pair of glasses life-size, check it with a tracing, and redraw it until every edge falls within two millimeters.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw by eye first",
+     "do": [
+      "Sketch front, side and top on graph paper",
+      "Write the widest and tallest measurement on each"
+     ]
+    },
+    {
+     "name": "Check it hard",
+     "do": [
+      "Trace around the real object on thin paper and lay it over your drawing",
+      "Mark every place the lines part"
+     ]
+    },
+    {
+     "name": "Redo without waiting",
+     "do": [
+      "Draw the worst view again before anyone asks",
+      "Keep all the tries in order"
+     ]
+    },
+    {
+     "name": "Show the set",
+     "do": [
+      "Lay out the first and last tries",
+      "Have a grown-up measure the biggest gap left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 10,
+     "can_dos": [
+      "dental-and-optical-technology-10-heart-1",
+      "dental-and-optical-technology-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-015-6",
+   "name": "Canine in Carving Wax",
+   "summary": "Carve an upper canine three times life-size from a wax block, matching a model from the front, side and back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw it on the block",
+     "do": [
+      "Trace the front view on one face and the side view on the next",
+      "Keep the long root on the drawing"
+     ]
+    },
+    {
+     "name": "Cut away in order",
+     "do": [
+      "Use a wooden or plastic tool to take off the corners first",
+      "Carve the single point and the bulge at the back last"
+     ]
+    },
+    {
+     "name": "Turn and compare",
+     "do": [
+      "Hold wax and model at arm's length in the same light",
+      "Turn both a quarter turn and fix one difference each time"
+     ]
+    },
+    {
+     "name": "Finish clean",
+     "do": [
+      "Smooth it with a soft cloth and warm fingers",
+      "Sweep up shavings and put every tool back before showing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 15,
+     "can_dos": [
+      "dental-and-optical-technology-15-hands-1",
+      "dental-and-optical-technology-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-015-7",
+   "name": "Paper Retina, Borrowed Lens",
+   "summary": "Build a model eye from a magnifier and a sheet of paper, make it near-sighted, and fix it with the right spectacle lens.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the focus",
+     "do": [
+      "Stand across from a window in a dim room and move the paper until the view is sharp and upside down",
+      "Measure lens to paper in centimeters"
+     ]
+    },
+    {
+     "name": "Make it near-sighted",
+     "do": [
+      "Move the paper two centimeters farther back",
+      "See how the picture blurs as it does in an eye that is too long"
+     ]
+    },
+    {
+     "name": "Correct it",
+     "do": [
+      "Hold old glasses for near-sight and then reading glasses in front",
+      "Slide the paper until the view is sharp again and note which pair needs it farther back and how thick its middle is"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Draw the light with and without the helping lens",
+      "Never aim any lens at the sun, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 15,
+     "can_dos": [
+      "dental-and-optical-technology-15-head-1",
+      "dental-and-optical-technology-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-020-6",
+   "name": "One Crown, Seven Hands",
+   "summary": "Visit a dental lab or watch a technician at work, and draw the path of one crown from the dentist's scan to the finished tooth.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Write to a lab with a parent and ask for a short visit together",
+      "Stay with your parent the whole visit, wear safety glasses, keep back from grinding, dust and furnaces, and learn what not to touch"
+     ]
+    },
+    {
+     "name": "Follow one case",
+     "do": [
+      "Leave out the patient's name, and ask how the scan or impression arrives, who designs, who mills or presses, who colors it and who checks it",
+      "Write how many days it spends at each bench"
+     ]
+    },
+    {
+     "name": "Mark the handoffs",
+     "do": [
+      "Draw each step with the person who does it",
+      "Circle where a mistake would be caught or missed"
+     ]
+    },
+    {
+     "name": "Compare the twin path",
+     "do": [
+      "Ask an optical shop with a parent, or read how glasses travel from prescription to pickup",
+      "Line up the steps side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 20,
+     "can_dos": [
+      "dental-and-optical-technology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-020-7",
+   "name": "Sphere, Cylinder, Axis, Add",
+   "summary": "Learn to read any pair of glasses' prescription aloud in plain words by working through twenty made-up examples.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four words",
+     "do": [
+      "Write what sphere, cylinder, axis and add do",
+      "Draw plus as thick in the middle and minus as thin"
+     ]
+    },
+    {
+     "name": "Build the cards",
+     "do": [
+      "Write sample prescriptions for right and left eyes with no real names",
+      "Include one with no cylinder and one with an add"
+     ]
+    },
+    {
+     "name": "Say it plainly",
+     "do": [
+      "Explain each as \"this eye is near-sighted, with a second curve turned to ninety degrees\"",
+      "Have a listener repeat it"
+     ]
+    },
+    {
+     "name": "Get checked",
+     "do": [
+      "Ask an optician to pick five cards",
+      "Correct any sign, axis or add you mixed up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 20,
+     "can_dos": [
+      "dental-and-optical-technology-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-020-9",
+   "name": "First Molar on Screen",
+   "summary": "Sculpt a simple molar crown in free 3D software with four or five cusps, a groove pattern and a hollow inside, ready to print.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect views",
+     "do": [
+      "Use drawings of one molar from the cheek, tongue, side and top",
+      "Set them behind your model at the same scale"
+     ]
+    },
+    {
+     "name": "Block then carve",
+     "do": [
+      "Start with a rounded box and pull up the cusps",
+      "Cut the main groove and the smaller ones that cross it"
+     ]
+    },
+    {
+     "name": "Hollow it",
+     "do": [
+      "Make a stump shape and subtract it with a small even gap",
+      "Keep the wall thick enough to print"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Turn it beside a real model or drawing",
+      "Export it and have a mentor name one surface that is too flat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 20,
+     "can_dos": [
+      "dental-and-optical-technology-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-020-10",
+   "name": "Whose Eyes Are These?",
+   "summary": "Show a parent or mentor that you understand why labs guard names, prescriptions and records, by handling a set of made-up cases well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the reason",
+     "do": [
+      "Read a plain guide to health privacy law with an adult",
+      "Write what a prescription can reveal about a person"
+     ]
+    },
+    {
+     "name": "Black out a slip",
+     "do": [
+      "Make a pretend lab slip",
+      "Cover everything a classmate should not see and leave what the technician needs"
+     ]
+    },
+    {
+     "name": "Answer the hard ones",
+     "do": [
+      "Act out a friend asking who wears strong lenses, a photo with a name in it and a slip left on a counter",
+      "Say your exact words each time"
+     ]
+    },
+    {
+     "name": "Be signed off",
+     "do": [
+      "Explain who may see a record and what you do when you find one lying out",
+      "Have the adult try to trick you once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 20,
+     "can_dos": [
+      "dental-and-optical-technology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-020-11",
+   "name": "Explain Grandma's New Glasses",
+   "summary": "Help one family member understand their own glasses prescription and what happens between the eye exam and the pickup.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask permission",
+     "do": [
+      "Agree on what they are happy to show and what stays private",
+      "Keep no copy"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Go through each eye in plain words and show it with a plus and a minus lens",
+      "Shine a flashlight through a comb and then a straight-sided round glass of water to show a curve bending light one way"
+     ]
+    },
+    {
+     "name": "Tell the journey",
+     "do": [
+      "Say who examines, who orders, who cuts and who fits",
+      "Help them write two questions for the optician"
+     ]
+    },
+    {
+     "name": "Check it landed",
+     "do": [
+      "Ask them to explain it back",
+      "Fix your weakest sentence and correct anything the optician says differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 20,
+     "can_dos": [
+      "dental-and-optical-technology-20-head-2",
+      "dental-and-optical-technology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-7",
+   "name": "To Read Her Own Mail",
+   "summary": "Solve a low-vision or special-purpose eyewear need for one person, with their eye doctor, starting from the task they miss most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with the task",
+     "do": [
+      "Ask what they want to do and where",
+      "Measure working distance, print size, light and hand steadiness"
+     ]
+    },
+    {
+     "name": "Calculate and trial",
+     "do": [
+      "Work out needed magnification and field",
+      "Try high-add glasses, stand magnifier, telescope or filter at the real task"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Make or order the final device with the doctor's prescription",
+      "Set centering, near prism and lighting to match"
+     ]
+    },
+    {
+     "name": "Prove it at home",
+     "do": [
+      "Visit with a family member or caregiver present",
+      "Time the task before and after and change what gets left in the drawer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-8",
+   "name": "Department on One Page",
+   "summary": "Set up a quality system for one lab or optical department that a new hire could follow and an inspector could audit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write what is really done",
+     "do": [
+      "Watch each process and write short procedures with limits, pictures and hold points",
+      "Drop steps nobody can explain"
+     ]
+    },
+    {
+     "name": "Make cases traceable",
+     "do": [
+      "Join prescription, material lots, machine settings, checks and technician in one record",
+      "Protect patient data"
+     ]
+    },
+    {
+     "name": "Learn from returns",
+     "do": [
+      "Sort remakes by cause each month",
+      "Fix the largest with an owner and a date"
+     ]
+    },
+    {
+     "name": "Audit it",
+     "do": [
+      "Have someone from another department follow three cases from arrival to delivery",
+      "Close each finding with evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-9",
+   "name": "Scanner Bake-Off, Blind",
+   "summary": "Test two materials, scanners or production methods on the same cases and give the lab a decision it can check a year later.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read first",
+     "do": [
+      "Gather independent studies on accuracy, strength or survival",
+      "Separate lab tests from results in patients"
+     ]
+    },
+    {
+     "name": "Write the test",
+     "do": [
+      "Choose ten typical and five hard cases",
+      "Set pass limits for fit, color, power or time before starting"
+     ]
+    },
+    {
+     "name": "Run it blind",
+     "do": [
+      "Code the pieces so inspectors cannot tell which method made them",
+      "Repeat scans to find the spread as well as the average"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Include training, repairs, waste and file lock-in",
+      "Adopt, reject or trial on one line, with a review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-11",
+   "name": "Hard Case Tuesday",
+   "summary": "Host a weekly half hour where technicians, opticians, dentists and eye doctors bring the case that beat them and leave with a next step.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Allow one case, three pictures without names and one question",
+      "Ask what has already been tried"
+     ]
+    },
+    {
+     "name": "Make it even",
+     "do": [
+      "Have the least senior person speak first",
+      "Keep prescriber and lab from blaming each other"
+     ]
+    },
+    {
+     "name": "Decide something",
+     "do": [
+      "Finish with one test, change or referral and who will do it",
+      "Write it in two lines"
+     ]
+    },
+    {
+     "name": "Bring it back",
+     "do": [
+      "Open each week with last week's result",
+      "After a season publish the ten best lessons to all the benches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-hands-1",
+      "dental-and-optical-technology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-7",
+   "name": "Scan to Doorstep Redesign",
+   "summary": "Design a lab's whole workflow from scan or prescription to delivery, and show that it cuts remakes as well as days.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map what is",
+     "do": [
+      "Time fifty cases through each step and wait",
+      "Find where data is retyped, guessed or lost"
+     ]
+    },
+    {
+     "name": "Design it",
+     "do": [
+      "Set file standards, automatic checks, human hold points and a path for odd cases",
+      "Plan for the day the network fails"
+     ]
+    },
+    {
+     "name": "Move in stages",
+     "do": [
+      "Run old and new side by side on one product",
+      "Train the team and stop if remakes rise"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Compare remake rate, on-time delivery, cost and prescriber ratings after six months",
+      "Publish what you would undo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-hands-1",
+      "dental-and-optical-technology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-9",
+   "name": "Strongest Ever, Says Who",
+   "summary": "Take apart three product or technique claims in dental materials, digital methods or lens design before a critical audience of experts.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose claims that matter",
+     "do": [
+      "Pick ones that would change patient care, such as printed permanent crowns, blue-light filters or a new progressive design",
+      "Write the claim in the seller's exact words"
+     ]
+    },
+    {
+     "name": "Go to the root",
+     "do": [
+      "Read the test standard, sample size, aging method, funding and clinical follow-up",
+      "Try to repeat one test yourself"
+     ]
+    },
+    {
+     "name": "Grade the evidence",
+     "do": [
+      "Say what is shown, what is likely and what is only advertising",
+      "Name what would change your mind"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present to technicians, clinicians and a maker's scientist",
+      "Publish your verdict with their strongest objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-10",
+   "name": "Credit Where It Was Made",
+   "summary": "Set and live by a public code for your lab on credit, honesty about products and putting patients first, and let others hold you to it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write what is hard",
+     "do": [
+      "Include naming the technician behind a prize case, telling clinicians a product's limits and refusing gifts from suppliers",
+      "Strike out any line nobody could break"
+     ]
+    },
+    {
+     "name": "Open the books",
+     "do": [
+      "Publish remake rates, materials and outside work to your prescribers",
+      "Correct one past claim that was too strong"
+     ]
+    },
+    {
+     "name": "Use it under pressure",
+     "do": [
+      "Turn down work, praise or a sponsor that breaks the code",
+      "Record the decision for staff to read"
+     ]
+    },
+    {
+     "name": "Be reviewed",
+     "do": [
+      "Invite a clinician, a junior technician and a patient to question you once a year",
+      "Change one rule from what they say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-12",
+   "name": "Remake Rate by True Cause",
+   "summary": "Recode a year of remakes by cause and show the department which fault is worth fixing first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fix the codes",
+     "do": [
+      "Replace vague labels such as fit with scan, design, material, process, shipping or changed request",
+      "Write an example for each"
+     ]
+    },
+    {
+     "name": "Recode",
+     "do": [
+      "Have two people code the same thirty cases",
+      "Settle differences before doing the rest"
+     ]
+    },
+    {
+     "name": "Weigh it",
+     "do": [
+      "Chart remakes by cause against cost and days lost",
+      "Show each as a share of cases made, not only a count"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Propose one procedure change with an owner and a target",
+      "Report the next quarter's rate even if it did not move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-090-13",
+   "name": "Shade Photo Standard for the Lab",
+   "summary": "Write the photograph standard that lets a ceramist judge shade from a picture, and prove it with shade tabs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the light",
+     "do": [
+      "Compare window light, ring flash and twin flash on the same tabs",
+      "Choose a daylight-balanced setup and a fixed exposure"
+     ]
+    },
+    {
+     "name": "Add references",
+     "do": [
+      "Put a gray card and the named shade tab in the same plane as the subject",
+      "Try a cross-polarized view to remove glare"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have three ceramists name ten hidden tabs from the pictures",
+      "Count errors in hue, chroma and value"
+     ]
+    },
+    {
+     "name": "Issue it",
+     "do": [
+      "Write one page for dentists with a good and bad example",
+      "Reject a trial photo that breaks the standard and explain why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 90,
+     "can_dos": [
+      "dental-and-optical-technology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-12",
+   "name": "Two Judges, One Wax-Up Photo",
+   "summary": "Calibrate the examiners of a practical exam until two of them, working apart, grade the same crown the same way.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the set",
+     "do": [
+      "Choose twenty photographed wax-ups or finished lenses with measurements",
+      "Include several near the pass line"
+     ]
+    },
+    {
+     "name": "Grade apart",
+     "do": [
+      "Have each judge score margins, contacts, contour and finish by the written rubric",
+      "Stop them from talking until both sheets are in"
+     ]
+    },
+    {
+     "name": "Measure agreement",
+     "do": [
+      "Compute percent agreement and Cohen's kappa for each item",
+      "Talk only about the items that split"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Replace the weak wording with a measurement or a picture",
+      "Grade a new set and hand the course the before and after figures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-13",
+   "name": "Vulcanite to Milled Denture Seminar",
+   "summary": "Use a museum or library collection to trace the denture base across two centuries and lead a seminar on what each change truly improved.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the sources",
+     "do": [
+      "Arrange to see historical dentures, patents or texts with a curator",
+      "Record date, material and maker as printed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Chart carved ivory, vulcanite rubber, heat-cured acrylic, printed and milled bases on fit, strength, repair, cost and who could afford one",
+      "Mark which change helped the lab more than the wearer"
+     ]
+    },
+    {
+     "name": "Test a claim",
+     "do": [
+      "Take one modern advantage and find the trial behind it",
+      "Note its size, length and who paid for it"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give the seminar with three questions that split the room",
+      "Publish your source list so another teacher can check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-dental-and-optical-technology-100-14",
+   "name": "Red Pen on Our Own Brochure",
+   "summary": "Audit your lab's own website and sales sheets and correct every claim the evidence cannot carry.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the claims",
+     "do": [
+      "Copy each statement on strength, life, comfort, origin and precision",
+      "Mark who it is aimed at"
+     ]
+    },
+    {
+     "name": "Find support",
+     "do": [
+      "Match each to a standard, a trial or your own remake data",
+      "Label it proven, partly true or unsupported"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Give the limit beside the benefit, such as where a translucent zirconia should not be used",
+      "Credit the people and labs behind borrowed work"
+     ]
+    },
+    {
+     "name": "Release it",
+     "do": [
+      "Have a dentist and a patient read the new version",
+      "Show the owner what was cut and why, and set who checks the next claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "dental-and-optical-technology",
+     "rung": 100,
+     "can_dos": [
+      "dental-and-optical-technology-100-heart-1",
+      "dental-and-optical-technology-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

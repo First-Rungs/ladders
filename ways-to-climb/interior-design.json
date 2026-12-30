@@ -1,0 +1,209 @@
+{
+ "ladder": "interior-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-interior-design-000-3",
+   "name": "Happy Spot Tricky Spot",
+   "summary": "In one afternoon the learner goes through every room with two colors of sticky dot, one for things that make the room nice to be in and one for things that make it hard to use. At the end each room has at least one of each and the learner can say why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt with the dots",
+     "do": [
+      "Choose one color of dot for happy spots and one for tricky spots",
+      "In each room, put a happy dot near something nice, like a bright window or a cozy chair",
+      "In each room, put a tricky dot near something hard to use, like a dark corner or a chair in the way of the door"
+     ]
+    },
+    {
+     "name": "Show and tell",
+     "do": [
+      "Take the family on a tour of the dots",
+      "Point to each dot and say why you put it there",
+      "Pick one tricky spot and say what might make it better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interior-design",
+     "rung": 0,
+     "can_dos": [
+      "interior-design-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interior-design-000-5",
+   "name": "Make the Doorway Easy",
+   "summary": "The learner takes on the spot by the front door where shoes, bags and coats pile up, and makes it easier for the whole family to come and go. At the end the path through the door is clear and each person has had one thing arranged the way they asked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Spot and ask",
+     "do": [
+      "Stand at the door and point to what gets in the way",
+      "Ask each family member what they need near the door",
+      "Listen when someone wants it a different way from you"
+     ]
+    },
+    {
+     "name": "Make it easy",
+     "do": [
+      "Line up the shoes and move bags out of the path with a grown-up's help",
+      "Make one change that someone else asked for",
+      "Walk in and out to test the path"
+     ]
+    },
+    {
+     "name": "Keep it clear",
+     "do": [
+      "Check the doorway each evening for a week and put back anything in the path",
+      "Show the family the doorway and say what makes it easier now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interior-design",
+     "rung": 0,
+     "can_dos": [
+      "interior-design-00-head-2",
+      "interior-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interior-design-000-6",
+   "name": "Whose Room Is This",
+   "summary": "Lead a tour of your home and tell what each room is for and who loves it most.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lead",
+     "do": [
+      "Take a grown-up by the hand to each room",
+      "Say its name and what we do there"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Sit still in one room and look for clues, such as pillows, pots or toothbrushes",
+      "Say who uses it most"
+     ]
+    },
+    {
+     "name": "Trick",
+     "do": [
+      "Let your grown-up say something silly, such as \"we take baths in the kitchen\"",
+      "Tell them the right room"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draw or stick a picture for each room on one big paper",
+      "Point and tell the tour again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interior-design",
+     "rung": 0,
+     "can_dos": [
+      "interior-design-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interior-design-000-7",
+   "name": "Teddy Wants the Window",
+   "summary": "Set up a cushion room for a bear, then change it when the bear says he likes it another way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "With your grown-up, make a pretend bedroom on the rug from cushions, a washcloth and a box",
+      "Leave a way in for Teddy"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Have your grown-up speak for Teddy, who wants to see the window or finds a dark corner scary",
+      "Say back what he wants"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "With your grown-up, move one soft thing to suit him, keeping cushions away from the window",
+      "Ask if that is better and try again if it is not"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which way you like and which way Teddy likes",
+      "Leave it his way until bedtime"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interior-design",
+     "rung": 0,
+     "can_dos": [
+      "interior-design-00-heart-1",
+      "interior-design-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-interior-design-000-8",
+   "name": "Lamp On, Lamp Off",
+   "summary": "Find out how light changes one room by drawing it three times in a day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Sit in the same spot in the morning, at dinner and after dark",
+      "Find the brightest and darkest place each time"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use yellow for bright and blue for shadow on three small papers",
+      "Have a grown-up turn lamps on and off"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Say where you would put a book, a bed and a plant",
+      "Tell why the light helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "interior-design",
+     "rung": 0,
+     "can_dos": [
+      "interior-design-00-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

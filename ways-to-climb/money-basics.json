@@ -1,0 +1,494 @@
+{
+ "ladder": "money-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-money-basics-knows-coins-and-bills-1",
+   "name": "Pretend Shop Grand Opening",
+   "summary": "The learner builds a pretend shop at home, makes play money that matches the real coins and bills where they live, and prices every item so that one coin or one bill pays for it exactly. At the grand opening the family shops, and the learner takes turns as shopper and shopkeeper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the play money",
+     "do": [
+      "Look at one of each real coin and bill with a grown-up and say its name and what it is worth",
+      "Make play coins and bills from card, with the right number written on each",
+      "Make at least five of each kind"
+     ]
+    },
+    {
+     "name": "Build and price the shop",
+     "do": [
+      "Set up a shop on a table or shelf with ten toys, books or empty food boxes",
+      "With a grown-up's help, give each item a price that one coin or one bill pays exactly",
+      "Write each price on a tag and make a shop sign"
+     ]
+    },
+    {
+     "name": "Hold the grand opening",
+     "do": [
+      "As the shopper, buy five things, picking out the right coin or bill for each price",
+      "As the shopkeeper, check that each family shopper hands over the right coin or bill",
+      "Name every kind of coin and bill in the till and say what each is worth"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "knows-coins-and-bills",
+     "can_dos": [
+      "money-basics-1-hands-2",
+      "money-basics-1-head-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 0,
+     "can_dos": [
+      "personal-finance-00-head-1",
+      "personal-finance-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-head-1",
+      "retail-and-customer-service-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-knows-coins-and-bills-2",
+   "name": "The Great Swap Fair",
+   "summary": "In one afternoon the family holds a swap fair with no money, where everyone tries to trade for the thing they want, and then runs it again with play money. The learner ends with a drawing of a swap that got stuck and explains how money fixed it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the fair",
+     "do": [
+      "Give each person three small things to trade, such as a toy car, a drawing and a turn at a game",
+      "Have each person secretly pick the one thing on the table they want most",
+      "Agree that everything goes back to its owner at the end unless both people are happy"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the two rounds",
+     "do": [
+      "In round one, try to get the thing you want by swapping only",
+      "Notice a swap that gets stuck because the other person does not want what you have",
+      "In round two, give everyone the same play money and try again by buying and selling"
+     ]
+    },
+    {
+     "name": "Draw and explain the stuck swap",
+     "do": [
+      "Draw the stuck swap: who wanted what, and why it did not work",
+      "Draw how the same trade went with money",
+      "Explain to someone who was not there why people pay with money instead of swapping things"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "knows-coins-and-bills",
+     "can_dos": [
+      "money-basics-1-head-2"
+     ]
+    },
+    {
+     "ladder": "economics",
+     "rung": 10,
+     "can_dos": [
+      "economics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-knows-coins-and-bills-3",
+   "name": "Money Spotting Shop Trip",
+   "summary": "The learner goes with a grown-up to a nearby shop or market that takes cash and names each coin and bill the grown-up pays with or gets back. Back home the learner sorts a mixed handful from least to most valuable and makes a rubbing chart of the coins with their names and values.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot money at the shop",
+     "do": [
+      "Before you go, look at the coins and bills in a grown-up's wallet and learn their names",
+      "At the shop, stay beside your grown-up at the till and quietly name each coin or bill you see them pay with or get back",
+      "Find three price tags and say which coin or bill is closest to each price",
+      "Hand over the money for one small thing your grown-up is buying, and hand back all the change"
+     ]
+    },
+    {
+     "name": "Sort and make the chart",
+     "do": [
+      "At home, sort a mixed handful of coins and bills into piles by kind",
+      "Line the kinds up from the least valuable to the most valuable",
+      "Make a pencil rubbing of each coin on a chart and write its name and what it is worth, then show someone",
+      "Give every coin and bill back to the grown-up it belongs to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "knows-coins-and-bills",
+     "can_dos": [
+      "money-basics-1-head-1",
+      "money-basics-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-knows-coins-and-bills-4",
+   "name": "Laundry Pocket Check",
+   "summary": "For four weeks the learner has the job of checking every pocket before the wash and looking under sofa cushions once a week. Any money found is sorted, named and handed back to the person it belongs to, and a found-money list on the wall shows where each coin went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the found-money rule",
+     "do": [
+      "Talk about who found money belongs to, and why finding it does not make it yours",
+      "Agree the rule: money from a pocket goes to the pocket's owner, and money with no clear owner goes to a parent",
+      "Put up a found-money list with three columns: what, where and who got it back"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check and hand back",
+     "do": [
+      "After a grown-up has checked for anything harmful, look in every pocket before each wash and under the sofa cushions once a week. If it isn't money or you aren't sure, leave it and get a grown-up",
+      "Sort what you find by kind and say the name of each coin or bill",
+      "Hand each find to its owner or a parent the same day, and fill in the list"
+     ]
+    },
+    {
+     "name": "Show the found-money list",
+     "do": [
+      "After four weeks, read the list to the family",
+      "Say how it felt to hand back a coin you would have liked to keep",
+      "Say what you would do with a coin found on the floor at a friend's home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "knows-coins-and-bills",
+     "can_dos": [
+      "money-basics-1-heart-1",
+      "money-basics-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-2",
+      "accounting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-counts-and-makes-change-1",
+   "name": "Two Ways Puzzle Cards",
+   "summary": "The learner makes a deck of twelve money puzzle cards, each showing an amount written the way prices are written, with two different ways to make it from coins and bills on the back. At the end the learner challenges the family to solve the deck and checks every answer by counting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count and find two ways",
+     "do": [
+      "Borrow a mixed pile of coins and small bills from a grown-up and count it, starting with the largest",
+      "Write the total the way prices are written",
+      "Choose twelve amounts and lay out each one in two different ways with different coins and bills"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write one amount on the front of each card, the way a price tag shows it",
+      "Draw your two ways on the back",
+      "Count both ways on every card once more to be sure each matches the front"
+     ]
+    },
+    {
+     "name": "Run the family challenge",
+     "do": [
+      "Deal the cards and ask each player to make the amount two ways with real or play money",
+      "Check each answer by counting it out loud from the largest coin or bill",
+      "Add a new card for any way a player found that you had not thought of, then return the borrowed money"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-hands-2",
+      "money-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-counts-and-makes-change-2",
+   "name": "Shopkeeper License Test",
+   "summary": "The learner trains for a pretend shopkeeper's license at home and then takes a four-station test set by the family: enough or not enough, counting up change, checking change and keeping a deal. At the end the learner holds a shopkeeper card signed by the family for each station passed, and runs the till at the next family pretend market.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Train at the pretend shop",
+     "do": [
+      "Set up a pretend shop with ten priced items and a till of play money",
+      "For five price tags, look at the money in your hand and say whether it is enough, and how much more you need or would have left",
+      "Practice making change by counting up from the price to the amount paid, ten times"
+     ]
+    },
+    {
+     "name": "Take the four-station test",
+     "do": [
+      "Station one: tell three shoppers whether their money is enough for what they picked, and by how much",
+      "Station two: make change for three sales by counting up out loud",
+      "Station three: a family shopkeeper hands you change that may be wrong, and you say whether it is right",
+      "Station four: make a deal with a shopper, and hand over what you agreed even when they offer you a reason to back out"
+     ]
+    },
+    {
+     "name": "Get signed off as shopkeeper",
+     "do": [
+      "Have a family member sign your shopkeeper card for each station you passed",
+      "Practice and retake any station you missed",
+      "Explain why a shopkeeper keeps a deal even after changing their mind"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-hands-1",
+      "money-basics-2-head-2",
+      "money-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-counts-and-makes-change-3",
+   "name": "Check the Change Trip",
+   "summary": "The learner goes with a parent to a nearby shop, picks one small thing the family needs, works out before paying whether the money in hand is enough and what should come back, then pays and checks the change at the counter. At home they write up each step on a receipt card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Work it out before you pay",
+     "do": [
+      "Stay beside your parent the whole trip, on sidewalks and at crosswalks",
+      "Find the price of one small thing the family needs and say whether the money in your hand is enough",
+      "Work out how much change should come back"
+     ]
+    },
+    {
+     "name": "Pay and check the change",
+     "do": [
+      "Pay at the counter or machine with your parent beside you",
+      "Count the change by counting up from the price and say whether it is right",
+      "If it is wrong, politely show the cashier with your parent"
+     ]
+    },
+    {
+     "name": "Write the receipt card",
+     "do": [
+      "At home, write the price, what you paid and the change on a card",
+      "Explain to someone how you knew the change was right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-hands-3",
+      "money-basics-2-head-2"
+     ]
+    },
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-head-1",
+      "retail-and-customer-service-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-earns-saves-and-chooses-1",
+   "name": "Who Gets Paid for Bread",
+   "summary": "The learner traces one thing the family buys, such as a loaf of bread, back through every job that helped get it to the shelf, and asks a grown-up they know about their own work. At the end there is a money-chain poster showing how the customer's money pays the shop, its workers and its suppliers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List every job behind it",
+     "do": [
+      "Pick one thing from the family shopping, like bread, apples or shoes",
+      "List every job that helped get it to you, from growing or making it to driving it and selling it",
+      "Check your list with a parent and add any job you missed"
+     ]
+    },
+    {
+     "name": "Ask a worker about their job",
+     "do": [
+      "With a parent there, ask a relative or a neighbor you already know what their job is",
+      "Ask how they learned to do it, how long that took, and who pays them",
+      "Write down their three answers"
+     ]
+    },
+    {
+     "name": "Draw and explain the money chain",
+     "do": [
+      "Draw the chain with arrows showing the customer's money going to the shop, then on to its workers and the people it buys from",
+      "Explain to your family how the shop pays its workers from what customers pay",
+      "Use your interview to explain why work that takes years of training often pays more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "earns-saves-and-chooses",
+     "can_dos": [
+      "money-basics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-earns-saves-and-chooses-2",
+   "name": "The Wait a Week List",
+   "summary": "While saving for a goal, the learner writes every small buy they feel like making on a wait list, marks it need or want, and decides only after a week has passed. After four weeks the list shows which wants faded, and the goal money is still growing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort the family list",
+     "do": [
+      "Take a recent family shopping list and mark each thing a need or a want",
+      "Explain to a parent why you put two of the trickiest ones where you did"
+     ]
+    },
+    {
+     "name": "Keep the wait list",
+     "do": [
+      "Each time you want to buy something small, write it on the wait list with the date instead of buying it",
+      "Mark each one need or want",
+      "A week later, decide whether you still want it and write what you did"
+     ]
+    },
+    {
+     "name": "Look back with a parent",
+     "do": [
+      "After four weeks, count how many wants you stopped wanting",
+      "Show that your goal money kept growing the whole time",
+      "Say which want was hardest to pass up and what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "earns-saves-and-chooses",
+     "can_dos": [
+      "money-basics-3-heart-1",
+      "money-basics-3-head-2"
+     ]
+    },
+    {
+     "ladder": "budgeting",
+     "rung": "saves-toward-a-goal",
+     "can_dos": [
+      "budgeting-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 0,
+     "can_dos": [
+      "personal-finance-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "personal-finance",
+     "rung": 10,
+     "can_dos": [
+      "personal-finance-10-head-1",
+      "personal-finance-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-money-basics-earns-saves-and-chooses-3",
+   "name": "An Extra Job at Fair Pay",
+   "summary": "The learner offers to do one extra job at home beyond everyday chores, and agrees with a parent before starting what it is worth to the parent. They do the job to the standard agreed, are paid what was agreed, and can explain how the pay was set.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree the deal",
+     "do": [
+      "Ask a parent for one job beyond your everyday chores with no tools, heat, ladders or cleaning chemicals, like sorting outgrown clothes into bags to give away",
+      "Agree what done well looks like and what the job is worth to the parent, before you start",
+      "Write the deal on a card and both sign it"
+     ]
+    },
+    {
+     "name": "Do the job",
+     "do": [
+      "Do the whole job to the standard on the card",
+      "Ask the parent to check it against the card"
+     ]
+    },
+    {
+     "name": "Get paid and explain the pay",
+     "do": [
+      "Collect exactly what the card says and count it",
+      "Explain how you and the parent set the pay, and why a bigger or harder job might pay more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "money-basics",
+     "rung": "earns-saves-and-chooses",
+     "can_dos": [
+      "money-basics-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

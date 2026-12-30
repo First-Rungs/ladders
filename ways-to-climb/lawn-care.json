@@ -1,0 +1,236 @@
+{
+ "ladder": "lawn-care",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-lawn-care-lawn-helper-5",
+   "name": "Four Seasons Lawn Wheel",
+   "summary": "A learner goes out to learn what lawns need through the year where they live, by looking at nearby lawns and asking someone who keeps one well. They bring it home as a four-season lawn job wheel with the safety rules around the rim.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Go and find out",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Walk past lawns in your neighborhood or a nearby park and note what work looks done or needed right now",
+      "Ask a neighbor who keeps a good lawn, or a groundskeeper, what they do in each season",
+      "Write down at least two jobs for each season where you live"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw the wheel",
+     "do": [
+      "Draw a circle in four parts, one for each season, or for wet and dry seasons if that fits where you live",
+      "Write and draw the lawn jobs in each part",
+      "Add an arrow you can turn to this season"
+     ]
+    },
+    {
+     "name": "Add the safety rim and explain",
+     "do": [
+      "Around the rim, write why everyone stays far from a running mower or trimmer",
+      "Add why closed shoes and gloves go on for lawn work",
+      "Explain the wheel and the rim to the family and hang it by the door to the yard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lawn-care",
+     "rung": "lawn-helper",
+     "can_dos": [
+      "lawn-care-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lawn-care-lawn-helper-6",
+   "name": "Dandelion Root Length Contest",
+   "summary": "Pull twenty dandelions with their roots whole and lay them out by length to see which way of digging works best.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the time",
+     "do": [
+      "Work the day after rain when the soil is soft",
+      "Put on gloves and closed shoes and let an adult show the forked weeder"
+     ]
+    },
+    {
+     "name": "Get the root",
+     "do": [
+      "With an adult right beside you if you're under 8, and your other hand and feet clear of the points, push the fork straight down beside the plant and tip it back on its heel",
+      "Pull low on the leaves, not the flower"
+     ]
+    },
+    {
+     "name": "Fix the hole",
+     "do": [
+      "Press the soil back with your foot",
+      "Leave the grass around it standing"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Line up the roots on a board and mark whole or snapped",
+      "Tell an adult what you did differently on the longest one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lawn-care",
+     "rung": "lawn-helper",
+     "can_dos": [
+      "lawn-care-1-hands-3",
+      "lawn-care-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lawn-care-lawn-helper-8",
+   "name": "Leaves to Leaf Mold Bin",
+   "summary": "Rake a wire bin full of leaves and watch it start turning into dark, crumbly leaf mold for the family's beds.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build the bin",
+     "do": [
+      "Make a ring of wire fencing about three feet across with the cut ends folded flat so none can poke a hand or face",
+      "Set it in the shade"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rake it in",
+     "do": [
+      "Pull leaves toward you with a leaf rake and short strokes",
+      "Carry them on a sheet with a partner"
+     ]
+    },
+    {
+     "name": "Keep it damp",
+     "do": [
+      "Water it when it feels dry inside",
+      "Mark how high the pile stands and check each week"
+     ]
+    },
+    {
+     "name": "Finish the job",
+     "do": [
+      "Sweep the path, carry the rake teeth down and hang it up",
+      "Show the adult a handful at the end of the season and describe how it has changed so far, then leave the pile to keep breaking down, which can take a year or more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lawn-care",
+     "rung": "lawn-helper",
+     "can_dos": [
+      "lawn-care-1-hands-2",
+      "lawn-care-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lawn-care-lawn-helper-9",
+   "name": "Yard Tool Outline Wall",
+   "summary": "Set up the family's yard tools so each one has a marked place and anyone can see what is missing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Name them",
+     "do": [
+      "Lay out rakes, shovel, hand weeder, trowel, pruners, edging spade and hose with an adult",
+      "Say what each one does in the yard"
+     ]
+    },
+    {
+     "name": "Clean them",
+     "do": [
+      "Brush off soil and wipe the metal dry",
+      "Let the adult handle and oil the sharp edges"
+     ]
+    },
+    {
+     "name": "Hang and trace",
+     "do": [
+      "Put hooks up with heads and points down or against the wall",
+      "Hold each tool while the learner draws around it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Play which one is gone with your eyes shut",
+      "Put every tool back after the next three yard days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lawn-care",
+     "rung": "lawn-helper",
+     "can_dos": [
+      "lawn-care-1-head-1",
+      "lawn-care-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lawn-care-lawn-helper-10",
+   "name": "Freeze, Yard Boss",
+   "summary": "You play an indoor game that makes stop mean stop before you ever help in the yard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw a rake, a trowel, a hose, a mower and a trimmer",
+      "Choose one grown-up to be the yard boss"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Act out raking, digging or watering as the boss calls it",
+      "Freeze and take one big step back when the boss says stop"
+     ]
+    },
+    {
+     "name": "Trick",
+     "do": [
+      "When the boss holds up the mower or trimmer card, run your pretend self indoors to the couch",
+      "Wait there until the boss says all clear, not just when it is quiet"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Be the boss and catch a grown-up who moves",
+      "Say why you ask before touching a tool and what you say when something hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lawn-care",
+     "rung": "lawn-helper",
+     "can_dos": [
+      "lawn-care-1-heart-1",
+      "lawn-care-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

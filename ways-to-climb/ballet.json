@@ -1,0 +1,976 @@
+{
+ "ladder": "ballet",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ballet-first-ballet-classes-1",
+   "name": "Turnout Story Time",
+   "summary": "The learner practices first, second and third positions at home with a picture card and turns them into a tiny story.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the shapes",
+     "do": [
+      "Stand tall and turn both legs out gently from the hips, never forcing",
+      "Name each position"
+     ]
+    },
+    {
+     "name": "Tell a story",
+     "do": [
+      "Give each position a character",
+      "Move between them slowly"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Dance the story to calm music",
+      "End with a bow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-first-ballet-classes-2",
+   "name": "First Class Observer",
+   "summary": "The family visits a beginner class so the learner knows what to expect before joining.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask a studio about a visit or trial class",
+      "Ask how they keep children safe"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Notice how dancers line up and wait",
+      "Spot three things they repeat"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say what looked fun and what looked hard",
+      "Choose together whether to try it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-first-ballet-classes-3",
+   "name": "Class Bag and Bun Ready",
+   "summary": "The learner learns to get dressed, pack and arrive ready for class without reminders.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the list",
+     "do": [
+      "Draw everything you need",
+      "Check it with your teacher's rules"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Pack the night before",
+      "Time how long getting ready takes"
+     ]
+    },
+    {
+     "name": "Do it alone",
+     "do": [
+      "Be ready for three classes in a row",
+      "Put everything away afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-first-ballet-classes-4",
+   "name": "Living Room Recital",
+   "summary": "The learner puts together a one-minute dance from steps learned in class and performs it at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose steps",
+     "do": [
+      "Pick three you know",
+      "Add a beginning and ending pose"
+     ]
+    },
+    {
+     "name": "Set the space",
+     "do": [
+      "Clear the floor of rugs and toys",
+      "Choose the music"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Dance it twice",
+      "Ask the family which part felt like flying"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-first-ballet-classes-5",
+   "name": "Teach a Bow",
+   "summary": "The learner teaches a younger child or grandparent the bow that ends every ballet class and explains what it says.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it well",
+     "do": [
+      "Practice slowly with a straight back",
+      "Ask your teacher what it means"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show, then do it side by side",
+      "Fix one thing kindly"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Bow to thank someone who helped you",
+      "Have your student do it too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-1",
+   "name": "Ten Terms and Their Steps",
+   "summary": "The learner learns ten ballet terms, what each French word means and how to show it on call.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask your teacher for ten you use now",
+      "Write the meaning of each"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say the word as you do the step",
+      "Mix the order"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Have someone call them out",
+      "Get all ten twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    },
+    {
+     "ladder": "ballet",
+     "rung": "first-ballet-classes",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-2",
+   "name": "Balance Minute",
+   "summary": "The learner builds steady balance with a few careful minutes a day near a counter or sturdy chair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up safely",
+     "do": [
+      "Use a clear, non-slip floor",
+      "Keep one hand near support"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Hold a balance on each foot, tall and still",
+      "Stop when the ankle wobbles"
+     ]
+    },
+    {
+     "name": "Track it",
+     "do": [
+      "Time the best hold weekly",
+      "Try it with your arms in a new position"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-3",
+   "name": "See a Ballet Live",
+   "summary": "The family watches a ballet or a school performance, and the learner follows how the dancers tell the story without words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Know the story",
+     "do": [
+      "Read it together first",
+      "Guess which part has the most dancing"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Spot two steps you know",
+      "Notice how the arms show feelings"
+     ]
+    },
+    {
+     "name": "Retell",
+     "do": [
+      "Act one scene at home",
+      "Choose the character you'd play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-4",
+   "name": "Exam or Showing Prep",
+   "summary": "The learner prepares class exercises for a graded exam or parent showing by practicing one part each day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List the parts",
+     "do": [
+      "Write every exercise in order",
+      "Mark the two you forget"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Dance each to its music",
+      "Ask your teacher to check two details"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do the whole set for family",
+      "Bow and thank your teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-5",
+   "name": "Costume Helper",
+   "summary": "The learner helps a studio get ready for a show by sorting, labeling and packing costumes with adults.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask who's in charge of costumes",
+      "Agree on a time with a parent"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Sort by dance and size",
+      "Check for missing hooks and tell an adult"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Pack them in show order",
+      "Help return them afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-upper-graded-ballet-1",
+   "name": "Mirror-Free Week",
+   "summary": "The student practices familiar combinations without looking in a mirror and learns to feel alignment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set a baseline",
+     "do": [
+      "Film one barre exercise",
+      "Write what you see"
+     ]
+    },
+    {
+     "name": "Practice by feel",
+     "do": [
+      "Face away from the mirror",
+      "Name where your weight is"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Film again",
+      "Ask your teacher which version is cleaner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "upper-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-upper-graded-ballet-2",
+   "name": "Compose Sixteen Counts",
+   "summary": "The student creates a short phrase to chosen music and teaches it to a classmate.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the music",
+     "do": [
+      "Mark where it rises and rests",
+      "Pick steps at your level"
+     ]
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Use a change of direction and one still moment",
+      "Avoid steps you haven't been taught"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Show a classmate",
+      "Watch what the phrase looks like on someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "upper-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-upper-graded-ballet-3",
+   "name": "Strong Feet, Strong Center",
+   "summary": "The student follows a teacher's strengthening plan for a season and learns why dancers build slowly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get the plan",
+     "do": [
+      "Ask your teacher or a dance-trained coach for exercises that fit you",
+      "Learn each one correctly"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Do it three times a week",
+      "Rest when something hurts and tell an adult"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Repeat a strength test monthly",
+      "Note what feels easier in class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "upper-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-upper-graded-ballet-4",
+   "name": "Class Helper for Little Dancers",
+   "summary": "The student assists a teacher in a beginner class and becomes a clear example to follow.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the role",
+     "do": [
+      "Ask what the teacher needs",
+      "Agree on helper rules"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Stand where children can copy you",
+      "Fix lines with a smile"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Tell the teacher what one dancer achieved",
+      "Ask what you could do better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "upper-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-upper-graded-ballet-5",
+   "name": "Backstage at the Theater",
+   "summary": "The student visits a theater or company class and learns how a performance day runs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask about open rehearsals or tours",
+      "Check the age rules"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note the order from warm-up to curtain",
+      "Ask who calls the cues"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write your own show-day plan",
+      "Try it at the next performance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "upper-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-1",
+   "name": "Variation Study",
+   "summary": "The student learns a classical solo suited to their level with a teacher and performs it in the studio.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Watch three dancers perform it",
+      "Read the story around it"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Work in sections with your teacher",
+      "Adapt what isn't ready"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Dance it for the class",
+      "Note stamina and musicality"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-2",
+   "name": "Rest and Fuel Plan",
+   "summary": "The student builds a weekly plan for training, sleep, meals and recovery with a parent and qualified advice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map the week",
+     "do": [
+      "Mark classes, school and sleep",
+      "Find the overloaded days"
+     ]
+    },
+    {
+     "name": "Plan with adults",
+     "do": [
+      "Ask a doctor or dietitian who works with dancers about food and rest",
+      "Never cut meals to change your body"
+     ]
+    },
+    {
+     "name": "Live it",
+     "do": [
+      "Follow it for a season",
+      "Adjust after hard weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-3",
+   "name": "Audition for a Summer Course",
+   "summary": "The student prepares for and takes an audition class for a summer program.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Compare programs on teaching, safety and cost",
+      "Choose with a parent"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice learning combinations fast",
+      "If photos are asked for, let a parent check the program, choose them and send them"
+     ]
+    },
+    {
+     "name": "Take it",
+     "do": [
+      "Arrive early and dance fully",
+      "Write what you learned whatever the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-4",
+   "name": "Lecture Demonstration for a School",
+   "summary": "A few dancers show a school group what training looks like and let children try simple steps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on space and floor with the school",
+      "Choose three things to show"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Write clear explanations",
+      "Practice speaking right after dancing"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Demonstrate",
+      "Lead everyone in a safe standing exercise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-5",
+   "name": "Company Class Visit",
+   "summary": "The student observes professional dancers in class and learns how they pace themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Contact the company's education office",
+      "Follow its visitor rules"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Notice how they warm up and mark",
+      "Watch corrections being taken"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Choose one habit for your own class",
+      "Keep it for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-advanced-ballet-3",
+   "name": "Audition Season Plan",
+   "summary": "The dancer plans and takes a round of company or college auditions and keeps health first.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "List openings, travel and cost",
+      "Space them with rest"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Update your resume and video",
+      "Learn each company's style"
+     ]
+    },
+    {
+     "name": "Audition",
+     "do": [
+      "Take class with energy",
+      "Record feedback and next steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "advanced-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-advanced-ballet-4",
+   "name": "Teach a Beginner Term",
+   "summary": "The dancer teaches a term of beginner classes under a studio's guidance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Complete the studio's safety training",
+      "Plan what the term should build"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use simple images",
+      "Watch knees and backs, and never push a stretch"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Hold a small showing",
+      "Write each family one encouraging line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "advanced-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-advanced-ballet-5",
+   "name": "Dance in the Community",
+   "summary": "The dancer leads gentle movement sessions for older adults or people new to dance, with a center's staff.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask staff about health needs",
+      "Prepare seated versions of everything"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Use music they love",
+      "Keep a staff member in the room and the moves slow and clear"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask what felt good",
+      "Train someone to carry it on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "advanced-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-early-graded-ballet-6",
+   "name": "Eight Directions in the Kitchen",
+   "summary": "Learn stage directions and body facings by moving one dancer picture around a paper studio.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Number the four corners and four walls of a square the way your teacher does",
+      "Put a paper dancer in the center"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Turn the dancer to face front, then a front corner",
+      "Say where hips and shoulders point",
+      "Repeat with your teacher's words"
+     ]
+    },
+    {
+     "name": "Dance small",
+     "do": [
+      "On a clear floor, stand and point one foot without turning, jumping or rising on toes",
+      "Have an adult match the paper"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Face four called directions in a row",
+      "Tell your teacher which corner you mix up and make a picture clue for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "early-graded-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-vocational-ballet-6",
+   "name": "Adagio Score With Two Counts",
+   "summary": "Study one short classical adagio on video and make a page that joins music, movement quality and places where balance is won or lost.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With your teacher, use a licensed video and name its ballet, composer, choreographer and version",
+      "Use the piano score if available"
+     ]
+    },
+    {
+     "name": "Notate",
+     "do": [
+      "Write counts or bars, steps, arms, breath and direction in words or simple symbols",
+      "Do not copy the dance to perform without permission"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Watch two dancers",
+      "Mark where one stretches the phrase and where the other lands with the beat",
+      "Note one alignment choice"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Show your teacher what you would keep in your own variation and why",
+      "Have them correct three terms and one reading of the music"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "vocational-ballet",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-ballet-advanced-ballet-6",
+   "name": "Company Repertoire Style Notebook",
+   "summary": "Compare how three schools or companies phrase the same classical variation across a season and defend one choice for your own dancing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a well-known variation from a work such as Giselle or Swan Lake",
+      "Use legal recordings",
+      "Identify staging, dancer and year"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Compare épaulement, head, use of the foot, tempo, musical accent and turns",
+      "Write what you see before reading critics"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Find a coach's note, notation, memoir or company archive",
+      "Separate school tradition from one dancer's habit"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Discuss three choices with your teacher",
+      "Mark a version on paper for your body and training stage",
+      "Explain it before any rehearsal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ballet",
+     "rung": "advanced-ballet",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

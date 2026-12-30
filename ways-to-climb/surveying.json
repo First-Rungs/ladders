@@ -1,0 +1,112 @@
+{
+ "ladder": "surveying",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-surveying-000-5",
+   "name": "Count Again, No Guessing",
+   "summary": "The learner measures one room three times and says honestly when they lose count.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Step and say",
+     "do": [
+      "Count from wall to wall",
+      "Call out when unsure",
+      "Begin again"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use a tape",
+      "Tell which count was closest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "surveying",
+     "rung": 0,
+     "can_dos": [
+      "surveying-00-heart-1",
+      "surveying-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-surveying-000-2",
+   "name": "Line Them Up Game",
+   "summary": "Once a week for three weeks, the learner plays a sighting game in the yard or a hallway: three cones or plant pots, one eye closed, telling a helper 'left' or 'right' until all three stand in a straight line, a little further apart each week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn to sight",
+     "do": [
+      "Set two objects a few steps apart and stand behind the first",
+      "Close one eye and look past the first to the second"
+     ]
+    },
+    {
+     "name": "Play each week",
+     "do": [
+      "Have a helper hold a third object between them and tell them 'left', 'right' or 'stop'",
+      "Each week, set the objects further apart",
+      "Check your line by stretching a string past all three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "surveying",
+     "rung": 0,
+     "can_dos": [
+      "surveying-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-surveying-000-6",
+   "name": "Tabletop Town From Above",
+   "summary": "Draw a map of a toy town as a bird would see it, then use it to help someone find a hidden toy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Put a box school, a towel park and a ribbon road on a table",
+      "Ask a grown-up to lift you so you can look straight down"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a square for each building and a line for the road",
+      "Put things that are next to each other in the town next to each other on the paper"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Hide a toy car while your helper looks away",
+      "Mark an X",
+      "Let them follow your finger along the road to find it",
+      "Look again if the X is in the wrong place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "surveying",
+     "rung": 0,
+     "can_dos": [
+      "surveying-00-head-1",
+      "surveying-00-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

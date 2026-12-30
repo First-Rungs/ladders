@@ -1,0 +1,651 @@
+{
+ "ladder": "machining",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-machining-000-5",
+   "name": "Bent, Cast or Cut",
+   "summary": "The learner looks at metal things and guesses how each got its shape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and guess",
+     "do": [
+      "Pick five safe objects",
+      "Ask before touching tools",
+      "Look for bends, seams and straight marks"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Learn how one was made with an adult",
+      "Draw its steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 0,
+     "can_dos": [
+      "machining-00-head-1",
+      "machining-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-000-1",
+   "name": "The Magnet Mystery Box",
+   "summary": "The learner fills a box with twenty everyday objects, guesses which are metal, then tests each one with a magnet and by look and feel. At the end there is a three-pile sort and a child who can say which metal things the magnet would not pick up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the mystery box",
+     "do": [
+      "Collect twenty small things from around the house, such as a spoon, a key, a coin, foil, a drink can, a paper clip, a plastic lid and a pencil",
+      "Put them all in one box or tray",
+      "Draw a quick picture of each thing and write metal or not metal next to it as your guess",
+      "Have a grown-up check the box first and take out any coin batteries, tiny magnets or small pieces a little sibling could swallow"
+     ]
+    },
+    {
+     "name": "Test every object",
+     "do": [
+      "Use one big fridge magnet, never small loose magnets, and touch it to each object",
+      "Feel each object too: is it cold, heavy, shiny or does it ring when tapped",
+      "Make three piles: the magnet grabs it, metal but the magnet does not grab it, and not metal"
+     ]
+    },
+    {
+     "name": "Show the sort",
+     "do": [
+      "Show a grown-up your three piles and how many guesses you got right",
+      "Point to the metal things the magnet did not pick up and say how you still knew they were metal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 0,
+     "can_dos": [
+      "machining-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "materials-engineering",
+     "rung": 0,
+     "can_dos": [
+      "materials-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-000-2",
+   "name": "Who Made This Key",
+   "summary": "The learner goes hunting for metal parts at home, at school and in a hardware shop, and looks closely for the marks that show how each was cut or shaped. At the end there is a set of 'made by' cards for three parts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt for metal parts",
+     "do": [
+      "Find a key, a bolt and a hinge at home or school",
+      "On a visit to a hardware shop with a grown-up, hold hands in the car park and find three more metal parts in the aisles"
+     ]
+    },
+    {
+     "name": "Look for the marks",
+     "do": [
+      "With a magnifying glass, look at the cut teeth on the key, the spiral thread on the bolt and the pin in the hinge",
+      "Ask a grown-up who fixes things, or the person at the key-cutting counter, how one of the parts was made"
+     ]
+    },
+    {
+     "name": "Make the 'made by' cards",
+     "do": [
+      "Make a card for three parts with a drawing of each",
+      "On each card, say whether a person or a machine cut or shaped it, and what mark gave it away",
+      "Show the cards and the real parts to your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 0,
+     "can_dos": [
+      "machining-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-1",
+   "name": "Caliper and Drawing Check",
+   "summary": "The learner learns to read a vernier or digital caliper to its smallest division, then measures a small household part and draws it in two views with dimensions. The sign-off comes when someone else can picture or sketch the part from the drawing alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the caliper",
+     "do": [
+      "Close the caliper and check it reads zero",
+      "Measure the outside, inside and depth of a cup or a nut, and read each to the smallest division",
+      "Have a grown-up check three of your readings"
+     ]
+    },
+    {
+     "name": "Measure ten parts",
+     "do": [
+      "Measure ten small parts, such as a washer, a bolt, a hinge and a bracket",
+      "Write every reading down with its unit"
+     ]
+    },
+    {
+     "name": "Draw two views",
+     "do": [
+      "Pick one part and draw it from the front and from the top on squared paper",
+      "Add every size you measured as a dimension with arrows"
+     ]
+    },
+    {
+     "name": "Swap and check",
+     "do": [
+      "Give your drawing to someone who has not seen the part and ask them to describe or sketch it",
+      "Read a drawing someone else made of a part and describe it before you see the real thing",
+      "Fix anything on your drawing that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-hands-2",
+      "machining-20-head-2"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-head-1",
+      "3d-modeling-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-9",
+   "name": "Caliper Loan Desk",
+   "summary": "Offer a measuring service to family makers for two weeks and give each reading with its true smallest division.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check yourself",
+     "do": [
+      "Close the clean jaws and read zero",
+      "Learn outside, inside, depth and step",
+      "Read ten objects and compare with a skilled adult"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Measure what people bring, such as bolts, drill bits and lids",
+      "Write the size, unit and where you measured",
+      "Make a small sketch when words are not enough"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Take three readings on round things and turn the part each time",
+      "Say when it is out of round",
+      "Never write more digits than the tool shows"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hand over ten sketches",
+      "Have someone buy or find a matching part from one of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-hands-2",
+      "machining-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-100-6",
+   "name": "What the Shop AI Decides",
+   "summary": "Set and test limits for CAM, probing, robot loading, scheduling and AI programs across a shop.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Name each decision software makes, its data and worst result",
+      "Mark advise, act within limits or person approves"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "With the lead machinist, seed errors in simulation only, never on a live machine or job, such as a wrong alloy, old revision, dirty probe reading and impossible date",
+      "Record which were caught and by whom",
+      "Include simulated normal days, not just demonstrations"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "With the shop manager's approval, give each system an owner, version control, stop rule and review date",
+      "With the lead machinist, teach operators how to overrule it without bypassing a guard or interlock"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare scrap, crashes, late orders and overrides for a season",
+      "Ask the shop manager to take back one power that was not earned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 100,
+     "can_dos": [
+      "machining-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-100-7",
+   "name": "Tolerance Table With Designers",
+   "summary": "Work through a new design with its engineers and release GD&T that works, can be made and can be measured.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask what each feature does and what fails if it moves",
+      "Run a stack-up on the loop that matters",
+      "Find datums that match assembly"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put process, expected capability and gauge beside each tolerance",
+      "Bring a sample or cost curve",
+      "Mark two that are too loose as well as those too tight"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Propose changes in radius, datum, finish or tolerance",
+      "Let the engineer prove function",
+      "Record who accepted each risk"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get the revised print released",
+      "Make and measure first parts",
+      "Compare real cost and fit with the first design"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 100,
+     "can_dos": [
+      "machining-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-100-10",
+   "name": "Scrap Down With a Control Cell",
+   "summary": "Lead one shop-wide improvement in scrap, cycle time or injuries and prove that the change caused it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Rank losses over a year by harm and cost",
+      "Define one measure that cannot be gamed",
+      "Choose a similar cell to stay unchanged at first, but fix any known danger in both cells right away"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Let the people doing the work test two fixes the shop's safety lead has checked",
+      "Run the best long enough to cover shifts and materials",
+      "Record side effects, and if a fix prevents injuries, use it in both cells right away"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare trend and spread in both cells",
+      "Look for product mix, new staff or missing reports",
+      "Bring in someone who doubts it"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Change the standard, training and audit",
+      "Check after six months",
+      "Publish the failed fix beside the good one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 100,
+     "can_dos": [
+      "machining-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-100-11",
+   "name": "Open Bench for Hard Truths",
+   "summary": "Hold a regular open bench where any worker can bring danger, doubt or a bad part and see what leaders do about it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Set a fixed time on the floor for each shift",
+      "Begin with a crash or scrapped part of your own",
+      "Promise no punishment for honest reports within the shop's rules"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Sort each item as stop now, owner named or explained no",
+      "Post it within two days",
+      "Give credit only if the person wants it"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Watch for jokes, poor assignments or lost overtime after someone speaks",
+      "Meet it as seriously as a broken guard"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track reports, time to fix and repeat harm for a year",
+      "Ask unsigned questions about fear",
+      "Have another lead run it when you are away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 100,
+     "can_dos": [
+      "machining-100-heart-1",
+      "machining-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-10",
+   "name": "Two Views, One Clay Part",
+   "summary": "You turn flat two-view drawings into small clay models until a stranger can match each model to its drawing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect drawings",
+     "do": [
+      "Draw or find six parts shown in a front and top view with sizes",
+      "Start with a step block and work up to one with a slot and a hole"
+     ]
+    },
+    {
+     "name": "Build blind",
+     "do": [
+      "Model each part in clay from the views alone",
+      "Hold it at eye level and check that each view matches the paper"
+     ]
+    },
+    {
+     "name": "Watch hidden lines",
+     "do": [
+      "Mark every dashed line and say what edge it hides",
+      "Rebuild any part where you guessed wrong"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Shuffle models and drawings and have an adult pair them",
+      "Explain the one that was hardest to picture"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-11",
+   "name": "Bend Allowance Paper Box",
+   "summary": "You design a small folded sheet-metal box on paper and learn why the flat blank is not simply the sum of its sides.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the box",
+     "do": [
+      "Choose inside sizes and a metal thickness",
+      "Sketch two views with every dimension a maker would need"
+     ]
+    },
+    {
+     "name": "Work the flat",
+     "do": [
+      "Look up the bend allowance for your thickness and bend radius in a sheet metal chart",
+      "Add it to the straight lengths to get the blank"
+     ]
+    },
+    {
+     "name": "Fold one in card",
+     "do": [
+      "Cut the pattern with relief notches at the corners",
+      "Fold in the order that never traps your last flange"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Measure the card box and mark what is off",
+      "Write the bend order and saw lines on the drawing for the day you cut metal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-hands-1",
+      "machining-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-12",
+   "name": "Copper Remembers Being Bent",
+   "summary": "You make an illustrated guide to hardness, work hardening and annealing that starts from the feel of a paper clip.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel it",
+     "do": [
+      "Straighten a steel paper clip and try to bend it again in the same spot",
+      "Notice that the kink moves beside the old bend because the old spot got harder"
+     ]
+    },
+    {
+     "name": "Read up",
+     "do": [
+      "Look up mild steel, aluminum, brass and copper on a hardness table",
+      "Find out what annealing does to copper that has gone stiff"
+     ]
+    },
+    {
+     "name": "Draw the grains",
+     "do": [
+      "Sketch the metal before bending, after bending and after annealing",
+      "Add one everyday object made in each metal and the reason"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Use a finished metal thing at home as your example",
+      "Answer an adult who asks why the maker did not choose a softer metal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-020-13",
+   "name": "Tap Drill Number Trail",
+   "summary": "You write the full hand-tool plan for one tapped bracket on paper, from the saw line to the last quarter turn of the tap.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the thread",
+     "do": [
+      "Say what 1/4-20 means in diameter and threads per inch",
+      "Find its tap drill in a chart and compare it with one inch over twenty taken from the diameter"
+     ]
+    },
+    {
+     "name": "Order the work",
+     "do": [
+      "Put saw, file, lay out, center punch, drill, chamfer, tap and deburr cards in sequence",
+      "Write what goes wrong if punch and drill swap places"
+     ]
+    },
+    {
+     "name": "Name the taps",
+     "do": [
+      "Draw taper, plug and bottoming taps and say which starts the hole",
+      "Add the half turn back that breaks the chip"
+     ]
+    },
+    {
+     "name": "Sign the plan",
+     "do": [
+      "Leave a box beside each step for the measured size",
+      "Go over it with the adult who will teach the metal work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 20,
+     "can_dos": [
+      "machining-20-hands-1",
+      "machining-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machining-100-13",
+   "name": "Apprentice Syllabus Under Audit",
+   "summary": "You write a two-year machining curriculum that ties every topic to work a learner must show, then let another master find its holes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map the outcomes",
+     "do": [
+      "Start from recognized credential standards and your shop's work",
+      "Set what an apprentice can do alone at each stage"
+     ]
+    },
+    {
+     "name": "Write the proof",
+     "do": [
+      "Give each unit a print, a measurement and a pass limit",
+      "Plan how to notice an apprentice who can cut but not explain"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Trade with a master from another shop",
+      "Have three past apprentices mark what came too late"
+     ]
+    },
+    {
+     "name": "Revise and share",
+     "do": [
+      "Record why each change was made",
+      "Offer the finished syllabus to a school or trade group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machining",
+     "rung": 100,
+     "can_dos": [
+      "machining-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

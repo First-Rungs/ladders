@@ -1,0 +1,190 @@
+{
+ "ladder": "industrial-maintenance",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-industrial-maintenance-000-5",
+   "name": "Right Driver, Right Screw",
+   "summary": "The helper matches screwdrivers to screws before turning anything.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match and turn",
+     "do": [
+      "Try each tip gently on a practice board",
+      "Tighten and loosen five with an adult nearby"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Put each tool back",
+      "Explain how a bad fit harms a screw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "industrial-maintenance-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-maintenance-000-1",
+   "name": "Moving Parts Safari",
+   "summary": "The learner goes on a safari through home, yard and street to find machines with moving parts, and sorts what they find into parts that turn, parts that slide and parts that swing. They come back with drawings of three machines and can point to the moving part on each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for moving parts",
+     "do": [
+      "Show with your arms what turning, sliding and swinging look like",
+      "With a grown-up, find five machines at home with moving parts, such as a door hinge, a drawer, scissors or a fan that is switched off",
+      "Go outside with a grown-up, stay out of the road and find three more, such as a bicycle, a gate latch or a swing",
+      "Only move a part after a grown-up says it is safe and the machine is switched off"
+     ]
+    },
+    {
+     "name": "Draw and point",
+     "do": [
+      "Pick your three favorite machines and draw each one",
+      "Circle the part that moves and write or say turns, slides or swings",
+      "Take a grown-up to the three real machines and point to the moving part on each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "industrial-maintenance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-maintenance-000-4",
+   "name": "Stop and Tell Afternoon",
+   "summary": "In one afternoon the family plays a pretend game of machines going wrong, with a new noise, a hot smell or a toy that stops. The learner practices the right move each time: hands off, stop, tell an adult. They finish with a Stop and Tell sign and a listening walk round the real machines at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play the breakdowns",
+     "do": [
+      "Learn the three warning signs: a new noise, a hot smell, and stopping when it should go",
+      "While a grown-up pretends a toy is making a strange noise, take your hands off, stop and tell them",
+      "Do the same when a grown-up says 'pretend this smells hot' and 'pretend this has jammed'",
+      "Say why you never push, shake or force a machine that is stuck"
+     ]
+    },
+    {
+     "name": "Sign and listening walk",
+     "do": [
+      "Make a Stop and Tell sign with a drawing of an ear, a nose and a stop hand",
+      "Walk round home with a grown-up and listen to three machines with moving parts, such as a washer, a fan and a clock",
+      "Point to a part on each that turns, slides or swings, without touching while it runs",
+      "Tell your grown-up what each one sounds like when it is working well, and what you will do if it ever sounds different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "industrial-maintenance-00-heart-1",
+      "industrial-maintenance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-maintenance-000-6",
+   "name": "Screwdriver Shadow Board",
+   "summary": "Make a board where every screwdriver has its own outline, then use it for small fixes at home with a grown-up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Lay four screwdrivers on card",
+      "Draw around each with a grown-up holding it still",
+      "Color the tip shape beside each outline"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Look at a screw head a grown-up picks, never one on an outlet, a switch, a battery cover or anything that plugs in",
+      "Pick the tip that fills the slot or cross",
+      "With a grown-up beside you, turn right to tighten and left to loosen"
+     ]
+    },
+    {
+     "name": "Put back",
+     "do": [
+      "Return the driver to its outline",
+      "Cover your eyes while someone takes one",
+      "Say which driver is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "industrial-maintenance-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-maintenance-000-7",
+   "name": "Wobbly Knob Round",
+   "summary": "Find every wobbly door, drawer and cabinet knob in one room and make each one firm with the right driver.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a grown-up, gently wiggle only door, drawer and cabinet knobs, never a stove knob or a knob on anything that plugs in or uses gas",
+      "Put a sticker on the loose ones",
+      "Tell an adult about anything hot, buzzing or cracked instead of touching it"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "With a grown-up beside you, choose a driver that does not slip",
+      "Turn until the knob stops moving",
+      "Stop there so the screw does not strip"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Open and shut each door",
+      "Wiggle the same knobs again",
+      "Put the driver back where it lives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-maintenance",
+     "rung": 0,
+     "can_dos": [
+      "industrial-maintenance-00-hands-1",
+      "industrial-maintenance-00-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,647 @@
+{
+ "ladder": "speech-language-pathology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-speech-language-pathology-000-5",
+   "name": "Copy My Sound",
+   "summary": "The learner takes turns making and copying sounds and rhythms.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and copy",
+     "do": [
+      "Hear a hum, a long sound or claps",
+      "Do it back",
+      "Wait for your turn"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Make one for the grown-up",
+      "Add a face or hand sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-hands-2",
+      "speech-language-pathology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-5",
+   "name": "Ten Signs a Week",
+   "summary": "The learner signs ten everyday words and their name clearly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Use a Deaf teacher's class or video with an adult",
+      "Do a few each day facing someone"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Sign at breakfast",
+      "Try another way when someone doesn't understand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-hands-2",
+      "speech-language-pathology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-000-1",
+   "name": "Kitchen Echo Band",
+   "summary": "In one noisy afternoon the family plays echo: a parent makes a sound or claps a pattern and the learner copies it back, from a long \"sss\" to a hum to a beat on a pot. It ends with a short echo concert for someone at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Echo the sounds",
+     "do": [
+      "Copy a long \"sss\", a long \"mmm\" and a short \"p-p-p\" after a parent",
+      "Copy a hum that goes up and a hum that goes down",
+      "Copy three clapped patterns, starting with two claps and getting longer"
+     ]
+    },
+    {
+     "name": "Give the echo concert",
+     "do": [
+      "Pick a wooden spoon and a pot or box for a drum",
+      "Echo four of your parent's sounds and rhythms in front of someone at home",
+      "Swap places and make a sound for your parent to copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-000-2",
+   "name": "Make a Talking Stick",
+   "summary": "The learner decorates a wooden spoon or a cardboard tube as the family's talking stick: whoever holds it talks, everyone else waits. They use it for short back-and-forth chats at meals until taking turns works without it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the stick",
+     "do": [
+      "Choose a wooden spoon or a cardboard tube with a grown-up",
+      "Decorate it with a grown-up, using washable nontoxic paint",
+      "Say the rule: the one holding it talks and everyone else waits"
+     ]
+    },
+    {
+     "name": "Chat back and forth",
+     "do": [
+      "At a meal, hold the stick and tell one thing about your day",
+      "Pass the stick and wait quietly while the other person talks",
+      "Go back and forth at least three times on three different days"
+     ]
+    },
+    {
+     "name": "Try it without the stick",
+     "do": [
+      "Have a short chat with a family member with the stick put away",
+      "Show that you can wait for your turn each time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-000-3",
+   "name": "Ways to Say It Walk",
+   "summary": "The family walks around a shop street, a library or a park and spots all the ways people share ideas without talking: faces, pointing, waving, picture signs, written words and sometimes hand signs or a talking device. Back home the learner shows each way they found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go spotting",
+     "do": [
+      "Walk with a grown-up and look for people sharing ideas with faces and hands",
+      "Find three picture signs that tell you something with no words",
+      "Listen while your grown-up explains that some people use signs, pictures or a device instead of speech"
+     ]
+    },
+    {
+     "name": "Show what you found",
+     "do": [
+      "At home, tell your family something using only your face",
+      "Tell them something using only your hands, then using only a picture you draw",
+      "Say three ways people share ideas besides talking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-000-4",
+   "name": "Patient Ears Sign-off",
+   "summary": "The learner shows a grown-up they can listen all the way to the end, three times: to a little one who is still learning to talk, to someone who speaks with a different accent, and to someone who talks slowly. Each time they wait, look at the speaker and do not jump in.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn what patient ears do",
+     "do": [
+      "Practice with a grown-up: look at the speaker, keep your mouth closed, wait until they stop",
+      "Talk about how it feels when someone will not let you finish"
+     ]
+    },
+    {
+     "name": "Listen three times",
+     "do": [
+      "Listen to a younger child tell you about a toy, and wait for every word",
+      "With your grown-up beside you, listen to a relative or neighbor who speaks with a different accent or speaks slowly",
+      "If you did not understand, ask kindly, \"Can you tell me again?\""
+     ]
+    },
+    {
+     "name": "Show a grown-up",
+     "do": [
+      "Tell a grown-up who you listened to and one thing each person said",
+      "Have a short chat with the grown-up and wait for every sentence to finish before you answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-1",
+   "name": "First Sound Treasure Hunt",
+   "summary": "The learner goes on a hunt through the house, the garden or a nearby path for things that start with the same sound as their own name, then for things that share other first sounds. They come back with a sorted tray and can say the first sound of each find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for matching sounds",
+     "do": [
+      "Say your name slowly and find its first sound, the sound and not the letter name",
+      "Hunt with a parent for four things that start with that same sound",
+      "Pick two more sounds and find three things for each"
+     ]
+    },
+    {
+     "name": "Sort and say",
+     "do": [
+      "Sort everything on a tray into groups that start with the same sound",
+      "Say the first sound of five everyday things on the tray",
+      "Explain to your family that words are made of separate sounds, using one word from the tray"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-head-1",
+      "speech-language-pathology-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-2",
+   "name": "Talking Body Map",
+   "summary": "The learner lies on a big sheet of paper to be traced, then draws in and labels the parts of the body used for talking: lungs, voice box, tongue, lips, teeth and nose. The finished map hangs on a door and the learner points to each part on the map and on themselves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel the talking parts",
+     "do": [
+      "Put a hand on your chest and feel your lungs fill when you breathe in",
+      "Rest your fingers gently on the front of your neck and hum to feel your voice box buzz",
+      "Say \"la\", \"pa\", \"th\" and \"mmm\" in a mirror and watch your tongue, lips and teeth, then pinch your nose on \"mmm\""
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Have a family member trace your head and chest on a big sheet of paper",
+      "Draw in the lungs, voice box, tongue, lips, teeth and nose, checking a library book about the body",
+      "Write a label for each part"
+     ]
+    },
+    {
+     "name": "Give the door tour",
+     "do": [
+      "Hang the map on a door",
+      "Point to each part on the map and on your own body and name it for your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-4",
+   "name": "Rhyme Deck Game Night",
+   "summary": "In one afternoon the learner draws a deck of picture cards made of rhyming pairs, invents the rules for a matching game and hosts a family game night with it. The deck goes in the games cupboard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the rhyme deck",
+     "do": [
+      "Think up twelve pairs of words that rhyme, saying each pair aloud to check",
+      "Draw one picture card for each word",
+      "Test the pairs on a parent and swap out any that do not really rhyme"
+     ]
+    },
+    {
+     "name": "Host game night",
+     "do": [
+      "Decide the rules for a matching game and explain them",
+      "Play with your family, saying each pair aloud when you match it",
+      "Finish with a round where each player adds one more word that rhymes with their pair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-020-2",
+   "name": "Build a Voice Model",
+   "summary": "The learner builds a simple model of the voice from two strips of paper that buzz when air is blown between them, with their own breath as the lungs, and uses it to show how air makes the vocal folds vibrate and how the mouth shapes the buzz into speech. They demonstrate it to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out how the voice works",
+     "do": [
+      "Read about the lungs, the vocal folds and the mouth in a library book about the body",
+      "Hum with your fingers resting on your neck, then whisper, and note the difference",
+      "Sketch the path of the air from the lungs to the lips"
+     ]
+    },
+    {
+     "name": "Build and test the model",
+     "do": [
+      "Hold two strips of paper side by side, close together, and blow gently between them until they buzz",
+      "Pull the strips tighter and looser, and note what happens to the sound",
+      "Say \"ah\", \"ee\" and \"oo\" in a mirror and note how your tongue, lips and jaw change one buzz into three sounds"
+     ]
+    },
+    {
+     "name": "Demonstrate it",
+     "do": [
+      "Show the model to your family and explain which part stands for the vocal folds",
+      "Describe in your own words how air makes the folds vibrate and how the tongue, lips and jaw shape the sound"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 20,
+     "can_dos": [
+      "speech-language-pathology-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-020-3",
+   "name": "Syllable Sorting Showdown",
+   "summary": "In one afternoon the learner collects forty words from around the house, sorts them two ways, by first sound and by number of syllables, and builds a sorting board. They finish by clapping out the longest words in front of the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and sort",
+     "do": [
+      "Write forty words on slips of paper, including at least eight long ones",
+      "Sort the slips by first sound, listening for the sound and not the spelling",
+      "Sort them again by number of syllables onto a board with columns for one, two, three and four or more"
+     ]
+    },
+    {
+     "name": "Clap the long words",
+     "do": [
+      "Ask a parent to check both sorts and fix any slips that are in the wrong place",
+      "Clap the syllables of your eight longest words in front of the family",
+      "Let each family member hand you a new long word to clap and sort"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 20,
+     "can_dos": [
+      "speech-language-pathology-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-020-4",
+   "name": "Speech, Language, Hearing Explainer",
+   "summary": "The learner learns the difference between speech, language and hearing, and makes a three-panel explainer with one example of a difficulty for each. They teach it to the family, making clear it is for understanding and not for deciding what anyone has.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read about the three",
+     "do": [
+      "Find a library book or a plain-language health guide about speech, language and hearing",
+      "Write one sentence each for speech, language and hearing in your own words",
+      "Note one example of a difficulty with each"
+     ]
+    },
+    {
+     "name": "Make the three panels",
+     "do": [
+      "Fold a large sheet into three panels and give each one a title and a drawing",
+      "Add the example difficulty to each panel in respectful words",
+      "Add a line saying only a trained professional works out what a person needs"
+     ]
+    },
+    {
+     "name": "Teach the family",
+     "do": [
+      "Explain the three panels to your family without reading them out",
+      "Answer their questions, and say so when you do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 20,
+     "can_dos": [
+      "speech-language-pathology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-020-5",
+   "name": "Kind Listener Campaign",
+   "summary": "The learner finds out why finishing someone's words or teasing a person who stutters hurts, and what a good listener does instead. They turn it into a short talk and a poster and present it to a real group, such as a club, a team or a class, with the leader's permission.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out what helps",
+     "do": [
+      "Read or watch, with a parent, what people who stutter say about how they like to be listened to",
+      "List what hurts: finishing words, hurrying, looking away and teasing",
+      "List what helps: waiting, keeping normal eye contact and listening to what is said, not how"
+     ]
+    },
+    {
+     "name": "Make the poster and talk",
+     "do": [
+      "Make a poster with three things a kind listener does",
+      "Plan a two-minute talk that names no real person and points at no one",
+      "Practice it on your family and ask what was unclear"
+     ]
+    },
+    {
+     "name": "Present to a group",
+     "do": [
+      "Ask the leader of a club, team or class for a few minutes to present",
+      "Give the talk and explain why finishing words and teasing are unkind and what to do instead",
+      "Leave the poster with the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 20,
+     "can_dos": [
+      "speech-language-pathology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-000-6",
+   "name": "Point, Show, Ask Picture Shop",
+   "summary": "Run a pretend toy shop where customers ask with a picture, a face or their hands instead of words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the shop",
+     "do": [
+      "Put out five big toys",
+      "Draw or print a hand-sized card for each, with no small pieces"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Hand your shopkeeper a card and wait",
+      "Let them give you the toy",
+      "Swap places and ask with a pointing hand or a nod"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say three ways people can share an idea without talking",
+      "Show how you waited until the customer finished"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 0,
+     "can_dos": [
+      "speech-language-pathology-00-head-1",
+      "speech-language-pathology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-6",
+   "name": "Sound Box Push",
+   "summary": "Push one big block for every sound you hear in a short word until you can do ten words by ear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw three large boxes in a row on paper",
+      "Use blocks too big to fit in a mouth",
+      "Have a grown-up say the words and never show the spelling"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Say \"sun\" slowly",
+      "Push a block as you hear /s/, /u/ and /n/",
+      "Slide a finger under the boxes and say it whole again"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Try your name's first sound, then map, fish and shoe",
+      "Notice that \"sh\" is one sound even though it has two letters",
+      "Do three words a day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-010-7",
+   "name": "Back-to-Back Block Tower",
+   "summary": "Tell a partner how to build a tower they cannot see, and fix the message each time it goes wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Sit back to back with the same six blocks each",
+      "Build your own tower and keep it hidden"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Give one step and ask \"What did you hear?\"",
+      "If it did not work, change your words, slow down or draw it instead of only getting louder"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Turn around and compare",
+      "Name the message that needed fixing and what helped",
+      "Trade jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 10,
+     "can_dos": [
+      "speech-language-pathology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speech-language-pathology-020-6",
+   "name": "Buzzing Pairs Sound Chart",
+   "summary": "Discover which speech sounds use the vocal folds and chart the pairs that differ only by that buzz.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Feel",
+     "do": [
+      "Rest two fingers lightly on the front of your throat",
+      "Say a long \"sss\" and then \"zzz\"",
+      "Notice which one buzzes and where your tongue stays"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Test /p/ and /b/, /t/ and /d/, /k/ and /g/, /f/ and /v/",
+      "Write the place they are made, such as both lips, and mark buzz or no buzz",
+      "Say only the sound, without adding \"uh\""
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Explain air, vocal folds and mouth shape to an adult",
+      "Have them give you six words to sort by a buzzing or quiet first sound"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speech-language-pathology",
+     "rung": 20,
+     "can_dos": [
+      "speech-language-pathology-20-head-2",
+      "speech-language-pathology-20-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

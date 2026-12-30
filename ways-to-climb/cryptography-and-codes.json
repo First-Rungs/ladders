@@ -1,0 +1,521 @@
+{
+ "ladder": "cryptography-and-codes",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cryptography-and-codes-bits-and-packets-4",
+   "name": "Shift Code Break-In",
+   "summary": "The codebreaker solves a shift cipher without being given the key.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and break",
+     "do": [
+      "Encode a line by hand",
+      "Try each shift",
+      "Look for short common words"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show someone the trick",
+      "Make them one to solve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "signals-and-shifts",
+     "can_dos": [
+      "cryptography-and-codes-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "flags-lights-and-codes",
+     "can_dos": [
+      "morse-code-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-bits-and-packets-5",
+   "name": "The Locked Box Talk",
+   "summary": "The learner uses a box and a postcard to explain private messages.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Show and explain",
+     "do": [
+      "Send a postcard through many hands",
+      "Then a locked box",
+      "Say what a password or address could be used for"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Make three family rules",
+      "Test them on a pretend message"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-heart-1",
+      "cryptography-and-codes-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-secret-alphabets-1",
+   "name": "Secret Kindness Mail",
+   "summary": "The learner learns the pigpen secret alphabet and uses it for good: a week of kind secret notes delivered to people at home and next door, each with a key card so the reader can work it out. Replies come back in cipher and stay private, though a parent can always read them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the secret alphabet",
+     "do": [
+      "A parent can always read any note, and you never have to keep a secret from them.",
+      "Draw the pigpen grids and fit all 26 letters into them",
+      "Write your own name and three short words in pigpen, then read them back the next day",
+      "Make four small key cards that show the grids clearly"
+     ]
+    },
+    {
+     "name": "Write and deliver",
+     "do": [
+      "Choose four people, at home or a neighbor your parent agrees to, and think of one true kind thing about each",
+      "Write each kind message in pigpen and decode it yourself to check for mistakes",
+      "With a parent beside you for any neighbor, deliver each note with a key card and an invitation to write back in cipher"
+     ]
+    },
+    {
+     "name": "Read replies and keep the promise",
+     "do": [
+      "Decode any reply you get, in front of a parent, without the key card if you can",
+      "Keep each reply private from everyone but a parent, unless the writer says you may share it",
+      "Tell a parent the two rules of a good code user: keep a friend's message private from everyone but a parent, and never use a code to hide something that could hurt someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "secret-alphabets",
+     "can_dos": [
+      "cryptography-and-codes-1-hands-1",
+      "cryptography-and-codes-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-secret-alphabets-2",
+   "name": "Invent a Cipher by Sundown",
+   "summary": "In one afternoon, the learner invents a brand-new cipher rule, tests it, and makes a key card good enough that a friend or sibling can read a message with it and no other help. The afternoon ends when the friend reads the message out loud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent and test the rule",
+     "do": [
+      "Warm up by writing one word in a letter-to-number cipher and one in a symbol alphabet",
+      "Invent your own rule that changes every letter, such as your own symbols, a mixed-up alphabet or number pairs",
+      "Check that no two letters turn into the same thing, so a message can only be read one way",
+      "Write a ten-word message with your rule and decode it yourself to find mistakes"
+     ]
+    },
+    {
+     "name": "Make the key card and prove it",
+     "do": [
+      "Make a neat key card that shows the whole rule, with one worked example",
+      "Give a friend or sibling the key card and a new secret message, and say nothing while they work",
+      "Fix the key card wherever they got stuck, then give them a second message to read out loud",
+      "Read a reply they write back to you with your own cipher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "secret-alphabets",
+     "can_dos": [
+      "cryptography-and-codes-1-hands-2",
+      "cryptography-and-codes-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-secret-alphabets-3",
+   "name": "Code or Cipher Card Game",
+   "summary": "The learner learns the real difference between a code, which swaps whole words or signals, and a cipher, which changes letters by a rule. They collect examples from home and the neighborhood, turn them into a sorting card game, and teach the family to play.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the examples",
+     "do": [
+      "Learn the two meanings and say each one in your own words",
+      "Go on a walk with a grown-up beside you, staying on the sidewalk, and collect codes: signals and signs where one thing stands for a whole idea, like a traffic light or a referee's whistle",
+      "Collect ciphers from puzzle books or library books, where each letter is changed by a rule",
+      "Make up two family code words that each stand for a whole message, like a word that means time to go"
+     ]
+    },
+    {
+     "name": "Make the card game",
+     "do": [
+      "Put at least sixteen examples on cards, one on each, with half codes and half ciphers",
+      "Write the answer and the reason on the back of each card",
+      "Write the rules of the game on one card"
+     ]
+    },
+    {
+     "name": "Teach and referee",
+     "do": [
+      "Explain code and cipher to the family with one example of each",
+      "Run the game and judge each answer, giving the reason when someone gets one wrong",
+      "Sort four new examples a parent makes up on the spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "secret-alphabets",
+     "can_dos": [
+      "cryptography-and-codes-1-head-1"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "flags-lights-and-codes",
+     "can_dos": [
+      "morse-code-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-signals-and-shifts-1",
+   "name": "Build a Cipher Wheel",
+   "summary": "The learner builds a working cipher wheel from two card circles and a paper fastener, then uses it to lock and unlock messages with a shift cipher. They finish by showing how it works and how many different shifts the alphabet allows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the wheel",
+     "do": [
+      "Cut one large and one smaller circle from card and divide each rim into 26 equal spaces",
+      "Write the alphabet around both rims, in order, one letter in each space",
+      "Join the circles through the middle with a paper fastener so the small one turns"
+     ]
+    },
+    {
+     "name": "Lock and unlock messages",
+     "do": [
+      "Turn the wheel to a shift of three and encrypt a short message, then decrypt it to check",
+      "Swap messages with a family member, telling them only the shift number",
+      "Turn the wheel through every position and count the shifts that change a message, and say why a shift of 26 changes nothing"
+     ]
+    },
+    {
+     "name": "Demonstrate it",
+     "do": [
+      "Show someone how a shift cipher works using the wheel",
+      "Encrypt a word they choose with a shift they choose while they watch",
+      "Explain how many different shifts there are for the English alphabet and what that means for someone trying to break it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "signals-and-shifts",
+     "can_dos": [
+      "cryptography-and-codes-2-hands-2",
+      "cryptography-and-codes-2-head-1"
+     ]
+    },
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "secret-alphabets",
+     "can_dos": [
+      "cryptography-and-codes-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-signals-and-shifts-2",
+   "name": "Morse Partners Light Test",
+   "summary": "The learner and a partner practice Morse code a little every day until they can pass a real test: a short message sent by flashlight across the yard or a long room at home at dusk, and a reply sent back, with no mistakes either way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it by sound",
+     "do": [
+      "Copy a Morse chart from a library book and learn the letters in small groups, saying dit and dah out loud",
+      "Tap or whistle your name and have your partner write down what they hear",
+      "Agree with your partner how long a dit, a dah, and the gaps between letters and words will be"
+     ]
+    },
+    {
+     "name": "Practice as partners",
+     "do": [
+      "Practice for ten minutes a day for a week, taking turns to send and to receive",
+      "Keep a practice sheet of letters sent, letters read correctly, and which letters get mixed up",
+      "Work on the mixed-up letters together until neither of you misses them"
+     ]
+    },
+    {
+     "name": "Pass the light test",
+     "do": [
+      "Switch from sound to a flashlight and practice across a room, never shining the light into anyone's eyes",
+      "At dusk, stand at opposite ends of your yard or a long room at home with a parent nearby and send a message of four or five words",
+      "Receive your partner's reply and write it down",
+      "Repeat with new messages until both of you send and read one with no mistakes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "signals-and-shifts",
+     "can_dos": [
+      "cryptography-and-codes-2-hands-1",
+      "cryptography-and-codes-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "first-signals",
+     "can_dos": [
+      "morse-code-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "flags-lights-and-codes",
+     "can_dos": [
+      "morse-code-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-signals-and-shifts-3",
+   "name": "Crack the Shift Treasure Hunt",
+   "summary": "A family member lays a trail of clues around the home, each locked with a shift cipher and no shift number given, ending at a hidden thank-you note. The learner breaks every clue by trying each shift until words appear, then builds a hunt of their own for the family to crack.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the trail",
+     "do": [
+      "Write five short clues that lead from one hiding place to the next",
+      "Encrypt each clue with a different shift, using a cipher wheel or a table, and keep the shifts secret",
+      "Hide the clues around the home or yard, with a short handwritten note at the end of the trail"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Crack the trail",
+     "do": [
+      "Take the first word of a clue and try shift one, shift two, and onward, writing each try in a table",
+      "Stop when a real word appears, then use that shift to decrypt the whole clue",
+      "Follow all five clues to the note at the end, keeping your tables as proof",
+      "Say the most tries you could ever need for one clue, and why"
+     ]
+    },
+    {
+     "name": "Build your own hunt",
+     "do": [
+      "Write and encrypt four clues of your own, each with a different shift",
+      "Decrypt each one yourself to check it before hiding it",
+      "Run the hunt for the family and show them how to break a clue by trying every shift"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "signals-and-shifts",
+     "can_dos": [
+      "cryptography-and-codes-2-hands-2",
+      "cryptography-and-codes-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-bits-and-packets-1",
+   "name": "Binary Dot Cards",
+   "summary": "The learner makes five binary dot cards (1, 2, 4, 8 and 16 dots), uses them to count from 0 to 31 by flipping cards, and then encodes their name as binary letters. A finished set of cards and a binary name strip are the proof.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw five cards with 1, 2, 4, 8 and 16 dots on the front and blank backs",
+      "Line them up with the most dots on the left"
+     ]
+    },
+    {
+     "name": "Count in binary",
+     "do": [
+      "Flip cards face up or down to show every number from 0 to 31, writing each as ones and zeros",
+      "Explain why 31 is the biggest number five cards can show"
+     ]
+    },
+    {
+     "name": "Encode and explain",
+     "do": [
+      "Number the letters A as 1 to Z as 26 and write your name in five-bit binary",
+      "Decode a binary name a family member writes for you",
+      "Explain how a computer can store a letter, a color in a picture or a sound as numbers made of bits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-head-1",
+      "cryptography-and-codes-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "computer-science",
+     "rung": 20,
+     "can_dos": [
+      "computer-science-20-head-1",
+      "computer-science-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-bits-and-packets-2",
+   "name": "Paper Packet Relay",
+   "summary": "The learner runs a paper packet game for younger children in a class or club, with the group's lead adult present: a message is cut into numbered packets that travel by different routes around the room and get rebuilt at the other end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the game",
+     "do": [
+      "Write a short message and cut it into numbered paper packets, each with a to and from address",
+      "Draw three different routes across the room the packets can take",
+      "Test the game at home and fix anything confusing"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Offer the game to the lead adult of a class or club and run it while they are in the room",
+      "Send the packets by different routes, then rebuild the message in number order",
+      "Lose one packet on purpose and show how the receiver asks for it again"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to the group how a real message crosses the internet in small packets that may take different routes",
+      "Ask the lead adult for one thing to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-head-2"
+     ]
+    },
+    {
+     "ladder": "computer-science",
+     "rung": 20,
+     "can_dos": [
+      "computer-science-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cryptography-and-codes-bits-and-packets-3",
+   "name": "A Week of Binary Notes",
+   "summary": "For a week or two the learner trades a short note in binary letters or a shift cipher with a family member every day, and writes a family rule card about what never goes in any message, coded or not.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Pick binary letters or a shift cipher and agree it with a family member",
+      "Make a pocket key card"
+     ]
+    },
+    {
+     "name": "Trade every day",
+     "do": [
+      "Write and leave one coded note a day and decode the one you get",
+      "Keep a list of the mistakes you made and fix them"
+     ]
+    },
+    {
+     "name": "Make the rule card",
+     "do": [
+      "List what never goes in any message or post, such as passwords, a home address or where you will be",
+      "Explain to the family why a code does not make it safe to send those",
+      "Decode the last note of the week with no key card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "bits-and-packets",
+     "can_dos": [
+      "cryptography-and-codes-3-hands-1",
+      "cryptography-and-codes-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "computer-science",
+     "rung": 20,
+     "can_dos": [
+      "computer-science-20-hands-1",
+      "computer-science-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "cryptography-and-codes",
+     "rung": "secret-alphabets",
+     "can_dos": [
+      "cryptography-and-codes-1-hands-1",
+      "cryptography-and-codes-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "morse-code",
+     "rung": "flags-lights-and-codes",
+     "can_dos": [
+      "morse-code-3-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

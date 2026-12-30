@@ -3,7 +3,7 @@ name: Folk and Social Dance
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: folk-and-social-dance
 summary: >
   Dancing with other people in community traditions: keeping time to music in
@@ -33,7 +33,11 @@ scope: >
   technique in a main style, solo choreography and dance training logs belong
   to the Dance field ladder above this one. Ceremonial dances are learned only
   where their communities invite it. Music performance and calling as a paid
-  profession are separate ladders.
+  profession are separate ladders. Studying cultures and communities beyond
+  their dances belongs to the Cultural Studies field ladder; this ladder feeds
+  it but does not count toward a rung there, because its rung 4 meets that
+  ladder's respect for traditions but not its sources, interviews and
+  research.
 rungs:
   - slug: beat-and-circle
     name: Beat and Circle
@@ -54,7 +58,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [dance]
+  feeds: [dance, cultural-studies]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

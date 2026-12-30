@@ -1,0 +1,300 @@
+{
+ "ladder": "planning-an-event",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-planning-an-event-party-helper-1",
+   "name": "The Party List Poster",
+   "summary": "For a real family gathering that is coming up, the learner makes a big picture list of what is needed and ticks each thing off as it gets ready. At the end there is a finished poster with every box ticked, and a child who can say what the gathering is for and who is coming.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out about the gathering",
+     "do": [
+      "Ask a grown-up what the gathering is for, such as a birthday or a visit from family",
+      "Ask who is coming and count the guests on your fingers or with marks on paper",
+      "Tell someone else in the family what the gathering is for and who is coming"
+     ]
+    },
+    {
+     "name": "Make the list poster",
+     "do": [
+      "With a grown-up, think of the things the gathering needs, such as cups, plates, chairs and a game",
+      "Draw or write each thing on a big sheet of paper with an empty box beside it",
+      "Hang the poster where the family will see it"
+     ]
+    },
+    {
+     "name": "Tick it off and show it",
+     "do": [
+      "Each time something is ready, check it with your own eyes and tick its box",
+      "On the day, look for any empty boxes and tell a grown-up what is still missing",
+      "Show the finished poster to a grown-up and say what the gathering was for and who came"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "party-helper",
+     "can_dos": [
+      "planning-an-event-1-head-1",
+      "planning-an-event-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-party-helper-3",
+   "name": "Door Greeter in Training",
+   "summary": "The learner practices a warm welcome and a real thank-you at home, then is the door greeter at three gatherings in a row. At the end the learner can welcome a guest and thank a helper without being reminded.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Always have a grown-up beside you at the door, let them open it, and stay inside.",
+      "Practice a welcome with a family member playing the guest: look up, smile, say hello and their name",
+      "Practice showing the guest where to put a coat and where to sit",
+      "Practice a thank-you that says what the person did, such as thank you for bringing the cake"
+     ]
+    },
+    {
+     "name": "Greet at three gatherings",
+     "do": [
+      "Before each gathering, ask a grown-up what it is for and who is coming",
+      "Stand near the door and welcome each guest as they arrive",
+      "After each one, tell a grown-up which welcome went well and which was hard"
+     ]
+    },
+    {
+     "name": "Thank the helpers",
+     "do": [
+      "At the last gathering, find two people who helped and thank each one for what they did",
+      "Draw or write one thank-you card for a helper and hand it over yourself",
+      "Welcome one guest while a grown-up watches without reminding you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "party-helper",
+     "can_dos": [
+      "planning-an-event-1-heart-1",
+      "planning-an-event-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-event-team-1",
+   "name": "Backwards Countdown Wall",
+   "summary": "For a real family event coming up, such as a cousins' day or a grandparent's visit, the learner starts from the day and works backwards to set a date for every task, then posts the countdown on a wall and checks each helper is on track. At the end the event happens on time and the wall shows every task done.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Work backwards",
+     "do": [
+      "Write the event day at the right-hand end of a long strip of paper",
+      "List every task and how long each takes, then place each one back from the day so it finishes in time",
+      "Mark the tasks that must happen before others can start"
+     ]
+    },
+    {
+     "name": "Share the jobs",
+     "do": [
+      "Agree with the family who does each task and write their name on it",
+      "Check in with each helper once a week and move any task that is slipping"
+     ]
+    },
+    {
+     "name": "Show the wall",
+     "do": [
+      "After the event, show a parent or mentor the wall and which tasks finished on time",
+      "Explain how working back from the day set each date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "event-team",
+     "can_dos": [
+      "planning-an-event-3-head-1",
+      "planning-an-event-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-event-team-3",
+   "name": "Run Sheet on the Day",
+   "summary": "The learner writes the run sheet for a family party, with times, jobs and who does each, and then runs the day from it while a parent watches. The parent signs off once the learner has kept the day on track and fixed a problem calmly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the run sheet",
+     "do": [
+      "List every moment of the day from setup to tidy-up with a time for each",
+      "Put one name beside each job and give everyone their lines"
+     ]
+    },
+    {
+     "name": "Walk it through",
+     "do": [
+      "Read the run sheet aloud to the family the day before and fix anything that clashes",
+      "Decide what you will do if one thing runs late or someone is missing"
+     ]
+    },
+    {
+     "name": "Run the day",
+     "do": [
+      "Keep the run sheet in your hand and tick each line as it happens",
+      "When something goes wrong, take a breath, choose a fix, and ask the parent for help if you need it",
+      "Afterwards, show the parent the ticked sheet and tell them what you fixed and how"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "event-team",
+     "can_dos": [
+      "planning-an-event-3-hands-2",
+      "planning-an-event-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-event-team-4",
+   "name": "Family Night Crew Lead",
+   "summary": "For a season the learner leads the family's weekly game or film night: shares out the setup and tidy jobs among siblings, checks everyone is ready and sorts out the small problems that come up. By the end the night runs without a parent stepping in.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Share out the jobs",
+     "do": [
+      "List the jobs a family night needs, such as choosing, snacks, setup and tidy",
+      "Give each sibling a job and swap them round each week"
+     ]
+    },
+    {
+     "name": "Lead each week",
+     "do": [
+      "Check with each helper the day before that their job is on track",
+      "When something goes wrong, stay calm, choose a fix, and ask a parent if you cannot solve it",
+      "Write one line each week about what went well"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After the season, show a parent or mentor your weekly lines",
+      "Tell them about one problem you solved on the night and how"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "event-team",
+     "can_dos": [
+      "planning-an-event-3-hands-1",
+      "planning-an-event-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-event-team-5",
+   "name": "Behind the Scenes at a Fair",
+   "summary": "The family visits a community fair, market or school event while it is being set up and the learner, with the organizers' OK, asks how they planned it backwards from the day and how the run sheet works. The learner comes home with a copy of how the day was planned and a timeline of their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange the visit",
+     "do": [
+      "Ask the organizers of a local community event whether your family may watch part of the setup",
+      "Agree where you may stand and how long you may stay"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch and ask",
+     "do": [
+      "Watch the setup from where the organizers say and note what happens first, next and last",
+      "Ask an organizer, with your parent beside you, how far ahead they started and what their run sheet looks like"
+     ]
+    },
+    {
+     "name": "Draw the timeline",
+     "do": [
+      "At home, draw the event's timeline working back from the day",
+      "Show a parent or mentor the timeline and explain which tasks had to come first and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "event-team",
+     "can_dos": [
+      "planning-an-event-3-head-1",
+      "planning-an-event-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-planning-an-event-party-helper-4",
+   "name": "Cups for Every Chair",
+   "summary": "Set a party table so every guest has one chair, one cup and one napkin, with a picture list to prove it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Put one paper face or toy on a chair for each guest",
+      "Say who each one is",
+      "Tell what the party is for"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Draw a cup, napkin and plate",
+      "Let a grown-up write the numbers",
+      "Lay out one of each at every chair"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Walk round and touch each place",
+      "Tick the picture when all have one",
+      "Fetch what is missing"
+     ]
+    },
+    {
+     "name": "Tidy",
+     "do": [
+      "After the party, stack the cups and carry napkins to the trash",
+      "Stand back with your hands clear while a grown-up folds each chair, then help them carry a light one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "planning-an-event",
+     "rung": "party-helper",
+     "can_dos": [
+      "planning-an-event-1-hands-1",
+      "planning-an-event-1-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

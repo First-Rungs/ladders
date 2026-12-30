@@ -44,10 +44,7 @@ safety:
 - can_do: rc-aircraft-building-5-hands-1
   why: The first flight of a scratch-built model is made by an experienced pilot, or by the learner only after a club solo sign-off (RC Airplane Flying, Solo Pilot), at a field where model flying is allowed.
   tier: gate
-credentials:
-- credential: Model Design and Building merit badge (related, not equivalent)
-  issuer: Scouting America
-  url: https://www.scouting.org/merit-badges/model-design-and-building/
+credentials: []
 ways_to_learn:
 - kind: website
   title: Outerzone (free archive of model aircraft plans)
@@ -96,5 +93,4 @@ Starts cutting without a parts list; buys a power system without checking curren
 Connector soldering follows the Soldering skill and the Electronics rung 20 gate: no pack connected to the leads being soldered, ventilation, eye protection, iron in its stand, hands washed after. Polarity is measured before any pack is plugged in. Watt meter tests are short, with the model restrained and everyone behind the propeller arc. A scratch-built model's first flight is made by an experienced pilot or a learner with a club solo sign-off.
 
 ## Credentials
-
-The Scouting America Model Design and Building merit badge is related: it covers tool safety and planning and building a model to scaled plans. Its listed model types do not name flying aircraft, so whether this airplane can serve as the badge's model is for the counselor to decide. It is not an equivalent of this rung.
+None at this rung.

@@ -1,0 +1,137 @@
+{
+ "ladder": "string-orchestra",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-string-orchestra-instrument-and-bow-5",
+   "name": "Straight Bow Mirror",
+   "summary": "The player uses a mirror to keep the bow in one clear path.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look and play",
+     "do": [
+      "Check hand and path as the teacher showed",
+      "Do ten slow strokes on each string"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Record it",
+      "Name which string sounds steadiest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "string-orchestra",
+     "rung": "instrument-and-bow",
+     "can_dos": [
+      "string-orchestra-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-string-orchestra-in-the-section-6",
+   "name": "Beat Patterns in the Mirror",
+   "summary": "Conduct a recording in two, three and four until a watching player can tell the meter, the dynamic and the cut-off with the sound off.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Draw the two, three and four patterns",
+      "Find each downbeat and the last upbeat",
+      "Practice the breath that comes before beat one"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Make small motions for soft and larger for loud",
+      "Change speed by the bounce and not by flapping",
+      "Close the hand for the cut-off"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Record yourself without sound",
+      "Have a string player write meter and dynamics",
+      "Redo any they misread"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Conduct eight bars for one or two players",
+      "Stop them together",
+      "Tell the teacher what a player needs to see before an entrance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "string-orchestra",
+     "rung": "in-the-section",
+     "can_dos": [
+      "string-orchestra-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-string-orchestra-in-the-section-7",
+   "name": "Bow Map for a Viola Line",
+   "summary": "Mark one page of your part with bow direction, place, length and rests so exactly that your stand partner could play it with you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Copy",
+     "do": [
+      "Get the section leader's bowings",
+      "Pencil down-bow and up-bow signs",
+      "Add L, M or U for lower, middle or upper half"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Number long rests",
+      "Write a cue from another section before each entrance",
+      "Circle page turns for the inside player"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Play it with a partner or recording",
+      "Watch the tips and not your fingers",
+      "Note where one bow runs out first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the leader ask for bar numbers at random",
+      "Start there with the right bow",
+      "Erase any mark that no longer helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "string-orchestra",
+     "rung": "in-the-section",
+     "can_dos": [
+      "string-orchestra-4-hands-1",
+      "string-orchestra-4-hands-2",
+      "string-orchestra-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ladder": "cooking-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cooking-basics-first-recipe-3",
+   "name": "Scrub Song Ready Routine",
+   "summary": "The learner learns the three get-ready steps every cook does, makes a picture chart for the kitchen wall, and shows an adult the whole routine with no reminders. From then on the learner gets ready on their own before every kitchen job.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the get-ready steps",
+     "do": [
+      "Practice tying back long hair or putting on a headband, and rolling sleeves above the elbows",
+      "Pick a short song to hum and scrub your hands with soap for the whole song: palms, backs, between fingers and thumbs",
+      "Rinse, then dry on a clean towel, and say why a dirty towel would undo the wash"
+     ]
+    },
+    {
+     "name": "Make the picture chart",
+     "do": [
+      "Draw one picture for each step: hair, sleeves, wash, dry",
+      "Write or copy one word under each picture",
+      "Hang the chart near the kitchen sink where you can see it"
+     ]
+    },
+    {
+     "name": "Show it with no reminders",
+     "do": [
+      "Do the full routine before three real kitchen jobs, like rinsing fruit or setting out snacks",
+      "On the third time, do every step with no reminders while an adult watches",
+      "Teach the routine to someone in the family, then get ready on your own before every kitchen job from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cooking-basics",
+     "rung": "first-recipe",
+     "can_dos": [
+      "cooking-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cooking-basics-first-recipe-6",
+   "name": "Mash, Stir and Dip",
+   "summary": "Mash a soft banana with your grown-up, stir it into yogurt and share the dip you made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Check for a milk or fruit allergy",
+      "Tie back hair",
+      "Wash hands together while you hum",
+      "Set a bowl on a damp cloth and stay beside your child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Mash",
+     "do": [
+      "Peel the banana",
+      "Squash it with a fork or masher",
+      "Say \"smooth\" or \"lumpy\""
+     ]
+    },
+    {
+     "name": "Stir",
+     "do": [
+      "Spoon in the yogurt",
+      "Stir slowly round and round",
+      "Dip in soft fruit your grown-up has cut small"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give someone a taste",
+      "Say one thing about it",
+      "Carry your cup to the sink and wipe the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cooking-basics",
+     "rung": "first-recipe",
+     "can_dos": [
+      "cooking-basics-1-hands-2",
+      "cooking-basics-1-hands-1",
+      "cooking-basics-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "ladder": "bread-baking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bread-baking-first-loaf-6",
+   "name": "Mix Until the Flour Vanishes",
+   "summary": "Bake three small pans of the same soda bread batter, stirred for different counts, and learn what just mixed looks like.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set out three bowls",
+     "do": [
+      "Divide one measured recipe evenly",
+      "Heat the oven with an adult and line three small pans"
+     ]
+    },
+    {
+     "name": "Stir by count",
+     "do": [
+      "Give one bowl 15 turns, one 30 and one 100",
+      "Stop at once and photograph the batter"
+     ]
+    },
+    {
+     "name": "Bake and cut",
+     "do": [
+      "Let the adult load and unload",
+      "Wash hands, bowls and bench while they bake and cool before slicing"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look for tunnels, height and dry flour",
+      "Write which count you will use and have a taster choose without knowing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-hands-2",
+      "bread-baking-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bread-baking-first-loaf-7",
+   "name": "Sunday Banana Loaf Setup",
+   "summary": "Set up and clear the family's banana bread each week until an adult has nothing left to find, wash or measure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read it through",
+     "do": [
+      "Follow the recipe with an adult from top to bottom",
+      "Put each ingredient and tool on the bench in the order it is used"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Spoon flour into the cup and level it, or read the scale to the number asked",
+      "Move each item to the left once it is in"
+     ]
+    },
+    {
+     "name": "Mix and pan",
+     "do": [
+      "Mash, stir and scrape the bowl clean",
+      "Tap the pan and let the adult take over at the oven"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Wash bowls and hands, wipe the flour with a damp cloth and put everything away",
+      "Pass when an adult finds nothing left on three bakes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-head-2",
+      "bread-baking-1-hands-1",
+      "bread-baking-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bread-baking-first-loaf-8",
+   "name": "Cocoa Handprint Flour Chase",
+   "summary": "You tint flour with cocoa, handle it like a baker, and find every place in the kitchen it traveled.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess first",
+     "do": [
+      "Draw your bowl, bench, tap and one cupboard handle",
+      "Put a dot wherever you think flour will land"
+     ]
+    },
+    {
+     "name": "Make the trail",
+     "do": [
+      "Stir a spoon of cocoa into a cup of flour and press your hands in it",
+      "Pretend to bake for two minutes, touching the bowl, spoon and your sleeve"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Circle every brown smudge on your drawing with a grown-up",
+      "Say why raw flour can carry germs even though it looks clean, and keep fingers out of your mouth"
+     ]
+    },
+    {
+     "name": "Clean up",
+     "do": [
+      "Wash hands with soap for 20 seconds and wipe each circled place",
+      "Throw the brown flour away and show that a white cloth comes up clean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-head-1",
+      "bread-baking-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bread-baking-first-loaf-9",
+   "name": "The Recipe That Left Things Out",
+   "summary": "You hunt for the holes in three broken bread recipes and set out a full, ready bench for the one that works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the trouble",
+     "do": [
+      "Copy an easy banana bread recipe three times, using pictures for a new reader",
+      "Leave the eggs out of one list, the pan size off another and nothing off the third"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read it all",
+     "do": [
+      "Go from title to last line with a finger before touching anything",
+      "Match each thing in the steps to a thing in the list"
+     ]
+    },
+    {
+     "name": "Catch it",
+     "do": [
+      "Say what is missing and what would go wrong in the bowl",
+      "Mark the complete recipe with a star"
+     ]
+    },
+    {
+     "name": "Lay the bench",
+     "do": [
+      "Set out its ingredients left to right in the order they are used, with the tools behind",
+      "Have a grown-up read the steps while you point, and see that nobody has to go to a cupboard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bread-baking",
+     "rung": "first-loaf",
+     "can_dos": [
+      "bread-baking-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

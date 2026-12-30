@@ -1,0 +1,951 @@
+{
+ "ladder": "pixel-art",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-pixel-art-first-sprites-1",
+   "name": "Sticky Note Window Sprite",
+   "summary": "A learner plans a small character on a 16 by 16 paper grid, then builds it big on a window or wall with one sticky note per pixel. The sprite is done when someone across the room or out in the yard can say what it is.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Mark a 16 by 16 square on graph paper and count how few squares that really is",
+      "Draw a simple character or object by filling whole squares only, one color per square",
+      "Count how many sticky notes of each color you need, and shrink the plan if you do not have enough"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Ask a parent which window or wall you may use, and keep it all within reach from the floor",
+      "Stick the bottom row first, then build up row by row, following your plan",
+      "Keep the rows straight so the grid stays a grid"
+     ]
+    },
+    {
+     "name": "Test, fix and explain",
+     "do": [
+      "Ask someone who has not seen the plan to look from far away and say what it is",
+      "Move or swap notes wherever they were unsure, and test again with a new person",
+      "Explain to a parent or mentor why a pixel picture is a grid of single-color squares, and why each one matters on a small canvas"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-hands-1",
+      "pixel-art-1-head-1",
+      "pixel-art-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-first-sprites-2",
+   "name": "Guess My Sprite Night",
+   "summary": "The learner hosts a family game night where everyone draws tiny grid pictures against a timer and the others guess what they are. The learner then reworks their two worst-guessed sprites until the family gets them first time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "Draw or print a stack of blank 16 by 16 grids on paper",
+      "Write twenty prompt slips of simple things, such as a cat, a key, a mushroom or a rocket",
+      "Set the rules: whole squares only, three colored pencils, three minutes a round"
+     ]
+    },
+    {
+     "name": "Play the rounds",
+     "do": [
+      "Each player draws a slip in secret and fills in a grid before the timer ends",
+      "Hold each sprite up across the table and let everyone guess",
+      "Put aside every sprite nobody could guess, with a note of what people thought it was"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Redraw and retest",
+     "do": [
+      "Pick your own two sprites that were guessed worst and ask what people thought they were",
+      "Redraw each one, changing the outline shape first and the details second",
+      "Test the new versions on the family and keep changing them until they are guessed straight away",
+      "Show a parent or mentor the first try and the final try side by side and say what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-hands-1",
+      "pixel-art-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-first-sprites-3",
+   "name": "Pixel Hunt Around Town",
+   "summary": "A learner goes looking for pictures made of little squares out in the real world: tile mosaics, brick patterns, cross-stitch, knitted sweaters, scoreboards and dot signs. The hunt ends with a field notebook of finds and one of them copied onto a paper grid.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt in three places",
+     "do": [
+      "Look closely at a screen through a magnifying glass or a drop of water to see that the picture is made of tiny squares",
+      "Visit three places with a parent, such as a tiled building, a craft or fabric display and a sports ground with a scoreboard",
+      "Find at least six pictures or letters built from single-color squares or dots",
+      "Sketch each find in a notebook and note what the squares are made of"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Copy one and explain",
+     "do": [
+      "Choose your favorite find and count how many squares wide and tall it is",
+      "Copy it square by square onto graph paper",
+      "Find the smallest picture you saw and count how many squares it needed to be recognized",
+      "Show the family your notebook and explain why a small grid makes every single square count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-first-sprites-4",
+   "name": "A Sprite a Week",
+   "summary": "For one season a child draws one small sprite every week, all with the same four colors, and goes back each month to improve an old one. The season ends with a sheet of a dozen sprites that look like one matching set.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick the palette and theme",
+     "do": [
+      "Choose a theme for the season, such as garden creatures, kitchen tools or space",
+      "Choose four colors and test them side by side: squint, and swap any two that blur together",
+      "Decide whether you will work on graph paper or in a free pixel editor on a 16 by 16 canvas"
+     ]
+    },
+    {
+     "name": "Keep the weekly sprite",
+     "do": [
+      "Draw one new sprite each week using only your four colors",
+      "Look at it at its real small size, or from across the room, before you call it done",
+      "Once a month, choose your weakest sprite and redraw it until it reads clearly"
+     ]
+    },
+    {
+     "name": "Show the set",
+     "do": [
+      "Put all the season's sprites on one sheet, in rows",
+      "Ask someone to name each one without help, and mark any they miss",
+      "Show a parent or mentor one sprite before and after its redraw and explain your color choices"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-hands-1",
+      "pixel-art-1-hands-2",
+      "pixel-art-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-first-sprites-5",
+   "name": "Four Color Palette Trials",
+   "summary": "A learner takes one sprite and colors it five different ways, with only four colors each time, to learn which colors stand apart and which turn to mud. The best palette is chosen by testing each version at real size on real people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make five versions",
+     "do": [
+      "Draw one small character on graph paper first, then copy it into a free pixel editor on a 16 by 16 canvas",
+      "Color it five ways with four colors each, including one version where the colors are close together on purpose",
+      "Try one version made only of light and dark steps of a single color"
+     ]
+    },
+    {
+     "name": "Test at real size",
+     "do": [
+      "View all five at their real small size, not zoomed in, or print them small",
+      "Ask three people which version is easiest to read and which is hardest",
+      "Fix the best version wherever two colors still run together"
+     ]
+    },
+    {
+     "name": "Choose the clearest",
+     "do": [
+      "Line up the five versions from clearest to muddiest",
+      "Show a parent or mentor the clearest and the muddiest versions and explain what makes colors stand apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-hands-2",
+      "pixel-art-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-light-and-shading-1",
+   "name": "Morning and Evening Shadow Walk",
+   "summary": "A learner walks the same short route on a sunny morning and again late in the afternoon, sketching how one light in the sky decides the bright side and the shadow of everything. The two sets of sketches end up side by side with the sun's direction marked on each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Morning sketches",
+     "do": [
+      "With a grown-up beside you on both walks, and staying on the sidewalk, choose five simple objects on a short route near home, such as a post box, a round bush, a bollard, a bin and a tree trunk",
+      "Draw an arrow on each page for where the sunlight is coming from, without ever looking at the sun itself",
+      "Sketch each object in three tones: lit side, shadow side and the shadow on the ground"
+     ]
+    },
+    {
+     "name": "Evening sketches",
+     "do": [
+      "Walk the same route late in the afternoon and sketch the same five objects from the same spots",
+      "Mark the new light arrow and notice which side is bright now",
+      "Measure one shadow in footsteps at both times of day"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Lay the morning and evening pages side by side",
+      "Explain to a parent or mentor how one light source decides the lighter side and where the shadow falls",
+      "Turn one sketch into a small three-tone grid drawing on graph paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-head-1"
+     ]
+    },
+    {
+     "ladder": "astronomy",
+     "rung": 5,
+     "can_dos": [
+      "astronomy-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-light-and-shading-2",
+   "name": "One Sprite, Two Suns",
+   "summary": "A learner takes a flat sprite they have already made and shades it twice with a planned base color, shadow and highlight: once lit from the top left and once from the right. The two finished versions sit side by side with a small sun drawn where the light comes from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the light and the palette",
+     "do": [
+      "Choose a flat sprite you have already drawn, on paper or in a free pixel editor",
+      "For each main color, pick a darker shadow color and a lighter highlight color, and lay the three side by side to check they step evenly",
+      "Shine a desk lamp on a small toy or a ball of clay from the top left and note which parts are light and dark"
+     ]
+    },
+    {
+     "name": "Shade from the top left",
+     "do": [
+      "Draw a small sun in the top left corner as a reminder",
+      "Put highlight pixels on the edges facing the sun and shadow pixels on the edges facing away",
+      "Check every part of the sprite: is any shadow on the wrong side"
+     ]
+    },
+    {
+     "name": "Shade again from the right",
+     "do": [
+      "Start from a fresh copy of the flat sprite and move the lamp and the little sun to the right",
+      "Shade it again with the same three-step palette",
+      "Show both versions to a parent or mentor at real size and explain how the light direction changed each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-hands-1",
+      "pixel-art-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-light-and-shading-3",
+   "name": "Clean Line Check",
+   "summary": "A learner learns to spot and remove the stray doubled pixels that make outlines look lumpy, and to choose an outline on purpose. Three old sprites get a before-and-after sheet, each with a dark outline, a colored outline and no outline.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Spot and clean",
+     "do": [
+      "Draw a circle and a diagonal line on graph paper, one square at a time, and circle every place where the line is two squares thick at a corner",
+      "Open three of your old sprites in a free pixel editor and save a copy of each as the before version",
+      "Go round each outline pixel by pixel and remove the doubled corner pixels so the line is one pixel wide"
+     ]
+    },
+    {
+     "name": "Outline on purpose",
+     "do": [
+      "Make three versions of one cleaned sprite: a dark outline, an outline in a darker shade of each color, and no outline",
+      "View them at real size on a light background and a dark background",
+      "Choose the outline that suits this sprite and write one sentence saying why"
+     ]
+    },
+    {
+     "name": "Show before and after",
+     "do": [
+      "Put each sprite's before and after versions side by side on one sheet",
+      "Point out to a parent or mentor three doubled pixels you removed",
+      "Explain which outline you chose and what it does for the sprite"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-light-and-shading-4",
+   "name": "Technique Detective Weekend",
+   "summary": "In one weekend a child picks one piece of pixel art they admire, from a game the family already owns or a library book, and works out how it was done. The learner then uses one of its techniques on a completely different subject of their own and says where the idea came from.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Investigate the piece",
+     "do": [
+      "Choose one character or object from a game your family already owns or from a library book about pixel art",
+      "Look at it up close and count how many colors it uses",
+      "Work out where its light comes from by finding the highlights and the shadows",
+      "Write down one technique you can see, such as a colored outline, a three-step shade or a bright rim on one side"
+     ]
+    },
+    {
+     "name": "Use the technique yourself",
+     "do": [
+      "Pick a subject that is nothing like the piece you studied",
+      "Draw your own sprite from a blank grid, without tracing, using that one technique",
+      "Write the name of the game or artist you learned it from under your sprite"
+     ]
+    },
+    {
+     "name": "Report the case",
+     "do": [
+      "Show the family the piece you studied and your own sprite",
+      "Explain the technique and where you can see it in both",
+      "Explain the difference between learning a technique and copying someone's art"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-heart-1",
+      "pixel-art-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-light-and-shading-5",
+   "name": "Shaded Icons for a Group",
+   "summary": "A learner makes a matching set of six small shaded icons for a group that could really use them, such as a class, a team, a club or the family's own chore chart. The group receives the finished set, all lit from the same side with clean lines.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask and sketch",
+     "do": [
+      "Ask a group you belong to, with a parent's OK, whether they could use small icons for a chart, a newsletter or name tags",
+      "Write down the six things they need pictures of",
+      "Sketch each icon flat on a 16 by 16 grid and check with the group that each one is recognized"
+     ]
+    },
+    {
+     "name": "Shade and clean the set",
+     "do": [
+      "Choose one light direction for the whole set and a base, shadow and highlight for each color",
+      "Shade all six icons with the light on the same side",
+      "Clean every outline of stray doubled pixels and use the same outline style on all six"
+     ]
+    },
+    {
+     "name": "Deliver the set",
+     "do": [
+      "Look at all six together at real size and fix any that do not match the others",
+      "Hand over the icons as prints or files, and let a parent decide whether the group may post them online",
+      "Show a parent or mentor the set in use and point out the light direction on each icon"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-hands-1",
+      "pixel-art-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-1",
+   "name": "Flip-Book Walk Cycle",
+   "summary": "A learner draws a four-frame walk for a small character on paper grid squares, staples them into a flip-book, then rebuilds the same walk in a free pixel editor using onion skin. At the end there is a flip-book and a looping walk that matches it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the poses",
+     "do": [
+      "Watch someone in the family walk slowly and notice where the feet and arms are at each step",
+      "Draw four 16 by 16 grid frames: contact, down, passing and up, one color per square",
+      "Staple the frames in order and flip them, then redraw the frame that jumps"
+     ]
+    },
+    {
+     "name": "Rebuild with onion skin",
+     "do": [
+      "Copy frame one into a free pixel editor and turn on onion skin so the last frame shows faintly",
+      "Place each new frame against the faint one so the body moves only a pixel or two",
+      "Play the loop and fix any frame where the character seems to slide or jump"
+     ]
+    },
+    {
+     "name": "Show the loop",
+     "do": [
+      "Play the flip-book and the editor loop side by side for a parent or mentor",
+      "Explain how four still frames shown in a loop make a walk, and what changes if you add or remove a frame"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-head-1",
+      "pixel-art-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-2",
+   "name": "Loop of the Week",
+   "summary": "For a few weeks a child makes one short looping animation each week, such as a blink, an idle bounce or a flag in the wind, and always finishes it on a second day. The weeks end with a row of finished loops that play side by side.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the weeks",
+     "do": [
+      "List five small loops to try, from easiest to hardest, such as a blink, a bounce, a wave, a flame and a walk",
+      "Agree with a parent two short screen sessions a week and keep screens away from meals and bedtime"
+     ]
+    },
+    {
+     "name": "Make each loop",
+     "do": [
+      "Start the week's loop in the first session and save it with the date in its name",
+      "Come back on a different day, look at it fresh and finish it",
+      "Use onion skin on every frame so each one lines up with the last"
+     ]
+    },
+    {
+     "name": "Play the set",
+     "do": [
+      "Lay all the finished loops out so they play together",
+      "Show a parent or mentor one loop you nearly gave up on and how you finished it on the later day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-hands-1",
+      "pixel-art-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-3",
+   "name": "Heavy Landing Timing Test",
+   "summary": "A learner animates one jump, then makes three versions where only the timing changes: every frame equal, the landing held, and the top of the jump held. A mentor watches all three and checks the learner can make a jump feel heavy or light on purpose.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Animate the jump",
+     "do": [
+      "Draw a jump in five or six frames: crouch, push off, rise, top, fall and land",
+      "Play it with every frame the same length and note how it feels"
+     ]
+    },
+    {
+     "name": "Change only the timing",
+     "do": [
+      "Make a copy where the crouch and the landing frames are held two or three times longer",
+      "Make another copy where the top of the jump is held and the fall is quick",
+      "Ask two people which version looks heavy and which looks floaty, without telling them what you changed"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Play the three versions for a mentor or parent and say which frames you held and why",
+      "Change the timing again in front of them to make the jump feel the way they ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-head-1",
+      "pixel-art-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-4",
+   "name": "Watch Motion, Then Draw It",
+   "summary": "The family goes to a park, a playground or a pond and the learner watches how people, dogs and birds move, sketching the key poses and counting steps or flaps. Back home the learner turns one of the movements into a looping sprite.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and sketch",
+     "do": [
+      "Go with a parent to a park, playground or pond where you can watch from a bench or path",
+      "Watch one walker, one dog and one bird, and sketch the two or three poses each one repeats",
+      "Count how many steps or flaps each makes while you count slowly to five"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Animate one at home",
+     "do": [
+      "Choose one movement and draw its poses as frames on a small grid",
+      "Use your count to decide how many frames and how long each one shows",
+      "Show the family your sketches and the loop, and explain how the real movement set your number of frames and timing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-head-1",
+      "pixel-art-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-5",
+   "name": "Moving Picture for a Class Talk",
+   "summary": "A learner makes a small looping animation that someone in the family or a class needs for a real talk or display, such as a seed sprouting or a heart beating. The person who asked for it gets the finished loop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask a family member, teacher or group leader, with a parent's OK, whether a short moving picture would help a talk or display",
+      "Write down what it must show, how big it must be and when it is needed"
+     ]
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Sketch the frames on paper first and check them with the person who asked",
+      "Animate it with onion skin and set the timing so the important moment is held",
+      "Come back to it on a later day and finish anything left rough"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give it as a file or a printed strip of frames, and let a parent decide whether it is posted anywhere online",
+      "Show a parent or mentor the finished loop and explain how its frames and timing tell the story"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-hands-1",
+      "pixel-art-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-first-sprites-6",
+   "name": "Light Card Dark Card Rescue",
+   "summary": "Take one 16 by 16 sprite through five versions until it reads at a glance on both a white and a black background.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test it",
+     "do": [
+      "Put the sprite at its real size on a white card and a dark card",
+      "Step back and ask someone what it is within two seconds"
+     ]
+    },
+    {
+     "name": "Find the fault",
+     "do": [
+      "Fill the shape with one color and check the outline alone",
+      "Look for stray single pixels and two colors that melt together"
+     ]
+    },
+    {
+     "name": "Fix one thing each time",
+     "do": [
+      "Change the silhouette, then the outline, then one color",
+      "Save every version with a number"
+     ]
+    },
+    {
+     "name": "Show the row",
+     "do": [
+      "Line up all five",
+      "Have a new viewer name it on both cards and explain which change helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "first-sprites",
+     "can_dos": [
+      "pixel-art-1-heart-1",
+      "pixel-art-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-moving-sprites-6",
+   "name": "Four Frame Breathing Idle",
+   "summary": "Animate a standing character that breathes in a smooth four-frame loop and finish it over two separate days.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the pose",
+     "do": [
+      "Mark what moves, such as chest, shoulders and hair, and what must not, such as the feet",
+      "Draw the highest and lowest frames first"
+     ]
+    },
+    {
+     "name": "Use the onion skin",
+     "do": [
+      "Turn it on to see the last frame",
+      "Move the upper body one pixel at a time",
+      "Let the hair follow one frame late"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "Hold the top and bottom longer than the middle",
+      "Watch ten loops and look for a jump where the last frame meets the first"
+     ]
+    },
+    {
+     "name": "Finish next day",
+     "do": [
+      "Fix the one frame that jitters",
+      "Play it at real size for someone and ask whether the character looks calm, tired or scared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "moving-sprites",
+     "can_dos": [
+      "pixel-art-3-hands-1",
+      "pixel-art-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-tiles-and-game-art-6",
+   "name": "Seamless Grass and Dirt Set",
+   "summary": "Draw a nine-tile set of grass meeting dirt that covers a whole screen with no visible seam.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the center",
+     "do": [
+      "Draw a 16 by 16 grass tile",
+      "Shift it by eight pixels each way so the edges meet in the middle",
+      "Repair the cross you see"
+     ]
+    },
+    {
+     "name": "Make the edges",
+     "do": [
+      "Draw four sides and four corners",
+      "Match the edge pixels wherever two tiles will touch"
+     ]
+    },
+    {
+     "name": "Fill a screen",
+     "do": [
+      "Lay out a field at least twenty tiles wide",
+      "Squint for stripes or a detail that repeats like polka dots",
+      "Quiet it or add a second center tile"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone build a new shape from your set",
+      "Fix any join they can point to and explain why it broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "tiles-and-game-art",
+     "can_dos": [
+      "pixel-art-4-hands-1",
+      "pixel-art-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-tiles-and-game-art-7",
+   "name": "Sprite Sheet Ready to Slice",
+   "summary": "Lay out a character's frames so a game engine or a classmate cuts them correctly on the first try.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the cell",
+     "do": [
+      "Choose one frame size that fits the widest pose",
+      "Keep the same ground line and center point in every cell"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Give each action its own row, such as idle, walk and jump",
+      "Leave no half pixels",
+      "Keep the background transparent"
+     ]
+    },
+    {
+     "name": "Write the note",
+     "do": [
+      "List cell size, frames per row, order and time per frame",
+      "Name the file so its version is clear"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Load it in a free engine or cut it by the note",
+      "Have the person using it play each row and report any frame that slides or shows its neighbor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "tiles-and-game-art",
+     "can_dos": [
+      "pixel-art-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-tiles-and-game-art-8",
+   "name": "One World Art Rules",
+   "summary": "Write and draw a one-page style sheet that keeps every sprite and tile in a small game looking like one place.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fix the numbers",
+     "do": [
+      "Set tile size, character height in pixels and a palette of no more than sixteen colors",
+      "Mark which color is for outline, shadow and light"
+     ]
+    },
+    {
+     "name": "Fix the look",
+     "do": [
+      "Choose one light direction and one outline style",
+      "Draw a tree, a crate and a hero by the rules"
+     ]
+    },
+    {
+     "name": "Test the mix",
+     "do": [
+      "Put all three on one screen at the same scale",
+      "Find anything that has been enlarged so its pixels look fatter"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Have someone else draw one new object from the sheet alone",
+      "Place it in the scene and fix the rule they could not follow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "tiles-and-game-art",
+     "can_dos": [
+      "pixel-art-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-tiles-and-game-art-9",
+   "name": "Credits Page for Every Asset",
+   "summary": "Audit the art in one project and produce a credits page that shows you may use every piece.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List it",
+     "do": [
+      "Name each sprite, tile, font, palette and tutorial",
+      "Write who made it and where it came from",
+      "Mark your own work too"
+     ]
+    },
+    {
+     "name": "Read the license",
+     "do": [
+      "With an adult find whether each allows use, change and sale, and what credit it asks for",
+      "Mark unknown as not allowed"
+     ]
+    },
+    {
+     "name": "Replace",
+     "do": [
+      "Take out anything unknown or copied",
+      "Draw your own version from your own reference"
+     ]
+    },
+    {
+     "name": "Get it signed",
+     "do": [
+      "Have a teacher or parent pick three assets and ask for proof",
+      "Place the finished credits in the game or beside the picture"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "tiles-and-game-art",
+     "can_dos": [
+      "pixel-art-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-pixel-art-tiles-and-game-art-10",
+   "name": "Palette Repair for a Friend's Level",
+   "summary": "Help a friend's or club's game level look like one world by repairing its palette, scale and tile edges with their permission.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look with the owner",
+     "do": [
+      "Ask what mood they want and what may not change",
+      "Save a copy of the original"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Count the colors",
+      "List near-duplicates",
+      "Mark sprites at another pixel scale and edges that do not meet"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Merge similar colors into one ramp",
+      "Redraw what was enlarged",
+      "Fix the three worst seams"
+     ]
+    },
+    {
+     "name": "Return it",
+     "do": [
+      "Show before and after at real size",
+      "Let the owner choose what to keep and give them the palette file with a note on how to use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "pixel-art",
+     "rung": "tiles-and-game-art",
+     "can_dos": [
+      "pixel-art-4-hands-2",
+      "pixel-art-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

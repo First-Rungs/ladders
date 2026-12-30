@@ -3,7 +3,7 @@ name: Telecommunications and Low-Voltage Systems
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.3
 icon: telecommunications
 summary: >
   Installing, testing and designing the cabling and low-voltage systems that
@@ -65,8 +65,10 @@ scope: >
   Electrical Trade; electric power lines to Power Line Work; configuring and
   running networks, servers and users to IT Support and Networking; recording
   and mixing sound to Audio and Music Production and stage systems to
-  Technical Theater; circuit design to Electronics. This ladder touches each
-  only as far as an installer needs it.
+  Technical Theater; circuit design to Electronics; locks, keys, safes,
+  electrified door locks and stand-alone access control at the door to
+  Locksmithing. This ladder touches each only as far as an installer needs
+  it.
   Safety: rungs 0 to 30 use battery kits, practice boards and bench systems
   that an adult powers; real building systems are looked at, never opened.
   Rung 35 is a Safety Gate for stepladders, fiber handling and drills in a
@@ -103,15 +105,15 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+  - credential: Digital Technology merit badge
+    issuer: Scouting America
+    rung: 5
+    url: https://www.scouting.org/merit-badges/digital-technology
+    note: About this rung. The badge covers digital technology in general, not fiber or building systems, so it fits this ladder loosely. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Radio merit badge
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/radio/
-    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-  - credential: Digital Technology merit badge
-    issuer: Scouting America
-    rung: 30
-    url: https://www.scouting.org/merit-badges/digital-technology
     note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: OSHA 10-Hour Construction card
     issuer: U.S. Department of Labor, OSHA Outreach Training Program

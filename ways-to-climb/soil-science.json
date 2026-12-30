@@ -1,0 +1,1897 @@
+{
+ "ladder": "soil-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-soil-science-000-1",
+   "name": "Two Spots Soil Scoop",
+   "summary": "The learner and a parent collect a small scoop of soil from two different places, such as under a tree and beside a path, asking first wherever the land is not the family's. Back home the learner puts them side by side and tells how their color and feel differ.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect two samples",
+     "do": [
+      "Choose two different places with your parent, away from old painted walls and busy roads, and ask the owner first if the land is not your family's",
+      "Scoop a few spoonfuls from each place into its own labeled cup",
+      "Fill in the little holes you made"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look, feel and tell",
+     "do": [
+      "Tip each sample onto its own sheet of white paper",
+      "Look at the colors, then rub a pinch of each between your fingers",
+      "Tell your parent two ways the soils are different, then wash your hands with soap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 0,
+     "can_dos": [
+      "soil-science-00-hands-1",
+      "soil-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-000-2",
+   "name": "Soil Sorting Tray",
+   "summary": "The learner spreads a cup of garden soil on a tray and sorts what is in it into bits of rock, living things and once-living things, then finds the water and the air with two simple tests. The learner ends by naming the main parts of soil from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort the soil",
+     "do": [
+      "Spread a cup of soil from your own yard or a plant pot on a tray",
+      "Use a stick and a magnifying glass to sort it into three piles: bits of rock, living things and once-living things such as old leaves and roots",
+      "Put any living animals gently back outside"
+     ]
+    },
+    {
+     "name": "Find the water and air",
+     "do": [
+      "Press a lump of damp soil onto a paper towel and look for the wet mark",
+      "Drop a dry lump into a clear cup of water and look for the bubbles of air coming out"
+     ]
+    },
+    {
+     "name": "Name the parts",
+     "do": [
+      "Draw the parts of soil on one page",
+      "Name them to a grown-up without looking: bits of rock, living and once-living things, water and air",
+      "Wash your hands with soap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 0,
+     "can_dos": [
+      "soil-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-000-3",
+   "name": "Mud Paint Color Card",
+   "summary": "The learner mixes little pots of mud paint from soils collected with a parent in different places and paints a stripe of each on a card. The finished card shows that soil comes in many colors, and the learner can say which place each stripe came from and how that soil felt.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect and mix",
+     "do": [
+      "Collect a spoonful of soil from three or four places with your parent, asking first where the land is not yours",
+      "Feel each one dry and say if it is gritty, smooth or sticky",
+      "Mix each with a few drops of water in its own pot"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Paint the card",
+     "do": [
+      "Paint one stripe of each mud paint on a piece of white card",
+      "Have your parent write under each stripe where it came from and your word for how it felt",
+      "Show the dry card to someone, point out the lightest and darkest soil, then wash your hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 0,
+     "can_dos": [
+      "soil-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-005-3",
+   "name": "Feel Test Mystery Bags",
+   "summary": "In one afternoon the learner learns to tell sandy from clayey soil by feel alone, wetting a pinch and rubbing and squeezing it, then runs a family guessing game with numbered mystery bags. The learner finishes by naming three samples correctly with eyes closed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the feel test",
+     "do": [
+      "Collect a sandy sample and a clayey sample with a parent, such as from a sandpit edge and a sticky patch of ground",
+      "Wet a pinch of each and rub it between finger and thumb: gritty means sand, smooth and sticky means clay",
+      "Squeeze each damp sample into a ribbon and see which holds together longer"
+     ]
+    },
+    {
+     "name": "Run the challenge",
+     "do": [
+      "Put samples from four different places into numbered bags and keep a secret answer sheet",
+      "Have each family member feel a damp pinch from every bag and guess sandy or clayey",
+      "Check everyone's guesses against the answer sheet, then have a parent test you on three bags with your eyes closed, and wash hands afterwards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 5,
+     "can_dos": [
+      "soil-science-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-010-1",
+   "name": "Soak-In Race",
+   "summary": "The learner takes a bottomless container, a jug and a timer out to two different patches of ground, such as a lawn and a worn path, and times how fast the same amount of water soaks into each. The results go into a table and the learner explains what they show about how soil holds and drains water.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get set up",
+     "do": [
+      "Ask a parent to prepare a wide tube or container open at both ends, with no sharp edges",
+      "Choose two spots with different ground and ask first if the land is not your family's",
+      "Rule a table for the place, the amount of water and the time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the test",
+     "do": [
+      "Push the container a little way into the ground at the first spot",
+      "Pour in a measured amount of water and time how long it takes to soak away",
+      "Repeat with the same amount at the second spot, then do each spot once more"
+     ]
+    },
+    {
+     "name": "Explain the results",
+     "do": [
+      "Fill in the table and say which soil drained faster",
+      "Explain to a parent why the slow spot is more likely to have water run off it in heavy rain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 10,
+     "can_dos": [
+      "soil-science-10-hands-1",
+      "soil-science-10-head-1"
+     ]
+    },
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-010-2",
+   "name": "Worm Count Square",
+   "summary": "The learner marks out a measured square of soil, digs it out carefully to a set depth, counts the earthworms and other animals on a damp tray, and returns every one unharmed before putting the soil back as it was. A second square somewhere different gives a comparison.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count the first square",
+     "do": [
+      "With permission, mark a square one ruler-length on each side with sticks and string",
+      "Lift the soil out with a trowel to one trowel-blade deep and put it on a damp tray in the shade",
+      "Sort through gently with your fingers, counting worms and other animals into a damp dish and counting each kind"
+     ]
+    },
+    {
+     "name": "Put it all back",
+     "do": [
+      "Return the animals to the hole within a few minutes so they do not dry out",
+      "Put the soil back, press it down lightly and replace any turf or leaves",
+      "Wash your hands and write up the count with the date, weather and place"
+     ]
+    },
+    {
+     "name": "Compare a second square",
+     "do": [
+      "Repeat in a different kind of place, such as a garden bed and a lawn",
+      "Show a parent both counts and both patches, and say which soil had more life and what you think the reason is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 10,
+     "can_dos": [
+      "soil-science-10-hands-2",
+      "soil-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-000-6",
+   "name": "Soil Shake Colander Sort",
+   "summary": "Sift a small tub of garden soil with a grown-up and lay out what you find as rock, living thing or once-living thing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose soil from your own garden away from pets' toilet spots",
+      "Put out a colander and white paper",
+      "Keep little ones back from the small stones"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sift",
+     "do": [
+      "Shake a scoop gently over the paper",
+      "Look at what stays on top and what falls through"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make three piles, bits of rock, living things and once-living things such as leaves",
+      "Put worms and bugs back outside"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Hold a damp lump and a dry lump and say which has more water",
+      "Wash your hands with soap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 0,
+     "can_dos": [
+      "soil-science-00-head-1",
+      "soil-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-000-7",
+   "name": "Bubbles From a Dry Clod",
+   "summary": "Find the hidden air in two soils by dropping a dry lump of each into water and watching the bubbles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With a parent, take one lump from under grass and one from a bare or walked-on place in your own yard",
+      "Let them dry on newspaper for two days"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Put the lumps side by side",
+      "Tell which is darker and which feels crumbly or hard"
+     ]
+    },
+    {
+     "name": "Drop",
+     "do": [
+      "Lower each lump into a clear jar of water on the table",
+      "Watch for bubbles and see which lump falls apart first"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Explain to someone at home what came out of the little spaces",
+      "Name all four parts of soil",
+      "Wash your hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 0,
+     "can_dos": [
+      "soil-science-00-head-1",
+      "soil-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-005-5",
+   "name": "Beach Ball, Marble, Pinhead Grains",
+   "summary": "Build a giant model of sand, silt and clay grains and use it to explain why water rushes through one and gets stuck in another.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Use a beach ball for sand, a marble for silt and a pinhead dot on paper for clay",
+      "Have a grown-up keep the marble away from little ones"
+     ]
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Rub a little damp sand, then flour for silt, then smooth modeling clay",
+      "Choose a word for each, such as gritty, silky or sticky"
+     ]
+    },
+    {
+     "name": "Pour",
+     "do": [
+      "With a grown-up, pour the same cup of water into a pot of sand and a pot of clay soil, each with holes",
+      "See which drips first"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Show the three sizes in order to someone you know",
+      "Say which two grains are too small to see one by one with just your eyes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 5,
+     "can_dos": [
+      "soil-science-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-6",
+   "name": "Horizon Letters in a Shoebox",
+   "summary": "Build a scale model of the soil under your home or school with its O, A, E, B and C layers where the survey says they exist.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With an adult, open the official description of your mapped soil",
+      "Copy each layer's letter, depth and color"
+     ]
+    },
+    {
+     "name": "Scale",
+     "do": [
+      "Let one centimeter stand for ten centimeters of depth",
+      "Mark the layers on the side of a tall box"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Use dyed sand, paper or paint for each",
+      "Add roots, stones or rusty spots only where the description gives them"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what made each layer different, such as leaf litter, washing down of clay or barely changed parent material",
+      "Point out any letter that is missing and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-7",
+   "name": "Web Soil Survey Home Report",
+   "summary": "Produce a one-page soil report for your own address or school and read it aloud to someone without using a word you cannot explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With an adult, open the Web Soil Survey",
+      "Draw the area of interest around the place",
+      "Write the map unit symbol and name"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": [
+      "Note the slope range, drainage class, depth to water table and one suitability rating, such as for gardens or small buildings",
+      "Circle the number that surprises you"
+     ]
+    },
+    {
+     "name": "Decode",
+     "do": [
+      "Look up every hard word",
+      "Explain why a map unit can hold smaller patches of other soils"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Read the page to a parent or teacher",
+      "Let them pick any number and tell them what it means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-8",
+   "name": "Map Says Loam, Hand Says Clay",
+   "summary": "Check the soil map against three small samples from your yard and write down where they do not agree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "With a parent, find the mapped surface texture and color",
+      "Write what you expect before you go out"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Ask permission",
+      "Use a hand trowel no deeper than its blade at three spots",
+      "Put each sample on a labeled plate"
+     ]
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Wet a pinch",
+      "Squeeze a ribbon between thumb and finger and measure it",
+      "Compare with a feel-method chart"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "List matches and mismatches",
+      "Give two possible causes, such as fill dirt or a small patch the map leaves out",
+      "Change neither to fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-hands-1",
+      "soil-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-9",
+   "name": "Slope Line Soil Prophecy",
+   "summary": "Follow three neighboring map units down one hillside each week and learn why the soils change from top to bottom.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "With an adult, choose a slope on the survey map",
+      "Draw its side view from hilltop to valley"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Each week open one unit's description",
+      "Put its depth, drainage and dark-layer thickness at the right place on your drawing"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Write what erosion, water and plants could do at each spot",
+      "Look for deeper dark soil and wetter layers near the foot"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Cover the description of a new hillside",
+      "Predict its wettest unit",
+      "Uncover it and explain your miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-head-1",
+      "soil-science-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-10",
+   "name": "Which Field for the Club Garden",
+   "summary": "Compare two possible garden spots for a school or club with the soil survey and a hand sample, and give the leader an honest recommendation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Get the leader's permission and the two places",
+      "Ask what they want to grow"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "With an adult, compare slope, drainage, flooding and texture for each on the survey",
+      "Mark where the map is too coarse for a small plot"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Take a trowel sample from each with the adult",
+      "Note color, feel, stones and standing water"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Say which you would choose and what the map cannot tell",
+      "Name which lab test should come first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-hands-1",
+      "soil-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-015-11",
+   "name": "Monolith Gallery Guide",
+   "summary": "Make a guide sheet that helps younger visitors read a real soil profile on display or in a set of good photographs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Visit",
+     "do": [
+      "With a parent, see a soil monolith at a museum, college or extension office, or choose a labeled photograph from a soil survey source",
+      "Sketch it before reading the label"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Find where color, roots or structure change",
+      "Draw the borders",
+      "Compare your lines with the official labels"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make four \"find this\" questions with answers, such as \"Where did the roots stop?\"",
+      "Put the easiest first"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "With a parent beside you, lead two visitors or family members through it",
+      "Change the question that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 15,
+     "can_dos": [
+      "soil-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-030-6",
+   "name": "Class One to Class Eight Sort",
+   "summary": "Place twelve described soils in land capability classes and defend the limiting factor for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read how classes I to VIII rise with stronger limits",
+      "Add the subclass letters e, w, s and c for erosion, wetness, soil and climate"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Use survey descriptions with the official class covered",
+      "Choose the class from slope, depth, drainage and texture"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Uncover the answers",
+      "List whether you were too hopeful or too harsh"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain to a coach why the worst limit sets the class, not the average of all of them",
+      "Name what could be improved and what could not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 30,
+     "can_dos": [
+      "soil-science-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-030-7",
+   "name": "Slope and Texture Speed Rounds",
+   "summary": "Build contest speed with weekly timed rounds on bagged soils and printed site cards.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "With a coach, make ten stations, five bagged textures and five site cards with contour or slope figures",
+      "Use your state's or contest's official card"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Allow four minutes a station",
+      "Write texture class, slope class and one interpretation",
+      "Change nothing after time"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Use the key",
+      "Sort lost points into feel, arithmetic and misread rules"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Cut lost points by half in three weeks",
+      "Show the coach which texture pair still fools you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 30,
+     "can_dos": [
+      "soil-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-030-8",
+   "name": "House, Field or Drain Field",
+   "summary": "Write three suitability verdicts for one mapped soil, as a building site, a crop field and a septic drain field.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use the survey to get slope, depth to rock, depth to seasonal water, flooding and how fast water moves through",
+      "Write which figure matters most to each use"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Rate each use as slight, moderate or severe limits",
+      "Give the property that causes it"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Name a remedy for one limit, such as drainage or a raised system, and say what it may harm",
+      "Mark that a real septic permit needs a licensed evaluator and local rules"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Have a gardener, builder or teacher ask what they would do with the land",
+      "Answer from the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 30,
+     "can_dos": [
+      "soil-science-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-030-9",
+   "name": "Team Card Peace Treaty",
+   "summary": "Teach your judging team how to share notes, settle a split vote and take the official answer without sulking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Give one member color and texture, one slope and one interpretations",
+      "Write how each checks another"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Judge three printed profiles",
+      "When two disagree, have each show evidence in thirty seconds, then decide"
+     ]
+    },
+    {
+     "name": "Accept",
+     "do": [
+      "Open the official card",
+      "Let the person who was outvoted and right explain what the team ignored"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write four team rules",
+      "Have the coach watch a round and say which you broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 30,
+     "can_dos": [
+      "soil-science-30-heart-1",
+      "soil-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-070-6",
+   "name": "Three Signs of a Hydric Soil",
+   "summary": "Decide from ten documented profiles whether each meets a hydric soil indicator and defend the call before a wetland professional.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the current regional indicators",
+      "Learn how matrix color, redox concentrations, depth and thickness work together"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Write the indicator met or the exact test failed",
+      "Keep soil evidence apart from plants and hydrology"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "Mark problem soils, drained sites and dark parent materials",
+      "Say what more must be seen in the field"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the professional reverse two of your assumptions",
+      "Correct the call and explain what the regulator would need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 70,
+     "can_dos": [
+      "soil-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-070-7",
+   "name": "Fundamentals Exam, Weakest First",
+   "summary": "Pass the Fundamentals of Soil Science exam by studying from a diagnostic map of what you do not yet know.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Check the current performance objectives and eligibility rules",
+      "Take a practice set",
+      "Score it by chemistry, physics, biology, genesis, fertility and land use"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give the lowest two areas half the time",
+      "Use spaced questions and worked calculations, not rereading"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Take a full timed set each month",
+      "Write why each wrong choice looked right"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Take the exam",
+      "Put the result and your degree record in the credential file",
+      "Ask a certified scientist to mentor the next stage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 70,
+     "can_dos": [
+      "soil-science-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-070-8",
+   "name": "Septic Site File Review",
+   "summary": "Write a complete septic site evaluation from a training file and have a licensed evaluator judge whether a regulator could accept it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Use released or invented logs, slope, setbacks, rainfall and design flow",
+      "List the exact local rules that apply"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Find the limiting layer and seasonal high water evidence",
+      "Assign a loading rate only from the permitted table"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give location, methods, results, limits, conclusion and scale map",
+      "Make every conclusion point to an observation"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Answer the evaluator's comments",
+      "Say clearly why an untested area cannot be approved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 70,
+     "can_dos": [
+      "soil-science-70-head-1",
+      "soil-science-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-070-9",
+   "name": "Client Wants a Yes",
+   "summary": "Coach early-career colleagues through a case in which the soil evidence costs the client a building lot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write an invented site where one more boring might be asked for only to get a better answer",
+      "Include the contract and code of ethics"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Play the client",
+      "Let each colleague give the finding, the evidence and lawful next choices without apology or softening"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Separate a fair request for more data from shopping for a result",
+      "Name who must be told"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write the follow-up letter together",
+      "Have a senior scientist judge its clarity"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 70,
+     "can_dos": [
+      "soil-science-70-heart-1",
+      "soil-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-070-10",
+   "name": "Erosion Plan on Trial",
+   "summary": "Prepare a construction site's erosion and sediment control plan for a supervising professional and defend it with calculations.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get the current permit rules, site plan, soil map and rainfall figures",
+      "Mark steep, long and erodible slopes"
+     ]
+    },
+    {
+     "name": "Estimate",
+     "do": [
+      "Use the RUSLE family of tools your office accepts",
+      "Compare bare, mulched and phased work"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Put prevention before traps",
+      "Show sequence, stabilization dates, inlet protection and inspection duties"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the supervisor test it with a large storm in the worst phase",
+      "Revise and submit it under their review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 70,
+     "can_dos": [
+      "soil-science-70-head-1",
+      "soil-science-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-6",
+   "name": "Digital Map Failure Atlas",
+   "summary": "Test a digital or AI-made soil map against independent field records and publish where it should not be trusted.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use profile records that were not in the map's training data",
+      "Confirm location accuracy, depth and method"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compute bias and root mean square error, or a confusion matrix for classes",
+      "Map the errors by landform and land use"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Look for causes such as few samples on steep slopes, tile drainage or old boundaries showing through",
+      "Test the likeliest cause with the data"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Write a one-page use guide with three decisions the map can support and three it cannot",
+      "Try it on a real user"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-7",
+   "name": "Nutrient Standard, Farm Reality",
+   "summary": "Write a nutrient management plan that meets the conservation practice standard and that the farm can really carry out.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Know",
+     "do": [
+      "Confirm the current 590 standard, state rules and your own planner certification",
+      "Learn herd, storage, crops, labor and neighbors"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Work out manure and fertilizer nutrients by field",
+      "Use realistic yields, soil tests and a phosphorus risk tool"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give rate, source, time and method",
+      "Add setbacks, winter limits and a wet-spring backup"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk through the plan at the farm office",
+      "Have a qualified reviewer check it",
+      "Compare records with it after harvest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-hands-1",
+      "soil-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-8",
+   "name": "Calibration Morning for the Crew",
+   "summary": "Bring a field crew or lab section into agreement by having everyone judge the same samples blind.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose ten archived samples or photographs with known answers",
+      "Hide two repeats among them"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have each person record alone",
+      "Show differences by person and by property without shaming anyone"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Work back to the written method",
+      "Let the best reader explain what they notice",
+      "Retest the widest gap"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give new technicians a fresh set before they work unsupervised",
+      "Keep dated results and a retraining rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-9",
+   "name": "Uncertainty at the Kitchen Counter",
+   "summary": "Lead a session that explains an uncertain soil finding to farmers, clients or officials so that they can still make a decision.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a result such as a carbon change smaller than its margin of error",
+      "Write what is known, likely and unknown"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use counts such as \"eight fields in ten\" and one chart with ranges",
+      "Cut words such as \"significant\" that mislead"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask each person what they would do now and what they would do if you were wrong",
+      "Correct your own unclear part"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Send a page with the choice, the risk and what new evidence would change the advice",
+      "Ask after a season what they decided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-heart-1",
+      "soil-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-10",
+   "name": "Side-by-Side Strip Diary",
+   "summary": "Keep yearly records on a farm's own replicated strips and use them to correct both computer predictions and your advice.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "With the farmer, choose one question, such as less nitrogen",
+      "Lay out at least four random repeats on the plan across the known soil change"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Have the farmer run their own equipment",
+      "Receive yield, rain, tissue test and cost records"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set the results beside the model's forecast",
+      "Give an interval and the profit, not just the winner"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Keep the question for three seasons",
+      "Write which advice you withdrew and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-head-1",
+      "soil-science-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-080-11",
+   "name": "Technician's First Month Track",
+   "summary": "Build a one-month training track that takes a new soil technician from watching to a signed skill record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Break the job into skills, such as bag labeling, texture by feel, meter calibration and stopping unsafe work",
+      "Write the standard for each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Start with archived samples and paper routes",
+      "Show, watch, correct and repeat before any live assignment"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use blind samples and a planted custody error",
+      "Have a second scientist sign beside you"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask the new person what was assumed and never said",
+      "Fix the track before the next hire"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 80,
+     "can_dos": [
+      "soil-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-6",
+   "name": "Randomized Blocks Before Boots",
+   "summary": "Design a soil field experiment that a statistician and a farm manager would both agree to run.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write one question with a treatment, control, response and the smallest difference worth finding",
+      "Say which decision it will inform"
+     ]
+    },
+    {
+     "name": "Block",
+     "do": [
+      "Put blocks across the slope or fertility change",
+      "Randomize within each",
+      "Keep subsamples from being counted as replicates"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Estimate power from published variation",
+      "Name the mixed model or analysis of variance, sampling depth and missing-plot rule"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the statistician find pseudoreplication and the manager find what cannot be done",
+      "Fix both before the first plot is marked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-7",
+   "name": "Soil Question to Conference Floor",
+   "summary": "Carry one approved soil research project from proposal to a talk or poster at a professional meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "State the gap and hypothesis",
+      "Get adviser, site and safety approval",
+      "Register the data plan"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Use archived samples or have trained staff collect new ones under the institution's rules",
+      "Keep raw data and code untouched"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Answer the hypothesis, including a null result",
+      "Have a coauthor try to rebuild one figure"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Explain it in ninety seconds and in full",
+      "Collect the best criticism and change the paper or say why not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-hands-1",
+      "soil-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-8",
+   "name": "Spatial Holdout Showdown",
+   "summary": "Build a digital soil mapping model and show how its accuracy drops when it is tested on places it has never seen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Join profile data to terrain, climate and imagery",
+      "Check dates, depth and location error",
+      "Keep a simple baseline"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Fit at least two models",
+      "Tune within folds",
+      "Hold out whole regions, not only random points"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare random and spatial cross-validation with bias, error and interval coverage",
+      "Map where the model is guessing beyond its data"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give an examiner the code and an unseen area",
+      "Explain the worst prediction in soil terms"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-9",
+   "name": "Methods Section Rescue Crew",
+   "summary": "Help three newer students repair the design or statistics of a soil study before they collect a sample.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Ask each for the question, a map and a dummy results table",
+      "Find where the design cannot answer the question"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Guide with questions on control, replication, depth, bulk density and time",
+      "Let the student draw the fix"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have them simulate data and run the planned test",
+      "Look for a confounded treatment"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Read the revised page with their adviser",
+      "Record which advice of your own was corrected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-head-1",
+      "soil-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-10",
+   "name": "Paper I Changed My Mind About",
+   "summary": "Lead a monthly discussion in which each researcher brings evidence against a view they have held about soil.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Go first with a published claim of your own or your group's",
+      "Bring the strongest contrary study"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare soil type, climate, depth and method",
+      "Decide whether they truly disagree"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Write what you now believe and how strongly",
+      "Name the experiment that would settle it"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Post a yearly list of changed conclusions",
+      "Correct slides and drafts that still say the old thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-090-11",
+   "name": "Archive Jar Detective Trip",
+   "summary": "Visit a long-term soil sample archive and turn its records into a testable study proposal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get the curator's permission",
+      "Read the site history, sampling depths, storage and lab methods"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Compare labels, gaps and method changes across decades",
+      "Handle jars only as the curator allows"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose one question that paired old and new samples can answer",
+      "Include bulk density and method drift"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give the curator the proposal, the sample mass needed and any catalog errors",
+      "Have an adviser judge whether scarce soil should be spent on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 90,
+     "can_dos": [
+      "soil-science-90-head-1",
+      "soil-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-6",
+   "name": "Watershed Ledger of Lost Soil",
+   "summary": "Build an advisory report that joins soils, erosion, nutrients and law across one watershed and tells decision makers where action pays.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Budget",
+     "do": [
+      "Estimate soil and nutrient sources and storage",
+      "Check the model against stream records",
+      "Give a range"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Find the fields, banks and streets that yield the most",
+      "Include who owns, farms and lives there"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare practices by cost, delay, side effects and legal duty",
+      "Show what happens if nothing changes"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Put it through independent and local review",
+      "Give three ranked actions with the evidence that would change the order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-7",
+   "name": "Ten-Year Soil Health Scorecard",
+   "summary": "Lead a soil survey, soil health or restoration program that sets a baseline and shows a measured result against comparison sites.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose a few measures tied to purpose, such as aggregate stability, organic carbon, infiltration and yield",
+      "Fix depth and season"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Work from the office while trained crews collect samples under their employer's field safety plan",
+      "Agree on methods, comparison sites and data rights",
+      "Stagger the work so that later sites serve as controls"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish gains, losses and no change",
+      "Include cost and what weather may explain"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have outside scientists and land users decide whether to grow, alter or stop the program",
+      "Publish their reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-8",
+   "name": "Field School Without a Pit",
+   "summary": "Teach a short soil course to farmers, students or professionals using monoliths, maps and bagged soils, and prepare another teacher to repeat it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find the decisions learners face",
+      "Choose four outcomes and a test for each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Move from feeling and seeing to explaining and deciding",
+      "Use local data and learners' own land records"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give an unseen case at the end and again after two months",
+      "Look for changed decisions, not only right answers"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Let a newer scientist lead the second course",
+      "Watch, give feedback and pass over the materials"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-9",
+   "name": "Robot Mapper's Field Permit",
+   "summary": "Write and test the checks an automated soil tool must pass before your program lets it guide a decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List where predictions enter your work",
+      "Rate the harm of a wrong answer and who bears it"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Require training-area limits, blind field checks, error by landform and an uncertainty map",
+      "Name a human owner for each tool"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Run one tool on archived sites it has never seen",
+      "Let field staff and land users see the misses"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Approve, limit or refuse it in writing",
+      "Set the drift check and the point at which it is switched off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-10",
+   "name": "Long View Testimony",
+   "summary": "Prepare and give public advice on a decision that would trade long-term soil or water health for a quick gain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know",
+     "do": [
+      "Read the full proposal and the law",
+      "Talk with those who gain, those who lose and those not yet consulted"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Put losses beside the rate at which soil forms",
+      "Include uncertainty, reversibility and a workable alternative"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Open with the choice",
+      "Separate evidence from values",
+      "Declare any funding or interest"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Answer corrections in public",
+      "Record the decision and check its promises a year later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-heart-1",
+      "soil-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-soil-science-100-11",
+   "name": "Next Soil Surveyor's Apprenticeship",
+   "summary": "Mentor a new soil scientist through two years of classification, writing and judgment until others trust their work without yours.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on the evidence for four abilities, such as mapping logic, lab doubt, client talk and crew leadership",
+      "Choose who besides you will judge each"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Review one description or report each week",
+      "Ask what else could explain it",
+      "Send them to other mentors for what you lack"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Let them chair a correlation meeting and defend a disputed soil name",
+      "Save your view for last"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have two independent scientists judge a finished report",
+      "Hand over a real area of responsibility"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "soil-science",
+     "rung": 100,
+     "can_dos": [
+      "soil-science-100-hands-2",
+      "soil-science-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

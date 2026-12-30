@@ -1,0 +1,216 @@
+{
+ "ladder": "hvac-refrigeration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hvac-refrigeration-000-2",
+   "name": "Vent Detective Streamer",
+   "summary": "The learner makes a tissue streamer on a stick and uses it, along with a bare hand, to find out which openings blow air out and which pull air in while the system runs. Each one they can reach from the floor gets a paper tag that says OUT or IN.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and test",
+     "do": [
+      "Tape a thin strip of tissue paper to the end of a stick or pencil",
+      "Ask a grown-up to turn the heating or cooling on, pick which air vents are safe to test, and stay with you. Never test a space heater, wall heater, floor furnace, radiator or fireplace",
+      "Hold your hand near a vent or grille your grown-up picked that you can reach while standing on the floor and feel whether air pushes or pulls",
+      "Hold the streamer there and watch whether it blows away or gets pulled in"
+     ]
+    },
+    {
+     "name": "Tag and show",
+     "do": [
+      "Make paper tags that say OUT and IN and tape one beside each opening you tested",
+      "Show a family member one that blows air out and one that pulls air in, using your hand",
+      "Say which kind your home has more of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hvac-refrigeration",
+     "rung": 0,
+     "can_dos": [
+      "hvac-refrigeration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hvac-refrigeration-000-5",
+   "name": "Weekly Air Check",
+   "summary": "Once a week for a season, the learner does a five-minute air check with a grown-up: is the home being heated or cooled today, which vent blows and which pulls, and does anything sound or smell new. The chart fills up week by week, and at the end the learner tells what changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the check",
+     "do": [
+      "Pick a day of the week for the air check and make a chart with a row for each week",
+      "Choose one opening that blows air out and one that pulls air in, both reachable from the floor",
+      "Agree what to do about a new noise or smell: stop and tell a grown-up right away"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Do the weekly check",
+     "do": [
+      "Say whether the system is adding heat, moving heat out, or resting today",
+      "Hold a hand to each of your two openings while the system runs and say which blows and which pulls",
+      "Listen for ten seconds and say whether it sounds the same as last week",
+      "Write today's answers on the chart"
+     ]
+    },
+    {
+     "name": "Tell what changed",
+     "do": [
+      "Look at the full chart with your family",
+      "Say when the home switched between heating and cooling, or why it did not",
+      "Show the hand test to a visitor or relative and explain what you are feeling for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hvac-refrigeration",
+     "rung": 0,
+     "can_dos": [
+      "hvac-refrigeration-00-hands-1",
+      "hvac-refrigeration-00-heart-1",
+      "hvac-refrigeration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hvac-refrigeration-000-7",
+   "name": "The Heat Behind the Refrigerator",
+   "summary": "Discover that a refrigerator doesn't make cold but moves heat out of its box and into your kitchen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess",
+     "do": [
+      "Feel the cool air at the open door for a moment",
+      "Guess where the warmth from the milk goes"
+     ]
+    },
+    {
+     "name": "Find it",
+     "do": [
+      "With a grown-up, hold a hand near the warm grille at the bottom or the side wall",
+      "Don't reach behind or under",
+      "Listen for the motor starting"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Use a small basket of red blocks as heat",
+      "Carry them out of a \"cold box\" one by one and drop them in the \"kitchen\"",
+      "Tell a grown-up why a heater is different because it adds blocks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hvac-refrigeration",
+     "rung": 0,
+     "can_dos": [
+      "hvac-refrigeration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hvac-refrigeration-000-9",
+   "name": "Heat Movers Beanbag Relay",
+   "summary": "You become the heat-moving stuff inside an air conditioner and carry warm beanbags out of a pretend house.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the house",
+     "do": [
+      "Tape a big square on the floor and put ten red beanbags or socks inside",
+      "Draw a hot sun on a sheet for the outdoors"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Walk a loop, picking up one heat bag indoors and setting it down outdoors",
+      "Come back empty and cool to get another"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Play heater, where a helper brings new red bags into the house",
+      "Play heat pump in winter, where you find small bags outdoors and carry them in"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which machine added heat and which one only moved it",
+      "Show where the warm air would come out if the house were a refrigerator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hvac-refrigeration",
+     "rung": 0,
+     "can_dos": [
+      "hvac-refrigeration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hvac-refrigeration-000-10",
+   "name": "Cardboard Air Box That Breathes",
+   "summary": "You make a pretend air mover with one opening that takes air in and one that sends it out, and paper strips that show which is which.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Cut a small hole in each end of a shoebox with a grown-up and tape the lid on",
+      "Hang a thin tissue strip over the outside of one hole"
+     ]
+    },
+    {
+     "name": "Blow",
+     "do": [
+      "Be the fan and puff through a paper tube into the bare hole",
+      "Watch the strip at the far end flap out"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Label the hole where air goes in return and the hole where it comes out supply",
+      "Draw blue arrows going in and red arrows coming out"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Draw a room around your box with a thermostat on the wall, then stand a step back from a real vent and return with a grown-up and point to each",
+      "Say why a couch in front of either one is a problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hvac-refrigeration",
+     "rung": 0,
+     "can_dos": [
+      "hvac-refrigeration-00-hands-1",
+      "hvac-refrigeration-00-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

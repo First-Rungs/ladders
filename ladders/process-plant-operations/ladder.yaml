@@ -3,7 +3,7 @@ name: Process and Plant Operations
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: process-plant-operations
 summary: >-
   Running the plants that make power, clean water, fuels and chemicals: from tracing where tap water and electricity come from, through how pumps, valves and controls work, a process technology program and a first job as an operator trainee, to field and control room operation and shift leadership, and at the top of the field a plant operations leader with master's-level knowledge who runs a plant safely and builds its process safety system.
@@ -98,9 +98,9 @@ credential_crosswalk:
   note: For operators who move into controls. About this rung.
 - credential: Reactor operator license
   issuer: US Nuclear Regulatory Commission
-  rung: 80
+  rung: 70
   url: https://www.nrc.gov/reactors/operator-licensing.html
-  note: Only for nuclear plant control room operators.
+  note: "Only for nuclear plant control room operators, which is the work of this rung. Leading a shift (rung 80) has a separate senior operator license."
 sources:
 - title: Process Safety Management of Highly Hazardous Chemicals, 29 CFR 1910.119
   publisher: OSHA (eCFR)
@@ -133,5 +133,5 @@ sources:
 - title: Operator licensing
   publisher: US Nuclear Regulatory Commission
   url: https://www.nrc.gov/reactors/operator-licensing.html
-  used_for: the nuclear note at rung 80
+  used_for: the nuclear note at rung 70
 license: CC-BY-4.0

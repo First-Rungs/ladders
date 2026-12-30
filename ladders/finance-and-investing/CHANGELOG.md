@@ -1,5 +1,9 @@
 # Changelog — Finance and Investing
 
+## 1.0.2 (28 Dec 2026)
+
+- Scope: insurance now points to Insurance and Risk and actuarial work to the new Actuarial Science field ladder (`actuarial-science`). No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: the scope no longer calls the Saving and Investing skill ladder a "taster" (ruled 6 Dec 2026, brand/VOICE.md). No can-do changed.

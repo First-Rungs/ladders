@@ -1,0 +1,209 @@
+{
+ "ladder": "rc-airplane-flying",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-rc-airplane-flying-sport-aerobatics-6",
+   "name": "Loop, Roll and Hammerhead Cards",
+   "summary": "Draw stick-position cards for a loop, roll and stall turn that show what each hand does at every point.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plot",
+     "do": [
+      "Draw the side view of a loop",
+      "Mark power on for the climb and power off for the way down",
+      "Add an arrow for wind drift"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the roll at each quarter, with a touch of down elevator while inverted",
+      "Show rudder at the top of the stall turn before the airplane falls"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give each figure one common fault, such as an egg-shaped loop",
+      "Have an aerobatic pilot correct the inputs",
+      "Teach one card using a hand-held model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-airplane-flying",
+     "rung": "sport-aerobatics",
+     "can_dos": [
+      "rc-airplane-flying-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-airplane-flying-sport-aerobatics-7",
+   "name": "Inverted Bubble on the Sim",
+   "summary": "Fly level upside down on a simulator until pushing down elevator is your first reaction.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Roll inverted three mistakes high",
+      "Push gently to hold the nose level",
+      "Roll upright instead of pulling when unsure"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Hold for five seconds, then ten, then a full field pass",
+      "Add gentle inverted turns in both directions"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone call \"recover\" ten times",
+      "Roll upright without losing more than a wingspan or two of height",
+      "Show an instructor the last three passes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-airplane-flying",
+     "rung": "sport-aerobatics",
+     "can_dos": [
+      "rc-airplane-flying-4-hands-2",
+      "rc-airplane-flying-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-airplane-flying-sport-aerobatics-8",
+   "name": "Crosswind Both Ways Sim",
+   "summary": "Land from left and right on a simulator in a steadily stronger crosswind and learn two ways to line up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Compare a crab with a wing-low approach",
+      "Ask your instructor which suits your airplane",
+      "Mark when the nose must be straight"
+     ]
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Set wind across the runway",
+      "Do five landings each way at three strengths",
+      "Keep power until the flare"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Chart center-line misses against wind",
+      "Set your personal wind limit below the point where they climb",
+      "Have the instructor compare it with your real flying"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-airplane-flying",
+     "rung": "sport-aerobatics",
+     "can_dos": [
+      "rc-airplane-flying-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-airplane-flying-sport-aerobatics-9",
+   "name": "Aerobatic Box Traffic Plan",
+   "summary": "Map a flying field so that aerobatics stay over the flying area and never cross the pits, spectators or landing traffic.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw the runway, safety line, pits, sun path and trees from the club's field plan",
+      "Shade every no-fly area"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Place each figure and its escape direction",
+      "Mark the lowest recovery height",
+      "Write what you call when another pilot says \"landing\""
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a club officer give five traffic problems",
+      "Answer yield, wait or climb out",
+      "Change the map until all five work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-airplane-flying",
+     "rung": "sport-aerobatics",
+     "can_dos": [
+      "rc-airplane-flying-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-rc-airplane-flying-sport-aerobatics-11",
+   "name": "Line Judge for Three Figures",
+   "summary": "Learn to score loops, rolls and stall turns from a recording and give a pilot notes they can use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the downgrades in a current aerobatic judging guide",
+      "Write what costs points for heading, roundness and rate of roll"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Watch three recorded flights with the pilots' permission",
+      "Score each figure before talking",
+      "Compare with an experienced pilot and find where you differ by more than one point"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Choose one flight",
+      "Write what was round or straight, the main fault and the likely stick cause",
+      "Ask the pilot whether the note helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "rc-airplane-flying",
+     "rung": "sport-aerobatics",
+     "can_dos": [
+      "rc-airplane-flying-4-head-1",
+      "rc-airplane-flying-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

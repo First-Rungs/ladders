@@ -1,0 +1,2180 @@
+{
+ "ladder": "health-administration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-health-administration-000-1",
+   "name": "Spot the Clinic Helpers",
+   "summary": "Before the next family check-up, the learner makes a little picture card of the helpers they expect to meet, then spots each one at the visit. Afterwards the learner tells the family who they met and one thing each person did.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the helper card",
+     "do": [
+      "Talk with a grown-up about who works at the place where you have check-ups",
+      "Draw three boxes on a card for the front desk person, the nurse and the doctor",
+      "Guess one thing each helper will do and draw it in their box"
+     ]
+    },
+    {
+     "name": "Spot them at the visit",
+     "do": [
+      "Take the card to the check-up and put a tick in each box when you meet that person",
+      "Watch what each one does, like typing your name, weighing you or listening to your heart"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "At dinner, hold up your card and name each helper you met",
+      "Say one real thing each of them did for you",
+      "Say which guess on your card was right and which was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 0,
+     "can_dos": [
+      "health-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-000-2",
+   "name": "My Question for the Doctor",
+   "summary": "The learner picks one real question about their own body or health, writes or draws it with a parent, practices asking it, and asks it out loud at their next check-up. At the end there is a question card with the answer drawn on the back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find my question",
+     "do": [
+      "Think of something you wonder about your own body, like why you need a shot or how tall you will grow",
+      "With your parent, write or draw the question on a small card"
+     ]
+    },
+    {
+     "name": "Practice asking",
+     "do": [
+      "Play doctor with a family member and ask your question out loud three times",
+      "Practice looking at the person and speaking so they can hear you"
+     ]
+    },
+    {
+     "name": "Ask it for real",
+     "do": [
+      "At the check-up, hand the card to the nurse or doctor or read it out yourself",
+      "Listen to the answer, then draw or write it on the back of the card",
+      "Show the card to someone at home and tell them what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 0,
+     "can_dos": [
+      "health-administration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-000-3",
+   "name": "Open a Teddy Clinic",
+   "summary": "The learner builds a pretend clinic for stuffed animals at home, with a front desk, a nurse corner and a doctor's room made from boxes and chairs. Family members bring their teddies in, and the learner plays each helper and explains what that job does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the clinic",
+     "do": [
+      "Pick three spots at home for the front desk, the nurse corner and the doctor's room",
+      "Make a sign for each spot with a picture of what happens there",
+      "Make a pretend sign-in sheet for the front desk"
+     ]
+    },
+    {
+     "name": "See the teddy patients",
+     "do": [
+      "Check each teddy in at the front desk and write or draw its name",
+      "Weigh and measure it in the nurse corner, then listen to its heart in the doctor's room"
+     ]
+    },
+    {
+     "name": "Show what each helper does",
+     "do": [
+      "Give a grown-up a tour and say one thing each helper does",
+      "Tell them that what a teddy's family says in the clinic stays in the clinic, and why that is kind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 0,
+     "can_dos": [
+      "health-administration-00-head-1",
+      "health-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-000-5",
+   "name": "Thank You Cards for Helpers",
+   "summary": "The learner makes thank-you cards for the people at the family's clinic, one for the front desk, one for the nurse and one for the doctor, each naming a thing that person does. The learner hands them over at the next visit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Remember who helps",
+     "do": [
+      "With a grown-up, list the people you met at your last check-up",
+      "Say one thing each of them did to help you"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make one card for each helper with a drawing of them at work",
+      "Write or say for a grown-up to write 'Thank you for…' with the thing they do"
+     ]
+    },
+    {
+     "name": "Deliver the thanks",
+     "do": [
+      "At the next visit, give each helper their card yourself and say thank you",
+      "On the way home, tell your parent which helper does which job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 0,
+     "can_dos": [
+      "health-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-005-2",
+   "name": "Pack a Grab Bag Kit",
+   "summary": "The learner makes a small first-aid kit for the family car, bike bag or day pack, with a labeled spot for every item and a card inside the lid saying what each one is for. The finished kit goes where it will be used.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the contents",
+     "do": [
+      "With a parent, pick where the kit will live: the car, a bike bag or a day pack",
+      "Choose eight to ten items that fit, like bandages, wipes, tape, gloves and a cold pack",
+      "Gather them from spares at home or add them to the family shopping list",
+      "Leave medicines out of this kit unless your parent adds and checks them"
+     ]
+    },
+    {
+     "name": "Give everything a home",
+     "do": [
+      "Use a box, bag or pencil case and make a labeled pocket or spot for each item",
+      "Write the earliest expiry date on the outside so the next check is easy"
+     ]
+    },
+    {
+     "name": "Write the lid card",
+     "do": [
+      "Write a card listing every item and one line on what it is for",
+      "Show the kit to a parent and explain each item without reading the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 5,
+     "can_dos": [
+      "health-administration-05-head-1",
+      "health-administration-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-005-3",
+   "name": "Fast Fetch Kit Challenge",
+   "summary": "A weekend game where a parent calls out pretend little mishaps and the learner races to fetch the right item from the first-aid kit, then puts it back in its exact spot. The family times rounds and sees how a tidy kit makes everyone faster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn where things live",
+     "do": [
+      "Before you start, ask a grown-up to take out any medicines, scissors and other sharp things.",
+      "Open the family kit and say where each item lives and what it is for",
+      "Make small labels for any spots that do not have one"
+     ]
+    },
+    {
+     "name": "Race the mishaps",
+     "do": [
+      "A parent calls out a pretend mishap like a scraped knee or a bumped head",
+      "The learner fetches the right item and says why, while someone times it",
+      "The learner puts every item back in its spot before the next round"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prove tidy is faster",
+     "do": [
+      "Do one round after someone has jumbled the kit, and time it again",
+      "Tell the family how much slower the jumbled kit was and why putting things back matters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 5,
+     "can_dos": [
+      "health-administration-05-heart-1",
+      "health-administration-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-1",
+   "name": "Keep the Health Calendar",
+   "summary": "For a whole season the learner keeps the family's health calendar with a parent, adding every check-up, dental visit and other appointment, and crossing off past ones. The family sets a rule for what the calendar may show, and the learner follows it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a paper calendar or a family calendar everyone can see",
+      "Agree with your parents on the rule: a name and a time, but no private reason",
+      "Add every health appointment the family already has booked"
+     ]
+    },
+    {
+     "name": "Keep it up weekly",
+     "do": [
+      "Once a week, ask your parent if any new appointments were booked and add them",
+      "Cross off visits that have happened",
+      "Check that nothing on the calendar says more than the family rule allows"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "At the end of the season, show your parent the calendar and count the visits kept",
+      "Point out any check-up that is due soon and has not been booked yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-hands-1",
+      "health-administration-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-2",
+   "name": "Day Before Reminder Crew",
+   "summary": "For every health appointment in a month, the learner reminds the person the day before and hands them a short what-to-bring list. By the end the learner has a set of bring-lists that work for each kind of visit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out what to bring",
+     "do": [
+      "Ask a parent what the family takes to a check-up, a dental visit and an eye test",
+      "Write a short bring-list for each, like the health card, glasses, questions and something to do while waiting"
+     ]
+    },
+    {
+     "name": "Remind the day before",
+     "do": [
+      "Check the calendar each evening for appointments tomorrow",
+      "Tell the person the time and hand them the right bring-list"
+     ]
+    },
+    {
+     "name": "Make the lists better",
+     "do": [
+      "After each visit, ask if anything was forgotten or not needed",
+      "Fix the bring-lists and show your parent the finished set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-3",
+   "name": "Run a Booking Desk",
+   "summary": "The learner builds a booking board with time slots and runs a pretend clinic for one weekend, such as a family hair-braiding or bike-tire clinic. Some family members are secretly told to no-show or cancel late, and the learner works out why real clinics book ahead, send reminders and ask for early cancellations.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the board",
+     "do": [
+      "Pick a pretend clinic you can actually run, like hair braiding, bike tire pumping or a card-trick lesson",
+      "Make a board with fifteen-minute slots for one afternoon",
+      "Take bookings from family members and write a name in each slot"
+     ]
+    },
+    {
+     "name": "Plant the surprises",
+     "do": [
+      "Quietly ask one person to not show up and another to cancel five minutes before their slot",
+      "Ask one person who was not booked to walk in and ask for a turn"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Run the clinic and explain it",
+     "do": [
+      "Run the afternoon from the board and note what happened in each slot",
+      "Explain to the family why real clinics book ahead, send reminders and ask people to cancel early",
+      "Say one change you would make to your booking desk next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-4",
+   "name": "Ask the Front Desk",
+   "summary": "At a quiet moment during a family visit, and with a parent's okay, the learner asks the person at the front desk how booking works and what happens when people miss appointments. Afterwards the learner writes a short explainer for the family fridge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the questions",
+     "do": [
+      "Write two short questions, like how far ahead people book and what happens when someone does not come",
+      "Practice asking them politely in under a minute"
+     ]
+    },
+    {
+     "name": "Ask at the visit",
+     "do": [
+      "Check with your parent, then wait until there is no line at the desk",
+      "Ask your questions, listen, and thank the person"
+     ]
+    },
+    {
+     "name": "Make the explainer",
+     "do": [
+      "Write a short note on why clinics book ahead, send reminders and want early cancellations",
+      "Read it to the family and put it on the fridge next to the calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-005-5",
+   "name": "Kit Check for Someone Else",
+   "summary": "The learner offers to check the first-aid kit of a grandparent, a neighbor the family knows well, or their sports team or club, with a parent beside them. The owner gets back a checked kit, a marked list of what is out of date or used up, and a refill list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer and prepare",
+     "do": [
+      "Offer to check the first-aid kit of a grandparent, a neighbor you know well, or your team or club, and agree a time with its owner and your parent",
+      "Make a checklist from your own home kit's printed list, with a column for 'there', 'used up' and 'out of date'"
+     ]
+    },
+    {
+     "name": "Check the kit",
+     "do": [
+      "With a parent beside you, take each item out, tick it off and say what it is for",
+      "Read the date printed on each item, not only the date on the box, and mark anything out of date, used up, or with wet or damaged packaging",
+      "Hand any medicines to your parent to check; you only read their dates"
+     ]
+    },
+    {
+     "name": "Hand it back",
+     "do": [
+      "Write a refill list for the owner",
+      "Put every item back in its place so the next person finds it quickly",
+      "Show the owner the marked list, explain what two items are for and what needs replacing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 5,
+     "can_dos": [
+      "health-administration-05-hands-1",
+      "health-administration-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-5",
+   "name": "Appointment Helper for Grandparent",
+   "summary": "With a grandparent's or older relative's okay and a parent helping, the learner keeps a big-print calendar of that person's appointments for a season and reminds them the day before. The calendar shows a name, a place and a time, and never the reason for a visit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Offer the help",
+     "do": [
+      "With your parent, ask the relative if they would like help keeping track of their appointments",
+      "Agree together what goes on the calendar: the place and the time, and no reason for the visit"
+     ]
+    },
+    {
+     "name": "Set it up",
+     "do": [
+      "Make a big-print calendar with large numbers and space for each appointment",
+      "Copy in the appointments the relative tells you, and check each one back with them"
+     ]
+    },
+    {
+     "name": "Remind and look back",
+     "do": [
+      "The day before each visit, call or tell the relative the time and what to bring, like their glasses and health card",
+      "At the end of the season, ask the relative what helped and what to change, and show your parent the calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-hands-1",
+      "health-administration-10-hands-2",
+      "health-administration-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-010-6",
+   "name": "Six-Month Recall Wheel",
+   "summary": "Make a turning paper wheel that shows when each routine check-up in the family comes around again, using names and times only.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Sit with a parent and list who has a dentist, eye or yearly check-up",
+      "Find out why the office picks a time so far ahead"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Cut two paper circles, one bigger",
+      "Write the twelve months around the big one",
+      "Pin the small one in the middle with a paper fastener and draw an arrow to \"book now\""
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Put a sticker on the month of each visit, with a first name and no reason",
+      "Turn the arrow each month and tell a parent when it reaches a sticker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 10,
+     "can_dos": [
+      "health-administration-10-head-1",
+      "health-administration-10-hands-1",
+      "health-administration-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-015-6",
+   "name": "Follow the Paper Trail",
+   "summary": "Draw the path one check-in form takes through a clinic or school health office, from blank sheet to locked drawer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent there, ask the front desk when they are quiet what happens to a form after it is handed in",
+      "Ask to see a blank one only"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Use a box for each step, a diamond for each decision and an arrow for each handoff",
+      "Write who holds the form in each box"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Circle the places where the form waits",
+      "Star any question a patient has to answer twice"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Show the map to the person at the desk or a grown-up who knows the office",
+      "Fix the step you had wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 15,
+     "can_dos": [
+      "health-administration-15-head-1",
+      "health-administration-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-015-7",
+   "name": "Two Clocks in the Waiting Room",
+   "summary": "Time your own visit with a parent and split it into minutes of waiting and minutes of care.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw a table with arrive, check in, called back, seen, finished and checked out",
+      "Practice filling it for a made-up visit"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the clock time at each point of your own visit",
+      "Watch only your own family and write nothing about anyone else"
+     ]
+    },
+    {
+     "name": "Work out",
+     "do": [
+      "Add the waiting minutes and the care minutes",
+      "Draw a bar with a color for each"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Point to the longest wait",
+      "Give two fair reasons for it, such as an emergency before you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 15,
+     "can_dos": [
+      "health-administration-15-hands-1",
+      "health-administration-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-015-9",
+   "name": "Clinic Sign Squint Test",
+   "summary": "Redesign one confusing waiting-room sign and test it on five people until all five can follow it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a parent, pick a sign or notice in a health office's public area that takes too long to understand",
+      "Copy its words"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Cut it to one action in plain words",
+      "Add a simple picture and an arrow",
+      "Use large dark letters on a light background"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Show it for five seconds from across the room",
+      "Ask what they would do",
+      "Change it if anyone goes wrong"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Give both versions and your test results to the office",
+      "Let staff choose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 15,
+     "can_dos": [
+      "health-administration-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-015-10",
+   "name": "Living Room Clinic Dress Rehearsal",
+   "summary": "Run a pretend clinic at home over several days, with a job for everyone, until a toy patient gets from door to goodbye without a missed step.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make a door, a desk, a waiting chair and an exam room",
+      "Draw a picture card for each step"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Take turns as front desk, nurse, doctor and patient",
+      "Hand the picture card on at each step"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Laugh at what went missing, such as nobody saying when to come back",
+      "Put the cards in a better order"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Name each step and who does it for someone who did not play",
+      "Let them play the patient and tell you where they felt lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 15,
+     "can_dos": [
+      "health-administration-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-015-11",
+   "name": "Calm Corner Pitch",
+   "summary": "Plan a quiet corner for a waiting area on graph paper and pitch it to a grown-up who knows the place.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask three people you know what makes waiting hard, such as noise, bright lights or not knowing how long",
+      "Write their exact words"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the room to scale",
+      "Place the corner away from the door and television but in sight of the desk",
+      "Choose wipe-clean seats and no small toy parts"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "List what could be moved for free",
+      "Look up with an adult the price of anything to buy"
+     ]
+    },
+    {
+     "name": "Pitch",
+     "do": [
+      "Explain in two minutes who it helps and what it takes away from others",
+      "Answer the hardest question honestly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 15,
+     "can_dos": [
+      "health-administration-15-heart-1",
+      "health-administration-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-6",
+   "name": "Reorder Point Bandage Math",
+   "summary": "Work out a reorder point for three supplies in a club cupboard and prove it with a month of paper weeks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "The reorder point is what you use while waiting for the delivery plus a small cushion",
+      "Get the usual weekly use from the log or an estimate from the leader"
+     ]
+    },
+    {
+     "name": "Figure",
+     "do": [
+      "For bandages, gloves and cold packs, multiply weekly use by weeks to deliver",
+      "Add the cushion you chose and say why"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Roll a die for each week's use and play eight weeks",
+      "See whether you run out or overfill the shelf"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Tape a \"reorder now\" line on each box",
+      "Explain the number to the adult leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-7",
+   "name": "Season Kit Log Keeper",
+   "summary": "Keep a team's first-aid kit fully stocked for a season with the adult leader, with a log that matches the box every time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Agree on the contents list with the leader",
+      "Count everything",
+      "Leave any medicine to the adult alone"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "After each session write the item, how many and the date, with no name or injury",
+      "Refill from the spare box"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Once a month compare log and box",
+      "Look at expiry dates and torn wrappers",
+      "Put short-dated items in front"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Show the leader twelve weeks with no missing item",
+      "Explain any gap you could not close"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-hands-1",
+      "health-administration-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-8",
+   "name": "Two Supplier Restock Quote",
+   "summary": "Prepare a one-page restock proposal comparing two suppliers for an adult leader to approve and buy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Take what is below its reorder point",
+      "Write the exact size, count and type so that you compare like with like"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "With an adult, look up both suppliers",
+      "Work out the cost per piece with delivery and tax included",
+      "Check the shortest expiry date each will send"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Stay inside the budget the leader set",
+      "Say what you left out and why"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Let the leader approve, change or refuse it",
+      "The adult places the order, then you check the delivery against the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-9",
+   "name": "First In, First Out Shelf",
+   "summary": "Rearrange a supply shelf with an adult so that the item that expires first is always the first one picked up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Empty",
+     "do": [
+      "Set out sealed packets on a clean table with the adult",
+      "Put scissors and medicines aside for the adult"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Have the adult read out each expiry date",
+      "Line the packets up from soonest to latest",
+      "Put open or out-of-date ones in a box for the adult to deal with"
+     ]
+    },
+    {
+     "name": "Shelve",
+     "do": [
+      "Put new packets at the back and old ones in front",
+      "Make a picture label for each spot"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask someone to fetch a bandage",
+      "See whether they take the right one without being told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-head-1",
+      "health-administration-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-10",
+   "name": "Ice Pack Spike Question",
+   "summary": "Practice reading six weeks of an invented supply log and raising one worry with an adult without guessing or naming anyone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Chart weekly use of cold packs, bandages and gloves",
+      "Mark any week with more than double the usual"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "List five ordinary causes, such as a hot week, a wrong count or a new field",
+      "Cross out nothing yet"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Practice \"we used nine cold packs this week and usually use three, I thought you should know\"",
+      "Have a partner play the leader and press you for a name you do not give"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show that your report has a number, a date and no names",
+      "Explain why who and why belong to the adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-020-11",
+   "name": "Tournament Day Supply Forecast",
+   "summary": "Plan the first-aid supplies for one club event from past use, then check your forecast against what was truly used.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask the leader for past logs, the number of players and the hours",
+      "Ask the event's qualified first aider what must be on site"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Work out use per hundred players",
+      "Add a margin",
+      "List what goes in each kit and who carries it"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Pack sealed supplies with the adult",
+      "Have the first aider check the kit and sign the list"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Count what came back",
+      "Write the forecast, the real use and one change for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 20,
+     "can_dos": [
+      "health-administration-20-hands-1",
+      "health-administration-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-025-6",
+   "name": "Itis, Ectomy, Ology Workout",
+   "summary": "Drill thirty word parts on cards for three weeks until you can take apart twenty unseen medical terms aloud.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Put a prefix, root or suffix on each card, such as hypo-, cardi- and -itis",
+      "Write the meaning and one term on the back"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Mix the cards daily",
+      "Move known ones to a weekly pile and missed ones to tomorrow"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put parts together to make real terms and check each in a medical dictionary",
+      "Note traps such as ileum and ilium"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone read you twenty new terms",
+      "Split each with slashes and give its literal meaning",
+      "Score at least seventeen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 25,
+     "can_dos": [
+      "health-administration-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-025-7",
+   "name": "Overbooked Dr. Nobody",
+   "summary": "Build one day's appointment schedule for an invented clinic, then fit in the late, the urgent and the no-show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "In a spreadsheet make two invented doctors, 15-minute slots and visit types of 15 and 30 minutes",
+      "Block lunch and two slots for urgent visits"
+     ]
+    },
+    {
+     "name": "Book",
+     "do": [
+      "Enter twenty invented patients with an ID, visit type and time",
+      "Add a check that flags a double booking"
+     ]
+    },
+    {
+     "name": "Disrupt",
+     "do": [
+      "Have a partner deal out six problems, such as a doctor delayed by forty minutes",
+      "Reschedule and note who must be called"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Sort by doctor and time",
+      "Filter to find the first free 30-minute slot in under ten seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 25,
+     "can_dos": [
+      "health-administration-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-025-9",
+   "name": "Open Chart on the Counter",
+   "summary": "Rehearse six situations in which someone else's health information is easy to see, and show a mentor what you would do in each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make scene cards with invented people, such as a screen left on, a friend's cast photo and a cousin asking what you overheard",
+      "Add what each person might feel if it spread"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Play each with a partner who pushes",
+      "Look away, say no in one sentence and tell the adult in charge"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Practice telling a friend why \"I would not post it\" is not enough when you should not have looked",
+      "Let the friend argue back"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the mentor pull two new scenes",
+      "Answer without naming a patient or making fun of anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 25,
+     "can_dos": [
+      "health-administration-25-heart-1",
+      "health-administration-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-025-10",
+   "name": "Mail Merge Reminder Letters",
+   "summary": "Produce twenty correct reminder letters for a made-up clinic from one clean spreadsheet and catch the planted errors before they \"go out.\"",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Have a partner hand you a list of invented patients with five faults, such as a missing time or two rows for one person",
+      "Sort and filter to find all five"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a letter with name, day, time, place and what to bring",
+      "Leave the reason for the visit off, and say why"
+     ]
+    },
+    {
+     "name": "Merge",
+     "do": [
+      "Create the letters",
+      "Check five against the sheet by reading aloud with your partner"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Count letters made, held back and fixed",
+      "Add a rule that would have stopped the commonest fault"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 25,
+     "can_dos": [
+      "health-administration-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-6",
+   "name": "Right Door, Right Time Cards",
+   "summary": "Sort twenty-four situation cards into the right care setting and have a health worker or nurse in the family's circle check your reasoning.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read what primary care, urgent care, an emergency department, a ward and a pharmacist each offer, from a health department or hospital page",
+      "Write one sentence for each"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Write cards such as a refill, a twisted ankle and chest pain with sweating",
+      "Place each, and put any life-threatening sign with calling emergency services"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Go over the pile with a parent and a qualified health worker",
+      "Ask about the ones that depend on the hour or the person"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say why an emergency department treats the sickest first and not the earliest",
+      "Add who to call when you cannot decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-7",
+   "name": "Sample Bill, Line by Line",
+   "summary": "Work a practice medical bill and its explanation of benefits until you can say who pays every dollar.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Use a sample bill and explanation of benefits from an insurer's or public program's teaching page",
+      "Never use a real person's"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Find the charge, the allowed amount, the adjustment, the deductible, the copay or coinsurance, and what the patient owes",
+      "Note that the explanation of benefits is not a bill"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Redo the sums for a patient who has met the deductible",
+      "Do it again for one who has not"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Walk a parent through it",
+      "Have them ask one \"why\" and look up the answer you lacked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-8",
+   "name": "Health Services on One Sheet",
+   "summary": "Publish a checked one-page guide to nearby health services for a school or community group.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "From each service's own website, take the hours, address, phone, languages, how to book and whether it takes walk-ins",
+      "Write the date you looked"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Group by need rather than by name",
+      "Put emergency services and the 988 crisis line at the top",
+      "Use words a tired reader can follow"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Have an adult call or check every entry",
+      "Correct it and mark anything you could not confirm"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand it to the school nurse or group leader for approval",
+      "Agree who will check it again and when"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-9",
+   "name": "Waiting for Triage, Told Fairly",
+   "summary": "Write a fair 500-word profile of one kind of health service that its patients and its staff would both recognize.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Gather its own public pages and its published quality or wait figures",
+      "Add one article that criticizes it"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "With a parent's agreement, ask one adult who has worked in such a place and one who has used it what works and what is hard",
+      "Use no names or health details"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give two strengths and two problems with evidence",
+      "Explain causes such as staffing or bed space, never lazy staff"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have both readers mark any sentence that is unfair",
+      "Revise it and show the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-heart-1",
+      "health-administration-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-10",
+   "name": "Three Families, One Broken Arm",
+   "summary": "Compare what one invented injury could cost three invented families with private insurance, a public program and no insurance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Write three households with a plan summary for each",
+      "Use a sample Summary of Benefits and Coverage for the insured one and official pages for the public program"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow the arm through urgent care, imaging, cast and follow-up",
+      "Work out deductible, copay and out-of-pocket limit at each stop"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look up what help an uninsured family may ask for, such as a nonprofit hospital's financial assistance policy",
+      "Note who has to apply and by when"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the three totals side by side to an adult who knows insurance",
+      "Say which figures are guesses and avoid blaming anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-head-2",
+      "health-administration-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-030-11",
+   "name": "Public Board Meeting Listener",
+   "summary": "Attend an open meeting of a public health board or hospital district with a parent and report one decision about how care is organized.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Find the agenda",
+      "Choose one item on services, budget or access",
+      "Look up three terms in it"
+     ]
+    },
+    {
+     "name": "Attend",
+     "do": [
+      "Go with a parent or watch the public stream together",
+      "Write who spoke, what they asked for and how the vote went"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Explain in one page who gains, who waits longer and who pays",
+      "Keep your opinion in its own paragraph"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare your account with the minutes when they are published",
+      "Correct anything you misheard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 30,
+     "can_dos": [
+      "health-administration-30-head-1",
+      "health-administration-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-080-6",
+   "name": "Four-Week Schedule That Holds",
+   "summary": "Build and run a four-week staff schedule for a unit from its real demand and explain every gap to your manager.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Chart arrivals or work by hour and day",
+      "Turn the volume into staff hours using a standard you can defend"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Cover the peaks, breaks, leave and licenses or skills required",
+      "Post it early",
+      "Let staff raise fairness problems"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Track overtime, unfilled shifts and waits daily",
+      "Use the agreed on-call or float plan before asking favors"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show planned against actual hours",
+      "Name the cause of each gap and the one rule you will change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 80,
+     "can_dos": [
+      "health-administration-80-hands-1",
+      "health-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-080-7",
+   "name": "Variance Note Worth Reading",
+   "summary": "Write a monthly budget variance note for three months in which every material gap has a cause and an action.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Separate volume, rate and efficiency for labor",
+      "Separate timing from true overspending for supplies"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Go from the ledger line to the invoice or timesheet",
+      "Correct a miscoded charge instead of explaining it away"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Keep it to a page with the amount, cause and action",
+      "Add the owner and a forecast to year end"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare last month's forecast with what happened",
+      "Have your finance partner grade the reasoning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 80,
+     "can_dos": [
+      "health-administration-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-080-8",
+   "name": "Survey-Ready Any Tuesday",
+   "summary": "Walk your unit as an accreditation surveyor would and close every finding with dated proof.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Take the current standards that apply to the unit",
+      "Turn ten into questions a surveyor could ask any staff member"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one process from start to finish with a colleague from another unit",
+      "Check postings, locked storage, screens and staff knowledge without opening patient files"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Sort findings by risk to patients and privacy, not by ease",
+      "Give each an owner and a date"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Go back to see the fix working",
+      "Hand your compliance partner the evidence for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 80,
+     "can_dos": [
+      "health-administration-80-head-1",
+      "health-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-080-10",
+   "name": "Robot Scheduler Reality Check",
+   "summary": "Set and run the checks that decide whether an online booking tool or coding software may keep working in your unit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write how it could fail, such as wrong visit length, blocked older patients or an unsupported code",
+      "Choose a measure and stop limit for each"
+     ]
+    },
+    {
+     "name": "Baseline",
+     "do": [
+      "Record the same measures for the human process",
+      "Include calls from people who gave up on the tool"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Review a random sample weekly by hand",
+      "Break results down by language and age group",
+      "Log every override"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Pause, adjust or keep the tool at the date you set",
+      "Tell staff and the vendor what the evidence showed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 80,
+     "can_dos": [
+      "health-administration-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-080-11",
+   "name": "Own-Team Incident, Same Day",
+   "summary": "Train your unit to report its own privacy slips and safety concerns within the day by drilling one invented case that makes the team look bad.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Invent a case with your own role partly at fault, such as a list left in the cafeteria",
+      "Have the privacy officer check it"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Hand it to each shift",
+      "Time the path from finding it to the official report",
+      "Note who hesitated and why"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Remove one barrier, such as a form nobody can find",
+      "Say in front of the team how you will treat an honest report"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Run a second drill a month later",
+      "Share the times and what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 80,
+     "can_dos": [
+      "health-administration-80-heart-1",
+      "health-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-090-6",
+   "name": "Service Line Under the Lens",
+   "summary": "Analyze a service line's costs, payer mix and margin and show leaders what one proposed change would do to all three.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Gather volumes, net revenue by payer, direct cost and allocated overhead",
+      "Reconcile the total to the finance report"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Work out contribution margin and full margin",
+      "Explain why closing a line with a positive contribution can hurt"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Test the change with a base, good and bad case",
+      "Vary payer mix by five points and volume by ten percent"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take it to the finance lead and a clinician from the line",
+      "Correct the assumption each finds weakest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 90,
+     "can_dos": [
+      "health-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-090-8",
+   "name": "Rule Change to Board Brief",
+   "summary": "Turn a new law or payment rule into a two-page brief that leaders can decide from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Go to the official text and the agency's summary",
+      "Note the effective date, who is covered and what is still a proposal"
+     ]
+    },
+    {
+     "name": "Size",
+     "do": [
+      "Estimate the effect on revenue, staff work and patients from your own organization's figures",
+      "Give a range"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Have counsel, finance and a front-line manager check it",
+      "Mark where they disagree"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Open with the decision needed",
+      "Give two options and the cost of waiting",
+      "Follow up with a one-page plan for the choice made"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 90,
+     "can_dos": [
+      "health-administration-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-090-9",
+   "name": "Who Loses, Named Aloud",
+   "summary": "Take one real trade-off among patients, staff and budget through a fair process and explain the result to those who lose by it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Write the choice, such as closing evening hours",
+      "List who gains and loses, with numbers and with faces from each group"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Meet the people affected before deciding",
+      "Use a fair-process standard such as accountability for reasonableness, with public reasons and a way to appeal"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Publish the reason and the evidence",
+      "Put in place what would soften the loss"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Tell the losing group in person",
+      "Review the harm after ninety days and change course if it is worse than promised"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 90,
+     "can_dos": [
+      "health-administration-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-090-10",
+   "name": "Department Shadow Swap Month",
+   "summary": "Arrange and join a month of half-day swaps in which department leaders work beside one another's staff and fix one shared problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pair",
+     "do": [
+      "Match units that blame each other, such as patient access and billing",
+      "Agree on privacy, purpose and non-clinical tasks only"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Each leader notes three things that their own unit does to make the other's work harder",
+      "The pair compare lists without defending them"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Choose one handoff",
+      "Write its new standard together",
+      "Measure rework before and after"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Have the front-line staff judge whether it got better",
+      "Keep the swap if they ask for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 90,
+     "can_dos": [
+      "health-administration-90-heart-1",
+      "health-administration-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-090-11",
+   "name": "Community Needs, Beyond the Average",
+   "summary": "Build one section of a community health needs assessment that shows whom the average hides and what the organization could do about it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Combine public health, census and service data",
+      "Break it down by neighborhood, age and language",
+      "Protect small groups"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Work with trusted community organizations to hear from people the data misses",
+      "Pay attention to those who no longer come"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Score needs by size, seriousness and what can truly change",
+      "Let community members share in the scoring"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Tie one need to a budget line, an owner and a measure",
+      "Bring the result back to the people who spoke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 90,
+     "can_dos": [
+      "health-administration-90-hands-2",
+      "health-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-100-7",
+   "name": "Pre-Registered Evaluation Plan",
+   "summary": "Write a full evaluation protocol for a change in care delivery and lock its measures before anyone sees a result.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "State the population, change, comparison and outcome",
+      "Do a structured review and grade the evidence"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose among an interrupted time series, stepped wedge, matched comparison or trial",
+      "Justify it against history, regression to the mean and selection"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Name one primary outcome, the smallest effect worth having and the analysis",
+      "Ask the review board whether it is research or improvement"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a statistician and a front-line manager try to break it",
+      "Date and store the final version before the change starts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 100,
+     "can_dos": [
+      "health-administration-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-100-8",
+   "name": "AI Gatekeeping Charter",
+   "summary": "Set the rules by which a health service approves, watches and switches off AI and data systems, and prove they are followed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every tool that scores, sorts or writes about patients, including those hidden inside other software",
+      "Name an owner for each"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write tests for privacy, security, fairness across patient groups and human review",
+      "State who may say no"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Put one existing tool through the charter using local data",
+      "Examine a poor proxy, such as past cost standing in for illness"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check overrides, drift and complaints each quarter",
+      "Report any tool that ran outside the rules and what was done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 100,
+     "can_dos": [
+      "health-administration-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-100-9",
+   "name": "Bad News Board Packet",
+   "summary": "Prepare and present results to a board that include a clear failure, and be judged on whether members understood it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put the missed target in the first paragraph",
+      "Show the measure promised, the result and the confidence in it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Separate a wrong idea from a poor rollout",
+      "Say what it cost patients, staff and money"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Let a critical voice speak before you conclude",
+      "Answer \"what did you know and when\" directly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask two members afterward to say the result in their own words",
+      "Correct the minutes if they soften it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 100,
+     "can_dos": [
+      "health-administration-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-100-10",
+   "name": "Fellow's Year in the Room",
+   "summary": "Mentor an administrative fellow or new manager for a year, with real decisions of growing size and credit in their name.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on four abilities to prove, such as leading a budget, handling a complaint and changing a process",
+      "Choose who will judge each"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Bring them to hard meetings",
+      "Explain afterward what you were weighing and where you were unsure"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give them one decision a quarter that they own",
+      "Step in only for harm or law"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Collect evidence for the four abilities",
+      "Have another leader confirm it",
+      "Name their work in every report that uses it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 100,
+     "can_dos": [
+      "health-administration-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-health-administration-100-11",
+   "name": "Failed Service, Reopened File",
+   "summary": "Study six closed or failed health services over as many weeks and distill a design checklist that would have caught their faults.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose cases with published evaluations, audits or inquiries",
+      "Include one that was popular but did not work"
+     ]
+    },
+    {
+     "name": "Reconstruct",
+     "do": [
+      "Write what the designers believed and which signs were ignored",
+      "Add who paid the price"
+     ]
+    },
+    {
+     "name": "Distill",
+     "do": [
+      "Turn repeated faults into ten questions",
+      "Give each a pass mark, such as demand proved by bookings and not by a survey"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Run a current proposal through them with colleagues",
+      "Publish the answers and what the checklist failed to see"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "health-administration",
+     "rung": 100,
+     "can_dos": [
+      "health-administration-100-head-1",
+      "health-administration-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

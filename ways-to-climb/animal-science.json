@@ -1,0 +1,1261 @@
+{
+ "ladder": "animal-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-animal-science-060-5",
+   "name": "Farmer Question Day",
+   "summary": "The student answers real questions from livestock owners with sound evidence.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and research",
+     "do": [
+      "Collect three questions through an extension or school program",
+      "Find strong evidence",
+      "Have a teacher review the answers"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Explain in plain words",
+      "Say what is uncertain, and send any medicine or sick-animal question to a vet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-heart-1",
+      "animal-science-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-020-5",
+   "name": "Missing Day Growth Ledger",
+   "summary": "Work out average daily gain and feed for each pound of gain from a record that keeps its gaps and mistakes in plain sight.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Use your project animal's record, or a practice set from a club leader",
+      "Stay outside the pen and have the adult do all feeding, catching and weighing"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write start weight, dates, feed offered and feed left",
+      "Use \"missed\" for a missing day and draw one line through an error"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Divide weight gained by days",
+      "Divide feed eaten by gain",
+      "Show units and have an adult redo one line"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain how a full gut or a new scale could change the result",
+      "Show a week that looked bad and what the record really says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 20,
+     "can_dos": [
+      "animal-science-20-hands-1",
+      "animal-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-6",
+   "name": "Polled or Horned Coin Calves",
+   "summary": "Use two marked coins to make forty pretend calves and test a Punnett square against real chance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Let P mean polled and p mean horned",
+      "Put one letter on each coin side",
+      "Draw the square for two Pp parents"
+     ]
+    },
+    {
+     "name": "Toss",
+     "do": [
+      "Toss both coins for each calf",
+      "Count PP, Pp, pp, polled and horned",
+      "Keep a run that looks strange"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Change the counts to percents",
+      "Join your forty with another person's",
+      "Look for three polled to one horned"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Make a pp by PP cross",
+      "Tell why a polled calf can still carry the horned gene and why real horn traits have exceptions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-7",
+   "name": "Three Generations Without a Hole",
+   "summary": "Build a readable three-generation pedigree from released records and find where a missing parent changes the choice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use a sample pedigree or ask an owner for permission",
+      "Copy animal ID, birth date, parents and one measured trait"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Place the sire's side above the dam's",
+      "Keep half brothers and sisters straight",
+      "Put unknown, never a guess, in a blank"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Trace one ancestor who appears twice",
+      "Compare parents' records with the young animal's own record"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone choose one of two breeding cards",
+      "Explain the record you would trust, the family risk and what is still missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-8",
+   "name": "Four in the Ring on Paper",
+   "summary": "Place one photo class of four animals each week and give reasons that explain your order from top to bottom.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Choose one species and purpose, such as breeding ewes",
+      "Learn six parts and structural words",
+      "Get side, rear and front photos"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Rank 1, 2, 3 and 4 before reading comments",
+      "Sort the pairs as easy, close or hard",
+      "Write the biggest difference in each"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give reasons in under a minute",
+      "Compare top pair, middle pair and bottom pair",
+      "Grant one advantage to the lower animal"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check against an official or mentor placing",
+      "Score in the contest's current way",
+      "Show a hard pair you now judge better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-9",
+   "name": "Two Placings One Fair Talk",
+   "summary": "Defend your class of four to someone with a different order, then change it only if the evidence is better.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Each person places the same video alone",
+      "Write purpose, order and the deciding body feature for each pair"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Let the other person finish",
+      "Repeat their best reason",
+      "Ask \"Where do you see that?\"",
+      "Answer about animals, not people"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Watch the video again",
+      "Change, keep or call a pair unclear",
+      "Write what moved you"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Tell a mentor the other person's reasons so well that they agree",
+      "End with your own final placing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-heart-1",
+      "animal-science-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-10",
+   "name": "Purpose Picks the Winner",
+   "summary": "Judge the same four records and videos for two buyers and show why the best animal changes with the job.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Write needs for a small grass farm and a high-output farm",
+      "Include climate, feed, temperament and must-have limits"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use pedigrees, performance numbers and video",
+      "Remember that genetic predictions compare within their proper breed or base"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Rank for each buyer",
+      "Mark a flaw as a deal breaker or a trade",
+      "Do not add points for a trait the buyer cannot use"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have two adults play the buyers",
+      "Answer their questions and hand each a half-page reason with one risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-hands-1",
+      "animal-science-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-025-11",
+   "name": "Teach the Chestnut Horse Square",
+   "summary": "Teach a beginner dominant and recessive genes using horse coats while owning up to what one simple square leaves out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Use E for making black pigment and e for the recessive form",
+      "Explain that two e copies, written ee, give a chestnut base"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Cross two Ee parents",
+      "Write possible gene pairs and base coats",
+      "Keep the separate bay and dilution genes in a \"not in this square\" box"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let the learner cross EE with ee",
+      "Ask for the parent egg and sperm letters before the square"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give a new trait card",
+      "Have them predict and correct each answer",
+      "Change the one word that caused confusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 25,
+     "can_dos": [
+      "animal-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-060-6",
+   "name": "Least-Cost Ration on Trial",
+   "summary": "Make three computer rations for one species and stage and reject the cheapest one if a real animal could not use it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use current published requirements, a named live weight and production level",
+      "Enter feed analyses on dry matter",
+      "Set safe mineral and intake limits"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Solve for cost",
+      "Then cap a hard-to-mix feed and change one ingredient price",
+      "Inspect shadow prices and unmet needs"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check amino acids, fiber or physical form, mineral ratios, moisture and feed intake",
+      "Ask if workers can mix the smallest amount"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Take the paper ration to a nutrition instructor",
+      "Defend one more costly choice and state the feed test needed before use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-060-7",
+   "name": "Breeder's Equation Reality Check",
+   "summary": "Predict response to one generation of selection and show why the real herd can miss the neat answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Calculate",
+     "do": [
+      "Use R equals h squared times S for a named trait",
+      "Put heritability, selection difference, mean and units in view"
+     ]
+    },
+    {
+     "name": "Vary",
+     "do": [
+      "Compare high and low heritability",
+      "Add accuracy and generation interval",
+      "Turn a one-generation answer into change per year"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Use a published genetic correlation",
+      "Predict the unwanted trait that moves too",
+      "Do not turn a population value into an individual's fate"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain what narrow-sense heritability means to a genetics instructor",
+      "Name one way environment, small numbers or inbreeding breaks your forecast"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-060-8",
+   "name": "Pen Trial to Journal Page",
+   "summary": "Analyze released animal trial data in a statistics program and write methods and results that do not claim more than the pen can prove.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Find experimental unit, treatment, block, baseline and missing pens",
+      "Draw raw points before running a test"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Choose a two-group t-test or ANOVA by design",
+      "Inspect residuals and variance",
+      "Use a planned comparison instead of testing every pair"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Report estimate, spread, degrees of freedom, confidence interval and exact p-value",
+      "Name software and the pen as the unit"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give data and code to a statistics mentor",
+      "Have them repeat one table",
+      "Correct one sentence that turned \"not significant\" into \"the same\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-060-9",
+   "name": "Uncertainty in One Farm Radio Minute",
+   "summary": "Turn one animal science paper into a ninety-second talk that gives listeners the finding, limit and practical meaning.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find the study's animal, place, number, comparison and effect size",
+      "Do not use only the press release"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the result first",
+      "Use a number people can picture",
+      "Say who was not studied and what would make you wait"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play a recording to two nonscientists",
+      "Ask what they would do",
+      "Remove any word that sounds like proof or a sales promise"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an author or animal science instructor check facts and tone",
+      "Keep the first misunderstanding and the sentence that repaired it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-060-10",
+   "name": "Two Traits Pulling Apart",
+   "summary": "Build a paper selection index for milk yield and fertility and show how a fast gain in one can spend the other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use a university teaching set",
+      "Copy heritability, genetic variance, correlation and economic value with each source"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Compare selection on milk alone with a two-trait index",
+      "Keep phenotypic and genetic correlation apart"
+     ]
+    },
+    {
+     "name": "Project",
+     "do": [
+      "Run five generations",
+      "Show gain, loss, uncertainty and genetic diversity",
+      "Test economic values twenty percent higher and lower"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a breeding instructor",
+      "Choose a stopping rule and one new trait record the herd would need before believing it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 60,
+     "can_dos": [
+      "animal-science-60-head-2",
+      "animal-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-080-6",
+   "name": "Map the Studies That Disagree",
+   "summary": "Write a structured review on one animal science question and explain disagreement by design before voting by paper count.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Register question, species, dates and two databases",
+      "Save strings and reasons for each paper left out"
+     ]
+    },
+    {
+     "name": "Extract",
+     "do": [
+      "Put animal type, unit, dose or design, outcome, effect and funding in one table",
+      "Contact authors only through your research supervisor"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check randomization, blinding, baseline and missing results",
+      "Group unlike studies apart instead of averaging every number"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a second reader repeat twenty choices",
+      "State one testable hypothesis, the best evidence against it and the exact gap it fills"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 80,
+     "can_dos": [
+      "animal-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-080-7",
+   "name": "Power by Pen Not by Pig",
+   "summary": "Defend an animal number from the pen variance and smallest useful effect, not from whatever number the barn can hold.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Name treatment assigned to pen, primary outcome and useful difference",
+      "Get pilot or published pen-level variance"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Add repeated days within animal and animals within pen",
+      "Compare block, replicate and dropouts",
+      "Count false claims at zero effect"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Find animals that add little compared with more pens",
+      "Use the three Rs to stop a study that cannot answer the question"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Hand code and assumptions to a statistician and animal committee member",
+      "Accept a smaller claim if the needed study is too large"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 80,
+     "can_dos": [
+      "animal-science-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-080-9",
+   "name": "Authorship Before the Barn Opens",
+   "summary": "Settle data, authorship, funding and credit while the study team is still friendly and no result is known.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name",
+     "do": [
+      "List who will plan, collect, analyze, write and guard animals",
+      "Ask technicians and students what record they need of their work"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Use the journal's current authorship rule",
+      "Set data owner, access, conflict notice and what happens if roles change"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Act out a missing field book, funder's wording request and extra senior name",
+      "Decide who can stop submission"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Put the agreement with the protocol",
+      "Have every contributor correct their part",
+      "Reopen it at midstudy and before the author list goes in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 80,
+     "can_dos": [
+      "animal-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-080-11",
+   "name": "Student Helpers Find the Drift",
+   "summary": "Direct a season of short data-quality clinics so student helpers learn to catch their own errors early.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Give every helper the same released clips and record cards",
+      "Compare score, time and explanation with trained staff"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Use one disagreement a week",
+      "Let the helper rewrite the definition",
+      "Keep live animal work with approved trainers"
+     ]
+    },
+    {
+     "name": "Blind",
+     "do": [
+      "Insert ten percent repeat cases",
+      "Plot error by person and date without shaming",
+      "Ask why everyone may be drifting together"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare first and last sets",
+      "Have a helper train the next person",
+      "Credit those whose rule changed the study manual"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 80,
+     "can_dos": [
+      "animal-science-80-hands-1",
+      "animal-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-090-6",
+   "name": "Client Ration Follow-Through",
+   "summary": "Write a feeding recommendation for one herd or flock and stay with it long enough to learn whether it worked.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Agree on goal and record limits",
+      "Use feed tests, intake, body condition, output, cost and food-safety rules",
+      "Send illness to the veterinarian"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give weights, dry matter, mixing order, transition, labor and review date",
+      "Include one option that costs less to carry out"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Have farm staff do every check in the pens and at the mixer while you work from their records",
+      "Adjust only one main factor at a time",
+      "Report benefits lost to waste"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare the promised measures by group and season",
+      "Let the client and another nutritionist challenge the credit you claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 90,
+     "can_dos": [
+      "animal-science-90-hands-1",
+      "animal-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-090-7",
+   "name": "Additive Claim Evidence File",
+   "summary": "Judge one feed additive claim against independent trials and give a producer a use, test or pass verdict.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pin",
+     "do": [
+      "Write animal, dose, basal ration, outcome and exact label claim",
+      "Separate sales testimony from peer-reviewed data"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare all found trials, funder, effect size, pens, side effects and results in similar farms",
+      "Look for missing negative studies"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "Find break-even effect with labor and withdrawal rules",
+      "Name a farm record strong enough to spot a true change"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Deliver one page with verdict, uncertainty and the next trial needed",
+      "Ask a competing specialist to find one unfair choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 90,
+     "can_dos": [
+      "animal-science-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-090-8",
+   "name": "Ethics Case From Your Own Desk",
+   "summary": "Take one disguised conflict from professional advice through the current animal scientist code and make a choice you could explain to the client.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a changed case about funding, seller commission, welfare, private data or work beyond your skill",
+      "Remove every clue to identity"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Cite the exact code duty",
+      "Name who benefits",
+      "Compare disclose, refer, decline and stop"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Argue the tempting choice as strongly as you can",
+      "Ask what the animal and public would know if it became news"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Discuss it with a certified peer",
+      "Keep the decision rule and one change to your next consulting agreement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 90,
+     "can_dos": [
+      "animal-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-090-10",
+   "name": "Extension Day With a Season After",
+   "summary": "Teach producers one evidence-based change and follow what they did after the friendly evaluation forms were filed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet five producers before writing slides",
+      "Learn their size, language, records and why the last advice failed"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use one real cost sheet, a hands-on record exercise and two farm sizes",
+      "Let a producer explain a practical limit"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Call at two and six months",
+      "Collect a small agreed measure and why people did not change",
+      "Protect farm names"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Tell attendees and research staff what worked where",
+      "Train a young professional to lead the next session and record their growth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 90,
+     "can_dos": [
+      "animal-science-90-hands-1",
+      "animal-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-090-11",
+   "name": "Genetics Advice for Three Herds",
+   "summary": "Give three unlike herds a season of breeding advice and prove that their genetic plans should not match.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Know",
+     "do": [
+      "Learn each herd's market, feed, environment, health records and present genetic base",
+      "Name a trait the owner values but does not measure"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use suitable genetic predictions and accuracies",
+      "Plan inbreeding, calving or birth ease, output and fertility by herd, not one total rank"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Review breeding, birth and culling records each month",
+      "Send animal treatment and hands-on breeding tasks to their trained people"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show which predicted change is too early to judge",
+      "Have another geneticist review one choice",
+      "Give each owner a next-generation record plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 90,
+     "can_dos": [
+      "animal-science-90-head-1",
+      "animal-science-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-100-6",
+   "name": "Frontier Question in Five Figures",
+   "summary": "Map the edge of one animal science discipline in five figures and end with a question that could prove the current view wrong.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take ten years of core papers and opposing work",
+      "Mark method, species and animal welfare limits before headline result"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show known, doubtful, contradictory, technically blocked and untested in separate panels",
+      "Use effect and uncertainty where data allows"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Frame one mechanism or cause question",
+      "State the result that would break it and the smallest responsible first study"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Ask three specialists from different labs to cut a panel",
+      "Publish the review with their strongest unresolved objection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 100,
+     "can_dos": [
+      "animal-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-100-7",
+   "name": "Thesis Chapter That Can Be Repeated",
+   "summary": "Finish one original animal science thesis chapter that another laboratory can repeat and a committee can truly test.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Protect",
+     "do": [
+      "Register hypothesis, animal need, primary outcome, sample size and analysis with the approved research group",
+      "Use existing data when it answers the question"
+     ]
+    },
+    {
+     "name": "Conduct",
+     "do": [
+      "Keep protocol versions, exclusions, blind codes and sample trail",
+      "Let trained approved people perform every animal procedure"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use ARRIVE items, estimate and uncertainty",
+      "Put failures and unplanned changes in view",
+      "Share permitted data and code"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have an outside researcher rerun a main table",
+      "Answer the committee",
+      "Submit the corrected manuscript to a peer-reviewed journal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 100,
+     "can_dos": [
+      "animal-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-100-8",
+   "name": "Manuscript Review That Helps",
+   "summary": "Review one animal science manuscript confidentially and tell its editor what the design can support, repair or never prove.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Accept only without conflict",
+      "Read objective, design, animals and analysis before the discussion",
+      "Ask the editor before using a helper or AI tool"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Find experimental unit, random allocation, blinding, endpoint, attrition and claim",
+      "Look for welfare missing from methods"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put fatal limits before repairs",
+      "Number major and small notes",
+      "Ask for facts, not your own favorite citation"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare with another review after the editor allows it",
+      "Keep no confidential file",
+      "Add one missed fault to your own review method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 100,
+     "can_dos": [
+      "animal-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-100-9",
+   "name": "Finding to Barn Practice Trial",
+   "summary": "Lead a program that turns one strong finding into animal practice and stops spread if welfare or results do not hold.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find evidence across several settings",
+      "Bring producers, animal staff, veterinarian, economist and critic to set the useful measure"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Have authorized farm teams make every change and animal check at willing sites in stages",
+      "Track animal results, work time, cost and reach from their reports",
+      "Use a written stop signal"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Compare delivery failure with a finding that failed",
+      "Let sites explain changes they needed",
+      "Check outcomes in groups that usually opt out"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish where it helped, did nothing or harmed",
+      "Have an outside review decide spread, change or stop before a grant report calls it success"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 100,
+     "can_dos": [
+      "animal-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-animal-science-100-11",
+   "name": "Next Scientist Leads the Room",
+   "summary": "Train two young animal scientists over a full research cycle until they can defend evidence, care for a team and tell you no.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree on one science, one leadership and one personal goal",
+      "Separate mentoring from decisions that affect pay or grades where possible"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand over a paper choice, budget cut, review talk and hard welfare question",
+      "Stay as a visible second, not the hidden boss"
+     ]
+    },
+    {
+     "name": "Exchange",
+     "do": [
+      "Have them teach you a new method",
+      "Ask about workload and credit",
+      "Bring in a mentor with different experience"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let each lead a study review with outside judges",
+      "Compare decisions, dissent and team trust",
+      "Write what responsibility they now hold without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "animal-science",
+     "rung": 100,
+     "can_dos": [
+      "animal-science-100-heart-1",
+      "animal-science-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

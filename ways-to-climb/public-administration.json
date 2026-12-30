@@ -1,0 +1,1225 @@
+{
+ "ladder": "public-administration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-public-administration-000-5",
+   "name": "Who Takes Care of This Place",
+   "summary": "The learner visits a shared place and finds the people who keep it going.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and find",
+     "do": [
+      "Go with an adult to a park or library",
+      "Notice someone working",
+      "Say thank you"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Do one small thing to leave it nice",
+      "Draw what they do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 0,
+     "can_dos": [
+      "public-administration-00-head-1",
+      "public-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-000-1",
+   "name": "Map Our Shared Places",
+   "summary": "The learner draws a picture map of places near home that everyone shares, such as a park, a library, a school and a road, and adds a small drawing of a person who works to keep each one running.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the places",
+     "do": [
+      "With a grown-up, name places near home that belong to everyone, not to one family",
+      "Pick at least two you have visited"
+     ]
+    },
+    {
+     "name": "Make the map",
+     "do": [
+      "Draw the places on a big sheet with your home in the middle",
+      "Next to each, draw a person who works to keep it running, such as a park keeper or a librarian",
+      "Show the map to someone and say what one of the workers does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 0,
+     "can_dos": [
+      "public-administration-00-head-1"
+     ]
+    },
+    {
+     "ladder": "urban-and-regional-planning",
+     "rung": 0,
+     "can_dos": [
+      "urban-and-regional-planning-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-000-3",
+   "name": "My Turn at the Desk",
+   "summary": "For a month of library or post office visits, the learner waits their turn in the line at the counter without pushing ahead, and then asks for what they need in their own words, with a grown-up beside them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Play 'shop counter' at home, taking turns being the worker and waiting in line",
+      "Practice one sentence to ask for what you need"
+     ]
+    },
+    {
+     "name": "Keep it up",
+     "do": [
+      "On each visit for a month, join the end of the line and wait without pushing ahead",
+      "When it is your turn, say hello and ask for what you need",
+      "Tell a grown-up after each visit how waiting went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 0,
+     "can_dos": [
+      "public-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-070-7",
+   "name": "Walk the Permit Backward",
+   "summary": "Map how a permit or application really moves through an office with the staff who handle it, and win agreement to one tested change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Get the manager's permission",
+      "Walk the process backward from approval to intake with each handler",
+      "Record touch time and waiting time apart"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Pull a sample of closed cases from the office's own records with details removed",
+      "Find the median and the 90th percentile",
+      "Count returns for missing items"
+     ]
+    },
+    {
+     "name": "Test the cause",
+     "do": [
+      "Find the step where work piles up",
+      "Try one change on part of the caseload, such as an intake checklist",
+      "Compare with the untouched part"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write the new procedure in the staff's words",
+      "Show time and errors before and after",
+      "Have the manager sign the version the office adopts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 70,
+     "can_dos": [
+      "public-administration-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-070-8",
+   "name": "Unpack a Budget Variance",
+   "summary": "Split a public budget variance into price, volume and timing, and trace each part to a source record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the data",
+     "do": [
+      "Use a published budget-to-actual report with its caseload or workload figures",
+      "Tie the total to the audited statement or ledger",
+      "List any restatement"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Calculate the volume effect at budgeted cost",
+      "Calculate the price effect at actual volume",
+      "Confirm that the parts sum to the whole variance"
+     ]
+    },
+    {
+     "name": "Check the machine",
+     "do": [
+      "Ask an approved AI tool or a template to explain the same variance",
+      "Trace every figure it gives",
+      "Mark any with no source record"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write one page that says which part managers can control",
+      "Have an analyst or instructor reproduce your numbers from your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 70,
+     "can_dos": [
+      "public-administration-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-070-9",
+   "name": "Comment on a Live Rule",
+   "summary": "Read a proposed regulation in full and file a public comment that an agency would have to answer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find an open docket at the state or federal level",
+      "Read the authority, the proposed text and the cost analysis",
+      "Note the comment deadline"
+     ]
+    },
+    {
+     "name": "Find the point",
+     "do": [
+      "Test one provision against the law it claims to carry out",
+      "Look for affected people missing from the analysis",
+      "Gather evidence with sources"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Quote the section number",
+      "Propose replacement text",
+      "Answer the best reason against your change",
+      "Leave out anything you would not want public"
+     ]
+    },
+    {
+     "name": "File and follow",
+     "do": [
+      "Submit under your own name",
+      "Read the final rule when issued",
+      "Mark how the agency answered your point under notice-and-comment requirements"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 70,
+     "can_dos": [
+      "public-administration-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-070-10",
+   "name": "Report Your Own Error Drill",
+   "summary": "Build the habit of early, factual disclosure by rehearsing five public-service failures and writing the memo for each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Set each one inside an office you know",
+      "Include a miscoded payment, a missed legal notice, a record sent to the wrong person, a colleague's gift from a vendor and a supervisor's order to backdate"
+     ]
+    },
+    {
+     "name": "Find the route",
+     "do": [
+      "Read a public body's ethics code and whistleblower rule",
+      "Name who must be told, how fast and what to preserve",
+      "Note where a hotline or inspector general fits"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Do one a week in under 200 words",
+      "State what happened, who is affected, what is contained and what is unknown",
+      "Cut every excuse"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Deliver the hardest one aloud to a mentor in public service",
+      "Have them press you to wait",
+      "Keep the answer steady and correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 70,
+     "can_dos": [
+      "public-administration-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-070-11",
+   "name": "A Day With the Records Officer",
+   "summary": "Interview the person who keeps a public body's records and learn how retention, access and purchasing rules shape everyday management.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the records retention schedule and the purchasing thresholds",
+      "Pick three record types",
+      "Write what you think each rule is for"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Ask how a request is logged, searched, redacted and closed",
+      "Ask which records managers forget to keep",
+      "View only what is public"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one published contract from requisition to award to payment",
+      "List the record left at each step",
+      "Mark any missing step"
+     ]
+    },
+    {
+     "name": "Write up",
+     "do": [
+      "Explain in two pages how the paper trail makes managers answerable",
+      "Send it to the officer for correction before you share it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 70,
+     "can_dos": [
+      "public-administration-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-6",
+   "name": "Seventeen Principles, One Program",
+   "summary": "Test a public program's internal controls against the GAO Green Book and write up the two weakest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Choose one process with money in it, such as fee collection or purchase cards",
+      "List what could go wrong, from error to theft",
+      "Get written permission for the review"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Place existing controls under the five components, from control environment to monitoring",
+      "Ask who can start, approve, record and check the same transaction"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Trace a sample of transactions to the evidence that each control worked",
+      "Count exceptions",
+      "Tell a control that is missing from one that is skipped"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write condition, criteria, cause, effect and fix for the two weakest",
+      "Agree on an owner and date with the manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-7",
+   "name": "Score Sheet Before the Bids",
+   "summary": "Write a complete request for proposals with its scoring locked in before any offer is opened, and defend it at a mock protest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write requirements",
+     "do": [
+      "Describe the result needed, not one vendor's product",
+      "Separate must-haves from scored items",
+      "State the budget rule and the contract length"
+     ]
+    },
+    {
+     "name": "Lock the scoring",
+     "do": [
+      "Set weights that total 100",
+      "Write what earns full, half and no credit on each item",
+      "Have panel members sign conflict-of-interest forms"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Give a panel three invented proposals",
+      "Have members score alone first",
+      "Discuss gaps wider than a fifth of the points and record why any score moved"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a purchasing officer or lawyer play the losing bidder",
+      "Answer from the file only",
+      "Fix whatever the file could not answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-8",
+   "name": "The Monthly Truth Meeting",
+   "summary": "Run a public program for a season on five measures and one honest report a month to the officials who oversee it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose measures",
+     "do": [
+      "Take one each for demand, speed, quality, cost and result",
+      "Write the exact definition, source and count date",
+      "List how each could be gamed"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the same five measures every month, good or bad",
+      "Show the target and last year",
+      "Add one sentence on what you will change"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Move staff, money or steps in response to one measure",
+      "Write what you expect to happen",
+      "Check it the next month"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone outside the program recompute two figures from the raw records",
+      "Correct the report in public if they differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-hands-1",
+      "public-administration-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-9",
+   "name": "Hold the Number Under Pressure",
+   "summary": "Practice refusing to polish a bad result, using a rehearsed scene and the written rules that back you up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the scene",
+     "do": [
+      "Take a program that missed its target two weeks before a budget vote",
+      "Write what a senior official might ask, from \"round up\" to \"leave it out\"",
+      "Find the reporting rule each request breaks"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have an experienced manager play the official",
+      "Offer context, a recovery plan and a footnote",
+      "Decline to change the figure"
+     ]
+    },
+    {
+     "name": "Write it down",
+     "do": [
+      "Draft the short file note you would keep after the talk",
+      "Name who you would tell next"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the manager where you gave ground",
+      "Repeat until the figure survives and the working relationship does too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-heart-1",
+      "public-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-10",
+   "name": "Read a Protest Decision Cold",
+   "summary": "Study three published bid protest decisions and turn the agencies' mistakes into a checklist for your own purchases.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take two sustained protests and one denied from a state board or the GAO",
+      "Read the full decision, not a summary"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "State the issue, what the solicitation promised, what the evaluators did and what the file showed",
+      "Note the sentence that decided it"
+     ]
+    },
+    {
+     "name": "Convert",
+     "do": [
+      "Write a check for each failure, such as an unstated factor, unequal discussions or a score with no reason",
+      "Place it at the step where it would have been caught"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a past award file you are permitted to see through the checklist",
+      "Go over the results with a purchasing officer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-080-11",
+   "name": "Grant File Clinic for Small Nonprofits",
+   "summary": "Help a small nonprofit that receives public money put one grant file in shape for a monitoring visit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Meet the director and treasurer",
+      "Get written permission",
+      "Set what you will look at and state that you do not give legal or audit opinions"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare the award terms with the budget, time records, invoices and reports",
+      "Look for costs outside the grant dates",
+      "Test that spending matches what was reported"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Build an index in the order the award letter lists requirements",
+      "Show staff how to write a cost note on the day",
+      "Refer any questioned cost to their accountant"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Run a mock monitoring visit",
+      "Time how long it takes to produce five requested documents",
+      "Leave the list of what remains"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 80,
+     "can_dos": [
+      "public-administration-80-head-1",
+      "public-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-6",
+   "name": "Cost the Promise Thirty Years Out",
+   "summary": "Compare three ways to pay for a public building or fleet across its whole life and brief an elected official in ten minutes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Read the capital plan, the bond statements, the pension and retiree health notes and the debt limit",
+      "Pull the maintenance history of a similar asset"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Compare cash, bonds and lease in present value",
+      "Add staffing, energy, repair and replacement",
+      "Vary the discount rate and growth by a point each way"
+     ]
+    },
+    {
+     "name": "Set beside it",
+     "do": [
+      "Show each option's yearly debt service next to the required pension contribution",
+      "Name the year the budget is tightest"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Use one chart and no jargon",
+      "Tell the official what each choice takes away from later budgets",
+      "Have a finance officer check the model"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-7",
+   "name": "A Fair Test for a New Service",
+   "summary": "Design the evaluation of a pilot service before it starts, with a comparison good enough to change the budget.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "State the chain",
+     "do": [
+      "Write how the service is supposed to work",
+      "Choose one main outcome and set it before any data arrive",
+      "Ask staff how it might do harm"
+     ]
+    },
+    {
+     "name": "Build the comparison",
+     "do": [
+      "Choose a lottery among eligible places, a staggered start, or matched sites",
+      "Check that outcomes moved in parallel before the pilot",
+      "Estimate the smallest effect you could detect"
+     ]
+    },
+    {
+     "name": "Clear it",
+     "do": [
+      "Get review of privacy, consent and data agreements",
+      "Publish the plan",
+      "Agree in advance what result would end the service"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Report the effect with its margin of error",
+      "Write the redesign it supports",
+      "Have an evaluator from outside the program review both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-8",
+   "name": "Four Agencies, One Front Door",
+   "summary": "Lead departments and partner nonprofits to deliver one shared service change by a fixed date and inside its budget.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Charter",
+     "do": [
+      "Write one page with the result, the date, the money each partner brings and who decides ties",
+      "Get every director to sign it"
+     ]
+    },
+    {
+     "name": "Fix the seams",
+     "do": [
+      "Map each handoff between partners",
+      "Settle the data-sharing agreement early",
+      "Name one person accountable at every handoff"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Meet weekly on blocked items only",
+      "Keep a decision log and a risk list with owners",
+      "Report spending against plan each month"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Deliver on the date or report the slip as soon as you see it",
+      "Measure the change for residents",
+      "Hold a review where partners name what you should have done sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-9",
+   "name": "House Rules for Automated Decisions",
+   "summary": "Write the policy a public office will follow before any AI or automated tool touches a decision about a resident.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every tool in use, including scoring inside bought software",
+      "Rate each by what a wrong result costs a resident",
+      "Mark any no one can explain"
+     ]
+    },
+    {
+     "name": "Set the limits",
+     "do": [
+      "Use the govern, map, measure and manage functions of the NIST AI Risk Management Framework",
+      "Say what a tool can suggest and what a person must decide",
+      "Require notice and a human appeal"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare error and denial rates across groups on past cases",
+      "Write what gap triggers a stop",
+      "Plant wrong outputs in practice copies of closed cases, never in live ones, to see whether staff catch them"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take comments from residents, staff and counsel",
+      "Publish the inventory",
+      "Schedule the first retest with the oversight body"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-10",
+   "name": "No to the Boss, on Paper",
+   "summary": "Work through six ethics dilemmas under your own jurisdiction's code and deliver one refusal to a superior in a rehearsal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the rules",
+     "do": [
+      "Pull the gift limit, conflict disclosure form and political activity rule that cover you",
+      "Learn whether the Hatch Act applies to your post",
+      "Note who gives binding advice"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write a ruling on six cases, including a vendor dinner, a relative's bid and a request to send campaign material on work time",
+      "Cite the section each time"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a senior peer play a superior who insists",
+      "Name the rule, offer a lawful route and decline",
+      "Write the memo to file"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Take your closest call to an ethics officer",
+      "Change your ruling where they show you wrong",
+      "Teach the case to your team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-090-11",
+   "name": "Spend Shifts With the Crew",
+   "summary": "Spend shifts beside frontline staff in three districts and use what you see to question a budget or performance figure you had trusted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Pick a measure you report upward, such as inspections closed or calls answered",
+      "Write what you believe happens behind it",
+      "Get the crews' and supervisors' agreement"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Observe in the office, depot or front desk. In a depot, get the safety briefing first, wear the gear you're given, and stay beside your escort, clear of moving vehicles and machines",
+      "Ask what the form leaves out",
+      "Note workarounds without naming who uses them"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set the reported figure beside what you saw",
+      "Find one incentive that bends behavior",
+      "Cost the workaround in staff hours"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change one definition, form or schedule",
+      "Tell the crews what came of their time",
+      "Show your oversight body the corrected measure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 90,
+     "can_dos": [
+      "public-administration-90-hands-2",
+      "public-administration-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-6",
+   "name": "Staffing Plan With Its Weak Points Showing",
+   "summary": "Build a service-level staffing plan from a public body's own data and tell officials which assumption could sink it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Model demand by hour and season from at least three years of records",
+      "Hold back the last year to test the forecast",
+      "Report the average error"
+     ]
+    },
+    {
+     "name": "Convert",
+     "do": [
+      "Turn demand into staff hours with measured handling times and leave",
+      "Use a queueing model where people wait",
+      "Show service level and cost per case at three staffing levels"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Change each assumption by a tenth",
+      "Rank them by effect on cost and wait",
+      "Name the one worth paying to measure better"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the standard residents can expect and its price",
+      "Have a budget analyst rebuild one scenario from your file",
+      "Correct what they cannot reproduce"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-7",
+   "name": "Close the Finding for Good",
+   "summary": "Take a published audit of a public service and write the corrective plan that would let an auditor close every finding.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Separate weak controls, broken rules and poor results",
+      "Find each finding's condition, criteria, cause and effect",
+      "Mark findings repeated from earlier years"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Test the stated cause with staff who do the work",
+      "Ask why it lasted",
+      "Reject any fix that only says \"remind staff\""
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give each finding an owner, a date and the evidence that will show it closed",
+      "State what risk is accepted until then",
+      "Cost the fixes"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check the evidence ninety days after each date",
+      "Reopen anything that slipped",
+      "Have an internal auditor test two closed items"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-8",
+   "name": "Six Numbers Every Second Tuesday",
+   "summary": "Run a standing performance review for a public unit and keep it going until a decision made in the room shows up in the numbers.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the room",
+     "do": [
+      "Choose no more than six measures with the staff who produce them",
+      "Send the data two days ahead",
+      "Let the person closest to the work speak first"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Open with last session's promises",
+      "Ask what changed and why",
+      "Assign each action a name and date before moving on"
+     ]
+    },
+    {
+     "name": "Keep it honest",
+     "do": [
+      "Rotate a check of one measure's raw data",
+      "Watch for work shifted to where no one counts",
+      "Retire a measure that stops prompting decisions"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "After a season trace three decisions to their effect",
+      "Have staff rate whether the meeting helps them",
+      "Publish what failed too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-9",
+   "name": "A Budget Book the Public Can Use",
+   "summary": "Produce a full public budget document against GFOA's presentation criteria and defend it at a hearing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure the gap",
+     "do": [
+      "Grade last year's book against the current criteria",
+      "Mark where it fails as a policy document, financial plan, operations guide or communications device",
+      "Fix those first"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Tie every table to the ledger",
+      "Add a multi-year forecast with its assumptions",
+      "Show each department's goals, staffing and results beside its money"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask five residents to find the tax change, the biggest cut and the debt per resident",
+      "Redesign any page that took over two minutes"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer officials and the public at the hearing",
+      "Log each question and send missing answers in writing",
+      "Submit the book for outside peer review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-10",
+   "name": "Same Street, Same Service",
+   "summary": "Find out whether every neighborhood gets the published service standard and close one gap in spite of pressure to look away.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Map response time and quality by area from work records",
+      "Divide by need, not just by requests",
+      "Test whether low-complaint areas are well served or unheard"
+     ]
+    },
+    {
+     "name": "Go and see",
+     "do": [
+      "Visit the best and worst served areas with field staff",
+      "Compare the record with the street",
+      "Ask resident groups what they stopped reporting"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Move crews, hours or routes to meet the standard",
+      "Publish the area figures",
+      "Keep a log of requests for special treatment and the reply given to each"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Remeasure after a season",
+      "Present the gap before and after to officials, including those whose area gave something up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-administration-100-11",
+   "name": "The Practicum You Teach Back",
+   "summary": "Turn a public program you led into a teaching case and use it to train the next public managers.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write the case",
+     "do": [
+      "Stop the story at the hardest decision",
+      "Include the real budget, staffing and data with permission",
+      "Leave in the facts that cut against you"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it with a graduate class, a training academy or new supervisors",
+      "Let them decide before you reveal what happened",
+      "Press for the measure they would watch"
+     ]
+    },
+    {
+     "name": "Mentor",
+     "do": [
+      "Take on two early-career managers for a season",
+      "Review one of their corrective plans or data meetings each month",
+      "Make them defend the choice, not copy yours"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Revise the case from what learners missed",
+      "Have a public administration teacher review it",
+      "Share it with teaching notes for others to use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-administration",
+     "rung": 100,
+     "can_dos": [
+      "public-administration-100-hands-1",
+      "public-administration-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

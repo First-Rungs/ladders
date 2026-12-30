@@ -1,0 +1,489 @@
+{
+ "ladder": "using-ai-tools",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-using-ai-tools-study-partner-5",
+   "name": "Kind Critic, Final Say Mine",
+   "summary": "The student asks AI for feedback and stays in charge of the writing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and ask",
+     "do": [
+      "Have a parent use their own account and do the typing; leave out names and anything private",
+      "Finish your own draft first",
+      "Check the class rules",
+      "Have the parent ask it for three questions about your draft, not new sentences"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark take or leave beside each",
+      "Say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-hands-2",
+      "using-ai-tools-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-study-partner-3",
+   "name": "Class by Class Rules Chart",
+   "summary": "AI rules are different in every class and plenty of children are guessing. The learner finds out the real rule for each of their classes, asks where it is unclear, and makes a one-page chart that they share with classmates or siblings who have the same teachers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the rules",
+     "do": [
+      "List every class or subject you take and who teaches it",
+      "Find what is already written about AI for each one, in the class outline, the school handbook or the assignment sheet",
+      "Put a question mark by every class where the rule is missing or unclear"
+     ]
+    },
+    {
+     "name": "Ask where it is unclear",
+     "do": [
+      "Write one polite question for each question mark, such as whether you may use AI to quiz yourself or check spelling",
+      "Ask each teacher in person or in a message and write down the answer in their words",
+      "Ask a second time, with an example, if the answer is still not clear"
+     ]
+    },
+    {
+     "name": "Make and share the chart",
+     "do": [
+      "Make a one-page chart with a row for each class: allowed, not allowed, ask first",
+      "Show a teacher or parent the chart and fix anything they say is wrong",
+      "Share the chart with at least two classmates or siblings and explain one rule that surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-study-partner-6",
+   "name": "Five Miss Quiz",
+   "summary": "Use an AI tool to quiz you from your own notes, then go after only the answers you missed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the tool",
+     "do": [
+      "Check its age rule and your teacher's rule",
+      "Use it with your child where they are too young to use it alone"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Feed it",
+     "do": [
+      "Give it your notes with your name removed",
+      "Ask for ten questions, one at a time, with no answer until you have tried"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Grade yourself from the notes and not from the tool",
+      "Mark any question the tool got wrong or that your notes do not cover"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Ask for five new questions on your misses one day later and again a week later",
+      "Write your score each time and answer the last set on blank paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-hands-1",
+      "using-ai-tools-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-study-partner-7",
+   "name": "Tutor Not Ghostwriter",
+   "summary": "Write three opening instructions that make an AI tool teach you and three that would make it do the work for you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose one real assignment, such as factoring a quadratic or explaining a poem",
+      "Write what you should be able to do alone at the end"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Ask for one hint, a similar worked example and a question that checks your next step",
+      "Then ask for the finished answer on a practice problem only"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Close the tool and redo the skill on paper after each",
+      "Compare which chat left you able to do it"
+     ]
+    },
+    {
+     "name": "Post",
+     "do": [
+      "Keep the best opening words on a card",
+      "Show a teacher where you would draw the line in their class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-study-partner-8",
+   "name": "Track Every Suggestion",
+   "summary": "Take one of your own drafts through AI feedback and keep a table that proves the voice is still yours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write first",
+     "do": [
+      "Finish a full draft before opening the tool",
+      "Mark two sentences that sound most like you"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Request comments on the claim, order and weakest evidence, and tell it not to rewrite",
+      "Paste no private details"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Put each suggestion in a table with accept, change or reject and your reason",
+      "Reject at least one with a good argument"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read old and new drafts aloud to someone who knows you",
+      "Have your teacher or a parent read the table beside the draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-study-partner-9",
+   "name": "Ask Before the Deadline",
+   "summary": "Get a clear answer on one fuzzy AI rule and write it so that your whole class could follow it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Read the school's AI policy and the assignment sheet",
+      "Underline words that could mean two things, such as \"help\" or \"check\""
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write four real cases, such as grammar help, an outline, a translation and a picture",
+      "Ask yes, no or yes with a note"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Take the cases to the teacher before you start",
+      "Repeat the answers to be sure you heard them right"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Write the rule in three sentences and get the teacher's correction",
+      "Put it with the assignment and follow it, even where you would have chosen another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "study-partner",
+     "can_dos": [
+      "using-ai-tools-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-right-tool-good-request-6",
+   "name": "Four Tools, Twelve Tasks",
+   "summary": "Sort twelve real tasks among a search engine, an AI assistant, a calculator and a person, then test your riskiest choice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Gather tasks from home, such as today's bus time, splitting a bill, a rash, a poem idea and a hard talk with a friend",
+      "Star the two where a wrong answer could hurt someone"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Give each task a first tool and a backup",
+      "Write what would go wrong with the worst choice"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "With a parent, run one task through two tools",
+      "Time them and check the result against a source you trust"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Move any task that failed",
+      "Say which jobs belong to a person even when a machine answers faster"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "right-tool-good-request",
+     "can_dos": [
+      "using-ai-tools-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-right-tool-good-request-7",
+   "name": "One Model Answer First",
+   "summary": "Get a study guide in exactly the layout you want by showing an AI tool one finished example.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the example",
+     "do": [
+      "Write one perfect entry by hand, with its heading, length, tone and source line",
+      "Check it against your textbook or notes"
+     ]
+    },
+    {
+     "name": "Ask twice",
+     "do": [
+      "Request five more entries with only a description, then with your example attached",
+      "Ask it to mark anything it is unsure of"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Check each result for layout, facts and missing pieces",
+      "Count the fixes that each version needs"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Add a second example that shows a tricky case",
+      "Save the request that needed the fewest fixes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "right-tool-good-request",
+     "can_dos": [
+      "using-ai-tools-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-right-tool-good-request-8",
+   "name": "Show the Long Division",
+   "summary": "Catch an AI tool's slip by making it show its steps on ten multi-step word problems.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Solve first",
+     "do": [
+      "Work ten problems yourself and check them with a calculator",
+      "Seal your answers"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Request numbered steps, units and a final check for each",
+      "Give the same ten to a second tool or to a fresh chat"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the first line where any two solutions part",
+      "Name the fault, such as a misread question, a wrong unit or bad arithmetic"
+     ]
+    },
+    {
+     "name": "Warn",
+     "do": [
+      "Explain why neat steps can still lead to a wrong answer, and may not show how the tool got there",
+      "Write which kinds of problem you would not hand over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "right-tool-good-request",
+     "can_dos": [
+      "using-ai-tools-4-hands-1",
+      "using-ai-tools-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-right-tool-good-request-9",
+   "name": "When Two Bots Disagree",
+   "summary": "Keep a three-week record of what happens when you ask the same question twice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick six questions that cover a date, a rule, a how-to, an opinion, a sum and something local",
+      "Guess which one will change most"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Use identical wording in two tools, or one tool in two fresh chats",
+      "Save the words, date and tool version"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Mark each difference as fact, emphasis, out-of-date information or invention",
+      "Settle each fact from an original source"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write which type of question changed most",
+      "Show a teacher three examples that support it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "right-tool-good-request",
+     "can_dos": [
+      "using-ai-tools-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-using-ai-tools-right-tool-good-request-10",
+   "name": "Stop After Three Tries",
+   "summary": "Learn to quit an AI tool in time and hand back a task with an honest report.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "Before starting a real chore, write what a good result looks like, how long you will try and what error ends it",
+      "Show the limits to whoever set the task"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Improve the request no more than three times",
+      "Write what changed and what stayed wrong"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Finish by hand, with another tool or by asking a person",
+      "Note the total time beside the time by hand"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell whoever set the task what failed and what you did instead",
+      "Have them say if they would trust the finished work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "using-ai-tools",
+     "rung": "right-tool-good-request",
+     "can_dos": [
+      "using-ai-tools-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

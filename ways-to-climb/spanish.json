@@ -1,0 +1,212 @@
+{
+ "ladder": "spanish",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-spanish-000-1",
+   "name": "Counting Rhyme and Jump",
+   "summary": "The learner learns to count to ten in Spanish with a rhyme and a different movement for each number.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Say the rhyme with a speaker or recording",
+      "Hold up fingers"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Jump, clap or spin the right number of times",
+      "Go backward when it's easy"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Count spoons and socks in Spanish all day, and stairs while holding a grown-up's hand",
+      "Tell someone the biggest number you reached"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spanish",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-spanish-030-1",
+   "name": "Ask Three Neighbors",
+   "summary": "The learner asks three Spanish speakers the family knows about a favorite food, song or place and compares the answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write three questions",
+      "Practice listening for quick replies"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Visit or call each person",
+      "Let the learner lead"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make a small chart",
+      "Tell each person what the others said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spanish",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-spanish-070-1",
+   "name": "Two Sonnets on Fading Youth",
+   "summary": "Set Garcilaso's \"En tanto que de rosa y azucena\" beside Góngora's \"Mientras por competir con tu cabello\" and argue what about fifty years changed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scan",
+     "do": [
+      "Count eleven syllables in every line",
+      "Mark each synalepha and the main stresses",
+      "Label the rhyme scheme"
+     ]
+    },
+    {
+     "name": "Read closely",
+     "do": [
+      "List every metaphor for hair, brow, lip and neck",
+      "Mark who acts in each final tercet",
+      "Follow Góngora's last line down to \"nada\""
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write 500 words in Spanish on carpe diem in the Renaissance and the Baroque",
+      "Quote both poems in every paragraph"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Recite one from memory",
+      "Answer a teacher's three questions in Spanish without notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spanish",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-spanish-080-1",
+   "name": "Mood on Trial in a Corpus",
+   "summary": "Use a Spanish language corpus to find out when real writers choose subjunctive or indicative after one contested phrase.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose a phrase such as \"el hecho de que\", \"aunque\" or \"quizás\"",
+      "Write what two reference grammars predict"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": [
+      "Draw 200 examples from the Spanish Royal Academy's CORPES corpus or one like it",
+      "Record country, genre and verb form"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Mark whether the information is new, known or doubted",
+      "Set aside unclear forms",
+      "Have a classmate code thirty and compare"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Present percentages by country and context in five pages of academic Spanish",
+      "Say what the sample cannot show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spanish",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-spanish-100-1",
+   "name": "Readers Test the Clinic Leaflet",
+   "summary": "Translate a public health leaflet into plain Spanish and let real readers prove whether it works before the clinic uses it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a clinic or library that wants it, agree on audience, countries and deadline",
+      "Settle terms such as \"stroke\" with a clinician"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Keep one idea to a sentence",
+      "Choose usted or tú and hold it",
+      "Score the draft with a readability formula made for Spanish, such as Fernández Huerta"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a second translator revise against the source",
+      "Ask five adult readers, through the partner, to say in their own words what they would do next"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Fix every line two readers misread",
+      "Give the client the final, a note of choices and the clinician's written approval of the content"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spanish",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

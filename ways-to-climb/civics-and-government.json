@@ -1,0 +1,1514 @@
+{
+ "ladder": "civics-and-government",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-civics-and-government-000-1",
+   "name": "Our House Rules Poster",
+   "summary": "The learner finds the rules the family already lives by, works out who made each one, and draws them on a big poster for the kitchen wall. At the end there is a poster with each rule and a little picture of who made it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the rules at home",
+     "do": [
+      "Walk through the house with a grown-up and stop in each room to say one rule that happens there",
+      "Pick your three favorite rules and have the grown-up write them down",
+      "Think of one rule at school, at a club or at a friend's house too"
+     ]
+    },
+    {
+     "name": "Find out who made each rule",
+     "do": [
+      "Ask a grown-up who made each rule: a parent, a teacher, the whole family or someone else",
+      "Ask why that person made it"
+     ]
+    },
+    {
+     "name": "Make the poster and show it",
+     "do": [
+      "Draw each rule on the poster with a picture of the person who made it beside it",
+      "Hang the poster where everyone can see it",
+      "Point to one rule and tell the family what it is and who made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 0,
+     "can_dos": [
+      "civics-and-government-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-000-2",
+   "name": "Rule Sign Hunt Walk",
+   "summary": "On a walk around the neighborhood, a playground and the library, the learner hunts for signs and posted rules and learns who put them there. At the end there is a hunt sheet of the rules they found, with a drawing of their favorite sign.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready for the hunt",
+     "do": [
+      "Pick a short walking route that passes a playground, a shop or the library",
+      "Fold a sheet of paper into boxes for the learner to draw in"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt for rules",
+     "do": [
+      "Hold a grown-up's hand at every road and look for rule signs as you walk",
+      "Draw each rule sign you find in one box of the sheet",
+      "Find at least four rules, like no dogs, stop, quiet please or wait your turn"
+     ]
+    },
+    {
+     "name": "Tell who made the rules",
+     "do": [
+      "Ask the grown-up who put up each sign: the town, the shop owner or the library",
+      "Pick your favorite sign and tell the family what the rule is and who made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 0,
+     "can_dos": [
+      "civics-and-government-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-000-3",
+   "name": "Friday Hands-Up Vote",
+   "summary": "Every week for a few weeks, the family picks one fun thing, like the Friday game or the bedtime story, by a show of hands. The learner gets to count the hands with a grown-up and learns to go along with what wins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the weekly vote",
+     "do": [
+      "Pick one weekly choice to vote on, like the game, the story or the park",
+      "Agree that the choice with the most hands wins, even if it is not yours"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Vote with hands each week",
+     "do": [
+      "Help say the two or three choices out loud",
+      "Raise your hand once for your choice",
+      "Count the hands for each choice with a grown-up"
+     ]
+    },
+    {
+     "name": "Go along with the result",
+     "do": [
+      "Join in with the winning choice, even on a week your choice lost",
+      "At the last vote, show a grown-up how you count the hands and say which choice won",
+      "Tell the family how you felt on a week your choice did not win"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 0,
+     "can_dos": [
+      "civics-and-government-00-hands-1",
+      "civics-and-government-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-000-5",
+   "name": "Vote on a Kind Deed",
+   "summary": "The family lists a few kind things they could do for a neighbor, votes on one by a show of hands, and then does it together. At the end a neighbor has a drawing, a card or a tidy doorstep, and the learner can say how the family chose it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Share ideas for a kind deed",
+     "do": [
+      "Sit together and take turns, one at a time, saying a kind thing we could do for a neighbor",
+      "Have a grown-up draw each idea on a card"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Vote with our hands",
+     "do": [
+      "Hold up each card while everyone raises a hand for their favorite",
+      "Count the hands with a grown-up and find the winner",
+      "Say out loud that we will do the winning deed, even if you voted for another one"
+     ]
+    },
+    {
+     "name": "Do the deed together",
+     "do": [
+      "Help do the winning deed with the family",
+      "Tell the neighbor, or a grown-up afterwards, how the family picked this deed by voting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 0,
+     "can_dos": [
+      "civics-and-government-00-hands-1",
+      "civics-and-government-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-005-1",
+   "name": "Meet the Town Helpers",
+   "summary": "The learner visits at least three places where people work for the public, such as the library, the post office and a fire station open day, and asks what each worker does. At the end there is a small fold-out book of town helpers that the learner reads to the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the visits",
+     "do": [
+      "With a grown-up, list places near home where people work for everyone, like the library, the post office, a fire station or a school office",
+      "Pick three to visit and write one question to ask at each"
+     ]
+    },
+    {
+     "name": "Meet the helpers",
+     "do": [
+      "At each place, politely ask a worker your question while a grown-up stands with you",
+      "Draw a quick picture of each helper at work",
+      "Say thank you before you leave"
+     ]
+    },
+    {
+     "name": "Make and read the helper book",
+     "do": [
+      "Fold paper into a little book with one page for each helper",
+      "Under each drawing, write or say one sentence about what that person does for people",
+      "Read the book to the family and answer their questions about each helper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 5,
+     "can_dos": [
+      "civics-and-government-05-head-1"
+     ]
+    },
+    {
+     "ladder": "public-administration",
+     "rung": 0,
+     "can_dos": [
+      "public-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-005-2",
+   "name": "Invent a Fair Backyard Game",
+   "summary": "The learner invents a new outdoor game with friends or siblings, writes its rules, and fixes any rule that makes it unfair. At the end there is a rule card good enough that a child who was not there can learn the game from it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Dream up the game",
+     "do": [
+      "Pick a ball, a chalk drawing or a few cones and think of a game to play with them",
+      "Decide how you win and what players may and may not do"
+     ]
+    },
+    {
+     "name": "Write the rules and test them",
+     "do": [
+      "Write or draw the rules on a card, one rule per line",
+      "Play the game twice with friends or family",
+      "Change any rule that made the game unfair or unsafe, and say why you changed it"
+     ]
+    },
+    {
+     "name": "Teach someone who was not there",
+     "do": [
+      "Explain the game to a child or grown-up who did not help make it, using your rule card",
+      "Tell them why one of the rules is there, like keeping it fair or keeping people safe",
+      "Play a round with them and see if they followed the rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 5,
+     "can_dos": [
+      "civics-and-government-05-hands-1",
+      "civics-and-government-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-005-3",
+   "name": "Our Shared Job Rule",
+   "summary": "The learner helps the family make one simple rule for a shared job, like whose turn it is to feed the pet or clear the table, and the family lives by it for a few weeks. At the end the rule is posted and the learner can explain it to anyone who missed the meeting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Help make the rule",
+     "do": [
+      "Name one shared job at home that people argue about",
+      "Suggest a simple, fair rule for it, like taking turns by day of the week",
+      "Write the rule on a chart with everyone's names"
+     ]
+    },
+    {
+     "name": "Live by the rule",
+     "do": [
+      "Follow the rule every day for a few weeks and tick the chart",
+      "Talk once a week about whether the rule is still fair, and fix it if not"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain it to someone new",
+     "do": [
+      "Explain the rule to a relative, a babysitter or a friend who was not there when it was made",
+      "Say why the family needed the rule",
+      "Check that they can tell you back whose turn it is today"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 5,
+     "can_dos": [
+      "civics-and-government-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-005-4",
+   "name": "Why Is That Rule There",
+   "summary": "The learner becomes a rule detective, collecting safety and fairness rules from home, the pool, the road and games, and working out why each one exists. At the end they teach a younger child or a toy audience why one rule keeps people safe.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the rules",
+     "do": [
+      "With a grown-up beside you, find six rules from different places: home, the road, the pool or bath, a game, the library and school",
+      "Write or draw each one on its own card"
+     ]
+    },
+    {
+     "name": "Find the reasons",
+     "do": [
+      "For each card, think about what could go wrong without the rule",
+      "Write the reason on the back of the card",
+      "Sort the cards into two piles: rules that keep people safe and rules that keep things fair"
+     ]
+    },
+    {
+     "name": "Teach one rule",
+     "do": [
+      "Pick one safety rule and explain it, and why it exists, to a younger child or a grown-up",
+      "Answer their question, What would happen without it?"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 5,
+     "can_dos": [
+      "civics-and-government-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-005-5",
+   "name": "Good Sport Games Weekend",
+   "summary": "Over one weekend, a group of children votes on which game to play each round and practices saying something kind to whoever's choice lost. At the end the group has a short list of good-sport words and one fair voting rule they made together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the games weekend",
+     "do": [
+      "List five games the group likes",
+      "Make one fair rule for voting, like everyone votes once and a tie means we play both"
+     ]
+    },
+    {
+     "name": "Vote and play",
+     "do": [
+      "Vote on the game before each round and play the winner",
+      "After each vote, say one kind thing to a friend whose choice lost, like Yours can be next",
+      "Notice how it feels when someone says something kind to you after your choice loses"
+     ]
+    },
+    {
+     "name": "Share the good-sport list",
+     "do": [
+      "Write down three kind things the group said after a lost vote",
+      "Show the list to a grown-up and tell them about one time you said something kind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 5,
+     "can_dos": [
+      "civics-and-government-05-heart-1",
+      "civics-and-government-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-010-2",
+   "name": "Rule or Law Card Game",
+   "summary": "In one weekend the learner builds a card game where players sort cards into family rules and laws, and says who makes each. At the end the family plays the game and the learner explains how laws are made by people the public elects.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Read a library book page or ask a grown-up about who makes laws in your country",
+      "Write one sentence on how a family rule is different from a law"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Write twelve cards: six family rules, like bedtime, and six laws, like stopping at a red light",
+      "On the back of each card, write who made it: the family, or lawmakers the public elected"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Play the game with the family, taking turns to sort each card",
+      "When a card is sorted, explain what happens if someone breaks that family rule or that law",
+      "Tell the family how lawmakers get their jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 10,
+     "can_dos": [
+      "civics-and-government-10-head-2"
+     ]
+    },
+    {
+     "ladder": "law",
+     "rung": 0,
+     "can_dos": [
+      "law-00-head-1"
+     ]
+    },
+    {
+     "ladder": "law",
+     "rung": 10,
+     "can_dos": [
+      "law-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-6",
+   "name": "Constituent Case, Start to Finish",
+   "summary": "Handle ten requests from the public in an elected official's or agency office so that each one is recorded, answered and closed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the desk",
+     "do": [
+      "Get the office's privacy release, intake form and referral list",
+      "Know which matters staff may ask about and never decide"
+     ]
+    },
+    {
+     "name": "Take the request",
+     "do": [
+      "Listen, repeat it back and write what the person wants, by when and what they have tried",
+      "Ask no question about party"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Get the facts from the right agency",
+      "Tell the person what will happen next, even when the answer is no"
+     ]
+    },
+    {
+     "name": "Close it",
+     "do": [
+      "Have your supervisor audit three files for accuracy, tone and confidentiality",
+      "Suggest one fix for the question that keeps coming back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-hands-2",
+      "civics-and-government-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-7",
+   "name": "One Page Without a Lean",
+   "summary": "Write a one-page nonpartisan memo with three options that staff on both sides of the issue accept as fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Ask what decision the reader faces and when",
+      "Write the problem in two sentences with one number and no blame"
+     ]
+    },
+    {
+     "name": "Set out options",
+     "do": [
+      "Include doing nothing",
+      "Give the best evidence for and against each, with cost, who gains, who loses and what is unknown"
+     ]
+    },
+    {
+     "name": "Hunt the lean",
+     "do": [
+      "Replace loaded words and balance the space",
+      "Check that each side's strongest study is there"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Give it to two readers who disagree",
+      "Revise until neither can find your preference and your supervisor would send it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-8",
+   "name": "Where the Money Is Decided",
+   "summary": "Trace one program's dollar from proposal to spending in a real public budget and show where a decision could still change it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick a line",
+     "do": [
+      "Choose one program in a city, state or federal budget",
+      "Find request, recommendation, enacted amount and actual spending for three years"
+     ]
+    },
+    {
+     "name": "Sort it",
+     "do": [
+      "Label required and yearly spending",
+      "Mark one-time money and any strings from another government"
+     ]
+    },
+    {
+     "name": "Draw the calendar",
+     "do": [
+      "Mark who proposes, amends, votes, signs and releases funds",
+      "Note the last date a member of the public could speak"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Brief a colleague in five minutes",
+      "Have a budget officer correct your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-9",
+   "name": "Statute, Rule, Ruling, Counter",
+   "summary": "Follow one law from its text to the service window and show how each branch changed what it means in practice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out the layers",
+     "do": [
+      "Collect the statute, a committee report and the regulation",
+      "Add an agency manual page and one court decision"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Take one key word and write how each layer defines or applies it",
+      "Mark where discretion enters"
+     ]
+    },
+    {
+     "name": "Ask the front line",
+     "do": [
+      "Interview someone who applies it",
+      "Find a case the drafters did not foresee"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write two pages on where a fix belongs, in law, rule, manual or training",
+      "Have an experienced staffer challenge your choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-10",
+   "name": "Same Service, Every Caller",
+   "summary": "Prove through a set of test calls and a file review that you serve people of every party and view in the same way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the standard",
+     "do": [
+      "Set greeting, time to reply, what you may say on policy and how you handle abuse",
+      "Read your office's ethics and records rules"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have colleagues play an angry opponent, a donor, a reporter and someone in distress",
+      "Keep the same steps with each"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Take twenty closed requests with names hidden",
+      "Compare days to answer and length of reply across viewpoints where they are known"
+     ]
+    },
+    {
+     "name": "Answer for it",
+     "do": [
+      "Show your supervisor the gap you found and the change you made",
+      "Name two things you must never repeat outside the office"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-070-11",
+   "name": "Hearing Room Shadow Week",
+   "summary": "Spend a week shadowing public servants in three branches and write what each thinks the others misunderstand.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Get permission to shadow a legislative aide, an agency analyst and a court clerk",
+      "Sign any confidentiality form and leave case names out of notes"
+     ]
+    },
+    {
+     "name": "Watch the work",
+     "do": [
+      "Note who is asked for facts and which papers move decisions",
+      "Mark what is done only because a deadline forces it"
+     ]
+    },
+    {
+     "name": "Ask one question of all",
+     "do": [
+      "Find out where laws usually break down on the way to people",
+      "Write each answer word for word"
+     ]
+    },
+    {
+     "name": "Bring it together",
+     "do": [
+      "Draw one diagram of how the three meet on a single issue",
+      "Send it to them for correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 70,
+     "can_dos": [
+      "civics-and-government-70-head-2",
+      "civics-and-government-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-6",
+   "name": "What Else Could Explain It",
+   "summary": "Evaluate one public program with a comparison group and state how much of the change it can fairly claim.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the logic",
+     "do": [
+      "Map money, activity, output and outcome",
+      "Name the one outcome it promised and when it should show"
+     ]
+    },
+    {
+     "name": "Choose a comparison",
+     "do": [
+      "Use a similar place or group, a before-and-after series or a cutoff",
+      "Write its weakness before you see results"
+     ]
+    },
+    {
+     "name": "Test rivals",
+     "do": [
+      "Check for selection, other programs, the economy and changes in how things were counted",
+      "Run the numbers a second way"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the size of the effect with its uncertainty in plain words",
+      "Have an evaluator try to break it before it goes to the program"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-7",
+   "name": "Cost-Benefit Table Both Sides Trust",
+   "summary": "Compare three policy options in a cost-benefit or cost-effectiveness table that opposing decision-makers agree to argue from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the frame",
+     "do": [
+      "Settle with both sides whose costs count",
+      "Fix the time span and discount rate before any result exists"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "List costs and benefits, value what can be valued and state plainly what cannot",
+      "Show who pays and who gains"
+     ]
+    },
+    {
+     "name": "Shake it",
+     "do": [
+      "Vary the three shakiest numbers one at a time",
+      "Find the point at which the ranking flips"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Brief a mixed group with the same table for all",
+      "Record which assumption each side disputes and what evidence would settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-8",
+   "name": "Reach the People Not in the Room",
+   "summary": "Plan and run a public listening process that brings in residents who never come to hearings and reports them accurately.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find who is missing",
+     "do": [
+      "Compare past speakers with the census for age, language, renters and shift workers",
+      "Name three barriers for each group"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Go to places and hours that fit them with interpreters, childcare and seats they can use",
+      "Say honestly what the input can still change"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Record comments in people's own words with consent",
+      "Keep numbers of people apart from numbers of comments"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Publish what was said, what was decided and why some advice was not taken",
+      "Have two participants check the summary before it is final"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-9",
+   "name": "Authority Memo Before Anything Else",
+   "summary": "Write the legal authority memo an agency needs before it acts, and mark the options the law takes off the table.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace the power",
+     "do": [
+      "Quote the statute, delegation and rule that allow the action",
+      "Note limits, required findings and deadlines"
+     ]
+    },
+    {
+     "name": "Check above and beside",
+     "do": [
+      "Look for federal preemption, state law, constitutional limits and funding conditions",
+      "Read how courts have treated similar actions"
+     ]
+    },
+    {
+     "name": "Sort options",
+     "do": [
+      "Mark each as clear, arguable or barred, with the procedure it needs",
+      "Say what record would defend it"
+     ]
+    },
+    {
+     "name": "Have it tested",
+     "do": [
+      "Give it to agency counsel",
+      "Rewrite any line where you went past analysis into legal advice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-10",
+   "name": "Bad News, Plainly Briefed",
+   "summary": "Brief a decision-maker, real or role-played by a senior colleague, on a finding they hoped not to hear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put the finding in one sentence and the evidence in three",
+      "Check the number that hurts most twice and get a second analyst's eye"
+     ]
+    },
+    {
+     "name": "Plan the meeting",
+     "do": [
+      "Tell them before others hear it",
+      "Bring what is certain, what is not and two choices"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Give the finding in the first minute with no cushion and no blame",
+      "Hold steady when asked to soften it and offer to test a real objection"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write what was asked, what you changed and what you refused to change",
+      "Ask the colleague whether you were plain and respectful"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-080-11",
+   "name": "Field Day With the Program",
+   "summary": "Spend a day where a program meets the public and use it to correct the story its data tells.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the program's measures and write five things you expect",
+      "Get permission and agree what you may record"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Follow one applicant's steps, with consent, from sign-up to decision",
+      "Time the waits and collect every form"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check how staff enter the data your analysis uses",
+      "Note cases that are counted wrongly or never counted"
+     ]
+    },
+    {
+     "name": "Bring it back",
+     "do": [
+      "Tell the program lead one finding they will not like and one the data had hidden",
+      "Change your evaluation plan in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 80,
+     "can_dos": [
+      "civics-and-government-80-head-1",
+      "civics-and-government-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-6",
+   "name": "Four Countries, One Problem",
+   "summary": "Compare how four democracies handled the same policy problem and judge what would survive the trip home.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Match the problem",
+     "do": [
+      "Choose one with shared measures, such as road deaths or pension cost",
+      "Pick cases that differ in result, not only famous successes"
+     ]
+    },
+    {
+     "name": "Go past the brochure",
+     "do": [
+      "Read the law, an audit and a critic from each",
+      "Include what an international body found"
+     ]
+    },
+    {
+     "name": "Test the transfer",
+     "do": [
+      "List the institutions, money, courts and habits each solution leans on",
+      "Mark which exist where you are"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Recommend adopt, adapt or leave, with a pilot and a stopping rule",
+      "Have a specialist from one of the countries correct your account"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-7",
+   "name": "Bill Text Under Fire",
+   "summary": "Draft a bill or regulation and take it through hostile review by a lawyer, a budget analyst and an opponent.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the purpose",
+     "do": [
+      "Say in one paragraph what must be different and for whom",
+      "Choose amend, repeal or new text"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Follow the drafting manual on definitions, duties, exceptions, enforcement, money and start date",
+      "Use one word for one thing throughout"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Have each reviewer find a loophole, a cost and an unintended target",
+      "Run six odd cases through the text"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Publish a table of objections and changes",
+      "Show a legislative drafter the final and explain each point you left alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-8",
+   "name": "Audit the Automated Summary",
+   "summary": "Check an AI-written summary of a bill or public comments against the full record and correct what it bent or lost.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw a sample",
+     "do": [
+      "Read a random set of the original comments or sections yourself and code them first",
+      "Have a second person code some to test agreement"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look for invented points, missing minority views and wrong counts",
+      "Mark merged positions and language that favors one side"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Rewrite it with links to the source text",
+      "State the error rate and what the tool must never be used to decide"
+     ]
+    },
+    {
+     "name": "Set the control",
+     "do": [
+      "Write a checking procedure for the office",
+      "Have a skeptic from each side test it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-9",
+   "name": "Two Parties, Three Agencies, One Date",
+   "summary": "Lead a cross-party or cross-agency policy project from first meeting to a recorded decision.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map interests",
+     "do": [
+      "Meet each partner alone",
+      "Write what they need, fear and can never sign, and check it with them"
+     ]
+    },
+    {
+     "name": "Write the charter",
+     "do": [
+      "Settle question, authority, facts everybody accepts, decision rule and deadline",
+      "Name who speaks to the press"
+     ]
+    },
+    {
+     "name": "Keep it moving",
+     "do": [
+      "Circulate one shared draft, log each concession and take hard points to a small group",
+      "Report losses as honestly as wins"
+     ]
+    },
+    {
+     "name": "Land it",
+     "do": [
+      "Get the vote, order or signed agreement",
+      "Publish who agreed to what and hand the follow-up to a named person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-10",
+   "name": "Line I Will Not Cross",
+   "summary": "Keep an ethics log through one season of high-pressure policy work and test it against the rules and a trusted outsider.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Know the law",
+     "do": [
+      "Read the rules on gifts, records, conflicts and political activity on public time",
+      "Write your own lines before you are asked to bend"
+     ]
+    },
+    {
+     "name": "Log it",
+     "do": [
+      "Note each request to shade a number, delay a record or use staff for a campaign, and what you said",
+      "Keep it lawful and secure"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice three sentences for saying no to someone senior",
+      "Know which counsel, inspector or ethics office to call"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Each month, talk through one gray case with an ethics adviser",
+      "Correct in public any figure of yours that proved wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-090-11",
+   "name": "Statehouse Comparative Seminar",
+   "summary": "Teach newer analysts, over four meetings, to compare policies across borders and to distrust a tidy summary.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Prepare one success that failed when copied and one that adapted well",
+      "Collect original documents, not only reports about them"
+     ]
+    },
+    {
+     "name": "Teach the method",
+     "do": [
+      "Work through matching, context and transfer",
+      "Have each analyst argue against their own favorite country"
+     ]
+    },
+    {
+     "name": "Add the machine",
+     "do": [
+      "Give the group an automated summary with planted errors",
+      "Time how long they take to find them and discuss what slipped by"
+     ]
+    },
+    {
+     "name": "Judge the work",
+     "do": [
+      "Have each present a two-page transfer memo",
+      "Score it with a guest expert and return written comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 90,
+     "can_dos": [
+      "civics-and-government-90-head-1",
+      "civics-and-government-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-6",
+   "name": "Capstone With Error Bars",
+   "summary": "Design, carry out and defend a policy analysis or evaluation for a real public client at master's level.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Contract it",
+     "do": [
+      "Agree the client's decision, the question, data access, ethics review and right to publish",
+      "Write the analysis plan before you see outcomes"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Choose a design that fits the question and state its assumptions",
+      "Keep code and data so another analyst can repeat it"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Run the checks most likely to sink your result",
+      "Say how confident you are and what would change it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to client and faculty",
+      "Answer in writing the best criticism and give the client a two-page version they can use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-7",
+   "name": "Where This Proposal Will Break",
+   "summary": "Write a pre-mortem on a live proposal that predicts where it will fail among law, money, institutions, opinion and capacity.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read it cold",
+     "do": [
+      "Collect the text, fiscal note, legal analysis and polling",
+      "List every body that must act and by when"
+     ]
+    },
+    {
+     "name": "Work backwards",
+     "do": [
+      "Assume it has failed in two years",
+      "Write five causes in order of likelihood with the first warning sign for each"
+     ]
+    },
+    {
+     "name": "Check with doers",
+     "do": [
+      "Ask the people who would run it which step they cannot staff",
+      "Change your order where they are right"
+     ]
+    },
+    {
+     "name": "Seal it",
+     "do": [
+      "File the dated prediction with a colleague",
+      "Compare it with events later and write what your model of government missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-8",
+   "name": "From Order to Open Counter",
+   "summary": "Lead an office through a policy change from design to the day the public first uses it, on budget and in the open.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build the plan",
+     "do": [
+      "Write scope, legal steps, staff, systems, money and a named owner for each",
+      "Set the two decisions that would stop it"
+     ]
+    },
+    {
+     "name": "Run a pilot",
+     "do": [
+      "Open in one place with real users and staff",
+      "Fix forms, training and data before you widen it"
+     ]
+    },
+    {
+     "name": "Tell people",
+     "do": [
+      "Brief workers before the press",
+      "Use plain words and the languages people speak, and publish what is not ready yet"
+     ]
+    },
+    {
+     "name": "Account for it",
+     "do": [
+      "Report cost, uptake, errors and complaints at 30 and 90 days",
+      "Hand it over with a manual and an honest list of defects"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-9",
+   "name": "One Briefing, Two Caucuses",
+   "summary": "Brief senior officials of different parties separately on the same options and have both agree that the analysis was the same and fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare one book",
+     "do": [
+      "Use the same facts, options and trade-offs for each",
+      "Write likely questions from each side and answer them from evidence"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Open with the decision and the deadline",
+      "Give what is known, what is contested and what each option costs whom"
+     ]
+    },
+    {
+     "name": "Hold the line",
+     "do": [
+      "Answer \"what would you do?\" by returning to their goals unless your role allows advice",
+      "Never carry one side's private worry to the other"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask both for one point they thought tilted",
+      "Correct it in both books on the same day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-10",
+   "name": "Hard Case, Written Reasons",
+   "summary": "Write reasoned decisions on six hard public cases in which duty, party and personal advantage pull apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Take documented ones on emergency power, a whistleblower, unequal service or a lawful order that harms",
+      "Use both defenders and critics"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write facts, law, who is affected, choices and your ruling in two pages",
+      "Say who loses and what you owe them"
+     ]
+    },
+    {
+     "name": "Submit to challenge",
+     "do": [
+      "Have a lawyer, a front-line worker and someone from the other party answer you",
+      "Publish the exchange within your group"
+     ]
+    },
+    {
+     "name": "Draw the rule",
+     "do": [
+      "After six, write the principles you really used",
+      "Compare them with your own last real decision and state any gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civics-and-government-100-11",
+   "name": "Grow Three Public Servants",
+   "summary": "Develop three junior staff or young citizens over a year, each to the point of leading one piece of public work without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start with them",
+     "do": [
+      "Agree one skill, one real assignment and one public setting for each",
+      "Follow youth-protection rules for anyone under 18"
+     ]
+    },
+    {
+     "name": "Give real work",
+     "do": [
+      "Let them draft, brief and answer questions while you sit beside them",
+      "Share credit by name and take blame yourself"
+     ]
+    },
+    {
+     "name": "Teach judgment",
+     "do": [
+      "Go over one hard choice a month, including one of your own mistakes",
+      "Introduce them to someone who sees government differently"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Have each lead a meeting, memo or project",
+      "Ask their colleagues, not only you, whether they are ready and what comes next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civics-and-government",
+     "rung": 100,
+     "can_dos": [
+      "civics-and-government-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

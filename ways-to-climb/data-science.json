@@ -1,0 +1,2765 @@
+{
+ "ladder": "data-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-data-science-000-1",
+   "name": "Sock Drawer Picture Graph",
+   "summary": "The learner tips out the clean sock basket, sorts the socks by a rule they choose, counts each group and makes a picture graph poster. At the end the socks are paired and put away and the poster shows how many of each kind the family has.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort the socks",
+     "do": [
+      "Tip the clean socks onto the floor",
+      "Choose a rule for sorting, like color, size or whose they are",
+      "Put every sock into a group and say your rule out loud"
+     ]
+    },
+    {
+     "name": "Count and graph",
+     "do": [
+      "Count the socks in each group and make a count mark for each one",
+      "Draw one little sock on the poster for every sock in each group, in a row",
+      "Tell the family which group has the most and how you sorted"
+     ]
+    },
+    {
+     "name": "Sort again a new way",
+     "do": [
+      "Mix the socks up and sort them by a different rule",
+      "Pair them and put them away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-head-1",
+      "data-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-000-2",
+   "name": "Leaf Sorting Walk",
+   "summary": "On a walk on a nearby trail or street, the learner collects fallen leaves, then sorts them at home by shape, color or size and counts each pile. They finish with the leaves glued into a leaf graph they can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the leaves",
+     "do": [
+      "Take a bag on a walk with a grown-up and pick up fallen leaves only",
+      "Learn from your grown-up to leave alone any plant with three leaves on one stem",
+      "Try to find at least twenty leaves that look different from each other"
+     ]
+    },
+    {
+     "name": "Sort and count",
+     "do": [
+      "Sort the leaves into piles by a rule you choose, like shape, color or size",
+      "Count each pile and make count marks"
+     ]
+    },
+    {
+     "name": "Make the leaf graph",
+     "do": [
+      "Glue each pile in a column on a big sheet of paper",
+      "Show the graph to the family and tell them how you sorted and which pile was biggest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-head-1",
+      "data-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-000-3",
+   "name": "Car Color Count Morning",
+   "summary": "The learner asks which car color is most common on their street, then spends one morning at the front window counting cars with count marks. They end with a colored-in graph that answers their own question.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and guess",
+     "do": [
+      "Ask the family which car color they think goes past most often",
+      "Write or draw everyone's guess",
+      "Make a count sheet with a color box for each car color"
+     ]
+    },
+    {
+     "name": "Count and answer",
+     "do": [
+      "Sit with a grown-up at the closed front window and make a count mark for every car that goes past until you reach thirty",
+      "Color in one square on a graph for each count",
+      "Tell the family which color won and whose guess was closest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-hands-1",
+      "data-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-000-4",
+   "name": "Counting Question Jar",
+   "summary": "For a few weeks the learner drops one counting question into a jar each week, like how many birds visit the yard or how many stairs are in the house, and the family counts the answer together. At the end there is a jar of answered questions the learner can read out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the jar",
+     "do": [
+      "Decorate a jar and put it in the kitchen",
+      "Talk with a grown-up about what makes a good counting question: one you can answer by counting"
+     ]
+    },
+    {
+     "name": "Ask and count each week",
+     "do": [
+      "Each week, say a counting question for a grown-up to write and put in the jar",
+      "Count the answer with your family using count marks",
+      "Write or draw the answer on the back of the slip"
+     ]
+    },
+    {
+     "name": "Read out the answers",
+     "do": [
+      "Pull out every slip and read it to the family, or have a grown-up read the question while you tell the answer",
+      "Say which question was your favorite and one new one you want to count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-000-5",
+   "name": "Food Drive Can Count",
+   "summary": "The learner helps a family or neighborhood food drive by sorting the donated food by kind and counting each group, then gives the organizer a count sheet. The organizer gets sorted shelves and a count of what came in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and sort",
+     "do": [
+      "With your family, collect food to give from your home or neighbors",
+      "After a grown-up checks the cans, sort the food into groups like soup, beans, pasta and cereal, and say how you sorted",
+      "If a can is bulging, leaking or badly dented, don't touch it. Call your grown-up to put on gloves and throw it out unopened"
+     ]
+    },
+    {
+     "name": "Count and hand over",
+     "do": [
+      "Count each group, with one mark on a sheet for each can or box",
+      "Draw a picture graph showing which food you have most and least of",
+      "With your grown-up, hand the sheet to the person running the food drive and tell them what you counted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-head-1",
+      "data-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-005-1",
+   "name": "The Big Dinner Vote",
+   "summary": "The learner writes a survey question with three clear dinner choices, asks everyone in the household, keeps a count and makes a bar graph. The family then eats the winning dinner and the graph goes on the fridge.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the question",
+     "do": [
+      "Ask a parent which three dinners are possible this week",
+      "Write the question with three clear choices so everyone picks only one"
+     ]
+    },
+    {
+     "name": "Ask and count",
+     "do": [
+      "Ask each person in the household on their own and politely",
+      "Make a count mark next to their choice, without writing their name"
+     ]
+    },
+    {
+     "name": "Graph the winner",
+     "do": [
+      "Draw a bar graph with a bar for each dinner and label it",
+      "Show the graph at dinner and announce the winner",
+      "Set the table for the winning dinner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 5,
+     "can_dos": [
+      "data-science-05-head-1",
+      "data-science-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-005-2",
+   "name": "Fix the Bad Question",
+   "summary": "The learner tries out confusing survey questions on the family, sees the messy answers they get, and rewrites each one with clear choices. They finish with a before-and-after card of three questions that a mentor can check.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try the confusing questions",
+     "do": [
+      "Ask the family three open questions, like what do you think about animals",
+      "Write down every answer and see how hard they are to count"
+     ]
+    },
+    {
+     "name": "Rewrite and test",
+     "do": [
+      "Rewrite each one with three or four clear choices that do not overlap, like which pet would you most like: dog, cat, fish or none",
+      "Ask the family the new questions and count the answers",
+      "Make a before-and-after card showing each old and new question"
+     ]
+    },
+    {
+     "name": "Explain the card",
+     "do": [
+      "Show the card to a parent or mentor",
+      "Explain what makes a question easy to answer and count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 5,
+     "can_dos": [
+      "data-science-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-005-5",
+   "name": "Class Party Snack Survey",
+   "summary": "With the teacher's okay, the learner surveys the class on which snacks to bring to a class party, from a list the teacher has checked for allergies, and gives the teacher a bar graph to plan with. The class gets snacks most of them picked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan with the teacher",
+     "do": [
+      "Ask the teacher if you may run the survey and which snacks are allowed",
+      "Write a question with the allowed snacks as clear choices"
+     ]
+    },
+    {
+     "name": "Survey the class",
+     "do": [
+      "Ask each classmate politely and thank them, even if they do not want to answer",
+      "Keep a count without names and do not tell anyone what others picked"
+     ]
+    },
+    {
+     "name": "Hand over the graph",
+     "do": [
+      "Make a neat bar graph with a title and labels",
+      "Give it to the teacher and explain what it shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 5,
+     "can_dos": [
+      "data-science-05-hands-1",
+      "data-science-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-1",
+   "name": "Paper Airplane Distance Test",
+   "summary": "The learner folds two paper airplane designs, throws each one ten times, records every distance in a table and makes a dot plot for each design. They finish by telling the family which design flies farther, by about how much, and which throws were odd ones out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Throw and measure",
+     "do": [
+      "Keep a grown-up nearby",
+      "Fold two different paper airplane designs",
+      "Throw each one ten times from the same line and measure each distance with a tape measure",
+      "Throw only when nobody is in front of the line or near where the planes land",
+      "Write every throw in a table with one row per throw and columns for design and distance"
+     ]
+    },
+    {
+     "name": "Graph and describe",
+     "do": [
+      "Make a dot plot for each design on the same scale, on paper or in a spreadsheet",
+      "Find the middle and the spread of each design and circle any throw far from the rest"
+     ]
+    },
+    {
+     "name": "Compare in front of the family",
+     "do": [
+      "Show the dot plots and say which design tends to fly farther and by about how much",
+      "Explain what might have caused the odd throws"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-hands-1",
+      "data-science-10-hands-2",
+      "data-science-10-head-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "fair-tests-and-flight-logs",
+     "can_dos": [
+      "paper-airplanes-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-2",
+   "name": "Family Sleep Log",
+   "summary": "For a few weeks every family member records when they fell asleep and woke up, and the learner keeps the table and compares school nights with weekends. It ends with honest graphs and a short talk on what the family's sleep really looks like.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Run the log",
+     "do": [
+      "Make a sheet by each bed for sleep and wake times",
+      "Each morning, remind everyone to fill it in, and fill in your own honestly even on late nights"
+     ]
+    },
+    {
+     "name": "Build the table",
+     "do": [
+      "Enter the data into a table or spreadsheet with one row per person per night",
+      "Work out hours slept for each row and mark school night or weekend",
+      "Leave missing nights blank instead of guessing"
+     ]
+    },
+    {
+     "name": "Compare and report",
+     "do": [
+      "Make a graph that compares school nights with weekends",
+      "Tell the family which tends to be longer, by about how much, and anything that surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-hands-1",
+      "data-science-10-hands-2",
+      "data-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-4",
+   "name": "Sales Table for a Stall Keeper",
+   "summary": "The learner takes on a real job for a relative or neighbor who sells something small, like eggs, plants or crafts, and keeps handwritten sales notes: turning a month of notes into a tidy table and a graph. They hand over the table, a graph comparing weekdays with weekends, and an honest list of any notes they could not read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "With a parent, ask a relative or neighbor who sells something small if you may turn their sales notes into a table for them",
+      "Agree what they want to know, such as which days sell best, and when you will hand it back",
+      "Agree that their notes stay private and go back to them when you are done"
+     ]
+    },
+    {
+     "name": "Build the table",
+     "do": [
+      "Make a table with one row per day and columns for the date, the day of the week and how many were sold",
+      "Copy every day from the notes, checking each row twice",
+      "Leave a day blank and list it when a note is missing or unclear, instead of guessing"
+     ]
+    },
+    {
+     "name": "Graph and hand over",
+     "do": [
+      "Make a bar graph or dot plot that compares weekdays with weekends",
+      "Say which tends to sell more and by about how much, even if it is not what the seller hoped",
+      "Hand the table, the graph and your list of unclear notes to the seller and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-hands-1",
+      "data-science-10-hands-2",
+      "data-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-5",
+   "name": "Grocery Receipt Table Keeper",
+   "summary": "The learner turns a month of the family's grocery receipts into a table with one row per shopping trip, finds the middle, the spread and any unusual trips, and shows a parent. From then on they keep the family's shopping table each month, honestly, even when a total is embarrassing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the table",
+     "do": [
+      "Ask a parent for a month of grocery receipts",
+      "Make a table with one row per trip and columns for the date, the day and the total",
+      "Check every row against its receipt"
+     ]
+    },
+    {
+     "name": "Describe the numbers",
+     "do": [
+      "Find the middle total and the smallest and largest, and make a dot plot",
+      "Circle any trip far from the rest and find out why it was different"
+     ]
+    },
+    {
+     "name": "Show and take it on",
+     "do": [
+      "Explain the table and dot plot to a parent, without leaving out any trip",
+      "Agree to add each new receipt to the table every month from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-head-1",
+      "data-science-10-hands-1",
+      "data-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-000-6",
+   "name": "Shoe Door Line-Up",
+   "summary": "Sort the family's shoes by a rule you pick and line them up so anyone can see which kind there is most of.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Bring one shoe from every pair to an open floor",
+      "Choose a rule such as laces, straps or slip-ons"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each shoe in its group and say why it goes there",
+      "Find a place for the odd one"
+     ]
+    },
+    {
+     "name": "Line up",
+     "do": [
+      "Make a straight row for each group with toes on the same starting line",
+      "Count each row aloud"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Point to the longest and shortest row and say how many",
+      "Choose a new rule and see whether the rows change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 0,
+     "can_dos": [
+      "data-science-00-head-1",
+      "data-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-005-6",
+   "name": "Secret Slip Bedtime Story Poll",
+   "summary": "Ask your household one clear question with secret answers, then show the results without telling who said what.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Choose three kinds of story and make one question with those choices",
+      "Add a none of these box"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Give each person a slip and say it is fine to say no",
+      "Let them fold it and drop it in a box"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Open the slips after everyone is done",
+      "Make a mark for each answer and draw bars on squared paper"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Say which kind won and by how many",
+      "Keep quiet if someone asks who chose what"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 5,
+     "can_dos": [
+      "data-science-05-hands-1",
+      "data-science-05-heart-1",
+      "data-science-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-6",
+   "name": "Pulse Before and After Jumping",
+   "summary": "Compare resting and after-exercise heart rates with two dot plots drawn on the same number line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Count your pulse for thirty seconds and double it",
+      "Ask willing family members and write one row for each reading"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Do one minute of easy jumping jacks or marching and count again",
+      "Let anyone skip it"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Draw the two sets of dots one above the other with the same scale",
+      "Mark the middle of each"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say which group is larger and by about how many beats",
+      "Keep any strange reading and write what may have happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-hands-1",
+      "data-science-10-hands-2",
+      "data-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-010-7",
+   "name": "Word Lengths in Two Books",
+   "summary": "Find out at the library whether a picture book or a chapter book uses longer words, with numbers to back it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick two books and decide your rule for names, numbers and hyphens before you count",
+      "Go with a parent"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Point to fifty words from different pages without choosing long ones",
+      "Enter book and word length in a two-column table"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Find the middle, the smallest and the largest for each book",
+      "Circle any value far from the rest"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw two line plots and say how much they overlap",
+      "Tell the parent what fifty words cannot prove about the whole book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 10,
+     "can_dos": [
+      "data-science-10-head-1",
+      "data-science-10-hands-2",
+      "data-science-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-015-6",
+   "name": "Three Crooked Graphs Made Fair",
+   "summary": "Find three misleading graphs and redraw each from the same numbers so the reader gets a fair picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Look through ads, news and old magazines with a parent",
+      "Find a cut-off bar axis, an uneven scale or a picture whose area grows too fast"
+     ]
+    },
+    {
+     "name": "Read off",
+     "do": [
+      "Write the numbers behind each graph as closely as you can",
+      "Note any the graph hides"
+     ]
+    },
+    {
+     "name": "Redraw",
+     "do": [
+      "Start bars at zero, space time evenly and label units",
+      "Keep the title plain"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Show each pair to someone and ask what changed in their mind",
+      "Explain when a line graph may fairly start above zero"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 15,
+     "can_dos": [
+      "data-science-15-hands-1",
+      "data-science-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-015-7",
+   "name": "Who Was Not Counted Trail",
+   "summary": "Follow one statistic from a headline back to the people who were asked, and name who is missing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Choose a claim with a percent in it",
+      "Use a librarian or parent to find the original survey or report"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Write who collected it, when, how people were reached and how many answered",
+      "Copy the exact question"
+     ]
+    },
+    {
+     "name": "Look for gaps",
+     "do": [
+      "Name three groups less likely to be included, such as people without internet or people at work that hour",
+      "Say which way that could push the result"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Turn the headline into a true sentence that names the people it describes",
+      "Have the parent check it against the source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 15,
+     "can_dos": [
+      "data-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-015-8",
+   "name": "One Data Set, Two Opposite Stories",
+   "summary": "Use one honest table to make two graphs that seem to disagree, then write the warning a reader needs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get data",
+     "do": [
+      "Copy thirty years of yearly temperature or rainfall for one place from a public weather record",
+      "Plot all of it first"
+     ]
+    },
+    {
+     "name": "Pick sneaky spans",
+     "do": [
+      "Find a short stretch that seems to rise and one that seems to fall",
+      "Draw each with its own title"
+     ]
+    },
+    {
+     "name": "Expose it",
+     "do": [
+      "Put both beside the full graph",
+      "Mark the start and end years that did the trick"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show someone the two short ones first and ask what they believe",
+      "Reveal the third and explain what cherry-picking means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 15,
+     "can_dos": [
+      "data-science-15-head-2",
+      "data-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-015-9",
+   "name": "Nine Out of Ten Ad Court",
+   "summary": "Put advertising claims on trial at home and win your case using only what the data can support.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write five claims such as recommended by nine in ten or up to half off",
+      "Read all the small print"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Ask compared with what, how many people, who paid and who was asked",
+      "Mark each claim supported, unclear or overstated"
+     ]
+    },
+    {
+     "name": "Hold court",
+     "do": [
+      "Let one person argue for the ad and you argue for the data",
+      "Have the judge ask for evidence"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say the data does not show that and give the claim it does show",
+      "Finish with one ad that was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 15,
+     "can_dos": [
+      "data-science-15-heart-1",
+      "data-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-015-10",
+   "name": "Two Week Headline Check Habit",
+   "summary": "Check one number in the news every other day and learn which kinds of overstatement fool you most.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make a page with claim, source, graph fault, who was counted and your verdict",
+      "Guess your verdict before you check"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read past the headline to the study or table",
+      "Note relative figures such as doubled that hide small numbers"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Give each a headline the evidence can carry",
+      "Keep it under fifteen words"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Count the kinds of fault and the times your first guess was wrong",
+      "Explain the commonest one to a friend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 15,
+     "can_dos": [
+      "data-science-15-heart-1",
+      "data-science-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-6",
+   "name": "City Tree Inventory Cleanup",
+   "summary": "Repair a real public list of street trees and keep a change log that lets anyone undo your work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Protect",
+     "do": [
+      "Save the raw file untouched and work on a copy",
+      "Read the documentation for diameter units, species codes and dates"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Count blanks, impossible diameters, double rows and species spelled several ways",
+      "Do not assume zero means zero"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Correct only what you can justify",
+      "Mark the rest as missing and log the rule and number of rows for each change"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Compare row counts and the average diameter before and after",
+      "Have someone follow the log and reach the same clean file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-hands-1",
+      "data-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-7",
+   "name": "Read the Codebook First Quiz",
+   "summary": "Show that you can explain any column in a public survey file using its documentation and nothing else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a health, housing or school survey with a codebook",
+      "Learn who is in it, how they were chosen and when"
+     ]
+    },
+    {
+     "name": "Decode",
+     "do": [
+      "Explain ten variables with units, skip rules and special codes such as 99 for refused",
+      "Note any that are estimates"
+     ]
+    },
+    {
+     "name": "Trap",
+     "do": [
+      "Calculate one average with the special codes left in and again with them handled",
+      "Write how wrong the first was"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have a mentor point to five columns",
+      "Explain each and one question that the file cannot answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-8",
+   "name": "Ten Questions by Pivot Table",
+   "summary": "Answer ten questions about one large public table by filtering, sorting, grouping and summarizing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Write questions that need different tools, such as largest, share, change over time and middle by group",
+      "Order them from easy to hard"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Solve one or two a day with formulas or a pivot table",
+      "Check each with a filter and a hand count of a small part"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use rates in place of counts where groups differ in size",
+      "Write one case where the ranking flips"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Send a one-page set of answers with the steps",
+      "Have someone repeat your two hardest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-9",
+   "name": "Credit Line for Every Data Set",
+   "summary": "Build a source shelf that records where ten data sets came from and what you are allowed to do with each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List data sets you or a class have used",
+      "Find the publisher, version, date downloaded and original collector"
+     ]
+    },
+    {
+     "name": "Read terms",
+     "do": [
+      "Note public domain, attribution, share-alike or no commercial use",
+      "Mark any with no terms as ask first"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a full citation and a short credit line to fit under a graph",
+      "Include what you changed"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Share the shelf with a class or club",
+      "Have a librarian find one license you read wrongly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-10",
+   "name": "Where the Number Is Born Visit",
+   "summary": "Visit a place that makes public data and see how one reading becomes a row in the file.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Arrange a visit with a parent to a weather observer, library, stream gauge office or city counter",
+      "Download its public file first"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn what the instrument or person does, how often and what happens when it fails",
+      "Ask who corrects mistakes"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one reading from sensor or form to published row",
+      "Write each place it is rounded, checked or estimated"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Add three plain notes to the file's documentation for your own use",
+      "Have your host correct them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-head-1",
+      "data-science-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-025-11",
+   "name": "Library List Repair for a Club",
+   "summary": "Turn a club's or classroom's messy inventory into a clean table that its owner can keep clean without you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask the owner what they need to find",
+      "List each field, its allowed values and which one should never be blank"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Join spellings, split title from author, find duplicates and mark unknowns",
+      "Check twenty rows against the shelf"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Add drop-down choices and a rule for new rows",
+      "Leave out borrowers' names and contacts"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Answer the owner's three questions from the table",
+      "Watch them add a row and fix what confuses them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 25,
+     "can_dos": [
+      "data-science-25-hands-1",
+      "data-science-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-030-6",
+   "name": "Hidden Third Variable Simulator",
+   "summary": "Code a made-up world where two things rise together and neither causes the other.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invent",
+     "do": [
+      "Choose a hidden cause, such as hot weather, that pushes both cold drink sales and sunburns",
+      "Write what is random in each"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Simulate a year of days in a notebook with a fixed random seed",
+      "Plot the two outcomes and find their correlation"
+     ]
+    },
+    {
+     "name": "Reveal",
+     "do": [
+      "Compare only days of similar temperature",
+      "Show what happens to the link"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write other reasons two things can move together, such as reverse cause, chance and selection",
+      "Have a reader find one in a real headline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-head-1",
+      "data-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-030-7",
+   "name": "Same Line, Four Different Shapes",
+   "summary": "Use Anscombe's four small data sets to show why nobody should trust a fitted line without a picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Compute",
+     "do": [
+      "Enter the four sets and find means, variances, correlation and line for each",
+      "Write what you expect them to look like"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Draw each scatterplot with its line and then the residuals",
+      "Name curve, outlier and single far point"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Decide where a line is sensible and what you would do in the other cases",
+      "Remove one point and refit"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain residual, slope and extrapolation to a mentor",
+      "Judge a new scatterplot they bring without calculating first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-030-8",
+   "name": "Leaf Width Line Notebook",
+   "summary": "Collect leaves from one kind of tree and code an analysis of how width changes with length.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Go out with a parent and pick up forty fallen leaves from several trees of one species",
+      "Record tree, length and width in millimeters"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Load, check and plot the data in Python or R",
+      "Write why each cleaning step is there"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Fit a line and read its slope with units",
+      "Study the residuals and see whether a proportion or curve fits better"
+     ]
+    },
+    {
+     "name": "Rerun",
+     "do": [
+      "Restart the notebook and run every cell in order",
+      "Have someone else open the folder and get the same slope"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-hands-1",
+      "data-science-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-030-9",
+   "name": "Stranger's Machine Test",
+   "summary": "Give an analysis to someone who has never seen it and fix everything that stops it running on their computer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack",
+     "do": [
+      "Put raw data, notebook, package versions and a short readme in one folder",
+      "Replace personal file paths with relative ones"
+     ]
+    },
+    {
+     "name": "Hand off",
+     "do": [
+      "Watch the person follow only the readme",
+      "Write each question and error without helping"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Add the missing step, seed or file",
+      "Delete any cell that depends on being run out of order"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give the new folder to a second person",
+      "Compare the final table and graph with yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-030-10",
+   "name": "AI Code Line by Line Audit",
+   "summary": "Check an AI-written analysis every other day for two weeks until you can predict where it is likely to go wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Request code for a small task with a known answer, such as a grouped mean with missing values",
+      "Write the right answer first"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Explain every line aloud and look up any function you cannot",
+      "Print row counts before and after each filter and join"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Test a blank, a duplicate and text in a number column",
+      "Record silent errors apart from crashes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Chart the kinds of fault you found",
+      "Show a mentor the check that caught the most and one you now run every time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-heart-1",
+      "data-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-6",
+   "name": "Overfit It on Purpose",
+   "summary": "Make a model that memorizes its training data, then show the exact point where it stopped learning anything useful.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Split a public data set into training, validation and a locked test part",
+      "Write why the test part stays closed"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Grow a decision tree or polynomial from very simple to very complex",
+      "Plot training and validation error together"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Use five-fold cross-validation and look at the spread between folds",
+      "Choose the simplest model close to the best"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Open the test part once and compare",
+      "Describe bias and variance to a mentor from your own curve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-7",
+   "name": "Beat the Dumb Baseline",
+   "summary": "Build a prediction model that must earn its place against a rule so simple it fits in one sentence.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Write the baseline, such as last week's value or the commonest class",
+      "Choose an error measure that fits the cost of being wrong"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Compare a regularized linear model with a tree ensemble",
+      "Do all scaling and filling inside each fold"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Search a small set of settings by cross-validation",
+      "Record every run, including the poor ones"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Report the test gain over the baseline with an interval",
+      "Recommend the baseline if the gain would not change a decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-8",
+   "name": "Data Leak Hunt in Six Notebooks",
+   "summary": "Train yourself to find information from the future hiding in a model that looks too good.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Make or find six small notebooks with a leak, such as a duplicate person across the split, scaling before splitting or a field filled in after the outcome",
+      "Seal the answers"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Ask when each column would be known",
+      "Check the strongest feature first and rebuild the split"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Score each model before and after",
+      "Write how large the false gain was"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Write a ten-line leak check",
+      "Use it on one of your own old models and show what turned up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-head-1",
+      "data-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-9",
+   "name": "Sample Size Before the Test",
+   "summary": "Design an A/B test completely on paper and in simulation, and defend its size, length and stopping rule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Choose one change, one main measure and two guardrail measures",
+      "Write the smallest effect worth acting on"
+     ]
+    },
+    {
+     "name": "Size it",
+     "do": [
+      "Calculate the sample for a stated power and false alarm rate",
+      "Turn it into days from the real traffic or a stated guess"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Run a thousand tests with no effect while peeking every day",
+      "Compare the false alarms with one planned look"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Analyze one simulated test with an interval and a sample ratio check",
+      "Have a reviewer ask why you did not stop early"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-10",
+   "name": "Who Does the Model Fail",
+   "summary": "Audit a model on public data for unequal errors between groups and tell its owner before anyone relies on it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Learn who is in the data, how labels were made and which groups are small or absent",
+      "Choose a historical loan, risk or face-matching case"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare false positives, false negatives, calibration and selection rate by group with intervals",
+      "Test combined groups where the numbers allow"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Explain why two fair rules can conflict",
+      "Say who pays for each kind of error"
+     ]
+    },
+    {
+     "name": "Raise it",
+     "do": [
+      "Write one page that recommends use, change or stop",
+      "Have a person outside data say whether the harm is clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-060-11",
+   "name": "Model Card for a Skeptic",
+   "summary": "Write the honest label for a model so someone who distrusts it can decide whether to use it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "State",
+     "do": [
+      "Give purpose, users, data dates, method and the uses it is not for",
+      "Put the version at the top"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report the main measure beside the baseline and by group",
+      "Include two real wrong predictions and why they happened"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Say what change in the world would break it and how anyone would notice",
+      "Name who can switch it off"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand it to a skeptic for ten minutes",
+      "Rewrite each answer they could not find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 60,
+     "can_dos": [
+      "data-science-60-heart-1",
+      "data-science-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-6",
+   "name": "Target Trial on Paper",
+   "summary": "Decide whether existing records can answer a cause-and-effect question by designing the trial you wish you could run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write who could enter, treatments, assignment, start, follow-up and outcome for the ideal trial",
+      "Mark what the records cannot copy"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a causal diagram with confounders, mediators and colliders",
+      "Choose what to adjust for and what to leave alone"
+     ]
+    },
+    {
+     "name": "Estimate",
+     "do": [
+      "Use matching, weighting or regression and check overlap",
+      "Run a negative control or sensitivity test for hidden confounding"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write supports, does not support or cannot tell",
+      "Have a causal methods colleague attack the strongest assumption"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-7",
+   "name": "Pipeline Owner's First Quarter",
+   "summary": "Take ownership of one scheduled data product and keep it correct, on time and understood for a quarter.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Trace inputs, jobs, tests and users",
+      "Write what late or wrong data would cost each user"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Add tests for freshness, row counts, unique keys, ranges and drift",
+      "Set alerts that name an action"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Keep an incident log with cause, time to notice and time to fix",
+      "Tell users before they tell you"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish a one-page service record and method note",
+      "Have a colleague handle an incident using only your documents"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-8",
+   "name": "Checks an AI Must Pass",
+   "summary": "Build the acceptance checks for AI-written code and measure which errors they catch over three weeks of work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write tests with known answers, forbidden data access, style and a requirement for explainable steps",
+      "Choose what always needs human review"
+     ]
+    },
+    {
+     "name": "Seed",
+     "do": [
+      "Plant ten errors such as a wrong join, silent row loss, a made-up function and a swapped sign",
+      "See how many the checks catch"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Run real tasks through them and log accepted, corrected and rejected",
+      "Count the reviewing time as part of the cost"
+     ]
+    },
+    {
+     "name": "Tighten",
+     "do": [
+      "Add a test for each miss",
+      "Report honestly where writing it yourself was faster or better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-9",
+   "name": "Telling the Boss It Failed",
+   "summary": "Present a finding that does not support what a decision maker wants, and hold it through ten minutes of pressure.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put the decision, the result, the uncertainty and the options on one page",
+      "Write the strongest case for the other side"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give the answer in the first two sentences",
+      "Use counts and ranges and no technical shelter"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Have a senior colleague ask you to change the window, drop a group or say trending",
+      "Offer a proper follow-up test instead"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write what was decided and what the data did not show",
+      "Have the colleague restate your finding correctly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-10",
+   "name": "Sit Beside the User Day",
+   "summary": "Spend a day watching how people use an analytics product and remove the misunderstanding that costs them most.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get their manager's and their own agreement",
+      "Watch real work and collect no private records"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note what they open first, copy out, ignore and explain to others",
+      "Ask them to define each main number"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set their definitions beside the documentation",
+      "Mark places where the product allows a wrong decision"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one label, default or method note within two weeks",
+      "Go back and see whether the mistake has stopped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-hands-1",
+      "data-science-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-070-11",
+   "name": "Forecast or Cause Decision Guide",
+   "summary": "Write a guide with worked cases that stops colleagues from using a prediction model to answer a causal question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write eight real kinds of request, such as who will leave and what would make them stay",
+      "Name the decision behind each"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Match each to prediction, experiment, natural experiment, regression discontinuity or difference-in-differences",
+      "State the key assumption"
+     ]
+    },
+    {
+     "name": "Show harm",
+     "do": [
+      "Work one case where acting on the best predictor makes things worse",
+      "Use simple numbers"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have three colleagues classify new requests with the guide",
+      "Rewrite the branch where they split"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 70,
+     "can_dos": [
+      "data-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-6",
+   "name": "Analytics Portfolio on One Wall",
+   "summary": "Turn an organization's loose list of data wishes into a ranked program with risks and measures of success.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Interview leaders and front-line staff",
+      "Rewrite each wish as a decision, an owner and a value if improved"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Rate value, data readiness, effort, ethical risk and chance of use",
+      "Include stopping an existing report as an option"
+     ]
+    },
+    {
+     "name": "Sequence",
+     "do": [
+      "Choose three to start, three to wait and the rest to refuse",
+      "Write what data must exist before each begins"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Set a success measure and stop date for each",
+      "Have the sponsor give up one favorite in return for the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-7",
+   "name": "Clean Room Reproduction Drill",
+   "summary": "Have a teammate rebuild a finished project's main number from scratch in a fresh environment before it is presented.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Freeze",
+     "do": [
+      "Record code version, data snapshot, packages, seeds and the claimed figures",
+      "Remove yourself from the room"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Have the teammate start from raw data and documents",
+      "Log each question, manual step and difference"
+     ]
+    },
+    {
+     "name": "Resolve",
+     "do": [
+      "Explain every gap in the numbers and decide whether it changes the message",
+      "Fix the code and not the report"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Make the drill a gate for release",
+      "Show the time it took and the error it found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-8",
+   "name": "Data Governance for One Project",
+   "summary": "Write and put to work the rules for who sees, keeps, shares and deletes everything in one project.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List each table and model with source, purpose, legal basis or permission, sensitivity and owner",
+      "Draw where copies go"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Set role-based access, retention, small-group suppression and approval for new uses",
+      "Carry out a privacy impact assessment"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Write datasheets for data and cards for models",
+      "Link each to the code that made it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Request access as the wrong person, find an expired file and trace one deletion",
+      "Fix what failed before the project launches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-9",
+   "name": "Lead a Four Person Model Build",
+   "summary": "Lead a small team from a framed problem to a reviewed model or analysis used by its sponsor.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Write roles, milestones, risks and the definition of done",
+      "Build the simplest full path in the first two weeks"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Require a second pair of eyes on method before modeling and on code before merging",
+      "Keep a decision log"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Hold a stop, change or go meeting at each milestone",
+      "Bring in people affected by the output"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over the reproducible work, monitoring and limits",
+      "Compare the result with the success measure set on day one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-hands-1",
+      "data-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-10",
+   "name": "Junior Analyst Review Hour",
+   "summary": "Mentor two newer analysts through weekly review and make their contribution visible to the people who decide.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set goals",
+     "do": [
+      "Review a past piece together",
+      "Choose one skill in framing, method, code or explanation for each person"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask them to defend choices before you comment",
+      "Mark must fix, should consider and matter of taste separately"
+     ]
+    },
+    {
+     "name": "Share credit",
+     "do": [
+      "Have the analyst present the work and answer first",
+      "Put every contributor's name and part on it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare the first and last month's review notes",
+      "Ask someone else to judge what each can now do alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-080-11",
+   "name": "Decision Room Listening Tour",
+   "summary": "Sit in on the meetings where decisions are really made before you propose any analytics to improve them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask in",
+     "do": [
+      "Get permission to attend three decisions of different sizes",
+      "Promise what you will and will not write down"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Note which numbers appear, who questions them and when the choice is made",
+      "Separate the stated reason from the one that moved the room"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Mark where a forecast, experiment or simple count would arrive in time to matter",
+      "Mark where data is only decoration"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Share the map with the people you watched",
+      "Choose one decision to serve and one to leave alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 80,
+     "can_dos": [
+      "data-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-6",
+   "name": "When the Textbook Method Breaks",
+   "summary": "Adapt a statistical or machine learning method for a problem that breaks its assumptions, and prove where yours works.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Choose a real failure, such as tiny groups, informative missingness, network spillover or rare events",
+      "Show it on data"
+     ]
+    },
+    {
+     "name": "Derive",
+     "do": [
+      "State the assumption you change and write the new estimator or algorithm",
+      "Compare it with two published alternatives"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Test bias, variance, coverage and run time over a planned grid, including cases made to defeat it",
+      "Publish the failures"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Use it on the real problem and have a methods specialist review the proof, code and claims",
+      "Write when others should not use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-7",
+   "name": "Method Bake-Off With Hidden Truth",
+   "summary": "Run a blind comparison of methods or tools each month and set the team's standard from evidence.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Have someone else generate or hold back data with known answers",
+      "Fix the measures, budgets and reporting rule first"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Let each method's supporter tune it with equal time",
+      "Include the plain old method"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Weigh accuracy with cost, clarity, failure behavior and maintenance",
+      "Show variation and not only the winner"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write the default, its exceptions and when it will be tested again",
+      "Have a losing supporter agree that the test was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-head-1",
+      "data-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-8",
+   "name": "Three Year Analytics Plan",
+   "summary": "Write the data and analytics plan for a department and win a real commitment of people, money and rules.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Measure data quality, skills, tools, debt and use of current products",
+      "Bring examples and not only scores"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Name three priorities and what stops to pay for them",
+      "Set standards for code, documentation, access and model review"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Give staffing, training and running cost for three funding levels",
+      "Show what each cannot do"
+     ]
+    },
+    {
+     "name": "Win it",
+     "do": [
+      "Meet the strongest critic before the decision meeting",
+      "Finish with a signed owner, date and measure for each priority"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-9",
+   "name": "Open Tool Others Rely On",
+   "summary": "Publish a method, package, data set or teaching case and support it until people outside your team use it well.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose something with a proven need",
+      "Clear rights, privacy and license before release"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write tests, worked examples and a statement of what it should not be used for",
+      "Have two outsiders install or reuse it from the instructions"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Present it at a meeting or submit it for peer review",
+      "Archive a citable version"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Answer issues, credit contributors and record misuse",
+      "Show independent uses and what they made you change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-10",
+   "name": "The Number They Wanted Changed",
+   "summary": "Prepare for and carry through a case where an organization is pressing for a misleading or unethical use of data.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Write the request, affected people, evidence, law, policy and professional code",
+      "Separate a poor choice from a dishonest one"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Give two honest ways to meet the real need",
+      "State plainly what you will not produce and why"
+     ]
+    },
+    {
+     "name": "Escalate",
+     "do": [
+      "Practice the route from manager to review board or outside authority",
+      "Keep records without copying private data"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Act or work the case with an ethics adviser",
+      "Record the outcome and change one rule so the next analyst is not alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-090-11",
+   "name": "Swap Review With Another Department",
+   "summary": "Trade a deep method review with a data team in another department or organization and bring home one better practice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Agree on confidentiality, the project and three review questions",
+      "Send the code and documents a week early"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Work beside the team as they trace data to decision",
+      "Ask what they once got wrong"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Give each other the three issues most likely to change a decision",
+      "Back each with evidence"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Run a trial of one practice at home for a month",
+      "Report to both teams whether it was worth keeping"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 90,
+     "can_dos": [
+      "data-science-90-hands-1",
+      "data-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-6",
+   "name": "Hard Question Methods Defense",
+   "summary": "Answer one consequential question with statistical, machine learning and causal approaches and defend which should guide the decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the decision, the quantity needed, who bears an error and what ideal data would be",
+      "Get the owner's agreement"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Build an inferential, a predictive and a causal analysis",
+      "State what each estimates, because they may not answer the same question"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Change assumptions, sample, period and cost of error",
+      "Find the smallest change that reverses your advice"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face a panel of a statistician, an engineer and the decision owner",
+      "Write the final choice with the best argument against it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-7",
+   "name": "Independent Validity Review Board",
+   "summary": "Chair a review of an important analysis or model you did not build and issue a decision its owner can act on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Charter",
+     "do": [
+      "Define scope, access, independence and possible outcomes",
+      "Include a person who knows those affected"
+     ]
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Test construct, data, leakage, uncertainty, group harm and use after launch",
+      "Reproduce the one result that matters most"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Let the builders answer each finding before it is final",
+      "Separate cannot be used from can be used with limits"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Publish approve, limit or stop with reasons and a review date",
+      "Check later whether the conditions were kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-8",
+   "name": "Decision Changed, Effect Shown",
+   "summary": "Lead a project that changes a significant decision and return a year later to show what the change really did.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "Record what would have been decided without the work",
+      "Agree on the outcome, comparison and date of the later check"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Carry the project through framing, data, analysis and advice",
+      "Keep a log of choices and disagreements"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Put the finding in the room at the right time",
+      "Write who changed course and why"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Measure the effect against the planned comparison",
+      "Report side effects, uncertainty and what you would now advise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-9",
+   "name": "Analysts Who Stand Alone",
+   "summary": "Take three newer analysts from guided work to sound independent analysis, with blind review as the proof.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Give each the same messy question",
+      "Score framing, data checks, method, code and explanation on a written rubric"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Assign harder questions with less help each time",
+      "Ask what would change your mind before you give your view"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Let each own a project and invite your criticism only at gates they choose",
+      "Step in only for harm"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have an outside reviewer score early and late work without names",
+      "Publish the program so another leader can run it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-10",
+   "name": "Reidentify My Own Release",
+   "summary": "Attack a synthetic data release you built to learn whether the people behind real records would be protected.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Create invented records with realistic birth years, areas and rare traits",
+      "Publish a masked version to your own review team only"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Try to single out records by linking columns with a second invented file",
+      "Measure unique combinations and small groups"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Compare suppression, coarser groups and differential privacy",
+      "Plot protection against lost usefulness"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write the release rule you would sign and the request you would refuse",
+      "Have a privacy officer challenge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-heart-2",
+      "data-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-data-science-100-11",
+   "name": "Meet the People in the Rows",
+   "summary": "Sit down with people described by a data set and change the work because of what the table got wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Go through a trusted organization with consent, fair terms and a private way to decline",
+      "Explain what you hold and why"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Show plain charts and ask what is missing, misnamed or harmful",
+      "Let people speak about the use as well as the accuracy"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Alter one definition, analysis or planned use",
+      "Write what you could not change and who decided"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Bring the revised result back before it is published",
+      "Have the group say whether you kept your word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "data-science",
+     "rung": 100,
+     "can_dos": [
+      "data-science-100-heart-2",
+      "data-science-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

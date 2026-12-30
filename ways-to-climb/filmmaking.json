@@ -1,0 +1,277 @@
+{
+ "ladder": "filmmaking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-filmmaking-080-6",
+   "name": "Budget Cut by a Third",
+   "summary": "Plan an eight-page short with a producer and then cut a third of the money without losing the scene the film exists for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make a line budget from written quotes for crew, food, transport, locations, permits, insurance, gear and post",
+      "Add a tenth for trouble"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Match it to a day-by-day plan with sunrise, travel and rest between days",
+      "Find the most expensive hour"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Combine locations, change night to day or remove a character",
+      "Never cut food, insurance, rest or safety staff"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a working producer question every line",
+      "Sign the version you both would shoot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-filmmaking-080-7",
+   "name": "Casting to Rehearsal Room",
+   "summary": "Cast three roles through fair auditions and lead four rehearsals that end in blocking a camera crew can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Call",
+     "do": [
+      "Post the role, dates, pay and any intimate or difficult content, with no intimate scenes if anyone involved is under eighteen, and use a project email instead of your phone number or home address",
+      "Send the same scene pages to everyone"
+     ]
+    },
+    {
+     "name": "Audition",
+     "do": [
+      "Hold them in a proper public space with a reader and a second adult in the room, plus a parent for anyone under eighteen",
+      "Give each actor one adjustment and watch whether it changes them"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Keep every rehearsal in a proper public space with a second adult in the room, plus a parent for anyone under eighteen, and find wants and turns before movement",
+      "Improvise what happened five minutes earlier"
+     ]
+    },
+    {
+     "name": "Lock",
+     "do": [
+      "Mark the blocking on an overhead plan and film it on a phone",
+      "Have the cinematographer say what cannot be seen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-filmmaking-080-8",
+   "name": "Cinematographer Who Can Cut",
+   "summary": "Build two professional-depth reels, in cinematography and editing for example, by finishing six exercises judged by people who hire.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Get three working people in each craft to name what makes them stop a reel",
+      "Turn it into a scorecard"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do exercises in a classroom studio with house lights, such as day for night in the grade, a matched two-person scene and a silent story in ten cuts",
+      "Light and shoot them yourself so each reel feeds the other"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Score each after a week away from it",
+      "Remake the two lowest from the start"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Show each reel in under two minutes to a professional in that craft",
+      "Record whether they would hire you, for what job and what is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-filmmaking-080-9",
+   "name": "Masters, Captions, Clearances",
+   "summary": "Deliver a finished short to a festival's exact technical list and pass a full quality check on every file.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decode",
+     "do": [
+      "Turn the delivery sheet into a table for frame rate, picture size, color space, loudness, sound channels, captions and titles",
+      "Ask the festival's technical contact about any line you cannot meet"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Export the picture and sound masters and a digital cinema package",
+      "Caption speakers, music and effects at a readable pace"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Finish a log of every song, clip, artwork, logo and face with its document",
+      "Remove any line that says \"should be fine\""
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Watch each file in real time in a theater or calibrated room",
+      "Have a second person sign for dropouts, sync, spelling and level"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-filmmaking-080-10",
+   "name": "Consent Before the Clone",
+   "summary": "Write and carry out an AI use plan for one film, with specific consent from any person whose face or voice is touched.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Name each planned use from script help to dialogue repair",
+      "Mark who could be harmed, replaced or misled"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Check union or guild terms if they apply",
+      "Get consent that states the exact lines, duration, pay and the right to refuse"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare the AI version with a human way of solving it",
+      "Choose by what the story needs and what you can defend"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Write the end-credit wording and show it to everyone affected",
+      "Have a producer audit project files against the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-filmmaking-080-11",
+   "name": "Table Safety Meeting Drill",
+   "summary": "Lead a table rehearsal of a shoot day's safety meeting and fix the plan until the quietest person in the room would call stop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Take a finished script with a ladder, a street and a late night",
+      "Write hazards, the industry bulletin for each and the qualified person in charge"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Brief the group in six minutes",
+      "Include exits, emergency address, reporting without blame and who can stop work"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Hand out private cards, such as a tired driver or an actor who feels pushed",
+      "See whether anyone speaks and how you answer"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the schedule, wording or chain of command",
+      "Share the meeting sheet and a fair credit list with the student crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "filmmaking",
+     "rung": 80,
+     "can_dos": [
+      "filmmaking-80-heart-1",
+      "filmmaking-80-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

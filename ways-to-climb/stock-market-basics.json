@@ -1,0 +1,423 @@
+{
+ "ladder": "stock-market-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-stock-market-basics-knows-what-a-share-is-1",
+   "name": "Slice Up a Pretend Company",
+   "summary": "The learner invents a pretend company, cuts it into ten paper shares and sells some to the family for play money to pay for something the company needs. After playing a good year and a bad year, a results sheet shows what each owner gained or lost.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the company",
+     "do": [
+      "Invent a pretend company and write down what it sells and one big thing it needs to buy, such as a second stall or a bigger oven",
+      "Cut a paper circle into ten equal slices and write 'one share' on each",
+      "Make play money and give the same amount to everyone at the table"
+     ]
+    },
+    {
+     "name": "Sell shares and play two years",
+     "do": [
+      "Sell four of your ten shares to family members for play money and use that money to 'buy' the big thing",
+      "Play a good year: hand out ten counters of profit, one for each share, and see who gets how many",
+      "Play a bad year: the company closes and every share is worth nothing, so count what each owner paid and lost"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain who owns what",
+     "do": [
+      "Write a results sheet showing who owned how many shares and what each owner gained in the good year and lost in the bad year",
+      "Tell a family member what a share is and why owners can gain or lose what they paid",
+      "Give two reasons your company sold shares instead of borrowing, and say what you, the founder, gave up by selling four of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-head-1",
+      "stock-market-basics-1-head-3"
+     ]
+    },
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-knows-what-a-share-is-2",
+   "name": "Who Owns What We Use",
+   "summary": "The learner hunts through the house for the companies behind everyday things, then finds out with an adult which ones are public companies with shares on a stock exchange and which are private, family-owned or cooperative. It ends with an ownership chart of three companies.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the labels",
+     "do": [
+      "Walk through the kitchen, the bathroom and one other room and write down ten things that have a maker's name on the label",
+      "Pick the three companies on your list whose products your household uses most",
+      "Guess for each one: can anyone buy a share of it, or is it owned by a family or its members?"
+     ]
+    },
+    {
+     "name": "Find out who owns them",
+     "do": [
+      "With an adult, look up each company and find out if it is a public company with shares traded on a stock exchange, or private, family-owned or a cooperative",
+      "Write down where you found each answer",
+      "If a company turns out to be owned by a bigger company, write that name down too"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the ownership chart",
+     "do": [
+      "Make a chart with three columns: the company, what we use from it, and who owns it",
+      "Use the chart to explain to someone at home the difference between a public company and a private one",
+      "Say which guess you got wrong and what you learned from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-knows-what-a-share-is-4",
+   "name": "Too Good to Be True Drill",
+   "summary": "In one evening the family runs a card drill, away from any screen, of offers to turn money into more money, and the learner practices the same answer every time: stop, do not reply or send anything, tell a trusted adult. It ends with a rule card in the learner's own words posted where the family keeps its devices.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the drill",
+     "do": [
+      "Write six offer cards: four that promise to turn money, game coins or gift cards into more, in a game chat, in a message or in person, and two harmless ones such as a friend offering a fair swap",
+      "Tell your child which adults count as trusted adults at home, at school and when out"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Run the drill",
+     "do": [
+      "Draw a card, read it aloud and say whether it is a 'money into more money' offer",
+      "For each one that is, act out the three steps: stop, do not reply or send anything, and tell a trusted adult right away",
+      "Say what the offer is asking you to hurry up about or keep secret, and why that is a warning sign"
+     ]
+    },
+    {
+     "name": "Make and explain the rule card",
+     "do": [
+      "Write the three steps in your own words on a card and put it where the family keeps its devices",
+      "Explain the card to a family member and name the adults you would tell",
+      "Answer a surprise offer card from a parent a few days later, the same way, without looking at the rule card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-reads-a-quote-and-a-price-1",
+   "name": "Quote Decoder Card",
+   "summary": "The learner copies a real stock quote onto card by hand and turns it into a labeled decoder that says what every part shows. It ends with the learner using the card to read a quote they have never seen to someone at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and copy a quote",
+     "do": [
+      "With an adult, open a free stock quote page, or the market page of a newspaper, and find a company you know",
+      "Copy the whole quote onto paper by hand, every number and letter",
+      "Find the note that says whether the quote is live or delayed, and by how long"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the decoder",
+     "do": [
+      "Draw the quote large on a piece of card and draw an arrow to each part",
+      "Label the ticker symbol, the last price, the change for the day, the day's high and low, and the number of shares traded",
+      "Under each label write one plain sentence saying what that part tells you"
+     ]
+    },
+    {
+     "name": "Decode a new quote",
+     "do": [
+      "With an adult, bring up the quote of a different company",
+      "Using only your card, tell a family member what every part of the new quote shows",
+      "Say whether the quote is delayed and how you can tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "reads-a-quote-and-a-price",
+     "can_dos": [
+      "stock-market-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-reads-a-quote-and-a-price-2",
+   "name": "Six Week Price Watch",
+   "summary": "The learner follows one company's share price twice a week for six weeks, with no money involved, and writes each price in a table. It ends with a hand-drawn, labeled line chart with the biggest move tied to a piece of news.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the watch",
+     "do": [
+      "With an adult, pick one company you know and find its quote on a free quote page",
+      "Rule a table with columns for the date, the closing price and any news",
+      "Choose two days a week to check the price and put them on the family calendar"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the table",
+     "do": [
+      "Write down the price on every check day for six weeks, with an adult opening the page",
+      "When the price jumps or drops a lot, look with an adult for news from that day about the company or the whole market",
+      "Write the news in your table beside the price"
+     ]
+    },
+    {
+     "name": "Draw and explain the chart",
+     "do": [
+      "Draw a line chart on squared paper with dates along the bottom and price up the side, and give it a title and labeled axes",
+      "Circle the biggest move and write beside it the news you linked to it",
+      "Show the chart to a family member and explain whether more people wanted to buy or to sell on that day, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "reads-a-quote-and-a-price",
+     "can_dos": [
+      "stock-market-basics-2-hands-1",
+      "stock-market-basics-2-head-1"
+     ]
+    },
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-reads-a-quote-and-a-price-3",
+   "name": "Kitchen Table Trading Pit",
+   "summary": "The learner builds and runs a play-money trading game for family or friends in which buyers and sellers with secret limits call out offers and every trade price is written down. It ends with a chart showing how the prices moved closer together round by round.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the game",
+     "do": [
+      "Make play money and six cards that all stand for the same pretend share",
+      "Write a secret card for each player: buyers get the most they may pay and sellers get the least they may accept, with a different number on each, and ask an adult to check that some trades are possible",
+      "Rule a record sheet with a row for every trade and columns for the round, the buyer, the seller and the price",
+      "Write the rules on one page, including that every trade is called out and written down and that mistakes get reported"
+     ]
+    },
+    {
+     "name": "Run four rounds",
+     "do": [
+      "Gather at least four players and split them into buyers and sellers",
+      "In each round let buyers and sellers call out offers until pairs agree, and write down the price of every trade",
+      "Give everyone their secret card back and play again until you have played four rounds",
+      "If you spot a mistake, even one that helps you, such as a trade written at the wrong price, say so and fix it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show how the prices moved",
+     "do": [
+      "Plot every trade price on a chart, round by round",
+      "Point out how the prices in the last round sit closer together than the prices in the first",
+      "Explain to the players why the prices settled where they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "reads-a-quote-and-a-price",
+     "can_dos": [
+      "stock-market-basics-2-hands-2",
+      "stock-market-basics-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "economics",
+     "rung": 25,
+     "can_dos": [
+      "economics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-reads-a-quote-and-a-price-4",
+   "name": "The Price See-Saw",
+   "summary": "The learner learns why a share price rises and falls by running two tiny play-money auctions at home and sorting pretend news cards by which way they would push a price. It ends with a one-page see-saw explainer the learner talks someone through.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel buyers and sellers pull",
+     "do": [
+      "Give everyone at home the same play money and auction one pretend share to the highest bidder, then write down the price",
+      "Flip it: give everyone else a pretend share to sell and be the only buyer, and write down how low the price goes",
+      "Write one sentence about what happened to the price each time and why"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort the news",
+     "do": [
+      "Write eight pretend news cards about a pretend company, such as record sales, a product recall, a strong new rival, or a scare that hits every company at once",
+      "Sort the cards into two piles: likely to bring more buyers, or likely to bring more sellers",
+      "Mark which cards are news about the one company and which are news about the whole economy"
+     ]
+    },
+    {
+     "name": "Explain the see-saw",
+     "do": [
+      "Draw a see-saw on one page with buyers on one end, sellers on the other and the price as the plank",
+      "Use it to explain to a family member why a price tends to rise when more people want to buy than sell, and fall in the opposite case",
+      "Name two kinds of news that can shift a price, and say why nobody can be sure which way it will go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "reads-a-quote-and-a-price",
+     "can_dos": [
+      "stock-market-basics-2-head-1"
+     ]
+    },
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-reads-a-quote-and-a-price-5",
+   "name": "Banker With Clean Books",
+   "summary": "The learner earns the job of family game banker by keeping an honest record of every trade through three sessions of a play-money trading game, and by owning up to any mistake, including one in their own favor. It ends with an adult checking the record book against the table.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the banker's job",
+     "do": [
+      "Choose a trading game with play money or cards that the family already owns, or make a simple one where players swap cards for play money",
+      "Read the rules aloud and agree them with every player before the first trade",
+      "Rule a record book with columns for the trade number, who traded, what was traded and the price"
+     ]
+    },
+    {
+     "name": "Keep the books for three sessions",
+     "do": [
+      "Play three sessions and write down the price of every trade as it happens",
+      "At the end of each session, count the play money and check that it matches your book",
+      "Go back through the book looking for mistakes and report every one to the players, including any that left you better off"
+     ]
+    },
+    {
+     "name": "Pass the check",
+     "do": [
+      "Hand your book to an adult to check against the money and cards on the table; the adult may slip in one wrong entry in your favor to see if you catch it",
+      "Explain one mistake you found, how you found it and how you put it right",
+      "Say why a game, or a market, stops working when the record of trades is not honest"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "reads-a-quote-and-a-price",
+     "can_dos": [
+      "stock-market-basics-2-heart-1",
+      "stock-market-basics-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "economics",
+     "rung": 25,
+     "can_dos": [
+      "economics-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-stock-market-basics-knows-what-a-share-is-5",
+   "name": "Who Paid for It News Watch",
+   "summary": "Once a week for four weeks the learner finds, with an adult, one news story about a business raising money and sorts it as a bank loan, a bond or selling shares. It ends with a four-week chart and the learner explaining which road each business took and what it gave up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the watch",
+     "do": [
+      "With an adult, pick a newspaper or news page you will check each week",
+      "Rule a table: the business, what it needed money for, and whether it borrowed from a bank, sold bonds or sold shares"
+     ]
+    },
+    {
+     "name": "Four weeks of stories",
+     "do": [
+      "Each week find one story about a business raising money and fill in a row",
+      "If the story does not say how, write 'not stated' instead of guessing",
+      "For each share sale, write what the owners gave up"
+     ]
+    },
+    {
+     "name": "Explain the chart",
+     "do": [
+      "Draw a bar chart of how many stories took each road",
+      "Explain to a family member who must be paid back on each road and who becomes a part owner",
+      "Give two reasons a business in your table chose to sell shares"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-head-2",
+      "stock-market-basics-1-head-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

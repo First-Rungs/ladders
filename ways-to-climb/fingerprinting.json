@@ -1,0 +1,483 @@
+{
+ "ladder": "fingerprinting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fingerprinting-fingertip-patterns-1",
+   "name": "Loops Whorls Arches Poster",
+   "summary": "The learner draws each of the three fingerprint patterns large on a poster and sorts ink-pad prints of their own ten fingers under the pattern each one shows. The finished poster teaches the patterns to anyone who reads it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three patterns",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find pictures of loops, whorls and arches in a library book about fingerprints",
+      "Draw each pattern as big as your hand on scrap paper until you can draw it from memory",
+      "Find out which pattern is the most common"
+     ]
+    },
+    {
+     "name": "Print your own fingers",
+     "do": [
+      "Press each finger on a washable ink pad and then onto its own small square of paper",
+      "Write the hand and the finger on every square, such as left thumb",
+      "Redo any square where you cannot see the lines"
+     ]
+    },
+    {
+     "name": "Finish the poster",
+     "do": [
+      "Draw the three patterns large across the top of a poster and name each one",
+      "Glue each of your ten prints under the pattern it shows",
+      "Show the poster to the family, point to each pattern, and say which is most common"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "fingertip-patterns",
+     "can_dos": [
+      "fingerprinting-1-head-1",
+      "fingerprinting-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "forensic-science",
+     "rung": 10,
+     "can_dos": [
+      "forensic-science-10-head-2",
+      "forensic-science-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-fingertip-patterns-2",
+   "name": "Hand Lens Ridge Hunt",
+   "summary": "The learner studies their own fingertips under a hand lens in good light and finds the ridges, the core and any delta. They finish with big labeled drawings of two fingers and show someone the real thing through the lens.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the ridges and core",
+     "do": [
+      "Sit by a lamp, or a window with no direct sun, and look at one fingertip through a hand lens. Never look at the sun through it, and put it away out of sunlight",
+      "Follow one ridge with your eyes from one side of the finger to the other",
+      "Find the core, the middle of the pattern where the ridges turn or circle"
+     ]
+    },
+    {
+     "name": "Hunt for deltas",
+     "do": [
+      "Look near the edges of the pattern for a delta, a small triangle where ridges meet from three sides",
+      "Check all ten fingers and note which have no delta, one, or two",
+      "Draw two of your fingers as big as a page and label the ridges, the core and any delta"
+     ]
+    },
+    {
+     "name": "Show and tell",
+     "do": [
+      "Hold the lens for a family member so they can see your fingertip",
+      "Point out the core and a delta on your real finger, then on your drawing",
+      "Say which of your fingers was hardest to read and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "fingertip-patterns",
+     "can_dos": [
+      "fingerprinting-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-fingertip-patterns-4",
+   "name": "Pass the Clear Print Test",
+   "summary": "The learner practices two ways of taking their own prints, the ink pad and the pencil-and-tape lift, until they can make five clear, labeled prints in a row with each in front of a parent. From then on they are trusted to keep and use their own print kit, packed in a box they set up themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two methods",
+     "do": [
+      "Press a finger lightly on a washable ink pad, then straight down onto paper, and lift it straight up",
+      "Rub a soft pencil on paper to make a dark patch, press a finger on it, then lift the mark with clear tape and stick the tape on white paper",
+      "Agree with a parent what goes in the kit you will look after"
+     ]
+    },
+    {
+     "name": "Practice for clear prints",
+     "do": [
+      "Make ten practice prints with each method on scrap paper",
+      "Circle the clear ones, where you can follow single ridges",
+      "Work out what made the unclear ones blurry and try again"
+     ]
+    },
+    {
+     "name": "Pass and pack the kit",
+     "do": [
+      "In front of a parent, make five clear prints in a row with the ink pad and five with pencil and tape",
+      "Label every print with the hand and the finger",
+      "Pack your kit box with ink pad, soft pencil, tape, paper, hand lens and wipes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "fingertip-patterns",
+     "can_dos": [
+      "fingerprinting-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-lifting-hidden-prints-4",
+   "name": "Science Center Print Hunt",
+   "summary": "The learner visits a science center, museum or library display about forensic science with the family and hunts for examples of visible, impressed and hidden prints. They come home with a sketch of each and a short note on how each was made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a display",
+     "do": [
+      "With a parent, look for a science center, museum or library display or talk about forensic science",
+      "Make a hunt sheet with three boxes: visible, impressed, hidden",
+      "Agree to stay with the family for the whole visit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt and sketch",
+     "do": [
+      "Find an example of each kind of print in the display",
+      "Sketch each one in its box",
+      "Ask a guide or librarian one question about how hidden prints are made visible"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Write a short note under each sketch on how that kind of print is made",
+      "Tell the family why skin oils leave hidden prints",
+      "Say which kind you think is hardest to find and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "lifting-hidden-prints",
+     "can_dos": [
+      "fingerprinting-3-head-1"
+     ]
+    },
+    {
+     "ladder": "forensic-science",
+     "rung": 20,
+     "can_dos": [
+      "forensic-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-lifting-hidden-prints-6",
+   "name": "Four Surfaces, Two Powders",
+   "summary": "Test cocoa and cornstarch on four practice surfaces until you know which pair gives you the clearest lift.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "With an adult, clean a dark plate, a clear glass, a white tile and a plastic lid",
+      "Press your own finger once on each",
+      "Number them"
+     ]
+    },
+    {
+     "name": "Dust",
+     "do": [
+      "Load a soft brush lightly",
+      "Twirl, do not scrub",
+      "Stop when ridges show",
+      "Keep your face back so you do not breathe powder"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": [
+      "Lay clear tape from one edge and smooth out bubbles",
+      "Peel it slowly",
+      "Mount it on a card that contrasts with the powder",
+      "Label date, surface and finger"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Score each lift by how many clear ridges cross its center",
+      "Repeat the best pair three times",
+      "Write a rule for light and dark surfaces"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "lifting-hidden-prints",
+     "can_dos": [
+      "fingerprinting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-lifting-hidden-prints-7",
+   "name": "Visible, Pressed and Hidden Set",
+   "summary": "Make one of each kind of print from the same finger and photograph them like evidence.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Press the finger into modeling clay",
+      "Dip it in washable paint and touch white card",
+      "Touch a clean glass and leave it alone"
+     ]
+    },
+    {
+     "name": "Set the shot",
+     "do": [
+      "Put a ruler flat beside each print",
+      "Hold the camera straight above",
+      "Use a flashlight low from the side so clay ridges cast shadows"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the core and one ridge ending in all three",
+      "Work out why all three are mirror images of your fingertip when seen from the side you touched",
+      "Write what each print is made of"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Line up the photos unlabeled",
+      "Have someone name the kind",
+      "Explain why the glass one needs sweat or skin oil"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "lifting-hidden-prints",
+     "can_dos": [
+      "fingerprinting-3-hands-2",
+      "fingerprinting-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-lifting-hidden-prints-8",
+   "name": "The Honest File of Bad Lifts",
+   "summary": "Keep every failed lift you make for two weeks and explain each fault to an adult without swapping in a better one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark your area",
+     "do": [
+      "Choose three objects set aside for practice",
+      "Put a sign on them",
+      "Touch nothing that belongs to other people"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": [
+      "With an adult, make at least ten lifts of your own prints",
+      "Mount every one, good or bad",
+      "Date it before you judge it"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Label faults such as too much powder, finger slid, tape bubble, dirty surface",
+      "Change one thing next time"
+     ]
+    },
+    {
+     "name": "Open the file",
+     "do": [
+      "Show an adult all ten in order",
+      "Point to the worst first",
+      "Say which change helped and how the cards show it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "lifting-hidden-prints",
+     "can_dos": [
+      "fingerprinting-3-heart-1",
+      "fingerprinting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-comparing-by-ridge-detail-6",
+   "name": "Eight Details on an Enlarged Print",
+   "summary": "Match a mystery print to one card in a set by marking ridge details on big copies, or show that none match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have an adult choose one of four consenting people's cards, or none, and make a mystery print from it",
+      "Enlarge every image about five times"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Note pattern type and clear areas of the mystery print before looking at any card",
+      "Mark endings, bifurcations and dots with numbered lines"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Start from one cluster",
+      "Count ridges between two details",
+      "Look for the same count on the card",
+      "Search for differences that cannot be explained"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write match, no match or not enough detail",
+      "Mark the same numbers on both copies",
+      "Know that US examiners use no fixed number of points"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "comparing-by-ridge-detail",
+     "can_dos": [
+      "fingerprinting-4-hands-1",
+      "fingerprinting-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-comparing-by-ridge-detail-7",
+   "name": "Second Examiner Knows Nothing",
+   "summary": "Have another person verify one of your comparisons without hearing your answer, and record what happens when you disagree.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack the case",
+     "do": [
+      "Number the prints with no names",
+      "Include clean copies without your marks",
+      "Write your conclusion and seal it"
+     ]
+    },
+    {
+     "name": "Brief them",
+     "do": [
+      "Teach endings, bifurcations and the three possible answers",
+      "Do not hint, nod or say how long you took"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Let them mark their own copy",
+      "Compare conclusions, then the details used",
+      "If you differ, both recheck the unclear area"
+     ]
+    },
+    {
+     "name": "File it",
+     "do": [
+      "Record both answers in the portfolio even if they clash",
+      "Have a mentor confirm the second person was truly blind to yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "comparing-by-ridge-detail",
+     "can_dos": [
+      "fingerprinting-4-hands-2",
+      "fingerprinting-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fingerprinting-comparing-by-ridge-detail-8",
+   "name": "The Computer Only Gives a List",
+   "summary": "Act out a print database search with paper cards and show why the top hit is a candidate and not an answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Make sixteen cards from consenting family or printed samples",
+      "Code each by pattern and ridge count from core to delta, with zero for an arch"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Code a new print",
+      "Rank the five closest cards by your code alone",
+      "Write the score beside each"
+     ]
+    },
+    {
+     "name": "Examine",
+     "do": [
+      "Compare ridge detail on all five",
+      "Notice whether the best score fails",
+      "Write what a poor-quality print does to the ranking"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell someone the job of the computer and the job of the examiner",
+      "Write a conclusion that states its limits",
+      "Return or destroy the cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fingerprinting",
+     "rung": "comparing-by-ridge-detail",
+     "can_dos": [
+      "fingerprinting-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

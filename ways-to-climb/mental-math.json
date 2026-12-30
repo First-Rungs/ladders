@@ -1,0 +1,1030 @@
+{
+ "ladder": "mental-math",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mental-math-number-bonds-5",
+   "name": "Ten More, Hundred Less",
+   "summary": "The learner changes big numbers by ten or a hundred without paper.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and say",
+     "do": [
+      "Pick a three-digit number from cards",
+      "Add or take away ten, then a hundred"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show which digit moved with bundles",
+      "Do ten in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "number-bonds",
+     "can_dos": [
+      "mental-math-1-hands-2",
+      "mental-math-1-head-2"
+     ]
+    },
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-number-bonds-1",
+   "name": "Make Ten Card Nights",
+   "summary": "For two weeks the family plays a quick card game of making ten a few nights a week, with a doubles round to finish. By the end the learner can call the pairs that make ten and the doubles up to ten and ten straight away, and has kept playing through plenty of wrong answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the game",
+     "do": [
+      "Take the picture cards out of a pack of playing cards and count aces as one",
+      "Lay out twelve cards face up and take turns picking up two cards that make ten",
+      "Draw a poster of all the pairs that make ten to keep by the table"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play six game nights",
+     "do": [
+      "Play at least three nights each week for two weeks and write down any pairs that still slow you down",
+      "When you pick a wrong pair, put it back, say the right partner, and keep playing",
+      "After the first week, turn the poster over and play without it",
+      "End each night with a doubles round: turn a card and say its double"
+     ]
+    },
+    {
+     "name": "The flash round",
+     "do": [
+      "Have a parent turn over cards one at a time while you call the partner that makes ten without counting",
+      "Do the same for doubles, from one and one up to ten and ten",
+      "Get through the whole pack with no finger counting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "number-bonds",
+     "can_dos": [
+      "mental-math-1-head-1",
+      "mental-math-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-number-bonds-2",
+   "name": "Bundle Sticks to Hundreds",
+   "summary": "The learner makes their own place value kit from craft sticks or straight twigs: loose ones, bundles of ten and big bundles of a hundred. They use it to build three-digit numbers and explain what each digit stands for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the kit",
+     "do": [
+      "Gather about three hundred and fifty craft sticks, straws or straight twigs",
+      "Count out tens and wrap each ten with a rubber band",
+      "Tie ten bundles of ten together to make a hundred, and make three of these",
+      "Make a mat with three columns labeled hundreds, tens and ones"
+     ]
+    },
+    {
+     "name": "Build numbers",
+     "do": [
+      "Have someone say a three-digit number and build it on the mat",
+      "Build five more numbers, including one with a zero in the tens place",
+      "Write each number next to what you built"
+     ]
+    },
+    {
+     "name": "Explain the digits",
+     "do": [
+      "Pick a number such as two hundred and forty-three and show a parent what the two, the four and the three each stand for",
+      "Show why two hundred and three and two hundred and thirty are not the same",
+      "Swap two digits in a number, rebuild it, and say what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "number-bonds",
+     "can_dos": [
+      "mental-math-1-head-2"
+     ]
+    },
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-number-bonds-4",
+   "name": "Family Dice Games Day",
+   "summary": "The learner hosts a one-day family dice games day where every sum is within twenty and has to be worked out in the head. For each roll the player says the answer and the fact they used, such as a double or going through ten, and the learner plays every round to the end, even after a miss.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Find three dice and make a record sheet with every player's name",
+      "Write the rule: roll three dice, add them in your head, and say the fact you used",
+      "Add a take-away round: start at twenty and take away the roll of two dice"
+     ]
+    },
+    {
+     "name": "Warm up the tricks",
+     "do": [
+      "Practice going through ten, such as eight and five is eight and two and three",
+      "Practice using a double, such as six and seven is double six and one more",
+      "Try ten warm-up rolls and say which trick you used each time"
+     ]
+    },
+    {
+     "name": "Play the rounds",
+     "do": [
+      "Play five rounds of adding and five rounds of taking away",
+      "When you get one wrong, try it again with a different trick and carry on",
+      "In the final round, roll ten times in front of a parent and say each answer and the fact you used"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "number-bonds",
+     "can_dos": [
+      "mental-math-1-hands-1",
+      "mental-math-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-2",
+   "name": "Strategy Card Sorting Box",
+   "summary": "The learner makes four big strategy cards, making a ten, breaking into tens and ones, rounding and adjusting, and counting up to subtract, plus a box of twenty sum cards to sort under them. At the end they can pick up any sum card, name the strategy that suits it and say why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the strategy cards",
+     "do": [
+      "Try each of the four strategies on two sums with a parent",
+      "Make a large card for each strategy with its name and one worked example",
+      "Add a 'works best when' line to each card in your own words"
+     ]
+    },
+    {
+     "name": "Build the sorting box",
+     "do": [
+      "Write twenty two-digit adding and subtracting sums on small cards",
+      "Include some with numbers near a ten, such as forty-nine, and some with numbers close together, such as sixty-two take away fifty-eight",
+      "Sort the sums under the strategy that suits each one best and solve them in your head"
+     ]
+    },
+    {
+     "name": "Show the sort",
+     "do": [
+      "Shuffle the sum cards and have a parent draw five",
+      "For each one, name the strategy you would use and say why it suits that sum",
+      "Solve one sum two different ways and say which was quicker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-head-1"
+     ]
+    },
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-3",
+   "name": "Dinner Table Number Talks",
+   "summary": "Twice a week for a month the family holds a five-minute number talk at dinner: one two-digit sum, everyone solves it in their head, and each person explains how. The learner's job is to explain their own thinking, listen to a different method, and use that method on the next sum.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the talks",
+     "do": [
+      "Pick two dinners a week for the next four weeks",
+      "Agree the rules: no paper, thumbs up when you have an answer, and nobody says 'that's wrong' about a method",
+      "Fill a jar with sixteen two-digit adding and subtracting sums on slips of paper"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hold eight talks",
+     "do": [
+      "Draw a sum from the jar and solve it in your head",
+      "Explain your thinking aloud step by step",
+      "Listen to someone else's method and say it back to them",
+      "Draw a second sum and try it their way"
+     ]
+    },
+    {
+     "name": "Lead the last talk",
+     "do": [
+      "Choose the sum and call on each person to share",
+      "Explain your own method with no paper",
+      "Tell the family one method you learned from someone at the table and show it on a new sum"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-heart-1",
+      "mental-math-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "mathematics",
+     "rung": 10,
+     "can_dos": [
+      "mathematics-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-5",
+   "name": "No Paper Scorekeeper",
+   "summary": "For one family games day the learner keeps every score in their head. They run a count-down game where each player starts at ninety-nine and takes away two-digit throws, check each subtraction by adding back, and a parent keeps a hidden paper count to compare at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the games day",
+     "do": [
+      "Make a throwing game with a chalk target or buckets worth two-digit scores, such as eleven, fifteen and twenty-three",
+      "Choose one more game the family likes that has two-digit scores to add up",
+      "Ask a parent to keep a paper count that you are not allowed to see"
+     ]
+    },
+    {
+     "name": "Keep score in your head",
+     "do": [
+      "Start each player at ninety-nine and take away each throw in your head",
+      "Say each new score aloud, then check it by adding the throw back on",
+      "If the check does not match, say 'slip', fix it and carry on",
+      "In the second game, add each player's two-digit scores in your head as you go"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Compare your final scores with the parent's paper count",
+      "Explain the strategy you used on one hard subtraction",
+      "Tell the family about one slip you caught by adding back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-hands-1",
+      "mental-math-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-times-tables-1",
+   "name": "Ten Minutes on the Sevens",
+   "summary": "For three weeks the learner spends ten minutes a day on the multiplication facts they find hardest, such as the sevens and eights, plus their matching division facts. A slow-facts list shrinks as facts get quick, and at the end the learner says every fact up to ten times ten for a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the slow facts",
+     "do": [
+      "Have a parent read all the facts up to ten times ten in mixed order while you answer",
+      "Write every fact that took more than a moment on a slow-facts list"
+     ]
+    },
+    {
+     "name": "Practice every day",
+     "do": [
+      "Spend ten minutes a day on the slow list with cards, a partner or saying them aloud",
+      "For each fact, also say its two division facts, such as fifty-six divided by seven is eight",
+      "Each Sunday, retest the slow list and cross off the facts that are now quick"
+     ]
+    },
+    {
+     "name": "Say them all",
+     "do": [
+      "After three weeks, answer every fact up to ten times ten in mixed order for a parent",
+      "Answer ten division facts in mixed order",
+      "Tell the parent which trick helped most with the facts that used to be slow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "times-tables",
+     "can_dos": [
+      "mental-math-3-heart-1",
+      "mental-math-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-times-tables-2",
+   "name": "Carpet the L-Shaped Room",
+   "summary": "The learner measures a real room or hallway at home with a tape measure, sketches it as rectangles and works out in their head how much carpet would cover it and how much edging would run around it. They end with a labeled plan and can say which job needs area and which needs perimeter.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Choose a room or hallway, ideally one with an L shape",
+      "Measure each wall to the nearest whole foot or half meter, with a helper holding the tape end",
+      "Sketch the floor and write each length on it"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Split the shape into rectangles and work out each area in your head",
+      "Add the areas for the carpet, then add the side lengths for the edging",
+      "Write each answer with its unit, square feet or square meters for area"
+     ]
+    },
+    {
+     "name": "Show the plan",
+     "do": [
+      "Show a parent the plan and explain why carpet needs area and edging needs perimeter",
+      "Answer one what-if question in your head, such as what changes if the room were two feet longer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "times-tables",
+     "can_dos": [
+      "mental-math-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-times-tables-3",
+   "name": "Garden Bed Edging Plan",
+   "summary": "For a parent or grandparent who is planning a garden bed or a sandpit, the learner measures the space, works out the edging needed and the area to fill, and hands over a clear plan. The person it is for uses the numbers to buy the materials.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take on the job",
+     "do": [
+      "Ask the person what they are planning and what they need to know: edging length, area or both",
+      "Mark the corners of the bed with sticks or stones with them"
+     ]
+    },
+    {
+     "name": "Measure and work it out",
+     "do": [
+      "Measure each side with a tape measure and sketch the shape",
+      "Work out the perimeter and the area in your head, breaking the shape into rectangles if you need to",
+      "Multiply to find how many edging pieces of a set length are needed, rounding up"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the person a neat plan with the lengths, the area and the number of pieces",
+      "Explain how you got each number, and fix any number they question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "times-tables",
+     "can_dos": [
+      "mental-math-3-hands-2",
+      "mental-math-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-times-tables-4",
+   "name": "Break It Apart Sign-off",
+   "summary": "The learner learns three ways to multiply a two-digit number by a one-digit number in their head: breaking it apart, doubling and halving, and rounding and adjusting. Then they show a mentor ten problems done with no paper, naming the way they used.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three ways",
+     "do": [
+      "Learn breaking apart, such as twenty-three times four is eighty plus twelve",
+      "Learn doubling and halving, such as twenty-five times eight is fifty times four",
+      "Learn rounding and adjusting, such as nineteen times six is twenty times six take away six"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do five problems each way with a parent reading them out",
+      "Make a card that says which way suits which kind of number"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Answer ten mixed problems from a parent or mentor with no paper",
+      "Name the way you used for each one and why it fit",
+      "Give the two division facts that match three of the times facts you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "times-tables",
+     "can_dos": [
+      "mental-math-3-hands-1",
+      "mental-math-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-6",
+   "name": "Change From Twenty Shop",
+   "summary": "Run a play shop where you count up to give change and prove each answer by adding back in your head.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Label ten items with prices that end in odd cents",
+      "Put play or real coins and bills in a tray",
+      "Take turns as cashier with no calculator"
+     ]
+    },
+    {
+     "name": "Count up",
+     "do": [
+      "For 6.35 from 10, say \"five makes 40, sixty makes 7, three makes 10\"",
+      "Hand over the pieces in that order",
+      "State the total change"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add change and price in your head before the customer leaves",
+      "Log any slip as coin, dollar or bridge",
+      "Finish with eight right in a row, then do four \"how long until\" times such as 3:45 to 5:10"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-hands-2",
+      "mental-math-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-7",
+   "name": "Compensation Strategy Duel",
+   "summary": "Solve each sum two ways in your head and argue which strategy cost less effort, in front of a teacher or parent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write twelve sums such as 58 plus 39, 83 minus 47, 201 minus 198 and 46 plus 46",
+      "Hide them in an envelope"
+     ]
+    },
+    {
+     "name": "Duel",
+     "do": [
+      "Draw one",
+      "Solve it by splitting tens and ones, then by rounding and adjusting or counting up",
+      "Say every step aloud",
+      "Name which way the adjustment goes and why"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain why 201 minus 198 begs to be counted up",
+      "Check subtractions by adding back",
+      "Get ten of twelve right on the first try and let the listener pick one to explain again with a sketch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-head-1",
+      "mental-math-2-hands-1",
+      "mental-math-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-add-and-subtract-8",
+   "name": "Borrowed Method Week",
+   "summary": "Collect other people's ways of doing the same two-digit sum and try one new method each day for a week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Give six people 74 minus 38",
+      "Write their exact thinking and not just the answer",
+      "Say it back until they agree you understood"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Draw each on an open number line",
+      "Use one person's method for five new problems a day",
+      "Write where it felt fast and where it broke down"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Hold a short number talk",
+      "Credit each method to its owner",
+      "Show one method you doubted at first and the kind of sum where it beats yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "add-and-subtract",
+     "can_dos": [
+      "mental-math-2-heart-1",
+      "mental-math-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-times-tables-6",
+   "name": "Growing Square Pattern Predictor",
+   "summary": "Build two growing tile patterns, find each rule in words and predict the twentieth step in your head before anyone draws it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use tiles or drawn squares for a pattern that adds three each time and one that doubles",
+      "Make the first four steps",
+      "Write the count beneath each"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Say what stays the same and what grows",
+      "Use times facts to jump to step ten and step twenty of the adding pattern",
+      "Double to step eight of the other"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the rule in words, such as \"three times the step, plus one\"",
+      "Test it on a step you did build",
+      "Have a partner name a step and check your mental answer by drawing or calculator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "times-tables",
+     "can_dos": [
+      "mental-math-3-head-2",
+      "mental-math-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-fractions-and-decimals-7",
+   "name": "Ten Quarter Half Price Walk",
+   "summary": "Walk through a shop with a parent and find half, quarter, tenth and three-quarters of real amounts in your head.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the moves",
+     "do": [
+      "Halve for one-half",
+      "Halve again for a quarter",
+      "Add the half and quarter for three-quarters",
+      "Shift one place for a tenth"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Choose twelve price tags, packet weights or bottle sizes",
+      "Round to friendly numbers first",
+      "Say the fraction and answer before your parent checks on a calculator"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Sort misses into halving, place value or rounding",
+      "Redo those at home with a sketch",
+      "Finish with three-quarters of three new amounts, each explained in one sentence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "fractions-and-decimals",
+     "can_dos": [
+      "mental-math-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-fractions-and-decimals-8",
+   "name": "Running Basket Total",
+   "summary": "Keep the family's shopping total in your head for four trips and finish within a small set distance of the real receipt.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Write a list of eight items",
+      "Choose exact cents for the first trip or rounding to the nearest half dollar",
+      "Agree with a parent how close counts"
+     ]
+    },
+    {
+     "name": "Shop",
+     "do": [
+      "Add each item as it lands in the cart",
+      "Say the new total aloud",
+      "When something goes back, subtract by counting",
+      "Use compensation for prices ending in 99"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check before tax against the receipt",
+      "Log the gap and what caused it",
+      "Make the next trip two items longer once you land within fifty cents"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "fractions-and-decimals",
+     "can_dos": [
+      "mental-math-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-fractions-and-decimals-9",
+   "name": "Recipe Three Quarters Rewrite",
+   "summary": "Rewrite one recipe card at half and at three-quarters size using mental math, and prove every amount before any cooking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a recipe with at least six measured amounts, including a third or three-quarters of a cup",
+      "Read each as a fraction and, where easy, a decimal"
+     ]
+    },
+    {
+     "name": "Scale",
+     "do": [
+      "Find half first",
+      "Add half of that for three-quarters",
+      "Turn 1 and 1/2 cups into eighths to handle it",
+      "Write how to measure awkward amounts, such as 9 tablespoons for three-quarters of 3/4 cup"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Add the half and quarter amounts back together",
+      "Draw a cup picture for two answers",
+      "Have a parent choose three lines to check and then keep the card with the recipe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "fractions-and-decimals",
+     "can_dos": [
+      "mental-math-4-hands-1",
+      "mental-math-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-fractions-and-decimals-10",
+   "name": "Draw It Smaller Help Desk",
+   "summary": "Help a younger learner through fraction problems by asking for a picture or a smaller number first, never by giving the answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make five problems a year below your level, such as a quarter of 20 or which is bigger, 2/3 or 2/5",
+      "Draw a bar or circle for each and an easier starting number"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Ask \"what can you draw\" and \"what would half be\"",
+      "Wait ten seconds",
+      "Admit when a problem confuses you too and make it smaller together"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have the learner solve a new one and tell you how",
+      "Write the question that unlocked each problem",
+      "Use your own best one the next time you are stuck and show a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "fractions-and-decimals",
+     "can_dos": [
+      "mental-math-4-heart-1",
+      "mental-math-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-fractions-and-decimals-11",
+   "name": "Decimal Order Speed Ladder",
+   "summary": "Order sets of five decimals and fractions in your head and climb from tenths to thousandths with no error in the last three sets.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make sets",
+     "do": [
+      "Write 0.5, 0.35, 0.305, 1/4 and 3/4 as one",
+      "Make nine more with longer-looking small numbers, such as 0.125 beside 0.3",
+      "Put the answers in an envelope"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Say each as tenths, hundredths and thousandths",
+      "Compare from the left",
+      "Change easy fractions to decimals without paper",
+      "Explain why 0.35 is smaller than 0.5"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do three fresh sets for a teacher or parent",
+      "Place a new decimal between two neighbors, such as 0.6 and 0.61",
+      "Say one rule that whole numbers follow but decimals do not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "fractions-and-decimals",
+     "can_dos": [
+      "mental-math-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-estimate-and-check-6",
+   "name": "Breaths in a Day Fermi Board",
+   "summary": "Estimate how many breaths you take in a day and three stranger quantities by breaking each into parts, and find which guess matters most.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "Write breaths a minute times 60 times 24",
+      "Round to easy numbers",
+      "Give a low, likely and high value for each part"
+     ]
+    },
+    {
+     "name": "Find the lever",
+     "do": [
+      "Move one guess at a time from its low to its high value and see which swings the answer most",
+      "Count your resting breaths for one minute and replace the guess",
+      "Try pages in a library shelf, haircuts in a town and water used for baths in a year"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look for a published figure where one exists",
+      "Call it good if you are within a factor of ten and say why",
+      "Show someone the board and change one part when they give you a better fact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "estimate-and-check",
+     "can_dos": [
+      "mental-math-5-hands-2",
+      "mental-math-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-estimate-and-check-7",
+   "name": "Too High or Too Low Card Pack",
+   "summary": "Make thirty cards that train you to say the estimate and which side of it the true answer lies on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put problems such as 48 times 21, 612 divided by 6.2 and 19.8 plus 31.4 on the fronts",
+      "Choose the place to round to",
+      "Put estimate, direction and reason on the backs"
+     ]
+    },
+    {
+     "name": "Think it through",
+     "do": [
+      "Note that rounding both factors up makes a product too big",
+      "Rounding one up and one down needs a closer look",
+      "Making the divisor smaller makes the answer larger"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Shuffle and answer twenty in five minutes",
+      "Check directions with a calculator",
+      "Rewrite any reason you could not give and have a parent test the five trickiest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "estimate-and-check",
+     "can_dos": [
+      "mental-math-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-estimate-and-check-8",
+   "name": "Wrong Key Detective Agency",
+   "summary": "Investigate fifteen calculator, spreadsheet and AI answers with planted slips, and name the likely cause of each impossible result.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the cases",
+     "do": [
+      "Have a parent or friend prepare ten wrong and five right answers",
+      "Include a moved decimal point, plus for times, a digit typed twice and a sum range missing its last row"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "Write your estimate before opening each answer",
+      "Call it reasonable or not",
+      "Divide the wrong answer by your estimate, since ten or one-tenth points to a decimal slip"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Name the slip, reproduce it on a calculator and give the right answer",
+      "Tell which wrong answer looked most believable and add a check that would catch it in a real report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "estimate-and-check",
+     "can_dos": [
+      "mental-math-5-hands-3",
+      "mental-math-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mental-math-estimate-and-check-10",
+   "name": "Jar Count Estimation Challenge",
+   "summary": "Estimate what is in a clear jar each week, share your reasoning, and make your next estimate better with one new fact.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the jar",
+     "do": [
+      "Fill it with a different large item each week, such as wooden blocks, dry pasta shapes or pinecones",
+      "Count them secretly",
+      "Keep the lid on"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Guess in parts",
+     "do": [
+      "Count one layer you can see",
+      "Count or point to how many layers",
+      "Put the parts together with help and mark your guess on a paper line"
+     ]
+    },
+    {
+     "name": "Talk and change",
+     "do": [
+      "Tell how you got it",
+      "Listen to one other way",
+      "Get a clue, such as the number in a cup, and move your mark",
+      "Count together in tens and see who changed most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mental-math",
+     "rung": "estimate-and-check",
+     "can_dos": [
+      "mental-math-5-hands-2",
+      "mental-math-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

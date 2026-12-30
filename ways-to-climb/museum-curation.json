@@ -1,0 +1,1351 @@
+{
+ "ladder": "museum-curation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-museum-curation-010-4",
+   "name": "Leave It There Photos",
+   "summary": "The collector builds a photo collection of things that should stay where they are.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and photograph",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Take photos of shells, leaves, animal tracks or insects",
+      "Touch nothing",
+      "Note the place and date"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group them",
+      "Say why leaving them mattered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 10,
+     "can_dos": [
+      "museum-curation-10-heart-1",
+      "museum-curation-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-010-5",
+   "name": "Why These Belong Together",
+   "summary": "The collector explains the idea that ties a small collection together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lay out and try",
+     "do": [
+      "Choose ten things you already own",
+      "Sort them by two different ideas"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say your reason in a sentence",
+      "Take out one that doesn't fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 10,
+     "can_dos": [
+      "museum-curation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-020-4",
+   "name": "Clean Hands Handling Test",
+   "summary": "The keeper shows how to move and record a delicate object safely.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and move",
+     "do": [
+      "Have a grown-up pick an object with no sharp edges or cracked glass or china and stay beside you, then clear a soft place",
+      "Wash and dry hands",
+      "Support it from below with both hands"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Describe any mark or crack",
+      "Return it with your grown-up beside you and check again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 20,
+     "can_dos": [
+      "museum-curation-20-heart-1",
+      "museum-curation-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-000-1",
+   "name": "Mystery Object Guess",
+   "summary": "A parent or grandparent sets out five old or unusual household objects. The learner looks closely at each one, names three things they notice, and guesses what it was used for and why they think so.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out the mystery objects",
+     "do": [
+      "Pick five objects the learner has not used, such as an old kitchen tool, a key, a thimble or a shoe horn, with nothing sharp, heavy, breakable, or with old powder or liquid inside",
+      "Set them out on a tray without saying what they are"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look closely",
+     "do": [
+      "Look at each object from the top, the sides and underneath",
+      "Name three things you notice about each one, such as its color, what it is made of and any marks",
+      "Find the part that looks most worn and say what might have worn it"
+     ]
+    },
+    {
+     "name": "Guess, find out and tell",
+     "do": [
+      "Say what you think each object was used for and why you think so",
+      "Ask the grown-up for the real answer and listen to the story",
+      "Pick your favorite and tell someone else in the family what you noticed and what it is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 0,
+     "can_dos": [
+      "museum-curation-00-head-1",
+      "museum-curation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-000-2",
+   "name": "Eyes Not Hands Visit",
+   "summary": "The family visits a nearby museum, gallery or historic house and the learner keeps the looking rule the whole way round: eyes, not hands, unless a sign says touching is allowed. They choose one object and tell three things they noticed about it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Practice at home walking past a shelf with your hands behind your back",
+      "Talk about why old things are not touched: fingers leave oil and things break",
+      "Learn what a 'please touch' sign or table looks like"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it on the visit",
+     "do": [
+      "Look with your eyes in every room and keep your hands to yourself",
+      "Find one place where touching is allowed, and ask a grown-up to check before you touch",
+      "Stand still in front of one object and count to twenty while you look"
+     ]
+    },
+    {
+     "name": "Tell about one object",
+     "do": [
+      "Pick the object you liked best",
+      "Tell your family three things you noticed about it",
+      "Draw it when you get home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 0,
+     "can_dos": [
+      "museum-curation-00-heart-1",
+      "museum-curation-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-000-4",
+   "name": "Object of the Week Shelf",
+   "summary": "Each week for a month a different family member puts one object on a special shelf. The learner looks without touching, says what they notice and what it might be for, and then hears its real story.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the shelf",
+     "do": [
+      "Pick a shelf or windowsill everyone can see",
+      "Make a sign that says 'Look with your eyes'",
+      "Decide whose turn it is each week"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look and guess each week",
+     "do": [
+      "Look at the week's object without touching it and name three things you notice",
+      "Say what you think it was used for and why",
+      "Ask the person who chose it for the real story"
+     ]
+    },
+    {
+     "name": "Take your own turn",
+     "do": [
+      "Choose an object for the shelf yourself",
+      "Ask your family to guess what it is for",
+      "Tell them what you noticed about it and why you chose it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 0,
+     "can_dos": [
+      "museum-curation-00-head-1",
+      "museum-curation-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-020-1",
+   "name": "Number Every Piece Weekend",
+   "summary": "Over one weekend the learner catalogs a collection they already own, giving every item its own number and a record of what it is, its material, its size, where and when they got it and its story. A family member tests the catalog by calling out numbers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design the record",
+     "do": [
+      "Find out what a catalog number is and why no two items share one",
+      "Rule a notebook page or make cards with spaces for number, what it is, material, size, where and when you got it, and its story",
+      "Decide how your numbers will run, such as the year and then a count"
+     ]
+    },
+    {
+     "name": "Number and record",
+     "do": [
+      "Give each item a number and write it on a small tag or the item's bag, never on the item itself",
+      "Measure each item and fill in every space on its record",
+      "Ask a family member for any story you do not know"
+     ]
+    },
+    {
+     "name": "Pass the find-it test",
+     "do": [
+      "Ask a family member to call out five numbers and find each item from your catalog",
+      "Ask them to hand you five items and find each record",
+      "Explain why each item needs its own number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 20,
+     "can_dos": [
+      "museum-curation-20-head-1",
+      "museum-curation-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-020-3",
+   "name": "The Changing Display Shelf",
+   "summary": "For a season the learner runs one shelf as a tiny gallery, showing a different part of their collection each month with a title and a short label for each item. By the end they have mounted three displays and heard what visitors made of each one.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan three displays",
+     "do": [
+      "Pick a shelf or table away from direct sun and out of reach of pets and toddlers",
+      "Choose three themes from your collection, one for each month",
+      "Look at how a museum or shop window near you arranges and labels things, and note two ideas to borrow"
+     ]
+    },
+    {
+     "name": "Mount and label the first display",
+     "do": [
+      "Choose five to eight items for the first theme and carry each one with clean hands, supported from underneath",
+      "Write a title card for the display",
+      "Write a short label for each item: what it is, where it is from and one thing worth noticing",
+      "Arrange the items so nothing can roll or fall"
+     ]
+    },
+    {
+     "name": "Change it each month",
+     "do": [
+      "Take down the old display and put every item back in its place",
+      "Put up the next theme with a new title and new labels",
+      "Show each new display to a visitor and ask which label helped them most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 20,
+     "can_dos": [
+      "museum-curation-20-hands-2",
+      "museum-curation-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-000-5",
+   "name": "Touch Table Visit",
+   "summary": "The family visits a museum's hands-on cart or touch table, where staff invite visitors to handle chosen objects. The learner learns the difference between 'please touch' and 'eyes only', and says what one object was used for and why they think so.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a touch table",
+     "do": [
+      "Look up with a parent which nearby museum, library or nature center has a hands-on cart or touch table",
+      "Agree before you go: everywhere else is eyes only"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ask before touching",
+     "do": [
+      "At the table, ask the staff member 'May I touch this?' before you pick anything up",
+      "Hold the object over the table with two hands",
+      "Watch what the staff member says not to touch"
+     ]
+    },
+    {
+     "name": "Guess and tell",
+     "do": [
+      "Say what one object might have been used for and why you think so",
+      "Ask the staff member if you were right",
+      "On the way out, tell your family one thing you looked at but did not touch, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 0,
+     "can_dos": [
+      "museum-curation-00-heart-1",
+      "museum-curation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-010-3",
+   "name": "Sort a Grandparent's Button Tin",
+   "summary": "A grandparent or older relative brings over a tin, jar or box of small things they have kept, such as buttons, postcards or keys. The learner sorts it into a real collection with them, labels each group, and explains why it is now a collection and not a pile.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hear why it was kept",
+     "do": [
+      "Ask the owner to take out any pins, needles or batteries before you touch anything, then ask why they kept these things",
+      "Write one sentence on what the collection is for"
+     ]
+    },
+    {
+     "name": "Sort and label with the owner",
+     "do": [
+      "Tip the things onto a tray, not the floor, and sort them into groups",
+      "Ask the owner where and when special pieces came from",
+      "Label each group and each special piece with what it is and where it came from"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the owner the sorted collection",
+      "Explain what makes it a collection: things chosen and kept for a reason",
+      "Put it all back in the owner's tin in its groups"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 10,
+     "can_dos": [
+      "museum-curation-10-head-1",
+      "museum-curation-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-010-6",
+   "name": "Twelve Postcards, Three Drawers",
+   "summary": "Gather twelve postcards from family and friends, sort them three ways and give each one its own label.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask relatives for cards they can spare",
+      "Lay them picture side up on a clean table",
+      "Hold them by the edges"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group them by place, then by color, then by old and new",
+      "Pick the grouping you like best",
+      "Put each group in its own box or envelope"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Draw or write what each card shows and who gave it on a slip of paper",
+      "Tuck the slip behind the card and never glue it on",
+      "Choose one card and tell a grown-up why it belongs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 10,
+     "can_dos": [
+      "museum-curation-10-hands-1",
+      "museum-curation-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-010-7",
+   "name": "Ask Before It Goes in the Box",
+   "summary": "Collect ten outdoor finds, such as fallen leaves or empty shells, after checking the rule for each place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Read the sign or ask the person in charge if things can be taken",
+      "Choose a yard or park where it is allowed, away from water and roads, and keep a grown-up beside you the whole time",
+      "Agree how many is enough"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Turn a shell over to see if anyone lives inside",
+      "Leave nests, eggs, flowers, mushrooms, berries, sharp things and living things",
+      "Draw what you leave behind"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Mark each find with the place and the day",
+      "Set aside anything you are unsure about",
+      "Tell your family which things you left and the rule that helped you decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 10,
+     "can_dos": [
+      "museum-curation-10-heart-1",
+      "museum-curation-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-030-6",
+   "name": "Perforations for a New Collector",
+   "summary": "Teach a younger collector five hobby terms and have them grade or measure three items correctly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose stamps or coins and look up terms such as centered, hinged, fine or uncirculated",
+      "Bring good and poor examples in holders",
+      "Make a card with a drawing for each term"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show how to use tongs or hold a coin by the rim",
+      "Let them line up a stamp on the perforation gauge",
+      "Ask what they see before you name the grade"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hand over three fresh examples",
+      "Have them explain each answer",
+      "Note which term confused them and improve that card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 30,
+     "can_dos": [
+      "museum-curation-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-030-7",
+   "name": "Label Test With Strangers' Eyes",
+   "summary": "Draft five exhibit labels, test them on people who know nothing about the topic and revise until they work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "State the exhibit's big idea in one sentence with a subject and a verb",
+      "Keep each object label near fifty words",
+      "Begin with something the visitor can see"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "With a parent or teacher beside you, tape drafts beside the objects or photos",
+      "Watch where readers stop or look back at the object",
+      "Ask what they would tell a friend"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Cut any word that needs a dictionary or explain it",
+      "Set the type large and dark enough to read from an arm's length or more",
+      "Test again until four of five readers can state the big idea"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 30,
+     "can_dos": [
+      "museum-curation-30-hands-1",
+      "museum-curation-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-030-8",
+   "name": "Borrowed Object, Perfect Return",
+   "summary": "Borrow two objects for a small exhibit and return them with paperwork that proves nothing changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Borrow",
+     "do": [
+      "Ask a relative or teacher and write a loan form with dates, handling rules and credit line",
+      "Photograph all sides together",
+      "List every chip, stain and crease"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put each object in a closed case or out of reach",
+      "Credit the lender exactly as they wish",
+      "Check it daily against the photos"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Compare it with the lender beside you",
+      "Both sign and date the form",
+      "Give your teacher or parent the complete loan file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 30,
+     "can_dos": [
+      "museum-curation-30-heart-1",
+      "museum-curation-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-030-9",
+   "name": "Walk an Exhibit With a Floor Plan",
+   "summary": "Visit a museum exhibition and map how its big idea, sections and labels steer real visitors.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Sketch the entrance, sections, cases and exit",
+      "Copy the introduction's main sentence",
+      "Mark three objects placed to catch the eye"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit on a bench and count for fifteen minutes how many visitors turn left or right and which labels they stop at",
+      "Record numbers and never names or faces",
+      "Note one crowded or empty spot"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write the big idea as you understood it",
+      "Suggest moving one object and explain why",
+      "Compare your map with the museum's own guide or ask staff a question together with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 30,
+     "can_dos": [
+      "museum-curation-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-070-6",
+   "name": "When to Leave the Metal Alone",
+   "summary": "Build a decision guide for one material type that shows when to monitor, when to treat and when to call a conservator.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Choose paper, textiles, metals or ceramics",
+      "Describe how it is made and how it fails, such as bronze disease or acidic paper",
+      "Read two published treatment reports"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "List common treatments with benefits, risks and how far each can be undone",
+      "Include doing nothing and improving storage",
+      "Mark evidence such as wear or repairs that treatment could erase"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Apply the guide to six case photographs",
+      "Have a conservator in that specialty mark your choices",
+      "Rewrite the branch where you were too eager to treat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 70,
+     "can_dos": [
+      "museum-curation-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-070-7",
+   "name": "Loan File From Request to Return",
+   "summary": "Build a complete outgoing loan file that a borrowing museum and an insurer could act on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Review the borrower's facility report for climate, security, fire and light",
+      "Check the object's condition, rights and past loans",
+      "List the conditions of the loan"
+     ]
+    },
+    {
+     "name": "Assemble",
+     "do": [
+      "Prepare the loan agreement, wall-to-wall insurance note, condition report, packing directions and courier needs",
+      "Make each number and value agree across the papers",
+      "Set return and renewal dates"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Trace the object from shelf to truck to case and back using only the file",
+      "Have a registrar find what is missing",
+      "Correct it and log the approval"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 70,
+     "can_dos": [
+      "museum-curation-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-070-8",
+   "name": "Crate Drawing for a Fragile Vase",
+   "summary": "Design a double-box pack for a fragile object, with unpacking directions that need no phone call.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Mark weak points, center of gravity and surfaces that must not touch foam",
+      "Choose tissue, polyethylene foam and vapor barrier for stated reasons",
+      "List shocks, tilt and climate on the route"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show section and top views with cushion thickness taken from the foam maker's chart",
+      "Label parts in unpacking order",
+      "Add orientation marks and the inspection photo"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Make a small mock-up around a worthless thrift-shop vase",
+      "Have a colleague unpack it from your sheet only",
+      "Have a packer or registrar mark the drawing before it goes to the shop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 70,
+     "can_dos": [
+      "museum-curation-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-070-9",
+   "name": "Entries for the Exhibition Catalogue",
+   "summary": "Research and write four catalogue entries with a full object line, a clear argument and checked notes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read the object file, earlier exhibitions and scholarship",
+      "Examine the object or its best images for something the literature missed",
+      "Record provenance and publication history"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give artist or maker, title, date, medium, size and credit line in house style",
+      "Keep one argument per entry",
+      "Cite every claim that is not visible in the object"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check each quotation, date and page against the source",
+      "Have a curator and a non-specialist read it",
+      "Answer every query in a dated change log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 70,
+     "can_dos": [
+      "museum-curation-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-070-10",
+   "name": "Gift at the Back Door",
+   "summary": "Work through eight ethics cases from daily museum work and defend each decision from a published code.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Compare the museum's own code with the ICOM code or the American Alliance of Museums code",
+      "List rules on gifts, outside work, appraisals and personal collecting from the museum's own code or a code for curators",
+      "Note who must be told"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Try a dealer's lunch, a friend's appraisal, a donor who wants a tax value and a personal purchase in the museum's field",
+      "Write what you would say aloud",
+      "Cite the clause"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a registrar or director argue the other side",
+      "Say when you would step away from a decision",
+      "File your corrected case notes for new staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 70,
+     "can_dos": [
+      "museum-curation-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-6",
+   "name": "Five-Year Risk Plan for a Collection",
+   "summary": "Write a five-year care plan that spends limited money on the risks that would cost the collection most.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Score risks by how often they strike, how much value is lost and how much of the collection is hit",
+      "Include slow fading and lost data beside fire and flood",
+      "Note how uncertain each score is"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Cost at least three ways to reduce the top risks",
+      "Compare loss avoided for each dollar spent",
+      "Tie the choice to the museum's purpose"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Put owners, dates and measures on each action",
+      "Have facilities, security and finance staff challenge it",
+      "Present the plan and what it leaves undone to the director"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-7",
+   "name": "Lender, Budget and Critical Path",
+   "summary": "Lead an exhibition with several lenders and hand it over on budget with every agreement met.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set the budget with freight, insurance, couriers, mounts, image rights and a contingency",
+      "Work back from opening to find the critical path",
+      "Assign a decision maker to each section"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hold a weekly risk review",
+      "Answer lender conditions in writing before layout is final",
+      "Drop or replace a loan by a fixed date instead of hoping"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare each cost with forecast and explain the variances",
+      "Confirm returns and signed condition reports",
+      "Gather lessons from the team and lenders for the next project"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-8",
+   "name": "Treatment Proposal Under Fire",
+   "summary": "Defend an independent treatment or curatorial proposal before peers from outside your museum.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "State the problem, evidence, options and preferred course",
+      "Include the case for no action",
+      "Show tests, precedents and points of doubt"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Send it to two outside specialists and one person from the source community or public where it fits",
+      "Answer questions without hiding behind seniority",
+      "Write down each objection"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Revise or reaffirm with reasons",
+      "Note what new finding would make you stop",
+      "Have the reviewers confirm that their concerns are stated fairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-9",
+   "name": "Article From the Object File",
+   "summary": "Turn an unpublished discovery in a collection into a research article fit for peer review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Establish",
+     "do": [
+      "Pin down what is new, such as a new attribution, date or technique",
+      "Try to disprove it with technical and archival evidence",
+      "Ask the specialist most likely to disagree"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Lead the reader from object to evidence to claim",
+      "Print a full provenance and condition note",
+      "Deposit data and high-quality images where others can check them"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Answer reviewers point by point",
+      "Correct the museum's record even if the article is delayed",
+      "Brief the staff who use the old information"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-10",
+   "name": "Intern With a Real Project",
+   "summary": "Mentor an intern through a project with their own name on the finished work and skills they can prove.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Write learning goals, hours, pay or credit, and one bounded result",
+      "Make sure tasks are more than filing",
+      "Explain who to go to with a concern about you"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Show a task, share it, then review it",
+      "Hold a weekly half-hour with one question from each side",
+      "Bring them into a real decision meeting"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have the intern present the work to staff",
+      "Compare first and last work samples",
+      "Write a specific reference and ask what you should change for the next person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-090-11",
+   "name": "Session at the Professional Meeting",
+   "summary": "Present a failed or difficult project at a museum or conservation meeting so others can avoid the same trouble.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Shape",
+     "do": [
+      "Choose the decision that went wrong and get permission to share it",
+      "Show conditions, cost and warning signs",
+      "Remove private donor or security details"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the lesson in the first two minutes",
+      "Put evidence and doubt on the same slide",
+      "Keep a third of the time for questions"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write three things colleagues do differently",
+      "Share the notes with your team",
+      "Change one procedure and record who checked the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 90,
+     "can_dos": [
+      "museum-curation-90-heart-1",
+      "museum-curation-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-6",
+   "name": "Collecting Plan With a No List",
+   "summary": "Write the collecting direction for a museum or collection area, including what it will stop taking.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Audit",
+     "do": [
+      "Chart strengths, gaps, duplicates, untraced objects and storage growth",
+      "Compare with nearby collections",
+      "Ask source communities and users what is missing"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write priorities, limits, digital collecting and repatriation commitments",
+      "Add the lifetime cost of care to each priority",
+      "Name what the museum will refuse and where it could go instead"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Test the plan on ten recent offers",
+      "Defend the hard choices before the director or board",
+      "Set a review date and the evidence that would change course"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-7",
+   "name": "Storm Plan for Collections",
+   "summary": "Build a climate-risk plan that decides in advance which collections move, which stay and who can give the order.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Use current flood, heat, fire and storm maps for the site",
+      "Match them with material sensitivity and storage level",
+      "Include long power cuts and blocked roads"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write a salvage priority list, partner agreements and supply locations",
+      "Give duties to roles with backups",
+      "Keep copies away from the building"
+     ]
+    },
+    {
+     "name": "Exercise",
+     "do": [
+      "Run a tabletop with staff, firefighters and a neighboring museum",
+      "Time the first ten decisions",
+      "Have the board fund or formally accept each remaining risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-head-1",
+      "museum-curation-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-8",
+   "name": "Fund the Work Nobody Sees",
+   "summary": "Win and manage funding for storage, cataloguing or care that visitors may never notice.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Case",
+     "do": [
+      "Measure the backlog and what it blocks, such as research or loans",
+      "Show the cost of waiting",
+      "Pair each request with staff time to sustain it"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Match a funder's published aims without bending the project",
+      "Build a budget the finance office has checked",
+      "Set two outcomes that can be counted"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Report results against the first promise, including misses",
+      "Let supporters see the work with staff",
+      "Show the board what continues when the grant ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-9",
+   "name": "Draft a Standard With Colleagues",
+   "summary": "Contribute evidence and wording to a published standard or guideline used beyond your own museum.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose a professional body's working group and a clause that fails in practice",
+      "Collect cases from small and large museums",
+      "Learn how proposals and conflicts of interest are handled"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write one requirement at a time in words that can be tested",
+      "Separate \"must\" from \"should\"",
+      "Circulate it for comment and log each reply"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Try it in three museums with different means",
+      "Revise what cannot be done or checked",
+      "Submit the final text with evidence and dissenting views"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-10",
+   "name": "Open the Drawer, Return the Voice",
+   "summary": "Change access to one collection with the community it came from, including limits on what should be public.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Begin with representatives the community chooses",
+      "Review records, images and names for errors or restricted knowledge",
+      "Agree how decisions will be made and paid for"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Correct catalog entries and credit knowledge holders",
+      "Have a conservator test objects for old pesticides such as arsenic before anyone handles them, give the community the results and safe handling advice in writing, then agree on access, loans or return",
+      "Publish a plain summary of the process"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Ask community partners to judge the result against the agreement",
+      "Report unkept promises to the board",
+      "Keep funding and a named office for the relationship"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-museum-curation-100-11",
+   "name": "Course for the Next Curators",
+   "summary": "Design and teach a short professional course on collections stewardship that ends in work a museum can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Set three outcomes and work back to the assignments",
+      "Use cases on ownership, climate risk and digital access",
+      "Bring in voices from outside large museums"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students make a real recommendation from an incomplete file",
+      "Mark reasoning, evidence and candor",
+      "Revise the course halfway from their feedback"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Present the best work to a host museum with student credit",
+      "Have a peer review your course and marking",
+      "Share the syllabus and what failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "museum-curation",
+     "rung": 100,
+     "can_dos": [
+      "museum-curation-100-hands-2",
+      "museum-curation-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

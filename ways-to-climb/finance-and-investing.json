@@ -1,0 +1,1973 @@
+{
+ "ladder": "finance-and-investing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-finance-and-investing-000-5",
+   "name": "What Does It Cost Them",
+   "summary": "The learner lists what a small business pays for before it keeps any money.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and list",
+     "do": [
+      "Pick a bakery, barber or shop",
+      "Name ten things it must buy or pay"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Run a pretend day with counters",
+      "See what's left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-000-2",
+   "name": "Map Our Street's Shops",
+   "summary": "On a walk, the learner notices the businesses the family uses, then makes a big picture map showing what each one sells. Each shop on the map gets a money-in arrow and a money-out arrow, so the learner can explain how a shop keeps going.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk and notice",
+     "do": [
+      "Walk past the shops near you with a grown-up and point out each one your family uses",
+      "Say what each shop sells",
+      "Pick three shops to put on your map"
+     ]
+    },
+    {
+     "name": "Make the map",
+     "do": [
+      "Draw the street on a big sheet of paper with your three shops on it",
+      "Draw what each shop sells in its window",
+      "Ask a grown-up what a shop has to pay for, like rent, lights and the things it sells"
+     ]
+    },
+    {
+     "name": "Explain how a shop keeps going",
+     "do": [
+      "Draw a green arrow for money coming in from customers and a red arrow for money going out",
+      "Show your map to the family and explain why the green arrow has to be bigger than the red one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-000-4",
+   "name": "One-Morning Pretend Café",
+   "summary": "In one morning the learner runs a pretend café at home using play tokens: buying fruit and juice from a grown-up 'supplier', then selling to family customers. At closing time the learner counts tokens in and tokens out and says whether the café can keep going.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Buy the supplies",
+     "do": [
+      "Get a pile of play tokens from a grown-up to start your café",
+      "Buy fruit and juice from the grown-up 'supplier' and pay in tokens",
+      "Put the tokens you spent in an 'out' pot"
+     ]
+    },
+    {
+     "name": "Open the café",
+     "do": [
+      "Make a sign and a menu with a price in tokens for each item",
+      "Wash your hands, then serve your family customers, with a grown-up doing any cutting",
+      "Put every token you are paid in an 'in' pot"
+     ]
+    },
+    {
+     "name": "Close up and count",
+     "do": [
+      "Count the 'in' pot and the 'out' pot",
+      "Tell the family which pot is bigger and whether your café could open again tomorrow",
+      "Say one change that would make more come in than goes out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-010-1",
+   "name": "Follow One Company's Shares",
+   "summary": "The learner picks a company whose products they know and, with a grown-up, looks up its share price once a week for about six weeks. They keep a hand-drawn chart and, at the end, explain one big move by linking it to a news story.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick your company",
+     "do": [
+      "Choose a company that makes something you use or see every day",
+      "Explain to a grown-up what a share is: a small piece of owning that company",
+      "Set up a table with a row for each week"
+     ]
+    },
+    {
+     "name": "Check the price every week",
+     "do": [
+      "Once a week, look up the share price with a grown-up and write it in your table",
+      "Plot each week's price as a dot on squared paper and join the dots",
+      "Keep going for at least six weeks"
+     ]
+    },
+    {
+     "name": "Hunt for the news",
+     "do": [
+      "Find the biggest jump or drop on your chart",
+      "With a grown-up, look for a news story about the company from that week",
+      "Write one sentence on how that news might have made more people want to buy or sell"
+     ]
+    },
+    {
+     "name": "Tell the story of the chart",
+     "do": [
+      "Show your chart to the family and walk them through the weeks",
+      "Explain why a share price moves when more people want to buy or more want to sell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-hands-1",
+      "finance-and-investing-10-head-1"
+     ]
+    },
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-010-2",
+   "name": "Bank, Lend or Own Game",
+   "summary": "The learner designs and builds a small board game where each player puts tokens in a bank, lends them to another player, or buys part of a pretend company. Chance cards show what happens to each choice, and the learner teaches the family which one can lose value.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three choices",
+     "do": [
+      "Ask a grown-up how money kept in a bank, money lent to someone and owning part of a company are different",
+      "Write one sentence about each, including what could go wrong"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Draw a board with three zones: Bank, Lend and Own",
+      "Write chance cards for each zone, like 'the company had a great year' or 'the borrower cannot pay back'",
+      "Write the rules on one page"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Teach the game to your family and play a full round",
+      "At the end, explain which zone gave the biggest wins, which lost value and which was the steadiest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-head-2"
+     ]
+    },
+    {
+     "ladder": "stock-market-basics",
+     "rung": "knows-what-a-share-is",
+     "can_dos": [
+      "stock-market-basics-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-010-3",
+   "name": "Living Room Share Market",
+   "summary": "In one afternoon the learner runs a pretend share market for the family: shares in a made-up company, buyers and sellers with tokens, and news cards read out between rounds. At the end the learner explains, from the price board, why the price rose and fell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the market",
+     "do": [
+      "Invent a company, like a pretend ice-cream maker, and make ten share cards for it",
+      "Give each player tokens and a few share cards",
+      "Write six news cards, some good and some bad for the company"
+     ]
+    },
+    {
+     "name": "Run the trading rounds",
+     "do": [
+      "Read a news card, then let players shout buy or sell offers",
+      "Write the price each share sells at on a big price board after every round",
+      "Play at least five rounds"
+     ]
+    },
+    {
+     "name": "Explain the price board",
+     "do": [
+      "Point to the biggest rise and the biggest fall on the board",
+      "Explain to the family how more buyers pushed the price up and more sellers pushed it down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-010-4",
+   "name": "Too Good to Be True Guide",
+   "summary": "The learner learns the warning signs in adverts and videos that promise fast, sure profits, then makes a short warning-signs guide and teaches it to two relatives or family friends with a parent there. The learner practices showing anything like that to a trusted adult instead of acting on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the warning signs",
+     "do": [
+      "With a grown-up, list the signs of a get-rich-quick pitch, like 'guaranteed', 'no risk' and 'act now'",
+      "Explain why nobody can promise a sure profit on an investment"
+     ]
+    },
+    {
+     "name": "Collect examples with an adult",
+     "do": [
+      "With a grown-up beside you, find two adverts or posts that promise fast money",
+      "Circle the warning signs in each one",
+      "Practice saying 'I am showing this to a grown-up' and doing it, instead of clicking or replying"
+     ]
+    },
+    {
+     "name": "Make and teach the guide",
+     "do": [
+      "Make a one-page guide with the warning signs and what to do",
+      "Teach it to two relatives or family friends, with a parent there, and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 10,
+     "can_dos": [
+      "finance-and-investing-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-000-6",
+   "name": "Loaf Price on the Window",
+   "summary": "Check one loaf of bread on four shopping trips and make a strip of pictures that shows which way its price went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one loaf your family really buys",
+      "Take a picture of its label with a grown-up so you find the same loaf and size each time"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find the price on the shelf tag",
+      "Have a grown-up read it with you and write it beside a drawing of the loaf"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draw an up arrow, a down arrow or a flat line between each pair of prices",
+      "Tell the family what happened from first to last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-000-7",
+   "name": "Ten Buttons of Bread Money",
+   "summary": "Run a pretend bread shop with buttons for money and see whether the shop can open again tomorrow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give the shopkeeper ten big buttons, kept away from anyone who still puts things in their mouth",
+      "Charge the shop two buttons each for flour, the oven and a helper"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sell",
+     "do": [
+      "Make four play-dough loaves",
+      "Sell each one for a button and drop it in the money cup"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Compare what came in with what went out",
+      "Say if the shop has more or fewer buttons than it started with"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Change one thing, such as the price or the number of loaves",
+      "Play again and show the cup with more in than out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-000-8",
+   "name": "Magic Money Puppet Trick",
+   "summary": "Spot the puppet that promises to turn one coin into ten, and practice who you would tell and what you would say.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Play",
+     "do": [
+      "Make one puppet a shopkeeper selling an apple and one a trickster who says \"Give me your coins and I will give you more\"",
+      "Have both ask for the same coin"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Tell the trickster no",
+      "Point out what sounded wrong, such as \"hurry\" or \"keep it a secret\""
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Name two grown-ups you would tell right away",
+      "Act it out again with the offer coming from a game on a screen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 0,
+     "can_dos": [
+      "finance-and-investing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-6",
+   "name": "Two Years in Twenty Lines",
+   "summary": "Boil a public company's annual report down to one page of two-year figures, each with its page number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Get the annual report on Form 10-K from the regulator's free filing database",
+      "Go to the audited statements and not the glossy letter"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": [
+      "Write sales, net income, cash from operations, cash held and total debt for both years",
+      "Copy the units, since many reports are in millions"
+     ]
+    },
+    {
+     "name": "Work out",
+     "do": [
+      "Find the percent change in each",
+      "Look in management's discussion for the reason the company gives"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Explain the largest change to an adult",
+      "Let them pick any figure and find it on its page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-hands-1",
+      "finance-and-investing-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-7",
+   "name": "Rich on Paper, Empty Till",
+   "summary": "Invent a small T-shirt business that reports a profit and still runs out of cash, then prove it with three tiny statements.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the story",
+     "do": [
+      "Sell forty shirts on credit",
+      "Pay the printer in cash and buy next month's blanks early"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make an income statement, a cash flow statement and a balance sheet for one month",
+      "Check that assets equal liabilities plus equity"
+     ]
+    },
+    {
+     "name": "Find it",
+     "do": [
+      "Circle the exact lines, receivables and inventory, where the profit is hiding",
+      "Write how much sits in each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask someone how a business with a profit missed its rent",
+      "Walk them from net income to the change in cash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-8",
+   "name": "Two Rivals, One Table",
+   "summary": "Compare two companies in one industry on growth, margin and debt and write what could prove your favorite wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Choose two that truly compete",
+      "Check that their fiscal years end close together and note if they do not"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Work out sales growth, net profit margin and debt divided by equity for each",
+      "Use the same definitions for both"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write which looks stronger and why in five sentences",
+      "List two facts that would reverse your view"
+     ]
+    },
+    {
+     "name": "Face questions",
+     "do": [
+      "Have someone argue for the other company with your own table",
+      "Change the wording wherever they win a point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-9",
+   "name": "Caught Out by the Footnote",
+   "summary": "Check three summaries of a company, from AI, an article and a video, against its report and grade each one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Save all three on the same company and year",
+      "Underline every number and every \"because\""
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Find each claim in the report",
+      "Mark it right, wrong, out of date or not there"
+     ]
+    },
+    {
+     "name": "Look for gaps",
+     "do": [
+      "Read the risk factors and one note to the statements, such as leases or lawsuits",
+      "Write what every summary left out"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Rewrite the worst summary in the same number of words with page numbers",
+      "Show an adult the before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-10",
+   "name": "Annual Report Supper Talk",
+   "summary": "Teach your family what three statements say about a company whose product is on the table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Pick the maker of something in your kitchen",
+      "Draw the income statement as a year, the balance sheet as a snapshot and cash flow as a bank record"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Use one real line from each",
+      "Explain why a new factory hits cash at once but profit slowly, through depreciation"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have each person say which statement answers \"Can it pay its bills?\"",
+      "Fix whichever picture confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-head-1",
+      "finance-and-investing-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-025-11",
+   "name": "Risk Factor Reading Hour",
+   "summary": "Lead a one-hour reading of a real report's risk factors for classmates or relatives and send them home with better questions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Read the whole section first",
+      "Copy six risks and sort them into any company's risks and this company's own"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hand out the unsorted six",
+      "Let the group sort them and argue",
+      "Then show what the company said the year before"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Find one risk that has already turned up in the numbers",
+      "Show the page that proves it"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Give each person a card with three questions to ask before believing a claim about any company",
+      "Have one person use it on a headline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 25,
+     "can_dos": [
+      "finance-and-investing-25-hands-1",
+      "finance-and-investing-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-030-7",
+   "name": "Ten Thousand Now or Later",
+   "summary": "Settle five \"now or later\" offers with present value and show the discount rate at which each answer flips.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write offers",
+     "do": [
+      "Invent five, such as a sum today or a larger one in six years, or a payment each year for ten",
+      "Set a first discount rate and say where it came from"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Work each out with the present value formula and again with a calculator or spreadsheet",
+      "Match to the cent"
+     ]
+    },
+    {
+     "name": "Flip it",
+     "do": [
+      "Raise the discount rate until you would change your choice",
+      "Note that rate beside the offer"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let someone pick an offer by gut first",
+      "Show them the present values and explain why their rate may differ from yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 30,
+     "can_dos": [
+      "finance-and-investing-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-030-8",
+   "name": "Five Price Tags on Profit",
+   "summary": "Work out price-to-earnings and dividend yield for five similar companies and explain the odd one out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick five in one industry",
+      "Use one date for every price and the last four quarters of earnings per share"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Divide price by earnings per share, and yearly dividend per share by price",
+      "Leave P/E blank and say why if a company lost money"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Find the highest and lowest",
+      "Look for a reason in growth, a one-time gain, debt or a fallen price"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write what each odd figure might mean and what it cannot tell you",
+      "Have a second person recompute two of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 30,
+     "can_dos": [
+      "finance-and-investing-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-030-9",
+   "name": "Pitch With an Off Switch",
+   "summary": "Pitch one company for a practice portfolio in five minutes, including the facts that would make you drop it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read its latest annual report",
+      "Write how it makes money in one sentence a grandparent would follow"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the price, P/E, sales growth, margin and debt on one page",
+      "Add two risks particular to this company"
+     ]
+    },
+    {
+     "name": "Set the switch",
+     "do": [
+      "Name two events or numbers that would change your mind",
+      "Date the page so you cannot move them later"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Pitch to an adult who asks three hard questions",
+      "Enter it in a paper portfolio only and set the date you will check the switch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 30,
+     "can_dos": [
+      "finance-and-investing-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-030-10",
+   "name": "Look Up the Adviser",
+   "summary": "Check the registration of three people or firms your family has heard giving investment advice and write what the record shows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "With a parent, choose three names from flyers, radio or your family's own statements",
+      "Search with nothing private typed in"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Use the regulator's free lookup tools, BrokerCheck and the adviser search on Investor.gov",
+      "Note registration, firm, years and any disclosures"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Open one disclosure and tell a complaint from a settled finding",
+      "Note that \"not found\" means stop, not go"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the family a half page on each",
+      "Show how to repeat the search before signing anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 30,
+     "can_dos": [
+      "finance-and-investing-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-030-11",
+   "name": "Paid to Say So",
+   "summary": "Study twenty posts or videos about investing with a parent's permission and count how many disclose who pays.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Record what is promoted, the promise made and any \"ad\", \"sponsored\" or link code",
+      "Follow no links"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Mark each for guaranteed returns, urgency, missing risks and missing pay disclosure",
+      "Have a second person code five to see if you agree"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Choose the boldest promise and ask what risk must come with that return",
+      "Set it beside a broad index fund's long record of ups and downs"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Make a one-page guide with your counts and three warning signs",
+      "Test it on a friend with a fresh post"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 30,
+     "can_dos": [
+      "finance-and-investing-30-heart-1",
+      "finance-and-investing-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-040-9",
+   "name": "Five Percent Off Course",
+   "summary": "Run a paper portfolio for a full term with a rebalancing rule you may not break.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the plan",
+     "do": [
+      "Set target weights and a five-point drift band",
+      "Name the benchmark before the start, mixed in the same weights"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Update weights on the same day each week",
+      "Trade on paper only when a band is crossed",
+      "Log the reason"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out the total return with dividends for the portfolio and the benchmark",
+      "Separate luck from the plan in your notes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the trades you wanted to make and did not",
+      "Have a teacher check one week's figures against your log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 40,
+     "can_dos": [
+      "finance-and-investing-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-040-11",
+   "name": "Who Watches Which Market",
+   "summary": "Make and teach a short lesson that sorts real events among the SEC, FINRA and the Federal Reserve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read each body's own statement of what it does",
+      "Write one job in ten words for each"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Find six real events in the news or public records, such as a rate change, a broker barred and a false filing charged",
+      "Write each on a card with no agency named"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have classmates or relatives place each event",
+      "Explain near misses, such as why the Fed does not approve stocks"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask three questions a week later",
+      "Rewrite the part most people forgot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 40,
+     "can_dos": [
+      "finance-and-investing-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-6",
+   "name": "Growth by Discount Grid",
+   "summary": "Build a discounted cash flow model with a two-way table that shows how far its answer swings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Start from five years of free cash flow in the filings",
+      "Project five more and write a reason beside each growth rate"
+     ]
+    },
+    {
+     "name": "Discount",
+     "do": [
+      "Add a terminal value with long-run growth below the economy's",
+      "Find the share of value that comes from it"
+     ]
+    },
+    {
+     "name": "Swing",
+     "do": [
+      "Make a grid of discount rates against terminal growth in half-point steps",
+      "Mark the highest and lowest value per share"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a listener why one point on either side matters so much",
+      "State a range you would defend and not a single number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-head-1",
+      "finance-and-investing-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-7",
+   "name": "Peers, Not Lookalikes",
+   "summary": "Value a company against true peers and reconcile that range with your cash flow model.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Screen",
+     "do": [
+      "Write what makes a peer, such as the same customers, margins and growth",
+      "Reject two that look alike but are not"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Use enterprise value to EBITDA as well as P/E",
+      "Count debt and subtract cash",
+      "Use the median and not the average"
+     ]
+    },
+    {
+     "name": "Bridge",
+     "do": [
+      "Turn each multiple into a value per share",
+      "Explain in writing why it differs from the discounted cash flow range"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give the sheet to someone who can trace every input to a filing page in under five minutes",
+      "Fix every one they cannot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-8",
+   "name": "Rates, Prices, Turning Points",
+   "summary": "Chart thirty years of public economic data against stocks and bonds and test three sayings people repeat about them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Download",
+     "do": [
+      "Get consumer prices, the federal funds rate, the ten-year Treasury yield and recession dates from official data",
+      "Note the source of each series"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Line them up on one time scale",
+      "Shade recessions",
+      "Find each time the ten-year yield fell below the three-month"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check three sayings, such as \"stocks fall when rates rise\"",
+      "Count the times each held and failed"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say which are tendencies and which are myths",
+      "Add what the data cannot tell you about next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-9",
+   "name": "Red-Line the Robot Analyst",
+   "summary": "Audit an AI-made company model for an investing club or class against the filings and return a red-lined copy with every error sourced.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Have an AI tool, used with a parent's permission, draft a summary and a five-line forecast",
+      "Save the first version unchanged"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Trace each number to the filing",
+      "Recompute each ratio",
+      "Test units, fiscal years, share count and any quoted sentence"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Label errors as invented, misread, stale or bad math",
+      "Correct each with a page number"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Rebuild the valuation with the right inputs",
+      "Show how far the answer moved",
+      "Say which errors a hurried reader would miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-10",
+   "name": "The Question That Beat Me",
+   "summary": "Defend a buy, hold or sell call before three questioners and change it in public if one of them finds the flaw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Send a two-page note a day ahead",
+      "List the three assumptions your call rests on"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Speak for eight minutes",
+      "Answer in the order of claim, number and source",
+      "Say \"I do not know\" when it is true"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Pick the best question",
+      "Recompute on the spot or by the next day",
+      "Write what was wrong and what the call is now"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Ask the panel to rate your honesty as well as your numbers",
+      "Keep both versions of the note together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-050-11",
+   "name": "No, Uncle, I Can't Take It",
+   "summary": "Prepare your answer for the day a relative asks you to invest their money, and teach it to others who are good with numbers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look up",
+     "do": [
+      "Read what the SEC and your state say about investment adviser registration and pooled funds",
+      "Note what changes when pay is involved"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft an answer that is kind, clear and ends the matter",
+      "Add what you can offer, such as explaining an index fund or how to look up an adviser"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a parent push with \"just a little\", \"between family\" and \"you can keep half\"",
+      "Keep the same answer each time"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it with two friends in an investing club",
+      "Ask each to say why good returns do not make it allowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 50,
+     "can_dos": [
+      "finance-and-investing-50-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-070-6",
+   "name": "Seven Standards, Fourteen Cases",
+   "summary": "Work through fourteen ethics cases under the CFA Standards and get your reasoning as well as your answers right.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Go through the Code and the seven Standards with their guidance",
+      "Write each duty in one plain sentence"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Do two cases a week, two for each Standard",
+      "Name the Standard, the fact that decides it and the right action"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with the published guidance",
+      "Log whether you missed the rule or the fact"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone who holds the charter or teaches the subject give three fresh cases",
+      "Explain why each tempting answer is wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 70,
+     "can_dos": [
+      "finance-and-investing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-070-7",
+   "name": "Four Payoffs and a Hedge",
+   "summary": "Draw the payoffs of four basic option positions, then design a hedge for a wheat farmer or an airline on paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Plot long and short calls and puts at expiry with the premium included",
+      "Mark break-even, largest gain and largest loss"
+     ]
+    },
+    {
+     "name": "Combine",
+     "do": [
+      "Build a protective put and a covered call from your drawings",
+      "Check put-call parity with a made-up price set"
+     ]
+    },
+    {
+     "name": "Hedge",
+     "do": [
+      "Compare a futures hedge, a put and a swap for one real business risk",
+      "Work out the result at three prices, basis risk included"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Present the choice to someone playing the owner",
+      "Say what each hedge costs when nothing goes wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 70,
+     "can_dos": [
+      "finance-and-investing-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-070-8",
+   "name": "Balance Check Reads Zero",
+   "summary": "Build a three-statement model of a public company that links, balances in every year and can be used by a stranger.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Load",
+     "do": [
+      "Enter five years of filings",
+      "Put inputs in one color and formulas in another",
+      "Keep hard-coded numbers out of formulas"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Carry net income, depreciation, working capital, spending and debt through all three statements",
+      "Make the balance check zero and cash tie in every year"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Test each formula an AI tool drafted by changing one input and predicting the result",
+      "Keep a log of what it got wrong"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Add a summary page with drivers and value range",
+      "Have another analyst change a driver and find the effect without your help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 70,
+     "can_dos": [
+      "finance-and-investing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-070-9",
+   "name": "Initiation Note, Hostile Room",
+   "summary": "Write a full research report starting coverage of a company and present it to working practitioners who try to break it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Lead with the call and the one thing the market has wrong",
+      "Add valuation, catalysts with timing and risks sized in value per share"
+     ]
+    },
+    {
+     "name": "Source",
+     "do": [
+      "Footnote every figure",
+      "Mark your estimates apart from the company's guidance",
+      "Include the disclosures a real report carries"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Take ten minutes",
+      "Let the room question the thesis for twenty",
+      "Have someone log each question"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Correct the report in tracked form",
+      "Send the final to the panel with a list of what they changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 70,
+     "can_dos": [
+      "finance-and-investing-70-hands-2",
+      "finance-and-investing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-070-10",
+   "name": "Where This Number Came From",
+   "summary": "Keep a source log for every figure in a term's work and put it through a surprise audit.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Record figure, file, page, date pulled, units and any adjustment",
+      "Save a copy of each source as it stood that day"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Log as you work and never afterward",
+      "Add a line whenever a restatement changes an old figure"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have a colleague draw twenty figures at random",
+      "Time how long each takes to trace",
+      "Aim for all twenty"
+     ]
+    },
+    {
+     "name": "Own it",
+     "do": [
+      "Write a correction notice for one real mistake with the old number, the new one and its effect",
+      "Send it to everyone who got the work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 70,
+     "can_dos": [
+      "finance-and-investing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-090-6",
+   "name": "Tree Meets Black-Scholes",
+   "summary": "Price the same option with a binomial tree and with Black-Scholes-Merton, then hedge it on paper day by day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Code a tree with up and down moves set from volatility",
+      "Raise the steps from 5 to 500 and chart it closing on the formula"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Price an American put on the tree",
+      "Explain why the formula cannot",
+      "Back out implied volatility from quoted prices"
+     ]
+    },
+    {
+     "name": "Hedge",
+     "do": [
+      "Delta-hedge a short call over sixty days of past prices",
+      "Split profit and loss into delta, gamma, theta and vega"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write why the hedge missed",
+      "Name the two assumptions that failed",
+      "Take it to a derivatives teacher or practitioner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 90,
+     "can_dos": [
+      "finance-and-investing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-090-8",
+   "name": "Three Methods, One Value",
+   "summary": "Value one company by free cash flow, residual income and multiples, and close the gaps before an experienced reviewer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use one set of forecasts in all three",
+      "Keep book value changes consistent with clean surplus"
+     ]
+    },
+    {
+     "name": "Reconcile",
+     "do": [
+      "Show that free cash flow to equity and residual income agree when assumptions match",
+      "Hunt down any gap to its cell"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say why the multiple differs, such as peers' growth or leverage",
+      "Weight the methods and give the reason"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have the reviewer change one driver and predict each method's response with you",
+      "Record the range you leave with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 90,
+     "can_dos": [
+      "finance-and-investing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-090-9",
+   "name": "Autopsy of a Perfect Backtest",
+   "summary": "Take an investment strategy with a beautiful history and find out how much of the result was never real.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Use data as it was known on each date, with failed companies included",
+      "Lag every filing until after it was public"
+     ]
+    },
+    {
+     "name": "Charge",
+     "do": [
+      "Subtract trading costs, price impact and shorting fees",
+      "Count how many versions were tried and raise the bar for significance to match"
+     ]
+    },
+    {
+     "name": "Hold out",
+     "do": [
+      "Test on years or markets the author never used",
+      "If a model was trained by machine, check for leaks between training and test sets"
+     ]
+    },
+    {
+     "name": "Verdict",
+     "do": [
+      "Write trust, watch or reject with the before and after Sharpe ratio",
+      "Share the code so another person can repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 90,
+     "can_dos": [
+      "finance-and-investing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-090-11",
+   "name": "Peer Review a Stranger's Model",
+   "summary": "Act as an independent reviewer of another analyst's valuation or risk model and sign a report on its limits.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Agree in writing what the model is for, what you may see and what you will test",
+      "Confirm you had no part in building it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Rebuild one key output from scratch",
+      "Try zero, negative and extreme inputs",
+      "Compare its past forecasts with what came"
+     ]
+    },
+    {
+     "name": "Rate",
+     "do": [
+      "Rank findings by the size of the possible wrong decision",
+      "Tell a coding error apart from a weak assumption"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write approve, approve with limits or reject",
+      "Meet the author",
+      "Record what they fixed and what they dispute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 90,
+     "can_dos": [
+      "finance-and-investing-90-hands-1",
+      "finance-and-investing-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-6",
+   "name": "From Policy to Attribution",
+   "summary": "Design a multi-asset portfolio for a complex client case and explain a full year of its paper results line by line.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Turn the client's needs into a policy statement with a risk budget by asset class and by active decision",
+      "Have a colleague look for a need you left out"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set the allocation under more than one set of return estimates",
+      "Choose holdings, a currency or rate hedge, and drift bands that weigh cost against risk"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Follow the rules on paper for a year",
+      "Log each breach and what you did"
+     ]
+    },
+    {
+     "name": "Attribute",
+     "do": [
+      "Split the result against the benchmark into allocation, selection and interaction",
+      "Tell a client which part was skill, which was risk taken and which cannot be known"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-head-1",
+      "finance-and-investing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-7",
+   "name": "Committee of Skeptics",
+   "summary": "Defend a full valuation and recommendation before an investment committee and leave a record fit to be judged in three years.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Value",
+     "do": [
+      "Use at least two methods",
+      "Tie every key assumption to evidence",
+      "Give the odds you put on the bear, base and bull cases"
+     ]
+    },
+    {
+     "name": "Preempt",
+     "do": [
+      "Write the strongest short case yourself",
+      "Find someone who believes it and let them improve it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take an hour of questions",
+      "Mark which assumption moved",
+      "Record the final vote with reasons and dissent"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Set dates and measures for judging the call",
+      "File it where the committee will see it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-8",
+   "name": "Where the Model Stops",
+   "summary": "Write the rules an investment team will use for AI and quantitative tools and test them on a tool already in use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every tool, its data, its owner and the decision it touches",
+      "Rank them by the harm a wrong output could do"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write what each may do, how output is checked, how it is retired and where a named person must decide",
+      "Keep it to two pages"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run one tool through the rules",
+      "Plant three errors and see which control catches each"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take comments from compliance, risk and the sharpest user",
+      "Publish it with a date for review and a log of exceptions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-9",
+   "name": "First Valuation, First Dilemma",
+   "summary": "Mentor a newer analyst through a first full valuation and a first ethics question until they can do both without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Set a company neither of you knows",
+      "Agree what they own and when you will step in"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask for the reason before giving an answer",
+      "Mark one draft for logic only and the next for numbers only"
+     ]
+    },
+    {
+     "name": "Raise the dilemma",
+     "do": [
+      "Use a true one with names removed",
+      "Have them find the Standard, choose and write it down before hearing your view"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Sit silent while they present",
+      "Have a third person assess them",
+      "Ask what you did that slowed them down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-10",
+   "name": "The Cost of Saying No",
+   "summary": "Write an honest professional record of ethical decisions that cost something, and turn it into a policy others can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List times you faced a conflict, inside information or pressure from a client or boss",
+      "Strip out anything confidential"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Set each against the CFA Standards",
+      "Mark where you acted late, or only looked good"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write a one-page rule for the situation you met most",
+      "Include who to call, what to stop and what to write down"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Put it before a compliance head or professional society",
+      "Revise it until a first-year analyst can follow it under pressure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-finance-and-investing-100-11",
+   "name": "Judge the Student Research Challenge",
+   "summary": "Judge student equity research reports and give each team feedback that would make its next report better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree on a scoring sheet with the other judges",
+      "Score a sample report and settle differences over two points"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Test one key figure and one assumption in each report",
+      "Look for risks named but never valued"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Ask every team a question on its own weakest link",
+      "Give credit for \"we were wrong\""
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write two strengths and one change with an example for each team",
+      "Tell the organizers which criterion failed to separate good work from polished work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "finance-and-investing",
+     "rung": 100,
+     "can_dos": [
+      "finance-and-investing-100-hands-1",
+      "finance-and-investing-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

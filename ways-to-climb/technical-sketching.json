@@ -1,0 +1,558 @@
+{
+ "ladder": "technical-sketching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-technical-sketching-steady-lines-4",
+   "name": "Light First, Dark Last",
+   "summary": "The sketcher draws one object twice to see why light lines help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and again",
+     "do": [
+      "Use only dark lines the first time",
+      "Start light",
+      "Correct, then darken"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Point to a mistake you could hide",
+      "Explain it to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "steady-lines",
+     "can_dos": [
+      "technical-sketching-1-head-1",
+      "technical-sketching-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-steady-lines-1",
+   "name": "Seven Practice Pages",
+   "summary": "The learner fills one practice page a day for a week with freehand lines, circles and boxes, drawing from the shoulder instead of the fingers. At the end there are seven dated pages laid side by side that show the lines getting steadier.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up and fill page one",
+     "do": [
+      "Gather plain paper and a soft pencil, and clear a table big enough to move your whole arm",
+      "Draw a row of dots down each side of the page and join them with straight lines without a ruler",
+      "Fill the rest of the page with circles and boxes, moving your whole arm and keeping your wrist still",
+      "Write the date on the page, wobbles and all, and do not rub anything out"
+     ]
+    },
+    {
+     "name": "Keep going for six more pages",
+     "do": [
+      "Fill one new page on each of six more days, even on a day when the lines come out shaky",
+      "Try each kind of mark at three sizes: as small as a coin, as big as your hand, as big as the page",
+      "On every page, circle your two best lines and your best circle"
+     ]
+    },
+    {
+     "name": "Show the seven pages",
+     "do": [
+      "Lay all seven pages out in order and pick what changed most between the first and the last",
+      "In front of someone, draw a straight line, a circle and a box freehand so they can see your arm doing the work",
+      "Tell them about one day the lines wobbled and what you did to keep going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "steady-lines",
+     "can_dos": [
+      "technical-sketching-1-hands-1",
+      "technical-sketching-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-steady-lines-2",
+   "name": "Kitchen Drawer Sketch-Off",
+   "summary": "In one afternoon the family sketches six plain objects from the kitchen drawer in timed rounds, light lines first and dark lines last. The learner runs the rounds and ends with a sheet of six sketches whose heights and widths match the real things.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the sketch-off",
+     "do": [
+      "Choose six simple objects with no sharp edges, such as a mug, a wooden spoon, a jar, a whisk, a box and a bottle",
+      "Give every sketcher paper and a pencil and set a timer for five minutes a round",
+      "Before round one, hold your pencil out at arm's length and compare how tall and how wide the first object looks"
+     ]
+    },
+    {
+     "name": "Run the six rounds",
+     "do": [
+      "Sketch each object very lightly first, as a simple box or tube that is the right height and width",
+      "Check each sketch against the real object by eye and fix the light lines before going on",
+      "Go over only the lines that are right with a darker line, and leave the light ones showing"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hold the table gallery",
+     "do": [
+      "Lay every sketch beside the object it shows and pick your sketch with the truest proportions",
+      "Point to a place where a light line saved you from a mistake",
+      "Explain to the family why sketching light first and dark later gives a cleaner sketch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "steady-lines",
+     "can_dos": [
+      "technical-sketching-1-hands-2",
+      "technical-sketching-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-steady-lines-3",
+   "name": "Picture Labels for the Shelves",
+   "summary": "The learner sketches a clear picture label for each bin or shelf in a shared space, such as a family cupboard, a playroom or a classroom art corner, so everyone can find things and put them back. At the end the labels are up and in use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the space and the items",
+     "do": [
+      "Ask the person who looks after the space whether picture labels would help, and which shelves or bins need them",
+      "List eight to ten things that live there and choose one real example of each to draw",
+      "Cut or fold cards that are all the same size for the labels"
+     ]
+    },
+    {
+     "name": "Sketch each item from life",
+     "do": [
+      "Put each item in front of you and sketch it lightly, comparing its height to its width by eye",
+      "Darken the outline with one steady line drawn from the arm, not lots of short scratchy ones",
+      "Redo any label where the shape looks too fat, too thin or too tall next to the real thing"
+     ]
+    },
+    {
+     "name": "Put the labels to work",
+     "do": [
+      "Fix each label where its item lives, using tape or clips you can reach from the floor",
+      "Ask someone who has not seen the labels to put five things away using only your pictures",
+      "Show the person who looks after the space one label next to its real object and say how you got the proportions right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "steady-lines",
+     "can_dos": [
+      "technical-sketching-1-hands-2",
+      "technical-sketching-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-sketching-in-3d-1",
+   "name": "Isometric Block City",
+   "summary": "The learner stacks toy blocks and cans into small buildings, sketches each one in isometric, then draws a whole invented city block the same way. At the end there is a finished city sheet where every upright edge is vertical and every set of parallel edges stays parallel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sketch boxes in isometric",
+     "do": [
+      "Find out from a library book about technical sketching, or from someone who sketches, which three directions isometric lines run in",
+      "Sketch one block freehand in isometric with light lines, then darken it",
+      "Fill a page with isometric boxes that are tall, flat, long and stacked"
+     ]
+    },
+    {
+     "name": "Sketch stacks and cylinders from life",
+     "do": [
+      "Build three small towers from blocks and sketch each one in isometric from the real thing",
+      "Stand a tin on the table and sketch it in isometric, with its top as an oval inside a tilted square",
+      "Check each sketch: edges that are parallel on the real stack should stay parallel on the page"
+     ]
+    },
+    {
+     "name": "Draw and explain the city sheet",
+     "do": [
+      "Plan a city block of at least six buildings, with one round tower, and sketch it in isometric on one big sheet",
+      "Sketch one of the same buildings in perspective beside it, so its side edges aim at a vanishing point",
+      "Show both sketches to someone and explain what happens to parallel edges in each kind of sketch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-hands-1",
+      "technical-sketching-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-sketching-in-3d-2",
+   "name": "Vanishing Point Hunt",
+   "summary": "The learner goes out with a sketchbook to find places where long parallel edges seem to meet far away, like a straight path, a long fence or a hallway, and sketches them on the spot. They come home with one-point and two-point perspective sketches made from real views.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the vanishing points",
+     "do": [
+      "With a grown-up, walk to a spot with a long straight view, such as a footpath, a fence line or a long corridor, and stand well away from traffic",
+      "Hold your pencil along each long edge in turn and find the place far away where the edges seem to meet",
+      "Mark that place as a dot on your page and draw the eye-level line through it"
+     ]
+    },
+    {
+     "name": "Sketch one-point and two-point views",
+     "do": [
+      "Sketch the long view in one-point perspective, aiming every edge that runs away from you at your dot",
+      "Find a box-shaped thing you can see corner-on, such as a shed, a bin or a building, and sketch it with two vanishing points",
+      "Add one cylinder from the view, such as a post or a round bin, with its top as a flat oval"
+     ]
+    },
+    {
+     "name": "Share the field sketches",
+     "do": [
+      "At home, sketch the same box-shaped thing again in isometric from memory",
+      "Lay the three sketches side by side and mark each vanishing point with a colored dot",
+      "Explain to someone why the perspective sketches have vanishing points and the isometric one has none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-head-1",
+      "technical-sketching-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-sketching-in-3d-3",
+   "name": "One Lamp Shading Day",
+   "summary": "In one sitting the learner sets a box, a tin and a ball under a single lamp, sketches them, and shades each from that one light direction. The result is a shaded sheet a stranger could look at and point to where the lamp was.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the light and sketch",
+     "do": [
+      "Put a plain box, a tin and a ball on a table in a dim room and light them from one side with a desk lamp or a flashlight",
+      "Sketch the box and the tin in two-point perspective or isometric with light lines",
+      "Draw a small arrow in the corner of the page showing which way the light travels"
+     ]
+    },
+    {
+     "name": "Shade the three forms",
+     "do": [
+      "On a scrap strip, shade five boxes from white to as dark as your pencil goes",
+      "Shade the box sketch with three clear tones: the lit side, the middle side and the dark side",
+      "Shade the tin and the ball so the tone changes smoothly around the curve, and add each shadow on the table"
+     ]
+    },
+    {
+     "name": "Run the lamp-guess test",
+     "do": [
+      "Cover the arrow, turn the lamp off, and ask someone to point to where the light was just from your shading",
+      "Move the lamp to the other side and shade one object again from the new direction",
+      "Show both versions and say which side you kept lightest in each and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-hands-2",
+      "technical-sketching-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-sketching-in-3d-4",
+   "name": "Borrow One Sketching Trick",
+   "summary": "The learner finds sketches by a designer, engineer or architect they admire, studies one closely, and tries a single technique from it in three sketches of their own. They finish with a before-and-after pair and can say exactly what they borrowed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find a sketch you admire",
+     "do": [
+      "Look through library books of design, engineering or architecture sketches, or ask a grown-up who sketches at work to show you theirs",
+      "Choose one sketch you wish you had drawn and look at it for five full minutes",
+      "Write down three things the sketcher did, such as heavier outlines, shading lines that all lean one way, or a shadow on the ground"
+     ]
+    },
+    {
+     "name": "Try one technique",
+     "do": [
+      "First sketch a box and a cylinder your usual way and label the page BEFORE",
+      "Pick just one technique from your list and copy a small part of the admired sketch to feel how it is done",
+      "Use that technique in three new sketches of your own objects"
+     ]
+    },
+    {
+     "name": "Show before and after",
+     "do": [
+      "Put your BEFORE page next to your best new sketch",
+      "Show both to someone, with the sketch you admired, and point to the technique in all three",
+      "Say whose sketch you learned it from and whether you will keep using it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-heart-1",
+      "technical-sketching-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-views-and-proportions-1",
+   "name": "Three Views of a Block",
+   "summary": "The learner builds five small shapes from toy blocks, then sketches each one three ways: front, top and right side lined up on the page, and once in 3D on isometric dot paper. At the end there is a five-page set where each 3D sketch sits beside its three views.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build and set up",
+     "do": [
+      "Build five shapes from toy blocks, each with at least one step or notch so the views differ",
+      "Rule a page into a big L: front view bottom left, top view above it, right-side view to its right",
+      "Print or draw a sheet of isometric dot paper, with dots in rows of triangles"
+     ]
+    },
+    {
+     "name": "Sketch the three views",
+     "do": [
+      "Look straight at the front of shape one and sketch only what you see from there",
+      "Sketch the top view directly above the front view, so the widths line up",
+      "Sketch the right-side view beside the front view, so the heights line up, and do the same for the other four shapes"
+     ]
+    },
+    {
+     "name": "Sketch in 3D and test",
+     "do": [
+      "Sketch each shape in 3D on the dot paper, following the dots for every edge",
+      "Mix up the five shapes and the five pages",
+      "Ask someone to match each page to its shape, then explain any page that fooled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "views-and-proportions",
+     "can_dos": [
+      "technical-sketching-3-hands-1",
+      "technical-sketching-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-views-and-proportions-2",
+   "name": "Mystery Shape Puzzle Cards",
+   "summary": "The learner makes a deck of puzzle cards for a younger sibling, a cousin or a class: each card shows the front, top and side views of a block shape, and the 3D answer hides on the back. The deck ends up in someone else's hands, being solved with real blocks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the puzzles",
+     "do": [
+      "Build six block shapes, from easy to tricky, and keep each one in a bag",
+      "Cut six cards the same size",
+      "On the front of each card, sketch the front, top and right-side views lined up in their proper places"
+     ]
+    },
+    {
+     "name": "Finish and test the deck",
+     "do": [
+      "On the back of each card, sketch the shape in 3D as the answer",
+      "Take the shapes apart and try to rebuild each one from its card yourself",
+      "Fix any card where the views did not give you enough to rebuild the shape"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the deck and a pile of blocks to the person it is for",
+      "Show them how the top view sits above the front and the side view sits beside it",
+      "Watch them solve at least two cards and explain how each view helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "views-and-proportions",
+     "can_dos": [
+      "technical-sketching-3-head-1",
+      "technical-sketching-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-views-and-proportions-3",
+   "name": "One Object a Day",
+   "summary": "For two weeks the learner sketches one everyday object a day in three lined-up views, turning it in their hands whenever a view looks wrong. A notebook of fourteen objects shows the fixes as well as the finished views.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "List fourteen safe, simple objects, such as a tissue box, a mug, a shoe, a stapler and a step stool",
+      "Make a notebook page for each with the front, top and right-side spaces marked"
+     ]
+    },
+    {
+     "name": "Sketch every day",
+     "do": [
+      "Sketch one object a day in its three views, lined up",
+      "When a view looks wrong, turn the object so that face points straight at you, and look again before you fix it",
+      "Write a short note beside each fix saying what turning the object showed you"
+     ]
+    },
+    {
+     "name": "Show the notebook",
+     "do": [
+      "Pick the object that took the most fixing and show its page to someone",
+      "Hold the real object in each of the three positions while they check your views",
+      "Say what you do now when a view does not look right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "views-and-proportions",
+     "can_dos": [
+      "technical-sketching-3-heart-1",
+      "technical-sketching-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-views-and-proportions-5",
+   "name": "Hunt for Views on Display",
+   "summary": "With a grown-up, the learner visits a library, a museum or another public building and hunts for drawings that show things from the front, top and side, such as plans, maps, old invention drawings or assembly sheets. They come home with notes on three finds and one object from the visit sketched in three views.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and go",
+     "do": [
+      "With a grown-up, choose a library, museum or public building you can visit together",
+      "Make a hunt sheet with three columns: what it shows, which views it has, where on the page each view sits",
+      "At the visit, find at least three drawings that show something from more than one side and fill in your sheet"
+     ]
+    },
+    {
+     "name": "Sketch on the spot",
+     "do": [
+      "Pick one simple object you can see, such as a bench, a display stand or a bookend",
+      "Sketch its front, top and right-side views, lined up, while you look at it"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Show your hunt sheet and sketch to the family",
+      "Explain which drawing you found used views the clearest way and why",
+      "Point out one place where the views did not line up the way you were taught, if you found one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "views-and-proportions",
+     "can_dos": [
+      "technical-sketching-3-head-1",
+      "technical-sketching-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-sketching-steady-lines-5",
+   "name": "Ghost the Line, Then Draw",
+   "summary": "Train your arm for two weeks to join two dots with one straight, confident line instead of many hairy ones.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ghost",
+     "do": [
+      "Place two dots a hand apart",
+      "Sweep the pencil above the paper three times with your elbow and shoulder moving",
+      "Look at the end dot, not the tip"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Set the pencil down lightly and go in one stroke",
+      "Do not go back over it",
+      "Fill half a page a day"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Turn the page and draw at new angles",
+      "Make boxes from four strokes",
+      "Swing circles with the whole arm inside a light square"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Lay a ruler on the first day's and last day's lines",
+      "Count those that stay within a pencil lead's width",
+      "Darken only the best ones and tell someone why light comes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-sketching",
+     "rung": "steady-lines",
+     "can_dos": [
+      "technical-sketching-1-hands-1",
+      "technical-sketching-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

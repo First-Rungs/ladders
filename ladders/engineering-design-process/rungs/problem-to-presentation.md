@@ -43,10 +43,7 @@ safety:
   - can_do: engineering-design-process-5-hands-2
     why: A recorded talk or project page is shared only through a parent-managed or school account, within the platform's own sign-up rules, with no personal details.
     tier: note
-credentials:
-  - credential: Engineering merit badge
-    issuer: Scouting America
-    url: https://www.scouting.org/merit-badges/engineering/
+credentials: []
 ways_to_learn:
   - kind: program
     title: Engineering merit badge (Scouting America)
@@ -73,7 +70,7 @@ The learner takes an original problem of their own through the whole design proc
 The path to the school entrance floods every spring. The learner interviews the caretaker, writes criteria and constraints, researches drains and swales, sketches three fixes with dimensions, scores them in a matrix, builds a sand-and-gravel model of a swale in a tray, tests it with a watering can, improves it twice and draws a site plan in a free CAD tool. An AI tool's suggested pipe size does not match the water the model had to carry, and the learner says so. At a school evening they present the model and the test table and answer questions about cost. A learner on the mechanical side does the same with a hand-cranked device that lifts a bottle onto a shelf.
 
 ## Evidence
-A mentor reads the notebook from the first page, watches the final test and the presentation, and sees a design critique (mentor-attested). The Scouting America Engineering merit badge, a 4-H engineering project record or a Future City entry supports it (credentialed).
+A mentor reads the notebook from the first page, watches the final test and the presentation, and sees a design critique (mentor-attested). A 4-H engineering project record or a Future City entry supports it (credentialed).
 
 ## Not yet
 Skips steps when the deadline nears; the notebook makes sense only to the learner; presents the design as finished when tests show it is not; copies an AI tool's numbers without checking them; takes criticism of the design as criticism of themselves.
@@ -88,7 +85,3 @@ Skips steps when the deadline nears; the notebook makes sense only to the learne
 ## Safety
 - `engineering-design-process-5-hands-1`: Hand tools with an adult nearby (Mechanical Engineering rung 20); power tools, hot tools, soldering and lithium battery charging wait for the Mechanical Engineering rung 35 Safety Gate. Site visits stay off roads and private land without permission, with a bright vest near traffic and an adult present (Civil Engineering rung 25). Real paths, crossings and drains are changed only by their owner or the local authority.
 - `engineering-design-process-5-hands-2`: Recorded talks and project pages go out only through a parent-managed or school account, with no personal details.
-
-## Credentials
-- Engineering merit badge (Scouting America), about this rung.
-Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.

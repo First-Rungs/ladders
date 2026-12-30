@@ -1,0 +1,2040 @@
+{
+ "ladder": "postal-and-courier-services",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-postal-and-courier-services-020-5",
+   "name": "Not My Letter",
+   "summary": "The learner explains why mail is private and what to do with mistakes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Check the postal service's advice with an adult",
+      "Sort pretend mail",
+      "Find three wrong addresses"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Say how each gets where it belongs",
+      "Explain why it stays closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-heart-1",
+      "postal-and-courier-services-20-hands-1"
+     ]
+    },
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-1",
+   "name": "Wave Hello to the Carrier",
+   "summary": "For a few weeks the learner watches for the mail carrier and delivery drivers from a window or the doorstep with a grown-up, waves or says thank you, and keeps a picture log of who came and how. It ends with a thank-you card for the regular carrier.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn who comes",
+     "do": [
+      "Ask a grown-up who brings letters and who brings parcels to your home",
+      "Find out roughly what time the mail usually arrives"
+     ]
+    },
+    {
+     "name": "Watch and wave",
+     "do": [
+      "On mail days, watch from a window or the doorstep with a grown-up, never from the driveway or the road",
+      "Wave or say thank you when the carrier or driver comes",
+      "Draw who came and how: on foot, in a van, on a bike"
+     ]
+    },
+    {
+     "name": "Give the card",
+     "do": [
+      "Make a thank-you card for your regular carrier",
+      "Hand it over with a grown-up beside you, with any family dog shut in another room first, or leave it in your mailbox",
+      "Tell the family who brings your letters and parcels and how"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-heart-1",
+      "postal-and-courier-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-2",
+   "name": "Post My Very First Letter",
+   "summary": "The learner draws a picture letter for a relative or friend, walks with a grown-up to a mailbox or post box and posts it themselves. It ends when the reply or a phone call says the letter arrived.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the letter",
+     "do": [
+      "Draw a picture or write a few words for someone who lives somewhere else",
+      "Fold it into an envelope a grown-up has addressed and stick on the stamp yourself"
+     ]
+    },
+    {
+     "name": "Post it",
+     "do": [
+      "Walk with a grown-up to the nearest post box or put it in your own mailbox for pickup",
+      "Hold the grown-up's hand near the road",
+      "Push the letter in the slot yourself"
+     ]
+    },
+    {
+     "name": "Wait for news",
+     "do": [
+      "Mark each day on a calendar until you hear it arrived",
+      "Tell the family how your letter traveled from the box to the person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-3",
+   "name": "Play Post Office at Home",
+   "summary": "The learner makes a cardboard mailbox for each bedroom and a carrier's bag, then delivers pretend letters and small parcels around the home. While playing, they explain who brings the real mail and parcels and how.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the mailboxes",
+     "do": [
+      "Decorate a cereal box mailbox for each bedroom door",
+      "Make a carrier's bag from a tote or a paper bag"
+     ]
+    },
+    {
+     "name": "Make the mail",
+     "do": [
+      "Draw small letters for each person with their picture on the front",
+      "With a grown-up, wrap a few toys too big to fit in a mouth as parcels"
+     ]
+    },
+    {
+     "name": "Do the round",
+     "do": [
+      "Deliver each letter and parcel to the right mailbox",
+      "Tell the family who brings your real letters and parcels and how they get to your home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-5",
+   "name": "Tell How the Mail Comes",
+   "summary": "The learner looks at a week's letters and parcels with a grown-up to learn the clues that show how each one came: stamps, labels and the shape of the box. It ends with the learner telling a grown-up who brings letters and parcels to their home and how, using the two piles as proof.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and look",
+     "do": [
+      "With a grown-up, keep the envelopes and boxes that arrive for one week, without opening other people's mail",
+      "Find the stamps and the printed labels"
+     ]
+    },
+    {
+     "name": "Sort by how it came",
+     "do": [
+      "Put letters from the mail carrier in one pile",
+      "Put parcels brought by a delivery van in another",
+      "Count each pile"
+     ]
+    },
+    {
+     "name": "Tell a grown-up",
+     "do": [
+      "Tell a grown-up who brings letters and who brings parcels to your home and how they travel",
+      "Show the two piles and point to the clue that tells you each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-010-1",
+   "name": "My Address by Heart",
+   "summary": "The learner learns their full address including the postal code, practices it with a rhyme or a song, and finds out why mail and emergency helpers need every part. It ends when they say it perfectly three days in a row and know who it is safe to tell.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break it into parts",
+     "do": [
+      "Find your house number, street, town and postal code on a letter sent to your home",
+      "Write each part on its own card",
+      "Find out what the postal code tells the sorting office"
+     ]
+    },
+    {
+     "name": "Make it stick",
+     "do": [
+      "Make up a rhyme or set your address to a tune you know",
+      "Practice it at breakfast each day"
+     ]
+    },
+    {
+     "name": "Pass the check",
+     "do": [
+      "Say your full address with the postal code to a parent three days in a row",
+      "Tell the parent who it is safe to give your address to and that you never post it online"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-010-2",
+   "name": "A Letter Every Week",
+   "summary": "For a few weeks the learner writes a letter each week to a grandparent, relative or family friend, addressing every envelope with the address and return address in the right places. It ends with a pile of replies and a child who addresses envelopes without help.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the envelope",
+     "do": [
+      "Draw a big envelope and mark where the address, the return address and the stamp go",
+      "Copy your pen friend's address from the family address book onto it for practice"
+     ]
+    },
+    {
+     "name": "Write each week",
+     "do": [
+      "Write a short letter each week with one piece of news and one question",
+      "Address the real envelope yourself, return address top left, address in the middle",
+      "Put it in your home mailbox for the carrier, with a grown-up beside you if the mailbox is by the road, or hand it to a parent to post"
+     ]
+    },
+    {
+     "name": "Show the result",
+     "do": [
+      "Address your last envelope while a parent watches, without help",
+      "Share a reply you got with the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-010-3",
+   "name": "Build the Family Mail Sorter",
+   "summary": "The learner builds a pigeonhole sorter from boxes with one slot per family member, then takes charge of the mail each day, sorting it by name and handing it out without opening anything that is not theirs. It ends with a working sorter by the door.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the sorter",
+     "do": [
+      "Tape shoe boxes or cereal boxes together with one slot per person",
+      "Label each slot with a name and a picture"
+     ]
+    },
+    {
+     "name": "Learn the rule",
+     "do": [
+      "Talk with a parent about why each person's mail is private",
+      "Learn to read the name on the envelope, not what is inside"
+     ]
+    },
+    {
+     "name": "Sort and hand out",
+     "do": [
+      "Bring in the mail each day for a week, with a parent watching if the mailbox is by the road, and sort it into the slots",
+      "Hand each person their own mail, unopened",
+      "Put anything for a past resident or a neighbor aside for a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-010-4",
+   "name": "Mail a Card to Yourself",
+   "summary": "The learner addresses a postcard to themselves, buys a stamp at a post office counter, posts it and tracks how many days it takes to come home. It ends with the postcard back in their hand and a story of its trip.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Address the card",
+     "do": [
+      "Say your full address, postal code included, out loud",
+      "Write it on the postcard in the right place, neat and clear"
+     ]
+    },
+    {
+     "name": "Visit the post office",
+     "do": [
+      "Go with a parent to a post office counter, holding hands in the parking lot",
+      "Ask the clerk for a stamp and pay for it yourself",
+      "Ask the clerk one question about where your card will go next"
+     ]
+    },
+    {
+     "name": "Welcome it home",
+     "do": [
+      "Post the card with a parent and mark the day on a calendar",
+      "When it arrives, count the days and look for any marks it picked up",
+      "Tell the family the story of its trip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-hands-1",
+      "postal-and-courier-services-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-010-5",
+   "name": "Hello Cards for Neighbors",
+   "summary": "The learner makes cards for neighbors who live alone or are new to the street, addresses each one properly with a return address, and posts them. It ends with a stack of posted cards and maybe a few new friends.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and make",
+     "do": [
+      "With a parent, pick three to five neighbors who might enjoy a card",
+      "Make a card for each one with a drawing and a friendly note"
+     ]
+    },
+    {
+     "name": "Address them right",
+     "do": [
+      "Write each neighbor's name and full address in the middle of the envelope",
+      "Write your return address in the top left corner",
+      "Have a parent check each envelope, then add the stamps"
+     ]
+    },
+    {
+     "name": "Post them",
+     "do": [
+      "Walk with a parent to a post box and post the cards yourself",
+      "Tell the family which neighbors you wrote to and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 10,
+     "can_dos": [
+      "postal-and-courier-services-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-020-2",
+   "name": "Pack It for the Drop Test",
+   "summary": "In one push the learner packs a fragile crackers parcel three different ways, labels each clearly, and drop-tests them to see which protects its contents. The best method is used to pack and send a real parcel to a relative.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack three ways",
+     "do": [
+      "Put a few crackers in three small boxes",
+      "Pack one loosely, one with crumpled paper, one with padding on every side",
+      "Tape each box with an H of tape across the seams, keeping fingers clear of the tape cutter's teeth",
+      "Ask an adult to do any cutting with a box cutter"
+     ]
+    },
+    {
+     "name": "Label and test",
+     "do": [
+      "Write a clear address and return address label for each box",
+      "Drop each box from waist height three times",
+      "Open them and count the broken crackers"
+     ]
+    },
+    {
+     "name": "Ship the best way",
+     "do": [
+      "Pack a real small gift for a relative the way that broke the fewest crackers",
+      "Label it so the address can be read from arm's length, and have an adult check it",
+      "Send it and ask the relative to report how it arrived"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-020-3",
+   "name": "Keeper of the Household Mail",
+   "summary": "For a season the learner collects, sorts and delivers all the household's mail every day without opening anything that is not theirs, and handles mail for the wrong address the proper way. It ends with a season's log and a short talk on why mail privacy is the law.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the law",
+     "do": [
+      "Find out with a parent why opening, hiding or keeping someone else's mail is against the law",
+      "Learn what to do with mail for a past resident or the wrong address"
+     ]
+    },
+    {
+     "name": "Do the job",
+     "do": [
+      "Bring in the mail every day, with a grown-up beside you if the mailbox is by the road, and sort it by person",
+      "Hand each person their own mail unopened",
+      "Mark wrongly delivered mail and return it the proper way with a parent"
+     ]
+    },
+    {
+     "name": "Explain why",
+     "do": [
+      "Keep a simple log of the mail you handled and any wrong-address mail you returned",
+      "At the end of the season, explain to the family why opening or keeping someone else's mail is wrong and against the law"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-heart-1",
+      "postal-and-courier-services-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-6",
+   "name": "Mailbox Flag and Stamp Hunt",
+   "summary": "You go on a walk with your grown-up to find mailboxes, stamps and mail trucks, and help mail one card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the walk",
+     "do": [
+      "Choose a sidewalk route past a mailbox",
+      "Hold hands near the road",
+      "Carry a stamped card"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Point to a home mailbox, a big drop box and a mail truck",
+      "Say or show who puts letters in"
+     ]
+    },
+    {
+     "name": "Post it",
+     "do": [
+      "Let your grown-up open the drop box door",
+      "Drop the card in and say \"bye, letter\""
+     ]
+    },
+    {
+     "name": "Remember",
+     "do": [
+      "Look at a stamp at home",
+      "Tell who will carry the card next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-head-1",
+      "postal-and-courier-services-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-000-7",
+   "name": "Thank You Sign for Deliveries",
+   "summary": "You make a picture sign that thanks the people who bring letters and parcels to your door.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Set out thick crayons and a big sheet of paper",
+      "Write \"thank you\" where your child asks for it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a letter, a box or a truck",
+      "Add colors with your hands or crayons"
+     ]
+    },
+    {
+     "name": "Hang it",
+     "do": [
+      "Pick a spot by the door that carriers can see from outside",
+      "Help press on the tape"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Wave from the window with your grown-up when a delivery comes",
+      "Say who came and what they brought"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 0,
+     "can_dos": [
+      "postal-and-courier-services-00-heart-1",
+      "postal-and-courier-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-020-6",
+   "name": "Walking Order Letter Sort",
+   "summary": "You sort fifty pretend letters by street and house number until you finish without an error in five minutes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the mail",
+     "do": [
+      "Write made-up names on scrap envelopes for four streets",
+      "Include 9, 90, 109 and an apartment number"
+     ]
+    },
+    {
+     "name": "Case it",
+     "do": [
+      "Sort by street first",
+      "Put odd numbers up one side and even numbers back down the other, as the carrier would walk"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone read the order while you point along a map",
+      "Mark each letter that would make the carrier turn back"
+     ]
+    },
+    {
+     "name": "Beat it",
+     "do": [
+      "Shuffle and time five sorts",
+      "Count a wrong letter as ten extra seconds and find which numbers trip you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-020-7",
+   "name": "Turn by Turn Paper Route",
+   "summary": "You plan a six-turn walk on a street map and guide an adult along it by calling every turn before you reach it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the map",
+     "do": [
+      "Find north, the scale and the legend",
+      "Trace two ways from home to a park or library"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "List each turn with left or right and the street name",
+      "Estimate the distance from the scale"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk with the adult and hold the map the way you are facing",
+      "Call the turn half a block early",
+      "Follow crossing signals"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare the real minutes with your guess",
+      "Mark one thing the map did not show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-020-8",
+   "name": "Address Block Clinic",
+   "summary": "You address ten family cards or parcels so that sorting machines and carriers can read them, and fix the ones that would fail.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the form",
+     "do": [
+      "Put the recipient in the middle, return address at the upper left and stamp at the upper right",
+      "Write city, state abbreviation and ZIP code on the last line"
+     ]
+    },
+    {
+     "name": "Find faults",
+     "do": [
+      "Look at sample envelopes with a missing apartment, faint pencil, tape over ink or two addresses on a reused box",
+      "Say where each one would go wrong"
+     ]
+    },
+    {
+     "name": "Do the job",
+     "do": [
+      "Address the family's cards with a parent choosing the names",
+      "Print in dark capitals",
+      "Cover old labels on boxes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read each one aloud from three feet away",
+      "Have a parent compare it with the address book before it is mailed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 20,
+     "can_dos": [
+      "postal-and-courier-services-20-hands-2",
+      "postal-and-courier-services-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-6",
+   "name": "Signature Hold Forward Flowchart",
+   "summary": "You make a one-page flowchart that a carrier could use at the door for signatures, holds, forwards and returns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull the rules",
+     "do": [
+      "Use the current domestic mail manual or your employer's handbook",
+      "Note who may sign, how long mail is held and which classes forward"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Start with what the label says",
+      "Branch for nobody home, moved, refused, business closed and an adult signature required"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run fifteen pieces through it, including an expired forward and an item addressed \"or current resident\"",
+      "Mark each spot where you had to guess"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have an experienced carrier find a wrong turn",
+      "Date the page and list what must be rechecked at the next rule change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-7",
+   "name": "Customs Form Practice Set",
+   "summary": "You complete six practice customs declarations that a clerk would accept without sending the customer back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read when a customs form is required and what the destination country bars",
+      "Learn HS tariff numbers, value and country of origin"
+     ]
+    },
+    {
+     "name": "Fill in",
+     "do": [
+      "Declare a used sweater, vitamins, a watch, homemade cookies, documents and a lithium-battery toy",
+      "Replace \"gift\" or \"stuff\" with a plain description"
+     ]
+    },
+    {
+     "name": "Catch errors",
+     "do": [
+      "Match weight, sender and value to the label",
+      "Say why understating value can lose the parcel and the claim"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a counter clerk accept or reject each",
+      "Correct the rejects and write the question you would ask that customer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-head-1",
+      "postal-and-courier-services-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-8",
+   "name": "Counter Queue Cash Drawer Sprint",
+   "summary": "You serve twenty mock counter customers and close a drawer that balances to the cent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Count the opening drawer",
+      "Lay out price list, scale, forms and labels where your hands find them"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Ask destination, contents, speed and value in that order",
+      "Ask the hazardous-materials question every time",
+      "Count change back aloud"
+     ]
+    },
+    {
+     "name": "Handle trouble",
+     "do": [
+      "Include a money order, a refund, a customer who changes service after paying and one with too little cash",
+      "Call the supervisor for anything past your limit"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Balance cash, stamps and cards against the report",
+      "Explain any difference to the supervisor before the next drawer is opened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-9",
+   "name": "Scan Integrity Self Check",
+   "summary": "You compare your scans with the real time and place of delivery for three weeks until every one tells the truth.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know each scan",
+     "do": [
+      "Match delivered, attempted, no access, business closed and held to the condition that permits it",
+      "Write the scan people misuse most and why"
+     ]
+    },
+    {
+     "name": "Check daily",
+     "do": [
+      "Choose ten stops",
+      "Compare scan time and location with your route order",
+      "Look for batch scans at the box or the vehicle"
+     ]
+    },
+    {
+     "name": "Find the cause",
+     "do": [
+      "Note rain, a dying scanner, apartment parcel lockers or rushing",
+      "Change one habit at a time"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have your supervisor test ten at random",
+      "Explain why a false attempt scan harms a customer more than a late parcel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-10",
+   "name": "Dog Heat and Anger Drills",
+   "summary": "You rehearse the first thirty seconds of a dog charge, heat illness and an angry customer, without a live dog or real danger.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study the warning signs, vehicle and satchel use, and employer rules",
+      "Add heat cramps, exhaustion and stroke with when to call emergency services"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Rattle the gate and listen before entering",
+      "Back away with the satchel in front of you",
+      "Keep an open path from an angry person"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Practice \"I'll have my supervisor call you today\"",
+      "Report the location so the next carrier is warned"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a trainer call surprise cues",
+      "Give the right first action within three seconds and write one full hazard report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-060-11",
+   "name": "Route Day Dry Run Folder",
+   "summary": "You prepare a full delivery day on paper and at a parked vehicle so nothing is left to decide while driving.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the day",
+     "do": [
+      "Sort packages, signatures, time commitments, returns and holds",
+      "Mark school zones, left turns across traffic and restrooms"
+     ]
+    },
+    {
+     "name": "Load plan",
+     "do": [
+      "Draw the shelves in stop order with heavy items low",
+      "Keep the driver's view and exit clear"
+     ]
+    },
+    {
+     "name": "Check the vehicle with the engine off",
+     "do": [
+      "Look at tires, lights, mirrors, belts, scanner and water against the inspection card",
+      "Write up any defect and hold the vehicle until it is cleared"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the trainer change three stops and one road",
+      "Re-plan in ten minutes and finish with every commitment still met"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 60,
+     "can_dos": [
+      "postal-and-courier-services-60-hands-1",
+      "postal-and-courier-services-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-070-6",
+   "name": "Street Time Versus Plan Study",
+   "summary": "You compare a route's planned minutes with ten real days and propose one resequence or relay change backed by the difference.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Get scan times, volumes and weather by segment",
+      "Remove a day with an accident and say why"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Plot planned and actual minutes",
+      "Look for the same segment running long, not one bad day",
+      "Walk or ride it with the carrier"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Move one relay point or swap a loop",
+      "Estimate feet saved, crossings and vehicle moves"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Trial it for ten days of similar volume",
+      "Report the gain with its spread and what the carrier disliked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 70,
+     "can_dos": [
+      "postal-and-courier-services-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-070-7",
+   "name": "Registered Mail Custody Chain",
+   "summary": "You take five mock registered and certified items through a day and defend an unbroken record of who held each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "State what registered, certified, return receipt and insured each prove",
+      "List the extra handling step each one needs"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Sign for, lock, deliver, attempt and return the five",
+      "Check seals and numbers at every handoff"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Have a trainer remove a signature and swap two numbers",
+      "Find the exact point where custody was lost"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the record as if to a postal inspector",
+      "Rewrite the step that depended on memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 70,
+     "can_dos": [
+      "postal-and-courier-services-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-070-8",
+   "name": "Special Handling Station Cards",
+   "summary": "You make a set of station cards for hazardous, perishable, live and international items that shows accept, limit or refuse at a glance.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Source",
+     "do": [
+      "Use the current hazardous-materials and international mailing rules",
+      "Quote section and date"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Cover lithium batteries, dry ice, ground-only labels, live chicks, medicines and food abroad",
+      "Add package, label, cutoff and who to call"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give two clerks fifteen requests",
+      "Record which card they reach for and any wrong acceptance"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Have the hazardous-materials trainer approve",
+      "Name who replaces each card when a rule changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 70,
+     "can_dos": [
+      "postal-and-courier-services-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-070-10",
+   "name": "Resident Welfare Notice Protocol",
+   "summary": "You write a clear protocol for carriers who notice piled-up mail, an unanswered regular or another sign that a resident needs help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the channel",
+     "do": [
+      "Find your employer's rule, any carrier alert program and the local non-emergency number",
+      "Know when to call 911 first, such as for a cry for help. For a smell of gas, don't ring the bell or phone from there; walk well away, then call 911"
+     ]
+    },
+    {
+     "name": "List signs",
+     "do": [
+      "Include several days of mail, a cry, a smell of gas and an open door in winter",
+      "Say what a carrier must not do, such as enter or gossip"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put see, get away from any danger, call (911 first in an emergency), record and return to route on one card",
+      "Name who tells the family and how privacy is kept"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Run five cases with carriers",
+      "Have the manager and a local aging-services worker correct the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 70,
+     "can_dos": [
+      "postal-and-courier-services-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-070-11",
+   "name": "Loop Swap With a Peer Carrier",
+   "summary": "You walk another carrier's loop as an observer, let them walk yours and each bring back one change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get the supervisor's approval",
+      "Agree to watch satchel load, fingering mail, parking, crossings and customer contact"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Count steps back, vehicle moves and dismounts",
+      "Ask why before you judge"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Give each other one strength and one change with a number behind it",
+      "Leave out who is faster"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Use the borrowed change for two weeks",
+      "Tell the supervisor and any trainees what held up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 70,
+     "can_dos": [
+      "postal-and-courier-services-70-head-1",
+      "postal-and-courier-services-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-6",
+   "name": "Delivery Unit Service Scorecard",
+   "summary": "You build a one-page weekly scorecard for a delivery unit and explain the two causes behind its worst number.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Include on-time percent, scan rate, misdeliveries per thousand, overtime, vehicle accidents and injuries per hours worked",
+      "Write each formula"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Plot thirteen weeks with volume and staffing",
+      "Mark peaks before calling a change a trend"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "Split the worst measure by route, day and hours of experience",
+      "Walk one route to test the story"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Present to carriers and your manager",
+      "Change any measure that rewards rushing or hiding a report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-7",
+   "name": "Peak Season Coverage Grid",
+   "summary": "You plan six peak weeks of staff and vehicles so that every route is covered with one absence a day and no illegal hours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Use last year's volume, growth and event dates",
+      "Turn parcels into hours by route type"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Place regulars, relief carriers, temporary staff and vehicles",
+      "Check qualifications, rest, overtime rules and the agreement"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Remove two people, one truck and four hours of daylight",
+      "Write which routes split first and who decides"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare planned and used hours each week",
+      "Keep the rule that saved most overtime and drop one that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-8",
+   "name": "Five Minute Safety Talk Series",
+   "summary": "You lead a short daily safety talk for a season, each built on something seen that week, and track whether it changed behavior.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Use reports, weather and observation",
+      "Choose one act, such as wheels turned to the curb, three-point dismount or water before thirst"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Show an object or photo",
+      "Ask a carrier to tell their near miss",
+      "End with one action for today"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Observe ten people on that act before and after",
+      "Thank or coach on the spot"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let carriers lead one a week",
+      "Compare near-miss reports and injuries over the season without paying people to stay silent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-9",
+   "name": "Near Miss on Route Twelve",
+   "summary": "You investigate a mock rollaway near miss and defend a report that fixes the system instead of naming a culprit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Secure",
+     "do": [
+      "Get care first for anyone hurt",
+      "Hold the scene and list what will vanish, such as skid marks, scanner data and memories"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview soon, alone and with open questions",
+      "Draw the timeline from an hour before"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Use five whys on the vehicle, slope, load, training, schedule and supervision",
+      "Test each cause against evidence"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Recommend one engineering fix ahead of a reminder",
+      "Have a safety officer attack the weakest link and check the action in thirty days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-hands-2",
+      "postal-and-courier-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-10",
+   "name": "Overtime Fairness Ledger",
+   "summary": "You check three months of overtime, route bids and days off against the agreement and correct what was not shared fairly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the contract or policy on seniority, volunteers, notice and equal sharing",
+      "Ask the steward where people read it differently"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "List opportunities offered, worked and refused, not only hours",
+      "Look for favorites by shift or section"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Agree on makeup opportunities within the rule",
+      "Post totals people can check without private reasons"
+     ]
+    },
+    {
+     "name": "Prevent",
+     "do": [
+      "Give supervisors one offer log",
+      "Audit it after a month with the steward beside you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-heart-1",
+      "postal-and-courier-services-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-080-11",
+   "name": "Carrier Listening Ride Day",
+   "summary": "You spend a day riding or walking with carriers and come back with three obstacles that only a supervisor can remove.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a hard route and a carrier who seldom complains",
+      "Get a parent's and the manager's okay, and ride only in a real passenger seat with the belt on; if there isn't one, walk a route instead. Tell the carrier you are there to learn and not to time them"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Count locked gates, broken boxes, heavy lifts, skipped breaks and calls from the office",
+      "Ask what they stopped reporting and why"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Ask the manager to fix one before the week ends",
+      "Ask who will handle the other two and by when"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Tell the carrier in person what happened, including a no",
+      "Return in a month to see whether it lasted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 80,
+     "can_dos": [
+      "postal-and-courier-services-80-heart-1",
+      "postal-and-courier-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-6",
+   "name": "Universal Service Case Brief",
+   "summary": "You write a brief on what universal service requires of a postal operator and use it to judge one hard local choice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the law's service duty, uniform pricing and access, plus a report by the regulator",
+      "Compare one other country's obligation"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Mark what law requires, what policy promises and what custom expects",
+      "Show what couriers may decline"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Judge a proposal, such as cluster boxes, shorter hours or six-day delivery, for an older rural customer and a downtown business",
+      "Say which duty weighs most and why"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a postal manager and a resident",
+      "Rewrite the part where cost was treated as the only duty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-7",
+   "name": "Small Office Budget and Staffing Year",
+   "summary": "You run a small office or hub through a full budget year and explain every variance over five percent.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Turn mail volume, window transactions and routes into work hours",
+      "Add lease, utilities, vehicles, supplies and training"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Review hours to volume weekly",
+      "Move work before you approve overtime",
+      "Keep lobby, dock and ramps in repair"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Count stamp stock and cash without notice",
+      "Separate the person who counts from the person who records"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Report cost, service and safety together at year end",
+      "Say which saving you regret and what you would restore"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-8",
+   "name": "Window Hours Town Meeting",
+   "summary": "You hold a public meeting on proposed service hours and change the plan where the evidence from customers supports it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get transactions by half hour, bus times, box access and authority to change",
+      "Send notice in the mail as well as on the door"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Ask older, disabled, working and business customers separately if a meeting would silence them",
+      "Write needs apart from proposals"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Draw two options with cost and who loses access",
+      "Follow the required notice and appeal process"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Publish what was heard and decided",
+      "Count visits and complaints for eight weeks and correct a missed group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-hands-2",
+      "postal-and-courier-services-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-9",
+   "name": "Last Mile Remote Customer Plan",
+   "summary": "You find the ten customers hardest to serve and design fair service for them that does not depend on one carrier's goodwill.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Rank by distance, road access, weather and missed deliveries",
+      "Ask what a late parcel means, such as medicine or parts"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare box location, pooled parcel day, hold-for-pickup and a relay",
+      "Cost each and count miles per item"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try one for six weeks",
+      "Track success on first attempt and days late against town customers"
+     ]
+    },
+    {
+     "name": "Lock it in",
+     "do": [
+      "Write it into the route and relief instructions",
+      "Show a manager why the gap that remains is or is not acceptable"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-heart-1",
+      "postal-and-courier-services-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-10",
+   "name": "Hub Walk With Three Peers",
+   "summary": "You trade walk-throughs with managers of three other offices or hubs and fix the fault they all notice in yours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the walk",
+     "do": [
+      "Agree on dock flow, exception shelf, lobby, cash controls, safety and staff board",
+      "Give each peer a blank sheet"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Follow one parcel from dock to dispatch at each site",
+      "Ask the newest worker how they learned the job"
+     ]
+    },
+    {
+     "name": "Receive",
+     "do": [
+      "Let the peers walk yours without your explanation",
+      "List where two or more agree"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Close one shared finding within a month",
+      "Send before and after figures to the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-090-11",
+   "name": "Storm Closure Continuity Test",
+   "summary": "You run a table exercise in which a storm closes your office for four days and defend the plan that keeps vital mail moving.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Rank medicines, checks, election mail and perishables",
+      "Name the backup site, contacts, vehicle plan, mail security and who may stop delivery"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Release a new problem every ten minutes, such as a flooded dock, missing staff or a customer needing medicine",
+      "Log who decided what and how long it took"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Bring in local emergency management and the neighboring office",
+      "Check what each thought the other would do"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have your area manager score decisions",
+      "Fix the top three gaps and rerun the worst hour"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 90,
+     "can_dos": [
+      "postal-and-courier-services-90-hands-1",
+      "postal-and-courier-services-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-6",
+   "name": "Vehicle Routing Model Reality Check",
+   "summary": "You direct a routing model for one service area and publish what it gets right, what it gets wrong and where it must not be used.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "State the objective, such as hours or miles, and constraints for capacity, time windows, breaks and access",
+      "Name who bears the cost of each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Work with an analyst on clean stop, volume and service-time data",
+      "Hold back a month the model has not seen"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Compare with real routes and an experienced carrier's order",
+      "Test wrong volumes, snow and a closed bridge"
+     ]
+    },
+    {
+     "name": "Bound it",
+     "do": [
+      "Report error with ranges",
+      "Write three decisions it may inform and one it may not make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-7",
+   "name": "Electric Van Route Conversion",
+   "summary": "You lead the switch of a group of routes to electric vehicles, from choosing the routes to a verified year of results.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Match daily miles, cold-weather range, payload, dwell time and charger power",
+      "Leave out routes with no margin"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Plan grid connection, permits and fire response with qualified specialists",
+      "Set charging order, spare vehicles and driver training"
+     ]
+    },
+    {
+     "name": "Convert in stages",
+     "do": [
+      "Set stop limits for missed service",
+      "Compare with matched diesel or gasoline routes"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Report energy, maintenance, downtime, emissions with grid source and full cost per stop",
+      "Have finance and carriers check the claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-hands-1",
+      "postal-and-courier-services-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-8",
+   "name": "Sort Plan Redesign Trial",
+   "summary": "You redesign a sort plan so more parcels make the first truck, and prove it with matched before and after weeks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the loss",
+     "do": [
+      "Track missed dispatches, second handling and overflow bins by hour",
+      "Watch where a mis-sort begins"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Try a new bin order and wave time against a heavy, light and late-arrival day",
+      "Ask sorters what will jam"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Change one shift",
+      "Hold staffing steady",
+      "Set a rollback trigger with the shift lead"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare first-dispatch percent, errors per thousand and strain reports",
+      "Keep it only if the gain holds for eight weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-9",
+   "name": "Network Improvement Paper",
+   "summary": "You present a network improvement to professionals outside your organization and answer for its limits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Clear",
+     "do": [
+      "Get approval to share data",
+      "Remove customer addresses and anything that weakens mail security"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give context, method, comparison, result, uncertainty and failure",
+      "Show one chart where the change did not help"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have an operations researcher and a carrier each question it",
+      "Cut any claim that neither accepts"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give the talk or submit the paper to a professional conference",
+      "Send corrections to those who asked for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-hands-2",
+      "postal-and-courier-services-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-10",
+   "name": "Supervisor Improvement Apprenticeship",
+   "summary": "You mentor two newer supervisors through one improvement each, from a vague complaint to a result their own unit keeps.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Let each choose a problem that annoys carriers and customers",
+      "Ask for a baseline before a solution"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Review data and one field observation every two weeks",
+      "Answer with a question first",
+      "Let small tests fail"
+     ]
+    },
+    {
+     "name": "Open doors",
+     "do": [
+      "Bring them into a budget or union meeting",
+      "Step back when they present"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check the result six months after you stop meeting",
+      "Have each coach someone else through the same steps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-postal-and-courier-services-100-11",
+   "name": "Lockers and Access Equity Pilot",
+   "summary": "You test shared parcel lockers or a pickup point and judge the result first by who can no longer reach their mail easily.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Locate",
+     "do": [
+      "Map walking distance, slopes, bus stops, lighting and missed deliveries",
+      "Ask residents who do not drive or use a smartphone"
+     ]
+    },
+    {
+     "name": "Set terms",
+     "do": [
+      "Offer a home-delivery choice, accessible doors and paper codes",
+      "Write limits that would end the pilot"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Compare first-attempt success, vehicle miles, pickup delay and complaints with a similar area",
+      "Break the results out by age, disability and distance"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Publish keep, change or remove with the evidence",
+      "Present the limits to residents and another operator"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "postal-and-courier-services",
+     "rung": 100,
+     "can_dos": [
+      "postal-and-courier-services-100-hands-1",
+      "postal-and-courier-services-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

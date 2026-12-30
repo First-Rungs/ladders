@@ -1,0 +1,1152 @@
+{
+ "ladder": "cert",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cert-introduction-to-cert-1",
+   "name": "What Would We Do",
+   "summary": "The family lists likely local emergencies and what each person would do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and decide",
+     "do": [
+      "Look up three hazards on the local emergency agency's site",
+      "Choose where to meet",
+      "Choose who to call"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Walk through one",
+      "Fix what confused people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-introduction-to-cert-2",
+   "name": "Go Bag Check",
+   "summary": "The learner leads a check of the family's emergency supplies.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Use official guidance",
+      "Count people and pets"
+     ]
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Gather what you have",
+      "Mark what is missing"
+     ]
+    },
+    {
+     "name": "Date",
+     "do": [
+      "Set a day to check it again",
+      "Show everyone where it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-introduction-to-cert-3",
+   "name": "Emergency Team Interview",
+   "summary": "The learner meets someone from a local response team and learns its limits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask with a parent",
+      "Prepare five questions"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent beside you the whole time, learn what volunteers do",
+      "Learn when they must not help"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Explain it to the family",
+      "Write one next step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-introduction-to-cert-4",
+   "name": "Explain the Team's Job",
+   "summary": "The learner explains how trained volunteers help when emergency crews are busy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and sort",
+     "do": [
+      "Study the program's public introduction",
+      "Match ten tasks to volunteer, professional or neither"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain why your own safety comes first",
+      "Answer questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-introduction-to-cert-5",
+   "name": "Know Your Neighbors List",
+   "summary": "The family slowly gets to know neighbors who might need help in an emergency.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Say hello with a parent",
+      "Ask what would help them"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Keep only what they agree to share",
+      "Store it privately"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Talk again each season",
+      "Update the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-3",
+   "name": "Home Hazard Hunt",
+   "summary": "The learner uses course lessons to make home safer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and fix",
+     "do": [
+      "Look for things that could fall, burn or block an exit",
+      "Show an adult what you found, then do two small fixes they agree to",
+      "Leave the rest, and anything heavy, hot or electrical, to the adult"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "With an adult, point out the utility shutoffs without touching them",
+      "Say who may use them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-5",
+   "name": "Ready Kit for a Volunteer",
+   "summary": "The learner builds and checks the gear kit the program requires.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Use the program's list",
+      "Borrow before you buy"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test lights, gloves and eye protection",
+      "Replace what's worn"
+     ]
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Make it easy to grab",
+      "Time how long you take"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-active-cert-member-2",
+   "name": "Safety Table at an Event",
+   "summary": "The member helps local families prepare for emergencies.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn local hazards",
+      "Test your materials"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "With a parent or adult team member beside you the whole time, ask what people have already",
+      "Suggest one next step"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Count questions",
+      "Tell the team what people need, without names or addresses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "active-cert-member",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-introduction-to-cert-6",
+   "name": "Fire Extinguisher Label Hunt",
+   "summary": "Survey every extinguisher at home or in one shared building and make a sheet that shows what each can and cannot put out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a parent or the building manager, note location, class letters, size and height",
+      "Look without lifting or testing any"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Draw the pictures for class A, B, C and K",
+      "Mark the needle, pin, seal and last inspection tag",
+      "Report any in the red"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Write when a trained adult might use one and when everyone just leaves, such as smoke, no clear exit or a fire bigger than a small trash can",
+      "Write \"children always leave\" at the top"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Stand at the door with your family",
+      "Name the two ways out before you name the extinguisher",
+      "Have a local team member or firefighter correct the sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "introduction-to-cert",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-6",
+   "name": "Thirty, Two, Can Do on Cards",
+   "summary": "Sort twenty written casualties with simple triage until your tags match the instructor's key and each takes under a minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask the course instructor whether your program still teaches this sorting method",
+      "Review its breathing, circulation and mental status checks",
+      "Learn the tags it uses"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Write twenty cards with breaths a minute, refill time and response to a simple command",
+      "Include one who walks and one who will not speak"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Start by calling the walkers away",
+      "Work in a set order",
+      "Tag and move on without writing a treatment plan"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have a course instructor check every tag",
+      "Name each over-tag and under-tag",
+      "Repeat with shuffled cards until eighteen of twenty agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-active-cert-member-6",
+   "name": "Damage Survey From the Sidewalk",
+   "summary": "Practice a windshield-style damage assessment on undamaged streets so your forms would make sense to a command post.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With your team leader, get the program's form, map and category definitions",
+      "Agree on public sidewalks, daylight and pairs"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "With the team leader or another adult along, stop well back from the curb before you write",
+      "Record address block, building type, number of floors and utilities seen",
+      "Write how you would mark none, light, moderate or heavy damage from photos supplied for each stop"
+     ]
+    },
+    {
+     "name": "Transmit",
+     "do": [
+      "Send the summary by radio script in under a minute",
+      "Give location first and numbers in a fixed order",
+      "Have the receiver read it back"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Match your forms with a second pair's",
+      "Find where you disagreed on category",
+      "Have the leader settle it from the manual"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "active-cert-member",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-6",
+   "name": "Equipment Cache With No Expired Gloves",
+   "summary": "Audit the team's equipment cache and turn it into an issue, return and replacement system that works in the dark.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "List every helmet, vest, glove box, light, tool, dressing and battery with location, quantity and expiry",
+      "Test lights and radios"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Match it with the program's standard kit for your number of active members",
+      "Rank shortages by harm if missing"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Group items by task, such as search, medical and command",
+      "Label by large print and color",
+      "Write a sign-out sheet and a date for the next check"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a member who was not there find and sign out a four-person search kit in five minutes by flashlight",
+      "Correct what slowed them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-6",
+   "name": "Cribbing Lesson on a Tabletop",
+   "summary": "Design a classroom lesson in leverage and box cribbing with blocks and rulers that prepares students for the live station later.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set aims",
+     "do": [
+      "From the current instructor guide, choose what a student must explain before touching real timber, such as \"lift an inch, crib an inch\"",
+      "Write how you will know they can"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use wooden toy blocks, a ruler lever and a shoebox load",
+      "Show fulcrum distance, a box crib and a load that shifts sideways"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Have teams crib a lopsided load",
+      "Make them name who watches the load and who may stop the lift"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Use five questions and one tabletop build",
+      "Have another trainer observe",
+      "Change any part where more than two teams needed rescue"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-7",
+   "name": "Shoebox Search Marks",
+   "summary": "You mark up a street of shoebox buildings the way search teams do and let another person read the story.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study the search marking in the CERT basic manual, one slash on entering and the second on leaving",
+      "Learn what goes in each quarter, team, time out, hazards and people found"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make five shoebox houses with a note inside each, such as gas smell or two people out",
+      "Tape paper where the mark goes by the door"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Have one person play the team and write every mark from the notes",
+      "Leave one building half marked, with the team still inside"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Bring in someone who has seen no notes",
+      "Have them say which houses are clear, which still hold a team and where nobody should enter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-8",
+   "name": "Nine-Step Size-Up Town",
+   "summary": "You work the CERT size-up on a tabletop town and decide what a team should do before anybody moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Write the nine steps from the basic manual, from gather facts to evaluate progress",
+      "Make one card for each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Draw a small town and place cards for damage, weather, crowds, wires down and daylight left",
+      "Label each building light, moderate or heavy"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Work through the nine cards aloud for two events",
+      "Refuse any task in the heavily damaged building and write who is told"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a CERT instructor or parent change one fact halfway",
+      "Go back to the right step and say which decision changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-basic-training-9",
+   "name": "Who Is in Charge Chart",
+   "summary": "You sort a crowd of willing volunteers into a team that one person can really lead.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read how the incident command system uses one leader, clear names and a span of control of three to seven people",
+      "Draw the CERT team leader and the groups below"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Make 14 people cards with skills and limits, such as a nurse, a radio hobbyist and a person with a sore back",
+      "Give each one boss and one buddy"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Add ten more volunteers and split the groups when the span breaks",
+      "Shrink it again as people go home"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Have someone play a neighbor who wants to run off and help alone",
+      "Tell them who they report to and why check-in comes first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-basic-training",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-active-cert-member-8",
+   "name": "What Went Well, What Slips",
+   "summary": "You turn a finished drill into an after-action page that changes the next one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect sign-in sheets, logs, photographs and three short interviews from a drill that is over",
+      "Make a timeline of what was planned and what took place"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Compare the two at each point and ask why, without naming anyone who made an error",
+      "Keep three strengths and three gaps"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give each gap one action, one owner and one date",
+      "Drop any action that says only try harder or communicate better"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Bring the page to the team leader",
+      "Check the dates a month later and report which action was truly done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "active-cert-member",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-active-cert-member-9",
+   "name": "Shelter Room on Graph Paper",
+   "summary": "You plan a gym as an overnight shelter on paper and make it work for people who do not all need the same thing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Look up the space per person in a public shelter planning guide",
+      "Measure a gym from its floor plan"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Place registration, cots, food, quiet space, pets nearby and toilets at one square to five feet",
+      "Keep the exits and walkways clear"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Move paper people through it, a wheelchair user, a parent with a baby, someone who needs power for a breathing machine and a person who works nights",
+      "Change whatever stops them"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show the plan to a shelter volunteer or emergency manager",
+      "Count how many people it really holds after the changes and say what you gave up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "active-cert-member",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-7",
+   "name": "Three-Year Exercise Ladder",
+   "summary": "You plan three years of exercises that build from a talk around a table to a full drill, each one testing a stated gap.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "List the program's hazards and the gaps from past after-action reports",
+      "Match each gap to a capability"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Use the HSEEP types, seminar, workshop, tabletop, game, drill, functional and full-scale",
+      "Place the simple ones before the costly ones"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give each exercise one page with objectives that can be observed, the partners, the staff hours and the safety officer",
+      "Say what must be true before the next step starts"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take it to the sponsoring agency's emergency manager",
+      "Cut one exercise they cannot support and keep the gap covered another way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-8",
+   "name": "Callout Test by Quarter",
+   "summary": "You test how many volunteers can really be reached and improve the callout until the roster means something.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose the time, the message and two ways to send it",
+      "Ask only for a reply with availability and say clearly that nobody is being sent"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run one each quarter, one of them on a weekend evening",
+      "Record replies after 15, 60 and 240 minutes"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Call the silent ones, fix numbers and retire old entries",
+      "Note who can come only by day, by foot or as a remote helper"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Plot the reply rate over the year",
+      "Give the agency an honest number to plan with, not the size of the mailing list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-9",
+   "name": "Volunteer Protection Memo",
+   "summary": "You find out exactly what protects a CERT volunteer who is hurt or blamed and write it so volunteers can understand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Collect the state law on emergency volunteers, the federal Volunteer Protection Act, the sponsor's insurance and any workers' compensation cover",
+      "Note which need registration or an official activation"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work five cases, a sprained ankle in class, a car crash on the way, self-sent help, a drill and an activation",
+      "Mark covered, not covered or unclear"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Send the unclear ones to the sponsor's lawyer or risk manager",
+      "Replace guesses with their written answer"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Make a one-page sheet and a line for the registration form",
+      "Have three volunteers tell you when they are not covered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-10",
+   "name": "Where Our Graduates Went",
+   "summary": "You trace two years of CERT graduates to learn why people finish the course and then vanish.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Track",
+     "do": [
+      "List each class with how many started, finished, came to one event and are active now",
+      "Remove names from the working sheet"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview eight people, four active and four gone",
+      "Ask what the last thing was that made them come or stop"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look for the month and the gap where most are lost",
+      "Compare classes that had a first task within 30 days with those that did not"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Try one fix with the next class, such as a buddy and a dated first role",
+      "Publish the two retention rates side by side, whatever they show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-program-manager-11",
+   "name": "Class Everyone Can Join",
+   "summary": "You work with disabled residents to rebuild the CERT course so that more people can take part and serve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet with a local disability group and pay attention to who has been turned away",
+      "List barriers in place, print, sound, timing and attitude"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Go through each unit and find the real job, such as recording, radio, triage tagging or leading",
+      "Separate what the task needs from how it has always been taught"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write the alternatives, captions, large print, seated stations, an interpreter and paired roles",
+      "Budget them as part of the course and not as a favor"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have two disabled advisers test the plan against one full class day",
+      "Report what they rejected and what you did about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-program-manager",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-7",
+   "name": "Twenty Patient Cards With a Key",
+   "summary": "You write a balanced set of casualty cards that teaches triage without tricking the class.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Ask your sponsoring agency first, since the 2019 CERT Basic Training manual no longer teaches triage tagging, and make this set only if your program still does",
+      "Label the set a local or START exercise, and give each card what a rescuer would see: breathing, blood flow and response to a simple command"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Mix immediate, delayed, minor and dead in believable numbers",
+      "Add two whose state changes when a rescuer comes back"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have two other instructors tag the set alone",
+      "Rewrite every card where good instructors disagree"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Plan the talk after the exercise around the common wrong tags",
+      "State the time goal for each person and what learners should say when a card upsets them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-8",
+   "name": "Fire Lesson With No Flame",
+   "summary": "You design a tabletop lesson on small fires that teaches the decision to leave before anyone is shown an extinguisher.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make fuel, heat, oxygen and chain reaction pieces that lock together",
+      "Have learners pull out one and name what does that in a kitchen, a shed and a wastebasket"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Set 15 picture cards with classes A, B, C, D and K",
+      "Include three where the only right answer is get out and call"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Teach the five-second question, a clear way out, the right type, small enough and a buddy",
+      "Let them say pull, aim, squeeze, sweep with an empty hand"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "End with three unseen pictures and a leave or fight answer with a reason",
+      "Record who chose fight wrongly and hand live practice to the fire department"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-9",
+   "name": "Talk Less Tape Review",
+   "summary": "You record your own teaching and cut your talking until learners do most of the work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Get the class's agreement and record the sound of one classroom unit",
+      "Mark each minute as you talking, learners talking, learners doing or waiting"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Work out the percent for each",
+      "Note every question you answered yourself in under five seconds"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Swap one lecture for a task, a pair talk or a teach-back",
+      "Leave a slow count of five after each question"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Record the same unit three times over the course",
+      "Show a fellow trainer the percentages beside the test results and let them pick the next cut"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-10",
+   "name": "Panic Myth Lesson Plan",
+   "summary": "You write a disaster psychology lesson that replaces movie scenes with what people really do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Read two studies or reviews on behavior in disasters",
+      "Pull out evidence on helping, delay before leaving and why blind panic is uncommon"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Open with learners' guesses and then show the findings",
+      "Add normal stress signs in survivors and in the team"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Write three gentle scenes for listening, giving facts and meeting a small need",
+      "List phrases that hurt, such as I know how you feel"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Give learners an opt-out and a private way to get support",
+      "Have a mental health professional check the content and correct one claim before you teach it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-cert-cert-trainer-11",
+   "name": "Evaluator Match-Up for Finals",
+   "summary": "You prepare the evaluators of a final CERT exercise until they mark the same performance the same way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick eight skills from the course objectives",
+      "Write what an evaluator would see or hear for done, done with help and not done"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Show a recorded or described team performance",
+      "Have four evaluators mark it without talking"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Compare item by item and find where opinion crept in",
+      "Rewrite until at least three of four agree on every line"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Write what evaluators may say during the exercise and the word that stops it for safety",
+      "Have the program manager question you on one failed skill and how the learner gets another try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cert",
+     "rung": "cert-trainer",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

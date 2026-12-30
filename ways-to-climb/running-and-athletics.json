@@ -1,0 +1,216 @@
+{
+ "ladder": "running-and-athletics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-running-and-athletics-000-1",
+   "name": "Soft Ball Target Wall",
+   "summary": "The learner builds a row of targets from boxes, hoops and chalk, then tosses a soft ball at them with everyone else standing behind. At the end there is a home-made target game the family can play again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the targets",
+     "do": [
+      "Collect three boxes, a hoop or a chalk circle, and a soft ball or rolled socks",
+      "Set the targets out on grass or against a wall, near ones and far ones",
+      "Lay a rope or chalk line to stand behind when throwing"
+     ]
+    },
+    {
+     "name": "Learn the throwing rule",
+     "do": [
+      "Show a grown-up a run, a jump and a throw, and say which is which",
+      "Check that everyone is behind you before each toss",
+      "Wait until the grown-up says go before fetching the ball"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Take turns tossing three balls each toward the targets",
+      "Move the line one step back and try again",
+      "Show a visitor how the game works and where they must stand"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-hands-2",
+      "running-and-athletics-00-head-1"
+     ]
+    },
+    {
+     "ladder": "throwing-events",
+     "rung": "throwing-games",
+     "can_dos": [
+      "throwing-events-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-and-athletics-000-2",
+   "name": "Stop and Go Chase Day",
+   "summary": "The family heads to a grassy place for an afternoon of chasing and jumping games where the learner runs, hops, jumps and freezes when the grown-up calls stop. The learner comes home able to play three games and stop on the call.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the place and the call",
+     "do": [
+      "Walk to a nearby field or lawn and check the grass together for holes and sticks",
+      "Agree on one stop word and practice freezing when it is called"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play three games",
+     "do": [
+      "Play a chasing game and stop every time the grown-up calls",
+      "Play a hopping game, such as hopping like a frog between two jackets",
+      "Play a jumping game over a rope laid flat on the grass"
+     ]
+    },
+    {
+     "name": "Try again",
+     "do": [
+      "After a fall or a lost game, take a breath and ask for another go",
+      "Choose a favorite game and teach it to someone who was not there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-hands-1",
+      "running-and-athletics-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "jumping-events",
+     "rung": "jumping-games",
+     "can_dos": [
+      "jumping-events-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-and-athletics-000-3",
+   "name": "Show Me Run Jump Throw",
+   "summary": "The learner makes three move cards, one each for a run, a jump and a soft-ball throw, and does the move when a grown-up holds up its card. At the end the learner can do and name all three moves in any order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the move cards",
+     "do": [
+      "Cut three cards with a grown-up's help and color each one differently",
+      "Draw a runner on one, a jumper on one and a thrower on one"
+     ]
+    },
+    {
+     "name": "Practice the moves",
+     "do": [
+      "Run to a tree and back on soft ground",
+      "Jump from two feet over a line and land on two feet",
+      "Toss a soft ball toward a basket with everyone standing behind you"
+     ]
+    },
+    {
+     "name": "Show all three",
+     "do": [
+      "Do each move when the grown-up holds up its card in a mixed-up order",
+      "Say the name of each move as you do it",
+      "Teach the card game to someone in the family, with everyone behind you when you throw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-head-1",
+      "running-and-athletics-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "jumping-events",
+     "rung": "jumping-games",
+     "can_dos": [
+      "jumping-events-1-head-1",
+      "jumping-events-1-hands-3"
+     ]
+    },
+    {
+     "ladder": "sprinting-and-relays",
+     "rung": "running-games",
+     "can_dos": [
+      "sprinting-and-relays-1-head-1"
+     ]
+    },
+    {
+     "ladder": "throwing-events",
+     "rung": "throwing-games",
+     "can_dos": [
+      "throwing-events-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-running-and-athletics-000-4",
+   "name": "Invent a Hopping Course",
+   "summary": "In one afternoon the learner lays out a hop, jump and run course on grass with chalk, cushions and rope, tries it, changes it and tries again. The day ends with a course the whole family runs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lay out the course",
+     "do": [
+      "Gather soft things to hop between and a rope to jump over",
+      "Set out a start, three hopping spots, one jump and a short run to the finish",
+      "Walk through it slowly with a grown-up to check the ground is soft and clear"
+     ]
+    },
+    {
+     "name": "Try and change",
+     "do": [
+      "Go round the course twice and stop when the grown-up calls",
+      "Change one part that was too easy or too hard",
+      "If you trip or miss a hop, get up and start that part again"
+     ]
+    },
+    {
+     "name": "Family run-through",
+     "do": [
+      "Show everyone the course and how each part is done",
+      "Cheer each person round, then go last yourself"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-hands-1",
+      "running-and-athletics-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "jumping-events",
+     "rung": "jumping-games",
+     "can_dos": [
+      "jumping-events-1-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

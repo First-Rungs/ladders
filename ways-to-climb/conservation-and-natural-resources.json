@@ -1,0 +1,965 @@
+{
+ "ladder": "conservation-and-natural-resources",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-conservation-and-natural-resources-000-5",
+   "name": "Tooth Time Water Saver",
+   "summary": "The learner finds out how much water runs while brushing teeth.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess and measure",
+     "do": [
+      "Say how many cups you think",
+      "Catch the water in a clean bowl with a grown-up",
+      "Use it on plants"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Turn the tap off for a week",
+      "Remind yourself with a picture"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 0,
+     "can_dos": [
+      "conservation-and-natural-resources-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "water-and-wastewater-treatment",
+     "rung": 0,
+     "can_dos": [
+      "water-and-wastewater-treatment-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-000-2",
+   "name": "Pack It Home Picnic",
+   "summary": "The family takes a picnic to a park or a nearby trail, and the learner is in charge of their own trash bag from the first wrapper to the last. Everything comes home, and the learner puts each piece in the right bin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Decorate a paper or cloth bag to be your own trash bag",
+      "Help pack the picnic and count how many wrappers and peels there will be"
+     ]
+    },
+    {
+     "name": "Picnic and pack up",
+     "do": [
+      "Put every wrapper, peel and napkin of yours into your bag as you finish with it",
+      "Look around your spot before leaving and check nothing is left",
+      "Carry your bag all the way home yourself"
+     ]
+    },
+    {
+     "name": "The right bin",
+     "do": [
+      "Tip your bag out at home with your adult",
+      "Put each thing in the right bin for your home",
+      "Say what might happen to an animal that found a wrapper left behind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 0,
+     "can_dos": [
+      "conservation-and-natural-resources-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "leave-no-trace",
+     "rung": "cares-for-the-trail",
+     "can_dos": [
+      "leave-no-trace-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-000-3",
+   "name": "Four Finds Nature Poster",
+   "summary": "In a yard, park or schoolyard the learner finds four things, soil, water, a plant and an animal, and makes a poster with a picture of each. Beside each picture goes one thing it needs, and the learner takes a grown-up back outside to point them all out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the four",
+     "do": [
+      "With a grown-up beside you the whole time, find soil and feel it between your fingers",
+      "Find water, such as a puddle, a tap or dew on the grass",
+      "Find a plant and an animal and look at them without picking or catching"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw soil, water, a plant and an animal in four boxes",
+      "Talk with your adult about one thing each one needs",
+      "Draw or have your adult write the need beside each picture"
+     ]
+    },
+    {
+     "name": "Point them out",
+     "do": [
+      "Take a family member outside and point to all four",
+      "Say one thing each of them needs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 0,
+     "can_dos": [
+      "conservation-and-natural-resources-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-000-4",
+   "name": "Quiet Animal Watcher",
+   "summary": "The learner learns to watch wild animals the way a ranger does: from far enough back that the animal keeps doing what it was doing. They build up from one minute of still watching to five and learn to leave nests, flowers and creatures exactly where they are.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the distance",
+     "do": [
+      "Walk slowly towards a bird with your adult and notice the moment it looks up or moves",
+      "Step back until it carries on with what it was doing",
+      "Sit still and whisper what the animal is doing"
+     ]
+    },
+    {
+     "name": "Longer watches",
+     "do": [
+      "Watch a bird, squirrel, snail or ant trail for one whole minute without moving closer",
+      "Work up to five minutes on another day",
+      "Tell your adult one thing the animal seemed to need, like food, water or a place to hide"
+     ]
+    },
+    {
+     "name": "Leave it there",
+     "do": [
+      "Find a flower, a nest, a feather or a bug you would love to take home",
+      "Draw it or ask your adult to take a photo instead",
+      "Say why it belongs where you found it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 0,
+     "can_dos": [
+      "conservation-and-natural-resources-00-heart-1",
+      "conservation-and-natural-resources-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-010-2",
+   "name": "Four Week Water Saver",
+   "summary": "The learner chooses one water-saving habit, such as a timed shorter shower or catching rinse water for the plants, and keeps it for four weeks. They measure what the habit saves, keep a count and report to the family at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure and choose",
+     "do": [
+      "Time your usual shower, or catch your usual rinse water in a bowl and measure it",
+      "Choose one habit you can do every day",
+      "Set up what you need: a timer by the shower or a jug by the sink"
+     ]
+    },
+    {
+     "name": "Keep the habit",
+     "do": [
+      "Do the habit daily and mark a count sheet yourself",
+      "Write down missed days honestly",
+      "At the halfway point, tell a parent what makes it hard and adjust if needed"
+     ]
+    },
+    {
+     "name": "Report the saving",
+     "do": [
+      "Work out roughly how much water you saved, in minutes of shower or jugs of rinse water",
+      "Tell your family what you did, how many days you kept it and what you saved",
+      "Say whether you will keep going"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 10,
+     "can_dos": [
+      "conservation-and-natural-resources-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-010-3",
+   "name": "Feel the Soil Sign-off",
+   "summary": "The learner learns to tell sand, silt and clay apart by rubbing a damp pinch between their fingers, and draws the water cycle with the water that runs off and the water that soaks in. At the end a mentor hands them unlabeled samples, and the learner names each one, says which holds water best and explains the drawing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the samples",
+     "do": [
+      "Get a cup each of bagged sand, potter's clay or bagged clay soil, and fine silty mud scraped from the top of a dried puddle in the yard, away from roads and old painted walls",
+      "Scrape from the surface only; no digging"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn the feel",
+     "do": [
+      "Wet a pinch of each sample and rub it: sand feels gritty, silt feels smooth like flour, clay feels sticky",
+      "Try to roll each into a thin worm and see which one holds together",
+      "Squeeze each and say which one holds water longest, then wash your hands with soap"
+     ]
+    },
+    {
+     "name": "Draw where rain goes",
+     "do": [
+      "Draw the sun, a lake or sea, water rising as vapor, clouds and rain",
+      "Add rain running off a hard path and rain soaking into soil, with arrows and labels"
+     ]
+    },
+    {
+     "name": "Name them for a mentor",
+     "do": [
+      "Ask a mentor to mix up the samples with no labels and name each one by feel",
+      "Say which one holds water best and why",
+      "Explain your drawing, pointing to where water runs off and where it soaks in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 10,
+     "can_dos": [
+      "conservation-and-natural-resources-10-head-2",
+      "conservation-and-natural-resources-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-060-7",
+   "name": "Sustained Yield in Fifty Rows",
+   "summary": "Model a harvested deer or trout population for fifty years and use it to judge a real bag limit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Put logistic growth in a spreadsheet with starting number, growth rate and carrying capacity in their own cells",
+      "Plot numbers and yearly surplus",
+      "Confirm the surplus peaks at half of capacity"
+     ]
+    },
+    {
+     "name": "Harvest it",
+     "do": [
+      "Test a fixed number and a fixed fraction taken each year",
+      "Add two bad winters",
+      "Find which rule crashes the herd and why"
+     ]
+    },
+    {
+     "name": "Read a real rule",
+     "do": [
+      "Find an agency's harvest report for one species",
+      "Compare its limit with your model",
+      "Name three things the model leaves out, such as age, sex and habitat change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 60,
+     "can_dos": [
+      "conservation-and-natural-resources-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-060-8",
+   "name": "Curve Number Storm Face-Off",
+   "summary": "Predict runoff from one storm under pasture, plowed ground and pavement, and explain the gap by soil.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather inputs",
+     "do": [
+      "Choose a watershed you can outline on a map",
+      "Find its hydrologic soil groups",
+      "Look up the curve number for each cover in the NRCS tables"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Find storage as 1,000 divided by curve number, minus 10",
+      "Work out runoff depth for a 3-inch storm",
+      "Turn depth into acre-feet leaving the site"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Change one thing, such as adding cover or improving the ground's hydrologic condition, and predict before you calculate",
+      "Name an effect the curve number cannot see, such as slope or crusting",
+      "Defend your result to someone in the field"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 60,
+     "can_dos": [
+      "conservation-and-natural-resources-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-060-9",
+   "name": "Rest-Rotation Grazing Budget",
+   "summary": "Work out a forage budget and rest schedule for a real pasture from a rancher's own records.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the facts",
+     "do": [
+      "Ask a producer your family knows, with a parent along if you are under 18, for acres, herd size, average weight and grazing dates",
+      "Take forage production from the ecological site description",
+      "Note a normal year and a dry one"
+     ]
+    },
+    {
+     "name": "Budget",
+     "do": [
+      "Convert the herd to animal units",
+      "Apply the harvest efficiency your extension guide recommends",
+      "Compare forage supply with demand in animal unit months"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Divide the pastures and assign rest during the key grass's growth",
+      "Predict the plant succession if stocking doubled",
+      "Ask the producer where the schedule would fail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 60,
+     "can_dos": [
+      "conservation-and-natural-resources-60-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-060-10",
+   "name": "Erosion-Risk Field Overlay",
+   "summary": "Rank the ten fields in a small watershed most likely to lose soil, with a map that states its own limits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare the layers",
+     "do": [
+      "Load soil survey polygons with the K factor, an elevation model and land cover",
+      "Project all of them to one system",
+      "Record cell size and date"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Derive slope and class it",
+      "Combine soil, slope and cover in a scoring rule you can defend",
+      "Compute an average score for each field"
+     ]
+    },
+    {
+     "name": "Challenge it",
+     "do": [
+      "Change one weight and see which fields leave the top ten",
+      "Check three against recent aerial images for rills",
+      "Write what a 30-meter land cover cell cannot tell a farmer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 60,
+     "can_dos": [
+      "conservation-and-natural-resources-60-hands-1",
+      "conservation-and-natural-resources-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-060-12",
+   "name": "Hearing Notes From Every Side",
+   "summary": "Attend a public hearing on a resource conflict and write a summary that each side would accept as its own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the agenda and the staff report",
+      "List likely groups, such as landowners, anglers, tribes, recreation users and industry",
+      "Go with a parent if you are under 18"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write each speaker's interest, not just the position",
+      "Mark facts separately from values",
+      "Note who was affected but not in the room"
+     ]
+    },
+    {
+     "name": "Test your fairness",
+     "do": [
+      "Give each group equal space in the summary",
+      "Have two people who disagree read their own part",
+      "Correct it until neither feels misquoted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 60,
+     "can_dos": [
+      "conservation-and-natural-resources-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-6",
+   "name": "Grassed Waterway Design Package",
+   "summary": "Design a grassed waterway to your state's practice standard, with calculations another designer can check line by line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the load",
+     "do": [
+      "Outline the drainage area",
+      "Compute peak flow for the design storm the standard names",
+      "List soil, slope and outlet conditions with sources"
+     ]
+    },
+    {
+     "name": "Shape it",
+     "do": [
+      "Choose a parabolic or trapezoidal section",
+      "Check capacity in tall grass and stability in short grass",
+      "Confirm the outlet can take the flow"
+     ]
+    },
+    {
+     "name": "Package it",
+     "do": [
+      "Draw plan, profile and cross-section",
+      "Figure cut volume, seed, mulch and cost",
+      "Write the maintenance sheet and have a designer with approval authority redline it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-hands-1",
+      "conservation-and-natural-resources-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-7",
+   "name": "State Standard, Line by Line",
+   "summary": "Lay the national and state versions of one riparian buffer standard side by side and show how a design changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get the national standard and your state's current version",
+      "Record the date and practice code of each",
+      "Find the state's specification sheet too"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark every changed width, species, density and planting date",
+      "Note what is a requirement and what is a consideration",
+      "Ask a state specialist why one change was made"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Sketch one buffer that meets the national text but fails the state's",
+      "Correct it",
+      "Write a paragraph on which governs a contract and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-8",
+   "name": "Drought-Ready Prescribed Grazing Plan",
+   "summary": "Write a grazing plan with triggers that tell a ranch when to move, destock or rest before the grass is gone.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Inventory from records",
+     "do": [
+      "Map pastures, water and forage by ecological site",
+      "Compute animal units and carrying capacity for normal and dry years",
+      "Agree on goals with the producer"
+     ]
+    },
+    {
+     "name": "Write the plan",
+     "do": [
+      "Set moves by stubble height or use, not only by date",
+      "Protect riparian pastures in their weak season",
+      "Place critical decision dates on the calendar with an action for each"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "Quantify fence, pipe and troughs",
+      "Add monitoring photo points and a cost estimate",
+      "Check the plan against the state standard and have a rangeland specialist review it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-hands-1",
+      "conservation-and-natural-resources-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-9",
+   "name": "Management Report Someone Can Act On",
+   "summary": "Write a management report for one natural area that lets its volunteer stewards act on the next working day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Ask the stewards which decision is due",
+      "Collect data, past plans and published studies",
+      "Reject any source whose method you cannot trace"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the recommendation first",
+      "Support it with two maps, one table and cited sources",
+      "State cost, timing, responsible person and the condition that would change your mind"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Give it to a reader outside the project",
+      "Ask them to name the first three actions",
+      "Cut or rewrite whatever slowed them, then deliver it to the stewards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-hands-2",
+      "conservation-and-natural-resources-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-10",
+   "name": "Asked to Shade the Numbers",
+   "summary": "Work through three pressure cases with a senior professional and write the refusal you would really send.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the code",
+     "do": [
+      "Get the ethics code of your society, such as wildlife, forestry, range or soil and water",
+      "Mark the clauses on data, clients and the public"
+     ]
+    },
+    {
+     "name": "Work the cases",
+     "do": [
+      "Take a client who wants a wetland line moved, a boss who wants an outlier dropped and a friend who wants early results",
+      "Separate honest revision from falsification",
+      "Find the clause for each"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Draft a short, respectful refusal and an offer of what you can do",
+      "Decide what goes in the record and who hears next",
+      "Defend it aloud to the senior person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-080-11",
+   "name": "Whole Watershed Oral Exam",
+   "summary": "Defend a one-hour explanation of one watershed that joins soil, water, plants, fish, wildlife and people.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one 12-digit watershed",
+      "Draw one diagram from ridge soils to stream temperature to fish",
+      "Put evidence and a source on every arrow"
+     ]
+    },
+    {
+     "name": "Trace changes",
+     "do": [
+      "Follow a wildfire, a new road and a buffer program through the whole diagram",
+      "Estimate direction and rough size",
+      "Mark the weakest link"
+     ]
+    },
+    {
+     "name": "Sit the exam",
+     "do": [
+      "Invite three professionals from different fields",
+      "Answer without slides for an hour",
+      "Write up each question you could not answer and return with the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 80,
+     "can_dos": [
+      "conservation-and-natural-resources-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-6",
+   "name": "Put a Standard Practice on Trial",
+   "summary": "Publish or present a critique of an accepted management practice and a better approach that could be proven wrong.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take it apart",
+     "do": [
+      "Trace a practice, such as maximum sustained yield or fixed-width buffers, to its founding papers",
+      "List its assumptions",
+      "Test each against later evidence"
+     ]
+    },
+    {
+     "name": "Build the rival",
+     "do": [
+      "Propose an approach with a clear mechanism",
+      "State the prediction where the two differ",
+      "Reanalyze an existing dataset to see which fits"
+     ]
+    },
+    {
+     "name": "Face critics",
+     "do": [
+      "Have a defender of the old practice review it first",
+      "Answer the strongest objection in the text",
+      "Submit it to a journal, conference or agency science review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-7",
+   "name": "Reproduce My Thesis Day",
+   "summary": "Defend a thesis-level study after an outsider has rebuilt its main result from your shared files.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare the archive",
+     "do": [
+      "Deposit raw data, cleaned data, code, metadata and software versions",
+      "Blur sensitive species and private land locations",
+      "Write a one-command run guide"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give a colleague only the archive",
+      "Watch without helping",
+      "Log every step that stalls and every number that differs"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Fix the archive and report the discrepancies",
+      "Present design, result and limits to a committee",
+      "Answer what evidence would overturn your conclusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-8",
+   "name": "District Decision Table",
+   "summary": "Turn a finished study into a one-page table that a district board uses to choose among real options.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the decision",
+     "do": [
+      "Ask the board what it can change, by when and with what staff",
+      "Drop findings that touch none of that"
+     ]
+    },
+    {
+     "name": "Build the table",
+     "do": [
+      "Put options in rows and predicted outcomes with ranges in columns",
+      "Add cost, legal limits and who bears the risk",
+      "Include doing nothing"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Walk the board through it in fifteen minutes",
+      "Mark your recommendation apart from the facts",
+      "Return in a season and record which option was chosen and what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-9",
+   "name": "Where the Model Fails Map",
+   "summary": "Produce a map that shows where a habitat or land cover model should not be trusted, beside the map it made.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Direct the tools",
+     "do": [
+      "Write down what the model and any AI helper were told to do",
+      "Hold back whole regions for testing, not random pixels",
+      "Keep a log of code you changed by hand"
+     ]
+    },
+    {
+     "name": "Hunt errors",
+     "do": [
+      "Compare predictions with field data",
+      "Map residuals and places unlike the training data",
+      "Find one plausible answer that was plainly wrong"
+     ]
+    },
+    {
+     "name": "Publish both",
+     "do": [
+      "Print the prediction and trust maps at the same size",
+      "Write the uses that are not supported",
+      "Have a field biologist check three red areas against what they know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-10",
+   "name": "Bad News at the Grange Hall",
+   "summary": "Explain an unwelcome finding to the landowners it affects before they read it anywhere else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Reread the access promises you made",
+      "Blur results that could point to one property",
+      "Choose plain words and practice the first two minutes with a critic"
+     ]
+    },
+    {
+     "name": "Tell them",
+     "do": [
+      "Lead with the finding and what it does not show",
+      "Say how sure you are",
+      "Let anger run without defending yourself, and write the questions down"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Answer every open question in writing within the time you promised",
+      "Correct any error publicly",
+      "Ask one landowner and one crew member whether they would work with you again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-heart-1",
+      "conservation-and-natural-resources-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-conservation-and-natural-resources-100-11",
+   "name": "Second Reader for Early Papers",
+   "summary": "Mentor two early-career scientists through writing peer reviews that are rigorous, useful and kind.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Model it",
+     "do": [
+      "With the editor's permission, review one manuscript side by side",
+      "Separate fatal flaws from repairs",
+      "Check that conclusions stay inside the sampling design"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Let each person draft the next review",
+      "Ask them to find the claim the data cannot carry",
+      "Mark any line that attacks the author instead of the work"
+     ]
+    },
+    {
+     "name": "Judge the growth",
+     "do": [
+      "Compare first and third reviews against a written standard",
+      "Have them lead one alone under the editor's rules",
+      "Ask what the authors were able to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "conservation-and-natural-resources",
+     "rung": 100,
+     "can_dos": [
+      "conservation-and-natural-resources-100-head-1",
+      "conservation-and-natural-resources-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,842 @@
+{
+ "ladder": "volleyball-serving",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-volleyball-serving-first-serves-3",
+   "name": "Watch the Servers",
+   "summary": "The family goes to watch a real volleyball match nearby, and the learner keeps a serve sheet: where each server stood and whether the serve went in, into the net or out. They come home with the sheet and one thing they saw a server do after a miss.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to watch",
+     "do": [
+      "Find a school, club or community match nearby that families can watch",
+      "Make a serve sheet with three columns: in, net, out",
+      "Pack a pencil and something hard to write on"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Track the serves",
+     "do": [
+      "Point out to a parent where the server stands before each serve",
+      "Mark every serve in one set on your sheet",
+      "Watch one server who misses, and notice what they do before their next serve"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Count up your sheet and tell the family how many serves went in",
+      "Explain the two things every serve had to do to count",
+      "Say what you saw a server do after a miss, and what you will do after yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "first-serves",
+     "can_dos": [
+      "volleyball-serving-1-head-1",
+      "volleyball-serving-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-first-serves-4",
+   "name": "The Next Ball Pact",
+   "summary": "For one season the learner and a parent keep a pact about missed serves: the learner has a short reset they do every time, and the parent only asks about the next ball, never the last one. By the end the learner can show the reset and has a season card of the practices where they used it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Invent your reset",
+     "do": [
+      "Pick three small things to do after a miss, such as one breath, one bounce and the words next ball",
+      "Practice the reset five times at home with a soft ball",
+      "Teach the reset to a parent so they know what to look for"
+     ]
+    },
+    {
+     "name": "Sign the pact",
+     "do": [
+      "Write the pact on a card: the learner does the reset after every miss, the parent asks only about the next ball",
+      "Agree what the parent will say from the side, and what they will not say",
+      "Put the card where the kit bag lives"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it all season",
+     "do": [
+      "After each practice, mark the card if you used your reset after a missed serve",
+      "Once a month, tell a parent about one miss and what you did next"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Serve underhand with a parent watching until you miss one, then do your reset and serve again",
+      "Show the season card and say how the reset feels now compared with the first week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "first-serves",
+     "can_dos": [
+      "volleyball-serving-1-heart-1",
+      "volleyball-serving-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-overhand-serve-4",
+   "name": "Scout the Best Tosses",
+   "summary": "The family goes to watch older or stronger players serve, and the learner scouts only the toss: how high, how far in front, and what happens to the serve when the toss drifts. They come home with scouting notes on three servers and one change to try on their own toss.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the scouting trip",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find a nearby match with players older or more practiced than the learner",
+      "Sit where you can see the servers from the side",
+      "Make a notes page with a row for each of three servers"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Scout the toss",
+     "do": [
+      "For each server, note how high the toss goes compared with their reach",
+      "Note whether the ball comes down in front of the hitting shoulder or somewhere else",
+      "Mark each serve in or out, and star the ones where the toss drifted"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Tell the family which server had the steadiest toss and how their serves turned out",
+      "Explain what happened to serves when the toss drifted, and why",
+      "Pick one thing to copy and show it in ten tosses of your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "overhand-serve",
+     "can_dos": [
+      "volleyball-serving-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-4",
+   "name": "Where the Servers Aim",
+   "summary": "The family watches a high school, college or adult match, and the learner charts every serve by zone and kind, float or topspin, and marks which ones the passers struggled with.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the outing",
+     "do": [
+      "Find a strong match nearby that families can watch, and sit behind or beside an end line",
+      "Draw six zones on a sheet for each team"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Chart the serves",
+     "do": [
+      "For one set, mark where each serve lands and whether it was a float or a topspin serve",
+      "Circle the ones that made the passer move or pass badly"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Tell your coach which zone and which serve troubled passers most",
+      "Explain the difference between a float and a topspin serve using what you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-first-serves-6",
+   "name": "Pendulum Swing Same Step",
+   "summary": "Groove one underhand serve, same step, same hold, same swing, until five in a row go over a rope and land in the court.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Hang a rope or net at the program's height",
+      "Let your server start close",
+      "Use a light ball"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Hold the ball still at hip height in front of the hitting hand",
+      "Step with the opposite foot",
+      "Swing straight like a pendulum and hit with the heel of the hand"
+     ]
+    },
+    {
+     "name": "Move back",
+     "do": [
+      "Go one big step back after five good ones",
+      "After a miss breathe, reset your feet and serve again",
+      "Show where the last five landed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "first-serves",
+     "can_dos": [
+      "volleyball-serving-1-hands-1",
+      "volleyball-serving-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-overhand-serve-6",
+   "name": "Toss and Let It Drop",
+   "summary": "Toss the ball for your serve a hundred times without hitting it, and get eighty to land on one spot in front of your hitting shoulder.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Stand in your serving stance",
+      "Put a paper plate on the floor in front of the hitting shoulder, a short step into the court",
+      "Mark your feet with tape"
+     ]
+    },
+    {
+     "name": "Toss",
+     "do": [
+      "Lift with a straight arm and little or no spin",
+      "Send it only as high as you can reach and a bit more",
+      "Let it fall and see where it lands"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Write long, short, left or right for each miss",
+      "Find the finger or wrist that causes it",
+      "Explain to a coach why a low toss is easier to repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "overhand-serve",
+     "can_dos": [
+      "volleyball-serving-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-overhand-serve-7",
+   "name": "Eight Second Serve Law Card",
+   "summary": "Make a pocket card of the service rules your league uses and check a teammate's serve or your own on video against it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Open the league's current rulebook",
+      "Copy the rules on the end line, serving zone, time after the whistle, tosses that are dropped and which hand may hit",
+      "Note where youth rules differ"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Draw a foot fault beside a legal jump or step",
+      "Write what happens if the serve touches the net and goes over",
+      "Add how the referee signals to serve"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Judge ten serves on video for feet and time",
+      "Stop the picture at contact, not at landing",
+      "Ask a referee or coach about one you could not decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "overhand-serve",
+     "can_dos": [
+      "volleyball-serving-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-overhand-serve-9",
+   "name": "Seven of Ten Behind the Line",
+   "summary": "Serve ten overhand balls in practice as if each were match point, with a whistle and a line judge, and get seven in twice on different days.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Warm up arms, then half-court serves",
+      "Choose your spot behind the end line",
+      "Use the same bounce, breath and toss"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Wait for a teammate's whistle",
+      "Serve within the time the rule gives",
+      "Let the line judge call foot faults and lines"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write in, net, long, wide or foot fault",
+      "Fix the commonest one with the coach",
+      "Pass only when both days reach seven"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "overhand-serve",
+     "can_dos": [
+      "volleyball-serving-2-hands-1",
+      "volleyball-serving-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-overhand-serve-10",
+   "name": "My Serving Spot Agreement",
+   "summary": "Find a place near home where you can serve alone and write an agreement with a parent about when, how and what not to hit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Visit two or three places with the parent",
+      "Check windows, roads where a ball could roll, ground, light and neighbors",
+      "Find a wall, fence or rope to aim over"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set days, hours and the end time",
+      "Write number of serves so the shoulder stays well",
+      "Say who knows you are there and what happens to a lost ball"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Do one session with the parent watching",
+      "Fix what went wrong",
+      "Both sign it and look at it again in a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "overhand-serve",
+     "can_dos": [
+      "volleyball-serving-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-6",
+   "name": "Six Zones Called Late",
+   "summary": "Serve to the six numbered zones with the coach or a partner calling the number only after you have the ball in your hand.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Tape or picture zones 1 to 6 from the receivers' side",
+      "Walk to each",
+      "Say which are short and which are deep"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Aim your feet and shoulder before the toss",
+      "Go to deep zones first",
+      "Take the called zone without a word even if you like another"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Serve thirty",
+      "Mark zone called and zone hit",
+      "Find the two you miss and ask the coach for the change of aim or contact"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-hands-1",
+      "volleyball-serving-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-7",
+   "name": "Dead Hand Float Test",
+   "summary": "Learn to send a float serve with no spin by reading a stripe on the ball, and prove it on film.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Draw a bold line on an old ball",
+      "Toss it so the line does not turn",
+      "Hit through the center with a flat, firm hand and stop the arm short"
+     ]
+    },
+    {
+     "name": "Film",
+     "do": [
+      "With an adult's phone behind you, record ten",
+      "Count how far the line turns before the net",
+      "Score one if it is less than one full turn"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Serve to a passer who calls left, right or drop",
+      "Compare calls with film",
+      "Show the coach your three deadest floats"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-hands-2",
+      "volleyball-serving-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-8",
+   "name": "Over the Rope Inside the Line",
+   "summary": "Learn a topspin serve that clears a rope above the net and still drops inside the end line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the spin",
+     "do": [
+      "Toss a little higher and farther in front",
+      "Brush up and over the back of the ball with the wrist snapping through",
+      "Serve easy ones into a wall and watch the spin"
+     ]
+    },
+    {
+     "name": "Aim",
+     "do": [
+      "Have a coach or parent use a steady ladder to hang a rope two or three feet above the net, and stay off the net posts",
+      "Send the ball over the rope",
+      "Mark where it lands with a cone"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Serve ten over the rope and get six in",
+      "Compare the drop with a float at the same speed",
+      "Stop when your shoulder tires and tell the coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-9",
+   "name": "Wobble and Dip Poster",
+   "summary": "Explain on a poster why a spinless ball wanders and a topspin ball dives, and what each asks of the passer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Look up airflow around a ball with no spin and the Magnus effect",
+      "Draw the air for each",
+      "Note why speed matters to a float"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Time ten of each in match video from contact to pass",
+      "Write how the passer moved, late step, backing up or good pass",
+      "Count the good passes"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Write when you would choose each, against a deep passer, a short one or a wind outdoors",
+      "Have a coach or science teacher correct the arrows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-to-zones-10",
+   "name": "Coach Signal Serving Log",
+   "summary": "Follow your coach's serving target for a run of matches and log what the target was for, whether you hit it and what the passer did.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the signals",
+     "do": [
+      "Ask how the coach shows a zone",
+      "Ask what \"tough\" and \"in\" mean at different scores",
+      "Repeat it back"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "After each match write target, hit or missed, pass quality and point",
+      "Write the times you wanted something else and served the target anyway"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Sit down with the coach after four matches",
+      "Show one target that worked better than you expected",
+      "Ask about one you still question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-to-zones",
+     "can_dos": [
+      "volleyball-serving-3-heart-1",
+      "volleyball-serving-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-6",
+   "name": "Seam and Weak Passer Scout",
+   "summary": "Scout an opponent's serve receive with an adult and choose three serving targets you can defend to your coach.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw six receive patterns",
+      "List passers by number",
+      "Decide marks for good pass, poor pass and ace"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit behind the end line",
+      "Mark who passes each ball and from where",
+      "Note who passes worse on the move, and seams where two players look at each other"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Name a passer, a seam and a short zone with the numbers behind each",
+      "Say in which rotation you would use it",
+      "Check with the coach which is worth the risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-7",
+   "name": "Ace to Error Season Sheet",
+   "summary": "Keep a serving sheet for a full season that sets aces and poor passes caused against errors, with close scores marked apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make columns for match, score, zone, type, result and pass grade",
+      "Mark any serve with both teams past 20",
+      "Agree with the coach what error rate is acceptable"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Fill it in from video or a teammate's chart",
+      "Do not leave out the ugly ones",
+      "Work out errors per hundred serves every four matches"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Compare your numbers early in a set with those past 20",
+      "Change target, type or pace, one thing at a time",
+      "Hand the coach the season page with your own verdict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-8",
+   "name": "Bounce Breath Target Routine",
+   "summary": "Build a pre-serve routine that fits inside the referee's time limit and use it for two hundred practice serves without skipping a step.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Choose a place to stand, a number of bounces, one breath, one look at the target and a cue word",
+      "Time it from the whistle",
+      "Trim until there are two seconds to spare"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do it on every serve, good or bad",
+      "Have a teammate talk, clap or call the score",
+      "Begin again if you skip a step"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Film six serves at the start and end",
+      "Compare timing",
+      "Ask the coach whether they could tell from your routine which followed an error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-9",
+   "name": "Twenty Three All Serving Game",
+   "summary": "Play a serving game that always begins at 23-23, call your target first and win six games of ten without giving up your best serve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use real passers on the other side",
+      "Tell the coach your zone and reason",
+      "A missed serve gives them a point, an ace or poor pass gives you one, and a good pass means play the rally out"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Go to 25, win by two",
+      "Keep your normal pace",
+      "Do your routine even when it is quiet"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Count errors and soft serves",
+      "Have the coach mark each serve tough, fair or safe",
+      "Pass with six wins and more tough serves than safe"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-hands-1",
+      "volleyball-serving-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-10",
+   "name": "After the Miss Reset Study",
+   "summary": "Study what thirty servers do on the serve after an error, and write your own plan for that moment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "From match video find thirty servers whose last serve was a miss",
+      "Note score, type and pace of the next one",
+      "Mark it harder, same or softer, and in or out"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Compare the error rate for each group",
+      "Look for who changed target and who changed routine",
+      "Say how sure you are with thirty cases"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write one thought to drop, one breath and one target you own",
+      "Add what the bench can say",
+      "Try it in practice and show the coach what you kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-volleyball-serving-serving-under-pressure-11",
+   "name": "Pressure Serving Clinic for Juniors",
+   "summary": "Lead a forty-minute serving session for a younger team, with their coach present, that teaches a routine and one way to pick a target.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set three stations, routine, target and pressure game",
+      "Choose balls and distances that let them succeed",
+      "Write one cue for each"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Show your own routine and say what you do after a miss",
+      "Let each player choose their bounces and word",
+      "Keep lines to four or fewer"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count serves in during the first and last five minutes",
+      "Ask three players to name their target and why",
+      "Give their coach the plan and one thing to repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "volleyball-serving",
+     "rung": "serving-under-pressure",
+     "can_dos": [
+      "volleyball-serving-4-heart-1",
+      "volleyball-serving-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

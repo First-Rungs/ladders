@@ -1,0 +1,3280 @@
+{
+ "ladder": "latin-and-classical-greek",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-latin-and-classical-greek-050-5",
+   "name": "Style Fingerprint",
+   "summary": "The reader learns to recognize one author by the way sentences are built.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and mark",
+     "do": [
+      "Choose two short passages by one author",
+      "Note word order, favorite forms and rhythm"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Pick that author's passage from three",
+      "Explain the clues"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-head-1",
+      "latin-and-classical-greek-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-000-3",
+   "name": "What Does That Mean Jar",
+   "summary": "For a few weeks, every time the learner meets an old word or a strange letter, they ask what it means instead of skipping it, and the answer goes on a slip in a jar. At the end the family reads the whole jar together.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the jar",
+     "do": [
+      "Find a jar and cut a stack of paper slips",
+      "Decorate the jar and choose where it lives",
+      "Agree the family rule that nobody laughs at a question"
+     ]
+    },
+    {
+     "name": "Ask and fill",
+     "do": [
+      "When you see or hear an old word or letter you do not know, ask what it means",
+      "If nobody knows, look it up together in a dictionary or a library book",
+      "Put the word and its meaning on a slip in the jar, at least two a week"
+     ]
+    },
+    {
+     "name": "Read the jar",
+     "do": [
+      "Tip the jar out and read every slip aloud together",
+      "Sort the slips into Latin, Greek and not sure",
+      "Pick your favorite and tell where you found it"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 0,
+     "can_dos": [
+      "latin-and-classical-greek-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-000-5",
+   "name": "Names in the Night Sky",
+   "summary": "The learner finds out that planets and star pictures carry names from Roman and Greek myths, and makes a poster of them. At the end the learner can point to a planet or a star picture, in a book or in the sky, and say whose name it has.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the names",
+     "do": [
+      "Borrow a library book about the planets or the stars",
+      "Find four planets or star pictures named after someone in a Roman or Greek myth",
+      "Ask what each name meant to the people who chose it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw each planet or star picture",
+      "Copy its name neatly underneath",
+      "Add one thing you learned about the name"
+     ]
+    },
+    {
+     "name": "Point and tell",
+     "do": [
+      "On a clear evening, look for one bright planet or star picture with a grown-up from a spot off the road, or find it in the book",
+      "Point to it and say the old name it carries",
+      "Ask one more question about a sky name you have not learned yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 0,
+     "can_dos": [
+      "latin-and-classical-greek-00-head-1",
+      "latin-and-classical-greek-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "greek-and-roman-mythology",
+     "rung": "gods-and-heroes",
+     "can_dos": [
+      "greek-and-roman-mythology-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-1",
+   "name": "Salve Greeting Week",
+   "summary": "For one week the learner greets the family in Latin every morning and says goodbye in Latin every night. At the end the learner can say hello, give their name and say goodbye in Latin without a prompt.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the greetings",
+     "do": [
+      "Learn salve for hello to one person and salvete for hello to more than one",
+      "Learn vale for goodbye to one person and valete for goodbye to more than one",
+      "Learn to say Mihi nomen est and then your own name"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Use them all week",
+     "do": [
+      "Greet someone in Latin every morning for seven days",
+      "Say goodbye in Latin at bedtime or when someone leaves",
+      "Say the words out loud even when you are not sure how they sound"
+     ]
+    },
+    {
+     "name": "Greet a guest",
+     "do": [
+      "Greet a relative or family friend in Latin and tell them your name in Latin",
+      "Tell them what each word means",
+      "Teach them to say it back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-hands-1",
+      "latin-and-classical-greek-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-2",
+   "name": "First Twelve Latin Words",
+   "summary": "The learner makes a deck of twelve picture cards, each with a Latin word on the front and its meaning on the back, starting with words like aqua, puella, canis and luna. At the end the learner can go through the deck and give the meaning of every word.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the words",
+     "do": [
+      "Find twelve Latin words for everyday things in a beginner Latin book from the library",
+      "Include salve, vale, aqua and puella",
+      "Say each word aloud with a grown-up and write down what it means"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Write one Latin word on the front of each card and draw its picture",
+      "Write the meaning on the back",
+      "Check the spelling of every word against the book"
+     ]
+    },
+    {
+     "name": "Play and prove it",
+     "do": [
+      "Play a matching or guessing game with the deck three times in a week",
+      "Let someone hold up each card while you give the meaning",
+      "Put any card you miss back in the pile and try it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-4",
+   "name": "Latin Puppet Hello Show",
+   "summary": "In one weekend the learner makes two simple puppets with Roman names and puts on a short show in which they meet, greet each other and say their names in Latin. At the end the family has watched the show and heard every line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the puppets",
+     "do": [
+      "Make two puppets from socks, paper bags or wooden spoons",
+      "Give each one a Roman name from a library book",
+      "Make a paper sign with each name"
+     ]
+    },
+    {
+     "name": "Write and rehearse",
+     "do": [
+      "Plan the lines: Salve, then Mihi nomen est and the name, then Vale",
+      "Add one or two more Latin words you know, such as aqua or canis",
+      "Rehearse out loud three times, fixing any line you stumble on"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Perform the show for your family",
+      "Afterwards tell the audience what each Latin line meant",
+      "Greet one audience member in Latin and help them answer with their own name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-hands-1",
+      "latin-and-classical-greek-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-5",
+   "name": "Teach Three People Salve",
+   "summary": "The learner teaches three people in the family, such as a grandparent, a cousin and an aunt or uncle, to greet in Latin and to know three Latin words and three Greek letters. At the end three people can greet the learner in Latin, and the learner has a sheet each of them signed to show it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the mini lesson",
+     "do": [
+      "Choose the greeting, three Latin words and three Greek letters you will teach",
+      "Make a small help sheet with the words, their meanings and the letter names",
+      "Practice the lesson on a parent"
+     ]
+    },
+    {
+     "name": "Teach three people",
+     "do": [
+      "Teach each person to say Salve and Mihi nomen est with their own name",
+      "Teach them your three words and three letters",
+      "Be patient and say each word again when they ask"
+     ]
+    },
+    {
+     "name": "Collect the greetings",
+     "do": [
+      "Ask each person to greet you in Latin a day or two later",
+      "Ask them to sign your sheet when they can do it",
+      "Show the sheet to your family and say the words and letters yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-head-1",
+      "latin-and-classical-greek-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-010-1",
+   "name": "Fifty Word Latin Notebook",
+   "summary": "Over a season the learner builds a word list of fifty Latin words in a notebook and practices it a few times every week. At the end the notebook is full and the learner can give the meaning of any ten words picked at random.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Rule pages into two columns, Latin on the left and the meaning on the right",
+      "Enter the Latin words you already know",
+      "Pick three practice days a week and mark them on a calendar"
+     ]
+    },
+    {
+     "name": "Add and practice each week",
+     "do": [
+      "Add about five new words a week from a beginner Latin book",
+      "On each practice day, cover the meanings and test yourself on the whole list",
+      "Put a dot next to any word you missed and go over those twice"
+     ]
+    },
+    {
+     "name": "Pass the random ten",
+     "do": [
+      "Count your list and check it has reached fifty",
+      "Let a parent pick ten words at random and give the meaning of each",
+      "Show your calendar and say what helped you keep the habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 10,
+     "can_dos": [
+      "latin-and-classical-greek-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-010-2",
+   "name": "Latin Picture Comic",
+   "summary": "The learner draws a six-panel comic in which every caption is a very simple Latin sentence, such as Puella ambulat or Marcus aquam portat. At the end there is a finished comic the learner can read aloud and translate panel by panel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect model sentences",
+     "do": [
+      "Read the first picture stories in a beginner Latin book, using its glossary",
+      "Copy six short sentences you understand, each with someone doing something",
+      "Read each one aloud and say what it means"
+     ]
+    },
+    {
+     "name": "Draw the panels",
+     "do": [
+      "Put the six sentences in an order that tells a little story",
+      "Draw one picture for each sentence so the picture shows the meaning",
+      "Write the Latin under each picture and check the spelling against the book"
+     ]
+    },
+    {
+     "name": "Read it aloud",
+     "do": [
+      "Read the whole comic aloud in Latin to someone in your family",
+      "Say what each panel means",
+      "Add a small glossary box for any word your reader did not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 10,
+     "can_dos": [
+      "latin-and-classical-greek-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-010-3",
+   "name": "Greek Alphabet Strip",
+   "summary": "The learner learns to read and write all twenty-four Greek letters in lower case and makes a long alphabet strip for the wall. At the end the learner can write the alphabet from memory and sound out a short Greek word, such as a name.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the letters in groups",
+     "do": [
+      "Learn the alphabet six letters at a time from a beginner Greek book or a dictionary chart",
+      "For each letter, learn its name, its lower-case shape and its sound",
+      "Write each group five times, saying the sound as you write"
+     ]
+    },
+    {
+     "name": "Make the strip",
+     "do": [
+      "Write all twenty-four lower-case letters in order on a long strip of paper",
+      "Write each letter's name and sound underneath",
+      "Mark the letters that look like ones you know but sound different"
+     ]
+    },
+    {
+     "name": "Sound out names",
+     "do": [
+      "Write the alphabet from memory with the strip covered",
+      "Sound out five short Greek names or words copied from the book",
+      "Try writing your own first name in Greek letters and read it to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 10,
+     "can_dos": [
+      "latin-and-classical-greek-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-010-4",
+   "name": "Sound Like a Roman",
+   "summary": "In one evening the learner runs a family pronunciation challenge on how classical Latin sounded, with the hard c and g and the v said like w. At the end the family can say a famous three-word line the Roman way and the learner has explained the three sound rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the sound rules",
+     "do": [
+      "Read the pronunciation page of a beginner Latin book",
+      "Learn that c and g are always hard and that v sounds like w",
+      "Practice ten words from your word list aloud using the rules"
+     ]
+    },
+    {
+     "name": "Build the challenge",
+     "do": [
+      "Write ten Latin words or short phrases on cards, with some that have c, g and v",
+      "On the back, write how each one sounds in plain letters",
+      "Include one well-known short Latin saying and what it means"
+     ]
+    },
+    {
+     "name": "Run it at the table",
+     "do": [
+      "Hold up each card and let your family guess how a Roman would say it",
+      "Say it correctly and explain which rule it shows",
+      "Finish by explaining all three sound rules in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 10,
+     "can_dos": [
+      "latin-and-classical-greek-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-010-5",
+   "name": "Who Does What Cards",
+   "summary": "The learner makes a card game that shows how Latin endings, not word order, tell you who does what. At the end there is a set of doer, done-to and action cards, and the learner can shuffle a sentence into any order and still say what it means.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice the endings",
+     "do": [
+      "Find five sentences in a beginner Latin book where one person or animal does something to another",
+      "Underline the ending of the doer and the ending of the one it is done to",
+      "Write down what changes between a word as doer and the same word as done-to"
+     ]
+    },
+    {
+     "name": "Make the three piles",
+     "do": [
+      "Make five doer cards in one color, copied from the book",
+      "Make five done-to cards in a second color, with the changed ending",
+      "Make five action cards in a third color and write every meaning on the back"
+     ]
+    },
+    {
+     "name": "Shuffle and explain",
+     "do": [
+      "Draw one card from each pile and read the sentence aloud",
+      "Put the three cards in a different order and show the meaning has not changed",
+      "Explain to a parent how you know who does what in each sentence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 10,
+     "can_dos": [
+      "latin-and-classical-greek-10-head-1",
+      "latin-and-classical-greek-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-000-6",
+   "name": "Coin Motto Rubbing",
+   "summary": "Make a rubbing of a coin, find its Latin motto and copy the words in your best letters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With a grown-up, look at the back of a United States coin with a magnifier",
+      "Find \"E PLURIBUS UNUM\"",
+      "Keep coins away from little children"
+     ]
+    },
+    {
+     "name": "Rub",
+     "do": [
+      "Tape the coin under thin paper",
+      "Rub with the side of a crayon until letters show",
+      "Copy the three words big underneath"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask a grown-up what the words mean",
+      "Hear \"out of many, one\"",
+      "Draw many things that make one, such as bricks and a wall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 0,
+     "can_dos": [
+      "latin-and-classical-greek-00-head-1",
+      "latin-and-classical-greek-00-hands-1",
+      "latin-and-classical-greek-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-6",
+   "name": "Bend Like Omega",
+   "summary": "Learn alpha, beta, pi and omega by building them with your body and with rope, then say their names from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "See",
+     "do": [
+      "Look at a card with the four capital letters Α, Β, Π and Ω",
+      "Trace each with a finger",
+      "Say its name out loud"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make each one on the floor with a jump rope or two people",
+      "Have someone take a photo from above",
+      "Fix a shape that looks like a different letter"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "When someone calls a letter, make it in five seconds",
+      "Add a new letter, such as delta, on the third day"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hide the card and write all four",
+      "Tell which two look just like letters in English"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-head-1",
+      "latin-and-classical-greek-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-005-7",
+   "name": "Roman Snack Counter",
+   "summary": "Open a pretend Roman snack counter where every customer greets the seller and asks in Latin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make signs",
+     "do": [
+      "Draw and label aqua for water, panis for bread, mel for honey and uva for grape, with the asking forms aquam, panem, mel and uvam underneath",
+      "Say each one three times"
+     ]
+    },
+    {
+     "name": "Learn the talk",
+     "do": [
+      "Say \"Salve! Mihi nomen est\" and your name",
+      "Ask with \"Da mihi aquam, quaeso\" for \"Give me water, please\"",
+      "End with \"Vale!\""
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Serve family with pretend food",
+      "Let them point if they forget",
+      "Try the word again when it comes out funny"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Be the customer",
+      "Order two things without looking",
+      "Teach the last customer one word to take home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 5,
+     "can_dos": [
+      "latin-and-classical-greek-05-head-1",
+      "latin-and-classical-greek-05-hands-1",
+      "latin-and-classical-greek-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-015-6",
+   "name": "Girl Sees Wolf Card Set",
+   "summary": "Build a set of Latin word cards that proves the ending, not the word order, tells who does what.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Write lupus, lupum, puella, puellam, servus, servum, terret, videt and amat on cards",
+      "Color subjects one color and objects another"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Lay out \"puella lupum videt\"",
+      "Shuffle the three words into every order",
+      "Show that the girl still sees the wolf"
+     ]
+    },
+    {
+     "name": "Flip",
+     "do": [
+      "Change only the endings to make the wolf see the girl",
+      "Draw both pictures",
+      "Ask someone to match picture and sentence"
+     ]
+    },
+    {
+     "name": "Add the person",
+     "do": [
+      "Put video, vides and videt beside \"I, you, she\"",
+      "Read ten sentences your partner builds and say who is acting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 15,
+     "can_dos": [
+      "latin-and-classical-greek-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-015-7",
+   "name": "One Root, Twelve Branches",
+   "summary": "Grow a wall tree of English words from three Latin roots and throw out the impostors.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Write portare, videre and scribere at the bottom with their meanings",
+      "Add the forms that give port, vid or vis, and scrib or script"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Find four English words for each",
+      "Look each one up in a dictionary that gives word histories",
+      "Write how the old meaning still shows"
+     ]
+    },
+    {
+     "name": "Weed",
+     "do": [
+      "Test a few look-alikes, such as \"portion\"",
+      "Keep a word only if the dictionary traces it to your root",
+      "Make a small pile of impostors"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Write a sentence that uses one word from each branch",
+      "Let your family guess a new word's meaning from its root"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 15,
+     "can_dos": [
+      "latin-and-classical-greek-15-hands-2",
+      "latin-and-classical-greek-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-015-8",
+   "name": "One Page, Ten Questions",
+   "summary": "Read a one-page adapted Latin story by yourself and answer ten questions with proof from the endings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "First read",
+     "do": [
+      "Go through without stopping",
+      "Write one line on who and where",
+      "Underline no more than eight unknown words"
+     ]
+    },
+    {
+     "name": "Second read",
+     "do": [
+      "Mark each verb's person",
+      "Circle nominatives and box accusatives",
+      "Look up the eight words in the glossary and choose the meaning that fits"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Respond to ten questions from a parent or teacher",
+      "Put a Latin word beside each answer as proof",
+      "Answer two of them in Latin"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Read the page aloud",
+      "Retell it in English without looking",
+      "Explain one sentence that you first got backward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 15,
+     "can_dos": [
+      "latin-and-classical-greek-15-hands-1",
+      "latin-and-classical-greek-15-head-1",
+      "latin-and-classical-greek-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-015-9",
+   "name": "What the Dictionary Line Says",
+   "summary": "Look up three Latin words a day until you can read a dictionary entry without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Decode",
+     "do": [
+      "Take one noun, such as rex, regis, m",
+      "Find the nominative, genitive, gender and meaning",
+      "Find a verb's principal parts, such as porto, portare, portavi, portatum"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Guess the meaning from the story first",
+      "Then look up the word",
+      "Write if you were right, close or fooled"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Add one true English relative when there is one, such as regal",
+      "Leave it blank when there is not"
+     ]
+    },
+    {
+     "name": "Race yourself",
+     "do": [
+      "On day ten, look up five fresh words",
+      "Say the noun's stem or the verb's stem each time",
+      "Count right ones, not seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 15,
+     "can_dos": [
+      "latin-and-classical-greek-15-heart-1",
+      "latin-and-classical-greek-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-6",
+   "name": "Rooms of a Roman House",
+   "summary": "Make a floor plan or box model of a wealthy Roman town house and guide a visitor through it with fifteen Latin labels.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Use a plan of a real house from Pompeii",
+      "Find the atrium, impluvium, tablinum, triclinium, culina, cubiculum and peristylium"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set the rooms along the line from street door to garden",
+      "Add who used each at what time",
+      "Label with nominative nouns"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw an apartment in an insula beside it",
+      "Write what most city people did not have",
+      "Mark how each home got water and light"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Lead someone through with five simple Latin sentences, such as \"Coquus in culina laborat\"",
+      "Have them ask one question you must look up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-head-1",
+      "latin-and-classical-greek-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-7",
+   "name": "Two Hundred Word Box",
+   "summary": "Build a box of two hundred common Latin words and prove each month that you know them inside sentences, not only on cards.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a frequency list or your reader's core list",
+      "Add twelve words a week",
+      "Write a full dictionary form and a short sentence on each card"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Sort cards into every day, twice a week and once a week",
+      "Move a card forward only when you know meaning and gender or principal parts"
+     ]
+    },
+    {
+     "name": "Meet them again",
+     "do": [
+      "Hunt for ten of the week's words in your reader",
+      "Write the form you found and its case or tense"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone pick forty cards from the whole box each month",
+      "Know at least thirty-six",
+      "Then read a new paragraph made mostly of those words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-8",
+   "name": "Carries, Was Carrying, Will Carry",
+   "summary": "Draw a comic in Latin that tells one small event in the present, imperfect and future.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose four verbs from two conjugations, such as portat and videt",
+      "Write each in all three tenses",
+      "Circle the sign of the imperfect, -ba-"
+     ]
+    },
+    {
+     "name": "Watch the future",
+     "do": [
+      "Put portabit beside reget",
+      "Note that the third conjugation does not use -bi-",
+      "Make a warning card for it"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make three rows with the same people yesterday, now and tomorrow",
+      "Write two short sentences in each box with third-declension nouns in at least four"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Cover the pictures",
+      "Have a classmate say when each sentence happens",
+      "Fix any ending that points to the wrong day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-9",
+   "name": "Whose Hands Did the Work",
+   "summary": "Write a fair two-page guide to one admired Roman thing that also names the enslaved and poor people behind it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a bath, road, feast, school or villa",
+      "List what people admire about it with one source"
+     ]
+    },
+    {
+     "name": "Look behind",
+     "do": [
+      "Find who built, heated, cooked, carried or taught",
+      "Use an epitaph, wall painting or ancient letter",
+      "Write servus, ancilla, libertus and domina with their meanings"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Give one page to the skill and one to its cost",
+      "Do not call slavery \"just how it was\"",
+      "Do not pretend nobody then ever felt its wrong"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Read it to a parent",
+      "Ask which person they will remember",
+      "Add a caption that you would put on a museum wall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-heart-1",
+      "latin-and-classical-greek-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-10",
+   "name": "Morning in a Roman School",
+   "summary": "Teach family or younger students a twenty-minute Roman school lesson with wax-tablet copying, reciting and a talk about who was left out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make tablets from dark cardboard and a pale crayon",
+      "Choose a short saying, such as \"Festina lente\", and its meaning",
+      "Learn what a paedagogus did"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Greet with \"Salvete, discipuli!\"",
+      "Have them answer \"Salve, magister\" or \"Salve, magistra\"",
+      "Copy, recite and count to ten in Latin"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Ask what is like their school and what is not",
+      "Explain that many girls, poor children and enslaved children had little or no schooling, though some did learn"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Say \"Valete!\"",
+      "Collect one thing each person learned and one they doubt",
+      "Look up the doubt and send back an answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-head-1",
+      "latin-and-classical-greek-20-hands-1",
+      "latin-and-classical-greek-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-020-11",
+   "name": "Ten Nouns in the Galleries",
+   "summary": "Visit a museum or an online ancient collection and connect ten Latin words to real objects people used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose words",
+     "do": [
+      "Bring a list such as vas, gladius, nummus, lucerna, deus, liber and toga",
+      "Add three from your reader"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Go with a parent and find an object or picture for each",
+      "Draw it",
+      "Write its place, date and use from the label",
+      "Note when it is Greek and not Roman"
+     ]
+    },
+    {
+     "name": "Read a face",
+     "do": [
+      "Pick one tombstone, coin or pot with letters",
+      "Copy a few exactly",
+      "Find one name or word you know"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Choose three objects that show rich, ordinary and hard lives",
+      "Explain them to your family",
+      "Put any word without an object on the list for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 20,
+     "can_dos": [
+      "latin-and-classical-greek-20-head-1",
+      "latin-and-classical-greek-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-025-6",
+   "name": "Into the Forum, In the Forum",
+   "summary": "Make a moving map that teaches when Latin prepositions take the accusative and when they take the ablative.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Map a forum with a basilica, temple, shop, road and gate",
+      "Cut out three walking people",
+      "Write each place in both cases"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Say \"in forum\" while a person goes in and \"in foro\" while they stand there",
+      "Do the same with sub",
+      "Sort ad, per, trans, ab, ex, cum and sine by case"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Write a ten-sentence chase that uses eight prepositions",
+      "Have a partner move the figures from your Latin alone"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "When a figure goes wrong, find if the case or the preposition fooled them",
+      "Rewrite it",
+      "Teach the rule with one motion and one rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 25,
+     "can_dos": [
+      "latin-and-classical-greek-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-025-7",
+   "name": "Yesterday in Six Perfects",
+   "summary": "Keep a two-week Latin diary of what you did, with every main verb in the perfect tense.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List twenty useful third principal parts, such as ambulavi, vidi, scripsi, cepi and fui",
+      "Group them by how the stem changes"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put down three sentences a day",
+      "Add where with a preposition",
+      "Use an adjective that agrees with its noun"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "On day seven, change three sentences to \"she did\" and \"they did\"",
+      "Mark any place where the imperfect would show background better"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Have a teacher underline, not fix, five errors",
+      "Correct them yourself",
+      "Read your best day aloud and have someone retell it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 25,
+     "can_dos": [
+      "latin-and-classical-greek-25-head-1",
+      "latin-and-classical-greek-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-025-8",
+   "name": "Alpha to a First Greek Page",
+   "summary": "Go from the Greek alphabet to reading twelve simple sentences aloud, with the article as your guide.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read letters",
+     "do": [
+      "Learn the twenty-four in groups of six",
+      "Sound out names such as Ἑλένη and Σωκράτης",
+      "Mark rough breathing as an h sound"
+     ]
+    },
+    {
+     "name": "Use the article",
+     "do": [
+      "Learn ὁ, ἡ, τό with τόν, τήν, τό",
+      "Color the subject and the object",
+      "Meet ὁ ἄνθρωπος τὸν ἵππον βλέπει and say who sees whom"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Work through twelve sentences from a beginning book with verbs such as βλέπω, ἔχω and λέγω",
+      "Swap subject and object in three",
+      "Say what the verb ending tells"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Read all twelve aloud to a teacher or parent",
+      "Translate four picked at random",
+      "Write a new sentence of your own with the right article"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 25,
+     "can_dos": [
+      "latin-and-classical-greek-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-025-9",
+   "name": "Retell It in Six Panels",
+   "summary": "Read a several-page adapted Latin story and turn it into a six-panel version that a newer reader can follow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read for shape",
+     "do": [
+      "Go through once for who, where and trouble",
+      "Mark every perfect that moves the story and every imperfect that sets the scene"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick six moments",
+      "Copy one key Latin sentence for each",
+      "Check adjectives and their nouns for matching case, number and gender"
+     ]
+    },
+    {
+     "name": "Retell",
+     "do": [
+      "Draw the panels",
+      "Write a simpler Latin caption of four to seven words",
+      "Add three glossed words at the bottom of each"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Give it to a newer student or a parent with the glossary",
+      "Have them retell the plot",
+      "Clear up the panel where they went astray"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 25,
+     "can_dos": [
+      "latin-and-classical-greek-25-hands-1",
+      "latin-and-classical-greek-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-025-10",
+   "name": "The Stuck Page Plan",
+   "summary": "Work through one hard page a week with the same five moves and see which move frees you most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the moves",
+     "do": [
+      "Write reread, find the verb, match endings, guess from context, then ask or look up",
+      "Put them on a bookmark"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Choose a page with a few new words in each paragraph",
+      "When stuck, stay for three minutes",
+      "Note the line, the move and what happened"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Bring one question that says what you know, such as \"I think militem is the object, but who is speaking?\"",
+      "Write the answer beside your guess"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "After three weeks, count the moves that worked",
+      "Reread the first page straight through",
+      "Retell it and point to one sentence that no longer stops you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 25,
+     "can_dos": [
+      "latin-and-classical-greek-25-heart-1",
+      "latin-and-classical-greek-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-6",
+   "name": "Every Form in One Paragraph",
+   "summary": "Parse and translate an eighty-word Latin or first-year Greek passage so fully that no word is left as a guess.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Go through twice for sense",
+      "Write a one-line summary",
+      "Bracket each clause and find its finite verb"
+     ]
+    },
+    {
+     "name": "Parse",
+     "do": [
+      "Make a row for every noun, pronoun and verb with form, dictionary entry and job",
+      "Explain why the case or voice is needed"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write a literal version, then one in good English",
+      "Note where Latin leaves out a word that English needs"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a teacher point to ten words",
+      "Give form and job from memory",
+      "Fix the translation if a form changes its meaning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-hands-1",
+      "latin-and-classical-greek-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-7",
+   "name": "Flip It to the Passive",
+   "summary": "Turn five sentences a day from active to passive and back until agents, tenses and endings hold steady.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the pattern",
+     "do": [
+      "Change \"miles portam claudit\" to \"porta a milite clauditur\"",
+      "Label subject, agent and verb",
+      "Use a or ab for a person and the plain ablative for a tool"
+     ]
+    },
+    {
+     "name": "Climb the tenses",
+     "do": [
+      "Take one sentence through present, imperfect, future, perfect, pluperfect and future perfect",
+      "Watch the participle agree with its subject"
+     ]
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Have a partner give random sentences",
+      "Include one deponent, such as sequitur, and explain why it cannot be flipped the same way"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "On the last day, change ten in fifteen minutes",
+      "Correct them from a grammar",
+      "Write the one tense that still slips"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-8",
+   "name": "Endings Without a Chart",
+   "summary": "Write the full noun, pronoun and indicative verb systems from memory and use them to unlock twenty strange forms.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make one page for five declensions, one for hic, ille, is, qui and quis, and one for six tenses in both voices",
+      "Mark where patterns repeat"
+     ]
+    },
+    {
+     "name": "Recall",
+     "do": [
+      "Every other day, write one page blank",
+      "Correct it in color",
+      "Begin next time with the red cells"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Name twenty forms out of context, such as regum, cui, ceperant and amabimini",
+      "Give all possible answers where a form is ambiguous"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a teacher choose three empty charts and ten forms",
+      "Reach at least nine in ten",
+      "Use a sentence to settle one ambiguous form"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-9",
+   "name": "Who Is Ariadne Doing Here",
+   "summary": "Write notes for a class passage that show how knowing a name changes the meaning of the line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take an adapted story or an easy excerpt with three names from myth or history",
+      "Read it first without looking anything up"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "Use a classical dictionary or a good reference book",
+      "Write who, when, where and which version of the story",
+      "Name the source"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Explain what a Roman reader would know before the sentence ended",
+      "Show the word that hints at praise, warning or irony"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a classmate the text with and without your notes",
+      "Ask what changed",
+      "Cut any fact that did not help the passage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-hands-2",
+      "latin-and-classical-greek-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-10",
+   "name": "The Hint Ladder",
+   "summary": "Tutor a newer Latin or Greek student for four short sessions using hints that lead to the answer without saying it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write five hints from light to strong, such as \"find the verb\", \"is it singular?\", \"which nouns could match?\", \"check this column\" and \"compare this example\"",
+      "Practice them on a family member first"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Work with a parent or teacher nearby",
+      "Let the student read first",
+      "Wait ten seconds",
+      "Give the lightest hint that could help"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the form, hints used and what the student said at last in their own words",
+      "Do not touch their pencil"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Begin the next session with a like form and no hint",
+      "Compare the number of hints from first to last",
+      "Ask the student which one they can now give themselves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-heart-1",
+      "latin-and-classical-greek-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-030-11",
+   "name": "Letters Home From a Fort",
+   "summary": "Study a museum's or online collection of Roman writing tablets and write a two-paragraph Latin letter a soldier or relative could have sent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Find tablets from Vindolanda or another fort",
+      "Study a picture, a transcription and a translation",
+      "List who writes and what they want"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Find the greeting, such as \"suo salutem\", dates, food, clothing and people",
+      "Look up one place and one name in the notes"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use first-year Latin with at least four tenses, a pronoun and a passive",
+      "Ask for something, tell news and close with \"Vale\""
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a classmate translate your letter without help",
+      "Correct what they could not follow",
+      "Mark which details come from evidence and which you made up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 30,
+     "can_dos": [
+      "latin-and-classical-greek-30-hands-1",
+      "latin-and-classical-greek-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-040-6",
+   "name": "The Wolf Has Reasons",
+   "summary": "Read Phaedrus's fable of the wolf and the lamb in lightly glossed Latin and stage it so the grammar carries the threat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use a school edition",
+      "Mark participles, purpose clauses and quotations",
+      "Translate each speech into plain English"
+     ]
+    },
+    {
+     "name": "Listen for power",
+     "do": [
+      "List the excuses the wolf invents",
+      "Show how the lamb answers each",
+      "Explain what the last lines say about people who crush the innocent"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Read or act it in Latin with a partner",
+      "Change your voice at each new clause",
+      "Give the audience a one-page glossary"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain three forms that change the meaning",
+      "Say what Phaedrus thought about power, with a Latin phrase as proof",
+      "Name where a modern reader might disagree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 40,
+     "can_dos": [
+      "latin-and-classical-greek-40-hands-1",
+      "latin-and-classical-greek-40-head-1",
+      "latin-and-classical-greek-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-040-7",
+   "name": "Four Ways to Say \"When\"",
+   "summary": "Take apart ablative absolutes, participles, cum clauses and indirect statements in ten real sentences and rebuild each in simple Latin.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Choose ten lightly adapted sentences from Nepos, Caesar or Eutropius",
+      "Keep the source beside each"
+     ]
+    },
+    {
+     "name": "Unpack",
+     "do": [
+      "Mark the main verb first",
+      "For each participle, show time and voice",
+      "For each infinitive, find its accusative subject",
+      "Say why any subjunctive is there"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Turn \"urbe capta\" into \"postquam urbs capta est\"",
+      "Turn an indirect statement back into the speaker's own words",
+      "Explain what gets lost"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a teacher give you two new sentences",
+      "Unpack them aloud",
+      "Translate each in two honest ways"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 40,
+     "can_dos": [
+      "latin-and-classical-greek-40-head-1",
+      "latin-and-classical-greek-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-040-8",
+   "name": "Pliny Tells a Ghost Story",
+   "summary": "Read an adapted version of Pliny's haunted house letter and write a fair account of what he and his readers might have believed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use a glossed text of Letters 7.27",
+      "Follow the noise, the philosopher and the buried bones",
+      "List ten words that build fear"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Write what Pliny says he heard, what he says he believes and what he asks his friend",
+      "Quote the Latin for each"
+     ]
+    },
+    {
+     "name": "Think inside his world",
+     "do": [
+      "Find what burial meant to Romans",
+      "Explain why chains and an unburied body would matter",
+      "Avoid \"they were just superstitious\""
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write one page for a school magazine",
+      "Give his view, evidence and doubt",
+      "End with one question that you would send him in Latin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 40,
+     "can_dos": [
+      "latin-and-classical-greek-40-heart-1",
+      "latin-and-classical-greek-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-040-9",
+   "name": "Catch the Machine Misreading",
+   "summary": "Check one machine translation a week against easy authentic Latin or Greek and keep a casebook of exactly why it fails.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take four short passages with a trusted note or translation",
+      "Include an ablative absolute, a pronoun with an unclear owner and a word with several senses"
+     ]
+    },
+    {
+     "name": "Translate first",
+     "do": [
+      "Write your own",
+      "Then run the passage through a tool that a parent or teacher approves",
+      "Save its version and date"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Mark each error as form, sentence structure, word sense, left out or made up",
+      "Copy the Latin that proves it",
+      "Give credit where it reads better than you did"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put your three clearest cases on a page",
+      "Ask a teacher to challenge them",
+      "Write one rule for when a machine's smooth sentence should make you suspicious"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 40,
+     "can_dos": [
+      "latin-and-classical-greek-40-hands-2",
+      "latin-and-classical-greek-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-050-6",
+   "name": "Mark Six Beats in Ovid",
+   "summary": "Scan and record twenty lines of Ovid's Metamorphoses until the meter helps the meaning instead of drowning it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Mark long and short syllables, elision and the usual caesura",
+      "Note that the fifth foot is nearly always a dactyl and the last has two syllables"
+     ]
+    },
+    {
+     "name": "Scan",
+     "do": [
+      "Work from the end of each line backward and then from the front",
+      "Settle doubtful vowels in a dictionary",
+      "Compare five lines with a teacher's marks"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Find a slow line of spondees and a quick one of dactyls",
+      "Say what is happening in each and do not claim that every slow line is sad"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Read once by beat and once by sense",
+      "Keep the elisions",
+      "Have a listener follow the story from your voice and tell you where the beat took over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-head-1",
+      "latin-and-classical-greek-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-050-7",
+   "name": "Caesar Builds a Bridge",
+   "summary": "Read Caesar's description of his Rhine bridge with a commentary and build a model that follows only what the Latin says.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use Gallic War 4.17",
+      "Make a list of beams, slant, current and binding",
+      "Translate one clause at a time"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put a number from the Latin beside every part",
+      "Use a dotted line for anything Caesar does not make clear",
+      "Compare two scholars' drawings"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make a table model from sticks and string",
+      "Angle the upstream and downstream piles as the text says",
+      "Note where Latin and wood do not agree"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Point to three features of Caesar's style, such as third person, technical terms and ordered clauses",
+      "Say how a clear bridge also builds Caesar's fame"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-hands-1",
+      "latin-and-classical-greek-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-050-8",
+   "name": "Twelve Lines a Night",
+   "summary": "Read a complete short work or book at a steady number of lines a week and finish with your own summary and word list.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick Cicero's short letters, a tale from Ovid or a section of Xenophon's Anabasis",
+      "Check it has a commentary at your level",
+      "Set lines you can keep on a bad week"
+     ]
+    },
+    {
+     "name": "Keep the page",
+     "do": [
+      "Write date, line numbers, two new words, one hard form and one thought",
+      "Reread yesterday's lines before starting today's"
+     ]
+    },
+    {
+     "name": "Catch up wisely",
+     "do": [
+      "When you miss a day, do not double the next",
+      "Spend one session a week reading the whole week's lines without notes"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Write a one-page summary by section",
+      "Have a teacher open to any page",
+      "Read and explain five lines",
+      "Choose the next text while the habit is warm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-heart-1",
+      "latin-and-classical-greek-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-050-9",
+   "name": "Friends on the Page",
+   "summary": "Host an evening of three short Latin or Greek readings, each performed in the original and explained in one honest minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a joke or letter by Cicero, a few lines of Ovid and a passage of Xenophon or another author",
+      "Keep each under two minutes",
+      "Mark pauses and long syllables"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice in phrases, not single words",
+      "Use restored or church pronunciation consistently for Latin",
+      "Get a teacher to hear the hardest line"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Give listeners a page with text, translation and names",
+      "Read",
+      "Tell them one thing the translation cannot carry"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have each listener choose the line whose sound they remember",
+      "Look at why",
+      "Plan a regular time for your weekly lines to be heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-hands-2",
+      "latin-and-classical-greek-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-050-10",
+   "name": "Notes That Send Me Back",
+   "summary": "Use one page of authentic prose to prove that you can read with a commentary without letting its English do the reading.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a passage of about one hundred words from Caesar, Cicero's letters or Xenophon",
+      "Read it once with the notes closed"
+     ]
+    },
+    {
+     "name": "Ask three questions",
+     "do": [
+      "Write what you know from forms, what is uncertain and what a note must answer",
+      "Open the commentary only for those",
+      "Use the dictionary for no more than ten words"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Write the literal sense",
+      "Then a clean translation",
+      "Circle two notes you disagree with or need a grammar to understand"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a teacher cover your English",
+      "Explain the Latin or Greek and one style feature",
+      "Read it aloud with the right phrasing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 50,
+     "can_dos": [
+      "latin-and-classical-greek-50-hands-1",
+      "latin-and-classical-greek-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-060-6",
+   "name": "Pliny Under Falling Ash",
+   "summary": "Translate a set part of Pliny the Younger's Letter 6.16 word for word, then write what the grammar shows about his uncle and his own memory.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Translate",
+     "do": [
+      "Use sections 4 through 12",
+      "Account for every participle, infinitive and mood",
+      "Do not smooth away an awkward tense"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check two published translations only after yours",
+      "Mark where one adds courage or blame that the Latin leaves open"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Use one map and one short scholarly account",
+      "Note what Pliny saw and what he was told",
+      "Explain why Tacitus is the reader"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write 500 words on how the letter makes a scientist, commander and family member of the same man",
+      "Quote and explain three Latin phrases"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 60,
+     "can_dos": [
+      "latin-and-classical-greek-60-hands-1",
+      "latin-and-classical-greek-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-060-7",
+   "name": "Unseen Fridays",
+   "summary": "Read one new passage at sight every week with a clock, a short word list and a true record of your mistakes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Have a teacher choose 70 to 100 words from prose or verse and gloss the rare ones",
+      "Keep the author hidden until you finish"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Spend five minutes looking for verbs, clauses and names",
+      "Translate for twenty",
+      "Leave a clear bracket rather than an elegant guess"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Sort misses by vocabulary, form, clause or sense",
+      "Write why your best wrong answer looked possible",
+      "Accept the better reading"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Do one passage each from Caesar, Vergil, Pliny and an unfamiliar author every month",
+      "Reread the first month's work and show which kind of mistake shrank"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 60,
+     "can_dos": [
+      "latin-and-classical-greek-60-hands-1",
+      "latin-and-classical-greek-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-070-6",
+   "name": "Read the Small Print Below",
+   "summary": "Read one page of a critical edition with its apparatus and explain how four witnesses lead an editor to the printed text.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Decode",
+     "do": [
+      "Take a short poem of Catullus or part of a play",
+      "Read the preface, manuscript letters and Latin signs",
+      "Write what each abbreviation means"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw the relations the editor gives, marking what is lost",
+      "List four variants, their witnesses and whether each could have grown from a copying slip"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Use sense, meter, the author's habits and the rule that the harder reading can be better",
+      "Do not count votes from copies of the same lost book"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Choose or print an alternative at one place",
+      "Have a classicist argue for the editor",
+      "Write a small apparatus that is honest about doubt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 70,
+     "can_dos": [
+      "latin-and-classical-greek-70-head-1",
+      "latin-and-classical-greek-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-070-7",
+   "name": "Caesar for a Morning Commute",
+   "summary": "Compose 250 words of Latin prose about an ordinary modern morning in the style of Caesar or Cicero without inventing a word where an old one will do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Take a page of the model",
+      "Mark sentence length, connectives, word order and how it handles speech",
+      "Make a phrase list with exact places"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write the English as ideas, not word for word",
+      "Choose a Latin verb first",
+      "Explain a modern object by its use when no ancient noun fits"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test every phrase in a lexicon or searchable text",
+      "Mark gender, sequence of tenses, moods and prose rhythm",
+      "Replace three English-shaped sentences"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Read it aloud to an experienced Latinist",
+      "Get a mark for grammar, idiom and style",
+      "Rewrite the weakest period and keep both versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 70,
+     "can_dos": [
+      "latin-and-classical-greek-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-070-8",
+   "name": "Sappho Beside Catullus",
+   "summary": "Read Sappho 31 and Catullus 51 side by side and make a facing-page guide to what Catullus kept, changed and added.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read both",
+     "do": [
+      "Use a lexicon and a text with notes",
+      "Mark the Aeolic forms that need help",
+      "Translate each without looking at the other version"
+     ]
+    },
+    {
+     "name": "Trace the text",
+     "do": [
+      "Find who quoted Sappho's lines and where they break off",
+      "Mark the damaged or disputed words",
+      "Do not fill a gap silently"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put body, rival, voice and last stanza in four lines",
+      "Scan one stanza in each",
+      "Say what otium does at the end of Catullus's poem"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write a one-page introduction and facing translation",
+      "Have one reader of Greek and one of Latin mark any claim the original does not carry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 70,
+     "can_dos": [
+      "latin-and-classical-greek-70-hands-1",
+      "latin-and-classical-greek-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-070-9",
+   "name": "Aloud Around the Circle",
+   "summary": "Join or start a reading circle where each person prepares, reads and questions original lines for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the table",
+     "do": [
+      "Choose a complete manageable text, such as Plato's Crito or a book of Livy",
+      "Agree on lines, editions and a rule that no English is read as if it were your own"
+     ]
+    },
+    {
+     "name": "Take turns",
+     "do": [
+      "Have one person read aloud, one translate and one bring grammar and context",
+      "Let a newer reader choose the first section"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Prepare two real questions that a note cannot answer",
+      "Share a parallel passage",
+      "Bring food or arrange the call link when it is your week"
+     ]
+    },
+    {
+     "name": "Renew",
+     "do": [
+      "After eight meetings, ask who spoke, who stopped coming and what text comes next",
+      "Change one practice",
+      "Read the final page together in the original"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 70,
+     "can_dos": [
+      "latin-and-classical-greek-70-heart-1",
+      "latin-and-classical-greek-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-070-10",
+   "name": "Triage for Four Authors",
+   "summary": "Read four passages in distinct styles with a lexicon and defend your route through the hardest sentence in each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Have a teacher select Livy and Plato with Catullus and Homer, or four in one language",
+      "Keep each about twenty lines",
+      "Set no published translation in reach"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Mark clauses and forms first",
+      "Write only the lexicon words that change the sense",
+      "Name the feature that belongs to each author"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make four literal versions",
+      "Note where dialect, compression, irony or a long period caused trouble",
+      "Use a commentary to settle and cite two real problems"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Sit with a classicist for thirty minutes",
+      "Read any five lines aloud",
+      "Explain grammar and choice",
+      "Accept one better reading and mark the place that turned it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 70,
+     "can_dos": [
+      "latin-and-classical-greek-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-080-6",
+   "name": "One Argument, Two Generations",
+   "summary": "Write a research paper that follows one live debate about an author and adds a small argument from the original text.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the debate",
+     "do": [
+      "Choose a passage of Vergil, Livy, Euripides or another author",
+      "Read two standard studies and three newer ones",
+      "List the exact words each uses as proof"
+     ]
+    },
+    {
+     "name": "Read around it",
+     "do": [
+      "Check the original scene, a parallel in the same author and one in the genre",
+      "Mark evidence that every scholar passes over"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give a claim that could be wrong",
+      "Quote only the Latin or Greek that does work",
+      "Translate it yourself and cite edition, article and page fully"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Send it to a teacher and a peer with different views",
+      "Answer the better objection in the paper",
+      "Let the ending claim only what your passages support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 80,
+     "can_dos": [
+      "latin-and-classical-greek-80-head-1",
+      "latin-and-classical-greek-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-080-8",
+   "name": "Where Did the First Reader Laugh",
+   "summary": "Lead a public-friendly evening on a comic passage and recover how language, stage and custom can change the joke.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose twenty lines of Plautus or Aristophanes",
+      "Write literal, playable and explained versions",
+      "Name a sexual or cruel joke before you pick an audience"
+     ]
+    },
+    {
+     "name": "Set the scene",
+     "do": [
+      "Explain period, genre, meter and what we do not know about delivery",
+      "Find a scholar who disputes where the laugh falls"
+     ]
+    },
+    {
+     "name": "Read together",
+     "do": [
+      "Try two ways to say the line",
+      "Have volunteers move or pause",
+      "Ask how each changes who the joke is on"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask three people new to the language what they understood",
+      "Correct the note that failed",
+      "Publish the lines, source and choices for another reader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 80,
+     "can_dos": [
+      "latin-and-classical-greek-80-heart-1",
+      "latin-and-classical-greek-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-080-9",
+   "name": "An Anthology of the Edges",
+   "summary": "Put twelve short texts in time order to show how Latin or Greek literature changes when we include authors often left off the first list.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use three periods and four genres",
+      "Include a woman writer where texts survive, a provincial author and one work outside Rome or Athens",
+      "Keep original passages short"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Write a literal translation and grammar note for each",
+      "Check authorship and date",
+      "Mark a disputed fragment instead of making it a certainty"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Write headnotes that show form, audience and transmission",
+      "Compare two texts that would not be shelved together",
+      "Name one fact a student will need first"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have a teacher of literature and a student use it for two hours",
+      "Cut the note both skip",
+      "Publish your source editions and the choices you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 80,
+     "can_dos": [
+      "latin-and-classical-greek-80-head-1",
+      "latin-and-classical-greek-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-080-10",
+   "name": "Tutor the Unspoken Rule",
+   "summary": "Help one learner through four advanced passages by finding the rule they use without knowing it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Have them translate twenty lines aloud",
+      "Write what they do first, where they pause and what they claim to know",
+      "Do not correct for ten minutes"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Compare three mistakes",
+      "Test if vocabulary, form, clause or confidence causes them",
+      "Write one short exercise that would tell the difference"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use the target author, not made-up fragments alone",
+      "Ask what one ending rules out",
+      "Let the learner explain the next example"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give a fresh passage without help",
+      "Compare it with day one",
+      "Have the learner teach you their rule and choose the next text to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 80,
+     "can_dos": [
+      "latin-and-classical-greek-80-heart-1",
+      "latin-and-classical-greek-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-080-11",
+   "name": "An Unfamiliar Genre Exam",
+   "summary": "Sit a two-hour advanced reading exam in a genre you avoid and use the graded paper to plan your next year.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose satire, didactic verse, oratory or philosophy",
+      "Read one introduction and three marked passages",
+      "List vocabulary and syntax common to it"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Have a scholar choose two unseen texts, one for close translation and one for a short response",
+      "Use the lexicon as the rules allow",
+      "Keep all rough work"
+     ]
+    },
+    {
+     "name": "Grade",
+     "do": [
+      "Score forms, structure, sense, English and argument separately",
+      "Find where a brilliant guess hid a weak form"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Explain three errors orally",
+      "Set twelve weeks of texts from the hardest cause",
+      "Ask what level of work the paper now makes you ready to join"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 80,
+     "can_dos": [
+      "latin-and-classical-greek-80-hands-1",
+      "latin-and-classical-greek-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-6",
+   "name": "Why Flos Becomes Floris",
+   "summary": "Write a short historical grammar lesson that explains ten \"irregular\" Latin or Greek forms by sound change and older evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use pairs such as flos and floris, genus and generis, or Greek forms that show a lost digamma",
+      "Add an inscription or Homeric line where you can check it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Work through s between vowels, vowel weakening, contraction and compensatory length",
+      "Write the old form with an asterisk only when it is reconstructed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask if a rule truly covers an apparent exception",
+      "Compare two historical grammars",
+      "Show where analogy or uncertain date is a better answer"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have a student derive two new forms",
+      "Replace any rule you can recite but cannot support",
+      "Publish the examples with their sources and limits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-7",
+   "name": "Commentary on Thirty Lines",
+   "summary": "Make a teaching commentary on thirty lines that helps a reader stay in the Latin or Greek longer than your notes do.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a text with room for new help",
+      "Read whole work, editions, manuscripts and scholarship",
+      "Make your own literal translation without printing it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain a hard form, construction, name and important variant only where a second-year reader needs it",
+      "Add parallels by exact citation",
+      "Mark what remains disputed"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Watch three readers use it",
+      "Count when they translate from your note instead of the text",
+      "Cut that note and add the missing question"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an editor and an experienced teacher check each citation",
+      "Send a corrected edition to the readers with your decision on their two best objections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-hands-1",
+      "latin-and-classical-greek-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-8",
+   "name": "Room for the First Question",
+   "summary": "Teach a four-week class on one ancient text in which first-time readers of its world and stronger language students can both make a real contribution.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose fifty lines or one short prose work",
+      "Set grammar, meaning and context goals",
+      "Invite one non-Greek or non-Roman connection supported by a source"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let pairs hold different knowledge, such as syntax and local history",
+      "Ask beginners a question whose answer changes a translation",
+      "Keep every person's language or accent welcome"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Collect one annotated line and one question each week",
+      "Adapt the next session to the evidence",
+      "Bring a quiet person's reading into the group with permission"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have the class publish a reading, a map, a comic or an oral performance with sources",
+      "Compare first and last interpretations",
+      "Ask who still could not enter the room and change next term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-hands-1",
+      "latin-and-classical-greek-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-9",
+   "name": "Put the Greek on Screen",
+   "summary": "Present original classical research to a graduate seminar or conference so that every listener can test your reading.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Make a claim about one passage, inscription or reception",
+      "Check it against at least two current approaches and the best edition you can use"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put the original, a literal translation and only one argument on each slide",
+      "Make a handout with full sources",
+      "Avoid a famous line that proves something else"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give it to a linguist, a historian and a person in another field",
+      "Let them interrupt at a leap",
+      "Learn to answer without racing past the text"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Present",
+      "Write the strongest question word for word",
+      "Send the final paper with one passage or claim changed",
+      "Share your handout where rights allow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-hands-2",
+      "latin-and-classical-greek-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-10",
+   "name": "Fresh Texts, Both Shelves",
+   "summary": "Read a hundred fresh lines or their prose equal in both Latin and Greek and defend them before two experts, with no published translation used.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Have the experts choose four unseen passages in styles you did not prepare",
+      "Give each a clear source later",
+      "Use a lexicon only after your first run"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Write a literal version, two linguistic notes and one matter of genre in each",
+      "Mark where the dialect or meter matters"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check forms in a grammar, then the lexicon and commentary",
+      "Do not change your first record",
+      "Explain a mistake that made sense in context"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Read parts aloud",
+      "Answer both a grammar expert and a literary scholar",
+      "List the texts to revisit from their questions, not from your pride"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-090-11",
+   "name": "Greek and Latin Have More Neighbors",
+   "summary": "Build a small exhibition that follows one text, word or idea through an Arabic, North African, Black, Indigenous or other tradition it met.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose with care",
+     "do": [
+      "Work with a library, scholar or community institution connected to the tradition",
+      "Use a real encounter, not a loose resemblance",
+      "Agree on credit"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare the classical passage with an image, translation, name or later reply",
+      "Have someone who knows the other language check your words"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Write labels that show exchange, loss, argument and power",
+      "Do not let the ancient text become the only center",
+      "Include one voice living descendants chose"
+     ]
+    },
+    {
+     "name": "Welcome",
+     "do": [
+      "Test it with three visitors from outside classics",
+      "Ask which story surprised them and where they felt told instead of invited",
+      "Revise the first panel and make a reading guide in plain language"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 90,
+     "can_dos": [
+      "latin-and-classical-greek-90-heart-1",
+      "latin-and-classical-greek-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-6",
+   "name": "Three Versions of a Hard Speech",
+   "summary": "Judge a machine, a student and a published translation of a difficult speech against the original and return a report each maker can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take twenty dense lines of Thucydides, Tacitus, Aeschylus or another major author",
+      "Read them at sight and write your own literal version first"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Trace verb, clause, particles, imagery and ambiguity in each",
+      "Mark mistake, choice, invention and rhythm",
+      "Quote the original at every charge"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Praise one success exactly",
+      "Show the student a route back to the grammar",
+      "Tell the machine user what fluent error to distrust",
+      "Explain what a published translator gave up"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have another classicist translate only the contested places",
+      "Change your verdict where the evidence does not hold",
+      "Publish a checking method and three examples"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-head-2",
+      "latin-and-classical-greek-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-7",
+   "name": "Edition a Class Will Keep",
+   "summary": "Complete an original translation, commentary or small critical edition at thesis depth that a teacher or scholar chooses to use again.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Compare current editions and ask two real readers what stops them",
+      "Define what your passage and approach add",
+      "Check rights and institutional rules"
+     ]
+    },
+    {
+     "name": "Work from the base",
+     "do": [
+      "Inspect manuscripts, images or standard editions",
+      "Make a style, variant and note rule before fifty lines",
+      "Keep uncertain readings visible"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Use it in a course or reading group",
+      "Watch where a reader leaves the original too soon",
+      "Have a specialist review the editorial decisions"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Finish with bibliography, permissions and an accessible open form where possible",
+      "Obtain one written adoption or research use",
+      "Publish an error route and a dated correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-hands-1",
+      "latin-and-classical-greek-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-8",
+   "name": "From Six Readers to Sixteen",
+   "summary": "Lead a Latin or Greek program for two years and grow the number of people reading, finishing and coming back.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Count applicants, starters, finishers and next-level readers",
+      "Interview those who left",
+      "Examine cost, hour, placement, books and who is asked first"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Pair a no-fee first reading with a course, tutor time and a place where students hear the language",
+      "Train two people to lead",
+      "Set a real reading outcome"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Let each student choose a text from an often missed region or voice once a term",
+      "Count participation, not just honor-roll success"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare return and reading skill after one and two years",
+      "Give the budget and curriculum to the next leader",
+      "Write which people you did not reach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-hands-2",
+      "latin-and-classical-greek-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-9",
+   "name": "The Closed Lexicon Seminar",
+   "summary": "Lead a high-level sight-reading and translation seminar in both languages with a lexicon only for words too rare to infer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have a colleague choose ten short passages you have not read, from major authors in both languages and varied forms",
+      "Set a rare-word rule before reading"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Do five in front of peers",
+      "Name the governing verb, structure, dialect and uncertainty as you translate",
+      "Stop where the Greek or Latin does not decide"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Let each participant defend one version",
+      "Use exact evidence to correct a machine or published error",
+      "Save the best open reading"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Ask an outside classicist to choose the last pair and score you and the seminar",
+      "Write a reading plan from shared failures and lead its first month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-hands-3",
+      "latin-and-classical-greek-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-10",
+   "name": "Place the Work in Today's Fight",
+   "summary": "Write a proposal for original research or teaching that names a present classical debate, two objections and the contribution you can truly make.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Read current work in language, history, archaeology, reception or teaching",
+      "Write three positions and their evidence without flattening them"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Use an original passage, object or learner result",
+      "Explain what your work can show, not just that the topic is neglected",
+      "Ask a scholar whose view differs"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Set a language, data or class method, ethics and access needs, schedule and publication form",
+      "List what finding would change your claim"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present it to a department, reading group or funder",
+      "Respond to the best objection in the text",
+      "Launch the first real piece and share a full reference list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-head-1",
+      "latin-and-classical-greek-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-latin-and-classical-greek-100-11",
+   "name": "Open Commentary Workshop",
+   "summary": "Mentor a new classicist and a new teacher through one short public commentary that credits both and stays open to correction.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find twenty to forty lines with an unmet teaching need",
+      "Ask each mentee what knowledge they bring",
+      "Agree on names, rights, pay or course credit and final decisions"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Meet every two weeks over translation, text, linguistic and social notes",
+      "Let one lead research and one lead the reader test",
+      "Give direct questions before answers"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Use it with people from different schools and language backgrounds",
+      "Count the unclear notes",
+      "Have both mentees teach one section and revise after listening"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Ask one scholar and one ordinary reader to review",
+      "Name every contributor and disputed place",
+      "Pass the editing record to both mentees for their next text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "latin-and-classical-greek",
+     "rung": 100,
+     "can_dos": [
+      "latin-and-classical-greek-100-heart-1",
+      "latin-and-classical-greek-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

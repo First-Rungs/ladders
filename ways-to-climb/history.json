@@ -1,0 +1,850 @@
+{
+ "ladder": "history",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-history-000-4",
+   "name": "What Was This For",
+   "summary": "The learner guesses what an old object did, then finds out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and guess",
+     "do": [
+      "With a grown-up, borrow one old thing with no blades, paint, glass, batteries or small loose parts",
+      "With the grown-up, look for handles, wear and moving parts that won't pinch"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn the real use",
+      "Name what we use today"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 0,
+     "can_dos": [
+      "history-00-hands-2",
+      "history-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-000-5",
+   "name": "One Question for the Past",
+   "summary": "The learner and a parent visit an older person the family knows well, and the learner asks about one ordinary day long ago.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think and listen",
+     "do": [
+      "Choose a question about food, school or play",
+      "With a parent beside you, ask it and look at them",
+      "Let them finish"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a picture of that day",
+      "Show it to them with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 0,
+     "can_dos": [
+      "history-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-000-3",
+   "name": "My Life in Order",
+   "summary": "The learner picks three moments from their own life, such as being a baby, learning to walk and starting school, finds a photo or draws each one, and lines them up from first to last on a strip to hang on the wall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the moments",
+     "do": [
+      "Look at baby photos and family pictures with a grown-up",
+      "Choose three moments from your life that you like"
+     ]
+    },
+    {
+     "name": "Make the strip",
+     "do": [
+      "Find a photo or draw a picture of each moment",
+      "Glue them on a long strip of paper from first to last with an arrow along the bottom"
+     ]
+    },
+    {
+     "name": "Tell it in order",
+     "do": [
+      "Mix the pictures up and put them back in order by yourself",
+      "Tell a grown-up what happened first, next and last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 0,
+     "can_dos": [
+      "history-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-010-1",
+   "name": "True Story or Made Up",
+   "summary": "The learner reads two library books about the same time in the past, one a made-up story set then and one a true account. The learner makes a clue chart of how to tell them apart and explains it to the family.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the two books",
+     "do": [
+      "Choose a time in the past you are curious about",
+      "Ask a librarian for one story book set then and one true book about it"
+     ]
+    },
+    {
+     "name": "Read and hunt for clues",
+     "do": [
+      "Read both books and mark pages with sticky notes where you spot a clue",
+      "Look for things like talking animals or invented thoughts, and for dates, real photos and notes on where facts came from"
+     ]
+    },
+    {
+     "name": "Show how you can tell",
+     "do": [
+      "Make a two-column chart of clues for 'made up' and 'true'",
+      "Read the family one page from each book and ask them to guess which is which",
+      "Explain the clues that give it away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 10,
+     "can_dos": [
+      "history-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-020-1",
+   "name": "The Great Source Sort",
+   "summary": "In one afternoon the learner sorts a stack of a dozen sources about the family or the town into primary (made at the time, by people who were there) and secondary (made later, about it). Any the learner cannot decide go in a 'don't know yet' pile with a note on what would settle it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the stack",
+     "do": [
+      "Gather about twelve sources, like an old letter, a postcard, a newspaper page, a library history book, a family photo and a school report",
+      "Include two or three that are tricky to sort"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort them",
+     "do": [
+      "Put each source in a primary pile, a secondary pile or a 'don't know yet' pile",
+      "Write one line on each saying why it went in that pile"
+     ]
+    },
+    {
+     "name": "Explain the piles",
+     "do": [
+      "Show a parent the piles and explain the difference between primary and secondary",
+      "For each 'don't know yet' source, say what you would need to find out to decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 20,
+     "can_dos": [
+      "history-20-head-1",
+      "history-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-020-2",
+   "name": "Read an Old Photo",
+   "summary": "The learner learns to read old photos the way historians do: first list only what is in them, then say what they think the photo shows, then what they still want to know. It ends with five photo study cards and one read out loud to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three steps",
+     "do": [
+      "Pick five old photos from the family or from a library local history collection",
+      "Make a card for each with three boxes: what I see, what I think it shows, what I still want to know"
+     ]
+    },
+    {
+     "name": "Fill the cards",
+     "do": [
+      "In the first box, list only things you can point to in the photo",
+      "In the second box, write what you think is going on and which detail made you think so",
+      "In the third box, write questions and 'the photo doesn't tell us' where it does not"
+     ]
+    },
+    {
+     "name": "Read one aloud",
+     "do": [
+      "Pick your best card and walk the family through all three steps with the photo",
+      "Ask the family if anyone can answer one of your questions, and note who could check it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 20,
+     "can_dos": [
+      "history-20-hands-1",
+      "history-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-000-6",
+   "name": "Stand Where the Old Photo Stood",
+   "summary": "Take a copy of an old photo of your town to the same spot, then tell your grown-up what is from then and what is from now.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the photo",
+     "do": [
+      "Get an old street picture from the library or a relative",
+      "Print it large",
+      "Pick a spot with a sidewalk to stand on"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look close",
+     "do": [
+      "Point to the cars or wagons",
+      "Find the clothes, signs and lamps",
+      "Guess old or new for each"
+     ]
+    },
+    {
+     "name": "Match it",
+     "do": [
+      "Stay well back from the curb with your grown-up beside you and hold the picture up",
+      "Find one thing still there",
+      "Find one thing that is gone"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Say \"this is long ago because\" and point to two clues",
+      "Draw the street as it looks today to keep with the photo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 0,
+     "can_dos": [
+      "history-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-6",
+   "name": "Where My Question Sits",
+   "summary": "Draw the scholarly conversation around your research question on one sheet and defend the empty chair you plan to fill.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Trace the chain",
+     "do": [
+      "Start with the newest book on your topic",
+      "Follow its footnotes back",
+      "Stop when the same ten titles keep returning"
+     ]
+    },
+    {
+     "name": "Map it",
+     "do": [
+      "Group works by the argument they make, not by date",
+      "Draw arrows for who answers whom",
+      "Mark the sources each group relied on"
+     ]
+    },
+    {
+     "name": "State your addition",
+     "do": [
+      "Finish \"Historians have shown, but have not explained\"",
+      "Name whether you add a source, a place, a group or a new reading"
+     ]
+    },
+    {
+     "name": "Face a reader",
+     "do": [
+      "Have a faculty member or qualified teacher name a work you missed",
+      "Read it",
+      "Rewrite your claim so it still stands or narrow it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-7",
+   "name": "Memory Meets the Ledger",
+   "summary": "Test one Federal Writers' Project narrative of former slavery from the 1930s against census, court or plantation records and write what each can prove.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read around it",
+     "do": [
+      "Note the speaker's age then and now",
+      "Find who the interviewer was",
+      "Ask what a person might not say to that visitor in that decade"
+     ]
+    },
+    {
+     "name": "List claims",
+     "do": [
+      "Pull out ten statements",
+      "Sort them into feelings, routines, names, dates and events"
+     ]
+    },
+    {
+     "name": "Test them",
+     "do": [
+      "Search for documents on the checkable ones",
+      "Mark each supported, contradicted or beyond the record",
+      "Remember that the document's author had motives too"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Argue in five pages what memory kept that no ledger did",
+      "Name one thing it reshaped",
+      "Have your adviser challenge your fairest paragraph"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-8",
+   "name": "Thirty Pages From Primary Sources",
+   "summary": "Research and write a thesis of about thirty pages with your own argument, full notes and an answer to its strongest critic.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the frame",
+     "do": [
+      "Write a two-page prospectus with question, sources and chapter plan",
+      "Get it approved",
+      "Book archive or database time early"
+     ]
+    },
+    {
+     "name": "Build evidence",
+     "do": [
+      "Take notes that separate quotation, paraphrase and your own thought",
+      "Record the full citation on every note"
+     ]
+    },
+    {
+     "name": "Draft and attack",
+     "do": [
+      "Write the argument before the background",
+      "Add a section giving the best objection in terms its holder would accept",
+      "Change the thesis if you cannot answer it"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Check every note against its source",
+      "Print it in Chicago notes style",
+      "Have faculty or another qualified reader judge it in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-hands-1",
+      "history-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-9",
+   "name": "Twenty Footnotes, No Mercy",
+   "summary": "Audit twenty citations in a classmate's or society newsletter's draft and trace each one to the original before it is published.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Get the author's permission and the draft",
+      "Choose twenty notes, with every surprising quotation included"
+     ]
+    },
+    {
+     "name": "Chase each one",
+     "do": [
+      "Open the original edition, archive scan or article",
+      "Compare wording, date and page",
+      "Look for dropped words and ellipses that flip the meaning"
+     ]
+    },
+    {
+     "name": "Sort the faults",
+     "do": [
+      "Label each correct, altered, misattributed, secondhand or not found",
+      "Search the catalog of the named archive or journal before calling one invented"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Write a table with the exact fix for each",
+      "Walk the author through the worst three kindly",
+      "Show a mentor one trail from web page back to source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-10",
+   "name": "The Backstory at the Library",
+   "summary": "Give a fifteen-minute public talk on the history behind a question your town is arguing about now, laying out several views fairly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose with care",
+     "do": [
+      "Pick something live, such as a street name, a dam or a school boundary",
+      "Arrange the date with a parent and a library or historical society"
+     ]
+    },
+    {
+     "name": "Gather evidence",
+     "do": [
+      "Find two newspapers that disagreed, one official record and one voice usually left out",
+      "Date and source each slide"
+     ]
+    },
+    {
+     "name": "Balance it",
+     "do": [
+      "Write each side's case so a supporter would nod",
+      "Mark what records settle and what is a value choice"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Speak from notes, not a script",
+      "Take three questions",
+      "Ask listeners from two sides whether you were fair and write down what they say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-080-11",
+   "name": "Evidence Against Me Notebook",
+   "summary": "Keep a season's notebook of every source that cuts against your argument, and change your conclusion in writing at least once.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start honestly",
+     "do": [
+      "Write today's conclusion in two sentences",
+      "Write what evidence would make you drop it"
+     ]
+    },
+    {
+     "name": "Log weekly",
+     "do": [
+      "Enter at least one source that does not fit",
+      "Quote it exactly",
+      "Rate the harm to your claim from small to fatal"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Choose to answer, qualify, narrow or abandon",
+      "Date the new wording and keep the old one visible"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Add a paragraph to your paper that says \"I first argued\" and why you moved",
+      "Have an adviser compare the first and last versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 80,
+     "can_dos": [
+      "history-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-6",
+   "name": "Defense With the Weakest Link First",
+   "summary": "Prepare and sit an oral defense in which you name your work's weakest evidence before the examiners do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the soft spots",
+     "do": [
+      "List your five thinnest inferences",
+      "Note the silent archives",
+      "Write what a rival school would say of each"
+     ]
+    },
+    {
+     "name": "Rehearse hard",
+     "do": [
+      "Hold two mock defenses with historians outside your topic",
+      "Answer in under two minutes",
+      "Practice saying \"the sources cannot settle that\""
+     ]
+    },
+    {
+     "name": "Know the field",
+     "do": [
+      "Be ready to place your work against its three major interpretations",
+      "Name where the whole field's evidence is poor"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Defend before a committee or a panel of qualified historians",
+      "Record each question",
+      "Write the revisions they require and finish them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-7",
+   "name": "Referee Report, Two Pages",
+   "summary": "Write a referee-style report on an article, a museum label and an AI-drafted history that shows exactly where each one fails.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read as a judge",
+     "do": [
+      "State each work's claim in one sentence",
+      "List its sources",
+      "Check the five citations that carry the most weight"
+     ]
+    },
+    {
+     "name": "Find the break",
+     "do": [
+      "Mark leaps from source to conclusion, missing voices and evidence used out of date order",
+      "Give page or line for each"
+     ]
+    },
+    {
+     "name": "Be fair",
+     "do": [
+      "Say what is worth keeping",
+      "Separate fatal faults from fixable ones",
+      "Disclose any interest you have in the topic"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Write accept, revise or reject with numbered reasons",
+      "Have an experienced editor or scholar tell you if an author could act on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-head-2",
+      "history-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-8",
+   "name": "The Record Series Nobody Cited",
+   "summary": "Build an original study at master's-thesis depth on a body of records that earlier historians have left out.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Search guides and accession lists for unprocessed or uncited series",
+      "Ask archivists what sits unused and why",
+      "Confirm access and any privacy limits"
+     ]
+    },
+    {
+     "name": "Sample first",
+     "do": [
+      "Read one box in twenty",
+      "Test whether the records can answer your question",
+      "Note who made them and what they had reason to hide"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write chapters that move by claim, not by box",
+      "Set new evidence beside the standard account",
+      "Show where it bends and where it breaks"
+     ]
+    },
+    {
+     "name": "Get accepted",
+     "do": [
+      "Submit it to a committee or a peer-reviewed journal",
+      "Answer each reader's report point by point",
+      "Deposit your data and finding notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-9",
+   "name": "Letters With Full Apparatus",
+   "summary": "Lead a small team that edits a set of historical letters to a published standard, from proposal to public release.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Write the scope, partners, rights, budget and dates",
+      "Get the holding institution's written permission",
+      "Choose one accountable lead for each stage"
+     ]
+    },
+    {
+     "name": "Set the policy",
+     "do": [
+      "Write rules for spelling, deletions, gaps and dates",
+      "Test them on five letters",
+      "Have two people transcribe each letter and compare"
+     ]
+    },
+    {
+     "name": "Annotate",
+     "do": [
+      "Identify people, places and allusions with sources",
+      "Leave unknowns marked \"not identified\"",
+      "Write an introduction on how the letters survived"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Proof against the originals, not the typescript",
+      "Hold a partner sign-off",
+      "Publish with a named editor, a policy page and a route for corrections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-10",
+   "name": "What the Evidence Settles",
+   "summary": "Give a public lecture on a painful past to people who disagree, with a handout dividing what is settled from what is open.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare the split",
+     "do": [
+      "List claims as established, probable, disputed or unknown",
+      "Attach the best source to each",
+      "Drop adjectives that do the arguing for you"
+     ]
+    },
+    {
+     "name": "Listen first",
+     "do": [
+      "With the host, meet two groups who remember it differently",
+      "Ask what each expects you to dodge",
+      "Put those points in the talk"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Name victims and numbers with their sources",
+      "Explain ranges where totals vary",
+      "Take questions from both sides without softening a finding"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the host and one critic from each group where you bent",
+      "Compare that with the recording",
+      "Correct the handout in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-history-100-11",
+   "name": "Corrections Issued Under My Name",
+   "summary": "Keep a public corrections page and a yearly audit of your own published history, including how you used AI tools.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the standard",
+     "do": [
+      "Read the American Historical Association's statement on professional conduct",
+      "Write your own rules for credit, quotation and AI use"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Choose one published piece each year",
+      "Recheck ten quotations and ten facts at the source",
+      "Log every slip, however small"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Post the error, the fix and the date",
+      "Tell the editor when it appeared in print",
+      "Thank whoever found it by name if they agree"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Show a junior historian one real mistake and how it got through",
+      "Have them audit two pages of yours and report back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "history",
+     "rung": 100,
+     "can_dos": [
+      "history-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

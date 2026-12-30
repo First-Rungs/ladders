@@ -1,0 +1,2171 @@
+{
+ "ladder": "guitar",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-guitar-000-2",
+   "name": "Strum the Open Strings",
+   "summary": "The learner spends a few minutes a day strumming an open-tuned or plain guitar to a beat, with no left hand at all.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hold it well",
+     "do": [
+      "Sit with the guitar flat against you",
+      "Rest your arm over the top edge"
+     ]
+    },
+    {
+     "name": "Strum to the beat",
+     "do": [
+      "Strum down four times while counting",
+      "Try loud, soft, slow and quick"
+     ]
+    },
+    {
+     "name": "Join a song",
+     "do": [
+      "Mute the strings with a flat hand and strum along",
+      "Keep going until the song ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-000-3",
+   "name": "Guitar Parts Scavenger Hunt",
+   "summary": "The learner learns the names of the parts of a guitar and what each one does, then gives a tour of the instrument.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and touch",
+     "do": [
+      "Find the body, neck, head, strings and sound hole or pickups",
+      "Turn one tuning peg a tiny bit with a grown-up and turn it back"
+     ]
+    },
+    {
+     "name": "Label it",
+     "do": [
+      "Draw a guitar",
+      "Label at least six parts"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Show someone each part",
+      "Say what would happen without it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-000-4",
+   "name": "See Guitars Up Close",
+   "summary": "The family visits a music shop, a library that lends instruments or a friend's collection, and the learner finds a size that fits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose where to go",
+     "do": [
+      "Ask who has guitars you may see",
+      "Check when to visit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try sizes",
+     "do": [
+      "Sit with a small and a larger guitar, asking first",
+      "See which lets your arm bend comfortably"
+     ]
+    },
+    {
+     "name": "Remember it",
+     "do": [
+      "Draw the one that fit best",
+      "Write its size"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-000-5",
+   "name": "Family Campfire Song Leader",
+   "summary": "The learner chooses a song everyone knows and leads it with a steady pat or strum, so that everyone joins in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the song",
+     "do": [
+      "Pick one with a chorus that repeats",
+      "Practice the first note"
+     ]
+    },
+    {
+     "name": "Keep the beat",
+     "do": [
+      "Pat or strum without speeding up",
+      "Show a clear stop sign with your hand"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Sit with a grown-up, well back from any fire, and count everyone in",
+      "Let someone else choose the second song"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-010-1",
+   "name": "Two Chord Song",
+   "summary": "The learner learns two easy chords and changes between them in time to play a whole song.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the shapes",
+     "do": [
+      "Press each chord close to the fret",
+      "Pluck each string and fix any buzz"
+     ]
+    },
+    {
+     "name": "Practice the switch",
+     "do": [
+      "Change back and forth ten times slowly",
+      "Keep strumming even when a finger is late"
+     ]
+    },
+    {
+     "name": "Play the song",
+     "do": [
+      "Sing or hum along",
+      "Play it for the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-hands-3"
+     ]
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-hands-2",
+      "guitar-chords-2-hands-3"
+     ]
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-010-2",
+   "name": "Fingertips and Five Minutes",
+   "summary": "The learner plays a little every day for three weeks so that fingers toughen up and chord changes stop feeling impossible.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set a time",
+     "do": [
+      "Tie practice to something you already do daily",
+      "Keep the guitar where you can see it"
+     ]
+    },
+    {
+     "name": "Practice short",
+     "do": [
+      "Do one minute of chord switches, then a tune",
+      "Stop if fingertips really hurt"
+     ]
+    },
+    {
+     "name": "Count the change",
+     "do": [
+      "Count clean switches in one minute on day one",
+      "Count again on the last day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-010-4",
+   "name": "First Melody on One String",
+   "summary": "The learner picks out a tune they can sing, using only one string, and writes it down in their own way.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it by ear",
+     "do": [
+      "Sing the first note and hunt for it",
+      "Add one note at a time"
+     ]
+    },
+    {
+     "name": "Write it down",
+     "do": [
+      "Use fret numbers in a row",
+      "Mark the long notes"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Give your page to someone else",
+      "See if they can play it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-010-5",
+   "name": "Open Mic Night at Home",
+   "summary": "The learner hosts a small evening where anyone in the family can perform, and plays one song themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lineup",
+     "do": [
+      "Invite everyone to sing, tell a joke or play",
+      "Write the order"
+     ]
+    },
+    {
+     "name": "Rehearse yours",
+     "do": [
+      "Play your song standing or sitting the way you will that night",
+      "Practice your hello"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Introduce each act",
+      "Lead the clapping and play your song last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-020-1",
+   "name": "Four Chords, Three Songs",
+   "summary": "The learner learns four open chords and uses them to play three songs with different strumming patterns.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Smooth the chords",
+     "do": [
+      "Practice each pair of chords",
+      "Fix the slowest change first"
+     ]
+    },
+    {
+     "name": "Give each song a strum",
+     "do": [
+      "Tap the pattern on your knee",
+      "Play it on muted strings, then on chords"
+     ]
+    },
+    {
+     "name": "Make a set",
+     "do": [
+      "Play all three in a row",
+      "Ask which one people want again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-hands-2",
+      "guitar-chords-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-020-2",
+   "name": "Read Six Notes a Week",
+   "summary": "The learner learns to read notes on the staff in first position, adding a few each week and playing a short line each day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with one string",
+     "do": [
+      "Learn the first three notes on the thinnest string",
+      "Say them as you play"
+     ]
+    },
+    {
+     "name": "Add a string",
+     "do": [
+      "Add new notes only when the old ones are quick",
+      "Mix them in a short line"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Play a line you've never seen",
+      "Count how many notes needed a second look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-020-3",
+   "name": "Change a String With Help",
+   "summary": "The learner changes one guitar string with a grown-up beside them and learns to keep the instrument in good shape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Put on eye protection and loosen the old string fully",
+      "Lay out the new string and cutters"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Remove the old string and thread the new one",
+      "Let the grown-up trim the sharp end"
+     ]
+    },
+    {
+     "name": "Tune and tidy",
+     "do": [
+      "Bring it up to pitch slowly",
+      "Put the old string straight in the trash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-020-4",
+   "name": "Play for the Little Ones",
+   "summary": "The learner learns three action songs and leads them for a group of younger children with an adult in charge there.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the songs",
+     "do": [
+      "Choose songs with movements",
+      "Check the chords are easy for you"
+     ]
+    },
+    {
+     "name": "Practice leading",
+     "do": [
+      "Sing the first line loudly while strumming",
+      "Practice stopping on a freeze"
+     ]
+    },
+    {
+     "name": "Lead the group",
+     "do": [
+      "Go with a parent",
+      "Let the children choose fast or slow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-020-5",
+   "name": "Listen Live and Steal a Strum",
+   "summary": "The family hears a guitarist play live, and the learner comes home with one strumming idea to try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the music",
+     "do": [
+      "Look for a free concert, market or library performance",
+      "Go early for a seat with a clear view, away from any speakers, and move back if it is loud"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch the strumming hand",
+     "do": [
+      "Notice when it moves without hitting the strings",
+      "Tap the pattern on your leg"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Work the pattern out at home",
+      "Use it in a song you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-030-1",
+   "name": "Barre Chord Breakthrough",
+   "summary": "The learner builds up to a clean barre chord and learns how one shape becomes many chords.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start small",
+     "do": [
+      "Press two strings with one finger, then three",
+      "Stop before the hand cramps"
+     ]
+    },
+    {
+     "name": "Build the shape",
+     "do": [
+      "Form the full chord and check each string",
+      "Roll the finger to clear a dull one"
+     ]
+    },
+    {
+     "name": "Move it",
+     "do": [
+      "Slide the shape to three places",
+      "Use one of them in a real song"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-head-1",
+      "guitar-chords-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-030-2",
+   "name": "Fingerpicked Piece",
+   "summary": "The learner learns a short fingerpicked piece with the thumb keeping the bass and the fingers playing the tune.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Train the thumb",
+     "do": [
+      "Play the bass alone until it runs by itself",
+      "Add one finger"
+     ]
+    },
+    {
+     "name": "Add the melody",
+     "do": [
+      "Learn two measures at a time",
+      "Make the tune louder than the rest"
+     ]
+    },
+    {
+     "name": "Perform it",
+     "do": [
+      "Play it from memory",
+      "Ask a listener to hum the tune back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-030-3",
+   "name": "Song in a New Key",
+   "summary": "The learner moves a song to a key that fits a singer's voice and shows they know why the chords change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the voice",
+     "do": [
+      "Ask the singer for the highest note that feels easy",
+      "Compare it with the song"
+     ]
+    },
+    {
+     "name": "Move the chords",
+     "do": [
+      "Shift every chord by the same distance",
+      "Write the new chart"
+     ]
+    },
+    {
+     "name": "Try it both ways",
+     "do": [
+      "Play with and without a capo",
+      "Let the singer choose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "range-diction-and-a-first-song",
+     "can_dos": [
+      "singing-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-030-4",
+   "name": "Duo With a Friend",
+   "summary": "Two players arrange a song with one on chords and one on melody, and swap roles for the second verse.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Divide the song",
+     "do": [
+      "Choose who starts on which part",
+      "Agree on the tempo"
+     ]
+    },
+    {
+     "name": "Rehearse the swap",
+     "do": [
+      "Practice the switch until there's no gap",
+      "Use a nod as the signal"
+     ]
+    },
+    {
+     "name": "Play it out",
+     "do": [
+      "Perform for both families",
+      "Record it to hear the balance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-030-5",
+   "name": "Songs for a Care Home Visit",
+   "summary": "The learner prepares older songs that residents may know and plays a short visit arranged with the staff.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask the activity staff about time, songs and rules",
+      "Go with a parent"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Learn the songs",
+     "do": [
+      "Choose four well-known older tunes",
+      "Write the words in large print"
+     ]
+    },
+    {
+     "name": "Play and listen",
+     "do": [
+      "Invite people to sing",
+      "Ask someone about a song they remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-1",
+   "name": "Five Positions, One Scale",
+   "summary": "The student learns one scale all the way up the neck and links the positions without a gap.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn a position a week",
+     "do": [
+      "Say the notes, not just the frets",
+      "Play it in thirds as well as in order"
+     ]
+    },
+    {
+     "name": "Link two at a time",
+     "do": [
+      "Slide between neighbors on a different string each day",
+      "Keep the beat steady"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Improvise for one minute over a backing chord",
+      "Stay out of the first position"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-2",
+   "name": "Work Out a Solo by Ear",
+   "summary": "The student learns a recorded solo by listening alone and writes it down accurately enough for another player.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and slow it",
+     "do": [
+      "Pick a solo under a minute",
+      "Learn it one phrase at a time"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Put it in tab or notation with the rhythms",
+      "Check bends and slides"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Play along at full speed",
+      "Give the page to another player to test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-3",
+   "name": "Band Practice Leader",
+   "summary": "The student gets a small group together, runs weekly rehearsals and prepares a short set.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Form the group",
+     "do": [
+      "Find players and a place with a parent's agreement",
+      "Choose five songs"
+     ]
+    },
+    {
+     "name": "Run rehearsals",
+     "do": [
+      "Send the plan the day before",
+      "Keep the volume down, wear earplugs around drums or amps, and fix one thing in each song before moving on"
+     ]
+    },
+    {
+     "name": "Play the set",
+     "do": [
+      "Set up and sound-check yourselves",
+      "Perform for an invited crowd"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-4",
+   "name": "Accompany the School Show",
+   "summary": "The student plays guitar for a school or community show and learns to follow a director.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Join up",
+     "do": [
+      "Offer to play to the person in charge, with a parent along to meet them if the show isn't at your school",
+      "Get the music and the schedule"
+     ]
+    },
+    {
+     "name": "Prepare the book",
+     "do": [
+      "Mark cues and cuts",
+      "Practice the fast changes first"
+     ]
+    },
+    {
+     "name": "Serve the show",
+     "do": [
+      "Be ready before every cue",
+      "Keep your part under the singers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-5",
+   "name": "Level Check With a Teacher",
+   "summary": "The student plays a technical set and two contrasting pieces for an experienced guitarist and gets a clear picture of what comes next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one lyrical and one rhythmic piece",
+      "Ready two scales and a chord study"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Perform in order without restarts",
+      "Read a short unseen line"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Ask for the two most useful goals",
+      "Write a month's practice around them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-050-1",
+   "name": "Record a Three-Song Sampler",
+   "summary": "The student records three songs that show a chosen style, making real decisions about sound and arrangement.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the style",
+     "do": [
+      "Name three players you learn from",
+      "Write what makes their sound"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Try two microphone or amp settings",
+      "Keep the take with the best feel"
+     ]
+    },
+    {
+     "name": "Finish and share",
+     "do": [
+      "Balance the parts",
+      "Play it for five people and ask what they noticed first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-050-2",
+   "name": "Learn From the Masters",
+   "summary": "The student studies one great guitarist for a season, learning pieces and habits, not just licks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose one",
+     "do": [
+      "Listen to three recordings from different years",
+      "Read about how they learned"
+     ]
+    },
+    {
+     "name": "Copy closely",
+     "do": [
+      "Learn one full piece with their phrasing",
+      "Imitate the touch as well as the notes"
+     ]
+    },
+    {
+     "name": "Make it yours",
+     "do": [
+      "Write a short piece using two of their ideas",
+      "Tell listeners where they came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-050-3",
+   "name": "Teach a First Month",
+   "summary": "The student teaches a beginner for four short lessons with a grown-up present and an agreed plan.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the plan",
+     "do": [
+      "Settle times, place and any pay with both families",
+      "Ask what music they love"
+     ]
+    },
+    {
+     "name": "Teach four lessons",
+     "do": [
+      "Give one chord or tune each time",
+      "End with a song"
+     ]
+    },
+    {
+     "name": "Send them on",
+     "do": [
+      "Write what to practice next",
+      "Suggest a regular teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-050-4",
+   "name": "Benefit Coffeehouse",
+   "summary": "The student organizes an evening of acoustic music for a cause and performs in it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan with adults",
+     "do": [
+      "With a parent, book a room and choose the cause",
+      "Agree on which adult handles the money"
+     ]
+    },
+    {
+     "name": "Fill the night",
+     "do": [
+      "With a parent, invite five acts",
+      "Make a schedule with setup time"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "With a parent there all evening, open and close the show with your own songs",
+      "Report the result to everyone who helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-050-5",
+   "name": "Luthier's Bench Visit",
+   "summary": "The student watches a guitar maker or repairer at work and learns what makes an instrument play well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Go with a parent",
+      "Ask a repair shop if you may watch hand work for an hour, with the power tools off",
+      "Bring your own guitar's problem"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look closely",
+     "do": [
+      "Ask how neck shape and string height are set",
+      "Feel the difference before and after"
+     ]
+    },
+    {
+     "name": "Care for yours",
+     "do": [
+      "Write a care list for your guitar",
+      "Do the first item that week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-060-2",
+   "name": "Daily Reading Habit",
+   "summary": "The student reads new music every day in several positions until unseen pages stop being frightening.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect pages",
+     "do": [
+      "Include violin or flute music as well as guitar music",
+      "Sort by difficulty"
+     ]
+    },
+    {
+     "name": "Read daily",
+     "do": [
+      "Choose the position before you play",
+      "Never stop to correct"
+     ]
+    },
+    {
+     "name": "Check monthly",
+     "do": [
+      "Read a page for a teacher",
+      "Log what tripped you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-060-3",
+   "name": "Run a Mock Audition",
+   "summary": "The student performs the whole audition program for a small panel and practices being stopped and questioned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Invite two musicians to act as the panel",
+      "Share the school's rules"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Walk in, tune quickly and begin",
+      "Answer questions about your choices"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Rank the comments",
+      "Fix the top one before the next mock"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-060-4",
+   "name": "Music School Open Day",
+   "summary": "The student visits a guitar department, hears students play and finds out how teaching works there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Find open days and lessons for visitors",
+      "Travel together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Ask who teaches first-year students",
+      "Hear a guitar ensemble if you can"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write strengths and doubts for each school",
+      "Decide where you'd learn most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-060-5",
+   "name": "Guitar for Every Classroom",
+   "summary": "The student gathers unused guitars, gets them playable with help and lends them to a school or club.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask a school or club what it can use",
+      "Agree on how lending works"
+     ]
+    },
+    {
+     "name": "Collect and fix",
+     "do": [
+      "Ask neighbors for unused guitars with a parent beside you",
+      "Restring and clean them with an experienced player"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Teach two chords at the handover",
+      "Check back after a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-070-1",
+   "name": "Diploma Recital Run",
+   "summary": "The student prepares and performs a full diploma program with written notes, timed to the syllabus.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Fix the program",
+     "do": [
+      "Check list rules and length",
+      "Get a teacher's approval"
+     ]
+    },
+    {
+     "name": "Write and rehearse",
+     "do": [
+      "Draft clear program notes",
+      "Play the whole set weekly"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Give a public run before the exam",
+      "Adjust the order if energy drops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "drums-and-percussion",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "piano",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "violin-and-strings",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "wind-and-brass",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-070-2",
+   "name": "Tone Study",
+   "summary": "The student spends three weeks on sound alone, exploring nail shape, touch and position along the string.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record a baseline",
+     "do": [
+      "Play one slow line six ways",
+      "Label the sound of each"
+     ]
+    },
+    {
+     "name": "Work daily",
+     "do": [
+      "Practice moving smoothly from warm to bright",
+      "Keep nails or picks consistent"
+     ]
+    },
+    {
+     "name": "Apply it",
+     "do": [
+      "Mark tone changes in one piece",
+      "Compare recordings with a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-070-3",
+   "name": "Arrange for Guitar Quartet",
+   "summary": "The student arranges a short work for four guitars and leads a reading of it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the parts",
+     "do": [
+      "Choose a piece you may legally arrange",
+      "Share melody among all four"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "Keep every part playable",
+      "Mark fingerings where they matter"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Lead a rehearsal",
+      "Revise after the players' comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-070-4",
+   "name": "Wedding Set for Hire",
+   "summary": "The student prepares an hour of ceremony and reception music and plays a paid event with clear terms.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Agree on time, fee, music and setup in writing; if you're under 18, have a parent check it and join any meeting with the client",
+      "Confirm a contact on the day"
+     ]
+    },
+    {
+     "name": "Prepare the hour",
+     "do": [
+      "Practice stretching and shortening pieces on cue",
+      "Pack spare strings"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Arrive early and stay flexible; if you're under 18, have a parent go with you and stay",
+      "Ask for a short review afterward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-070-5",
+   "name": "Lead a Youth Guitar Group",
+   "summary": "The student assists a teacher with a youth guitar ensemble and takes charge of one section.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Join as a helper",
+     "do": [
+      "Follow the program's safety rules",
+      "Learn every student's name"
+     ]
+    },
+    {
+     "name": "Lead a section",
+     "do": [
+      "Teach your group its part slowly",
+      "Praise exactly what improved"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Tune the group before the concert",
+      "Let the players take the bow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-080-2",
+   "name": "Weekly New Tune",
+   "summary": "The guitarist learns one new tune or study by heart each week and keeps them all alive through the season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick wisely",
+     "do": [
+      "Alternate easy and hard weeks",
+      "Write why each one is worth learning"
+     ]
+    },
+    {
+     "name": "Learn it by heart",
+     "do": [
+      "Say the form aloud before playing",
+      "Play it in a second key or position"
+     ]
+    },
+    {
+     "name": "Keep them",
+     "do": [
+      "Review two old ones daily",
+      "Play the whole list for a friend at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-080-3",
+   "name": "Studio Session Player",
+   "summary": "The guitarist records a part for someone else's project and works to their brief, on time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the brief",
+     "do": [
+      "Ask for references, tempo and deadline",
+      "Agree on the fee and credit"
+     ]
+    },
+    {
+     "name": "Prepare options",
+     "do": [
+      "Bring two contrasting ideas",
+      "Test your sound before the session"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Record clean takes and label them",
+      "Accept changes with good humor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-080-4",
+   "name": "Free Workshop for Beginners",
+   "summary": "The guitarist teaches a free two-hour workshop that gets complete beginners through one song.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Book a library or center",
+      "Gather enough playable guitars"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Split the song into tiny steps",
+      "Walk the room and help hands"
+     ]
+    },
+    {
+     "name": "Leave something behind",
+     "do": [
+      "Give out a one-page chart",
+      "List places to keep learning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-080-5",
+   "name": "Jury With Outside Ears",
+   "summary": "The guitarist plays a jury-style set for a musician who does not play guitar and hears what truly comes across.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the listener",
+     "do": [
+      "Ask a singer, pianist or string player",
+      "Explain what kind of comments you want"
+     ]
+    },
+    {
+     "name": "Play the set",
+     "do": [
+      "Perform three works back to back",
+      "Don't explain anything first"
+     ]
+    },
+    {
+     "name": "Act on it",
+     "do": [
+      "Write what they heard",
+      "Change one phrase so the idea is clearer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-1",
+   "name": "Neglected Music Project",
+   "summary": "The guitarist finds worthwhile music that is rarely played, studies its background and brings it to an audience.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Explore archives and libraries",
+      "Choose three works worth hearing"
+     ]
+    },
+    {
+     "name": "Prepare editions",
+     "do": [
+      "Compare sources and correct errors",
+      "Note fingerings"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Perform them with a short talk",
+      "Share your notes with other players"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-2",
+   "name": "Chamber Season",
+   "summary": "The guitarist plays a season with singers, strings or winds and learns to balance a quiet instrument in a group.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find partners",
+     "do": [
+      "Choose works written for the mix",
+      "Plan rehearsals across the season"
+     ]
+    },
+    {
+     "name": "Solve balance",
+     "do": [
+      "Test seating and light amplification",
+      "Mark who leads each phrase"
+     ]
+    },
+    {
+     "name": "Perform twice",
+     "do": [
+      "Play in two different rooms",
+      "Compare what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-3",
+   "name": "Supervised Teaching Semester",
+   "summary": "The guitarist teaches several students while a senior teacher observes and gives notes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set goals",
+     "do": [
+      "Write a goal and plan for each student",
+      "Share them with your supervisor"
+     ]
+    },
+    {
+     "name": "Teach and be watched",
+     "do": [
+      "Invite the supervisor three times",
+      "Try one suggestion each time"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Describe each student's progress",
+      "Say what you'd do differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-4",
+   "name": "Lecture Recital",
+   "summary": "The guitarist gives a talk with playing that explains a style, technique or composer to an informed audience.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read and listen widely",
+      "Choose one clear claim"
+     ]
+    },
+    {
+     "name": "Build the talk",
+     "do": [
+      "Match each point to a played example",
+      "Keep it within the time"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Take hard questions",
+      "Correct anything you got wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-5",
+   "name": "Concerts for Hospital Halls",
+   "summary": "The guitarist plays gentle sets in public areas of a hospital under its volunteer program.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Join the program",
+     "do": [
+      "Complete the hospital's training and checks",
+      "Learn where you may play"
+     ]
+    },
+    {
+     "name": "Choose the music",
+     "do": [
+      "Keep it soft and unhurried",
+      "Prepare more than you need"
+     ]
+    },
+    {
+     "name": "Play and notice",
+     "do": [
+      "Stop when staff ask",
+      "Write what listeners seemed to need"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-100-1",
+   "name": "Tour a Small Region",
+   "summary": "The guitarist plans and plays a run of concerts in several towns and makes the numbers work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the route",
+     "do": [
+      "Group dates to cut travel",
+      "Budget for lodging, strings and rest"
+     ]
+    },
+    {
+     "name": "Book and promote",
+     "do": [
+      "Send venues a clear page about the program",
+      "Confirm sound and seating"
+     ]
+    },
+    {
+     "name": "Play and settle",
+     "do": [
+      "Keep receipts and audience counts",
+      "Write which venues to visit again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-100-2",
+   "name": "Album From Idea to Release",
+   "summary": "The guitarist records and releases a full album with a clear idea behind it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Shape it",
+     "do": [
+      "Write one paragraph that explains the album",
+      "Clear all rights"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Choose the room, engineer and instrument with care",
+      "Keep complete performances"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Prepare notes and credits",
+      "Plan one concert for the launch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-100-3",
+   "name": "Studio of Ten Students",
+   "summary": "The guitarist builds and keeps a teaching studio with sound policies and steady progress for every student.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open the doors",
+     "do": [
+      "Publish fees, safety and make-up rules",
+      "Hold a first meeting with every family"
+     ]
+    },
+    {
+     "name": "Keep standards",
+     "do": [
+      "Review each student's goals every term",
+      "Join a teachers' association"
+     ]
+    },
+    {
+     "name": "Celebrate",
+     "do": [
+      "Host two studio concerts a year",
+      "Let students choose some pieces"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-100-4",
+   "name": "Judge a Student Festival",
+   "summary": "The guitarist serves as an adjudicator and writes comments that help players improve.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the criteria",
+     "do": [
+      "Study the rules and past comments",
+      "Agree standards with other judges"
+     ]
+    },
+    {
+     "name": "Listen fairly",
+     "do": [
+      "Write one strength and one next step for each player",
+      "Keep to the schedule"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Ask the organizer how comments were received",
+      "Improve your wording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-100-5",
+   "name": "Give Away a Method",
+   "summary": "The guitarist writes a short free set of lessons for people without a teacher and tests it with real beginners.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the lessons",
+     "do": [
+      "List what a beginner truly needs first",
+      "Order it in ten steps"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Watch three beginners use it",
+      "Rewrite where they get stuck"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Release it free with clear permission",
+      "Answer the first questions that come in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-000-6",
+   "name": "Thumb, One String, One Boat",
+   "summary": "Make the lowest guitar string sound with your thumb and match its slow swing to a toy boat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Sit your child low with a properly sized guitar and stay beside it",
+      "Loosen or change no strings",
+      "Keep picks and loose parts away from little mouths"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Feel",
+     "do": [
+      "Rest the arm",
+      "Use the thumb to touch one string and let it go",
+      "Do not pull it up",
+      "Stop if fingertips hurt"
+     ]
+    },
+    {
+     "name": "Swing",
+     "do": [
+      "Move a paper boat across the floor",
+      "Make one sound at each side",
+      "Keep four calm turns"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell the grown-up which sound was short, long, quiet or loud",
+      "Put the guitar back in its case or stand together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-040-6",
+   "name": "Small Moves Up the Neck",
+   "summary": "Play one common progression across five neck areas with chord tones moving as little as possible, not with five copied barre shapes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Choose G, E minor, C and D or a jazz set",
+      "Write root, third, fifth and seventh in each position",
+      "Put common tones in color"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Build a four-bar route where at least two notes hold or move by step at each change",
+      "Leave out a doubled note if the shape strains"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Use strum, fingerpicks and only two inner notes in three takes",
+      "Do it slowly until every note rings where meant"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher call a new starting area",
+      "Keep the bass route and improvise one chord-tone line",
+      "Name the note that made the chord change clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-060-6",
+   "name": "First Etude, Second Style",
+   "summary": "Prepare one audition etude twice, first by its printed marks and then through a different historical or modern style, and defend the version you will play.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "With a teacher, find source, date, key, texture and fingering issues",
+      "Learn eight bars by singing the top line before playing them"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice the left-hand shapes as silent blocks, then slowly, then at performance tempo",
+      "Record tone, noise and shifts",
+      "Choose nail or finger tone for a reason"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Use a second approach, such as a baroque articulation, jazz time feel or altered fingering",
+      "Keep notes that must not change and list what does"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Perform both",
+      "Let a listener name the clearest phrase",
+      "Choose one with two music reasons and answer the teacher's hardest question about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-080-6",
+   "name": "Cadenza From One Phrase",
+   "summary": "Write a guitar cadenza that comes from a concerto theme, serves its harmony and hands the orchestra back its exact next chord.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "With a teacher, take the theme, cadence and orchestra entrance",
+      "Mark motives, key, longest rest and what the original composer already asks for"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Write three starts, one developed idea and one surprise",
+      "Use harmonics or stretches only if they carry sound",
+      "Put a dominant arrival where the orchestra can enter"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play it without the concerto, then with piano",
+      "Cut a section that sounds borrowed from technique practice",
+      "Have another guitarist find any fingering trap"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Give the conductor and orchestra a cue sheet",
+      "Perform it",
+      "Explain how one bar changes the first phrase the audience heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-090-6",
+   "name": "Bridge Between Two Scores",
+   "summary": "Transcribe an orchestral or piano work for two guitars so its structure survives and every hard choice can be defended from the original score.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a teacher, use music in the public domain or get written permission",
+      "Write form, bass line, voice leading and one effect guitars cannot copy"
+     ]
+    },
+    {
+     "name": "Transcribe",
+     "do": [
+      "Put melody and bass first",
+      "Divide tenths, long pedals and full chords between players",
+      "Choose harmonics, scordatura or a new octave only where they help"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Rehearse a page at slow and concert tempo",
+      "Have the other guitarist mark sudden position leaps and buried entries",
+      "Cut notes before you cut structure"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Perform a movement",
+      "Show original and result side by side",
+      "Answer what was lost, what became clearer and what permission a printed score still needs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

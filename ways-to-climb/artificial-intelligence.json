@@ -1,0 +1,1933 @@
+{
+ "ladder": "artificial-intelligence",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-artificial-intelligence-030-5",
+   "name": "AI Honesty Note",
+   "summary": "The learner writes a short note every time an AI tool helps with work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write and check",
+     "do": [
+      "Say what you asked, what you used and what you checked",
+      "Compare with school and family rules"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look back after two weeks",
+      "Decide where you leaned on it too much"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 30,
+     "can_dos": [
+      "artificial-intelligence-30-heart-1",
+      "artificial-intelligence-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-020-1",
+   "name": "How Machines See and Hear",
+   "summary": "The learner turns a drawing into a grid of numbers a family member can rebuild, records their voice as a wave, and tests what goes wrong in dim light and loud noise. They finish with a poster that explains how a computer senses and why it fails.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Turn a picture into numbers",
+     "do": [
+      "Draw a simple shape on a ten by ten grid of graph paper",
+      "Write a number in each square from 0 for white to 9 for black",
+      "Give only the numbers to a family member and see if they can rebuild the picture"
+     ]
+    },
+    {
+     "name": "See sound and test the senses",
+     "do": [
+      "Record your voice with a sound recording tool on a family device that shows the wave and works without going online, once in a quiet room and once with a tap running",
+      "Compare the two waves and mark where the noise hides your voice",
+      "Try a phone camera's face finder in bright light and in a dim room and note what changes"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw how a picture becomes numbers and a sound becomes a wave",
+      "Add your test results for dim light and noise",
+      "Explain the poster to a mentor or the family and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 20,
+     "can_dos": [
+      "artificial-intelligence-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-020-2",
+   "name": "Rules or Learning Sort",
+   "summary": "The learner collects a dozen tools from the house and around the neighborhood, from a kitchen timer to a video app's suggestions, and works out which follow fixed rules a person wrote and which learn from data. They end with a sorted chart and a short talk to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect a dozen tools",
+     "do": [
+      "List twelve tools at home or on a walk with a grown-up that make some kind of decision, like a thermostat, a traffic light, a spam filter or spelling suggestions",
+      "For each one, write what it decides"
+     ]
+    },
+    {
+     "name": "Investigate each tool",
+     "do": [
+      "Test only the tools a grown-up says are safe by changing the situation, like setting the thermostat or typing a strange word, but only watch traffic lights, from the sidewalk with a grown-up",
+      "Look up or ask a grown-up who knows whether it learns from data or follows set rules",
+      "Write one clue that gave it away for each tool"
+     ]
+    },
+    {
+     "name": "Make and explain the chart",
+     "do": [
+      "Draw a two-column chart, fixed rules and learns from data, and place every tool",
+      "Explain to the family the difference between the two columns using two of your tools as examples"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 20,
+     "can_dos": [
+      "artificial-intelligence-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-020-6",
+   "name": "Sixty-Four Squares of a Cat",
+   "summary": "Turn a drawing into an eight-by-eight grid of numbers by hand and find out how much a computer can still recognize.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Grid",
+     "do": [
+      "Draw a simple shape on squared paper",
+      "Give each square a number from 0 for black to 9 for white"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Read only the numbers to someone who fills in a blank grid",
+      "See whether they can name the picture"
+     ]
+    },
+    {
+     "name": "Spoil",
+     "do": [
+      "Make it \"dark\" by halving every number, then \"noisy\" by changing ten at random",
+      "Send it again"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which spoiling hurt most and what a camera meets that is like it",
+      "Tell how a sound is stored as a row of numbers too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 20,
+     "can_dos": [
+      "artificial-intelligence-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-020-7",
+   "name": "The Shark on the Highway",
+   "summary": "Investigate three striking pictures an adult has chosen and give a ruling with the evidence on each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Gather one real, one edited and one AI-made picture of public events or animals that already have published fact checks",
+      "Hide the answers"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Note light, shadows, text and hands, but write \"clue, not proof\" beside each",
+      "Say what you would expect other cameras to have seen"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "With the adult, find where it first appeared and whether trusted news reported the same event",
+      "Write the date of each"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Decide real, changed, made or unknown",
+      "Compare with the fact check and say which step gave you the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 20,
+     "can_dos": [
+      "artificial-intelligence-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-020-8",
+   "name": "Would You Send It",
+   "summary": "Lead your family through six fake-voice and fake-picture stories and write the promise you will all keep.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make up six short stories, such as a joke clip of a classmate's voice or a silly fake of a teacher",
+      "Include one where the person said yes"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "For each, name who is hurt, who could spread it and whether it can ever be taken back",
+      "Let each person answer before you give yours"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Practice what you say when a friend sends one, such as \"I'm not passing this on\"",
+      "Choose the adult you would tell"
+     ]
+    },
+    {
+     "name": "Promise",
+     "do": [
+      "Write two sentences your family agrees to on making and sharing fakes",
+      "Explain why a fake that embarrasses someone goes straight to an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 20,
+     "can_dos": [
+      "artificial-intelligence-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-030-6",
+   "name": "Read What the App Keeps",
+   "summary": "Audit one AI app your family uses from its own policy and leave it with settings you can justify line by line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Write what you think it keeps, for how long, who sees it and whether it trains on it",
+      "Ask a parent to guess too"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "With a parent, search the policy for \"retain\", \"train\", \"share\" and \"delete\"",
+      "Copy the sentence that answers each question"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Open the settings and switch off or shorten what you can",
+      "Delete old chats you would not want read aloud"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the family a before-and-after table",
+      "List the one question the policy never answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 30,
+     "can_dos": [
+      "artificial-intelligence-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-030-7",
+   "name": "Third Request, Best Answer",
+   "summary": "Improve one real request through three written versions and prove with a scoring sheet that the last answer is better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "With an approved tool, choose a useful job, such as a packing list for a rainy campout",
+      "Write four marks of a good answer first"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Send a one-line request",
+      "Score what comes back and save it"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Add goal, background and format in the second",
+      "Add a limit or an example in the third, changing one thing at a time"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check every fact and number in the final answer with an outside source",
+      "Note which tool helped and what you corrected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 30,
+     "can_dos": [
+      "artificial-intelligence-30-hands-1",
+      "artificial-intelligence-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-030-8",
+   "name": "What Would I Stop Learning",
+   "summary": "Sort your own week of schoolwork by where AI help teaches you and where it does the learning for you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write ten real tasks from this week",
+      "Note the skill each is meant to build"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark each as fine, fine if I say so or cheats me",
+      "Check them against your school's and family's written rules"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Do one middle task by hand and one with help",
+      "Two days later explain both aloud and see which you still understand"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write your own three-line rule and show it to a teacher",
+      "Ask about any task where the rules are silent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 30,
+     "can_dos": [
+      "artificial-intelligence-30-heart-1",
+      "artificial-intelligence-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-6",
+   "name": "Three Penguins, One Classifier",
+   "summary": "Train a Python classifier to name three penguin species from body measurements and report how it does on birds it never saw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Load",
+     "do": [
+      "Open a public penguin dataset with bill and flipper measurements",
+      "Print its shape, missing values and the count of each species"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Hold back a fifth with the same species balance",
+      "Do not look at it again until the end"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Fit a nearest-neighbor or tree model",
+      "Compare it with always guessing the commonest species"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give held-out accuracy and the number of birds behind it",
+      "Explain to a mentor why you never quote the training score alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-hands-1",
+      "artificial-intelligence-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-7",
+   "name": "Nearest Neighbors With a Ruler",
+   "summary": "Classify ten mystery points by hand on graph paper with k-nearest neighbors, then check yourself in code.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plot",
+     "do": [
+      "Draw twenty labeled points from two groups using two measurements",
+      "Add ten unlabeled ones"
+     ]
+    },
+    {
+     "name": "Classify",
+     "do": [
+      "Measure to the nearest one, three and seven neighbors",
+      "Write the majority each time"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Stretch one axis tenfold and repeat",
+      "Explain why the answers moved and what scaling does"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Write the same rule in Python without a ready-made classifier",
+      "Have a mentor find any point where the hand and code answers differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-8",
+   "name": "Leaves From Two Trees",
+   "summary": "Collect and measure sixty fallen leaves outdoors and find out whether your model learned the tree or the day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "With permission from the park or yard owner, pick up thirty fallen leaves from each of two kinds of tree",
+      "Write place, day and tree for each"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record length, width and number of points to the same rule",
+      "Enter it in a file with one row per leaf"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Fit a classifier and test it on held-back leaves from the same trees",
+      "Test again on leaves from a different tree of the same kind"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare the scores",
+      "List which leaves your data left out, such as small, torn or green ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-hands-1",
+      "artificial-intelligence-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-9",
+   "name": "Read the Confusion Matrix",
+   "summary": "Find the commonest mistake in a handwritten-digit classifier and test one fix without peeking at the final test set.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Train",
+     "do": [
+      "Use a small public digits dataset",
+      "Split it into training, validation and test parts"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Print the confusion matrix and view twenty wrong images from the validation part",
+      "Write a guess for the worst pair, such as 3 taken for 8"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one thing, such as more examples of that pair, a feature or a setting",
+      "Judge it on validation data only"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Run the test set once",
+      "Report whether the fix helped the pair and what it cost elsewhere"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-10",
+   "name": "Who Is Missing From This Table",
+   "summary": "Write a one-page data check for a public dataset about people before anyone trains on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a mentor, pick a dataset with a published description, such as an old census income table",
+      "Read who collected it and why"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Chart how many rows fall in each age, sex and region",
+      "Compare two of them with official population shares"
+     ]
+    },
+    {
+     "name": "Imagine",
+     "do": [
+      "Write three ways a model from it could treat someone unfairly, including a label that records past bias",
+      "Name the row or column that would cause each"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "End with use, use with care or do not use for one named purpose",
+      "Give it to the mentor to argue against"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-040-11",
+   "name": "Teach the Sealed Envelope",
+   "summary": "Show a younger group why models need unseen test data, using an answer key, an envelope and ten lines of code.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write ten practice questions and seal five new ones",
+      "Let half the group memorize the practice answers"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Give everyone the sealed five",
+      "Compare memorizers with those who learned the rule"
+     ]
+    },
+    {
+     "name": "Code",
+     "do": [
+      "Show a model scoring near perfect on its training data and lower on held-out data",
+      "Let them pick the split"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask each person to explain the envelope in one sentence",
+      "Fix the lesson where they could not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 40,
+     "can_dos": [
+      "artificial-intelligence-40-head-1",
+      "artificial-intelligence-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-050-6",
+   "name": "The Depth That Fools You",
+   "summary": "Draw the curve that shows a decision tree going from underfit to overfit and choose its depth from the evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run",
+     "do": [
+      "Train trees of depth one to twenty on one dataset",
+      "Record training and cross-validated scores"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Draw both lines on one chart with the spread across folds",
+      "Mark where they part"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick the simplest depth within one standard error of the best",
+      "Explain why not the top point"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Double the training data and plot again",
+      "Tell a mentor which gap closed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 50,
+     "can_dos": [
+      "artificial-intelligence-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-050-8",
+   "name": "Messy Records to Honest Baseline",
+   "summary": "Clean a real public dataset and compare a simple baseline with a stronger model without leaking a single fact from the test set.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Clean",
+     "do": [
+      "Log every fix for duplicates, units, impossible values and blanks",
+      "Keep the raw file untouched"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Divide by time or by person where rows are related",
+      "Fit scaling and filling-in steps on training rows only"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make two features with a reason behind each",
+      "Compare a mean or logistic baseline with a boosted tree or forest"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give scores with a range over repeated splits",
+      "Say whether the gain is worth the added complexity"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 50,
+     "can_dos": [
+      "artificial-intelligence-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-050-9",
+   "name": "Find the Planted Leak",
+   "summary": "Review analysis code from an AI assistant line by line each week and keep a catalog of the errors you catch.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Ask an approved tool for code that loads, splits, trains and scores a dataset",
+      "Have a mentor plant one more error"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Explain each line before you run it",
+      "Check for scaling before the split, a target hidden in a feature and shuffled time series"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Write a test that fails because of each error",
+      "Fix it and record how far the score fell"
+     ]
+    },
+    {
+     "name": "Catalog",
+     "do": [
+      "Sort errors by type over three weeks",
+      "Show the mentor the one you would have trusted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 50,
+     "can_dos": [
+      "artificial-intelligence-50-hands-2",
+      "artificial-intelligence-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-050-10",
+   "name": "Do Not Use This Model For",
+   "summary": "Write a one-page limits note that would stop a busy stranger from misusing your model.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "State",
+     "do": [
+      "Write what it predicts, from what data, from when and where",
+      "Give its score with the measure explained"
+     ]
+    },
+    {
+     "name": "Slice",
+     "do": [
+      "Check performance on at least three subgroups",
+      "Report any with too few cases to judge"
+     ]
+    },
+    {
+     "name": "Warn",
+     "do": [
+      "Name three uses you forbid and who could be hurt by each",
+      "Say what a person must check before acting on it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the note to someone who has never seen the project",
+      "Have them answer five \"may I use it for\" questions and repair any wrong answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 50,
+     "can_dos": [
+      "artificial-intelligence-50-heart-1",
+      "artificial-intelligence-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-6",
+   "name": "Backprop on One Sheet",
+   "summary": "Work one full training step of a tiny two-layer network by hand and match your code to six decimal places.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forward",
+     "do": [
+      "Use two inputs, two hidden units and one output with small chosen weights",
+      "Calculate the loss"
+     ]
+    },
+    {
+     "name": "Backward",
+     "do": [
+      "Apply the chain rule to every weight",
+      "Write each partial derivative before you put in numbers"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare with finite differences and with a framework's automatic gradients",
+      "Hunt down any mismatch"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Update the weights once and show the loss fell",
+      "Explain to a mentor why a learning rate ten times larger might raise it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-7",
+   "name": "Overfit One Batch First",
+   "summary": "Diagnose five deliberately broken training runs and build your own order of checks for a network that will not learn.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break",
+     "do": [
+      "Have a mentor plant faults, such as a huge learning rate, shuffled labels, no zeroing of gradients or unscaled inputs",
+      "Keep them sealed until you have made your diagnosis"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Make sure the starting loss matches random guessing",
+      "Try to drive the loss on a single small batch to near zero"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Save training and validation curves for each",
+      "Name the fault before touching the code"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one thing at a time and log it",
+      "Finish with a one-page checklist that solves a sixth fault unaided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-8",
+   "name": "Borrowed Weights or From Scratch",
+   "summary": "Run a fair contest between a pretrained model and one trained from scratch as the amount of data grows.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose a new task with a license that allows it",
+      "Fix one test set, one metric and an equal tuning budget"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Use 50, 200, 1,000 and all examples",
+      "For the pretrained model try a frozen body and then fine-tuning at a lower rate"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Run each with three random seeds",
+      "Plot mean and spread against data size"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Say where borrowing stops paying off, if it does",
+      "Have a mentor check that neither side got extra help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-9",
+   "name": "License, Consent, Drop",
+   "summary": "Audit a training set file by file and hand back a smaller one that you can defend.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Record source, license and date for each part",
+      "Mark \"found online\" as unknown and not as free"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "For images, voices or writing of people, find what they agreed to",
+      "Compare that with your use"
+     ]
+    },
+    {
+     "name": "Drop",
+     "do": [
+      "Remove what fails",
+      "Retrain on what is left and report what it cost in accuracy"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Write a datasheet on origin, consent, gaps and removals",
+      "Have a mentor pick five files at random and trace them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-10",
+   "name": "Gradient Descent on a Hillside",
+   "summary": "Teach gradient descent to a small group using a contour map, then connect it to a real loss surface.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw contour lines with two valleys and a long narrow one",
+      "Plan where a marble with a large step would bounce"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have each person take ten steps knowing only the local slope",
+      "Repeat with smaller steps and with momentum"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Plot the same paths in code on a two-weight model",
+      "Match each hand path to a setting"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask them to explain why the lowest valley is not guaranteed",
+      "Note which picture misled anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-060-11",
+   "name": "Rebuild a Classic Digit Net",
+   "summary": "Rebuild a small convolutional network from a published diagram and explain what each layer adds by removing it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the layer table of LeNet-5 or a similar early network",
+      "Calculate output size and parameter count for each layer by hand"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write it in a framework and print the shapes",
+      "Correct any that disagree with your table"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Reach a held-out score close to a published figure",
+      "Keep curves and settings"
+     ]
+    },
+    {
+     "name": "Remove",
+     "do": [
+      "Take out pooling, then a convolution",
+      "Report what each cost and show a mentor the filters it learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 60,
+     "can_dos": [
+      "artificial-intelligence-60-hands-1",
+      "artificial-intelligence-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-6",
+   "name": "The Day the Inputs Changed",
+   "summary": "Build a drift monitor for one model and prove it notices a change before the users do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Store the training distribution of each input and of the predictions",
+      "Choose a measure such as the population stability index"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Replay data with a slow shift, a sudden jump and a broken sensor",
+      "Note when each alarm fires"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Set limits that catch the real shifts without crying wolf weekly",
+      "Name who gets the alarm and what they do"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show a mentor one drift in inputs that did no harm and one that did",
+      "Say why labels arrive too late to rely on alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-7",
+   "name": "Trace This Prediction",
+   "summary": "Take any one prediction from your live service and rebuild the exact model, data and code that made it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Stamp",
+     "do": [
+      "Attach model version, data hash, code commit and settings to every response in the log",
+      "Keep private details out of it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Have a teammate choose a week-old prediction",
+      "Recreate the model from the records alone and compare the output"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Find what was not pinned, such as a library version or random seed",
+      "Fix it and try another"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Hand a new person the runbook",
+      "Count it done when they succeed without asking you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-8",
+   "name": "Fifty Hard Cases",
+   "summary": "Write an evaluation set for an AI feature and use it to choose between two prompts or models without trusting your gut.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Gather fifty cases from permitted, cleaned logs and your own imagination",
+      "Include typical, rare, ambiguous and hostile inputs"
+     ]
+    },
+    {
+     "name": "Grade",
+     "do": [
+      "Write what a pass looks like for each",
+      "Have two people grade ten and settle disagreements in the rubric"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run both candidates blind and more than once",
+      "Report pass rate by category with an interval"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose on the failures that matter most",
+      "Lock ten cases away for the next release"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-9",
+   "name": "A Card for the Stranger",
+   "summary": "Write a model card so complete that a reader outside your team can refuse the wrong use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fill",
+     "do": [
+      "State intended use, out-of-scope use, data, metrics and contact",
+      "Give results by relevant group with counts"
+     ]
+    },
+    {
+     "name": "Face",
+     "do": [
+      "Put the worst result on the first page",
+      "Explain what you tried"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give it to a user, a domain expert and a skeptic",
+      "Ask each to propose a use and say whether the card permits it"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Version it with the model",
+      "Set the rule that no release ships with an outdated card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-10",
+   "name": "Ten Real Users, One Week",
+   "summary": "Put a small AI service in front of ten people it was built to help and fix what your test set never showed you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Choose a free tool that gives no health, legal or money advice, for a club, library or charity whose manager says yes",
+      "Get informed agreement on what is logged and for how long"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Record failures, workarounds and abandoned tries",
+      "Ask three users to think aloud"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set real inputs beside your test set",
+      "Add the missing kinds"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Ship one fix and measure again",
+      "Tell the users what changed and what still fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-hands-1",
+      "artificial-intelligence-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-070-11",
+   "name": "Rehearse the Rollback",
+   "summary": "Practice taking back a bad model release until you can do it in minutes with no lost requests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Keep the last good version warm",
+      "Send a new one five percent of traffic with stop conditions written beforehand"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Release a deliberately worse model in a test environment",
+      "Let the monitor, not you, notice"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Roll back by the runbook with a clock running",
+      "Confirm versions, queues and logs"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Repeat monthly with someone else at the keyboard",
+      "Record time and the step that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 70,
+     "can_dos": [
+      "artificial-intelligence-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-6",
+   "name": "Reproduce the Headline Table",
+   "summary": "Reproduce the main result of one current paper and publish what matched, what did not and which claim is softer than it looks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a paper within your computing budget",
+      "Write its central claim and the table that carries it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Work from the paper before opening released code",
+      "Log every detail it leaves out"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Run several seeds and set your interval beside the reported number",
+      "Ask the authors about gaps politely"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write a report with code and settings",
+      "Name one stronger baseline or missing control and what it does to the claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-7",
+   "name": "Take Out One Part",
+   "summary": "Run an ablation study that shows which piece of your method earns its place, with baselines tuned as hard as your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the hypothesis for each part and the comparison that could defeat it",
+      "Fix the seeds, data and tuning budget"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Remove one part at a time and one pair that may interact",
+      "Use at least five seeds where the cost allows"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show means with confidence intervals and every run, including failed ones",
+      "Correct for many comparisons"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Delete any part that adds nothing",
+      "Defend the final table before a skeptical researcher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-8",
+   "name": "Pipeline With an Off Switch",
+   "summary": "Build a pipeline that retrains, tests and monitors a model and refuses to promote one that does harm.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Version data and models",
+      "Add checks on schema, freshness and label balance before training starts"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Compare each candidate with the live model overall and by group",
+      "Block promotion on any agreed limit"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Monitor inputs, outcomes and complaints after a partial release",
+      "Make rollback one command with a named owner"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Feed it corrupted data and a subtly worse model",
+      "Show a reviewer that both were stopped and how long it took"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-9",
+   "name": "Explain It to the Person Denied",
+   "summary": "Rewrite how an AI system explains itself to the people it affects and change the system because of what they say.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Talk with at least five affected people through an organization they trust",
+      "Ask what they needed to know and could not find"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write main reasons, limits, how to contest and who decides, in plain words",
+      "Check that the reasons match how the model really behaves"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have them use it on an invented decision",
+      "Count who can say what to do next"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Alter one rule, input or appeal step they objected to",
+      "Go back and show them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-10",
+   "name": "Weekly Paper Table",
+   "summary": "Lead a standing reading group in which each paper is defended, attacked and ended with one test someone will run.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Alternate landmark and new papers",
+      "Assign an advocate, a critic and a reader for people affected"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Spend the first ten minutes on what is claimed and the rest on whether the evidence reaches it",
+      "Have the advocate concede one point and the critic grant one"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Close with one cheap experiment that could prove the group wrong",
+      "Report on it at the next session"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Each season list which claims held up",
+      "Give a newer member the chair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-head-1",
+      "artificial-intelligence-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-090-11",
+   "name": "Project Lead's One-Page Bet",
+   "summary": "Run a public pre-project review that decides whether a machine learning project should begin, and on what evidence it would stop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "State the problem, the user, the simplest non-learning solution, the main risk and the kill date on one page",
+      "Put a number on what success would look like"
+     ]
+    },
+    {
+     "name": "Invite",
+     "do": [
+      "Include an engineer, a domain expert and someone the system would affect",
+      "Send it three days ahead"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hear objections first and your answer last",
+      "Record each as fixed, accepted or open"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Start with a two-week test that could end it",
+      "Publish the result to the same people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 90,
+     "can_dos": [
+      "artificial-intelligence-90-hands-1",
+      "artificial-intelligence-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-6",
+   "name": "When Not to Use Learning",
+   "summary": "Defend modeling choices for three new problems before a panel, with at least one where the right answer is no machine learning.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the decision, the cost of each error, and the data that will exist at decision time",
+      "Draw any feedback the system would create in its own data"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Compare a rule, a statistical model and a learned one by assumptions, sample size, optimization and generalization",
+      "Predict the winner before you build anything"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Build the simplest version of each on a small sample",
+      "Report where theory misjudged practice"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take questions from a theorist, a practitioner and a user",
+      "Record the condition under which you would switch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-7",
+   "name": "Who Can Say Stop",
+   "summary": "Set up an AI governance system for a real team and prove it works by using it to halt or change something.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List every AI system by purpose, risk and owner",
+      "Name who approves, who audits and who can stop it at night"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Tie each risk level to tests, documents, monitoring and an incident route",
+      "Line them up with a recognized risk framework and the law"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Put three systems through",
+      "Time it and remove steps that catch nothing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish one decision that changed a system",
+      "Invite an outside reviewer to look for a way round it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-8",
+   "name": "From Need to Relied-On Tool",
+   "summary": "Take an original AI product from a problem people brought you to a monitored service they would miss if it vanished.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Watch the work being done before proposing anything",
+      "Set a measure of benefit the users choose"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Ship the smallest useful version to a few people",
+      "Keep a human route for every failure"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare outcomes with and without it in a fair trial",
+      "Report who gained nothing"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Monitor, fund and staff it for a year",
+      "Write the plan for handing it on or shutting it down kindly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-hands-1",
+      "artificial-intelligence-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-9",
+   "name": "Conductor of the Coding Agents",
+   "summary": "Direct AI coding and research tools through a substantial project and measure how many of their errors you caught, and where.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write tests, interfaces and acceptance limits before any tool begins",
+      "Give each the least access that works"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Read every change that touches data splits, metrics or security",
+      "Sample the rest at a stated rate"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record each error by type, who caught it and how late",
+      "Plant a few known ones to estimate what slips by"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare time saved with rework",
+      "Publish the rules you now follow and one task you took back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-10",
+   "name": "Weigh It in Public",
+   "summary": "Publish a full account of one AI system's benefits and harms and make a call that others can check and dispute.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Count effects on users, bystanders, workers and the environment, including energy and water where figures exist",
+      "Mark what is unknown"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Say whose interests you put first and why",
+      "Show how the answer changes under two other reasonable weightings"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write go, go with limits or stop",
+      "Give the observation that would reverse it"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Hold an open session with critics",
+      "Publish their strongest point and your reply"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-heart-1",
+      "artificial-intelligence-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-artificial-intelligence-100-11",
+   "name": "Raise a Responsible Builder",
+   "summary": "Mentor one developing practitioner through a whole AI project and step back until the hard calls are theirs.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose a project with real users",
+      "Set what they decide alone, with you or not yet"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask for the evidence before giving an opinion",
+      "Let small mistakes run where nobody is hurt"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have them run the harm review, the release decision and one bad-news talk with users",
+      "Stay silent unless a line you both drew is crossed"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Judge the work by a rubric you both signed",
+      "Ask them to review your last project by the same one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "artificial-intelligence",
+     "rung": 100,
+     "can_dos": [
+      "artificial-intelligence-100-hands-1",
+      "artificial-intelligence-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

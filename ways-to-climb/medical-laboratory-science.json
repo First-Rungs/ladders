@@ -1,0 +1,519 @@
+{
+ "ladder": "medical-laboratory-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-medical-laboratory-science-000-5",
+   "name": "What Blood Carries",
+   "summary": "The learner makes a pretend blood trip that carries things the body needs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and move",
+     "do": [
+      "Make a red paper blood cell",
+      "Make cards for air and food",
+      "Carry them from heart to toes and back"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say why a tiny sample can give a clue",
+      "Draw the trip"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-head-2",
+      "medical-laboratory-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-000-2",
+   "name": "Spill and Tell Helper",
+   "summary": "For two weeks the learner is the family's pouring helper at meals, filling cups with water from a small jug. Whenever something spills or breaks, they tell an adult straight away, and the family answers every telling with 'thank you for telling me'.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the rule",
+     "do": [
+      "Agree that every spill or breakage is told at once, and the answer is always 'thank you for telling me'",
+      "Show the learner where the cloth lives and that broken glass is left for an adult"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Pour and tell",
+     "do": [
+      "Pour water for the family at meals for two weeks from a small plastic jug",
+      "Tell an adult straight away about every spill, then help wipe it up",
+      "Tell a grown-up why a scientist in a lab must say at once when a sample spills"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-000-4",
+   "name": "Ask at the Check-Up",
+   "summary": "At the learner's own next routine check-up, the learner asks the nurse or doctor one prepared question about how small samples, like a drop of blood or a cup of urine, are tested to see what is happening inside the body. At home they draw what they heard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "With a parent, write one question, such as 'what can a tiny bit of blood tell you?'",
+      "Practice asking it out loud"
+     ]
+    },
+    {
+     "name": "Ask and share",
+     "do": [
+      "Ask your question at the check-up when the nurse or doctor has a moment",
+      "At home, draw a sample going to a lab and the answer coming back to the doctor",
+      "Tell the family what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-010-2",
+   "name": "Label First, Every Time",
+   "summary": "For two weeks, whenever the learner helps in the kitchen with cups, jars or containers, they label each one before anything goes in. Once a week a family member does a 'swap check' to see whether every sample still matches its label.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Label every time",
+     "do": [
+      "Keep a roll of tape and a marker at the counter",
+      "Label every cup, jar or container of leftovers, drinks or water tests before filling it",
+      "Keep a check list of each time you labeled first"
+     ]
+    },
+    {
+     "name": "Pass the swap check",
+     "do": [
+      "Once a week, let a family member pick three containers and check that the contents match the label",
+      "Explain why a lab labels the cup before the sample, not after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 10,
+     "can_dos": [
+      "medical-laboratory-science-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-010-4",
+   "name": "Watch a Water Test",
+   "summary": "The learner takes a labeled sample of tap water or aquarium water to a pet shop that tests water for customers, and watches the staff compare test strips with a color chart. At home they write up what was compared with what.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect the sample",
+     "do": [
+      "Label a clean jar with the source, date and your initials before filling it",
+      "Fill it, close it, and wash your hands afterwards"
+     ]
+    },
+    {
+     "name": "Watch and write up",
+     "do": [
+      "With a grown-up, ask the shop staff if they will test it while you watch",
+      "Watch them match the strip's colors against the chart, and ask what each color means",
+      "At home, write a short report: sample, label, what was compared, result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 10,
+     "can_dos": [
+      "medical-laboratory-science-10-head-1",
+      "medical-laboratory-science-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-020-2",
+   "name": "Blood in a Jar Model",
+   "summary": "The learner builds a model of a cup of blood in a clear jar from dry foods: red lentils or red beads for red cells, a few white beans for white cells, crumbs for platelets and a yellow-tinted liquid for plasma, in about the right amounts. A label card says what each part does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the jar",
+     "do": [
+      "Read in a library book what red cells, white cells, platelets and plasma each do",
+      "Pick a model piece for each part and fill the jar so plasma is just over half and white cells are very few"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Write a label card naming each part and its job",
+      "Explain your jar to the family and answer one question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 20,
+     "can_dos": [
+      "medical-laboratory-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-020-5",
+   "name": "Teach the Little Ones to Wash",
+   "summary": "With a teacher's or group leader's yes, the learner teaches a handful of younger children at a class, club or family gathering why germs spread and how to wash hands and cover coughs, using a simple demo and a song that lasts 20 seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Ask a teacher or group leader if you may teach, with them in charge of the group",
+      "Plan a five-minute lesson: one demo, the wash steps, and a 20-second song",
+      "Practice it on your family"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach the younger children, then have each one show you a full wash",
+      "Ask them how germs get from one person to another and listen to their answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 20,
+     "can_dos": [
+      "medical-laboratory-science-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-000-6",
+   "name": "Sock Sample Sorting Room",
+   "summary": "Sort a basket of socks into color bins and then size bins like a helper getting samples ready.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put out three bins with a color patch on each",
+      "Use socks or big blocks, never small buttons or beads, for a child under four"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Pick up one sock",
+      "Match it to the color patch",
+      "Empty one bin and sort it again into big and little"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Touch each sock as you count what is in the bin",
+      "Tell your grown-up which bin has the most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-000-7",
+   "name": "Heartbeat Delivery Truck",
+   "summary": "Drive a toy truck around a chalk or tape body and drop off what blood carries to every part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw a big body outline with a heart in the middle",
+      "Make paper cards for food, air and heat",
+      "Draw one loop out from the heart and back"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Drive",
+     "do": [
+      "Load a card at the lungs or tummy",
+      "Go past the heart",
+      "Drop one at the toes, one at the brain and one at the hands, then bring the truck back"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Put a hand on your chest and feel the thump",
+      "Say what the truck does and why it never stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-000-8",
+   "name": "Secret Powder Spoon Test",
+   "summary": "Test one spoonful from each big pitcher to find out which one has the secret powder in all of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fill two pitchers with water and stir baking soda into one until it looks the same",
+      "Pour a little vinegar into two clear cups",
+      "Explain that nobody tastes a test"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Put one spoonful from the first pitcher in a cup of vinegar and look for fizz",
+      "Use a clean spoon for the second",
+      "Stand each pitcher by a fizz or no-fizz picture"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say how one spoon told you about the whole pitcher",
+      "Tell how a nurse takes a little blood or pee for a lab to look at so a doctor can learn what is going on inside"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 0,
+     "can_dos": [
+      "medical-laboratory-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-010-6",
+   "name": "Two Readers, One Strip",
+   "summary": "Find out how often two people read the same pH strip the same way, and write a rule that makes them agree more.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Dip one strip in each of six cool drinks or food liquids, such as juice or vinegar, that a parent pours into cups, never cleaners, and don't drink them afterward",
+      "Read the color at the time printed on the pack",
+      "Each reader writes a number without showing the other"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Line up both lists",
+      "Retest every liquid where you are more than one step apart",
+      "Keep the first reading in the table even if it looks wrong"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Try daylight, a white background and holding the strip beside the chart",
+      "Write a three-line reading rule",
+      "Test six new cups of food or drink that a parent pours, never cleaners, and show that you disagree less"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 10,
+     "can_dos": [
+      "medical-laboratory-science-10-head-1",
+      "medical-laboratory-science-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-020-6",
+   "name": "Five White Cells Hunt",
+   "summary": "Search a prepared, stained blood slide for five different white cells and draw them well enough for someone else to identify.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Focus",
+     "do": [
+      "Start on the lowest lens and move to 40x with the fine knob only",
+      "Work where red cells lie side by side without piling up",
+      "Write the total magnification"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch each white cell next to a red cell for scale",
+      "Show nucleus shape and any grains",
+      "Note roughly how many red cells you pass before each white one"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Match your drawings to an atlas as neutrophil, lymphocyte, monocyte, eosinophil or basophil",
+      "Mark any you cannot place as unsure",
+      "Have a teacher check the slide against your page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 20,
+     "can_dos": [
+      "medical-laboratory-science-20-hands-1",
+      "medical-laboratory-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-020-7",
+   "name": "Doorknob to Sandwich Map",
+   "summary": "Track pretend germs through one afternoon at home with washable chalk or cornstarch and break the chain in two places.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Dust one doorknob with colored chalk powder",
+      "Let the family go about a normal hour",
+      "Photograph every surface where color turns up"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw arrows from hand to surface to food",
+      "Mark where a cough or a touch to the face would let real germs in",
+      "Choose the two best places to stop it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Put soap and a covered-cough rule at those spots",
+      "Repeat the hour",
+      "Compare the number of colored places before and after and explain it to a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 20,
+     "can_dos": [
+      "medical-laboratory-science-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-laboratory-science-020-8",
+   "name": "The Overheard Result",
+   "summary": "Act out six moments when you know a health secret and prove you can keep it without lying.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make cards such as a sibling's test, a friend asking why your parent was at the doctor and a group chat question",
+      "Mark which ones need a trusted adult told"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Answer each in one calm line such as \"That's theirs to tell\"",
+      "Try it again when the asker pushes",
+      "Notice when silence would be risky and an adult must know"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a parent choose two surprise cards",
+      "Explain who may see a test result and why",
+      "Promise nothing you cannot keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-laboratory-science",
+     "rung": 20,
+     "can_dos": [
+      "medical-laboratory-science-20-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

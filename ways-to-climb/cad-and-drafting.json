@@ -1,0 +1,3012 @@
+{
+ "ladder": "cad-and-drafting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cad-and-drafting-000-5",
+   "name": "Draw It, Guess It",
+   "summary": "The learner draws things from the house and sees if the family can guess them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and guess",
+     "do": [
+      "Choose a cup, a box and something harder",
+      "Show one at a time",
+      "Ask what helped"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Put in one missing detail",
+      "Try a new guesser"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 0,
+     "can_dos": [
+      "cad-and-drafting-00-hands-1",
+      "cad-and-drafting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-005-4",
+   "name": "Shrink a Giant",
+   "summary": "The learner draws something huge so it fits on one page.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and scale",
+     "do": [
+      "Look up the size of a whale, plane or tree",
+      "Decide what one square stands for",
+      "Draw it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw yourself at the same scale",
+      "Explain it to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 5,
+     "can_dos": [
+      "cad-and-drafting-05-head-1",
+      "cad-and-drafting-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-005-5",
+   "name": "Measure Twice Detective",
+   "summary": "The learner finds hidden mistakes in a labeled drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and check",
+     "do": [
+      "Draw a simple object with two wrong sizes",
+      "Measure the real object",
+      "Circle the mistakes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Correct them with units",
+      "Make a trick drawing for someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 5,
+     "can_dos": [
+      "cad-and-drafting-05-heart-1",
+      "cad-and-drafting-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-015-4",
+   "name": "Line Type Lineup",
+   "summary": "The drafter draws one part using every main line type correctly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and draw",
+     "do": [
+      "Make a small card for each type",
+      "Use hidden, center and dimension lines on a real part"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Ask someone to point at a line",
+      "Explain what it tells the builder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-head-1",
+      "cad-and-drafting-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-015-5",
+   "name": "Lettering Week",
+   "summary": "The drafter practices plain lettering until a stranger can read every word.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try and practice",
+     "do": [
+      "Letter a title block",
+      "Date it",
+      "Do two lines a day with guide lines"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have three people read it",
+      "Redo what they stumbled on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-hands-2",
+      "cad-and-drafting-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-020-5",
+   "name": "Drafting Job Interview",
+   "summary": "The student learns from someone who draws plans for work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find and ask",
+     "do": [
+      "Ask a parent to help reach a drafter or designer and stay with you for the whole talk",
+      "Learn what they draw, how they trained and what changes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Describe two jobs",
+      "Show one drawing with permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 20,
+     "can_dos": [
+      "cad-and-drafting-20-head-2",
+      "cad-and-drafting-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-000-2",
+   "name": "Ruler Roads for Toy Cars",
+   "summary": "The learner draws a town of straight roads with a ruler on a big sheet of paper, measures each road and writes its length beside it, and ends with a play mat the family can drive toy cars on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the ruler",
+     "do": [
+      "With a parent, find the zero on a ruler and the long and short marks",
+      "Practice holding the ruler flat with one hand while drawing a line along it with the other",
+      "Draw five practice lines and measure each to the nearest mark"
+     ]
+    },
+    {
+     "name": "Draw the town",
+     "do": [
+      "Tape a big sheet of paper to the table or floor",
+      "Draw at least eight straight roads with the ruler, some long and some short",
+      "Add houses, a shop and a park beside the roads"
+     ]
+    },
+    {
+     "name": "Measure and drive",
+     "do": [
+      "Measure each road to the nearest mark and write its length beside it",
+      "Have a parent pick two roads and measure them again to check your numbers",
+      "Find the longest and shortest roads and race a toy car down each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 0,
+     "can_dos": [
+      "cad-and-drafting-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-000-3",
+   "name": "Two-Week Object Sketchbook",
+   "summary": "Every day for two weeks the learner draws one everyday object, like a mug, a shoe or a box, and a family member guesses what it is; then the learner looks again and adds one detail they missed, ending with a full sketchbook.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the sketchbook",
+     "do": [
+      "Make or pick a small notebook and a pencil just for this",
+      "Write a list of fourteen objects around the home to draw"
+     ]
+    },
+    {
+     "name": "Draw every day",
+     "do": [
+      "Put the day's object on the table in front of you and draw it",
+      "Show the drawing to a family member and see if they can guess what it is",
+      "Look at the object again and add one detail you missed, like a handle, a lid or a label"
+     ]
+    },
+    {
+     "name": "Show the sketchbook",
+     "do": [
+      "Keep going until all fourteen pages are filled",
+      "Pick your clearest drawing and your most improved one",
+      "Show a parent the sketchbook and point out the details you added after looking again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 0,
+     "can_dos": [
+      "cad-and-drafting-00-hands-1",
+      "cad-and-drafting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-000-4",
+   "name": "Picture Labels for the Toy Bins",
+   "summary": "The learner draws clear pictures of what goes in each toy or craft bin, with a ruler-drawn border, so a younger sibling or a visiting child who cannot read yet can tidy up on their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List the bins",
+     "do": [
+      "Find every toy or craft bin in the home and write what belongs in each",
+      "Measure the front of each bin to pick a label size that fits"
+     ]
+    },
+    {
+     "name": "Draw the labels",
+     "do": [
+      "Draw a ruler-straight border on a card for each bin",
+      "Draw the main thing that goes in each bin, big and clear",
+      "Ask a parent which drawing is hardest to tell apart and improve it"
+     ]
+    },
+    {
+     "name": "Test and stick",
+     "do": [
+      "Show the labels to a younger child and see if they can say what goes in each bin",
+      "Fix any label they got wrong",
+      "Stick the labels on and watch a tidy-up where the bins get filled the right way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 0,
+     "can_dos": [
+      "cad-and-drafting-00-hands-1",
+      "cad-and-drafting-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-010-1",
+   "name": "Three Views of a Block Tower",
+   "summary": "The learner builds small towers from wooden blocks or sugar cubes and sketches the front, top and right-side views of each, lined up on the page, then a family member rebuilds a tower from the views alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the views",
+     "do": [
+      "Crouch level with a block and look at it straight from the front, then from straight above, then from the right side",
+      "Explain to a parent where the top view and right-side view go on the page compared with the front view"
+     ]
+    },
+    {
+     "name": "Build and sketch",
+     "do": [
+      "Build three different block towers, each with at least five blocks",
+      "Sketch the front, top and right-side views of each tower on grid paper",
+      "Line the views up so heights match across and widths match up and down"
+     ]
+    },
+    {
+     "name": "Test with a rebuild",
+     "do": [
+      "Knock down one tower and hand your views to a family member",
+      "Watch them rebuild it from the views alone",
+      "If it comes out different, turn the real tower around, find the view that was wrong and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 10,
+     "can_dos": [
+      "cad-and-drafting-10-head-1",
+      "cad-and-drafting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-010-2",
+   "name": "Two Weeks of Dot Paper",
+   "summary": "Every day for two weeks the learner sketches one object in 3D on isometric dot paper, starting with a simple box and working up to a chair or a stepped shelf, and ends with a page of their best drawings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the dot grid",
+     "do": [
+      "Print or draw isometric dot paper",
+      "Draw a single cube by joining dots, with vertical edges straight up and the others on the slants",
+      "Draw an L-shape made of three cubes"
+     ]
+    },
+    {
+     "name": "Draw a shape a day",
+     "do": [
+      "Each day, pick a real object or block shape and sketch it on dot paper",
+      "Make each day's shape a little harder than the day before",
+      "When a drawing looks wrong, turn the real object and try again from a clearer corner"
+     ]
+    },
+    {
+     "name": "Show the best page",
+     "do": [
+      "Redraw your three best shapes neatly on one clean page",
+      "Show the page to a parent with the real objects beside it and point out how each edge matches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 10,
+     "can_dos": [
+      "cad-and-drafting-10-hands-2",
+      "cad-and-drafting-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-010-3",
+   "name": "Views Puzzle Night",
+   "summary": "In one afternoon the learner makes six puzzle cards, each showing only the front, top and side views of a household object, then runs a family game night where everyone guesses the objects from the views.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sketch the views",
+     "do": [
+      "Secretly pick six objects, like a mug, a tissue box or a stool",
+      "Sketch the front, top and right-side views of each in their right places on a card",
+      "Check each card against the real object and fix any view that does not match"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Show one card at a time and let the family guess the object",
+      "After each guess, bring out the real object and explain how each view shows its shape",
+      "Note which card was hardest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 10,
+     "can_dos": [
+      "cad-and-drafting-10-head-1",
+      "cad-and-drafting-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "3d-modeling",
+     "rung": "measure-and-model",
+     "can_dos": [
+      "3d-modeling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-010-5",
+   "name": "Build Cards for a Little Builder",
+   "summary": "The learner designs five block models and draws a build card for each with a 3D sketch on dot paper and its three views, then gives the set to a younger child and helps them build every model from the cards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the models",
+     "do": [
+      "Build five small models from blocks, from easy to tricky",
+      "Count the blocks in each and write it down"
+     ]
+    },
+    {
+     "name": "Draw the cards",
+     "do": [
+      "Sketch each model in 3D on isometric dot paper",
+      "Add the front, top and right-side views lined up below the 3D sketch",
+      "Check each card against its model before taking the model apart"
+     ]
+    },
+    {
+     "name": "Test and give",
+     "do": [
+      "With a grown-up in the room, sit with a younger sibling, cousin or neighbor's child who is 4 or older while they build from the cards",
+      "Fix any card that confused them",
+      "Give them the finished set to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 10,
+     "can_dos": [
+      "cad-and-drafting-10-hands-1",
+      "cad-and-drafting-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-000-6",
+   "name": "Top, Front and Side Cup Hunt",
+   "summary": "You draw one mug from the front, from the side and from straight above and see it turn into three different shapes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it down",
+     "do": [
+      "Put an unbreakable mug on a paper square",
+      "Say what is in front of it, beside it and on top of it"
+     ]
+    },
+    {
+     "name": "Look three ways",
+     "do": [
+      "Get your eye level with the front",
+      "Move to the side where the handle points at you",
+      "Stand and look straight down"
+     ]
+    },
+    {
+     "name": "Draw three",
+     "do": [
+      "Draw each view in its own box",
+      "Keep the mug the same height in the front and side boxes"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Ask someone to stand where each picture was drawn",
+      "Add one thing you missed, such as the rim's second circle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 0,
+     "can_dos": [
+      "cad-and-drafting-00-hands-1",
+      "cad-and-drafting-00-head-1",
+      "cad-and-drafting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-015-6",
+   "name": "Three Views of a Notched Block",
+   "summary": "You make a pencil drawing of an L-shaped block with front, top and side views lined up and its hidden edges dashed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Block in",
+     "do": [
+      "Tape the sheet square to the board",
+      "Draw light construction lines with a straightedge and triangles"
+     ]
+    },
+    {
+     "name": "Project",
+     "do": [
+      "Carry widths from the front view straight up to the top view",
+      "Carry heights straight across to the right side view"
+     ]
+    },
+    {
+     "name": "Line it",
+     "do": [
+      "Darken visible edges thick",
+      "Draw hidden edges as short dashes and center lines as long and short dashes, both thin"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Set dividers or a compass to one depth and test it in the top and side views",
+      "Have an adult find the block's match among three real ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-hands-1",
+      "cad-and-drafting-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-015-7",
+   "name": "Bedroom at a Quarter Inch",
+   "summary": "You measure a bedroom and draw its floor plan at a quarter inch to one foot, dimensioned so furniture can be ordered from it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Sketch the room by hand first",
+      "Tape each wall, opening and corner offset twice and write feet and inches"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Draw walls to scale with an architect's scale or quarter-inch grid",
+      "Show each door with its swing and each window with its symbol"
+     ]
+    },
+    {
+     "name": "Dimension",
+     "do": [
+      "Run dimension lines outside the walls",
+      "Letter a title block with room, scale, date and your name"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Add up each string of dimensions and compare it with the whole wall",
+      "Cut a paper bed to scale and test it against the real gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 15,
+     "can_dos": [
+      "cad-and-drafting-15-hands-3",
+      "cad-and-drafting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-020-6",
+   "name": "Print It at True Size",
+   "summary": "You draw a house key tag in a 2D CAD program and print it so a ruler on the paper reads the same as the screen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Set units first",
+      "Draw a 60 by 30 millimeter tag with 5 millimeter corner radii and a 6 millimeter hole"
+     ]
+    },
+    {
+     "name": "Snap",
+     "do": [
+      "Place the hole with a center snap and an exact offset, not by eye",
+      "Put outline and center lines on separate layers"
+     ]
+    },
+    {
+     "name": "Print",
+     "do": [
+      "Add a 50 millimeter test line",
+      "Print at 1 to 1 and turn off fit to page"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Measure the test line and hole on paper",
+      "If the line is short, find the scale setting that did it and print again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 20,
+     "can_dos": [
+      "cad-and-drafting-20-hands-1",
+      "cad-and-drafting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-020-7",
+   "name": "Hand Drawn, Then Redrawn",
+   "summary": "You time the same bracket drawn by hand and in CAD, then change one size in both and write down what each way is good for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw both",
+     "do": [
+      "Make a pencil front view of a 100 by 60 bracket with two holes",
+      "Draw it in CAD with exact coordinates"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Move one hole 12 millimeters in each",
+      "Record the minutes and what had to be erased"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Zoom in on a CAD corner and use a lens on the pencil one",
+      "List exact sizes, layers, copying and quick changes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Name one job you would still start on paper",
+      "Show a mentor both changed drawings and your times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 20,
+     "can_dos": [
+      "cad-and-drafting-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-020-8",
+   "name": "Three Views From One Model",
+   "summary": "You model a building brick or wooden block in 3D and get its front, top and side views to agree with the real thing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Use a ruler or calipers on length, width, height and every hole",
+      "Sketch it with the numbers beside it"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Draw one closed sketch and extrude it",
+      "Add holes and cuts as later features"
+     ]
+    },
+    {
+     "name": "Project",
+     "do": [
+      "Place front, top and right side views aligned in third-angle layout",
+      "Show hidden lines"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Measure five sizes on the views and on the object",
+      "Fix the model, not the drawing, and mark what was off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 20,
+     "can_dos": [
+      "cad-and-drafting-20-hands-2",
+      "cad-and-drafting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-020-9",
+   "name": "Repair Shop for Lost Knobs",
+   "summary": "You take an order for a missing knob, cap or foot at home and hand over a checked CAD drawing the owner can have printed or made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask what it must fit and how hard it is pushed, and turn down any part for a stove, heater, gas valve, electrical device or vehicle, anything that holds a person up, baby gear, or a medicine or cleaner bottle",
+      "Measure the shaft or hole in three places"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Model the part with a small gap for fit",
+      "Make a drawing with three views and main sizes"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Print the end view at full size on card and try it against the real opening",
+      "Change the gap by half a millimeter if it binds"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give the owner a printed drawing and a file",
+      "Have them check each size against their own measurement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 20,
+     "can_dos": [
+      "cad-and-drafting-20-hands-2",
+      "cad-and-drafting-20-hands-1",
+      "cad-and-drafting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-025-6",
+   "name": "Once and Only Once",
+   "summary": "You repair a badly dimensioned drawing by finding every doubled, missing and chained size and replacing them from sensible surfaces.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark it up",
+     "do": [
+      "Take a practice drawing and circle repeated sizes",
+      "Highlight each feature and look for one nobody located"
+     ]
+    },
+    {
+     "name": "Find the trap",
+     "do": [
+      "Add up a full chain of small sizes and compare it with the overall",
+      "Put one in parentheses as reference or drop it"
+     ]
+    },
+    {
+     "name": "Redo",
+     "do": [
+      "Choose the two surfaces the part sits against",
+      "Dimension holes to their centers from those surfaces, outside the views"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone redraw the part from your sheet only",
+      "Fix whatever they had to ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 25,
+     "can_dos": [
+      "cad-and-drafting-25-head-1",
+      "cad-and-drafting-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-025-8",
+   "name": "Blind Build From Your Sheet",
+   "summary": "You draw a simple folded-card box so completely that another child can make it with school scissors and no words from you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Draw the flat pattern with fold lines and glue tabs",
+      "Decide which edges must match"
+     ]
+    },
+    {
+     "name": "Dimension",
+     "do": [
+      "Size everything from two base edges",
+      "Add a note for card thickness and fold direction"
+     ]
+    },
+    {
+     "name": "Hand it off",
+     "do": [
+      "Give only the drawing, ruler and card to the builder",
+      "Stay silent and write each place they pause"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Measure their box against your numbers",
+      "Correct the drawing and thank them by letting them check the new one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 25,
+     "can_dos": [
+      "cad-and-drafting-25-hands-1",
+      "cad-and-drafting-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-025-9",
+   "name": "The Twelve-Line Check",
+   "summary": "You write your own drawing checklist and use it on five sheets until a mentor finds nothing it should have caught.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "List twelve checks, such as units, scale, projection symbol, hole count, radius marks, center lines, title and date",
+      "Put them in the order you read a sheet"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Check a printed copy with a yellow pen for right and a red pen for wrong",
+      "Never check on the screen alone"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Have a mentor check after you",
+      "Add a line for each fault you both see only now"
+     ]
+    },
+    {
+     "name": "Sign",
+     "do": [
+      "Do the fifth sheet with no help",
+      "Hand it in with the checklist initialed and dated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 25,
+     "can_dos": [
+      "cad-and-drafting-25-heart-1",
+      "cad-and-drafting-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-030-6",
+   "name": "Rule-Driven Shelf Bracket",
+   "summary": "You model a bracket in which hole spacing, ribs and fillets follow from three driving sizes and nothing breaks when they change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan intent",
+     "do": [
+      "Write which sizes drive and which follow",
+      "Say what must stay centered, equal or symmetric"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Fully constrain each sketch so nothing drags",
+      "Use equations or named parameters for spacing"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Double the length, halve the thickness and change the screw size",
+      "Note which feature fails and which reference caused it"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rebuild the weak feature on a base plane",
+      "Make a dimensioned drawing and show a mentor all three sizes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-head-1",
+      "cad-and-drafting-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-030-7",
+   "name": "Balloon the Flashlight",
+   "summary": "You take apart a small unlit AA or AAA flashlight, model its parts and make an exploded drawing with balloons and a parts list.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take apart",
+     "do": [
+      "Pick a flashlight with AA or AAA batteries that lift out, not button cells or a built-in rechargeable pack. Remove the batteries first and leave the lamp unit whole",
+      "Lay the parts in order, out of reach of little children, and photograph them"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Measure and model each main part",
+      "Mate them by axis and face so only the switch moves"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a section of the assembly and an exploded view",
+      "Balloon each item and list number, name, quantity and material"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Run an interference check",
+      "Ask someone to put the real one together from your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-030-8",
+   "name": "Rev A to Rev C",
+   "summary": "You carry one drawing through two controlled changes so anyone can tell what changed, where, when and why.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Release",
+     "do": [
+      "Save Rev A as a locked file",
+      "Use the part number and revision in the file name"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Make a real improvement each week",
+      "Mark it with a revision triangle and cloud, and fill in the revision block with a plain reason"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Move old copies to a superseded folder",
+      "Update the assembly and parts list to match"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give someone all three prints out of order",
+      "Ask them to name the current one and the two changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-030-9",
+   "name": "Ask the Person at the Machine",
+   "summary": "You take a part drawing to a maker, machinist or teacher with a parent and come back with their questions answered on the sheet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bring one printed drawing and the model",
+      "Write the job of the part in one sentence"
+     ]
+    },
+    {
+     "name": "Arrange",
+     "do": [
+      "Set a time to meet in an office or classroom, never on the shop floor",
+      "Stay for the talk"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask which size worries them, how they would hold it and which corner a tool cannot reach",
+      "Write their words on the print"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Revise the drawing with a new revision letter",
+      "Show them each change and ask what is still unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-030-10",
+   "name": "Lid That Clicks Shut",
+   "summary": "You design a two-part box and lid whose fit is tuned in the model, tested in card or print, and recorded on the drawing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decide the fit",
+     "do": [
+      "Choose a gap between lid and box, such as 0.3 millimeter a side",
+      "Make it one parameter shared by both parts"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Build the lid from the box's edge so they grow together",
+      "Add a small ridge and groove"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an adult run the printer, or check two slices drawn at ten times size",
+      "Record tight, loose or right for each gap"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Dimension both parts and draw the closed section",
+      "Write the gap that worked and what you would tell the next maker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 30,
+     "can_dos": [
+      "cad-and-drafting-30-hands-1",
+      "cad-and-drafting-30-hands-2",
+      "cad-and-drafting-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-6",
+   "name": "Same Wall, Three Languages",
+   "summary": "You draw one workbench wall for a carpenter, a machinist and an electrician and list every convention that changes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find sample sheets in architectural, mechanical and electrical practice",
+      "Compare units, scales, line weights and title blocks"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make the wall elevation at half an inch to one foot and a bracket at full size",
+      "Lay out the outlets and lights on a plan with standard electrical symbols"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Show how each marks a hidden thing, a cut, a repeated item and a size",
+      "Note where the same symbol means different things"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone in one of the trades read their sheet aloud",
+      "Correct each symbol they stumble on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-head-1",
+      "cad-and-drafting-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-7",
+   "name": "Template That Survives Monday",
+   "summary": "You build a drawing template with layers, styles and title block that a teammate can open and use without asking you anything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Name layers by the National CAD Standard pattern, such as A-WALL and A-DOOR",
+      "Fix units, line types, text and dimension styles"
+     ]
+    },
+    {
+     "name": "Prove scale",
+     "do": [
+      "Plot a sheet with viewports at two scales",
+      "Measure text height and line type spacing on paper"
+     ]
+    },
+    {
+     "name": "Lock",
+     "do": [
+      "Make the title block fill from fields",
+      "Save it read-only with a half-page guide"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a teammate make a sheet from it cold",
+      "Fix every setting they had to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-hands-2",
+      "cad-and-drafting-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-8",
+   "name": "Weld Symbol Week",
+   "summary": "You learn to read and place standard welding symbols by drawing one joint a day and having each one read back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Study the reference line, arrow side, other side and tail in a current welding symbol chart",
+      "Start with a fillet weld"
+     ]
+    },
+    {
+     "name": "Draw daily",
+     "do": [
+      "Sketch a joint, place its symbol, then draw the finished weld in section",
+      "Add size, length and pitch where needed"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Give a partner the symbol only",
+      "Compare the weld they draw with yours"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Mark up a simple frame with six symbols",
+      "Have a welding teacher check them at a desk, no torch needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-head-1",
+      "cad-and-drafting-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-9",
+   "name": "Ninety-Minute Certification Rehearsal",
+   "summary": "You sit timed practice for a user-level CAD exam and pass with a margin before you book the real one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Copy the exam's published objectives",
+      "Rate yourself on each from real files you have made"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Rebuild short practice parts to a stated mass or area",
+      "Write the feature order before touching the mouse"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Take a full practice test with no help",
+      "Sort misses into misread drawing, wrong command and slow work"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Repeat until two tests in a row clear the pass mark by ten percent",
+      "Show a teacher the results and take the test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-10",
+   "name": "Archive Rescue for the Shop Class",
+   "summary": "You turn a messy shared drawing folder at school or a club into one that anyone can search, restore and trust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Get permission and make a full copy first",
+      "List duplicates, lost references and files named final"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Agree on project, part, sheet and revision in that order",
+      "Rename through the CAD program so assemblies keep their links"
+     ]
+    },
+    {
+     "name": "Back up",
+     "do": [
+      "Keep three copies on two kinds of storage with one off site",
+      "Restore one drawing from the backup to prove it works"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give the teacher a one-page rule",
+      "Time a student finding three drawings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-040-11",
+   "name": "Schematic to Legible Sheet",
+   "summary": "You redraw a hobby club's hand-sketched low-voltage circuit as a clean schematic with reference designators and a parts list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take the sketch and ask what each block does",
+      "Mark connections you cannot read"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Run signals left to right with supply at the top and ground at the bottom",
+      "Use a dot for joined wires and avoid four-way crossings"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Give each part a designator and value",
+      "Match every one to the parts list"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Trace each net against the sketch with a highlighter",
+      "Have the owner sign off before anyone builds from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 40,
+     "can_dos": [
+      "cad-and-drafting-40-hands-1",
+      "cad-and-drafting-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-6",
+   "name": "Twelve Symbols, One Object Each",
+   "summary": "You learn the geometric tolerancing symbols by explaining each with an object in your hand until you can read a full callout aloud.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Group",
+     "do": [
+      "Sort them as form, orientation, location, profile and runout",
+      "Mark which can never use a datum"
+     ]
+    },
+    {
+     "name": "Handle",
+     "do": [
+      "Rock a warped card on glass for flatness",
+      "Roll a pen for circularity and runout",
+      "Use a square for perpendicularity"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Say a whole feature control frame in order, with zone shape, size, modifier and datums",
+      "Draw the zone it describes"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher point to eight callouts on a real drawing",
+      "Say what fails to assemble if each is ignored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-7",
+   "name": "Eight Sheets in Six Hours",
+   "summary": "You produce a complete checked drawing set for a small product or shed against a six-hour clock.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Spend twenty minutes on a sheet list and view layout",
+      "Decide what you will leave out if time runs short"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Do assembly, parts, sections and details in the order a builder needs",
+      "Keep one parts list as the master"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Stop with an hour left and print",
+      "Compare every mating size between sheets"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a mentor count open questions",
+      "Write which twenty minutes you would spend differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-8",
+   "name": "Red, Yellow, Blue Check Print",
+   "summary": "You check another person's drawing set the way a drafting office does and get every correction understood the first time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set colors",
+     "do": [
+      "Agree on yellow for correct, red for change and blue for notes to the drafter",
+      "Work on a dated print"
+     ]
+    },
+    {
+     "name": "Check in passes",
+     "do": [
+      "Go once for sizes and fits, once for views and once for notes",
+      "Work the math on each chain in the margin"
+     ]
+    },
+    {
+     "name": "Mark clearly",
+     "do": [
+      "Write what to change, not only wrong",
+      "Cite the mating part or standard"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Sit with the drafter",
+      "Back-check the new print until each red mark is yellow and have a mentor look for one you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-9",
+   "name": "Ghost Features in an AI Drawing",
+   "summary": "You audit an AI-made part drawing or model and prove with numbers which errors would have reached the shop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get it",
+     "do": [
+      "Give a tool a clear written part description",
+      "Save the result before touching it"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check closed solids, wall thickness and hole count",
+      "Compare each view with the others by projection"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Add the chains and compare mass with a hand estimate",
+      "Look for a thread or material that does not exist"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Sort faults as cosmetic, costly or dangerous",
+      "Mark it accept, fix or reject and have a teacher argue the other side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-10",
+   "name": "Slip Fit or Press Fit",
+   "summary": "You choose shaft and hole limits for three jobs from a published fit table and show the tightest and loosest result of each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort jobs",
+     "do": [
+      "Describe a turning axle, a located pin and a pressed bushing",
+      "Say what must never happen in each"
+     ]
+    },
+    {
+     "name": "Look up",
+     "do": [
+      "Take 25 millimeter H7 and g6 limits from a fit table",
+      "Find a transition and an interference fit for the others"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Work out greatest and least clearance",
+      "Draw the zones as bars above and below the nominal size"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Put limits on both part drawings",
+      "Have a mentor name two measured parts and say if they fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-head-1",
+      "cad-and-drafting-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-050-11",
+   "name": "Drawing Set for a Little Library",
+   "summary": "You prepare a full build set for a community book box and correct it from the questions of the volunteers who will build it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Get size, site and permission from the group",
+      "Ask about rain, wheelchair reach and door swing"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make plan, elevations, section through the roof edge, joint details and a cut list",
+      "Choose lumber by its actual size"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Add up the cut list against whole boards with saw width allowed",
+      "Have another drafter mark the set"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Walk the builders through it on paper",
+      "Log each question and issue a revised set before any cutting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 50,
+     "can_dos": [
+      "cad-and-drafting-50-hands-1",
+      "cad-and-drafting-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-6",
+   "name": "Follow One Change to the Floor",
+   "summary": "You trace a real or sample engineering change from request to released drawing and map where it could have gone wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get permission to read one closed change package",
+      "List request, reason, approvals, revised sheets and effective date"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw each hand it passed through with days waiting",
+      "Mark what happened to parts already made"
+     ]
+    },
+    {
+     "name": "Probe",
+     "do": [
+      "Ask how the shop knew the old print was dead",
+      "Find one step that relied on memory"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Walk your lead through the route without notes",
+      "Say when a change needs a new part number instead of a new revision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-7",
+   "name": "Napkin to Released Sheet",
+   "summary": "You turn an engineer's freehand sketch into a finished drawing to company standard and get it through checking in two rounds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Restate the part's job and critical sizes to the engineer",
+      "List what the sketch leaves out"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Choose the main view from how the part sits in use",
+      "Apply the company's template, notes and tolerance block"
+     ]
+    },
+    {
+     "name": "Self-check",
+     "do": [
+      "Print and trace each sketch size to your sheet",
+      "Check material, finish and thread notes against the standard"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Send it with a note of assumptions",
+      "Record each checker mark by type and return it once with all closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-8",
+   "name": "The Question Log",
+   "summary": "You log every unclear markup for a season and learn to ask questions that get settled in one reply.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Catch",
+     "do": [
+      "Stop at each mark you could read two ways",
+      "Write both readings before asking anyone"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Send sheet, zone, the two readings and which one you would choose",
+      "Group small questions, but send a stopping one at once"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Log the answer, who gave it and the date",
+      "Put lasting ones into a personal standards sheet"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count how many took a second reply",
+      "Show your lead one guess you avoided and what it would have cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-9",
+   "name": "Certified Drafter Portfolio Check",
+   "summary": "You prepare for a professional drafting certification and match each exam topic with a released sheet of your own.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Copy the topics from the current ADDA guide or an equal exam",
+      "Beside each write a drawing number that proves it"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Take assigned work in your two weakest topics",
+      "Relearn geometric construction and standard abbreviations by hand"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Sit a timed paper",
+      "Explain every miss from a standard or textbook, not from memory"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Pass the exam or have a senior drafter score five released sheets against the topic list",
+      "Correct what they mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-10",
+   "name": "As-Built From Red Marks",
+   "summary": "You turn a contractor's marked prints into a clean record set and leave no marked change lost or guessed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Number each red mark and photo in the office",
+      "Tie it to every sheet it touches"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show new positions with the measured ties given",
+      "Cloud nothing on the final record set unless the client's standard asks for it"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "List marks that clash or lack a size",
+      "Get the answer from the field lead in writing"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have a second drafter pick fifteen marks and find each one",
+      "Label the set with source, date and what was not verified"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-hands-1",
+      "cad-and-drafting-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-060-11",
+   "name": "Walk a Student Through Release",
+   "summary": "You show a drafting class how a drawing earns its release, using one sheet with your own old mistakes on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a drawing you are allowed to show",
+      "Remove client names and keep the check marks"
+     ]
+    },
+    {
+     "name": "Stage it",
+     "do": [
+      "Give students the jobs of drafter, checker, engineer and document control",
+      "Pass the sheet around with an error hidden in it"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Let the wrong print reach the pretend shop",
+      "Ask who could have stopped it and how"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have each student write one clear question to the engineer",
+      "Take their best question back to your team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 60,
+     "can_dos": [
+      "cad-and-drafting-60-head-1",
+      "cad-and-drafting-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-6",
+   "name": "Datums From How It Mounts",
+   "summary": "You tolerance a mounting bracket from its real seating faces and justify every control to the person who inspects it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find function",
+     "do": [
+      "List what it bolts to, in what order it seats and what must align",
+      "Choose primary, secondary and tertiary datums from that"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Use flatness on the seat, perpendicularity on the locating face and position on the holes",
+      "Remove any control with no reason"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Set hole position from the fastener formula, hole minus screw size for floating bolts",
+      "Try maximum material condition and show the bonus"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Sketch how it would be held and measured",
+      "Have an inspector or senior designer question each datum"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-7",
+   "name": "Stack the Gear Case",
+   "summary": "You run worst-case and statistical stack-ups on an assembly gap and show whether the parts will always go together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Loop",
+     "do": [
+      "Draw the vector loop from one side of the gap to the other",
+      "Give each size a sign and convert to equal tolerances"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Add up the worst case",
+      "Work out root sum square and state what it assumes about each process"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "List what share each part gives to the total",
+      "Loosen the cheap one and tighten the one that matters"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Measure ten real or sample sets of data",
+      "Tell your team if the prediction held and what to change on which drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-8",
+   "name": "Casting and Its Machined Twin",
+   "summary": "You detail a cast housing as a raw casting drawing and a machined drawing that share datum targets and agree on every wall.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Shape",
+     "do": [
+      "Add draft, even walls and fillets from the foundry's guide",
+      "Place the parting line where it helps"
+     ]
+    },
+    {
+     "name": "Target",
+     "do": [
+      "Set datum targets on the raw surfaces for the first cut",
+      "Tie the first machined face to them"
+     ]
+    },
+    {
+     "name": "Allow",
+     "do": [
+      "Leave machining stock and check the thinnest wall at the worst shift",
+      "Control the outside with profile"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a foundry or manufacturing engineer comment on both sheets",
+      "Revise and list each cost they removed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-hands-2",
+      "cad-and-drafting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-9",
+   "name": "Letter to the Shop After a Scrap",
+   "summary": "You own one drawing error that reached manufacturing, fix the parts plan and change the step that let it pass.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Say it",
+     "do": [
+      "Tell the shop lead and your manager the same day",
+      "Hold the print and list parts made, in work and shipped"
+     ]
+    },
+    {
+     "name": "Contain",
+     "do": [
+      "Work with engineering on use, rework or scrap for each group",
+      "Issue the corrected revision"
+     ]
+    },
+    {
+     "name": "Find cause",
+     "do": [
+      "Ask why the drafter, the checker and the first inspection each missed it",
+      "Stop at a cause you can change"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change a template, model check or checklist",
+      "Test it on ten old drawings and report what else it caught"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-10",
+   "name": "Expert Part in Fifty Minutes",
+   "summary": "You train for a professional CAD certification by building complex parts and assemblies to an exact mass and then editing them fast.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set base",
+     "do": [
+      "Time three practice parts with changes",
+      "Save your feature trees"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Rebuild one with fewer sketches and references to base planes",
+      "Compare how each version takes the edit"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Do a part, a moving assembly and a collision question each week",
+      "Check mass and center of mass to the stated digits"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Take a full practice exam twice on separate days",
+      "Show a senior designer the feature tree of your slowest part and take their fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-070-11",
+   "name": "Gauge Talk With Inspection",
+   "summary": "You sit with a quality inspector over your own drawing in the inspection office and learn which callouts can be measured as you meant them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bring",
+     "do": [
+      "Take one toleranced drawing and its inspection report",
+      "Mark three controls you doubt"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn how they simulate each datum and where they probe",
+      "Ask which callouts they read another way"
+     ]
+    },
+    {
+     "name": "Compute",
+     "do": [
+      "Convert a hole's x and y error to position as twice the root of the sum of squares",
+      "Decide pass or fail together"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rewrite two callouts so the intent is clear",
+      "Send the sheet back and have them explain it to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 70,
+     "can_dos": [
+      "cad-and-drafting-70-head-1",
+      "cad-and-drafting-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-080-7",
+   "name": "Thirty Days as Checker",
+   "summary": "You serve as the release checker for a team and record what you caught, what you let through and what you sent back wrongly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set order",
+     "do": [
+      "Check function and fit first, then manufacture, then standards, then format",
+      "Open the mating parts each time"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Rebuild the critical stack yourself",
+      "Read notes as a supplier who has never met the team"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Sort findings by cause and severity",
+      "Log each one the designer proved wrong"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare escapes with last month's release",
+      "Give the team its three most common faults and one checklist line to drop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 80,
+     "can_dos": [
+      "cad-and-drafting-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-080-8",
+   "name": "Write the Standard Smaller",
+   "summary": "You cut a team's drawing standard to what people use, tie each rule to a reason and roll it out with a trial.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect real drawings and list each rule broken",
+      "Ask who needs each rule and what happens without it"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Delete rules that only repeat the national standard",
+      "Point to the clause instead"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run it on one project",
+      "Count questions, check time and rework before and after"
+     ]
+    },
+    {
+     "name": "Issue",
+     "do": [
+      "Publish with owner, date and change route",
+      "Have a supplier and a new drafter each work from it cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 80,
+     "can_dos": [
+      "cad-and-drafting-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-080-9",
+   "name": "Macro With a Safety Catch",
+   "summary": "You automate one dull drawing task, such as filling title blocks or exporting sheets, and prove it cannot spoil a released file.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Time the task by hand on twenty sheets",
+      "Write exactly what the tool may and may not touch"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Work on copies",
+      "Make it stop on locked, renamed or missing files and write a log"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Feed it odd units, blank fields and an old template",
+      "Compare outputs with hand-made ones"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Give it a version, an owner and an off switch",
+      "Report hours saved and errors after a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 80,
+     "can_dos": [
+      "cad-and-drafting-80-hands-2",
+      "cad-and-drafting-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-080-10",
+   "name": "New Drafter's First Ten Sheets",
+   "summary": "You teach a new drafter the team's standards through ten real sheets and step back as their check marks fall.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Show one good sheet and say why each choice was made",
+      "Let them mark up a bad one"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Check their first three beside them",
+      "Ask what the rule protects before you give the answer"
+     ]
+    },
+    {
+     "name": "Fade",
+     "do": [
+      "Move from full checks to samples when the same mark stops coming back",
+      "Keep a chart of marks by type"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have them explain a standard to another person",
+      "Ask which rule you taught badly and rewrite that page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 80,
+     "can_dos": [
+      "cad-and-drafting-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-080-11",
+   "name": "Checker's Blind Test",
+   "summary": "You check a seeded drawing package under test conditions and have your misses scored by a senior checker.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask a senior colleague to plant fifteen faults in a package, including one bad stack and one impossible inspection",
+      "Set a fair time"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Work from prints, models and the standard only",
+      "Write each finding with its consequence"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Count caught, missed and false marks",
+      "Separate those you never looked for from those you saw and trusted"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Revise your order of checking",
+      "Repeat with a new package a month later and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 80,
+     "can_dos": [
+      "cad-and-drafting-80-hands-1",
+      "cad-and-drafting-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-090-6",
+   "name": "One Source of Truth Map",
+   "summary": "You design how an organization's models, drawings and changes are created, released, used and kept, and test it on one old product.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Pick a ten-year-old product",
+      "Try to find its exact released model, drawing, material and change history"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Define states such as in work, in review, released and obsolete",
+      "Say who may move a file between them"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Choose open formats such as STEP and PDF for long-term copies",
+      "Set how long each record is held and who checks it still opens"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run a new part and an urgent change through on paper",
+      "Have quality, purchasing and the shop each find their file unaided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 90,
+     "can_dos": [
+      "cad-and-drafting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-090-7",
+   "name": "Discipline Conflict Room",
+   "summary": "You lead documentation for a large project from sheet list to final issue and settle clashes between disciplines on a fixed weekly beat.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Build the drawing list with hours, owner and need date",
+      "Tie each issue to what is bought or built next"
+     ]
+    },
+    {
+     "name": "Set the beat",
+     "do": [
+      "Freeze shared models on the same day each week",
+      "Publish clashes ranked by cost"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Bring both leads to the model",
+      "Record the decision, the loser's cost and the sheets to change"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Track planned against issued",
+      "Report late sheets with causes and have the client's document controller audit the last issue"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 90,
+     "can_dos": [
+      "cad-and-drafting-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-090-9",
+   "name": "Credit Line on Every Release",
+   "summary": "You mentor three drafters toward design work and make sure their names are on the decisions they made.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask each what they want to design",
+      "Compare it with the work they are given now"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give each one a real design choice with limits and a deadline",
+      "Ask for two options and a reason"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Name the author in the review, the release note and the manager's report",
+      "Correct anyone who credits you"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Review at six months what each now decides alone",
+      "Ask them what you still hold too tightly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 90,
+     "can_dos": [
+      "cad-and-drafting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-090-10",
+   "name": "Survive the Lost Server Drill",
+   "summary": "You run a recovery exercise in which the drawing vault is gone and prove which released data your team can really bring back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on an isolated test copy with the IT lead",
+      "Choose fifty released items across several years"
+     ]
+    },
+    {
+     "name": "Restore",
+     "do": [
+      "Bring them back from backup only",
+      "Time it and check revision, references and signatures"
+     ]
+    },
+    {
+     "name": "Work around",
+     "do": [
+      "Have the shop say what it could still build that day",
+      "Find private copies people trust instead"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give leaders the count recovered, the count wrong and the hours",
+      "Fix the worst gap and repeat on ten items"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 90,
+     "can_dos": [
+      "cad-and-drafting-90-head-1",
+      "cad-and-drafting-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-090-11",
+   "name": "Visit Three Drawing Users",
+   "summary": "You spend time in the offices of a buyer, a quality planner and a field service lead and redesign one document around what they do with it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get permission and choose people who receive your files but never ask for changes",
+      "Meet at their desks, not on a live floor"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Ask them to open your latest package",
+      "Note what they retype, print, ignore or measure off the screen"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Change one output, such as a parts list or change notice",
+      "Give each user a sample"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count retyped fields and questions for a month",
+      "Tell the drafting team what users had been too polite to say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 90,
+     "can_dos": [
+      "cad-and-drafting-90-hands-2",
+      "cad-and-drafting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-6",
+   "name": "Senior Exam, Then the Why",
+   "summary": "You prepare for a senior-level tolerancing certification and defend the reasoning of ten hard rules before two experts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Take the published topic list for the senior exam",
+      "Mark each topic as apply, explain or shaky"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Solve composite position, profile with unequal zones, datum shift and simultaneous requirements",
+      "Draw the zones by hand"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Read the mathematical definition for any rule you only remember",
+      "Write a part that breaks if the rule were otherwise"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer two experts with sketches, not clause numbers alone",
+      "Take the exam and teach the topic you scored lowest on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-7",
+   "name": "Clause Change With Shop Evidence",
+   "summary": "You bring a national drawing standard committee a proposed wording change backed by data on how people misread the present one.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Collect cases where trained people split on one clause",
+      "Remove company details"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give twenty designers and inspectors the current wording and yours",
+      "Compare agreement and time"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Follow the committee's public procedure",
+      "Submit text, figure, reason and effect on old drawings"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Respond to each comment",
+      "Accept a better version and report the result to those who took part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-8",
+   "name": "What a Human Must Still Check",
+   "summary": "You set the checking rules for AI-made drawings in an organization from a measured study of what the tools get wrong.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Take one hundred generated sheets over simple, complex and unusual parts",
+      "Have two checkers score each without seeing the other"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Rate errors by harm and by how easy they are to miss",
+      "Note faults that look tidy"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Assign each check to software, a drafter or an engineer",
+      "Keep function, datum choice and release with named people"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Plant known faults every quarter",
+      "Tighten or relax a rule only on the results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-9",
+   "name": "Follow the Bad Drawing Downstream",
+   "summary": "You price a year of drawing errors from desk to scrap bin and use it to win one standard that prevents the costliest kind.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect change orders, scrap reports, supplier questions and field fixes",
+      "Read each to find if the drawing truly caused it"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Add labor, material, delay and rework with finance",
+      "Give a range where records are thin"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write one standard aimed at the largest preventable cause",
+      "Include the shop in the wording"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare a year after with the year before at equal output",
+      "Publish the cases it did not prevent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-hands-1",
+      "cad-and-drafting-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-10",
+   "name": "Standard for the Tired Reader",
+   "summary": "You rebuild an organization's drawing layout for people reading in poor light, gloves, second languages or with color blindness.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Interview makers, inspectors and installers in a break room",
+      "Ask for the sheet they hate most"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Raise text and symbol size, drop color-only meaning and put the critical sizes where eyes land first",
+      "Keep to the national standard"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Time ten readers finding six facts on a dim print",
+      "Count wrong answers old against new"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Issue the format with the test results",
+      "Have the slowest reader in the test approve the final sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cad-and-drafting-100-11",
+   "name": "Teach the Teachers of Tolerance",
+   "summary": "You train a group of instructors to teach geometric tolerancing by function and check the results in their students' drawings.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write six cases with a real failure, a part to handle and a gauge sketch",
+      "Leave rules out until the part demands them"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Have each instructor teach a case while others play confused students",
+      "Correct the explanation, not the person"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Collect student drawings before and after",
+      "Have an outside expert score datum choice without knowing which is which"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Hand over the cases with an owner",
+      "Drop the one that taught least and publish why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cad-and-drafting",
+     "rung": 100,
+     "can_dos": [
+      "cad-and-drafting-100-head-1",
+      "cad-and-drafting-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

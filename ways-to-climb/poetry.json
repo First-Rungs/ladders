@@ -1,0 +1,840 @@
+{
+ "ladder": "poetry",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-poetry-play-with-words-4",
+   "name": "Like a What",
+   "summary": "The poet makes surprising comparisons for ordinary things.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and compare",
+     "do": [
+      "Find five plain objects",
+      "Write three likenesses for each"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Turn the best into a short poem",
+      "Read it aloud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "play-with-words",
+     "can_dos": [
+      "poetry-1-hands-2",
+      "poetry-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-play-with-words-1",
+   "name": "Sit Spot List Poem",
+   "summary": "The learner sits in one spot outdoors, lists everything they see, hear and wonder about, and turns the list into a list poem with at least two comparisons in it. The finished poem is copied out neatly, decorated and hung where the family will read it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sit and list",
+     "do": [
+      "With a grown-up beside you, pick a spot in the yard, on the step or in a nearby park, away from roads and water, and sit quietly for ten minutes",
+      "Write or tell a grown-up everything you see, hear and smell, one thing per line",
+      "Add two things you wonder about from where you sit"
+     ]
+    },
+    {
+     "name": "Build the poem",
+     "do": [
+      "Circle the six to ten lines you like best and put them in an order that sounds good",
+      "Turn two of the lines into comparisons by saying what the thing is like",
+      "Give the poem a first line and a last line that tell the reader where you were"
+     ]
+    },
+    {
+     "name": "Copy and hang it",
+     "do": [
+      "Read the poem aloud and change any line that trips your tongue",
+      "Copy it out in your best writing on a clean sheet and draw around the edges",
+      "Hang it up at home and point out your two comparisons to someone who reads it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "play-with-words",
+     "can_dos": [
+      "poetry-1-hands-1",
+      "poetry-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-play-with-words-2",
+   "name": "Rhyme and Picture Hunt",
+   "summary": "The learner works through ten short poems from library books with three colored pencils, marking every rhyme, every repeat and the strongest picture word in each. It ends with the learner doing the same out loud on a poem they have never heard before.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three things",
+     "do": [
+      "Borrow two or three books of poems for children from a library and pick ten short poems you like the sound of",
+      "With a grown-up, find words that rhyme in one poem and underline them in one color on a copy",
+      "Find a word or line that repeats and mark it in a second color, then circle the word that puts the clearest picture in your head"
+     ]
+    },
+    {
+     "name": "Mark the poems",
+     "do": [
+      "Copy out or photocopy four more poems and mark all three things in each with a grown-up nearby to ask",
+      "Mark the last five poems on your own",
+      "Put a star on any poem that has no rhyme at all and say what it has instead"
+     ]
+    },
+    {
+     "name": "Spot them in a new poem",
+     "do": [
+      "Ask a grown-up to read you a short poem you have never heard, twice",
+      "Call out the rhymes and repeats you hear and name the strongest picture word",
+      "Show your ten marked poems and say which picture word is your favorite and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "play-with-words",
+     "can_dos": [
+      "poetry-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-play-with-words-3",
+   "name": "Poems for Three People",
+   "summary": "The learner writes a short poem for each of three people who could use a lift, such as a grandparent, a neighbor or a friend who is unwell, with a comparison in each one about that person. Each poem is made into a card, read aloud to the person and left with them to keep.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and notice",
+     "do": [
+      "Pick three people you know who would enjoy a poem made just for them",
+      "For each person, list five things you love or notice about them",
+      "For each person, think of one thing they are like, such as a warm blanket or a busy bee"
+     ]
+    },
+    {
+     "name": "Write each poem",
+     "do": [
+      "Turn each list into a short list poem or rhyming poem of four to eight lines",
+      "Put your comparison into each poem",
+      "Read each poem aloud to a grown-up and fix any line that does not sound right"
+     ]
+    },
+    {
+     "name": "Read and give",
+     "do": [
+      "Copy each poem onto a folded card and decorate it",
+      "Practice reading each one aloud slowly and clearly",
+      "Read each poem aloud to its person, face to face or on a call with a parent, and give or send them the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "play-with-words",
+     "can_dos": [
+      "poetry-1-hands-1",
+      "poetry-1-hands-2",
+      "poetry-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-shapes-of-poems-1",
+   "name": "Pocket Notebook Season",
+   "summary": "For one season the learner carries a small notebook everywhere and catches things worth keeping: something seen, a word they like, a line that arrives from nowhere. Once a week the family hears a few entries, and by the end the learner has a full notebook and one poem made from it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Pick a notebook small enough to carry and tie a pencil to it",
+      "Mark three kinds of entry on the first page: things I noticed, words I like, lines that came to me",
+      "Agree a weekly time with your family to share a few entries"
+     ]
+    },
+    {
+     "name": "Catch and share",
+     "do": [
+      "Write at least one entry a day, with the date, wherever you happen to be",
+      "Once a week, take the notebook outdoors for ten minutes, with a grown-up beside you if you are under 8, and write only what your senses give you",
+      "At the weekly share, read out three entries and star the one your family reacts to most"
+     ]
+    },
+    {
+     "name": "Mine it for a poem",
+     "do": [
+      "At the end of the season, read the whole notebook and copy out your ten best entries",
+      "Build one poem from them, changing and joining entries as you need",
+      "Show your family the notebook and the poem, and point to the entries the poem grew from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "shapes-of-poems",
+     "can_dos": [
+      "poetry-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-shapes-of-poems-2",
+   "name": "Family Poem Form Night",
+   "summary": "The learner prepares rule cards for three poem forms and hosts a family game night where everyone writes one poem in each form against a timer. The learner explains each form, then acts as judge, checking every poem against its card.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the rule cards",
+     "do": [
+      "Pick three forms from haiku, limerick, cinquain, acrostic and free verse, and read examples of each in a library book",
+      "Write a rule card for each: how many lines, any syllable count or rhyme pattern, and what the form is good for",
+      "Write one example of your own on the back of each card and check it against the rules"
+     ]
+    },
+    {
+     "name": "Host the night",
+     "do": [
+      "Explain each form to your family from memory, using the card only if you get stuck",
+      "Pull a subject from a hat for each round and give everyone five minutes to write",
+      "Have each person read their poem aloud"
+     ]
+    },
+    {
+     "name": "Judge by the rules",
+     "do": [
+      "Check each poem against its rule card, counting lines and syllables or listening for the rhyme pattern",
+      "Tell each writer kindly where a poem kept the pattern and where it slipped",
+      "Say which form asks the most of a writer and why you think so"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "shapes-of-poems",
+     "can_dos": [
+      "poetry-2-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 20,
+     "can_dos": [
+      "creative-writing-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-shapes-of-poems-3",
+   "name": "Haiku Trail Walk",
+   "summary": "The family walks a nearby trail and the learner stops at five places to write down exactly what is there in a notebook. Back home each stop becomes a haiku that keeps the five, seven, five syllable pattern, and the five are strung together as a record of the walk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and note",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Read a few haiku and clap out the syllables in each line until you can hear five, seven, five",
+      "On a nearby trail, stop at five places and write what you see, hear and feel at each in your notebook",
+      "At each stop, write down one small thing most people would walk straight past"
+     ]
+    },
+    {
+     "name": "Shape each haiku",
+     "do": [
+      "Turn each stop's notes into three lines about one moment",
+      "Count the syllables on your fingers and swap words until each line fits the pattern",
+      "Cut any word that explains a feeling instead of showing the thing itself"
+     ]
+    },
+    {
+     "name": "Read the walk back",
+     "do": [
+      "Copy the five haiku in walking order onto one long strip of paper",
+      "Read them aloud to the people who walked with you and ask whether they can tell where each stop was",
+      "Let someone check the syllable count of any haiku they choose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "shapes-of-poems",
+     "can_dos": [
+      "poetry-2-hands-1",
+      "poetry-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-shapes-of-poems-4",
+   "name": "Line Break Scissors Workshop",
+   "summary": "The learner writes a few plain sentences about one vivid moment, cuts them into single words and phrases, and lays them out as a free-verse poem three different ways. It ends with the learner reading the versions aloud, choosing one, and explaining why a line ends where it does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write and cut",
+     "do": [
+      "Keep a grown-up nearby",
+      "Write four or five plain sentences about one moment you remember clearly",
+      "Read two free-verse poems from a library book aloud and notice where each line stops",
+      "Copy your sentences out large and cut them into single words and short phrases with paper scissors"
+     ]
+    },
+    {
+     "name": "Try three layouts",
+     "do": [
+      "Lay the pieces out as a poem with long lines, read it aloud, and photograph or copy it down",
+      "Lay them out again with very short lines, pausing a little at each line end as you read",
+      "Make a third version that ends some lines on the words you most want a reader to notice"
+     ]
+    },
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Read all three versions aloud to someone and ask which one they felt most",
+      "Pick your final version and glue it down",
+      "Point to one line break and explain what it does: a pause, a surprise, or weight on one word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "shapes-of-poems",
+     "can_dos": [
+      "poetry-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-shapes-of-poems-5",
+   "name": "One Subject Three Shapes",
+   "summary": "The learner picks one subject they know well, such as a pet, a storm or a grandparent's kitchen, and writes about it three times: as a cinquain, as a limerick or acrostic, and as a free-verse poem. The three poems are bound into a small hand-made book with a note on what each form let them say.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick and gather",
+     "do": [
+      "Choose one subject you could talk about for ten minutes without stopping",
+      "Fill a page with details about it: looks, sounds, smells, things it does, how you feel about it",
+      "Look up the pattern of each form you will use and copy it onto the top of a fresh page"
+     ]
+    },
+    {
+     "name": "Write the three poems",
+     "do": [
+      "Write the cinquain, keeping to its five lines and its pattern",
+      "Write the limerick or acrostic, keeping its rhyme pattern or its spelled-out word",
+      "Write the free-verse poem, choosing every line break on purpose"
+     ]
+    },
+    {
+     "name": "Check and bind",
+     "do": [
+      "Check each poem line by line against its pattern and fix any line that breaks it",
+      "Fold and staple a small book and copy one poem onto each spread",
+      "On the last page, write one thing each form let you say that the others did not",
+      "Hand the book to a reader, ask them to check one poem against its pattern, and explain one line break in the free-verse poem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "shapes-of-poems",
+     "can_dos": [
+      "poetry-2-hands-1",
+      "poetry-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 20,
+     "can_dos": [
+      "creative-writing-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-craft-and-revision-1",
+   "name": "Five Drafts of One Poem",
+   "summary": "The learner takes one poem of their own through five drafts, cutting extra words, sharpening each image and reading it aloud to test the sound. All five drafts are kept side by side in a folder, with a note on what changed each time and why.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the poem",
+     "do": [
+      "Choose a poem you wrote that you still care about but that does not feel finished",
+      "Copy it out clean as draft one and date it",
+      "Underline the lines you would keep no matter what"
+     ]
+    },
+    {
+     "name": "Cut and sharpen",
+     "do": [
+      "For draft two, cross out every word the poem works without and read it again",
+      "For draft three, swap each vague word such as nice or thing for something a reader could see, hear or touch",
+      "Find one place to add a metaphor or a sound pattern such as alliteration, and try it"
+     ]
+    },
+    {
+     "name": "Test the sound",
+     "do": [
+      "Read draft three aloud slowly and mark every place you stumble or run out of breath",
+      "Make draft four by fixing those places, tapping out the stressed syllables in the lines that drag",
+      "Leave it for a few days, then read it aloud once more and make draft five"
+     ]
+    },
+    {
+     "name": "Show the drafts",
+     "do": [
+      "Lay the five drafts side by side in a folder",
+      "Write a short note under each saying what you changed and why",
+      "Read draft one and draft five aloud to someone and ask which lines got stronger"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "craft-and-revision",
+     "can_dos": [
+      "poetry-3-hands-1",
+      "poetry-3-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 40,
+     "can_dos": [
+      "creative-writing-40-hands-1",
+      "creative-writing-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-craft-and-revision-2",
+   "name": "Poem Swap Partners",
+   "summary": "Each week for a season the learner swaps a poem with a writing partner, a sibling, cousin or friend whose parent has agreed, and each gives the other specific, kind feedback using three set questions. By the end both have a folder of poems with the feedback they got and the changes they made.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the swap rules",
+     "do": [
+      "Choose a partner: a sibling or cousin, or a friend whose parent agrees to the swap",
+      "Agree where swaps happen: at a home with a parent in earshot, by handing paper copies over, or in a library youth writing group run by staff",
+      "Agree three feedback questions: what picture stayed with you, which line sounded best, and where did you get lost"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Swap every week",
+     "do": [
+      "Bring one new or revised poem to each swap",
+      "Answer the three questions about your partner's poem with a specific line for each",
+      "Say one thing you liked before anything you would change"
+     ]
+    },
+    {
+     "name": "Revise from feedback",
+     "do": [
+      "Write the feedback you got on the back of your poem",
+      "Choose which suggestions to take and which to leave, and say why",
+      "Bring the revised poem back the next week"
+     ]
+    },
+    {
+     "name": "Look back together",
+     "do": [
+      "At the end of the season, each pick the poem that changed most",
+      "Read the first and last version aloud to each other",
+      "Tell your partner which piece of their feedback helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "craft-and-revision",
+     "can_dos": [
+      "poetry-3-heart-1",
+      "poetry-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-craft-and-revision-3",
+   "name": "Sound and Image Field Guide",
+   "summary": "The learner builds a field guide to imagery, metaphor, alliteration, assonance and stressed syllables, with one example of each found in a published poem from a library book and one of their own. It ends with a mentor or adult handing them a new poem and the learner finding and naming each device aloud.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the five terms",
+     "do": [
+      "Look up imagery, metaphor, alliteration, assonance and stressed syllables in a library book about poetry",
+      "Write each term on its own page in your own words",
+      "Clap out the stressed syllables in your own name and in three lines you know by heart"
+     ]
+    },
+    {
+     "name": "Hunt in published poems",
+     "do": [
+      "Read poems from two or three library collections and copy one clear example of each device onto its page",
+      "Write the poet's name and the poem's title under each example",
+      "Say in one sentence what each example does for the reader"
+     ]
+    },
+    {
+     "name": "Make your own examples",
+     "do": [
+      "Write your own line for each device on its page",
+      "Read the field guide aloud to a family member",
+      "Fix any example that does not really show the device"
+     ]
+    },
+    {
+     "name": "Name them in a new poem",
+     "do": [
+      "Ask a mentor or adult to choose a published poem you have not read",
+      "Read it aloud and name each device as you find it",
+      "Mark the stressed syllables in two lines and read them with the beat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "craft-and-revision",
+     "can_dos": [
+      "poetry-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-craft-and-revision-4",
+   "name": "A Poem for the Occasion",
+   "summary": "For a family occasion such as a birthday, a wedding anniversary, a remembrance or a welcome, the learner chooses a published poem that fits, learns it by heart and recites it so its meaning reaches the room. They also give the person it honors a handwritten copy with a line on why it was chosen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the poem",
+     "do": [
+      "Ask a parent about an upcoming family occasion where a poem would be welcome",
+      "Read poems from library collections and pick one that fits the person and the day",
+      "Check with a parent that the poem suits the occasion"
+     ]
+    },
+    {
+     "name": "Understand it",
+     "do": [
+      "Write what the poem means in your own words, stanza by stanza",
+      "Mark its strongest image and any metaphor or sound pattern",
+      "Mark where it should slow down, pause and land"
+     ]
+    },
+    {
+     "name": "Learn it by heart",
+     "do": [
+      "Learn it a stanza at a time, adding one each day",
+      "Say the whole poem to a family member with no paper",
+      "Practice saying the key lines as if you mean them, not as if you are reciting"
+     ]
+    },
+    {
+     "name": "Recite and give",
+     "do": [
+      "Recite the poem at the occasion, with a sentence beforehand on why you chose it",
+      "Give the person it honors a handwritten copy with the poet's name",
+      "Afterward, write down which line people mentioned to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "craft-and-revision",
+     "can_dos": [
+      "poetry-3-hands-2",
+      "poetry-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-a-small-collection-6",
+   "name": "Villanelle's Two Stubborn Lines",
+   "summary": "Write a villanelle whose two repeated lines mean something different by the end than they did at the start.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read Dylan Thomas's \"Do Not Go Gentle into That Good Night\"",
+      "Mark its nineteen lines, two rhymes and two refrains",
+      "Note where each refrain returns"
+     ]
+    },
+    {
+     "name": "Forge",
+     "do": [
+      "Write the two refrain lines first",
+      "Make them rhyme and make each stand alone",
+      "Test them in five different settings"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write five three-line stanzas and a closing four",
+      "Let punctuation or context shift a refrain",
+      "Keep a list of rhyme words before you commit"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Read it to a mentor",
+      "Point to the refrain that changed most",
+      "Say what the form made you write that free verse would not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "a-small-collection",
+     "can_dos": [
+      "poetry-4-head-1",
+      "poetry-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-a-small-collection-7",
+   "name": "Volta at Line Nine",
+   "summary": "Write one Petrarchan and one Shakespearean sonnet on the same quarrel and show where each one turns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scan",
+     "do": [
+      "Mark the stresses in one sonnet by Shakespeare and one Petrarchan sonnet written in English, such as The New Colossus by Emma Lazarus",
+      "Write the rhyme scheme beside it"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Use fourteen lines and mostly ten syllables",
+      "Turn at the ninth line in one and save the twist for the couplet in the other"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Read with a tapping finger",
+      "Change a line that forces a stress onto the wrong syllable",
+      "Keep one broken beat only for a reason"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Tell a mentor what the couplet did to your argument",
+      "Have them mark the turns with no hint and move one they miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "a-small-collection",
+     "can_dos": [
+      "poetry-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-a-small-collection-8",
+   "name": "Blind Test With the Machine",
+   "summary": "Set a poem of yours beside an AI tool's poem on the same subject and argue from the words which is stronger.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Generate",
+     "do": [
+      "With a parent's agreement if needed, give the tool only the subject and length",
+      "Choose its best of three"
+     ]
+    },
+    {
+     "name": "Hide",
+     "do": [
+      "Type both the same way with no names",
+      "Have three readers mark a line they remember and a line they have heard before"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Underline real details, clichés, risks and surprises",
+      "Count particular nouns",
+      "Be honest where the machine beat you"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Cut your most predictable line",
+      "Replace it with something only you saw",
+      "Explain the difference to a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "a-small-collection",
+     "can_dos": [
+      "poetry-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-a-small-collection-9",
+   "name": "Order of Twelve Poems",
+   "summary": "Build a chapbook of about twelve revised poems whose order makes them stronger than they are apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Print everything",
+      "Choose poems that share a tension and not just a topic",
+      "Include one in fixed form",
+      "Set aside a favorite that does not belong"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Read each aloud",
+      "Cut the first or last line where the poem works without it",
+      "Keep dated drafts"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Lay them on the floor",
+      "Try by time, by image and by argument",
+      "Make each last line start a conversation with the next title"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Write a title and contents page",
+      "Have a reader go straight through and say where the energy dropped",
+      "Reorder once and defend it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "a-small-collection",
+     "can_dos": [
+      "poetry-4-hands-1",
+      "poetry-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-poetry-a-small-collection-10",
+   "name": "Submission Log, Open Mic Night",
+   "summary": "Send poems to youth markets and read to strangers across one season, with a record of each try and what it taught.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "With a parent, find three juried youth contests or magazines",
+      "Check age, rights, fees and whether published work is allowed",
+      "Avoid any that make you buy the book"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Follow the format exactly",
+      "Log poem, place, date and reply",
+      "Keep home details to what the parent approves"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Go with a parent to a library or school reading",
+      "Introduce the poem in one sentence",
+      "Read slowly enough for the last row and stop when it ends"
+     ]
+    },
+    {
+     "name": "Answer no",
+     "do": [
+      "Put each rejection in the log with one thing to revise or a reason to change nothing",
+      "Send again within a week",
+      "Show a mentor the season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "poetry",
+     "rung": "a-small-collection",
+     "can_dos": [
+      "poetry-4-hands-2",
+      "poetry-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

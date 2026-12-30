@@ -1,0 +1,437 @@
+{
+ "ladder": "bookkeeping",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bookkeeping-keeps-receipts-and-a-cash-book-2",
+   "name": "The Numbered Receipt File",
+   "summary": "The learner builds a receipt file for a small business from a box and dividers, puts every receipt in date order, numbers each one and writes that number on its line in the cash book. At the end a helper can pick any line in the book and the learner can pull the matching paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the file",
+     "do": [
+      "Keep a grown-up nearby",
+      "Make a file from a shoebox, a ring binder or a set of envelopes, with a divider for each month",
+      "Label it with the name of the business and keep it in one set place",
+      "Gather every receipt, sales slip and deposit slip the business has so far"
+     ]
+    },
+    {
+     "name": "Sort, number and link",
+     "do": [
+      "Put the papers in date order, oldest first",
+      "Write a number on the corner of each one: 1, 2, 3 and so on",
+      "Write each receipt's number on its matching line in the cash book",
+      "For a sale or cost with no paper, write your own slip with the date, what it was and the amount, and number that too"
+     ]
+    },
+    {
+     "name": "Pass the test",
+     "do": [
+      "Ask a family member to pick five lines in the cash book and pull the right paper for each one",
+      "Explain why a business keeps a paper for every sale and every cost",
+      "File new receipts the same way for the next two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "keeps-receipts-and-a-cash-book",
+     "can_dos": [
+      "bookkeeping-1-hands-2",
+      "bookkeeping-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-keeps-receipts-and-a-cash-book-3",
+   "name": "Paper Trail Field Trip",
+   "summary": "The learner follows the paper that proves money moved: through a shopping trip with a parent, a bank visit and a talk with a relative or neighbor who runs a small business. It ends with a labeled sample page of the kinds of proof and what each one shows.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the papers",
+     "do": [
+      "Go on a shopping trip with a parent and keep every receipt and sales slip you are given",
+      "On each one, find the date, the seller, what was bought and the amount",
+      "Go with a parent to a bank or look at a blank deposit slip, and find what it records"
+     ]
+    },
+    {
+     "name": "Ask someone who keeps books",
+     "do": [
+      "With a parent, ask a relative or neighbor who runs a small business or a market stall if you can ask three questions",
+      "Ask what papers they keep, where they keep them and what happens if one goes missing",
+      "Write their answers down and thank them"
+     ]
+    },
+    {
+     "name": "Make the sample page",
+     "do": [
+      "Stick or draw a receipt, a sales slip and a deposit slip on one page, with any private numbers covered",
+      "Label what each one proves: money came in or money went out",
+      "Explain the page to a family member and say why a business keeps one for every sale and every cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "keeps-receipts-and-a-cash-book",
+     "can_dos": [
+      "bookkeeping-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-keeps-receipts-and-a-cash-book-4",
+   "name": "Two Boxes Weekend",
+   "summary": "In one weekend the learner sets up a business box and a my-money box that never mix, then tests the setup by keeping the money for a small family sale. It ends with both boxes in their own places and a cash book that shows any money the learner took out as its own line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the two boxes",
+     "do": [
+      "Label one container for business money and records and another for your own spending money",
+      "Pick a different place to keep each one and tell a parent where",
+      "Put the cash book and receipt file with the business box"
+     ]
+    },
+    {
+     "name": "Test it with a sale",
+     "do": [
+      "Hold a small sale for family and relatives at home, such as crafts, potted seedlings or outgrown toys",
+      "Put every bit of sale money in the business box and write each sale in the cash book",
+      "Write each cost in the cash book too, such as materials a parent paid for"
+     ]
+    },
+    {
+     "name": "Take money out the honest way",
+     "do": [
+      "Agree with a parent how much of the takings you can pay yourself",
+      "Write it in the cash book as its own line, money taken out by the owner, before you move it",
+      "Move that amount to your own box and check the business box matches the balance",
+      "Show a parent where each box lives and explain why the two are kept apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "keeps-receipts-and-a-cash-book",
+     "can_dos": [
+      "bookkeeping-1-head-2",
+      "bookkeeping-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-keeps-receipts-and-a-cash-book-5",
+   "name": "The Honest Correction Test",
+   "summary": "A parent hands the learner an envelope of slips for a pretend month at a stand, with a few traps in it: a loss, money the owner took out and a slip that was written wrong. The learner writes the whole month into a cash book, fixes errors in the open and earns a sign-off when the balance comes out right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Write twenty slips for a pretend month at a stand: sales, costs, one loss such as spoiled stock, and one amount the owner took out",
+      "Make one slip disagree with a later corrected slip, and keep your own answer for the final balance"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Write the month",
+     "do": [
+      "Put the slips in date order and rule a cash book page",
+      "Write one line for each slip with the date, what it was, money in or money out and the running balance",
+      "Write the loss and the owner's take-out as plain lines, not left out or hidden in another line"
+     ]
+    },
+    {
+     "name": "Fix it in the open",
+     "do": [
+      "When you find the wrong slip, cross the line out with one neat stroke so it can still be read",
+      "Write the correction beside it and work the balance forward again",
+      "Check your own sums once more from the top"
+     ]
+    },
+    {
+     "name": "Earn the sign-off",
+     "do": [
+      "Compare your final balance with your parent's answer",
+      "If it is off, hunt for the cause together and correct it the same open way",
+      "Explain why crossing out neatly is better than rubbing out or starting a fresh page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "keeps-receipts-and-a-cash-book",
+     "can_dos": [
+      "bookkeeping-1-heart-1",
+      "bookkeeping-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "accounting",
+     "rung": 15,
+     "can_dos": [
+      "accounting-15-head-1",
+      "accounting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-1",
+   "name": "The Category Rulebook",
+   "summary": "The learner writes a one-page rulebook for a family stand or small job: a short list of income and expense categories, a plain rule for each, and a separate list of things bought to keep. It ends with a rulebook tested on twenty real or made-up slips.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the slips",
+     "do": [
+      "Collect twenty receipts and sales slips from a family stand, a small job or a made-up set a parent writes",
+      "Sort them into a money-in pile and a money-out pile"
+     ]
+    },
+    {
+     "name": "Draft the categories",
+     "do": [
+      "Make no more than four income and six expense categories that fit this business, such as sales, supplies and fees",
+      "Write one plain rule for each, such as 'Supplies: things used up to make what we sell'",
+      "Add a short list for things bought to keep and use for a long time, such as a table or a tool"
+     ]
+    },
+    {
+     "name": "Test the rulebook",
+     "do": [
+      "Put every slip in one category or on the keep list using only your rules",
+      "Fix any rule that left you unsure, and write the new wording",
+      "Explain to a parent why a market fee is an expense but a folding table goes on the keep list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-head-1",
+      "bookkeeping-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-2",
+   "name": "Three Months in the Ledger",
+   "summary": "For three months the learner posts the family stand's or small job's cash book and invoices into a ledger on paper or in a spreadsheet, one category per entry, and totals each category at month end. It ends with three months of ledger pages that use the same categories throughout.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the ledger",
+     "do": [
+      "Rule a ledger page, or set up a spreadsheet, with a column for each category from your rulebook",
+      "Copy your category rules onto the first page so they stay the same every month"
+     ]
+    },
+    {
+     "name": "Post every week",
+     "do": [
+      "Once a week, copy each new cash book line and invoice into the ledger under one category",
+      "Write the receipt or invoice number beside each ledger entry",
+      "If an entry could go in two places, follow your rule and note it, rather than changing the rule mid-month"
+     ]
+    },
+    {
+     "name": "Total and compare",
+     "do": [
+      "At each month end, total every category and check the totals add up to the cash book's money in and money out",
+      "After three months, lay the pages side by side and say which category grew or shrank",
+      "Show a parent one entry traced from its receipt to the ledger and into the month's total"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-hands-1",
+      "bookkeeping-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-3",
+   "name": "One-Page Profit Report",
+   "summary": "The learner writes a one-page profit and loss report for one month of the ledger, checks it against the ledger totals, and presents it to the owner or a parent. If the month lost money, the learner says so first and points to the categories that caused it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out the report",
+     "do": [
+      "List income by category, then expenses by category, each with its total",
+      "Show profit or loss as income minus expenses, and write the word loss plainly if it is below zero",
+      "Keep it to one page with the business name and the month at the top"
+     ]
+    },
+    {
+     "name": "Check it agrees",
+     "do": [
+      "Tick each report line against the ledger's category totals",
+      "Find and fix any line that does not match before anyone sees the report"
+     ]
+    },
+    {
+     "name": "Present it straight",
+     "do": [
+      "Present the report to the owner or a parent, starting with whether the month made or lost money",
+      "Point to the two categories that most changed the result and say why",
+      "Answer their questions without leaving any figure out, then ask them to sign off the report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-hands-3",
+      "bookkeeping-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-4",
+   "name": "Ask a Stallholder",
+   "summary": "With a parent, the learner visits a local market or craft fair at a quiet moment and asks a stallholder who agrees to talk how they sort their costs: what is used up, what is kept, and what categories they use. It ends with a side-by-side page comparing the stallholder's categories with the learner's own rulebook.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the questions",
+     "do": [
+      "Write three short questions, such as which costs come back every market day and what you bought once to keep",
+      "Practice asking them politely, and plan to thank the stallholder whatever they say"
+     ]
+    },
+    {
+     "name": "Visit with a parent",
+     "do": [
+      "Go to a market or fair with a parent and choose a stall at a quiet moment, not when customers are waiting",
+      "With the parent beside you, ask whether the stallholder has a minute for three questions about their records",
+      "Write down their answers and keep the family's own details to yourselves"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare and improve",
+     "do": [
+      "Make a two-column page: the stallholder's categories and your own",
+      "Mark one idea from the stallholder you will use and one difference that fits your business better as it is",
+      "Update your rulebook and explain the change to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-head-1",
+      "bookkeeping-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-5",
+   "name": "Month-End Books for a Relative",
+   "summary": "The learner keeps one month's ledger and profit report for a relative's small sideline, such as craft sales or garden produce, from copies of the relative's slips. Any pay is agreed up front at what the work is worth to the relative. It ends with a ledger and report handed over on the agreed day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "With a parent, the learner agrees with the relative what records they will get, the handover day and any pay, before starting",
+      "The relative hands over copies of slips with any card or bank numbers covered, and keeps all money and accounts themselves"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Post the month",
+     "do": [
+      "Set up categories that fit the sideline and write a rule for each",
+      "Post every slip into the ledger under one category and total each category"
+     ]
+    },
+    {
+     "name": "Report and hand over",
+     "do": [
+      "Write a one-page profit and loss report that agrees with the ledger totals",
+      "Hand the ledger, the report and the slip copies back on the agreed day",
+      "Walk the relative through the report and note any question you could not answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-hands-2",
+      "bookkeeping-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bookkeeping-sorts-the-ledger-and-reports-profit-6",
+   "name": "Expense or Equipment Sorting Trial",
+   "summary": "Sort twenty purchases from a real or invented small business into costs used up and things kept for years, then defend five close calls.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "With the owner's or parent's help, use receipts with private details covered",
+      "Include market fee, fabric, tape, sewing machine, table, sign, repair and delivery bag"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Ask how long it will be used, what it cost and whether it is resold",
+      "List supplies under expense and long-lasting items on an equipment page with date, cost and expected years of use"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain a repair that keeps a machine working against an upgrade that makes it better",
+      "Find the wording in a small-business record guide",
+      "Mark two for an accountant and show how putting a table in one month's costs would change the profit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bookkeeping",
+     "rung": "sorts-the-ledger-and-reports-profit",
+     "can_dos": [
+      "bookkeeping-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

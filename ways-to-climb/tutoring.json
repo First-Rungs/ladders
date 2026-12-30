@@ -1,0 +1,414 @@
+{
+ "ladder": "tutoring",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tutoring-homework-helper-1",
+   "name": "Hints Not Answers",
+   "summary": "The learner learns the difference between helping someone learn and doing their work, then helps a sibling or friend with real homework three times using only questions and hints. It ends with a grown-up watching one helping session and the learner explaining what they did instead of giving answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Helping versus doing",
+     "do": [
+      "Remember a time someone just gave you the answer and a time someone helped you work it out, and say which one you still remember how to do",
+      "Sort six examples a grown-up reads out into two piles: helping someone learn, or doing it for them",
+      "Say in your own words why doing someone's homework for them does not help them"
+     ]
+    },
+    {
+     "name": "Help three times",
+     "do": [
+      "Write down five questions or hints you can use, such as what the question is asking and what you could try first",
+      "Ask a sibling or friend if they would like help with homework, and help only if they say yes",
+      "Help on three different days using questions and hints, and keep your hands off their pencil",
+      "After each time, note one hint that worked and one time you nearly gave the answer"
+     ]
+    },
+    {
+     "name": "Be watched and explain",
+     "do": [
+      "Ask a grown-up to sit nearby and watch one helping session without joining in",
+      "Afterwards, tell the grown-up which questions and hints you used",
+      "Explain the difference between helping someone learn and doing the work for them, using something that happened in the session"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "homework-helper",
+     "can_dos": [
+      "tutoring-1-head-1",
+      "tutoring-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-homework-helper-2",
+   "name": "Build a Helper Kit",
+   "summary": "The learner builds a homework helper kit in a box: hint cards, a 'show me back' card, scrap paper, counters for math and a bookmark for tricky words. They try it out helping someone with real homework and fix whatever did not work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the kit",
+     "do": [
+      "Find a box or folder and collect scrap paper, pencils and small things to count with",
+      "Make at least six hint cards, each with a question that helps someone think, not an answer",
+      "Make a 'show me back' card that reminds you to ask the other person to explain or show the step before moving on"
+     ]
+    },
+    {
+     "name": "Try it out",
+     "do": [
+      "Ask a sibling or friend if you can help with their homework using your kit",
+      "Use a hint card each time they get stuck, and let them do all the writing",
+      "Hold up the 'show me back' card after each step and listen while they explain it"
+     ]
+    },
+    {
+     "name": "Improve and show",
+     "do": [
+      "Ask the person you helped which card helped most and which did not help",
+      "Change or add two cards because of what they said",
+      "Show the kit to a grown-up and act out how you use a hint card and the 'show me back' card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "homework-helper",
+     "can_dos": [
+      "tutoring-1-hands-1",
+      "tutoring-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-homework-helper-3",
+   "name": "Homework Buddy Season",
+   "summary": "For a season the family sets one regular time each week when the learner is the homework buddy for a sibling. The learner keeps a small log of stuck moments and how they stayed calm, and at the end the sibling says what it was like to be helped.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the buddy time",
+     "do": [
+      "Pick one time each week and a quiet spot for buddy time",
+      "Ask the sibling if they want a buddy and what kind of help they like",
+      "Agree the buddy rules together: hints and questions only, kind words, and either person can ask for a break"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Learn to stay calm",
+     "do": [
+      "Think of three things to say when your buddy is stuck or cross, such as this one is tricky and let us try one small bit",
+      "Choose what you will do when you feel impatient, such as take one slow breath before you speak",
+      "Practice both with a grown-up who pretends to be stuck and grumpy"
+     ]
+    },
+    {
+     "name": "Keep the buddy log",
+     "do": [
+      "Be the homework buddy every week of the season",
+      "After each time, write one line: where your buddy got stuck and what you said or did",
+      "Mark the times you stayed patient and the times you did not"
+     ]
+    },
+    {
+     "name": "Hear from your buddy",
+     "do": [
+      "Ask your buddy what helped, what annoyed them, and whether they felt encouraged",
+      "Share the log with a grown-up and tell about one stuck moment you handled well",
+      "Say one thing you will do differently next time someone is frustrated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "homework-helper",
+     "can_dos": [
+      "tutoring-1-heart-1",
+      "tutoring-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-homework-helper-5",
+   "name": "Stuck Student Game Night",
+   "summary": "For one evening the family swaps roles. Grown-ups and siblings play stuck, grumpy or giggly students with puzzles and practice questions, and the learner helps each one without ever saying the answer. The family holds up cards for 'helped me learn' or 'did it for me', and the learner ends by explaining the difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "Collect ten puzzles or practice questions you know how to do, from old schoolwork or a library puzzle book",
+      "Make each player two cards: 'helped me learn' and 'did it for me'",
+      "Write student cards for players to act, such as stuck, frustrated, guessing wildly and giving up"
+     ]
+    },
+    {
+     "name": "Play the rounds",
+     "do": [
+      "Each player draws a student card and a question and acts stuck",
+      "The learner helps with hints and questions only, and asks the player to show the step back",
+      "After each round the player holds up one card and says why"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "The wrap-up",
+     "do": [
+      "Look back at which rounds got 'helped me learn' and which got 'did it for me', and say what was different",
+      "Tell the family which pretend student was hardest to stay patient with and what you did",
+      "Explain in a few sentences the difference between helping someone learn and doing the work for them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "homework-helper",
+     "can_dos": [
+      "tutoring-1-head-1",
+      "tutoring-1-hands-2",
+      "tutoring-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-plan-a-session-1",
+   "name": "One Page Session Planner",
+   "summary": "The learner designs a one-page planning sheet for a short tutoring session, with spaces for a find-out task, one goal, a worked example, practice and an end check. They fill it in for a real person, run the session from it, and fix the sheet afterwards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the sheet",
+     "do": [
+      "Draw a one-page sheet with five boxes: find out what they know, one goal, explanation or worked example, practice, check at the end",
+      "Add a line at the top for how many minutes each box gets in a twenty-minute session",
+      "Ask a teacher or grown-up to look at the sheet and say if a box is missing"
+     ]
+    },
+    {
+     "name": "Plan a real session",
+     "do": [
+      "Ask a sibling, cousin or friend what school topic they would like help with",
+      "Write two questions or one short task that will show what they already know",
+      "Fill in the rest of the sheet: one goal, one worked example, three practice questions and one check question"
+     ]
+    },
+    {
+     "name": "Run it and fix it",
+     "do": [
+      "Run the session from your sheet, starting with the find-out task",
+      "Change the goal on the spot if the find-out task shows they already know it or are missing an earlier step",
+      "Afterwards, mark on the sheet what worked and change one box to make it better",
+      "Show a grown-up the filled-in sheet and explain why you chose that one goal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "plan-a-session",
+     "can_dos": [
+      "tutoring-2-hands-1",
+      "tutoring-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-plan-a-session-3",
+   "name": "Test Week Study Partner",
+   "summary": "The learner offers to help a classmate, sibling or friend get ready for a test or quiz that is coming up, in three planned sessions. Each session has one goal and ends with a check, the notes stay private, and after the test the two of them look at what helped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer and find the gaps",
+     "do": [
+      "Offer to help someone you know who has a test coming, and go ahead only if they say yes",
+      "Look together at what the test covers and ask them to sort the topics into sure, shaky and lost",
+      "Promise that what they find hard stays between the two of you, and choose a notebook nobody else reads"
+     ]
+    },
+    {
+     "name": "Three planned sessions",
+     "do": [
+      "Before each session, write a plan: one goal from the shaky or lost pile, one worked example, practice questions and a check",
+      "Run the session and let them do the practice themselves",
+      "End with the check, and write in the notebook what they learned and what to do next time"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After the test, ask your partner which session helped most and what you could have done better",
+      "Show a grown-up one of your session plans with no name on it, and explain how the goal, example, practice and check fitted together",
+      "Tell the grown-up how you kept the hard parts private, without saying what they were"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "plan-a-session",
+     "can_dos": [
+      "tutoring-2-hands-1",
+      "tutoring-2-hands-2",
+      "tutoring-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-plan-a-session-4",
+   "name": "Sit In with a Tutor",
+   "summary": "The learner visits a place where real tutoring happens, such as a library homework-help hour or a school study room, to see how a session starts and ask a tutor or teacher how they work. They come home with their own privacy promise and a list of find-out questions to use with their next tutee.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the visit",
+     "do": [
+      "Ask at a nearby library or school where homework help or tutoring happens and whether a child may sit in or talk to a tutor",
+      "Write four questions to ask, including how they find out what someone already knows and what they keep private",
+      "Agree that anything overheard about another student is not repeated to anyone, except to tell your parent if you are worried someone is not safe"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch and ask",
+     "do": [
+      "With your parent staying in the room, and only if the tutor and the student both say yes, watch the first few minutes of a session and note what the tutor asks before they teach",
+      "With your parent there, ask the tutor or teacher your four questions and write down the answers",
+      "Thank them and ask one thing they wish they had known when they started"
+     ]
+    },
+    {
+     "name": "Promise and questions",
+     "do": [
+      "Write your own privacy promise in two or three sentences: what you will never tell others about a tutee and who you would tell if you were worried about them",
+      "Write five find-out questions or short tasks you could use at the start of a session",
+      "Show both to a grown-up and try the find-out questions on them with a school topic"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "plan-a-session",
+     "can_dos": [
+      "tutoring-2-head-1",
+      "tutoring-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-plan-a-session-5",
+   "name": "Kitchen Table Study Sessions",
+   "summary": "For a few weeks the learner runs one planned twenty-minute study session a week at home for a younger sibling, or for a parent learning something new, with a grown-up of the family in the house each time. At the end there is a notebook of session plans and next-time notes that shows what the learner can now do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the weekly time",
+     "do": [
+      "Choose who the learner is: a younger brother or sister, or a parent who wants to learn something from school",
+      "Pick one time each week, at home, when a family grown-up is in the house",
+      "Ask the learner which subject or topic they want help with, and agree to stop if they want to"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Plan before each session",
+     "do": [
+      "Before the first session, write two questions or one short task to find out what the learner already knows",
+      "For every session, write a plan with one goal, one worked example, a few practice questions and one check question",
+      "Use last week's next-time note to choose this week's goal"
+     ]
+    },
+    {
+     "name": "Run it and keep notes",
+     "do": [
+      "Run the session from your plan and let the learner do the practice themselves",
+      "End with the check question and see if they can do it on their own",
+      "Straight after, write two lines: what they learned today and what to do next time",
+      "Keep the notebook somewhere private, and don't show anyone what the learner found hard without asking them"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After four sessions, read through your notebook from the start",
+      "Ask the learner to show a grown-up one thing they can now do",
+      "Show the grown-up one plan and its notes, and explain how the check at the end told you what to plan next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "plan-a-session",
+     "can_dos": [
+      "tutoring-2-hands-1",
+      "tutoring-2-hands-2",
+      "tutoring-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tutoring-homework-helper-6",
+   "name": "Teach It Back Bell",
+   "summary": "You help a sibling or friend with homework and ring a bell only when they can explain the step back to you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Agree that the pencil stays in their hand",
+      "Say that nobody moves to the next problem until the bell"
+     ]
+    },
+    {
+     "name": "Ask for it",
+     "do": [
+      "After each step, say \"Teach me that as if I missed class\"",
+      "Listen for \"because\" and not only the answer"
+     ]
+    },
+    {
+     "name": "Handle a wobble",
+     "do": [
+      "If the explanation breaks, go back to the last part they were sure of",
+      "Try a smaller number or a drawing instead of saying it louder"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give a new problem of the same kind with no help",
+      "Count how many bells came on the first try each week and tell a parent what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tutoring",
+     "rung": "homework-helper",
+     "can_dos": [
+      "tutoring-1-hands-2",
+      "tutoring-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

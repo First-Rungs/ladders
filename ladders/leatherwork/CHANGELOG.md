@@ -1,5 +1,9 @@
 # Changelog — Leatherwork
 
+## 1.0.1 (24 Dec 2026)
+
+- The scope now names the Upholstery field ladder (`upholstery`), now drafted, for vehicle trim, car seats, hoods and furniture upholstery; it said that ladder was in the catalog. No can-do changed.
+
 ## 1.0.0 (17 Dec 2026)
 
 - First draft of the Leatherwork field ladder (queue C23, coverage gap rank 15), Trades & making, rungs 0 to 100 every 10, 52 can-dos. Leatherwork as a craft trade: saddlery, bridles and harness, tack repair, hand-made and bespoke leather goods, stamping, tooling and carving, pattern drafting, restoration, costing, running a workshop and training apprentices. From rung 70 the main hands can-do names a saddlery, a harness and bridle and a leather goods path. 100 is a master saddler or leather craftsperson who runs a workshop (Sattler- und Feintäschnermeister; the Society of Master Saddlers' Master Saddler). Status draft until a master saddler, a leather goods maker and a 4-H or guild leathercraft leader review it.

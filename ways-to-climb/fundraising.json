@@ -1,0 +1,495 @@
+{
+ "ladder": "fundraising",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fundraising-campaign-leader-6",
+   "name": "Gift Table for a Real Goal",
+   "summary": "Construct a gift range table that shows whether a campaign goal can be reached with the prospects on hand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Start with a lead gift of roughly a fifth of the goal or more",
+      "Step down by levels until the total is met",
+      "Use three to four prospects for each gift needed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Match real, confidential prospect ratings to each level with the development director",
+      "Mark levels with too few names",
+      "Lower the goal or lengthen the time if the top is empty"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the board how much depends on the top ten gifts",
+      "Answer what happens if the lead gift fails",
+      "Have the director confirm the ratings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-campaign-leader-7",
+   "name": "Feasibility Interviews Before Launch",
+   "summary": "Plan and carry out confidential interviews that find out whether donors believe in a proposed campaign.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write a two-page case for support marked \"draft\"",
+      "Choose fifteen to thirty people with the director",
+      "Write open questions on need, leadership and timing"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Meet each person with their agreement",
+      "Ask for judgment, not for a gift",
+      "Keep comments unattributed in every note"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Group the answers into support, doubt and conditions",
+      "Recommend a goal range or a delay",
+      "Give the board a report that quotes no one by name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-head-1",
+      "fundraising-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-campaign-leader-8",
+   "name": "Ask, Then Silence",
+   "summary": "Make a major gift ask in person with the director and be judged on clarity, listening and follow-through.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree with the director who opens, who asks and who takes notes",
+      "Write the donor's known interests",
+      "Settle the exact amount, purpose and length of pledge"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Say the amount in one sentence and then stay quiet",
+      "Practice answers to \"not now\", \"too much\" and \"tell me more\" with the director"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Meet the donor and follow their lead",
+      "Confirm next steps in writing within a day",
+      "Debrief with the director on who spoke most and whether the donor's wishes came first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-campaign-leader-9",
+   "name": "Board Members Who Dread Asking",
+   "summary": "Coach three board members from avoiding donors to taking a useful part in the campaign.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Discover",
+     "do": [
+      "Interview each about what they fear and why they serve",
+      "Offer roles such as opening doors, thanking, hosting or joining an ask"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Help each write their own two-minute reason for giving",
+      "Role-play one visit",
+      "Go along on the first call and speak less than they do"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Track contacts and next steps for a season",
+      "Have each describe one donor's interests",
+      "Let the chair or director assess who can now go without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-hands-1",
+      "fundraising-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-campaign-leader-10",
+   "name": "The Gift We Should Refuse",
+   "summary": "Write a gift acceptance policy section and test it on gifts with strings attached.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Collect sample policies through the organization's attorney or a nonprofit association",
+      "Note who decides, and rules on naming, restricted purposes, property and reputation"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Work through a donor who wants to pick the staff, land with possible contamination and a program outside the purpose",
+      "Write accept, renegotiate or decline"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Draft a respectful letter declining one gift",
+      "Have the attorney and board committee correct the policy",
+      "Record the vote"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-heart-1",
+      "fundraising-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-campaign-leader-11",
+   "name": "Two Years of Stewardship",
+   "summary": "Keep a cycle of thanks, reports and visits that shows major donors exactly what their gifts did.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List each restricted gift, its purpose, reporting date and recognition wishes",
+      "Include donors who want no public credit"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Thank within two days",
+      "Send a report with spending and results at the promised date",
+      "Invite a visit or call with no ask in it"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Compare every gift's use with its written terms twice a year",
+      "Report any drift to the director and donor before it is found",
+      "Ask the finance officer to verify three files"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "campaign-leader",
+     "can_dos": [
+      "fundraising-4-heart-1",
+      "fundraising-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-6",
+   "name": "Why People Give Seminar",
+   "summary": "Prepare and lead a ninety-minute seminar on giving research that separates tested findings from fundraising folklore.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use Bekkers and Wiepking's review of what drives giving and at least four newer studies",
+      "Note need, solicitation, cost, reputation, values and efficacy"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Turn three findings into appeal pairs the group can compare",
+      "Label each as lab, field or survey evidence",
+      "Include one result that did not repeat"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have participants predict before you show results",
+      "End with one change they will test",
+      "Ask an experienced fundraiser to check your claims"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-7",
+   "name": "Donor Data and AI Rulebook",
+   "summary": "Write a two-page rule for using AI tools in fundraising and train a team to follow it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "List what never goes into a tool, such as names, gift history, addresses and wealth notes",
+      "Name who approves a new tool and what records are kept"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run three appeals drafted from invented data",
+      "Mark false stories, invented numbers and pressure",
+      "Show how the signer checks each sentence"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Give staff five cases to rule on",
+      "Correct missed privacy risks",
+      "Have the director and data officer approve the rule and set a review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-8",
+   "name": "Practice Asks in Threes",
+   "summary": "Lead a workshop where every volunteer makes, receives and observes a real-sounding ask.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write donor cards with an interest, a worry and a giving range",
+      "Make an observer sheet for amount stated, silence kept and questions asked"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Demonstrate a clumsy ask and a good one",
+      "Rotate groups of three through eight-minute rounds",
+      "Stop once to repair a common fault"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare confidence and observer scores from first round to last",
+      "Give each person one habit to use",
+      "Send your lesson plan and results to the organization's leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-9",
+   "name": "First Appeal Coaching Season",
+   "summary": "Coach four volunteers or board members through their first live appeals from draft to results.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree on one goal and donor list per person",
+      "Have the organization approve the message",
+      "Put three coaching talks on the calendar"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask what they noticed before giving notes",
+      "Listen to a rehearsal",
+      "Correct any inflated claim or repeated pressure before it reaches a donor"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Study response and thank-you records together",
+      "Have each write what they would teach the next volunteer",
+      "Report completed asks and lessons to the director"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-hands-1",
+      "fundraising-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-10",
+   "name": "Pressure Tactics Correction Lab",
+   "summary": "Show an experienced fundraiser that you can stop an unethical ask, repair it and keep the trainee.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write six appeals with faults such as false deadline, guilt, invented match, percentage-based pay and a frail donor rushed to sign",
+      "Name the ethics standard at stake"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Role-play stepping in without humiliating the trainee",
+      "Explain the donor's side",
+      "Rewrite the words on the spot"
+     ]
+    },
+    {
+     "name": "Demonstrate",
+     "do": [
+      "Do three unseen cases before the experienced fundraiser",
+      "Say when a donor must be contacted and leadership told",
+      "Receive their judgment on firmness and fairness"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fundraising-fundraising-trainer-11",
+   "name": "Mock Exam by Knowledge Domain",
+   "summary": "Write and pilot a forty-question practice exam and study course built on the current CFRE test outline.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Outline",
+     "do": [
+      "Get the current content outline from the credentialing body",
+      "Weight your questions by its domains",
+      "List a published source for each answer"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make questions that ask for a decision in a case, not a definition",
+      "Give three believable wrong choices",
+      "Have two credentialed fundraisers criticize them"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Let a study group take it under time",
+      "Drop questions that strong people miss for bad wording",
+      "Teach two sessions on the weakest domain and compare a second set of scores"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fundraising",
+     "rung": "fundraising-trainer",
+     "can_dos": [
+      "fundraising-5-head-1",
+      "fundraising-5-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

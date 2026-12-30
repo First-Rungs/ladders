@@ -1,0 +1,457 @@
+{
+ "ladder": "block-coding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-block-coding-picture-blocks-4",
+   "name": "Broken Code Rescue Weekend",
+   "summary": "A parent sets up five short picture-block programs that each have one wrong block, and over a weekend the learner rescues them all. At the end the learner shows each fixed program running and a count of how many tries each one took.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the broken programs",
+     "do": [
+      "In a free picture-block coding app, build five short programs that move a character to a goal",
+      "Change one block in each so the character goes the wrong way"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rescue them",
+     "do": [
+      "Run each program and say where the character went wrong",
+      "Change one block, run it again, and keep a count of tries for each program",
+      "Take a short break and come back if you get stuck, without asking anyone to fix it"
+     ]
+    },
+    {
+     "name": "Show the rescue",
+     "do": [
+      "Run all five fixed programs for the family",
+      "Point to the block you changed in each one and say why it was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "picture-blocks",
+     "can_dos": [
+      "block-coding-1-hands-2",
+      "block-coding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-picture-blocks-5",
+   "name": "Ten-Minute Code Club",
+   "summary": "For a few weeks the learner and a parent meet for ten minutes on set days to solve one picture-block puzzle, sometimes on a tablet and sometimes with paper cards at the table. It ends with a short story the learner codes, where a character walks to three places in order.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the club",
+     "do": [
+      "Choose three club days a week with a parent and mark them on the calendar",
+      "Make a club chart with a box for each session"
+     ]
+    },
+    {
+     "name": "Keep the club going",
+     "do": [
+      "At each session, solve one puzzle in a free picture-block coding app or with paper arrow cards",
+      "Color the box when the puzzle is solved, and write one word about what you tried after a wrong run"
+     ]
+    },
+    {
+     "name": "Code a little story",
+     "do": [
+      "Snap together blocks that move a character to three places, one after another",
+      "Tell the story to a family member while the character moves through it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "picture-blocks",
+     "can_dos": [
+      "block-coding-1-hands-1",
+      "block-coding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-picture-blocks-6",
+   "name": "Whistle-Stop Train Driver",
+   "summary": "Drive a character past three paper stations drawn on the screen's grid by snapping move blocks in the right order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Open a picture-block app on a grid background",
+      "Hold a finger on the start square"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Count the squares",
+     "do": [
+      "Walk your finger to the first station and count each step",
+      "Snap in that many moves"
+     ]
+    },
+    {
+     "name": "Add two more stops",
+     "do": [
+      "Put a sound block at each station",
+      "Run it and listen for three sounds"
+     ]
+    },
+    {
+     "name": "Read it back",
+     "do": [
+      "Touch each block from first to last",
+      "Say what the train does at each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "picture-blocks",
+     "can_dos": [
+      "block-coding-1-hands-1",
+      "block-coding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-picture-blocks-7",
+   "name": "One Wrong Block Trick",
+   "summary": "Find and swap the single wrong block a grown-up hides in your program, all by yourself.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build a good one",
+     "do": [
+      "Snap four or five blocks that take a character to a treat bowl or a ball",
+      "Run it"
+     ]
+    },
+    {
+     "name": "Hide a bug",
+     "do": [
+      "Turn one block the wrong way while the learner looks away",
+      "Say only \"it is broken\""
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Track it",
+     "do": [
+      "Run it and freeze your finger on the block where the character goes wrong",
+      "Change just that one"
+     ]
+    },
+    {
+     "name": "Go again",
+     "do": [
+      "Play three rounds",
+      "Tell the grown-up which block it was each time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "picture-blocks",
+     "can_dos": [
+      "block-coding-1-hands-2",
+      "block-coding-1-heart-1",
+      "block-coding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-6",
+   "name": "Thirsty Plant Blinker",
+   "summary": "Build a soil gauge from a small board and two nails that shows a drop when a houseplant is dry.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Wire it",
+     "do": [
+      "Clip one lead to the 3-volt pin and one to an input pin, with a nail on each",
+      "Keep the board and battery pack dry and outside the pot"
+     ]
+    },
+    {
+     "name": "Take readings",
+     "do": [
+      "Write the number the board shows in dry soil and an hour after watering",
+      "Choose a trigger number between them"
+     ]
+    },
+    {
+     "name": "Code it",
+     "do": [
+      "Show a drop below the trigger and a check mark above it",
+      "Read once a minute rather than all the time"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Test in a second pot",
+      "Tell which part is the input and which is the output"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-hands-1",
+      "block-coding-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-7",
+   "name": "Honest Step Counter",
+   "summary": "Tune a motion-sensor step counter until it is within five steps of a hand count of one hundred.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start in the simulator",
+     "do": [
+      "Make a shake or a movement above a set number add one",
+      "Fake ten steps with the on-screen control"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Strap the board to an ankle with a cloth band",
+      "Walk one hundred counted steps indoors and write what it says"
+     ]
+    },
+    {
+     "name": "Tune it",
+     "do": [
+      "Raise the number if it counts too many and lower it if it misses",
+      "Add a short pause so one step is not counted twice"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Test on three days and with one other person",
+      "Keep a table of counted against true"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-hands-1",
+      "block-coding-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-8",
+   "name": "Inputs and Outputs Building Walk",
+   "summary": "Walk through a library or store with a grown-up and spot the machines that sense something and then do something.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the words",
+     "do": [
+      "Name one input, such as a button, and one output, such as a light",
+      "Bring a clipboard with two columns"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot six",
+     "do": [
+      "Look at automatic doors, elevators, checkout scanners, hand dryers and water fountains",
+      "Draw the input on the left and the output on the right"
+     ]
+    },
+    {
+     "name": "Test one",
+     "do": [
+      "Hold your grown-up's hand, walk slowly up to a sliding door and see how close you are when it opens, keeping fingers and feet away from its edges",
+      "Guess what the sensor feels"
+     ]
+    },
+    {
+     "name": "Tell the program",
+     "do": [
+      "Say one as \"when this happens, do that\"",
+      "Choose one to copy with blocks at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-9",
+   "name": "Quick Draw Reaction Light",
+   "summary": "Program a two-player reaction game that waits a random time, lights up and shows whose button came first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the rules",
+     "do": [
+      "Decide what counts as too early",
+      "Draw the display for a win by A and a win by B"
+     ]
+    },
+    {
+     "name": "Code it",
+     "do": [
+      "Wait a random two to six seconds, then light the screen",
+      "Let the first button pressed set the winner and lock out the other"
+     ]
+    },
+    {
+     "name": "Test in the simulator",
+     "do": [
+      "Press early, press late and press both",
+      "Fix the case that breaks the game"
+     ]
+    },
+    {
+     "name": "Play it for real",
+     "do": [
+      "Run ten rounds on the board",
+      "Change one thing the players grumbled about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-hands-1",
+      "block-coding-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-10",
+   "name": "Quiet Signal for Someone",
+   "summary": "Make a small gadget for one real person who asked for it, such as a silent \"dinner is ready\" light.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask what they miss, where they sit and what would annoy them",
+      "Write one sentence that says what the gadget must do"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Choose the input and an output they can notice",
+      "Make it switch itself off after a set time"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Let them use it for three days without help",
+      "Ask what they think and listen all the way through"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Change the thing they asked for",
+      "Show them the new version and write how to change the batteries"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-heart-1",
+      "block-coding-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-block-coding-sensors-and-lights-11",
+   "name": "Simulator Test Table",
+   "summary": "Show a mentor a gadget that passes every line of a written test table before it ever reaches the board.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the table",
+     "do": [
+      "List each button and sensor value, what should happen and a blank box",
+      "Include the exact trigger number, one above it and one below"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Try every line in the simulator",
+      "Mark pass or fail without fixing as you go"
+     ]
+    },
+    {
+     "name": "Fix and rerun",
+     "do": [
+      "Change one block at a time",
+      "Run the whole table again, not only the line that failed"
+     ]
+    },
+    {
+     "name": "Load it",
+     "do": [
+      "Send it to the board and repeat three lines by hand",
+      "Explain to the mentor any place where the board and the simulator differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "block-coding",
+     "rung": "sensors-and-lights",
+     "can_dos": [
+      "block-coding-3-hands-2",
+      "block-coding-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

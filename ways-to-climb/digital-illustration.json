@@ -1,0 +1,674 @@
+{
+ "ladder": "digital-illustration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-digital-illustration-layers-and-selections-1",
+   "name": "Sketch, Ink, Color Stack",
+   "summary": "The learner draws one picture in three stages on three named layers: a rough sketch, clean line art over it, and flat colors underneath. At the end they hide the sketch layer and explain why working this way beats drawing everything on one layer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sketch and line art",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick a simple subject, such as a pet, a shoe or a favorite snack",
+      "Draw a loose sketch on a layer named sketch",
+      "Add a layer above named lines and draw clean line art over the sketch"
+     ]
+    },
+    {
+     "name": "Flat colors",
+     "do": [
+      "Add a layer named color and drag it below the lines layer",
+      "Fill each part of the picture with one flat color",
+      "Drag the color layer above the lines for a moment, see what happens, then put it back"
+     ]
+    },
+    {
+     "name": "Reveal and explain",
+     "do": [
+      "Hide the sketch layer so only lines and color show",
+      "Show a family member the picture with each layer switched on and off",
+      "Explain why the sketch, lines and color each get a layer and what moving a layer up or down does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-hands-1",
+      "digital-illustration-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-layers-and-selections-2",
+   "name": "Selection Sticker Sheet",
+   "summary": "The learner designs a sheet of six stickers and colors every one by selecting an area first, then filling or painting inside it so nothing spills over the lines. The sheet is printed on plain or sticky paper, cut out and given away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Outlines and first fills",
+     "do": [
+      "Keep a grown-up nearby",
+      "Draw six simple sticker outlines on one canvas, each with closed shapes",
+      "Use a selection tool to choose one area and fill it with color",
+      "Clear the selection and check that no color spilled outside the line"
+     ]
+    },
+    {
+     "name": "Shape the selections",
+     "do": [
+      "Select one area, then add a second area to the same selection and paint both at once",
+      "Take part of a selection away so a stripe or patch stays unpainted",
+      "Paint shading with a brush inside a selection and watch the edge hold the paint in"
+     ]
+    },
+    {
+     "name": "Print and share",
+     "do": [
+      "Print the finished sheet and cut the stickers out with child-safe scissors",
+      "Show a family member, live, how you select, add to, take away from and clear a selection",
+      "Give the stickers to friends or family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-layers-and-selections-3",
+   "name": "Three Scenes One Drawing",
+   "summary": "In one weekend the learner draws a handful of objects, each on its own layer, then makes three different finished scenes just by moving, resizing, flipping and rotating them. Nothing gets redrawn, and the three scenes are saved as separate pictures.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the cast",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick a setting, such as a campsite, a kitchen or a pond",
+      "Draw five objects that belong there, each on its own named layer",
+      "Draw a simple background on the bottom layer"
+     ]
+    },
+    {
+     "name": "Make three scenes",
+     "do": [
+      "Move the objects into a first arrangement and save a picture of it",
+      "Resize, flip and rotate objects to make a second scene that feels different, and save it",
+      "Make a third scene that fixes something you did not like in the first two, and save it",
+      "Show a family member all three and move, resize, flip and rotate one object while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-layers-and-selections-4",
+   "name": "Teach Layers With Tracing Paper",
+   "summary": "The learner builds a paper model of layers from sheets of tracing paper or clear plastic, with a sketch, line art and color each on its own sheet, and uses it to teach a younger brother, sister or cousin, or a grown-up beginner in the family, what layers are. The learner then tries it on screen with the learner coaching.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the paper stack",
+     "do": [
+      "Draw a rough sketch on one see-through sheet, clean lines on a second and flat color on a third",
+      "Stack them in different orders and notice what gets covered each time",
+      "Practice saying why each stage gets its own sheet and what happens when a sheet moves up or down"
+     ]
+    },
+    {
+     "name": "Teach a beginner",
+     "do": [
+      "Ask a younger brother, sister or cousin, or a grown-up in the family who has never used layers, if you can teach them, with a parent in the room",
+      "Teach them with the paper stack first and let them reorder the sheets",
+      "Sit beside them while they make three layers on screen, without touching the stylus or mouse yourself",
+      "Ask them to explain layers back to you and fill in anything they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-layers-and-selections-5",
+   "name": "The Clean File Handoff",
+   "summary": "The learner shows they keep a clean file by tidying one of their own layered drawings, saving a new version before a big change, and handing the file to a family member who must find and recolor one part using only the layer names. If the helper gets lost, the learner tidies and tries again.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Tidy the file",
+     "do": [
+      "Keep a grown-up nearby",
+      "Open a drawing of yours that has at least five layers",
+      "Give every layer a name that says what is on it and delete the empty ones",
+      "Save a new version with a new file name, then make one big change to the picture"
+     ]
+    },
+    {
+     "name": "The handoff test",
+     "do": [
+      "Hand the file to a family member and ask them to change the color of one part you name, with no hints from you",
+      "Watch quietly and write down every place they get confused",
+      "Fix each confusing spot and run the test again until they find the part on the first try",
+      "Show them the earlier version you saved and explain why you saved it before the big change"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-1",
+   "name": "Flashlight and Apple Study",
+   "summary": "The learner lights a real apple with a flashlight in a dim room, from the left and then from above, and paints it twice on screen with its light side, shadow side and cast shadow in the right places. The two paintings sit side by side with a five-color palette saved for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up and look",
+     "do": [
+      "Put an apple on white paper in a dim room and shine a flashlight on it from the left",
+      "Point to the light side, the shadow side and the cast shadow on the real apple",
+      "With a parent, set your seat and screen so your wrists are straight and the screen is at or just below eye level"
+     ]
+    },
+    {
+     "name": "Paint it twice",
+     "do": [
+      "Pick five colors with the color picker by hue, lightness and strength, and save them as a palette",
+      "Paint the apple lit from the left, with the cast shadow falling to the right",
+      "Move the flashlight above the apple and paint a second version",
+      "View both paintings in grayscale and fix any spot where the light and dark pattern looks wrong"
+     ]
+    },
+    {
+     "name": "Explain the light",
+     "do": [
+      "Show both paintings to a family member beside the real apple",
+      "Explain where each shadow went when the light moved, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-head-1",
+      "digital-illustration-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-2",
+   "name": "Palette and Grayscale Habit",
+   "summary": "For three weeks every painting the learner makes starts with a small saved palette and ends with a grayscale check, and each time they note which brush they chose for line, shading and texture and why. The habit leaves a log and a folder of pictures that read clearly in black and white.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the routine",
+     "do": [
+      "Agree with a parent on short drawing sessions with a look-away break every twenty minutes",
+      "Write a checklist card: palette first, brushes chosen on purpose, grayscale check last"
+     ]
+    },
+    {
+     "name": "Three weeks of pieces",
+     "do": [
+      "Start each picture by saving a palette of no more than six colors",
+      "Choose a hard brush for line, a soft brush for shading and a textured brush for grass, fur or hair, and write one line on why each fits",
+      "Finish each picture by viewing it in grayscale and fixing anything that turns to mush"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Line up your first and last pictures in grayscale",
+      "Show a family member what changed and which brush choice made the biggest difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-hands-1",
+      "digital-illustration-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-4",
+   "name": "Brush Guide for a Beginner",
+   "summary": "The learner makes a one-page brush guide showing a hard, a soft and a textured brush at work on one shaded ball, and uses it to help a brother, sister, cousin or grown-up in the family make their first shaded drawing. The beginner ends up with their own shaded ball and the guide to keep.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the guide",
+     "do": [
+      "Paint one ball with a hard brush for the outline, a soft brush for the shading and a textured brush for the ground",
+      "Label the light side, the shadow side and the cast shadow",
+      "Write one sentence under each brush saying what job it does"
+     ]
+    },
+    {
+     "name": "Coach a beginner",
+     "do": [
+      "Ask a family member who has not shaded on screen before if you can help them, with a parent at home",
+      "Sit beside them while they paint a ball, without taking the stylus yourself",
+      "Ask them to point to the light side and the cast shadow and say why the shadow is there",
+      "Give them the guide to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-hands-3",
+      "digital-illustration-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-5",
+   "name": "Honest Reference Sign-off",
+   "summary": "The learner finishes one painting with clear depth and shows a parent or art teacher the painting together with a list of every reference picture they used, saying for each whether they took it, were given permission or found it under a free-to-use license. From then on every painting carries its list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather references",
+     "do": [
+      "Use your own photos first, then pictures a person said you may use, then pictures marked free to use",
+      "Save each reference with a note of where it came from"
+     ]
+    },
+    {
+     "name": "Paint and list",
+     "do": [
+      "Paint a scene with overlap, smaller far things and paler far things on their own layers",
+      "Write the reference list, one line per picture, saying took it, permission or free-to-use license",
+      "Remove any reference you cannot explain, and repaint that part from your own looking"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Show the painting and the list to a parent or art teacher",
+      "Answer their questions about where each reference came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-heart-1",
+      "digital-illustration-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-layers-and-selections-6",
+   "name": "Mirror Check Repair",
+   "summary": "Flip a finished drawing to find what looks crooked and correct each part without redrawing the whole picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Save",
+     "do": [
+      "Make a new version",
+      "Confirm that eyes, head, limbs or objects are on named layers"
+     ]
+    },
+    {
+     "name": "Flip",
+     "do": [
+      "Turn the whole canvas left to right",
+      "Circle three errors on a notes layer"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Select, move, resize or rotate one part at a time",
+      "Clean only the edge left behind"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Flip it back and show old and new versions",
+      "Explain one lean your eye had stopped seeing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "layers-and-selections",
+     "can_dos": [
+      "digital-illustration-2-hands-3",
+      "digital-illustration-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-6",
+   "name": "Three Grays Before Color",
+   "summary": "Plan a picture in three gray values, then color it without losing its light and dark pattern.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Block",
+     "do": [
+      "Use only light, middle and dark gray to make four tiny versions",
+      "Choose the one that reads from across a room"
+     ]
+    },
+    {
+     "name": "Light",
+     "do": [
+      "Mark one light direction",
+      "Separate light side, shadow side and cast shadow"
+     ]
+    },
+    {
+     "name": "Color",
+     "do": [
+      "Pick six colors by hue, lightness and strength",
+      "Keep each inside its planned value group"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "View in grayscale after every stage",
+      "Fix a bright color that jumped into the wrong group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-hands-1",
+      "digital-illustration-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-color-light-and-depth-7",
+   "name": "Foggy Hills in Five Layers",
+   "summary": "Paint a landscape whose near, middle and far parts still feel deep when all outlines are hidden.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Look at a free-to-use photo or a view you photographed",
+      "Note where contrast and detail fade"
+     ]
+    },
+    {
+     "name": "Stack",
+     "do": [
+      "Make sky, far hills, middle hills, near ground and one foreground object on named layers",
+      "Number them from far to near"
+     ]
+    },
+    {
+     "name": "Paint",
+     "do": [
+      "Use softer, lighter shapes far away and sharper textured strokes near",
+      "Overlap at least three shapes"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hide each layer in turn",
+      "Have a viewer say which place is nearest and what told them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "color-light-and-depth",
+     "can_dos": [
+      "digital-illustration-3-hands-2",
+      "digital-illustration-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-characters-and-comics-6",
+   "name": "Turnaround Between Guide Lines",
+   "summary": "Draw front, side, back and three-quarter views of one original character that agree at every landmark.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set guides for top, eyes, shoulders, waist, knees and feet",
+      "Choose the height in heads"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Carry hair, sleeves, pockets and shoes around the body",
+      "Make asymmetry stay on the correct side"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Add four poses and six expressions",
+      "Test the poses as solid black shapes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Overlay the views by height",
+      "Have another artist pose the character and tell you what information is missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "characters-and-comics",
+     "can_dos": [
+      "digital-illustration-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-characters-and-comics-7",
+   "name": "Balloons Read in Order",
+   "summary": "Make a six-panel conversation that a first-time reader can perform aloud without asking who speaks next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Script",
+     "do": [
+      "Write no more than two short balloons per panel",
+      "Give each panel a change in thought or action"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Letter the words before final drawing",
+      "Run balloons from upper left and point tails at mouths"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Use size, contrast and gaze to choose first, second and third look",
+      "Keep balloons off hands and faces"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two people read it aloud",
+      "Move anything read out of order and compare the versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "characters-and-comics",
+     "can_dos": [
+      "digital-illustration-4-hands-2",
+      "digital-illustration-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-characters-and-comics-8",
+   "name": "Reusable Room, Fresh Actions",
+   "summary": "Build one room and panel template of your own, then use it four ways without drawing the same scene four times.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Draw floor, wall, window and furniture on separate layers",
+      "Mark where a character can stand"
+     ]
+    },
+    {
+     "name": "Template",
+     "do": [
+      "Make borders, bleed area and lettering guides",
+      "Save a clean locked copy"
+     ]
+    },
+    {
+     "name": "Vary",
+     "do": [
+      "Change crop, lighting and one prop in four panels",
+      "Draw every character pose fresh"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Look for floating feet and changing furniture size",
+      "Show an artist what was reused and what is new"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "characters-and-comics",
+     "can_dos": [
+      "digital-illustration-4-hands-3",
+      "digital-illustration-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-digital-illustration-characters-and-comics-9",
+   "name": "One Note, One New Version",
+   "summary": "Take a comic page or character sheet through a group critique and return with one tested change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose one question, such as where the eye lands first",
+      "Tell the group whether the work is rough or finished"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write every note before replying",
+      "Ask for the exact spot when a comment is broad"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Choose one note and keep the old version",
+      "Alter size, contrast, pose or placement to answer it"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Show both without explaining first",
+      "Ask whether the problem is solved and thank the group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "digital-illustration",
+     "rung": "characters-and-comics",
+     "can_dos": [
+      "digital-illustration-4-heart-1",
+      "digital-illustration-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

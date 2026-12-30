@@ -1,0 +1,770 @@
+{
+ "ladder": "essay-writing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-5",
+   "name": "Glue Words Challenge",
+   "summary": "The writer uses linking words to make choppy sentences flow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Cut and join",
+     "do": [
+      "Write a paragraph with no linking words",
+      "Try because, for example, also and however"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Say both aloud",
+      "Remove any link that doesn't belong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-hands-2",
+      "essay-writing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-5",
+   "name": "Plan on One Card",
+   "summary": "The writer plans three essays without writing any of them yet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and plan",
+     "do": [
+      "Choose three questions",
+      "Put a thesis and one line for each paragraph on a card"
+     ]
+    },
+    {
+     "name": "Pick",
+     "do": [
+      "Ask a reader which plan is clearest",
+      "Write that essay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-head-2",
+      "essay-writing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-1",
+   "name": "The Wandering Sentence Card Game",
+   "summary": "The learner makes a card game where each card is a sentence: topic sentences, supporting sentences, closing sentences and sneaky sentences that wander off the point. The family plays it, and at the end the learner can build a paragraph from the cards and explain each card's job.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the jobs",
+     "do": [
+      "Look at a good paragraph from a library book with a grown-up and find the sentence that says the main point",
+      "Find the sentences that back it up and the one that wraps it up",
+      "Say in your own words what each kind of sentence is for"
+     ]
+    },
+    {
+     "name": "Write the cards",
+     "do": [
+      "Pick three topics you know well, like your pet, your favorite game or the best breakfast",
+      "For each topic, write a topic sentence, three supporting sentences, a closing sentence and two sentences that wander off the point, each on its own card",
+      "Mark the back of each card with its job so players can check"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Shuffle one topic's cards and race a family member to build the paragraph in order and throw out the wanderers",
+      "Read your built paragraph aloud and explain why each wanderer does not belong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-head-1",
+      "essay-writing-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-2",
+   "name": "Write the Backyard Field Guide",
+   "summary": "The family goes out to a nearby park, trail or backyard, and the learner picks one bird, tree or bug to watch closely. Back home they write one field-guide paragraph about it with a clear main point, at least two facts they saw or checked, and linking words, and add a drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and take notes",
+     "do": [
+      "Do this with a grown-up beside you",
+      "On a walk to a nearby park or trail, choose one bird, tree or bug to study",
+      "Write down at least four things you notice: shape, color, where it lives, what it does",
+      "Draw it in your notebook"
+     ]
+    },
+    {
+     "name": "Write the paragraph",
+     "do": [
+      "Write a topic sentence with one main point, such as \"The robin in our yard is a hard-working hunter\"",
+      "Back it up with at least two facts or examples from your notes or a library book",
+      "Join your sentences with words like because, for example, also and however",
+      "End with a closing sentence"
+     ]
+    },
+    {
+     "name": "Share the field guide page",
+     "do": [
+      "Copy the paragraph neatly next to your drawing",
+      "Read it aloud to the family and point out your topic sentence, your two facts and your linking words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-hands-1",
+      "essay-writing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-3",
+   "name": "Pitch the Family Outing",
+   "summary": "The learner writes one persuasive paragraph for a family outing they would like, making a single clear case for it with at least two strong reasons. They read it aloud, fix any part that does not make sense on their own, and hand the family a final copy to decide on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the task",
+     "do": [
+      "Agree with the learner what kind of outing is on the table and what the paragraph must have: one main point and at least two reasons",
+      "Set a day for the pitch"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Draft the pitch",
+     "do": [
+      "Choose the outing and write a list of every reason it would be good for the whole family",
+      "Pick your two or three strongest reasons and cross out the rest",
+      "Write one paragraph that states your main point and backs it with those reasons"
+     ]
+    },
+    {
+     "name": "Fix it and pitch it",
+     "do": [
+      "Read the paragraph aloud to yourself and fix any part that sounds confusing, without asking anyone where",
+      "Read the final paragraph to the family on pitch day",
+      "Tell them which part you changed after reading aloud and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-hands-1",
+      "essay-writing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-4",
+   "name": "Friday Paragraph at Dinner",
+   "summary": "For a season, the learner writes one paragraph each week answering a family question, like the best season or the most useful invention, and reads it at Friday dinner. By the end there is a folder of weekly paragraphs, each one marked with the fix the learner made after reading it aloud.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the question jar",
+     "do": [
+      "Everyone writes questions on slips, like \"What is the best pet?\" or \"Should children get a later bedtime?\"",
+      "Put them in a jar and agree a weekly dinner for reading"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Write every week",
+     "do": [
+      "Pull a question each week and write one paragraph that answers it with a main point and two reasons",
+      "Use at least two linking words, like because, for example, also or however, and underline them",
+      "Read it aloud before dinner and fix one part that does not make sense, marking the fix in a different color"
+     ]
+    },
+    {
+     "name": "Look back at the season",
+     "do": [
+      "Read the whole folder and pick your best paragraph",
+      "Read it to the family and explain what makes it clearer than your first one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-hands-2",
+      "essay-writing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-1",
+   "name": "Explain How It Works",
+   "summary": "The learner picks something at home they use but cannot fully explain, like bike brakes or a fridge, and writes a short explanatory essay about how it works, with facts from two sources in their own words. At the end there is a finished, illustrated essay booklet they can hand to a reader.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather facts in your own words",
+     "do": [
+      "Choose something at home you use every day but cannot fully explain",
+      "Find two sources, like a library book and an encyclopedia article, and take notes in your own words, not copied sentences",
+      "Next to each note, write which source it came from"
+     ]
+    },
+    {
+     "name": "Plan before drafting",
+     "do": [
+      "Write a thesis sentence that says what makes the thing work",
+      "Write one line for the point of each body paragraph",
+      "Show the plan to a parent before you start drafting"
+     ]
+    },
+    {
+     "name": "Write and make the booklet",
+     "do": [
+      "Write an introduction that leads to the thesis, a body paragraph for each planned point and a conclusion with a final thought",
+      "Add a labeled drawing and a short list of where your facts came from",
+      "Give the booklet to a reader, then ask them to explain back how the thing works"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-head-2",
+      "essay-writing-2-hands-1",
+      "essay-writing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-2",
+   "name": "Thesis Hunt Weekend",
+   "summary": "In one weekend sprint, the family writes piles of sentences about a big question, and the learner sorts them into topics, facts and real theses, picks the strongest thesis and turns it into an essay plan. At the end there is a sorted sentence wall and a finished plan ready for drafting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the sentence pile",
+     "do": [
+      "Choose a question worth explaining, like why some animals migrate or why bread rises",
+      "Everyone writes as many sentences about it as they can on sticky notes in ten minutes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort the wall",
+     "do": [
+      "Sort the notes into three columns: just a topic, just a fact, and a thesis that answers the question",
+      "Explain to the family why each thesis answers the question and the facts do not",
+      "Pick the strongest thesis and improve its wording"
+     ]
+    },
+    {
+     "name": "Make the plan",
+     "do": [
+      "Write the thesis at the top of a page",
+      "Under it, write one line for each body paragraph's point, using facts from the wall",
+      "Talk a parent through the plan and say which paragraph you will draft first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-head-1",
+      "essay-writing-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-3",
+   "name": "The Story of Our Street",
+   "summary": "The learner sets out to explain how something near home got its name or its start, such as their street, a bridge or an old building, walking out to see it and digging into local history at the library. At the end there is a short explanatory essay with every fact in their own words and its source named.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "See it for yourself",
+     "do": [
+      "Pick a street, building or landmark near home whose story you do not know",
+      "Walk or ride out to it with a grown-up and write down what you see, like signs, dates or plaques"
+     ]
+    },
+    {
+     "name": "Dig at the library",
+     "do": [
+      "Ask a librarian for local history books, old maps or newspapers about it",
+      "Take notes in your own words from at least two sources and label each note with its source",
+      "Write your thesis: what the essay will explain about the place"
+     ]
+    },
+    {
+     "name": "Write and share the essay",
+     "do": [
+      "Write an introduction that leads to the thesis, body paragraphs that each explain one part, and a conclusion with a final thought",
+      "Say in the essay where each fact came from",
+      "Read it to a neighbor or relative who knows the area and ask what they would add"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-hands-1",
+      "essay-writing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-4",
+   "name": "Finish Line Essay Pact",
+   "summary": "For a season, the learner takes on a short explanatory essay every two weeks with a due date agreed in advance, and practices getting through the hard middle of a draft by asking for help with one specific part. At the end there is a set of finished essays, all in on time, and a help log.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the pact",
+     "do": [
+      "Choose four topics you could explain, like how a volcano forms or how your favorite sport is scored",
+      "Agree a due date for each with a parent and put them on the calendar"
+     ]
+    },
+    {
+     "name": "Write to the finish",
+     "do": [
+      "Write each essay with an introduction, body paragraphs and a conclusion that adds a final thought",
+      "When you get stuck, write in a help log exactly which part is hard, like \"my second paragraph has no example\", and ask about only that",
+      "Hand in each essay by its due date, finished even if not perfect"
+     ]
+    },
+    {
+     "name": "Review the season",
+     "do": [
+      "Lay out all four essays and the help log",
+      "Show a parent which essay was hardest, how you got through it and what you would ask for help with next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-heart-1",
+      "essay-writing-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-argument-essay-1",
+   "name": "Strongest Other Side Weekly",
+   "summary": "Every week for a few weeks, the learner picks a debatable question, writes the strongest opposing view to their own in one or two sentences, and asks a family member who leans that way whether it is fair. A notebook of fair opposing views, and one thesis the learner changed because of them, shows the habit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "List ten debatable questions, like whether homework should be banned",
+      "Write your own one-line answer to each"
+     ]
+    },
+    {
+     "name": "Write the other side each week",
+     "do": [
+      "Write the strongest opposing view in one or two sentences, as its best supporter would",
+      "Ask a family member who leans that way if it is fair, and rewrite it until they say yes"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Mark any question where the other side made you narrow or change your answer",
+      "Explain one change to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "argument-essay",
+     "can_dos": [
+      "essay-writing-3-head-2",
+      "essay-writing-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-argument-essay-2",
+   "name": "Hear Both Sides Live",
+   "summary": "With a parent, the learner goes to a public meeting or debate where people argue both sides of a question, like a town board hearing or a library debate, and notes each speaker's claim, reasons and evidence. Back home they judge which evidence really supported its reason and write a paragraph stating the strongest opposing view fairly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Go and listen",
+     "do": [
+      "With a parent, find a public meeting or debate on a question that people disagree about",
+      "Make a three-column sheet: claim, reason, evidence",
+      "Fill it in for at least four speakers"
+     ]
+    },
+    {
+     "name": "Judge and write",
+     "do": [
+      "Circle the evidence that really supports its reason and cross out evidence that does not",
+      "Write one paragraph stating the side you disagree with as fairly as you can",
+      "Read it to your parent and explain your circles"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "argument-essay",
+     "can_dos": [
+      "essay-writing-3-head-1",
+      "essay-writing-3-head-2"
+     ]
+    },
+    {
+     "ladder": "debate-and-rhetoric",
+     "rung": 10,
+     "can_dos": [
+      "debate-and-rhetoric-10-head-1"
+     ]
+    },
+    {
+     "ladder": "debate-and-rhetoric",
+     "rung": 20,
+     "can_dos": [
+      "debate-and-rhetoric-20-head-1",
+      "debate-and-rhetoric-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-argument-essay-3",
+   "name": "Make the Case for a Local Fix",
+   "summary": "The learner picks a small local problem, like a crossing that feels unsafe or a park with no shade, and writes an argument essay for one fix with evidence from at least two sources, an accurate short quote, a paragraph answering the other side and a source list. With a parent they send it to whoever can act, such as the school or the town board's public comment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather evidence",
+     "do": [
+      "Find at least two sources, like a local news report and a public report or survey",
+      "Copy one short quote exactly, with quotation marks and who said it"
+     ]
+    },
+    {
+     "name": "Write the argument",
+     "do": [
+      "Write a debatable thesis, reasons with evidence, a paragraph answering the strongest other side, and a source list",
+      "Explain in your own words how your quote supports your point"
+     ]
+    },
+    {
+     "name": "Send it",
+     "do": [
+      "With a parent, decide what personal details, if any, go with it",
+      "Send or hand it to the person or public comment that can act, and note any reply"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "argument-essay",
+     "can_dos": [
+      "essay-writing-3-hands-1",
+      "essay-writing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-one-clear-paragraph-6",
+   "name": "Paragraph With a Missing Roof",
+   "summary": "Take apart five strong paragraphs from real books, then repair three that lack a topic sentence, support or closing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take apart",
+     "do": [
+      "Choose five nonfiction paragraphs",
+      "Underline the main point",
+      "Number each support",
+      "Notice when a paragraph has no closing sentence at all"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Rewrite one as a puzzle by removing one part",
+      "Add a sentence that wanders off the point",
+      "Have a parent make two more"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Write the missing sentence in the same tone",
+      "Cut the wanderer",
+      "Read before and after aloud"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a mentor what each part does for the reader",
+      "Name the paragraph that broke the pattern and still worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "one-clear-paragraph",
+     "can_dos": [
+      "essay-writing-1-head-1",
+      "essay-writing-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-short-essay-6",
+   "name": "Source to Own Words Workout",
+   "summary": "Turn eight facts from two sources into your own sentences and show where each one came from, with none copied by accident.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and close",
+     "do": [
+      "Read a short passage twice",
+      "Close it",
+      "Say it aloud",
+      "Write it from memory"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open the source",
+      "Circle any string of four or more matching words that is not a name or technical term",
+      "Rewrite or put it in quotation marks"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Add \"according to\" or a note with author, title and page",
+      "Check that numbers and dates survived exactly"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand a mentor your sentences and the sources",
+      "Have them find the origin of three",
+      "Use two of the facts in a paragraph that serves your thesis"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "short-essay",
+     "can_dos": [
+      "essay-writing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-revise-and-defend-4",
+   "name": "Reverse Outline Rescue",
+   "summary": "Diagnose a finished draft by outlining what each paragraph really says, then rebuild its order and evidence before touching a comma.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Outline",
+     "do": [
+      "Write one line beside each paragraph for its point and one for its proof",
+      "Leave blanks where there is none"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Compare the lines with the thesis",
+      "Mark repeats, detours and the weakest reason",
+      "Check the claim that sounds most certain"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Move, merge or cut paragraphs",
+      "Add one piece of evidence",
+      "Change the thesis if the essay proved something else"
+     ]
+    },
+    {
+     "name": "Proofread last",
+     "do": [
+      "Read the final version backward by sentence",
+      "Show a teacher both outlines",
+      "Explain the largest change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "revise-and-defend",
+     "can_dos": [
+      "essay-writing-4-head-1",
+      "essay-writing-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-revise-and-defend-5",
+   "name": "Forty Minutes, Unseen Prompt",
+   "summary": "Write one timed essay a week for three weeks to prompts you have not seen and improve the plan, not just the speed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Have a mentor seal the prompts",
+      "Allow five minutes to plan, thirty to write and five to check"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Underline the prompt's verb, such as argue or explain",
+      "Write a thesis and three proof words before the first sentence"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "If time is short, finish the best body paragraph and close",
+      "Never leave the thesis unproved"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the mentor score thesis, evidence, order and errors from one to four",
+      "Carry one goal into the next week",
+      "Compare the first and third"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "revise-and-defend",
+     "can_dos": [
+      "essay-writing-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-essay-writing-revise-and-defend-6",
+   "name": "Defend It Without the Draft",
+   "summary": "Answer ten questions about your own essay face to face, with a truthful list of all the help it received.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List help",
+     "do": [
+      "Write every source, person and AI tool and what each gave, such as an idea, a sentence, a correction or an outline",
+      "Mark which words are not yours"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect notes, drafts and the feedback",
+      "Be ready to explain one change of idea and one surface fix"
+     ]
+    },
+    {
+     "name": "Face questions",
+     "do": [
+      "Have a teacher ask why this order, where a fact came from and what the best objection is",
+      "Answer with the draft closed"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Rewrite any passage you could not explain",
+      "Add a credit line for help that your school's rules require"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "essay-writing",
+     "rung": "revise-and-defend",
+     "can_dos": [
+      "essay-writing-4-heart-1",
+      "essay-writing-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

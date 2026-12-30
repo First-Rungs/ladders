@@ -1,0 +1,132 @@
+{
+ "ladder": "go-kart-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-go-kart-building-kart-helper-1",
+   "name": "Cardboard Kart Parts Model",
+   "summary": "The learner builds a go-kart model from cardboard boxes, tubes and bottle tops, with a flag label on every main part. At the end the learner walks the family around the model saying what each part does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the parts",
+     "do": [
+      "Look at pictures of go-karts in a library book with a grown-up",
+      "Find the frame, axles, wheels, steering, brake and seat in the pictures",
+      "On a kart with an engine, find the engine, clutch, chain, throttle and kill switch"
+     ]
+    },
+    {
+     "name": "Build and label the model",
+     "do": [
+      "Build a kart from boxes, tubes and bottle tops, with wheels that sit on axles and a steering wheel",
+      "Add a brake and a seat, and a small box for the engine with a string chain",
+      "Make a paper flag for each part and stick it in the right place"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Point to each part and say its name without reading the flag",
+      "Say what each part does, such as the brake slows the kart and the kill switch stops the engine",
+      "Let the family take three flags off and put them back in the right places yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "go-kart-building",
+     "rung": "kart-helper",
+     "can_dos": [
+      "go-kart-building-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-go-kart-building-kart-helper-6",
+   "name": "Tool Handoff Station",
+   "summary": "Be the tool hand for one short kart job and pass the right wrench, socket or screwdriver every time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Lay out a screwdriver, wrench, socket, pliers and rag",
+      "Put eye protection on yourself and the learner",
+      "Check that the engine is off and cold and the kart cannot roll or tip"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Name each tool",
+      "Pass it handle first when asked",
+      "Put it back on its drawn outline"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Get ten requests right",
+      "Freeze and step back the moment an adult says stop",
+      "Count the tools home at the end"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "go-kart-building",
+     "rung": "kart-helper",
+     "can_dos": [
+      "go-kart-building-1-hands-1",
+      "go-kart-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-go-kart-building-kart-helper-7",
+   "name": "Two-Finger Helmet Check",
+   "summary": "Learn to fit and fasten a riding helmet so that it stays put when you shake your head.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a helmet in the right size and undamaged",
+      "Show where the front should sit",
+      "Keep fingers clear of the buckle as it closes"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Set it level and low on the forehead",
+      "Pull the strap snug under the chin",
+      "Open wide and feel it press on the head"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Shake yes and no",
+      "Push the front up gently and see whether it rolls",
+      "Have a grown-up check that it stays level, then add eye protection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "go-kart-building",
+     "rung": "kart-helper",
+     "can_dos": [
+      "go-kart-building-1-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}
