@@ -287,7 +287,7 @@ export const VOICE_ALLOW = [
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: [^(.]+/g],
-  'site/build.mjs': [/^<p>[^<:]+: founding supporter\.<\/p>/g],
+  'site/build.mjs': [/^<p>Founding supporter: [^<:]+<\/p>/g],
 };
 export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
   let t = String(text ?? '')
