@@ -13,6 +13,8 @@
 #   banner_alt (optional) the banner's alternative text
 #   logo      (optional) a square logo in its own brand, unchanged,
 #             site/public/orgs/<file>; shown on a small dark tile when there is no banner
+#   logo_full (optional) true when the logo has its own full background; it then
+#             fills the tile, with no dark frame around it
 #   logo_alt  (optional) the logo's alternative text; defaults to the name
 #   platforms (optional) where it runs, for example [iPhone, Android, Web]
 #   uses      (required) which parts of First Rungs it uses, any of:
@@ -38,6 +40,7 @@ apps:
     tagline: "Beat your family's villains, one KAPOW at a time."
     url: https://kapowfamily.com
     logo: kapow-mark.svg
+    logo_full: true
     relation: "Founded by First Rungs' founder, Jordan Clive. Uses First Rungs on the same terms as any app."
     uses: [feed]
     data: Run by its maker as a service, under its own privacy policy.

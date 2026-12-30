@@ -16,6 +16,8 @@
 #              site/public/orgs/<file> (svg, png or webp); used when there is no
 #              banner, shown on a small dark tile in both themes so a mark drawn
 #              for dark backgrounds stays legible. Never recolored.
+#   logo_full  (optional) true when the logo has its own full background; it then
+#              fills the tile, with no dark frame around it
 #   logo_alt   (optional) the logo's alternative text; defaults to the name
 #   role       (required) adopter, backer, or "adopter and backer"
 #   relation   (optional) any tie to First Rungs a reader should know,
@@ -42,6 +44,7 @@ adopters:
     tagline: "Beat your family's villains, one KAPOW at a time."
     url: https://kapowfamily.com
     logo: kapow-mark.svg
+    logo_full: true
     role: adopter
     relation: "Founded by First Rungs' founder, Jordan Clive. Uses First Rungs on the same terms as any app."
     consent: true

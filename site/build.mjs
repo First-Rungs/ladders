@@ -821,10 +821,11 @@ const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and 
 // Organization card (Jordan, 6 Dec 2026): a distinct component from contributor cards. The banner shows the organization's
 // own brand (an image it supplied, site/public/orgs/<file>, 3:1); the name, tagline and link rows are its own words.
 // The frame, type and layout stay First Rungs'. Without a banner, its own logo (unchanged) on a small dark tile in both
-// themes, so a mark drawn for dark backgrounds stays legible (7 Dec 2026). Without either, a plain First Rungs band with the initials.
+// themes, so a mark drawn for dark backgrounds stays legible (7 Dec 2026). A logo with its own full background (logo_full)
+// fills the tile instead, with no dark frame around it. Without either, a plain First Rungs band with the initials.
 const urlLabel = (o) => o.url_label || String(o.url).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const orgVisual = (o) => o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">`
-  : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
+  : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo${o.logo_full === true ? ' full' : ''}"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
   : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`;
 const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${orgVisual(o)}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
 // A short tie ("Founding supporter") joins the role line; a full sentence (a disclosure) gets its own line, as on /apps/.
