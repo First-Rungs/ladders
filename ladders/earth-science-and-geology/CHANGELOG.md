@@ -1,5 +1,8 @@
 # Changelog — Earth Science and Geology
 
+## 1.0.3 — 30 Dec 2026
+- Scope names the new Oceanography and Hydrology field ladder: it owns the ocean and how water flows over and under the land, and this ladder keeps the geology of the seafloor, coasts and aquifers. No can-do, rung or placement changed.
+
 ## 1.0.2 — 18 Dec 2026
 
 - Dead link replaced: the Bureau of Land Management's 2021 Can I Keep This? guide, which is gone, is replaced by its December 2026 edition, which does not mention caves; a National Park Service page on cave law is added to the sources for the cave rule at rung 35. No can-do changed.

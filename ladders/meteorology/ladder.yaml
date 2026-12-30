@@ -3,7 +3,7 @@ name: Meteorology
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: meteorology
 summary: >
   Understanding, observing and forecasting the atmosphere, from noticing the
@@ -68,7 +68,9 @@ scope: >
   pollution, climate policy and climate solutions; this ladder owns the
   atmosphere, forecasting and the science basics of climate (the energy
   budget, the greenhouse effect, climate data and the evidence for change).
-  Oceanography and hydrology are touched where weather needs them.
+  Oceanography and Hydrology (its own field ladder) owns the ocean, rivers
+  and groundwater, and air-sea exchange from the ocean's side; this ladder
+  touches them where weather needs them.
   Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
   there. Rung 20 is built so that the Weather Observing skill ladder can
   count toward it: its top rung must include all six rung 20 can-dos (how
