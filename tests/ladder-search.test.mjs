@@ -3,6 +3,7 @@
 // the rows the browser makes from it are text, never HTML; and the page only ever fetches the site's own index.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -56,7 +57,7 @@ test('the built home page has no hidden rows; the index links built pages and sp
   const ul = home.match(/<ul class="results" id="home-results"[^>]*>([\s\S]*?)<\/ul>/);
   assert.ok(ul, 'home results list');
   assert.equal(ul[1], '', 'no rows in the page');
-  assert.match(ul[0], /data-src="\/search\/ladders\.json"/);
+  assert.match(ul[0], /data-src="\/search\/ladders\.json\?v=[0-9a-f]{10}"/);
   const sprite = ul[0].match(/data-sprite="(\/icons\/sprite\.svg\?v=[0-9a-f]{10})"/);
   assert.ok(sprite, 'sprite address filled in');
   assert.ok(home.includes('id="home-results-field"') && home.includes('id="home-results-skill"'), 'chip templates');
@@ -73,7 +74,11 @@ test('the built home page has no hidden rows; the index links built pages and sp
   }
   // /ladders/ rows carry only their ladder id (data-l); the words they match come from the same index.
   const listPage = fs.readFileSync(path.join(dir, 'ladders', 'index.html'), 'utf8');
-  assert.ok(/<div id="all-ladders" data-words="\/search\/ladders\.json">/.test(listPage), '/ladders/ points its search at the index');
+  assert.ok(/<div id="all-ladders" data-words="\/search\/ladders\.json\?v=[0-9a-f]{10}">/.test(listPage), '/ladders/ points its search at the index');
+  // Both pages link the same address, ?v= being the file's content hash, so they share one cached download (vercel.json).
+  const v = crypto.createHash('sha256').update(fs.readFileSync(path.join(dir, 'search', 'ladders.json'))).digest('hex').slice(0, 10);
+  assert.ok(ul[0].includes(`data-src="/search/ladders.json?v=${v}"`), 'home ?v= is the index\'s content hash');
+  assert.ok(listPage.includes(`data-words="/search/ladders.json?v=${v}"`), '/ladders/ links the same address');
   const inIndex = new Set(idx.ladders.map((L) => L[0]));
   const rowIds = [...listPage.matchAll(/href="\/ladders\/([a-z0-9-]+)\/" data-l="([a-z0-9-]+)"/g)];
   assert.ok(rowIds.length > ids.length, `rows on /ladders/: ${rowIds.length}`);
