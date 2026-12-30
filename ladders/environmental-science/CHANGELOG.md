@@ -1,5 +1,8 @@
 # Changelog — Environmental Science
 
+## 1.0.3 — 30 Dec 2026
+- Scope names the new Oceanography and Hydrology field ladder: it owns the physics and chemistry of the ocean, streamflow, floods and groundwater, and this ladder keeps water quality as part of environmental monitoring and pollution. No can-do, rung or placement changed.
+
 ## 1.0.2 — 19 Dec 2026
 
 - Dead links replaced: the US Department of Energy's Energy Saver website, which is gone, is replaced by its Energy Saver Guide (PDF), and Cal Poly's MS in Environmental Sciences and Management now points to its page in the current catalog. No can-do changed.

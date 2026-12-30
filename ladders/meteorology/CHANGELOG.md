@@ -1,5 +1,8 @@
 # Changelog — Meteorology
 
+## 1.0.2 — 30 Dec 2026
+- Scope names the new Oceanography and Hydrology field ladder: it owns the ocean, rivers and groundwater, and air-sea exchange from the ocean's side, and this ladder touches them where weather needs them. No can-do, rung or placement changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the SciJinks website, which NOAA has retired, is replaced by NOAA's own SciJinks page, which leads to its articles, games and videos. No can-do changed.

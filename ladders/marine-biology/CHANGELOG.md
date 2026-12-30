@@ -1,5 +1,8 @@
 # Changelog — Marine Biology
 
+## 1.0.1 — 30 Dec 2026
+- Scope names the new Oceanography and Hydrology field ladder: it owns the physics, chemistry and geology of the ocean and how the ocean is measured, and this ladder keeps the ocean conditions that shape marine life. No can-do, rung or placement changed.
+
 ## 1.0.0
 
 - First draft of the Marine Biology field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate before boat work, in-water field work and any collecting or handling of marine animals). 77 can-dos. 100 is a highly capable marine biologist at research master's depth who designs, runs and defends original marine research and turns it into advice for managers and coastal communities. Status draft until a working marine biologist and an experienced marine educator review it.

@@ -3,7 +3,7 @@ name: Environmental Science
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: environmental-science
 summary: >
   Understanding and measuring how air, water, soil, climate and people affect
@@ -74,7 +74,10 @@ scope: >
   Natural Resources owns managing soil, water, rangeland, fish and wildlife
   and stewardship work; Forestry owns forests; Ecology and Wildlife Biology
   owns wildlife and ecological research; Meteorology owns the atmosphere,
-  forecasting and the physical basics of climate; Earth Science and Geology
+  forecasting and the physical basics of climate; Oceanography and
+  Hydrology owns the physics and chemistry of the ocean, streamflow,
+  floods and groundwater, and this ladder keeps water quality as part of
+  environmental monitoring and pollution; Earth Science and Geology
   owns the solid Earth and climate in deep time; Chemistry and Biology own
   their sciences, which this ladder uses (listed under builds_on). The
   Sustainability Practices skill ladder covers household measurement; its
