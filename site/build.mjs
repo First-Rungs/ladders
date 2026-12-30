@@ -25,7 +25,7 @@ import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, dom
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
-import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
+import { buildRungIndex, RUNG_HITS_HTML, RUNG_INDEX_SRC, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
 import { loadWays, waysByRung, waysFor, waysSection, waysReview } from './ways-to-climb.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
@@ -217,6 +217,22 @@ const svgIcon = (rel, size, cls = 'ico') => {
 const SPRITE_PAGES = new Set(['', 'ladders']); // the home page and /ladders/
 const SPRITE_KEEP = 40; // the first icons on those pages (menu, first screen) stay inline, so they draw at once
 const SPRITE_MARK = '/icons/sprite.svg?v=@SPRITE@'; // the hash is filled in by writeSprite, once both pages are written
+// The two search indexes (/search/ladders.json for the home page and /ladders/, /search/rungs.json for /ladders/) are
+// linked with ?v=<content hash>, as /css/site.css is, so vercel.json can let browsers keep them for a day: the home page
+// and /ladders/ share one download of the ladder index, a repeat search costs nothing, and a changed index has a new
+// address that is fetched at once. The pages are written with a mark; writeSearchIndex fills in the hash.
+const LADDER_INDEX_MARK = '/search/ladders.json?v=@LINDEX@';
+const RUNG_INDEX_MARK = '/search/rungs.json?v=@RINDEX@';
+function writeSearchIndex(name, json, mark, pages) {
+  fs.writeFileSync(path.join(out, 'search', name), json);
+  const url = mark.replace(/@[A-Z]+@/, crypto.createHash('sha256').update(json).digest('hex').slice(0, 10));
+  for (const rel of pages) {
+    const file = path.join(out, rel, 'index.html');
+    const html = fs.readFileSync(file, 'utf8');
+    if (!html.includes(mark)) throw new Error(`${rel || 'home'}/index.html no longer links ${mark}`);
+    fs.writeFileSync(file, html.replaceAll(mark, url));
+  }
+}
 const spriteIds = new Map(); // an icon's themed drawing, from its viewBox on -> its id in the file
 {
   const files = [['', iconDir], ['ui/', path.join(iconDir, 'ui')]].flatMap(([dir, d]) => fs.readdirSync(d).filter((f) => f.endsWith('.svg')).sort().map((f) => dir + f));
@@ -855,7 +871,7 @@ ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}<
 
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
-<ul class="results" id="home-results" hidden data-src="/search/ladders.json" data-sprite="${SPRITE_MARK}"></ul>${['field', 'skill'].map((size) => `<template id="home-results-${size}">${kindChip({ size }, { link: false, short: true })}</template>`).join('')}
+<ul class="results" id="home-results" hidden data-src="${LADDER_INDEX_MARK}" data-sprite="${SPRITE_MARK}"></ul>${['field', 'skill'].map((size) => `<template id="home-results-${size}">${kindChip({ size }, { link: false, short: true })}</template>`).join('')}
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/', shownFamilies)}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
@@ -885,19 +901,19 @@ write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>L
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
-${RUNG_HITS_HTML}
-<div id="all-ladders" data-words="/search/ladders.json">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
+${RUNG_HITS_HTML.replace(`data-src="${RUNG_INDEX_SRC}"`, `data-src="${RUNG_INDEX_MARK}"`)}
+<div id="all-ladders" data-words="${LADDER_INDEX_MARK}">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
 <section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 ${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the <a href="${REPO}/blob/main/catalog/catalog.csv">catalog</a> are coming and not written yet. Requests are anonymous and counted only as totals; they help decide which are written first. To write one, <a href="/contribute/new-ladder/">propose it</a>.</p>` : ''}
 <script>${SEARCH_JS}</script><script>${RUNG_SEARCH_JS}</script>${comingLadders.length ? `<script>${REQUEST_JS}</script>` : ''}` }));
 // /search/rungs.json: every rung title, fetched by /ladders/ only when someone searches (site/rung-search.mjs).
 fs.mkdirSync(path.join(out, 'search'), { recursive: true });
-fs.writeFileSync(path.join(out, 'search', 'rungs.json'), JSON.stringify(buildRungIndex(ladders)));
+writeSearchIndex('rungs.json', JSON.stringify(buildRungIndex(ladders)), RUNG_INDEX_MARK, ['ladders']);
 // /search/ladders.json: the home page's search rows, fetched only when someone searches there (site/ladder-search.mjs).
 // Icons point into /icons/sprite.svg, so each one used here is added to the file.
 const spriteIdOf = (rel) => { const drawing = svgIcon(rel, 0).match(/^<svg class="ico" width="0" height="0" aria-hidden="true" focusable="false"([\s\S]*)<\/svg>$/)[1]; spriteUsed.add(drawing); return spriteIds.get(drawing); };
-fs.writeFileSync(path.join(out, 'search', 'ladders.json'), JSON.stringify(buildLadderIndex(ladders, { text: (l) => uniqueWords(searchWords(l)), icon: (l) => spriteIdOf(`${iconFor(l)}.svg`) })));
+writeSearchIndex('ladders.json', JSON.stringify(buildLadderIndex(ladders, { text: (l) => uniqueWords(searchWords(l)), icon: (l) => spriteIdOf(`${iconFor(l)}.svg`) })), LADDER_INDEX_MARK, ['', 'ladders']);
 
 // ---------- rung-page pieces ----------
 // Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.

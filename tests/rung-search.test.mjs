@@ -3,6 +3,7 @@
 // the kind filter, and the page script only ever fetches the site's own index.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -35,7 +36,9 @@ test('matcher: title words, ladder name as extra words, kind filter, short queri
 
 test('the page script fetches only the site\'s own index and writes text, never HTML', () => {
   const urls = [...RUNG_SEARCH_JS.matchAll(/fetch\(([^)]*)\)/g)].map((m) => m[1]);
-  assert.deepEqual(urls, ["'/search/rungs.json'"]);
+  assert.deepEqual(urls, ['src']);
+  // src is the section's data-src (the build's own /search/rungs.json?v=<hash>), else the plain own-site address.
+  assert.ok(RUNG_SEARCH_JS.includes("src=sec.getAttribute('data-src')||'/search/rungs.json'"));
   assert.ok(!/innerHTML|insertAdjacentHTML|document\.write/.test(RUNG_SEARCH_JS));
   assert.ok(!/localStorage|sessionStorage|cookie|sendBeacon|plausible/i.test(RUNG_SEARCH_JS), 'nothing typed is kept or counted');
 });
@@ -60,5 +63,10 @@ test('the built index covers every written rung, and every link in it was built'
   }, 0);
   assert.equal(n, files, 'one entry per rung file');
   const html = fs.readFileSync(path.join(dir, 'ladders', 'index.html'), 'utf8');
-  assert.ok(html.includes('id="rung-hits"') && html.includes("fetch('/search/rungs.json')"));
+  assert.ok(html.includes('id="rung-hits"') && html.includes('fetch(src)'));
+  // The page links the index by its content hash, so a browser may keep it (vercel.json) and a new index is a new address.
+  const src = html.match(/<section id="rung-hits"[^>]* data-src="\/search\/rungs\.json\?v=([0-9a-f]{10})"/);
+  assert.ok(src, '/ladders/ links the rung index with ?v=');
+  const json = fs.readFileSync(path.join(dir, 'search', 'rungs.json'));
+  assert.equal(src[1], crypto.createHash('sha256').update(json).digest('hex').slice(0, 10), '?v= is the index\'s content hash');
 });

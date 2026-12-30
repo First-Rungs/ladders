@@ -49,7 +49,9 @@ export function rungMatches(index, q, kind) {
 
 // The live region sits outside the section: a region inside a hidden section is not announced when the
 // section first appears (site-rung-search review note), so the visible count is mirrored into #rung-live.
-export const RUNG_HITS_HTML = `<p class="vh" id="rung-live" role="status" aria-live="polite"></p><section id="rung-hits" class="rung-hits" hidden aria-labelledby="h-rung-hits"><h2 id="h-rung-hits">Rungs that match</h2><p class="hint" id="rung-status"></p><ul class="results"></ul><p><button type="button" class="btn secondary sm" hidden>Show all</button></p></section>`;
+// The address of the index; the build adds ?v=<content hash> (writeSearchIndex in site/build.mjs).
+export const RUNG_INDEX_SRC = '/search/rungs.json';
+export const RUNG_HITS_HTML = `<p class="vh" id="rung-live" role="status" aria-live="polite"></p><section id="rung-hits" class="rung-hits" hidden data-src="${RUNG_INDEX_SRC}" aria-labelledby="h-rung-hits"><h2 id="h-rung-hits">Rungs that match</h2><p class="hint" id="rung-status"></p><ul class="results"></ul><p><button type="button" class="btn secondary sm" hidden>Show all</button></p></section>`;
 
 const FIRST = 5;
 const MAX = 200;
@@ -59,10 +61,10 @@ export const RUNG_SEARCH_JS = `
   if(!sec||!input||!window.fetch) return;
   var list=sec.querySelector('ul'), more=sec.querySelector('button'), status=document.getElementById('rung-status'), live=document.getElementById('rung-live');
   var kinds=[].slice.call(document.querySelectorAll('input[name=kind]')), index=null, loading=false, failed=false, all=false, timer=0;
-  var match=${rungMatches.toString()};
+  var match=${rungMatches.toString()}, src=sec.getAttribute('data-src')||'/search/rungs.json';
   function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
   // One try per page view: a 404 or bad file must not refetch on every show() (it looped before).
-  function load(){if(index||loading||failed)return;loading=true;fetch('/search/rungs.json').then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;index=j;loading=false;show()}).catch(function(){loading=false;failed=true})}
+  function load(){if(index||loading||failed)return;loading=true;fetch(src).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;index=j;loading=false;show()}).catch(function(){loading=false;failed=true})}
   function show(){
     var q=input.value;
     if(!index){if(q.replace(/[^a-z0-9]/gi,'').length>=3)load();sec.hidden=true;return}
