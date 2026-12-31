@@ -25,6 +25,7 @@ test('lastmodFinder dates ladder pages and news, and nothing else', () => {
   const find = lastmodFinder({
     ladders: [{ id: 'skiing', version: '1.0.1', changelog: '## 1.0.1 (4 Dec 2026)\n' }, { id: 'reading', version: '0.1.0', changelog: '## 0.1.0\n' }],
     posts: [{ slug: 'a', date: '2026-12-07' }, { slug: 'b', date: '2026-12-09' }],
+    today: '2026-12-31',
   });
   for (const rel of ['ladders/skiing', 'ladders/skiing/30', 'ladders/skiing/mentor-guide', 'ladders/skiing/review']) assert.equal(find(rel), '2026-12-04', rel);
   assert.equal(find('ladders/skiing/opportunities'), '', 'articles carry no exact date');
@@ -36,6 +37,18 @@ test('lastmodFinder dates ladder pages and news, and nothing else', () => {
   assert.equal(find('news/zzz'), '');
   assert.equal(find(''), '');
   assert.equal(find('careers/actor'), '');
+});
+
+test('lastmodFinder never gives a date after today', () => {
+  const find = lastmodFinder({
+    ladders: [{ id: 'typo', version: '1.0.1', changelog: '## 1.0.1 (4 Dec 2027)\n' }, { id: 'ok', version: '1.0.0', changelog: '## 1.0.0 (31 Dec 2026)\n' }],
+    posts: [{ slug: 'old', date: '2026-12-07' }, { slug: 'later', date: '2027-01-02' }],
+    today: '2026-12-31',
+  });
+  assert.equal(find('ladders/typo'), '');
+  assert.equal(find('ladders/ok'), '2026-12-31', 'today itself is fine');
+  assert.equal(find('news/later'), '');
+  assert.equal(find('news'), '2026-12-07', '/news/ takes its newest post that is not in the future');
 });
 
 test('sitemapXml writes lastmod only for a well-formed date', () => {
@@ -51,7 +64,7 @@ test('sitemapXml writes lastmod only for a well-formed date', () => {
 test('no ladder lastmod is in the future of its own changelog, and the build uses site/sitemap.mjs', () => {
   const build = fs.readFileSync(path.join(ROOT, 'site', 'build.mjs'), 'utf8');
   assert.match(build, /sitemapXml\(urls, lastmodFinder\(/);
-  const built = path.join(ROOT, 'site', 'dist', 'sitemap.xml');
+  const built = path.join(process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(ROOT, 'site', 'dist'), 'sitemap.xml');
   if (!fs.existsSync(built)) return; // the site is built in CI after the tests
   const xml = fs.readFileSync(built, 'utf8');
   const today = new Date().toISOString().slice(0, 10);

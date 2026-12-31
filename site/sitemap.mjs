@@ -22,10 +22,12 @@ export function newestChangelogDate(changelog, version) {
 }
 
 // path (relative to the site root, no slashes at either end; '' is the home page) → YYYY-MM-DD, or ''.
-export function lastmodFinder({ ladders = [], posts = [] } = {}) {
-  const byLadder = new Map(ladders.map((l) => [l.id, newestChangelogDate(l.changelog, l.version)]));
-  const byPost = new Map(posts.map((p) => [p.slug, p.date]));
-  const newestPost = posts.reduce((d, p) => (p.date > d ? p.date : d), '');
+// A date after `today` (the build's UTC date), as from a typo in a changelog heading, is dropped: lastmod is never in the future.
+export function lastmodFinder({ ladders = [], posts = [], today = new Date().toISOString().slice(0, 10) } = {}) {
+  const past = (d) => (d && d <= today ? d : '');
+  const byLadder = new Map(ladders.map((l) => [l.id, past(newestChangelogDate(l.changelog, l.version))]));
+  const byPost = new Map(posts.map((p) => [p.slug, past(p.date)]));
+  const newestPost = [...byPost.values()].reduce((d, p) => (p > d ? p : d), '');
   return (rel) => {
     const seg = rel.split('/').filter(Boolean);
     if (seg[0] === 'ladders' && seg.length >= 2 && byLadder.has(seg[1])) return seg[2] === 'opportunities' ? '' : byLadder.get(seg[1]);
