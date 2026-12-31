@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mkTmp } from './tmpdir.mjs';
-import { checkWeight, pageProblems, MAX_INLINE_KB } from '../tools/page-weight.mjs';
+import { checkWeight, pageProblems, MAX_INLINE_KB, MAX_CSS_KB } from '../tools/page-weight.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const V = 'abc1234567';
@@ -40,6 +40,20 @@ test('checkWeight reads a built folder and fails on an empty one', () => {
   const v = crypto.createHash('sha256').update('a{}').digest('hex').slice(0, 10);
   fs.writeFileSync(path.join(dir, 'index.html'), LINK.replace(V, v));
   assert.deepEqual(checkWeight(dir).problems, []);
+});
+
+test('the shared stylesheet has a size limit of its own', () => {
+  const dir = mkTmp('firstrungs-weight-css-');
+  fs.mkdirSync(path.join(dir, 'css'));
+  // Random bytes do not compress, so this is well over the limit once gzipped.
+  const big = `/*${crypto.randomBytes((MAX_CSS_KB + 5) * 1024).toString('base64')}*/`;
+  fs.writeFileSync(path.join(dir, 'css', 'site.css'), big);
+  const v = crypto.createHash('sha256').update(big).digest('hex').slice(0, 10);
+  fs.writeFileSync(path.join(dir, 'index.html'), LINK.replace(V, v));
+  const { problems } = checkWeight(dir);
+  assert.equal(problems.length, 1);
+  assert.equal(problems[0][0], 'css/site.css');
+  assert.match(problems[0][1], new RegExp(`limit ${MAX_CSS_KB} KB`));
 });
 
 test('the versioned stylesheet is cached, and only with its version', () => {

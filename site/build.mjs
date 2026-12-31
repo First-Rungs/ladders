@@ -19,6 +19,7 @@ import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { loadNews, newsDate, newsAtom } from './news.mjs';
+import { lastmodFinder, sitemapXml } from './sitemap.mjs';
 import { addCsp } from './csp.mjs';
 import { ldScript, breadcrumbs, siteLd, ladderLd, rungLd } from './structured-data.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
@@ -2376,12 +2377,13 @@ ${md(p.body)}
 }
 
 // ---------- /sitemap.xml: every built page that search engines may index (no noindex), careers included ----------
+// <lastmod> only where a dated source says when the content changed (site/sitemap.mjs).
 {
   const urls = [];
-  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) urls.push(`${SITE_URL}/${path.relative(out, path.dirname(f)).split(path.sep).join('/')}${path.dirname(f) === out ? '' : '/'}`); } };
+  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) { const rel = path.relative(out, path.dirname(f)).split(path.sep).join('/'); urls.push({ rel, loc: `${SITE_URL}/${rel}${rel ? '/' : ''}` }); } } };
   walk(out);
-  urls.sort();
-  fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  urls.sort((a, b) => (a.loc < b.loc ? -1 : a.loc > b.loc ? 1 : 0));
+  fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemapXml(urls, lastmodFinder({ ladders, posts: loadNews(path.join(root, 'docs', 'news')) }), esc));
   if (!fs.existsSync(path.join(out, 'robots.txt'))) fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 }
 
