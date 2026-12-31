@@ -1,0 +1,321 @@
+id: arabic
+name: Arabic
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: arabic
+summary: >
+  Using Arabic, from the first letters of the alphabet to the Arabic a top
+  graduate of a master's program in Arabic translation and interpreting brings
+  to work. The levels are set by the leading language standards; First Rungs
+  only places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  Arabic is an official language in more than twenty countries and of the
+  United Nations, a heritage language for many families in the United States
+  and elsewhere, and the language of a long written tradition. It takes
+  English speakers longer than most languages, because of its script and
+  because educated speakers move between a shared written standard and the
+  spoken Arabic of their region, so steady progress is worth recognising at
+  every rung. Machines now translate everyday text well, so the people who
+  matter most are the ones who can judge, correct and carry meaning live
+  between languages.
+who_masters:
+  summary: >
+    People who master Arabic tend to learn the alphabet early and then
+    spend years on what it does not settle: a large vocabulary built from
+    word roots, the formal written standard, and at least one spoken
+    variety for everyday talk. They keep a conversation going when they do
+    not catch every word, learn to tell which kind of Arabic a setting
+    calls for, and at the top rungs carry meaning live between Arabic and
+    another language, work that rewards service to others. These habits
+    are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 20 the learner trades short exchanges with help from the listener, and by rung 40 takes part in ordinary conversation in Arabic on familiar topics.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner gets by in most everyday situations and reads plain texts without stopping at every line, and at rung 60 reads articles written for Arabic readers, with effort, filling gaps from context.
+    - habit: Fitting speech to the listener
+      work_style: 1.D.2.c
+      how_it_grows: At rung 70 the learner starts to move between formal Arabic and a spoken variety as the setting asks, and at rung 100 shapes Arabic precisely for any audience, live and on the page.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner meets the alphabet and its sounds at rung 10 and keeps building, one rung at a time, through the everyday Arabic of rung 30 to the complex topics of rung 70 and the university-level Arabic of rung 80.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 90 the learner works in Arabic at a professional level in specialist fields, and at rung 100 carries meaning live between Arabic and another language.
+  basis:
+    method: authored
+scope: >
+  Listening, speaking, reading and writing Arabic, including the Arabic
+  alphabet, written right to left, plus translating and interpreting at the
+  top rungs. Arabic is diglossic: Modern Standard Arabic is shared in writing,
+  news, formal speech and education across the Arab world, while daily
+  conversation happens in spoken varieties such as Egyptian, Levantine, Gulf,
+  Iraqi and Maghrebi Arabic. This ladder places both. Most courses and tests
+  start from Modern Standard Arabic; a learner usually adds one spoken
+  variety along the way, and from the upper rungs moves between the two as
+  the setting asks. Place the variety being rated, and record which one; the
+  ACTFL Oral Proficiency Interview rates Modern Standard Arabic on the ACTFL
+  and ILR scales and the spoken varieties on the ILR scale only. Learners who
+  grow up speaking Arabic at home often place higher in listening and
+  speaking, in their family's variety, than in reading and writing the
+  standard; place each skill on its own, as the standards do. Classical
+  Arabic and the study of Arabic literature, Arabic calligraphy, the study of
+  the Arab world as a region, and other languages of the region (Hebrew,
+  Persian, Turkish, Kurdish, Amazigh and others) belong to their own ladders.
+  The profession of translating and interpreting is the Translation and
+  Interpreting ladder. Arabic is also the language of the Qur'an and of
+  worship for Muslims worldwide; this ladder measures proficiency in the
+  language only.
+  Beyond 100 (a note, not a rung): Arabic that educated native speakers would
+  take for their own across every setting, in the standard and in a spoken
+  variety, such as levels 4+ and 5 at the top of the US government ILR scale
+  (https://www.govtilr.org/Skills/ILRscale2.htm).
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [reading, writing, translation-and-interpreting]
+entry_prerequisites: []
+external_standard:
+  - name: ACTFL Proficiency Guidelines 2024
+    publisher: ACTFL (American Council on the Teaching of Foreign Languages)
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    note: >
+      The spine of this ladder, as on the other language ladders. One
+      sublevel per rung from Novice High up; Novice Low and Novice Mid share
+      rung 10; Distinguished is rung 100. ACTFL rates listening, speaking,
+      reading and writing separately. ACTFL's Arabic speaking interview rates
+      Modern Standard Arabic; spoken varieties are rated on the ILR scale.
+    level_mapping:
+      - external_level: Novice Low
+        rung: 10
+      - external_level: Novice Mid
+        rung: 10
+      - external_level: Novice High
+        rung: 20
+      - external_level: Intermediate Low
+        rung: 30
+      - external_level: Intermediate Mid
+        rung: 40
+      - external_level: Intermediate High
+        rung: 50
+      - external_level: Advanced Low
+        rung: 60
+      - external_level: Advanced Mid
+        rung: 70
+      - external_level: Advanced High
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Distinguished
+        rung: 100
+  - name: ILR Skill Level Descriptions
+    publisher: Interagency Language Roundtable (US government)
+    url: https://www.govtilr.org/Skills/ILRscale2.htm
+    note: >
+      The US government's scale, 0 to 5 with plus levels, used across its
+      language work and rated for Modern Standard Arabic and for spoken
+      varieties such as Egyptian, Levantine, Iraqi and Moroccan Arabic. ACTFL
+      describes its own guidelines as adapted from the ILR descriptions. The
+      long-standing correspondence (ILR 0 to Novice, 1 to Intermediate, 1+ to
+      Intermediate High, 2 to Advanced, 2+ to Advanced High, 3 and up to
+      Superior) places levels 0 to 3; placing ILR 4 at Distinguished, rung
+      100, is First Rungs' own judgment. ILR 4+ and 5 sit beyond 100.
+    level_mapping:
+      - external_level: ILR 0 (memorized words only)
+        rung: 10
+        note: ILR 0 also covers no ability at all, which is rung 0
+      - external_level: ILR 0+
+        rung: 20
+      - external_level: ILR 1
+        rung: 30
+        note: lower level 1 (First Rungs' split, following ACTFL Intermediate Low and Mid)
+      - external_level: ILR 1
+        rung: 40
+        note: upper level 1 (First Rungs' split, following ACTFL Intermediate Low and Mid)
+      - external_level: ILR 1+
+        rung: 50
+      - external_level: ILR 2
+        rung: 60
+        note: lower level 2 (First Rungs' split, following ACTFL Advanced Low and Mid)
+      - external_level: ILR 2
+        rung: 70
+        note: upper level 2 (First Rungs' split, following ACTFL Advanced Low and Mid)
+      - external_level: ILR 2+
+        rung: 80
+      - external_level: ILR 3
+        rung: 90
+      - external_level: ILR 3+
+        rung: 90
+        note: between rungs 90 and 100
+      - external_level: ILR 4
+        rung: 100
+        note: First Rungs' placement; ILR 4+ and 5 sit beyond 100
+  - name: CEFR
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    note: >
+      Placed through ACTFL's published one-way correspondence for speaking and
+      writing tests, which puts the lowest Novice levels below A1 and splits
+      B1 and B2 in two. For listening and reading tests ACTFL's correspondence
+      sits lower (Superior is C1 there and Distinguished C2), so a learner's
+      CEFR rating can differ by skill. Same placement as the other language
+      ladders. No widely used Arabic exam reports CEFR levels the way DELE
+      does for Spanish, so the CEFR is listed as a shared reference.
+    level_mapping:
+      - external_level: A1
+        rung: 20
+      - external_level: A2
+        rung: 30
+      - external_level: B1
+        rung: 40
+        note: lower B1
+      - external_level: B1
+        rung: 50
+        note: upper B1
+      - external_level: B2
+        rung: 60
+        note: lower B2
+      - external_level: B2
+        rung: 70
+        note: upper B2
+      - external_level: C1
+        rung: 80
+      - external_level: C2
+        rung: 90
+      - external_level: C2
+        rung: 100
+        note: top of the CEFR; it names nothing above C2
+credential_crosswalk:
+  - credential: Seal of Biliteracy
+    issuer: Awarded by a US school, district or state
+    rung: 40
+    url: https://www.actfl.org/assessments/k-12-assessments/seal-of-biliteracy
+    note: Each state or district sets its own bar, so the rung varies; it may sit about here, as on the other language ladders. Linked to ACTFL's Seal of Biliteracy page. Proposal until a maintainer confirms.
+  - credential: ACTFL AAPPL (Arabic)
+    issuer: ACTFL, through Language Testing International
+    rung: 40
+    url: https://www.languagetesting.com/aappl
+    note: ACTFL's assessment for school learners, offered in Arabic, rating from Novice to Advanced (rungs 10 to about 60). Listed here at Intermediate Mid, a level many state seals ask for. Proposal until a maintainer confirms.
+  - credential: Avant STAMP 4S (Arabic)
+    issuer: Avant Assessment
+    rung: 50
+    url: https://www.avantassessment.com/stamp4s
+    note: Rates reading, writing, listening and speaking on levels matched to ACTFL, up to Advanced Mid (rung 70); listed here at its Intermediate High rating. Proposal until a maintainer confirms.
+  - credential: ACTFL Oral Proficiency Interview (OPI), Arabic
+    issuer: ACTFL, through Language Testing International
+    rung: 60
+    url: https://www.languagetesting.com/oral-proficiency-interview-opi
+    note: On the ACTFL scale it rates speaking from Novice Low to Superior (rungs 10 to 90) and does not rate Distinguished; an OPI requested on the ILR scale rates from ILR 0 to 5. Modern Standard Arabic is rated on the ACTFL and ILR scales, and spoken varieties (Levantine, Egyptian, Iraqi, Moroccan and others) on the ILR scale only. Listed here at its Advanced Low rating. The rating shows the rung for speaking only. Proposal until a maintainer confirms.
+  - credential: Certified Healthcare Interpreter, Arabic (CHI-Arabic)
+    issuer: Certification Commission for Healthcare Interpreters
+    rung: 80
+    url: https://cchicertification.org/certifications/preparing/chi-description
+    note: Calibration, sits above the 70 the Translation and Interpreting ladder gives CHI, because this ladder measures the Arabic itself; interpreting health care conversations both ways in spoken Arabic calls for about Advanced High command. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ATA Certified Translator (Arabic into English or English into Arabic)
+    issuer: American Translators Association
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/1323-B
+    note: Calibration, sits above the 70 the Translation and Interpreting ladder gives ATA certification, because this ladder measures the Arabic itself; translating professional texts in either direction calls for about Superior reading or writing in Arabic. ATA offers both directions; its own site refuses automated link checks, so the O*NET record is linked. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Diploma in Translation (DipTrans), Arabic (Modern Standard Arabic)
+    issuer: Chartered Institute of Linguists (United Kingdom)
+    rung: 90
+    url: https://www.ciol.org.uk/diptrans
+    note: Calibration, sits above the 80 the Translation and Interpreting ladder gives DipTrans, because this ladder measures the Arabic itself; a postgraduate-level translation exam into or out of Modern Standard Arabic calls for about Superior command. Proposal until a maintainer confirms.
+  - credential: MA in Conference Interpreting and Translation Studies (Arabic)
+    issuer: University of Leeds
+    rung: 100
+    url: https://courses.leeds.ac.uk/i411/conference-interpreting-and-translation-studies-ma
+    note: About this rung for a graduate working into and out of Arabic. Middlebury Institute, the program set against rung 100 on Spanish, Mandarin Chinese, Japanese and Korean, offers no Arabic track, so Arabic is set against this and the two programs below. Proposal until a maintainer confirms.
+  - credential: MA in Translation, Arabic specialization
+    issuer: Kent State University
+    rung: 100
+    url: https://www.kent.edu/mcls/translation-ma/arabic
+    note: About this rung for a graduate translating between Arabic and English. Proposal until a maintainer confirms.
+  - credential: MA in Translation Studies
+    issuer: Hamad Bin Khalifa University (Qatar)
+    rung: 100
+    url: https://catalog.hbku.edu.qa/academic-degrees/chss/tisd/mats/mats.pdf
+    note: About this rung for a graduate of the program's Arabic translation training in specialist fields. Proposal until a maintainer confirms.
+sources:
+  - title: ACTFL Proficiency Guidelines overview
+    publisher: ACTFL
+    url: https://www.actfl.org/proficiency-guidelines-overview
+    used_for: the ACTFL levels and four skills; terms of use (link, never copy)
+  - title: ACTFL Proficiency Guidelines 2012
+    publisher: ACTFL
+    url: https://www.actfl.org/uploads/files/general/Documents/ACTFLProficiencyGuidelines2012.pdf
+    used_for: ACTFL's statement that its guidelines were adapted from the ILR skill level descriptions
+  - title: Assigning CEFR Ratings to ACTFL Assessments
+    publisher: ACTFL
+    url: https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf
+    used_for: placing the CEFR against ACTFL (one-way correspondence, by skill)
+  - title: CEFR level descriptions
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    used_for: the CEFR level names (A1 to C2)
+  - title: ILR Skill Level Descriptions
+    publisher: Interagency Language Roundtable
+    url: https://www.govtilr.org/Skills/ILRscale2.htm
+    used_for: the ILR levels 0 to 5 with plus levels, and the beyond-100 note
+  - title: International Education and Foreign Languages, Appendix D (A Brief History of Foreign Language Assessment in the United States)
+    publisher: National Academies Press
+    url: https://nap.nationalacademies.org/read/11841/chapter/22
+    used_for: the long-standing correspondence of ILR levels 0 to 3 with the ACTFL levels (Table D-1)
+  - title: Oral Proficiency Interview (OPI)
+    publisher: Language Testing International
+    url: https://www.languagetesting.com/oral-proficiency-interview-opi
+    used_for: the Arabic OPI (Modern Standard Arabic on the ACTFL and ILR scales; spoken varieties on the ILR scale only)
+  - title: AAPPL language tests
+    publisher: Language Testing International
+    url: https://www.languagetesting.com/aappl
+    used_for: AAPPL offered in Arabic
+  - title: STAMP 4S
+    publisher: Avant Assessment
+    url: https://www.avantassessment.com/stamp4s
+    used_for: STAMP 4S offered in Arabic
+  - title: Flagship Capstone
+    publisher: Arabic Flagship Program, University of Arizona
+    url: https://arabicspecialprograms.arizona.edu/flagship-capstone
+    used_for: calibrating rung 90 (the overseas capstone year aims at ILR 3, with Modern Standard Arabic, media Arabic and the local spoken variety)
+  - title: CHI description
+    publisher: Certification Commission for Healthcare Interpreters
+    url: https://cchicertification.org/certifications/preparing/chi-description
+    used_for: CHI offered in Arabic, Mandarin and Spanish
+  - title: About the ATA certification exam (language combinations)
+    publisher: American Translators Association
+    url: https://www.atanet.org/certification/about-the-ata-certification-exam/
+    used_for: ATA certification offered Arabic into English and English into Arabic (refuses automated link checks; read through a fetch tool)
+  - title: Diploma in Translation (DipTrans)
+    publisher: Chartered Institute of Linguists
+    url: https://www.ciol.org.uk/diptrans
+    used_for: DipTrans offered with Arabic (Modern Standard Arabic)
+  - title: Conference Interpreting and Translation Studies MA
+    publisher: University of Leeds
+    url: https://courses.leeds.ac.uk/i411/conference-interpreting-and-translation-studies-ma
+    used_for: defining rung 100 (Arabic offered both ways and into English; translation tests at entry)
+  - title: Online Master of Arts in Translation, Arabic specialization
+    publisher: Kent State University
+    url: https://www.kent.edu/mcls/translation-ma/arabic
+    used_for: defining rung 100 (strong proficiency in Arabic and English at entry; the work graduates go on to)
+  - title: Translation Studies, Master of Arts
+    publisher: Hamad Bin Khalifa University
+    url: https://catalog.hbku.edu.qa/academic-degrees/chss/tisd/mats/mats.pdf
+    used_for: defining rung 100 (a two-year program training translators in specialist fields, with Arabic stylistics for translators)
+  - title: Program details, MA in Translation and Interpretation
+    publisher: Middlebury Institute of International Studies at Monterey
+    url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview
+    used_for: confirming the program used for rung 100 on the other language ladders offers no Arabic track
+  - title: Number of schools offering AP exams, 2016 to 2025
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/number-of-schools-offering-ap-exams-2016-2025.pdf
+    used_for: confirming there is no AP Arabic exam
+license: CC-BY-4.0
