@@ -1,0 +1,236 @@
+id: art-history
+name: Art History
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: art-history
+summary: >
+  Understanding works of art and the people who made, used and looked at
+  them: from looking closely and describing what is there, through placing
+  works in time and place, comparing traditions across the world and
+  building arguments from works and documents, to college study with a
+  research language, object-based research on a museum or research team,
+  and original research on works of art at the depth of a master's degree
+  in the history of art.
+why_it_matters: >
+  Images and objects carry evidence about the past that written records
+  leave out, and museums, schools, auction houses, publishers and
+  heritage bodies need people who can read that evidence honestly. AI tools
+  now describe images, suggest attributions and draft labels in seconds and
+  often get dates, makers, meanings and ownership history wrong, so the
+  people who climb are the ones who look harder, check every claim against
+  the object and the archive, and explain what a work means to the people
+  who meet it.
+who_masters:
+  summary: >
+    People who master art history tend to look slowly and check what they
+    see before they decide what it means. They keep asking where a work came
+    from, who made it and for whom, and they stay with questions the records
+    cannot fully answer. They record what they find exactly, credit the
+    sources and people behind it, and keep going through long searches in
+    archives and collections. The work mixes careful investigation with
+    teaching and explaining, and it rewards achievement, good working
+    relationships and independence. Each of these habits is practised on the
+    rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner names the colors, shapes and materials they see in one work before saying what it shows, at rung 40 writes a full visual analysis of a work in front of them, and at rung 70 records the marks, inscriptions and condition of an object in a study room."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner asks who made a work and why, at rung 50 builds an argument from the work and the documents around it, and at rung 100 finds and tests new evidence that changes what is known about a work."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 30 the learner cites every source and image, at rung 70 traces an object's ownership history and reports the gaps, and at rung 80 refuses to overstate an attribution in a label or a sale description."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 40 the learner says what a work's context can and cannot tell them, at rung 60 weighs two scholars' readings of one work, and at rung 90 presents a disputed date or attribution fairly to the public."
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: "At rung 60 the learner keeps working through texts in a research language, at rung 80 carries a senior thesis through archives and drafts to a defence, and at rung 100 completes a long piece of original research."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4012.00, 25-1121.00, 19-3093.00, 25-4013.00, 13-2022.00, 25-2031.00]
+workforce_entry:
+  rung: 80
+  roles: ["curatorial assistant", "museum education assistant", "gallery assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in the history of art with a defended senior thesis, museum internships and a reading knowledge of one research language begun, which is what entry roles in museum curatorial, education and gallery departments usually ask for. O*NET places curators, museum technicians and conservators, and college art teachers in Job Zone Five (most need graduate school), so the curator's own role sits at 100 and beyond. Student internships on museum and research teams are rung 70."
+    sources:
+      - title: "Curators (25-4012.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/25-4012.00
+      - title: "Museum Technicians and Conservators (25-4013.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/25-4013.00
+scope: >
+  The history of art and visual and material culture worldwide, in the
+  sense of CIP 50.0703 and HECoS history of art: looking and describing
+  (formal and visual analysis and the field's vocabulary); chronology and
+  context across periods and the world's traditions, never one region
+  alone; sources (works, documents, inscriptions, archives and scholarship,
+  cited); methods and theory (style and connoisseurship, iconography,
+  social and political history of art, gender, race and global
+  approaches, materials and technical study); objects and their lives
+  (making, provenance, collecting, display, the law and ethics of looted
+  and sacred works and their return); a research language from rung 60;
+  and writing and speaking about art for scholars and the public. Painting,
+  sculpture, architecture, prints, photography, decorative arts, textiles,
+  manuscripts and works by living artists are all in scope; architecture,
+  design and film history are covered as art history, while their own
+  practice and study belong to their ladders. On disputed questions of
+  meaning, identity and ownership the ladder asks for evidence and a fair
+  statement of other views, and takes no side.
+  Neighbouring ladders: Drawing and Painting, Sculpture, Ceramics,
+  Illustration and Photography own making art (rung 0 to 30 here ask the
+  learner to sketch or describe a work only to look harder, never to make
+  art for its own sake); Museum Curation and Conservation owns collections
+  care, cataloguing, exhibitions and conservation treatment as professions,
+  and this ladder meets it at research, interpretation and provenance;
+  Docent and Interpretive Guiding owns guiding visitors; History owns
+  historical method and written sources in any period; Archaeology owns
+  excavation; Cultural Studies owns the study of a community or region
+  across disciplines; Architecture owns designing buildings; Greek and
+  Roman Mythology owns the myths themselves; the language ladders own the
+  languages. No skill ladder counts toward a rung.
+  Automation check: AI tools now describe images, suggest attributions and
+  dates, search collections by picture and draft labels and summaries, so
+  no can-do from rung 60 up asks only for that work. Tools appear as
+  checking an AI tool's description and attribution of a work against
+  museum records (40), directing image and collection search tools and
+  testing their matches (70), judging and correcting AI-drafted labels and
+  catalogue text (80), and setting a team's rules for AI use and image
+  rights (90).
+  Safety: no new Safety Gate. Interviews with artists, curators or
+  conservators (50) reuse the approved Broadcasting and Podcasting rung 25
+  gate; volunteering in a museum's teen or gallery program (60) the approved
+  Community Volunteering rung 2 gate; examining and handling museum objects
+  under staff (70, 90 and 100) the Museum Curation and Conservation rung 40
+  gate, which is merged but not on the ratified record and is put to Jordan
+  to confirm; AI tools (40) the Computer Science rung 30 parent note.
+  Placement: the Art merit badge and American Heritage Girls' Art History
+  badge at 20; AP Art History with a passing score at 50; AP Art History
+  with a score of 4 or 5 and A level History of Art at 60; a bachelor's
+  degree in the history of art with a senior thesis at 80, the first job; a
+  graduate certificate in museum studies alongside graduate study at 90; and
+  100 is a highly capable graduate of a master's program in the history of
+  art, with a reading knowledge of a research language and an original
+  thesis or qualifying paper built on works of art.
+  Beyond 100 (a note, not a rung): a doctorate and teaching the field at a
+  college, curating major exhibitions and catalogues, heading a curatorial
+  department or a research institute, and books that change how a body of
+  work is understood.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [drawing-and-painting, history, docent-and-interpretation]
+  feeds: [museum-curation, teaching, editing-and-publishing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Art merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/art/
+    note: About this rung for its discussion of what art is, the elements of art and the principles of design, and a visit to an art museum or gallery; its making in several media belongs to Drawing and Painting, which places the whole badge at 40. Cited only, never copied; scouting.org refuses some automated requests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Art History badge
+    issuer: American Heritage Girls
+    rung: 20
+    url: https://americanheritagegirls.org/
+    note: Named in the catalog's youth sources; its requirements were not found on a public page this run, so the placement is provisional and the link goes to the organization's home page. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Art History exam, passing score (3)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-art-history
+    note: About this rung; an introductory college-level course that analyses works of art from many cultures and places them in context. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP Art History exam, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-art-history
+    note: About this rung for knowledge across the world's traditions, as History places AP history exams with a 4 or 5 at 60; the research language and museum volunteering at this rung need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: A level History of Art
+    issuer: Pearson Edexcel
+    rung: 60
+    url: https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/history-of-art-2017.html
+    note: About this rung for visual analysis and themes and periods studied in depth. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in the history of art, with a senior thesis or capstone research project (judged against the QAA History of Art, Architecture and Design subject benchmark statement)
+    issuer: Universities (benchmark, Quality Assurance Agency for Higher Education, United Kingdom)
+    rung: 80
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement--history-of-art--architecture-and-design
+    note: About this rung, as History, Cultural Studies and Philosophy and Religious Studies place the bachelor's degree with a thesis at 80. The first job is at this rung. Proposal until a maintainer confirms.
+  - credential: Graduate Certificate in Museum Studies (example, Boston University, awarded with a graduate degree in the history of art and architecture)
+    issuer: Universities (example, Boston University)
+    rung: 90
+    url: https://www.bu.edu/academics/grs/programs/museum-studies/
+    note: About this rung for museum practice alongside graduate study; the research leadership at this rung needs its own evidence. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: Master's degree in the history of art and architecture (example, Boston University MA, with a graduate-level reading examination in a research language)
+    issuer: Universities (example, Boston University)
+    rung: 100
+    url: https://www.bu.edu/academics/grs/programs/history-art-architecture/ma/
+    note: About this rung (global breadth, methods, a reading language and a scholarly essay that makes an original contribution). Example, not the standard. Proposal until a maintainer confirms.
+  - credential: MA History of Art (example, The Courtauld Institute of Art, University of London)
+    issuer: Universities (example, The Courtauld Institute of Art)
+    rung: 100
+    url: https://courtauld.ac.uk/explore-our-courses/postgraduate/ma-history-of-art/
+    note: About this rung (a research-led special option on a period, region, theme or method, and an independent dissertation). Example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: "Curators (25-4012.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/25-4012.00
+    used_for: Job Zone Five for curators (100 and beyond), workforce_entry, who_masters and the catalog rows
+  - title: "Museum Technicians and Conservators (25-4013.00) and Art, Drama, and Music Teachers, Postsecondary (25-1121.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/25-1121.00
+    used_for: Job Zone Five for museum and college roles, who_masters
+  - title: "MA in History of Art & Architecture (bulletin)"
+    publisher: Boston University
+    url: https://www.bu.edu/academics/grs/programs/history-art-architecture/ma/
+    used_for: defining rung 100 (global breadth, methods, graduate-level reading proficiency in a research language, an original scholarly essay, preparation for curatorial work); summarized, never copied
+  - title: MA History of Art
+    publisher: The Courtauld Institute of Art
+    url: https://courtauld.ac.uk/explore-our-courses/postgraduate/ma-history-of-art/
+    used_for: rungs 90 and 100 (research-led specialist study, curatorial concerns, an independent dissertation)
+  - title: "Subject Benchmark Statement: History of Art, Architecture and Design"
+    publisher: Quality Assurance Agency for Higher Education (QAA)
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement--history-of-art--architecture-and-design
+    used_for: rungs 60 to 80 (what a bachelor's graduate in the field knows and can do)
+  - title: AP Art History (course overview)
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-art-history
+    used_for: rungs 30 to 60 (analysing works from many cultures and placing them in context)
+  - title: A level History of Art (specification page)
+    publisher: Pearson Edexcel
+    url: https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/history-of-art-2017.html
+    used_for: rung 60
+  - title: Standards and Guidelines (including intellectual property and fair use in the visual arts)
+    publisher: College Art Association (CAA)
+    url: https://www.collegeart.org/standards-and-guidelines
+    used_for: rungs 70 to 100 (professional practice, image rights and fair use)
+  - title: Getty Marrow Undergraduate Internships
+    publisher: Getty Foundation
+    url: https://www.getty.edu/projects/getty-marrow-undergraduate-internships/
+    used_for: rung 70 (paid undergraduate internships in curatorship, conservation, education and publications)
+  - title: Getty Provenance Index and Getty Vocabularies (AAT, ULAN)
+    publisher: Getty Research Institute
+    url: https://www.getty.edu/research-conservation/tools-databases/provenance/
+    used_for: rungs 60 to 80 (provenance research and standard vocabularies)
+  - title: Standards and Practices
+    publisher: Association of Art Museum Directors (AAMD)
+    url: https://aamd.org/standards-and-practices
+    used_for: rungs 70 and 80 (acquisition, provenance, archaeological material and Nazi-era claims)
+  - title: Art merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/art/
+    used_for: placing rung 20 (topics only; no requirement text reused)
+  - title: Broadcasting and Podcasting, Community Volunteering, Museum Curation and Conservation and Computer Science ladders (Safety Gates and parent notes)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/museum-curation/
+    used_for: the safety wording reused word for word on rungs 40 to 100
+license: CC-BY-4.0
