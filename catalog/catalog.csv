@@ -143,7 +143,7 @@ french,French,field,reference,Language & communication,,,16.0901,n,,CEFR; ACTFL 
 german,German,field,reference,Language & communication,,,16.0501,n,,Goethe-Zertifikat; DSD; TestDaF; CEFR; ACTFL Proficiency Guidelines,1,"Reference field mapping CEFR, ACTFL, AP German and the Goethe, DSD and TestDaF exams side by side"
 japanese,Japanese,field,reference,Language & communication,,,16.0302,n,,JLPT; ACTFL Proficiency Guidelines,3,
 korean,Korean,field,reference,Language & communication,,,16.0303,n,,TOPIK; ACTFL Proficiency Guidelines,3,
-arabic,Arabic,field,reference,Language & communication,,,16.1101,n,,ACTFL Proficiency Guidelines,3,
+arabic,Arabic,field,reference,Language & communication,,,16.1101,n,,ACTFL Proficiency Guidelines; ILR; CEFR,3,"Drafted 31 Dec 2026 (0.1.0, queue C66); reference field ladder mapping ACTFL (spine, Distinguished at 100), the ILR scale (ILR 4 at 100; spoken varieties rated on ILR only) and the CEFR side by side; diglossia and heritage learners in scope; 100 set against master's programs with Arabic at Leeds, Kent State and Hamad Bin Khalifa University (Middlebury has no Arabic track); no AP Arabic exam; no first-job marker (language)"
 portuguese,Portuguese,field,reference,Language & communication,,,16.0904,n,,CEFR,3,
 italian,Italian,field,reference,Language & communication,,,16.0902,n,,CILS; CELI; PLIDA; CEFR; ACTFL Proficiency Guidelines,1,"Reference field mapping CEFR, ACTFL, AP Italian and the CILS, CELI and PLIDA exams side by side"
 russian,Russian,field,reference,Language & communication,,,16.0402,n,,ACTFL Proficiency Guidelines; CEFR,3,
