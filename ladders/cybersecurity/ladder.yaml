@@ -3,7 +3,7 @@ name: Cybersecurity
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: cybersecurity
 summary: >
   Protecting systems, networks and data from people who would misuse them,
@@ -94,6 +94,11 @@ credential_crosswalk:
     rung: 40
     url: https://www.isc2.org/certifications/cc
     note: About this rung for knowledge; ISC2 describes it as entry level with no work experience required. The rung's hands can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: AP Cybersecurity exam
+    issuer: College Board
+    rung: 40
+    url: https://apstudents.collegeboard.org/courses/ap-cybersecurity
+    note: "An introductory college-level course in finding risks and protecting spaces, networks, devices, applications and data. About this rung for knowledge; the rung's hands can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: CompTIA Security+
     issuer: CompTIA
     rung: 50

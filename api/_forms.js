@@ -73,9 +73,9 @@ export const FORMS = {
     labels: ['credential-mapping'],
     fields: {
       ladder: { label: 'Ladder', type: 'ladder', required: true },
-      rung: { label: 'Rung', type: 'text', required: true, max: 120, hint: 'The rung number or name it matches.' },
+      rung: { label: 'Rung', type: 'rung', required: true, max: 120, hint: 'Choose the ladder first, then the rung that earning it matches.' },
       credential: { label: 'Credential and who issues it', type: 'text', required: true, max: 200, hint: 'For example "Wilderness First Aid, issued by …".' },
-      credential_url: { label: "Link to the issuer's page", type: 'url', max: 500, },
+      credential_url: { label: "Link to the issuer's page", type: 'url', required: true, max: 500, hint: 'The page where the organization that awards it describes it, starting with https://' },
       why: { label: 'Why this rung', type: 'textarea', required: true, max: 4000, hint: 'What does earning it show a person can do?' },
       expertise: { label: 'Your connection to this credential', type: 'textarea', required: true, max: 3000, hint: 'For example "I run this program". Published with your mapping.' },
     },

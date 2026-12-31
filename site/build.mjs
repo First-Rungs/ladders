@@ -16,6 +16,8 @@ import { tokensCss, applyPlaceholders, themeSvg, semantic } from '../tools/token
 import { buildQuestionnaire } from './questionnaire.mjs';
 import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
+import { buildCredentials, credentialsJson, credentialsCsv, LICENSE as CRED_LICENSE } from '../tools/credentials.mjs';
+import { buildCredentialIndex, credentialsBody, CREDENTIAL_INDEX_MARK } from './credentials.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { loadNews, newsDate, newsAtom } from './news.mjs';
@@ -518,7 +520,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
-<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/news/">News</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/news/">News</a> · <a href="/glossary/">Glossary</a> · <a href="/credentials/">Credentials</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
@@ -1459,6 +1461,15 @@ const FORM_JS = `
   var q=new URLSearchParams(location.search);
   try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved)Object.keys(saved).forEach(function(k){var el=f.elements[k];if(el&&el.type!=='checkbox')el.value=saved[k];else if(el)el.checked=!!saved[k]})}catch(e){}
   ['ladder','rung'].forEach(function(k){if(q.get(k)&&f.elements[k])f.elements[k].value=q.get(k)});
+  // A rung picker lists only the rungs of the chosen ladder. Its list comes from this site's /search/rungs.json, once.
+  var rp=f.querySelector('select[data-rungs]'),lp=f.elements.ladder,index=null,want='';
+  if(rp&&lp){try{want=(JSON.parse(localStorage.getItem(key)||'null')||{}).rung||''}catch(e){} want=q.get('rung')||want;
+    var opts=function(rows,first){rp.textContent='';[['',first]].concat(rows).forEach(function(r){var o=document.createElement('option');o.value=r[0];o.textContent=r[1];rp.appendChild(o)});rp.disabled=!rows.length;if(want){rp.value=want;if(rp.selectedIndex<0)rp.value=''}};
+    var fillRungs=function(){if(!lp.value){opts([],'Choose a ladder first');return}
+      if(!index){opts([],'Loading the rungs…');fetch('/search/rungs.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){index=j;fillRungs()}).catch(function(){opts([],'The rungs could not be loaded. Please reload the page.')});return}
+      var L=index.ladders.filter(function(x){return x[0]===lp.value})[0];
+      opts(L?L[4].map(function(r){return [r[0],r[1]+'. '+r[2]]}):[],L?'Choose a rung':'This ladder has no rungs yet')};
+    lp.addEventListener('change',function(){want='';fillRungs()});rp.addEventListener('change',function(){want=rp.value});fillRungs()}
   function save(){try{var o={};[].forEach.call(f.elements,function(el){if(el.name&&el.name!=='website')o[el.name]=el.type==='checkbox'?el.checked:el.value});localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
   f.addEventListener('input',save);f.addEventListener('change',save);
   f.addEventListener('submit',function(ev){
@@ -1482,6 +1493,8 @@ function field(key, f) {
   let input;
   if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
   else if (f.type === 'ladder') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select></span>`;
+  // The rungs of the chosen ladder, filled in by FORM_JS from the site's own rung index.
+  else if (f.type === 'rung') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f" data-rungs disabled><option value="">Choose a ladder first</option></select></span>`;
   else if (f.type === 'select') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select></span>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
@@ -1743,8 +1756,9 @@ write('developers', page({ title: 'Build First Rungs into your app', desc: 'For 
 <h1>Build First Rungs into your app</h1>
 <p class="lede">Open ladders, Mentor Checks and portable learner records, for any app a family uses, from a private family dashboard to a public app. Free, with no account, key or permission needed.</p>
 ${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="#count-me-in">Count yours in</a></p>` : ''}
-<h2 id="pillars">${ui('feed', 24)}Three parts</h2>
+<h2 id="pillars">${ui('feed', 24)}What you can use</h2>
 <ul><li><strong>Ladders</strong>: every published ladder as static JSON at <a href="/feed/v1/index.json">/feed/v1/</a>, with permanent can-do IDs and a version contract. <a href="${REPO}/blob/main/docs/FEED.md">Feed guide</a>.</li>
+<li><strong>Credentials</strong>: every credential the ladders list, with a permanent ID and the rungs it fits, as <a href="/credentials/v1/credentials.json">JSON</a> or <a href="/credentials/v1/credentials.csv">CSV</a>. <a href="${REPO}/blob/main/docs/CREDENTIALS.md">Credentials guide</a>.</li>
 <li><strong>Mentor Checks</strong>: an open protocol for asking a trusted adult to confirm can-dos and getting back a signed record (Draft v0.1). <a href="/developers/mentor-checks/">Adoption guide</a>.</li>
 <li><strong>Learner records</strong>: one file per child, kept by the family, holding parent checks and Mentor Check records, which moves between apps (Draft v0.1). <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md">Spec</a>.</li></ul>
 <h2 id="quickstart">${ui('next', 24)}Quick start</h2>
@@ -2018,18 +2032,20 @@ const INST_JS = `
 let instRowHtml, instThead;
 {
   const dash = '—';
-  const cell = (v) => (v && v !== dash ? esc(v) : `<span class="muted" title="Not confirmed yet">${dash}</span>`);
+  const cell = (v) => (v && v !== dash ? esc(v) : `<span class="muted">${dash}</span>`);
   const yearOf = (v) => { const m = String(v || '').match(/\d{4}/); return m ? m[0] : ''; };
   const ladderList = (ids) => ids.map((id) => byId[id]).filter(Boolean).sort(byName);
   const totalCreds = INST.credentialCount; // distinct credentials; one issued jointly counts once
   const rowHtml = (r, i) => {
     const ls = ladderList(r.ladders);
-    const text = esc(`${r.name} ${r.aliases.join(' ')} ${r.headquarters} ${r.type} ${ls.map((l) => l.name).join(' ')}`.toLowerCase().replace(/\s+/g, ' '));
-    return `<tr data-rank="${i + 1}" data-name="${esc(r.name.toLowerCase())}" data-credentials="${r.credentials}" data-ladders="${ls.length}" data-founded="${yearOf(r.founded)}" data-hq="${esc(r.headquarters && r.headquarters !== dash ? r.headquarters.toLowerCase() : '')}" data-type="${esc(r.type && r.type !== dash ? r.type.toLowerCase() : '')}" data-text="${text}">
+    // Long aliases are whole issuer lines from ladder files, there for matching, not for searching.
+    const text = esc(uniqueWords(`${r.name} ${r.aliases.filter((a) => a.length < 40).join(' ')} ${r.headquarters} ${r.type} ${ls.map((l) => l.name).join(' ')}`.toLowerCase().replace(/[—(),]/g, ' ')));
+    const attr = (k, v) => (v ? ` data-${k}="${esc(v)}"` : '');
+    return `<tr data-rank="${i + 1}" data-name="${esc(r.name.toLowerCase())}" data-credentials="${r.credentials}" data-ladders="${ls.length}"${attr('founded', yearOf(r.founded))}${attr('hq', r.headquarters && r.headquarters !== dash ? r.headquarters.toLowerCase() : '')}${attr('type', r.type && r.type !== dash ? r.type.toLowerCase() : '')} data-text="${text}">
 <td data-label="Rank" class="num rank">${i + 1}</td>
-<th scope="row" data-label="Institution"><a href="${esc(r.url)}">${esc(r.name)}</a></th>
-<td data-label="Credentials pointed to" class="num">${r.credentials}</td>
-<td data-label="Ladders" class="lads"><details><summary><span class="num">${ls.length}</span>${vh(` ${ls.length === 1 ? 'ladder' : 'ladders'}: show`)}</summary><ul>${ls.map((l) => `<li><a href="/ladders/${l.id}/">${esc(l.name)}</a></li>`).join('')}</ul></details></td>
+<th scope="row" data-label="Institution">${r.url && r.url !== dash ? `<a href="${esc(r.url)}">${esc(r.name)}</a>` : esc(r.name)}</th>
+<td data-label="Credentials pointed to" class="num"><a href="/credentials/?institution=${esc(r.id)}">${r.credentials}${vh(` ${r.credentials === 1 ? 'credential' : 'credentials'}: show`)}</a></td>
+<td data-label="Ladders" class="num">${ls.length}</td>
 <td data-label="Founded" class="num">${cell(r.founded)}</td>
 <td data-label="Headquarters">${cell(r.headquarters)}</td>
 <td data-label="Type">${cell(r.type)}</td></tr>`;
@@ -2046,9 +2062,22 @@ ${instThead}
 <tbody>${institutions.map(rowHtml).join('')}</tbody></table></div>
 <p class="hint" id="inst-empty" hidden>No institution matches that. Try a shorter word.</p>
 <h2 id="how-counted">How we count</h2>
-<p>Every credential a ladder lists names the institution that issues it. One credential listed on several ladders counts once. Where a ladder names a whole group, such as accredited universities or each state, there is no single institution to count, so it isn't in the table. Founded, headquarters and type come from each institution's own site or Wikipedia; a dash means we haven't confirmed it yet.</p>
+<p>Every credential a ladder lists names the institution that issues it. One credential listed on several ladders counts once. Where a ladder names a whole group, such as accredited universities or each state, there is no single institution to count, so it isn't in the table. Founded, headquarters and type come from each institution's own site or Wikipedia; a dash means we haven't confirmed it yet, and a name without a link means we haven't found its site.</p>
+<p>To see each credential, use the <a href="/credentials/">open credentials list</a>.</p>
 <p>The data lives in the repo: <a href="${REPO}/blob/main/catalog/institutions.csv">catalog/institutions.csv</a>. Spot a mistake, or an institution that should be here? <a href="/contribute/suggest/">Suggest a change</a> or <a href="/contribute/credential/">map a credential to a rung</a>.</p>
 <script>${INST_JS}</script>` }));
+}
+
+// ---------- /credentials/: every credential, searchable (site/credentials.mjs), and the downloads (docs/CREDENTIALS.md) ----------
+{
+  const list = buildCredentials(root);
+  write('credentials', page({ title: 'Open credentials list', desc: `${n(list.credentials.length)} real credentials, from merit badges to master's degrees, with the ladders and rungs they fit. Search them or download the whole list.`, crumbs: HOME, wide: true, body: credentialsBody(list, { esc, n, REPO }) }));
+  writeSearchIndex('credentials.json', JSON.stringify(buildCredentialIndex(list)), CREDENTIAL_INDEX_MARK, ['credentials']);
+  const dir = path.join(out, 'credentials', 'v1');
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'credentials.json'), JSON.stringify(credentialsJson(list.credentials)));
+  fs.writeFileSync(path.join(dir, 'credentials.csv'), credentialsCsv(list.credentials));
+  fs.writeFileSync(path.join(dir, 'institutions.json'), JSON.stringify({ version: 1, license: CRED_LICENSE, source: `${SITE_URL}/institutions/`, count: list.institutions.length, institutions: list.institutions }));
 }
 
 // ---------- /glossary/: the defined terms, used the same way everywhere ----------

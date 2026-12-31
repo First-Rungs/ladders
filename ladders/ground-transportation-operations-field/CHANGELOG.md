@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (31 Dec 2026)
+- Credential added: Truck Transportation merit badge (Scouting America) at rung 20. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (7 Dec 2026)
 - First draft (career gaps queue item G5). Field ladder, Transportation & logistics, rungs 0 to 100 every 10.
 - New field parent of the Ground Transportation Operations skill ladder (Catalog & Taxonomy, an easy-to-undo call); id `ground-transportation-operations-field` because the skill holds the plain id; the skill counts toward rung 40.

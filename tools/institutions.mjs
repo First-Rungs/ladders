@@ -6,8 +6,8 @@
 //   node tools/institutions.mjs            prints the table and any issuer not yet matched
 //   node tools/institutions.mjs --json     machine-readable output
 //
-// Credentials are grouped the same way as tools/calibration.mjs (same URL or
-// same normalised name), so one credential listed on three ladders counts once.
+// Credentials are counted by their record in catalog/credentials.csv
+// (tools/credentials.mjs), so one credential listed on three ladders counts once.
 // Reference standards' levels (external_standard level_mapping) are levels, not
 // credentials, and are left out.
 //
@@ -22,7 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collectListings, groupListings } from './calibration.mjs';
+import { credentialGroups } from './credentials.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -89,8 +89,7 @@ export function institutionTable(root = ROOT) {
   const insts = loadInstitutions(root);
   const byId = new Map(insts.map((i) => [i.id, i]));
   const match = matcher(insts);
-  const listings = collectListings(path.join(root, 'ladders')).filter((x) => x.source !== 'external');
-  const groups = groupListings(listings);
+  const groups = credentialGroups(root);
   const stats = new Map();
   const unmatched = new Map();
   let credentialCount = 0;

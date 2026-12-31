@@ -3,7 +3,7 @@ name: Music Composition and Songwriting
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: music-composition
 summary: >
   Making new music and getting it heard: from making up a sound pattern and a
@@ -127,6 +127,11 @@ credential_crosswalk:
     rung: 50
     url: https://www.abrsm.org/en-gb/music-theory
     note: Mapped by grade name only. The higher theory grades ask for harmony and short written work in a style, the nearest graded exams come to composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Music Theory exam
+    issuer: College Board
+    rung: 50
+    url: https://apstudents.collegeboard.org/courses/ap-music-theory
+    note: "Written harmony, four-part voice leading, analysis and ear training. It shows readiness for this rung's harmony and analysis can-dos only, not composing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: ABRSM Music Theory Grade 8
     issuer: ABRSM
     rung: 60

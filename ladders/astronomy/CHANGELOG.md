@@ -1,5 +1,8 @@
 # Changelog — Astronomy
 
+## 1.0.1 — 31 Dec 2026
+- Credential added: Astronomy merit badge (Scouting America) at rung 20. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Astronomy field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate before observing the Sun through a filtered telescope and running shared club or school telescopes). 72 can-dos. 100 is a highly capable astronomer at research master's depth who analyzes telescope and survey data, directs and tests pipelines and AI tools, and defends original research. Status draft until a working astronomer and an experienced astronomy educator review it.

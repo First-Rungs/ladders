@@ -47,6 +47,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { credentialProblems } from './credentials.mjs';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -678,6 +679,12 @@ if (isMain) {
   // Ways to climb: real rungs, none with a Safety Gate or a parent note, drafts only, voice (docs/WAYS-TO-CLIMB.md).
   if (process.argv.length <= 2) {
     for (const m of checkWays(process.cwd(), (t) => voiceProblems(t, { kind: 'code' }))) { console.log(`  x ${m} [ways]`); total++; }
+  }
+  // Open credentials list: permanent IDs, real rungs and institutions (docs/CREDENTIALS.md). A wording with no ID yet is only a notice.
+  if (process.argv.length <= 2) {
+    const { errors, unregistered } = credentialProblems(process.cwd(), { baseRef });
+    for (const m of errors) { console.log(`  x catalog/credentials.csv [credentials] ${m}`); total++; }
+    if (unregistered.length) console.log(`Notice: ${unregistered.length} credential listing${unregistered.length === 1 ? '' : 's'} with no ID yet, so not on /credentials/. Run: npm run credentials -- --add\n  ${unregistered.slice(0, 10).map((x) => `${x.ladder} ${x.rung}: ${x.credential}`).join('\n  ')}${unregistered.length > 10 ? '\n  …' : ''}`);
   }
   // 12 cut-off text in community/*.yaml.
   if (process.argv.length <= 2) {

@@ -1,5 +1,8 @@
 # Changelog — Meteorology
 
+## 1.0.3 — 31 Dec 2026
+- Credential added: Weather merit badge (Scouting America) at rung 20. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.2 — 30 Dec 2026
 - Scope names the new Oceanography and Hydrology field ladder: it owns the ocean, rivers and groundwater, and air-sea exchange from the ocean's side, and this ladder touches them where weather needs them. No can-do, rung or placement changed.
 

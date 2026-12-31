@@ -1,5 +1,5 @@
 // npm test: /institutions/ ranks every institution that issues a credential our ladders point to.
-// Every row has an official URL and a count above 0, the counts match the ladder files, the
+// Every row has an official URL (or "—" while we have not confirmed one) and a count above 0, the counts match the ladder files, the
 // reviewed facts in catalog/institutions.csv are well formed, and the built page shows the same table.
 // Also: the Plausible snippet is on ordinary pages when switched on, and never on /card/ pages.
 import { test } from 'node:test';
@@ -38,7 +38,8 @@ test('catalog/institutions.csv has the agreed columns, unique ids and honest ver
     assert.ok(/^[a-z0-9-]+$/.test(r.id), `id ${r.id}`);
     assert.ok(!ids.has(r.id), `duplicate id ${r.id}`);
     ids.add(r.id);
-    assert.match(r.url, /^https:\/\/[^\s]+$/, `${r.id}: url`);
+    assert.match(r.url, /^(https:\/\/[^\s]+|—)$/, `${r.id}: url`);
+    if (r.verified === 'yes') assert.match(r.url, /^https:/, `${r.id}: verified rows have a url`);
     assert.ok(['yes', 'no'].includes(r.verified), `${r.id}: verified is yes or no`);
     if (r.verified === 'yes') {
       assert.match(r.source_url, /^https:\/\//, `${r.id}: verified rows cite a source`);
@@ -51,7 +52,7 @@ test('catalog/institutions.csv has the agreed columns, unique ids and honest ver
 test('every institution in the table has a URL and a count above 0, ranked by credentials, then ladders, then name', () => {
   assert.ok(T.rows.length > 20, 'table is populated');
   for (const r of T.rows) {
-    assert.match(r.url, /^https:\/\//, `${r.name}: url`);
+    assert.match(r.url, /^(https:\/\/|—$)/, `${r.name}: url`);
     assert.ok(r.credentials > 0, `${r.name}: credentials > 0`);
     assert.ok(r.ladders.length > 0, `${r.name}: ladders > 0`);
   }
@@ -98,14 +99,15 @@ test('counts match the ladder files', () => {
 test('the built /institutions/ page shows the same table, linked from home, how-it-works and the footer', () => {
   const dir = build({ PLAUSIBLE_SCRIPT_ID: '' });
   const html = read(dir, 'institutions/index.html');
-  const rows = [...html.matchAll(/<tr data-rank="(\d+)"[^>]*data-credentials="(\d+)" data-ladders="(\d+)"[\s\S]*?<th scope="row" data-label="Institution"><a href="([^"]+)">([^<]+)<\/a>/g)];
+  const rows = [...html.matchAll(/<tr data-rank="(\d+)"[^>]*data-credentials="(\d+)" data-ladders="(\d+)"[\s\S]*?<th scope="row" data-label="Institution">(?:<a href="([^"]+)">)?([^<]+)/g)];
   assert.equal(rows.length, T.rows.length);
   rows.forEach((m, i) => {
     const r = T.rows[i];
     assert.equal(Number(m[1]), i + 1);
     assert.equal(Number(m[2]), r.credentials, r.name);
     assert.equal(Number(m[3]), r.ladders.length, r.name);
-    assert.ok(m[4].startsWith('https://'), r.name);
+    if (r.url === '—') assert.equal(m[4], undefined, `${r.name}: no link until its site is confirmed`);
+    else assert.ok(m[4].startsWith('https://'), r.name);
   });
   assert.match(html, /they have not reviewed, approved or endorsed First Rungs/);
   const home = read(dir, 'index.html');

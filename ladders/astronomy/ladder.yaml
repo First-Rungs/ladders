@@ -3,7 +3,7 @@ name: Astronomy
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: astronomy
 summary: >
   Understanding and observing the sky and the universe, from noticing the
@@ -102,6 +102,11 @@ credential_crosswalk:
     rung: 20
     url: https://www.astroleague.org/sky-puppy-observing-program/
     note: Open only to young observers (the program sets its own eligibility). Drawing and then finding constellations in the sky without aids, a set of binocular objects, the Milky Way and a guide star, a log with date, time and sky conditions, and a sketch of Jupiter's moons or a lunar crater, signed off by a mentor or club officer. Matches the observing can-dos of this rung, not its explanation or light-pollution can-dos. Moved from 15 by Independent Review after the program page was opened. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Astronomy merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/astronomy/
+    note: "Placed from this ladder's earlier cross-check of the badge's topics (rungs 15 to 25); the full requirement text did not load when the page was opened, so check it before confirming. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: Universe Sampler observing program certificate
     issuer: Astronomical League
     rung: 25

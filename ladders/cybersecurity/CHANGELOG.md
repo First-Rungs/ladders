@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (31 Dec 2026)
+- Credential added: AP Cybersecurity exam (College Board) at rung 40. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (28 Dec 2026)
 - Scope names the new Digital Forensics field ladder (`digital-forensics`) as the home of examining digital evidence, and `feeds` lists it. No can-do changed.
 

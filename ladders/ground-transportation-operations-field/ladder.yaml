@@ -3,7 +3,7 @@ name: Ground Transportation Operations
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: ground-transportation-operations
 summary: >
   Moving people and goods safely by road: from being safe around traffic and
@@ -101,6 +101,11 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+- credential: Truck Transportation merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/truck-transportation/
+  note: "How trucking moves goods, kinds of trucks, safety, and the jobs in trucking. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
 - credential: Driver's license (after the state's graduated licensing steps)
   issuer: The learner's state driver licensing agency
   rung: 30

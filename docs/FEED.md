@@ -17,6 +17,8 @@ The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY in this document are to
 
 Responses allow cross-origin requests and MAY be cached for five minutes.
 
+The list of every credential, with permanent IDs, is a separate file with its own guide: [CREDENTIALS.md](CREDENTIALS.md).
+
 ## How to sync
 
 1. Fetch `index.json` at least once a day. A reader MAY fetch it more often; it is small.

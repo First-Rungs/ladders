@@ -55,6 +55,8 @@ schema/
   rung.schema.json
 ```
 
+**Credentials (31 Dec 2026).** A new ladder's credentials need IDs before they show on `/credentials/`. After writing or changing a `credential_crosswalk` or a rung's `credentials`, run `npm run credentials -- --add`, check the new rows it adds to `catalog/credentials.csv`, and commit them. `docs/CREDENTIALS.md` has the rules. A wording with no ID is a notice in `npm run check`, never an error.
+
 ### ladder.yaml
 ```yaml
 id: leadership                 # permanent slug, lowercase-hyphen
