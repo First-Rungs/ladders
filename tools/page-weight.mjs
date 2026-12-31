@@ -2,7 +2,8 @@
 // - a page does not link the shared stylesheet, /css/site.css?v=<its content hash>, exactly once, and no other
 //   (/app/ is the exception: it works offline, so it carries its own CSS);
 // - a page carries more than MAX_INLINE_KB of its own CSS, as when the shared CSS is pasted back into pages;
-// - a page's HTML is over its size limit, gzipped. LIMITS lists the few long index pages that may be larger.
+// - a page's HTML is over its size limit, gzipped. LIMITS lists the few long index pages that may be larger;
+// - the shared stylesheet itself is over MAX_CSS_KB gzipped (every first visit downloads it before anything is painted).
 // Raise a limit only on purpose, in the pull request that needs it.
 // Offline. Usage: node site/build.mjs && node tools/page-weight.mjs. Apache-2.0.
 import crypto from 'node:crypto';
@@ -13,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 
 export const DEFAULT_KB = 40;
 export const MAX_INLINE_KB = 8;
+// The shared stylesheet, gzipped: 18.3 KB on 31 Dec 2026.
+export const MAX_CSS_KB = 25;
 // Gzipped KB by page. These list every ladder or career, so they grow with the standard.
 export const LIMITS = {
   'index.html': 40, // was 140 before the home search rows moved to /search/ladders.json (site/ladder-search.mjs)
@@ -66,7 +69,9 @@ export function checkWeight(dist) {
   walk(dist);
   if (!sizes.length) problems.push(['site/dist', 'no pages found']);
   sizes.sort((a, b) => a - b);
-  return { pages: sizes.length, problems, median: sizes[sizes.length >> 1] || 0, css: kb(zlib.gzipSync(css).length) };
+  const cssKb = kb(zlib.gzipSync(css).length);
+  if (cssKb > MAX_CSS_KB) problems.push(['css/site.css', `${cssKb.toFixed(1)} KB gzipped (limit ${MAX_CSS_KB} KB): trim site/styles.css, or move rules only one page uses into that page`]);
+  return { pages: sizes.length, problems, median: sizes[sizes.length >> 1] || 0, css: cssKb };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
