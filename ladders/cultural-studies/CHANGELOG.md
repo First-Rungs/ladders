@@ -1,5 +1,9 @@
 # Changelog — Cultural Studies
 
+## 1.0.1 (30 Dec 2026)
+
+- Scope: the catalogued Art History ladder is now drafted; the scope now says it owns the history of art and visual and material culture. No can-do changed.
+
 ## 1.0.0 (29 Dec 2026)
 
 - First draft of the Cultural Studies field ladder (queue C60, coverage gap rank 8), Heritage & history, rungs 0 to 100 every 10, 53 can-dos (19 head, 23 hands, 11 heart). Covers area studies, ethnic and Indigenous studies, American studies, intercultural studies and cultural studies as critical analysis. Strands run through the rungs: knowing a community or region in depth, working from a community's own sources beside scholars' work, analysing portrayal, a working language of the region from rung 60, ethics and partnership, and public and applied work. 100 is a highly capable graduate of a master's program in ethnic, American, area or cultural studies who does original research with community partners. Status draft until a professor in an ethnic or area studies master's program, a staff member who runs programs at a cultural center or tribal museum, and a graduate in their first years of work review it.

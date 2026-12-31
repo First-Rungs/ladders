@@ -3,7 +3,7 @@ name: Museum Curation and Conservation
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: museum-curation
 summary: >
   Collecting, caring for, researching and showing objects so that people can
@@ -60,7 +60,10 @@ scope: >
   loans, conservation treatment at professional levels, and museum leadership.
   Archives and records belong to Archives and Records; family papers and photos
   to Photo and Document Preservation; excavation to Archaeology; historical
-  argument to History. A Collecting skill ladder is planned to count toward
+  argument to History; the history and interpretation of works of art as a
+  discipline (style, iconography, context and art-historical argument) to
+  Art History, which meets this ladder at object research, provenance and
+  interpretation. A Collecting skill ladder is planned to count toward
   rungs here.
   Beyond 100 (a note, not a rung): heading a curatorial or conservation
   department, directing a museum, landmark exhibitions or treatments, and the
@@ -73,7 +76,7 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: []
+  builds_on: [art-history]
   feeds: [collecting, archives-and-records, history, archaeology]
 entry_prerequisites: []
 external_standard: null
