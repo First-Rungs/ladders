@@ -1,0 +1,288 @@
+id: oceanography
+name: Oceanography and Hydrology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: oceanography
+summary: >
+  The science of Earth's water in motion, in the ocean and on and under the
+  land: from measuring rain and following the water cycle, through mapping
+  watersheds, explaining tides, currents and seawater, and collecting field
+  data with monitoring groups, to working on stream gauging crews and
+  research cruises, building and testing models, and leading original
+  research at the depth of a research master's degree in oceanography or
+  hydrology.
+why_it_matters: >
+  Floods, droughts, water supplies, sea level, coastal storms and climate
+  all depend on how water moves through the ocean, rivers and aquifers.
+  Sensors, satellites and AI now gather and correct much of the data, so
+  the people who climb are the ones who can measure safely in the field,
+  judge automated data and models against physical sense, and turn
+  findings into decisions people can act on.
+who_masters:
+  summary: >
+    People who master oceanography and hydrology tend to keep asking why
+    water behaves as it does and to try new ways of measuring and modelling
+    it. They are careful with detail and safety in the field, and they keep
+    working when the data are incomplete and the answer is not yet clear.
+    The work rewards achievement and independence, with days split between
+    the field, the lab and the computer. Each of these habits is practised
+    on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 0 the learner asks where rain goes, at rung 30 explains why tides shift each day, and at rung 90 finds a question the research literature has not answered."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 30 the learner builds a model tank to show an ocean process, at rung 50 designs an original investigation with real data, and at rung 80 builds and tests a model against observations."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 50 the learner states the uncertainty and limits of an investigation, at rung 80 explains why past flood records may mislead, and at rung 100 gives agencies guidance with the uncertainty stated."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner reads a rain gauge at the same time each day, at rung 40 samples to a protocol that passes a group's checks, and at rung 70 justifies every edit to a quality-controlled record."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner turns back from flood water, at rung 60 wades only where the crew leader judges it safe, and at rung 100 writes the safety plan for a cruise or field campaign."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2043.00, 19-2042.00, 19-4044.00, 19-2041.00, 25-1051.00, 19-2099.01]
+workforce_entry:
+  rung: 70
+  roles: ["hydrologic technician", "oceanographic research technician"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the field and data work of a hydrologic or ocean technician: servicing gauges, taking standard measurements on a crew, standing watches at sea and judging automated quality control, with about two years of college science behind it. O*NET places hydrologic technicians in Job Zone Three (vocational training or an associate's degree), and the federal hydrologic technician standard opens entry grades with one or two years of relevant college study. Hydrologist roles ask for a bachelor's degree, which is rung 80."
+    sources:
+      - title: "Hydrologic Technicians (19-4044.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4044.00
+      - title: "Hydrologic Technician Series 1316 (qualification standard)"
+        publisher: "U.S. Office of Personnel Management"
+        url: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/hydrologic-technician-series-1316/
+      - title: "Hydrologists (19-2043.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-2043.00
+scope: >
+  Oceanography and hydrology as one field of the physical science of
+  Earth's water, after O*NET 19-2043.00 (Hydrologists) and 19-4044.00
+  (Hydrologic Technicians), CIP 40.0605 (Hydrology and Water Resources
+  Science) and 40.0607 (Oceanography, Chemical and Physical): the water
+  cycle and water budgets; surface water, streamflow, floods and droughts;
+  groundwater and aquifers; physical oceanography (tides, waves, currents,
+  density and circulation); chemical oceanography (seawater chemistry, the
+  ocean's carbon and its acidity); geological oceanography (the seafloor
+  and coasts); how the ocean and fresh water are measured, from rain
+  gauges and stream gauges to buoys, floats, ships and satellites; data
+  quality; models and forecasts; and turning findings into guidance.
+  Neighbouring ladders: Marine Biology owns marine life, marine ecology and
+  biological oceanography as the study of organisms, and this ladder owns
+  the physics and chemistry of the water they live in; Meteorology owns the
+  atmosphere, weather forecasting and the physical basics of climate, and
+  this ladder owns air-sea exchange from the ocean's side and the water
+  that reaches the ground; Earth Science and Geology owns rocks, minerals
+  and the solid Earth, including the geology of aquifers, and this ladder
+  owns how water flows through them; Environmental Science owns pollution,
+  environmental policy and environmental systems as a whole; Water and
+  Wastewater Treatment owns treating and delivering water; Civil
+  Engineering and Environmental Engineering own designing dams, levees,
+  channels and water systems; Conservation and Natural Resources owns
+  managing watersheds and stewardship work; Seamanship and Boating owns
+  handling boats; Marine Engineering and Naval Architecture owns vessels
+  and ocean technology; Fisheries and Aquaculture owns fisheries; Physics,
+  Chemistry and Mathematics own their sciences, which this ladder uses.
+  Safety: sampling at the water from the bank or ankle-deep calm water
+  (20, 40) reuses the approved Environmental Science rung 25 water gate,
+  reagent kits (30) its reagent gate and boat trips (40) the approved
+  Marine Biology rung 35 boat gate; university and field station labs (60)
+  reuse the Marine Biology rung 60 gate; one new Safety Gate for wading
+  measurements with a field crew (60, applied at 70 and 90) and one for
+  work at sea on a research or training vessel (70, applied at 100) are
+  held for Jordan; community science accounts (10) and AI tools (60) carry
+  reused parent notes. At no rung does the learner enter flood water, a
+  rip current, a rising river or the water below a dam, wade beyond ankle
+  depth outside a trained field crew, or go to sea outside a program that
+  follows research vessel or national safety rules.
+  Automation check: sensors, satellites and AI tools now collect, flag,
+  correct, plot and forecast much of the field's data. No can-do from rung
+  60 up asks only for that work: tools appear as checking AI-suggested code
+  (60), accepting or rejecting automated quality-control edits with field
+  evidence (70), judging forecasts and machine-learning products against
+  observations (80), and directing and testing AI tools and setting a
+  team's rules for them (100). Safe field measurement, judging data and
+  models, and explaining findings stay human work.
+  Placement: the Oceanography merit badge at 30; end of Foundations at 50
+  with an original investigation and the National Ocean Sciences Bowl;
+  university study with trainee field work at 60; the first job as a
+  hydrologic or ocean field technician at 70; a bachelor's degree with a
+  thesis and the American Institute of Hydrology's Hydrologist-in-Training
+  at 80; graduate research begins at 90; and 100 is a highly capable
+  graduate of a research master's program in oceanography or hydrology
+  who has defended a thesis and led science at sea or in the field.
+  Beyond 100 (a note, not a rung): certification as a Professional
+  Hydrologist by the American Institute of Hydrology (years of practice and
+  the principles and practice examination), serving as chief scientist on
+  major research cruises, doctoral research that opens a new question, and
+  leading a water agency's science program or an oceanographic research
+  group.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, chemistry, mathematics, earth-science-and-geology]
+  feeds: [marine-biology, meteorology, environmental-engineering, civil-engineering, water-and-wastewater-treatment, conservation-and-natural-resources]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Oceanography merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/oceanography/
+    note: About this rung (water safety near the ocean, the seafloor, waves, tides and currents, seawater and how the ocean is studied). scouting.org may refuse scripts; it loaded for this run. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Save Our Streams monitor certification
+    issuer: Izaak Walton League of America
+    rung: 40
+    url: https://www.iwla.org/save-our-streams
+    note: About this rung for volunteer stream monitoring to a protocol; the boat trip and ocean measurement can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Ocean Sciences Bowl, regional competition team
+    issuer: Center for Ocean Leadership (UCAR)
+    rung: 50
+    url: https://nosb.org/
+    note: About this rung for ocean science knowledge across physics, chemistry, geology and biology; the original investigation needs its own evidence. Matches Marine Biology 50. Proposal until a maintainer confirms.
+  - credential: AP Environmental Science exam
+    issuer: College Board
+    rung: 50
+    url: https://apstudents.collegeboard.org/courses/ap-environmental-science
+    note: About this rung for water resources, the water cycle and earth systems knowledge; it shows no field or data work. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, Earth and Environmental Sciences
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung for an original, student-designed water or ocean investigation, matching Meteorology 50 and Marine Biology 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Stockholm Junior Water Prize, state competition entry
+    issuer: Water Environment Federation (United States competition)
+    rung: 50
+    url: https://www.wef.org/resources/for-the-public/SJWP/
+    note: About this rung for a high school water research project judged at state level. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National Ocean Sciences Bowl, National Finals team
+    issuer: Center for Ocean Leadership (UCAR)
+    rung: 60
+    url: https://nosb.org/
+    note: About this rung for knowledge, matching Marine Biology 60; the field, lab and coding can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Stockholm Junior Water Prize, national finalist
+    issuer: Water Environment Federation (United States competition)
+    rung: 60
+    url: https://www.wef.org/resources/for-the-public/SJWP/
+    note: About this rung for water research judged nationally; the university study can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Ernest F. Hollings Undergraduate Scholarship (with its paid summer internship)
+    issuer: NOAA Office of Education
+    rung: 70
+    url: https://www.noaa.gov/office-education/hollings-scholarship
+    note: About this rung for an undergraduate placed in paid research or field work at NOAA. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: SEA Semester (college credit program at sea)
+    issuer: Sea Education Association
+    rung: 70
+    url: https://sea.edu/
+    note: About this rung for oceanographic research and watches at sea as part of a ship's company; the stream gauging and quality-control can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Boater education card
+    issuer: State boating agencies (courses listed by the U.S. Coast Guard Boating Safety Division)
+    rung: 70
+    url: https://uscgboating.org/recreational-boaters/boating-safety-courses.php
+    note: Optional, for technicians who run small boats on lakes, rivers and bays; it shows boat operation, not this ladder's science. Seamanship and Boating owns boat handling. Proposal until a maintainer confirms.
+  - credential: Hydrologist-in-Training (HIT)
+    issuer: American Institute of Hydrology
+    rung: 80
+    url: https://aihydrology.org/membership/
+    note: About this rung; HIT is for new graduates who have passed the Fundamentals of Hydrology examination, which is open from the second semester of the senior year of an approved bachelor's program. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Hydrologic Technician (HT)
+    issuer: American Institute of Hydrology
+    rung: 80
+    url: https://aihydrology.org/membership/
+    note: About this rung for the field methods it examines; it is granted at three levels on education and field experience, so many technicians earn it after the first job at 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in oceanography, hydrology, earth science or a related field
+    issuer: Accredited universities
+    rung: 80
+    note: About this rung when it includes a senior thesis or independent research project. Hydrologist roles usually ask for it (O*NET 19-2043.00). Proposal until a maintainer confirms.
+  - credential: Registered Marine Scientist (RMarSci)
+    issuer: Institute of Marine Engineering, Science and Technology (IMarEST)
+    rung: 90
+    url: https://www.imarest.org/membership/professional-registration/science/registered-marine-scientist.html
+    note: About this rung; registration is by assessed competence against the IMarEST registers standards and needs professional practice, so it may come later. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master of Science in Oceanography (example, University of Rhode Island Graduate School of Oceanography)
+    issuer: Universities (example, University of Rhode Island)
+    rung: 100
+    url: https://web.uri.edu/gso/master-of-science/
+    note: About this rung for a research master's; the program combines course work in one of four tracks (biological, chemical, geological or physical oceanography) with a thesis proposal defense, at least five days at sea on a research cruise and a final thesis defense. Example, not the standard. Proposal until a maintainer confirms.
+  - credential: MS in Hydrology, thesis option (example, Colorado School of Mines Hydrologic Science and Engineering)
+    issuer: Universities (example, Colorado School of Mines)
+    rung: 100
+    url: https://hydrology.mines.edu/
+    note: About this rung for a thesis master's built on a common core in quantitative hydrology (groundwater, surface water, vadose zone, watershed and contaminant transport). Example, not the standard. Proposal until a maintainer confirms.
+  - credential: Chartered Marine Scientist, Oceanography (CMarSci)
+    issuer: Institute of Marine Engineering, Science and Technology (IMarEST)
+    rung: 100
+    url: https://www.imarest.org/membership/professional-registration/science/chartered-marine-scientist-oceanography.html
+    note: About this rung for the competence it assesses; the professional experience it asks for often comes after 100. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Master of Science (M.S.)
+    publisher: University of Rhode Island Graduate School of Oceanography
+    url: https://web.uri.edu/gso/master-of-science/
+    used_for: defining rung 100 (track course work, thesis proposal and final defense, at least five days at sea); summarized, never copied
+  - title: Hydrologic Science and Engineering
+    publisher: Colorado School of Mines
+    url: https://hydrology.mines.edu/
+    used_for: defining rung 100 for hydrology (thesis MS with a quantitative core across groundwater, surface water, vadose zone and watershed hydrology)
+  - title: Membership categories (Professional Hydrologist, Hydrologist-in-Training, Hydrologic Technician)
+    publisher: American Institute of Hydrology
+    url: https://aihydrology.org/membership/
+    used_for: rungs 80 and beyond 100 (HIT for new graduates; HT by field experience; PH for experienced professionals)
+  - title: Examinations
+    publisher: American Institute of Hydrology
+    url: https://aihydrology.org/examinations/
+    used_for: rung 80 (Fundamentals of Hydrology examination, eligibility from senior standing; groundwater and surface water practice examinations beyond 100)
+  - title: Chartered Marine Scientist (Oceanography) and Registered Marine Scientist
+    publisher: Institute of Marine Engineering, Science and Technology
+    url: https://www.imarest.org/membership/professional-registration/science/chartered-marine-scientist-oceanography.html
+    used_for: rungs 90 and 100 (competence-based professional registration)
+  - title: "Hydrologic Technicians (19-4044.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-4044.00
+    used_for: workforce_entry (Job Zone Three) and rung 70 (field measurement and sample work)
+  - title: "Hydrologists (19-2043.00)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-2043.00
+    used_for: rung 80 (Job Zone Four; a bachelor's degree for most new hires, a master's for some) and who_masters
+  - title: Hydrologic Technician Series 1316 (qualification standard)
+    publisher: U.S. Office of Personnel Management
+    url: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/hydrologic-technician-series-1316/
+    used_for: workforce_entry (entry grades open with one or two years of relevant college study)
+  - title: How Streamflow is Measured
+    publisher: U.S. Geological Survey Water Science School
+    url: https://www.usgs.gov/water-science-school/science/how-streamflow-measured
+    used_for: rungs 20, 60 and 70 (cross-section discharge measurement, wading rods and current meters, rating curves)
+  - title: UNOLS Research Vessel Safety Standards
+    publisher: Scripps Institution of Oceanography (UNOLS standards)
+    url: https://scripps.ucsd.edu/ships/unols-research-vessel-safety-standards
+    used_for: the rung 70 Safety Gate (safety standards for research vessels and science parties)
+  - title: Oceanography merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/oceanography/
+    used_for: rung 30 (topics only; requirements not copied)
+  - title: National Ocean Sciences Bowl
+    publisher: Center for Ocean Leadership (UCAR)
+    url: https://nosb.org/
+    used_for: rungs 50 and 60
+  - title: Save Our Streams
+    publisher: Izaak Walton League of America
+    url: https://www.iwla.org/save-our-streams
+    used_for: rung 40 (volunteer stream monitoring)
+  - title: Environmental Science and Marine Biology ladders (Safety Gates) and Computer Science ladder (parent note)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/environmental-science/
+    used_for: the safety wording reused word for word on rungs 10, 20, 30, 40 and 60
+license: CC-BY-4.0

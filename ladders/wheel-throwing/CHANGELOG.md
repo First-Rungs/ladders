@@ -1,5 +1,9 @@
 # Changelog — Wheel Throwing
 
+## 1.0.1 (28 Dec 2026)
+
+- Credential mapping: the Pottery merit badge moves from rung 4 to 2, because it does not ask for trimming, handles or a matched set. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 
 - First version, four named rungs: Wedging and Centering, Walls, Cylinders and Bowls, Trimming, Handles and Reclaim, and A Matched Set. Drafted with AI by parallel drafting thread 05; status draft until a ceramics teacher, a studio potter or a 4-H ceramics leader reviews it.

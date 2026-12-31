@@ -1,0 +1,217 @@
+id: golf
+name: Golf
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+summary: >-
+  Golf from a first hole on a short course to the play of a plus-handicap amateur who competes in national championships. The levels are set by the World Handicap System of The R&A and the USGA, with the PGA of America's Playing Ability Test, USGA championship entry limits, the World Amateur Golf Ranking and a youth pathway beside them; First Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >-
+  Golf is a sport for a whole life: it asks for patience, honest scoring and the habit of planning each shot and accepting the result. The player calls the rules on themselves, and no machine plays the shot; what matters is practice, good coaching and composure.
+who_masters:
+  summary: >-
+    People who master golf tend to keep their composure through long rounds, trust the swing they have built and follow through on a practice plan for years. They stay steady when one shot decides an event, and many come to lead teams, events and golf operations. These habits are built on the rungs, not given.
+  habits:
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: From rung 30 the learner plays full rounds without letting one bad hole spoil the next, and by rung 70 keeps an even temper through 36 holes of competition.
+  - habit: Trusting practised skill
+    work_style: 1.D.1.g
+    how_it_grows: At rung 40 the learner relies on a repeatable swing to keep the ball in play, and at rung 80 commits to each shot in a Playing Ability Test or a state event.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: From rung 20 the learner posts every acceptable score for a Handicap Index, and from rung 60 trains on a plan through a full season of school, junior or club events.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: At rung 60 the learner plays a season of scored events where every stroke counts, and from rung 90 enters national championship qualifying, where a single stroke decides who advances.
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: At rung 60 the learner is ready to help run a golf shop and events as an assistant golf professional, and at rung 70 is often a leading player on a school team.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 27-2021.00
+    - 27-2022.00
+    - 27-2023.00
+    - 11-9072.00
+    - 11-1021.00
+    - 39-9032.00
+workforce_entry:
+  rung: 60
+  roles:
+  - assistant golf professional
+  basis:
+    method: credential
+    note: >-
+      The PGA of America's path to becoming a PGA professional opens with one Playing Ability Test round within its entry score, the playing standard placed at rung 60, and the full 36-hole test, required before the program's final level, is rung 80. The assistant golf professional is golf's own entry job, working under the head professional on the golf shop, events and the rules for players; the U.S. Department of Labor's apprenticeable occupation for the PGA names supervising assistant golf professionals among the senior role's duties.
+    sources:
+    - title: PAT Test Information (26 Oct 2022)
+      publisher: PGA of America
+      url: https://www.pga.org/uploads/PAT-Test-Information---10-26-2022.pdf
+    - title: 'Bulletin 2022-19: New Apprenticeable Occupation, Professional Golf & Operations Manager (RAPIDS 3025HY)'
+      publisher: U.S. Department of Labor, Office of Apprenticeship
+      url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202022-19%20New%20Appren%20Occ%20PGA%20Golf%20Professional.docx
+scope: >-
+  Playing golf, stroke play and match play, as the World Handicap System (WHS) of The R&A and the USGA measures it with the Handicap Index. Rung 10 is play on short courses and forward tees before a Handicap Index; rungs 20 to 100 follow the Handicap Index from its maximum of 54.0 down to a plus handicap, with the PGA of America's Playing Ability Test, the USGA's national amateur championship entry limits, the World Amateur Golf Ranking and the US Kids Golf Player Pathway placed beside it. Every placement is First Rungs', not that of The R&A, the USGA, the PGA of America or any other publisher; the Handicap Index is one scale for every golfer, and the publishers' own pages give each level its meaning. Teaching golf belongs to Coaching, refereeing and rules officiating to Sports Officiating, and course and turf care to Landscaping; running a club's golf operation and budgets, the work of the Professional Golf & Operations Manager apprenticeship, is shared with Management. The first job here, assistant golf professional, is placed on its playing standard. Beyond 100 (a note, not a rung): a Handicap Index well past plus 3, the top of the World Amateur Golf Ranking, and professional tour play.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - coaching
+  - sports-officiating
+entry_prerequisites: []
+external_standard:
+- name: World Handicap System (WHS) Handicap Index
+  publisher: The R&A and the USGA
+  url: https://www.randa.org/roh/the-rules-of-handicapping
+  note: >-
+    One Handicap Index for every golfer, computed by a national golf association from posted scores; a first index needs acceptable scores from up to 54 holes, the maximum is 54.0, and a negative figure is a plus handicap. Lower is stronger. Rungs 20 to 100 each take one band of the index; the bands are First Rungs' placement. Read the Rules of Handicapping at The R&A or the USGA; First Rungs reproduces none of them.
+  level_mapping:
+  - external_level: Handicap Index 54.0 (the maximum; a first index)
+    rung: 20
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index about 36.0
+    rung: 30
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index about 28.0
+    rung: 40
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index about 20.0 (the bogey player for men; about 24.0 for women)
+    rung: 50
+    url: https://www.randa.org/roh/definitions
+  - external_level: Handicap Index about 13.0
+    rung: 60
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index about 8.0
+    rung: 70
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index about 4.0
+    rung: 80
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  - external_level: Handicap Index 0.0 (the scratch player)
+    rung: 90
+    url: https://www.randa.org/roh/definitions
+  - external_level: Plus Handicap Index (about plus 3.0 or better)
+    rung: 100
+    url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+    note: a Handicap Index well past plus 3 and professional tour play sit beyond 100
+- name: Playing Ability Test (PAT)
+  publisher: PGA of America
+  url: https://www.pga.org/membership/associate-program/qualifying-and-prerequisites/playing-ability-test-pat
+  note: >-
+    The playing standard of the PGA of America's Associate Program, scored against a target set from the course rating. One 18-hole PAT round within the entry score (the 18-hole target plus five strokes) lets a registrant enter the PGA Professional Golf Management program; the full 36-hole test must be passed before the program's final level. Read the target and rules at the PGA of America.
+  level_mapping:
+  - external_level: PGA Professional Golf Management entry score (one 18-hole PAT round)
+    rung: 60
+    url: https://www.pga.org/uploads/PAT-Test-Information---10-26-2022.pdf
+  - external_level: PAT passed (36 holes within the target score)
+    rung: 80
+    url: https://www.pga.org/uploads/PAT-Test-Information---10-26-2022.pdf
+- name: USGA national amateur championship entry limits
+  publisher: USGA
+  url: https://championships-plt.usga.org/usamateur/2026/articles/fast-facts-for-2026-us-amateur-merion.html
+  note: >-
+    The U.S. Amateur and U.S. Women's Amateur accept entries only from amateurs at or below a Handicap Index limit (0.4 and 2.4 for 2026), then choose the field through 18-hole qualifying. Limits can change each year; read the current year's entry information at the USGA.
+  level_mapping:
+  - external_level: Eligible to enter the U.S. Amateur or U.S. Women's Amateur (Handicap Index at or below the entry limit)
+    rung: 90
+    url: https://championships-plt.usga.org/usamateur/2026/articles/fast-facts-for-2026-us-amateur-merion.html
+    note: the women's limit (2.4) falls between rungs 80 and 90 on the index; both limits are placed at 90 because each marks entry to the national championship
+  - external_level: Qualifies for and plays in a national amateur championship
+    rung: 100
+    url: https://championships.usga.org/uswomensamateur/2026/articles/fast-facts-2026-us-womens-amateur-honors-course.html
+- name: World Amateur Golf Ranking (WAGR)
+  publisher: The R&A, with the USGA
+  url: https://www.wagr.com/
+  note: >-
+    A world ranking of amateur golfers computed from results in thousands of counting events each year, used for championship exemptions and by college programs. A ranking position from counting events is placed at 100; the top of the ranking sits beyond it.
+  level_mapping:
+  - external_level: A ranking position from counting events
+    rung: 100
+    url: https://www.wagr.com/about
+    note: the top of the ranking, where players win major amateur titles and medals, sits beyond 100
+- name: US Kids Golf Player Pathway
+  publisher: US Kids Golf
+  url: https://www.uskidsgolf.com/pages/player-pathway-parents
+  note: >-
+    A ten-level youth pathway in putting, play around the green, full swing, knowledge and scoring, with a milestone at Level 5 and Level 10, played on short courses and forward tees. The placements are approximate; the pathway's own checkpoints decide each level.
+  level_mapping:
+  - external_level: Level 1
+    rung: 10
+    url: https://www.uskidsgolf.com/pages/player-pathway-parents
+  - external_level: Level 5 (Gold Star)
+    rung: 20
+    url: https://www.uskidsgolf.com/pages/player-pathway-parents
+  - external_level: Level 10 (Platinum Player)
+    rung: 30
+    url: https://www.uskidsgolf.com/pages/player-pathway-parents
+credential_crosswalk:
+- credential: Golf merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/golf/
+  note: rules, etiquette, safety and first play; requirements are Scouting America's and are not reproduced
+- credential: PGA Playing Ability Test (passed)
+  issuer: PGA of America
+  rung: 80
+  url: https://www.pga.org/membership/associate-program/qualifying-and-prerequisites/playing-ability-test-pat
+  note: the 36-hole test; the one-round entry score sits at 60
+sources:
+- title: The Rules of Handicapping, Rule 4 (Submitting scores) and Rule 5 (Handicap Index calculation, maximum 54.0, plus Handicap Index)
+  publisher: The R&A (World Handicap System, with the USGA)
+  url: https://www.randa.org/roh/the-rules-of-handicapping/rule-5
+  used_for: the ends of the scale (54.0 maximum, a negative index as a plus handicap) and the 54-hole limit for a first index (Rule 4)
+- title: The Rules of Handicapping, Definitions
+  publisher: The R&A
+  url: https://www.randa.org/roh/definitions
+  used_for: the scratch player (0.0) at rung 90 and the bogey player (about 20.0 for men, 24.0 for women) at rung 50
+- title: 'World Handicap System FAQs: maximum Handicap Index; scores needed for a Handicap Index'
+  publisher: USGA
+  url: https://www.usga.org/content/usga/home-page/handicapping/world-handicap-system/world-handicap-system-usga-golf-faqs/faqs---what-is-the-maximum-handicap-index-.html
+  used_for: confirming the 54.0 maximum for every player and the 54 holes needed for a first index in the United States
+- title: PAT Test Information (26 Oct 2022)
+  publisher: PGA of America
+  url: https://www.pga.org/uploads/PAT-Test-Information---10-26-2022.pdf
+  used_for: the PAT target (from the course rating), the one-round entry score and the rule that the 36-hole test is passed before Level 3; placements at 60 and 80 and the first job
+- title: 'Bulletin 2022-19: Professional Golf & Operations Manager (RAPIDS 3025HY)'
+  publisher: U.S. Department of Labor, Office of Apprenticeship
+  url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202022-19%20New%20Appren%20Occ%20PGA%20Golf%20Professional.docx
+  used_for: the PGA's registered apprenticeship occupation (O*NET 11-1021.00, a hybrid term of about 8,000 hours) that supervises assistant golf professionals; the first job and the scope line on Management
+- title: Fast Facts for 2026 U.S. Amateur
+  publisher: USGA
+  url: https://championships-plt.usga.org/usamateur/2026/articles/fast-facts-for-2026-us-amateur-merion.html
+  used_for: the 2026 entry limit (Handicap Index 0.4), the 312-player field and 18-hole local and final qualifying; rungs 90 and 100
+- title: Fast Facts for 2026 U.S. Women's Amateur
+  publisher: USGA
+  url: https://championships.usga.org/uswomensamateur/2026/articles/fast-facts-2026-us-womens-amateur-honors-course.html
+  used_for: the 2026 entry limit (Handicap Index 2.4) and the 156-player field; rungs 90 and 100
+- title: What is WAGR?
+  publisher: USGA
+  url: https://www.usga.org/content/usga/home-page/articles/2026/02/what-is-wagr.html
+  used_for: who runs the World Amateur Golf Ranking, how players are ranked from counting events, and what it is used for; rung 100
+- title: The Player Pathway (for parents)
+  publisher: US Kids Golf
+  url: https://www.uskidsgolf.com/pages/player-pathway-parents
+  used_for: the ten-level youth pathway and its Level 5 and Level 10 milestones at rungs 10 to 30
+- title: Advancing through First Tee programs
+  publisher: First Tee
+  url: https://firsttee.org/programs/
+  used_for: youth programs grouped by age rather than skill level, so listed as a way to learn at the low rungs and not mapped
+license: CC-BY-4.0

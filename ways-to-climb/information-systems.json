@@ -20,7 +20,7 @@
      "name": "Tell",
      "do": [
       "Say what was forgotten",
-      "Fix a list at home that's missing something"
+      "With a grown-up, fix a list at home that's missing something"
      ]
     }
    ],
@@ -402,8 +402,8 @@
     {
      "name": "Go",
      "do": [
-      "Watch for each step from the door to the desk",
-      "Ask a grown-up or librarian what happens after you leave with the book"
+      "Go with your grown-up and watch for each step from the door to the desk",
+      "With your grown-up, ask the librarian what happens after you leave with the book"
      ]
     },
     {
@@ -417,7 +417,7 @@
     {
      "name": "Test",
      "do": [
-      "Give the drawing to someone who has never done it",
+      "Give the drawing to someone you know who has never done it",
       "Let them act it out",
       "Add the step they had to ask about"
      ]
@@ -642,16 +642,16 @@
   },
   {
    "id": "fr-information-systems-010-8",
-   "name": "Three-Word Lock and Log Out",
+   "name": "Five-Word Lock and Log Out",
    "summary": "Practice a strong private password habit and log out of every shared device for two weeks.",
    "time": "a week or two",
    "steps": [
     {
      "name": "Learn",
      "do": [
-      "Make up a pretend long passphrase from unrelated words",
+      "Make up a pretend passphrase from five unrelated words, at least 16 characters long",
       "Compare it with a short one that uses a name",
-      "Never write down or show a real one"
+      "Never use a real one for this practice"
      ]
     },
     {

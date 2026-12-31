@@ -3,7 +3,7 @@ name: Solar Power Projects
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Turning sunlight into heat and electricity with small, safe projects: a box
   solar oven, a solar cell running a motor or LED, measuring a panel's
@@ -63,12 +63,7 @@ related_ladders:
   feeds: [solar-installation, electrical-engineering, microcontrollers, environmental-science, sustainability-practices]
 entry_prerequisites: []
 external_standard: null
-credential_crosswalk:
-  - credential: Energy merit badge
-    issuer: Scouting America
-    rung: 4
-    url: https://www.scouting.org/merit-badges/energy/
-    note: Partial overlap only. The badge's energy-conversion system and its option to study solar technology sit near rungs 1 and 4; its home energy log, energy-waste survey, national energy charts and careers belong to Electrical Engineering rung 15 and Environmental Science. Finishing this ladder does not earn the badge. A proposal until a maintainer confirms it.
+credential_crosswalk: []
 sources:
   - title: KidWind Challenge
     publisher: KidWind, a program of Gale Force Education
@@ -89,7 +84,7 @@ sources:
   - title: Energy merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/energy/
-    used_for: youth-program topics (energy conversion systems, solar as an energy technology); credential crosswalk only (cited, never copied)
+    used_for: youth-program topics (energy conversion systems, solar as an energy technology) (cited, never copied)
   - title: Electrical Engineering field ladder, rungs 0 to 35
     publisher: First Rungs
     url: https://firstrungs.org/ladders/electrical-engineering/

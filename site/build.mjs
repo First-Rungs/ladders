@@ -20,13 +20,14 @@ import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { loadNews, newsDate, newsAtom } from './news.mjs';
+import { lastmodFinder, sitemapXml } from './sitemap.mjs';
 import { addCsp } from './csp.mjs';
 import { ldScript, breadcrumbs, siteLd, ladderLd, rungLd } from './structured-data.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
-import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
+import { buildRungIndex, RUNG_HITS_HTML, RUNG_INDEX_SRC, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
 import { loadWays, waysByRung, waysFor, waysSection, waysReview } from './ways-to-climb.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
@@ -218,6 +219,22 @@ const svgIcon = (rel, size, cls = 'ico') => {
 const SPRITE_PAGES = new Set(['', 'ladders']); // the home page and /ladders/
 const SPRITE_KEEP = 40; // the first icons on those pages (menu, first screen) stay inline, so they draw at once
 const SPRITE_MARK = '/icons/sprite.svg?v=@SPRITE@'; // the hash is filled in by writeSprite, once both pages are written
+// The two search indexes (/search/ladders.json for the home page and /ladders/, /search/rungs.json for /ladders/) are
+// linked with ?v=<content hash>, as /css/site.css is, so vercel.json can let browsers keep them for a day: the home page
+// and /ladders/ share one download of the ladder index, a repeat search costs nothing, and a changed index has a new
+// address that is fetched at once. The pages are written with a mark; writeSearchIndex fills in the hash.
+const LADDER_INDEX_MARK = '/search/ladders.json?v=@LINDEX@';
+const RUNG_INDEX_MARK = '/search/rungs.json?v=@RINDEX@';
+function writeSearchIndex(name, json, mark, pages) {
+  fs.writeFileSync(path.join(out, 'search', name), json);
+  const url = mark.replace(/@[A-Z]+@/, crypto.createHash('sha256').update(json).digest('hex').slice(0, 10));
+  for (const rel of pages) {
+    const file = path.join(out, rel, 'index.html');
+    const html = fs.readFileSync(file, 'utf8');
+    if (!html.includes(mark)) throw new Error(`${rel || 'home'}/index.html no longer links ${mark}`);
+    fs.writeFileSync(file, html.replaceAll(mark, url));
+  }
+}
 const spriteIds = new Map(); // an icon's themed drawing, from its viewBox on -> its id in the file
 {
   const files = [['', iconDir], ['ui/', path.join(iconDir, 'ui')]].flatMap(([dir, d]) => fs.readdirSync(d).filter((f) => f.endsWith('.svg')).sort().map((f) => dir + f));
@@ -548,10 +565,10 @@ const skillMeta = (s) => { const ct = countsTowardText(s); return ct ? `Counts t
 const zoneLabels = (cls = 'zones') => `<span class="${cls}" aria-hidden="true">${ZONES.map(([k, name, a, b]) => `<span class="z-${k}">${name}<small> ${a}–${b}</small></span>`).join('')}</span>`;
 const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}</span>`; };
 const refAttr = (l) => (l.kind === 'reference' ? ' data-ref' : ''); // the Reference filter on /ladders/ reads this
-const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}" data-kind="skill"${refAttr(s)}${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}${s.kind === 'reference' ? ' · Reference' : ''}</small></span></a>`;
+const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-l="${s.id}" data-kind="skill"${refAttr(s)}${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}${s.kind === 'reference' ? ' · Reference' : ''}</small></span></a>`;
 const fieldCard = (f) => {
   const feeders = feedersOf(f);
-  return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-kind="field"${refAttr(f)} data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
+  return `<a class="fcard" href="/ladders/${f.id}/" data-l="${f.id}" data-kind="field"${refAttr(f)} data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
 <span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>
 <span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span>${rungBar(f)}</a>`;
 };
@@ -585,8 +602,16 @@ const SEARCH_JS = `
     var mode=box.getAttribute('data-search');
     var form=box;
     var main=document.getElementById(box.getAttribute('data-scope')), scope=main;
-    var items=[].slice.call(main.querySelectorAll('[data-text]')), mainItems=items;
-    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll('[data-text]')):[];
+    var ITEM='[data-text],[data-l]', items=[].slice.call(main.querySelectorAll(ITEM)), mainItems=items;
+    var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll(ITEM)):[];
+    // /ladders/: rows carry only data-l (the ladder id); the words they match come from /search/ladders.json, fetched once,
+    // on focus or when words are typed (or arrive in ?q=). Without it (no fetch, or it fails) a row matches its own name and
+    // line as shown (not the whole row, whose "Skill ladder" labels would make "ski" match every skill ladder).
+    var wsrc=mode==='all'&&window.fetch&&main.getAttribute('data-words'), W=null, wLoading=false, wFailed=!wsrc;
+    function loadWords(){if(W||wLoading||wFailed)return;wLoading=true;fetch(wsrc).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;var m={};j.ladders.forEach(function(L){m[L[0]]=String(L[2])});W=m;wLoading=false;run()}).catch(function(){wLoading=false;wFailed=true;run()})}
+    function shownText(el){var p=el.querySelectorAll(el.classList.contains('fcard')?'.fname,.fline':'b');return (p.length?[].map.call(p,function(e){return e.textContent}).join(' '):el.textContent).toLowerCase()}
+    function textOf(el){var t=el.getAttribute('data-text');if(t!==null)return t;var id=el.getAttribute('data-l');return W&&Object.prototype.hasOwnProperty.call(W,id)?W[id]:shownText(el)}
+    if(wsrc) input.addEventListener('focus',loadWords);
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
     // Home page: the result rows come from /search/ladders.json, fetched once, on focus or typing (site/ladder-search.mjs).
@@ -601,10 +626,11 @@ const SEARCH_JS = `
     function run(){
       if(src){var typed=!!input.value.trim();if(typed)load();scope.hidden=true;if(empty)empty.hidden=true;if(status)status.textContent=typed&&failed?'Press Search to see the ladders that match.':'';return}
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
+      if(words.length&&!W&&!wFailed){loadWords();if(status)status.textContent='Searching\u2026';return}
       if(alt){var flat=k==='skill';scope=flat?alt:main;items=flat?altItems:mainItems;alt.hidden=!flat;main.hidden=flat;[].forEach.call(document.querySelectorAll('[data-hide-flat]'),function(e){e.hidden=flat})}
       function box(el){return el.closest('[data-item]')||el}
-      function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
-      items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||(k==='reference'?el.hasAttribute('data-ref'):el.getAttribute('data-kind')===k));box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
+      function shown(g){return [].some.call(g.querySelectorAll(ITEM),function(e){return !box(e).hidden})}
+      items.forEach(function(el){var t=' '+textOf(el).replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||(k==='reference'?el.hasAttribute('data-ref'):el.getAttribute('data-kind')===k));box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
       if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)});[].forEach.call(scope.querySelectorAll('details[data-fgroup]'),function(d){d.open=!!filtering&&!d.hidden});[].forEach.call(document.querySelectorAll('.famjump a'),function(a){var t=document.getElementById(a.getAttribute('href').slice(1));a.hidden=!!t&&t.hidden})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
@@ -797,13 +823,18 @@ const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and 
 // Organization card (Jordan, 6 Dec 2026): a distinct component from contributor cards. The banner shows the organization's
 // own brand (an image it supplied, site/public/orgs/<file>, 3:1); the name, tagline and link rows are its own words.
 // The frame, type and layout stay First Rungs'. Without a banner, its own logo (unchanged) on a small dark tile in both
-// themes, so a mark drawn for dark backgrounds stays legible (7 Dec 2026). Without either, a plain First Rungs band with the initials.
+// themes, so a mark drawn for dark backgrounds stays legible (7 Dec 2026). A logo with its own full background (logo_full)
+// fills the tile instead, with no dark frame around it. Without either, a plain First Rungs band with the initials.
 const urlLabel = (o) => o.url_label || String(o.url).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const orgVisual = (o) => o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">`
-  : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
+  : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo${o.logo_full === true ? ' full' : ''}"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
   : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`;
 const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${orgVisual(o)}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
-const adopterCard = (a) => orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation ? ` · ${esc(a.relation)}` : '') });
+// A short tie ("Founding supporter") joins the role line; a full sentence (a disclosure) gets its own line, as on /apps/.
+const adopterCard = (a) => {
+  const sentence = /\.$/.test(a.relation || '');
+  return orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation && !sentence ? ` · ${esc(a.relation)}` : ''), extra: sentence ? `<p>${esc(a.relation)}</p>` : '' });
+};
 const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-hidden="true">+</span><div class="orgbody"><b class="orgname">Adopt First Rungs</b><span class="orgtag">Use the ladders in your school, program or app. Free and open, with no permission needed.</span><a class="orgurl" href="/adopt/">How to adopt</a></div></li>`;
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
 const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
@@ -843,7 +874,7 @@ ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}<
 
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
-<ul class="results" id="home-results" hidden data-src="/search/ladders.json" data-sprite="${SPRITE_MARK}"></ul>${['field', 'skill'].map((size) => `<template id="home-results-${size}">${kindChip({ size }, { link: false, short: true })}</template>`).join('')}
+<ul class="results" id="home-results" hidden data-src="${LADDER_INDEX_MARK}" data-sprite="${SPRITE_MARK}"></ul>${['field', 'skill'].map((size) => `<template id="home-results-${size}">${kindChip({ size }, { link: false, short: true })}</template>`).join('')}
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/', shownFamilies)}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
@@ -873,19 +904,19 @@ write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>L
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
-${RUNG_HITS_HTML}
-<div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
+${RUNG_HITS_HTML.replace(`data-src="${RUNG_INDEX_SRC}"`, `data-src="${RUNG_INDEX_MARK}"`)}
+<div id="all-ladders" data-words="${LADDER_INDEX_MARK}">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
 <section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 ${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the <a href="${REPO}/blob/main/catalog/catalog.csv">catalog</a> are coming and not written yet. Requests are anonymous and counted only as totals; they help decide which are written first. To write one, <a href="/contribute/new-ladder/">propose it</a>.</p>` : ''}
 <script>${SEARCH_JS}</script><script>${RUNG_SEARCH_JS}</script>${comingLadders.length ? `<script>${REQUEST_JS}</script>` : ''}` }));
 // /search/rungs.json: every rung title, fetched by /ladders/ only when someone searches (site/rung-search.mjs).
 fs.mkdirSync(path.join(out, 'search'), { recursive: true });
-fs.writeFileSync(path.join(out, 'search', 'rungs.json'), JSON.stringify(buildRungIndex(ladders)));
+writeSearchIndex('rungs.json', JSON.stringify(buildRungIndex(ladders)), RUNG_INDEX_MARK, ['ladders']);
 // /search/ladders.json: the home page's search rows, fetched only when someone searches there (site/ladder-search.mjs).
 // Icons point into /icons/sprite.svg, so each one used here is added to the file.
 const spriteIdOf = (rel) => { const drawing = svgIcon(rel, 0).match(/^<svg class="ico" width="0" height="0" aria-hidden="true" focusable="false"([\s\S]*)<\/svg>$/)[1]; spriteUsed.add(drawing); return spriteIds.get(drawing); };
-fs.writeFileSync(path.join(out, 'search', 'ladders.json'), JSON.stringify(buildLadderIndex(ladders, { text: (l) => uniqueWords(searchWords(l)), icon: (l) => spriteIdOf(`${iconFor(l)}.svg`) })));
+writeSearchIndex('ladders.json', JSON.stringify(buildLadderIndex(ladders, { text: (l) => uniqueWords(searchWords(l)), icon: (l) => spriteIdOf(`${iconFor(l)}.svg`) })), LADDER_INDEX_MARK, ['', 'ladders']);
 
 // ---------- rung-page pieces ----------
 // Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.
@@ -1941,9 +1972,10 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name })).join('')}</ul>` : `<p>The first Ladder Maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
+<p id="disclosure">First Rungs' founder, Jordan Clive, also founded Kapow!, a for-profit family app that uses First Rungs. Kapow! uses the ladders on the same public terms as any other app and has no say in their content.</p>
 
 <h2 id="supporters">Supporters</h2>
-<p>Patrol Family: founding supporter.</p>
+<p>Founding supporter: Kapow!</p>
 <p>Supporters get credit, never a say in what the ladders contain.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 
@@ -2404,12 +2436,13 @@ ${md(p.body)}
 }
 
 // ---------- /sitemap.xml: every built page that search engines may index (no noindex), careers included ----------
+// <lastmod> only where a dated source says when the content changed (site/sitemap.mjs).
 {
   const urls = [];
-  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) urls.push(`${SITE_URL}/${path.relative(out, path.dirname(f)).split(path.sep).join('/')}${path.dirname(f) === out ? '' : '/'}`); } };
+  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name === 'index.html' && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) { const rel = path.relative(out, path.dirname(f)).split(path.sep).join('/'); urls.push({ rel, loc: `${SITE_URL}/${rel}${rel ? '/' : ''}` }); } } };
   walk(out);
-  urls.sort();
-  fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  urls.sort((a, b) => (a.loc < b.loc ? -1 : a.loc > b.loc ? 1 : 0));
+  fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemapXml(urls, lastmodFinder({ ladders, posts: loadNews(path.join(root, 'docs', 'news')) }), esc));
   if (!fs.existsSync(path.join(out, 'robots.txt'))) fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 }
 

@@ -98,7 +98,7 @@
     {
      "name": "Hang it and explain",
      "do": [
-      "Hang the chains across a doorway or window",
+      "Stay on the floor and hand the chains to a grown-up to hang up high across a doorway or window",
       "Point along a chain and tell the family the pattern and what would come next"
      ]
     }
@@ -1104,7 +1104,7 @@
      "name": "Set up",
      "do": [
       "Use your own machine and home network with a parent's yes",
-      "Close other programs and load one plain page from a site your family uses"
+      "Close other programs, turn off QUIC in the browser for now, and load one plain page from a site your family uses"
      ]
     },
     {
@@ -1351,7 +1351,7 @@
     {
      "name": "Explain",
      "do": [
-      "Account for the largest gap, such as weak hashing or cache misses",
+      "Account for the largest gap, such as weak hashing or too few test lookups",
       "Give a classmate the script and see whether they get the same plot"
      ]
     }

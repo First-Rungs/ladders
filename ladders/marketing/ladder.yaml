@@ -3,7 +3,7 @@ name: Marketing
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: marketing
 summary: >
   Understanding customers and bringing the right offering to them honestly:
@@ -68,7 +68,10 @@ scope: >
   American Marketing Association's PCM certifications and the automation
   check (AI drafts copy, images and targeting; the marketer directs, checks
   and owns the result).
-  Neighbouring ladders: selling person to person and sales careers are Sales
+  Neighbouring ladders: running an online store as a business (its
+  storefront, catalog, checkout, fulfilment and the profit on each order) is
+  E-commerce, which takes from this ladder what an online seller needs to
+  bring buyers to a store; selling person to person and sales careers are Sales
   and the Selling skill ladder; starting and running a venture is
   Entrepreneurship and Starting a Small Business; visual identity, logos and
   layout as a craft are Graphic Design; making and publishing content for an
@@ -99,7 +102,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [economics, sales, entrepreneurship]
-  feeds: [advertising-and-promotion, graphic-design, digital-content-creation]
+  feeds: [advertising-and-promotion, graphic-design, digital-content-creation, e-commerce]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

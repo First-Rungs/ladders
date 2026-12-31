@@ -359,8 +359,8 @@
     {
      "name": "Tell",
      "do": [
-      "Show the three sizes in order to someone new",
-      "Say which grain is too small to see alone"
+      "Show the three sizes in order to someone you know",
+      "Say which two grains are too small to see one by one with just your eyes"
      ]
     }
    ],
@@ -638,7 +638,7 @@
     {
      "name": "Try",
      "do": [
-      "Lead two visitors or family members through it",
+      "With a parent beside you, lead two visitors or family members through it",
       "Change the question that confused them"
      ]
     }

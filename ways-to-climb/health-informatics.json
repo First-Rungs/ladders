@@ -75,14 +75,14 @@
     {
      "name": "Sort and practice",
      "do": [
-      "Decide with a parent what stays in the family",
-      "Answer five nosy questions kindly"
+      "Decide with a parent what stays in the family, and what you always tell a teacher or other grown-up looking after you, like an allergy, a medicine or anything that hurts",
+      "Have a parent ask you five nosy questions, and practice kindly saying it's private"
      ]
     },
     {
      "name": "Check",
      "do": [
-      "Look for health facts in shared photos or posts",
+      "Look with a parent for health facts in your family's shared photos or posts",
       "Ask a parent to remove any"
      ]
     }
@@ -729,15 +729,15 @@
      "name": "Learn",
      "do": [
       "Find the pulse at your wrist with two fingers",
-      "Count for thirty seconds and double it",
-      "Practice until two counts in a row are within four beats"
+      "Count for thirty seconds and double it to get beats per minute",
+      "Practice until two counts in a row are within four beats, then have a parent count at your other wrist at the same time to check"
      ]
     },
     {
      "name": "Record",
      "do": [
-      "Count at rest, right after one minute of stairs and two minutes later",
-      "Write beats per minute and stop if you feel dizzy or your chest hurts"
+      "Ask a parent if stairs are okay for you, and have them check with your doctor first if you have a heart or breathing problem. Walk with a parent nearby, hold the rail and keep the stairs clear",
+      "Write your pulse at rest, right after one minute on the stairs and two minutes later. Stop and tell a parent if you're dizzy, your chest hurts or it's hard to breathe. They call 911 if you faint or it's bad or lasts"
      ]
     },
     {
@@ -745,7 +745,7 @@
      "do": [
       "Put days across the bottom and beats up the side",
       "Use a different line for each kind of count",
-      "Add a title and tell your family what changed without posting it anywhere"
+      "Add a title that says the counts are estimates, and tell your family what changed without posting it anywhere"
      ]
     }
    ],
@@ -1868,21 +1868,21 @@
   {
    "id": "fr-health-informatics-080-9",
    "name": "Shadow Shift With a Stopwatch",
-   "summary": "Follow a nurse and a physician through a shift and fix one thing your system makes them do for nothing.",
+   "summary": "Follow a nurse and a physician through a shift and help fix one thing your system makes them do for nothing.",
    "time": "a weekend",
    "steps": [
     {
      "name": "Watch",
      "do": [
-      "Get the unit's permission",
-      "Count clicks, workarounds, paper notes and alerts dismissed",
+      "Get the unit's permission, follow its privacy rules, and have staff ask each patient if you can be there. Step out if the answer is no",
+      "Count clicks, workarounds, paper notes and alerts dismissed, and keep patient names and details out of your notes",
       "Ask \"What do you do when it is slow?\""
      ]
     },
     {
      "name": "Ask",
      "do": [
-      "Have a patient tell you what the screen did to the visit",
+      "With the staff's okay, ask a willing patient what the screen did to the visit",
       "Read your notes back to staff",
       "Let them rank the pains"
      ]
@@ -1890,7 +1890,7 @@
     {
      "name": "Act",
      "do": [
-      "Remove or change one step",
+      "Pick one step to change with the staff, and have the unit's leaders and the system team review and test it before anyone uses it with patients",
       "Return in a month to count again",
       "Tell them what you could not fix and why"
      ]

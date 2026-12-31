@@ -3,7 +3,7 @@ name: History
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.3
 icon: history
 summary: >
   Thinking and working as a historian: from telling then from now, to reading
@@ -59,7 +59,12 @@ scope: >
   relationships, family records and DNA belong to Family History. Writing as a
   craft, reading literature, archival science and records management as a
   profession, museum studies, archaeology and historic preservation as
-  professions are their own ladders. Contested topics are treated as questions
+  professions are their own ladders. The study of a community or world region
+  across disciplines (area, ethnic, Indigenous, American and cultural studies)
+  belongs to Cultural Studies, which uses this ladder's historical method.
+  The history of art and visual and material culture, with works of art as
+  its main evidence, belongs to Art History.
+  Contested topics are treated as questions
   of evidence and interpretation; the ladder takes no political side.
   Beyond 100 (a note, not a rung): years of practice as a historian, such as a
   doctorate and published books, a long career in museums, archives or historic
@@ -73,7 +78,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [reading, oral-history, family-history]
-  feeds: [writing, debate-and-rhetoric, teaching]
+  feeds: [writing, debate-and-rhetoric, teaching, cultural-studies, art-history]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

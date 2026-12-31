@@ -3,7 +3,7 @@ name: Landscaping and Grounds
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: landscaping
 summary: >
   Building and keeping the grounds around homes, schools, parks and
@@ -63,7 +63,8 @@ scope: >
   Gardening (growing plants for food, beauty and use, including nurseries
   and greenhouses), Gardening (home food gardening, a skill ladder),
   Forestry (forests and urban trees; chainsaws, felling and climbing are
-  adult work there too), Landscape Architecture (licensed site design),
+  adult work there too), Landscape Architecture (planning and designing
+  outdoor places, through to licensed site design; its own field ladder),
   Small Engine Repair (servicing the machines), Occupational Safety and the
   Workplace Safety Card (OSHA 10), and Entrepreneurship. Skill ladders Lawn
   Care, Composting and Landscape Design Basics count toward its lower
@@ -88,7 +89,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [occupational-safety]
-  feeds: [horticulture-and-gardening, forestry, entrepreneurship]
+  feeds: [horticulture-and-gardening, forestry, entrepreneurship, landscape-architecture]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

@@ -3,7 +3,7 @@ name: Energy Systems
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 summary: >
   Understanding, designing, running and improving the systems that make,
   store, move and use energy: from noticing what uses energy at home and
@@ -138,6 +138,11 @@ credential_crosswalk:
     rung: 50
     url: https://www.pearson.com/futures/partners/cewd/
     note: A free online course and credential (EIF 2.0) that shows readiness for utility and energy work; the industry can-do at rung 50. Proposal until a maintainer confirms.
+  - credential: GWO Basic Safety Training
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 50
+    url: https://globalwindsafety.org/standards/basic-safety-training-standard
+    note: "First aid, manual handling, fire awareness, working at height and sea survival modules (opened); a short course needed before field work on wind sites on the renewables path. Proposal until a maintainer confirms."
   - credential: NABCEP associate credential (such as PV Associate)
     issuer: North American Board of Certified Energy Practitioners
     rung: 60
@@ -168,11 +173,6 @@ credential_crosswalk:
     rung: 70
     url: https://ncees.org/exams/fe-exam/
     note: The first step toward the Professional Engineer licence. Proposal until a maintainer confirms.
-  - credential: GWO Basic Safety Training
-    issuer: Global Wind Organisation, through certified training providers
-    rung: 70
-    url: https://globalwindsafety.org/standards/basic-safety-training-standard
-    note: First aid, manual handling, fire awareness, working at height and sea survival modules (opened); needed before field work on wind sites on the renewables path. Proposal until a maintainer confirms.
   - credential: NERC System Operator Certification
     issuer: North American Electric Reliability Corporation
     rung: 80
@@ -244,7 +244,7 @@ sources:
   - title: Basic Safety Training standard
     publisher: Global Wind Organisation
     url: https://globalwindsafety.org/standards/basic-safety-training-standard
-    used_for: rungs 60 to 80 (the five BST modules; wind site field work)
+    used_for: rungs 50 to 80 (the five BST modules; wind site field work)
   - title: Energy manager, formerly Junior energy manager (ST0161); Maintenance and operations engineering technician (ST0154); Electrical power protection and plant commissioning engineer (ST0157)
     publisher: Skills England
     url: https://skillsengland.education.gov.uk/apprenticeships/st0157-v1-0

@@ -128,7 +128,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 04.0403,Sustainable Design/Architecture.,19-3051;25-1031,architecture;environmental-engineering;energy-systems,partial,architecture,,Sustainable building design specialty
 04.0499,"Environmental Design, Other.",25-1031,architecture;landscape-architecture;interior-design,direct,architecture,,Other/catch-all code; mapped to family ladders
 04.0501,Interior Architecture.,11-9041;25-1031;27-1025,interior-design;architecture,direct,interior-design,,
-04.0601,Landscape Architecture.,11-9041;17-1012;25-1031,landscape-architecture;landscaping;architecture,direct,landscaping,,
+04.0601,Landscape Architecture.,11-9041;17-1012;25-1031,landscape-architecture;landscaping;architecture,direct,landscape-architecture,,
 04.0801,"Architectural History and Criticism, General.",17-1011;19-3093,art-history;architecture;history,partial,architecture,,Architectural history and criticism
 04.0802,Architectural Conservation.,19-3093;25-1031,historic-preservation;architecture;museum-curation,direct,architecture,,
 04.0803,Architectural Studies.,25-1031,architecture;art-history;history,partial,architecture,,"Studies degree, non-professional"
@@ -138,56 +138,56 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 04.0999,"Architectural Sciences and Technology, Other.",17-3011;25-1031,cad-and-drafting;architecture;construction-management;building-inspection,direct,cad-and-drafting,,Other/catch-all code; mapped to family ladders
 04.1001,Real Estate Development.,11-9141;13-2023;19-3051;25-1069;41-9021;41-9022,real-estate;construction-management;architecture;finance-and-investing,partial,real-estate,,Development finance and planning specialty
 04.9999,"Architecture and Related Services, Other.",,architecture;cad-and-drafting,direct,architecture,,Other/catch-all code; mapped to family ladders
-05.0101,African Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0102,American/United States Studies/Civilization.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0103,Asian Studies/Civilization.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,history,,
-05.0104,East Asian Studies.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,history,,
-05.0105,"Russian, Central European, East European and Eurasian Studies.",25-1062,cultural-studies;history;geography;russian,direct,history,,
-05.0106,European Studies/Civilization.,25-1062,cultural-studies;history;geography;french,direct,history,,
-05.0107,Latin American Studies.,25-1062,cultural-studies;history;geography;spanish,direct,history,,
-05.0108,Near and Middle Eastern Studies.,25-1062,cultural-studies;history;geography;arabic,direct,history,,
-05.0109,Pacific Area/Pacific Rim Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0110,Russian Studies.,25-1062,cultural-studies;history;geography;russian,direct,history,,
-05.0111,Scandinavian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0112,South Asian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0113,Southeast Asian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0114,Western European Studies.,25-1062,cultural-studies;history;geography;french,direct,history,,
-05.0115,Canadian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0116,Balkans Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0117,Baltic Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0118,Slavic Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0119,Caribbean Studies.,25-1062,cultural-studies;history;geography;spanish,direct,history,,
-05.0120,Ural-Altaic and Central Asian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0121,Commonwealth Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0122,"Regional Studies (U.S., Canadian, Foreign).",25-1062,cultural-studies;history;geography,direct,history,,
-05.0123,Chinese Studies.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,history,,
-05.0124,French Studies.,25-1062,cultural-studies;history;geography;french,direct,history,,
-05.0125,German Studies.,25-1062,cultural-studies;history;geography;german,direct,history,,
-05.0126,Italian Studies.,25-1062,cultural-studies;history;geography;italian,direct,history,,
-05.0127,Japanese Studies.,25-1062,cultural-studies;history;geography;japanese,direct,history,,
-05.0128,Korean Studies.,25-1062,cultural-studies;history;geography;korean,direct,history,,
-05.0129,Polish Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0130,Spanish and Iberian Studies.,25-1062,cultural-studies;history;geography;spanish,direct,history,,
-05.0131,Tibetan Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0132,Ukraine Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0133,Irish Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0134,Latin American and Caribbean Studies.,25-1062,cultural-studies;history;geography;spanish,direct,history,,
-05.0135,Appalachian Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0136,Arctic Studies.,25-1062,cultural-studies;history;geography,direct,history,,
-05.0199,"Area Studies, Other.",25-1062,cultural-studies;history;geography,direct,history,,Other/catch-all code; mapped to family ladders
-05.0200,Ethnic Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0201,African-American/Black Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0202,American Indian/Native American Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0203,"Hispanic-American, Puerto Rican, and Mexican-American/Chicano Studies.",25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0206,Asian-American Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0207,Women's Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0208,Gay/Lesbian Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0209,Folklore Studies.,25-1062,cultural-studies;history;literature;heritage-crafts,direct,history,,
-05.0210,Disability Studies.,25-1062,cultural-studies;sociology-and-anthropology;disability-awareness,direct,sociology-and-anthropology,,
+05.0101,African Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0102,American/United States Studies/Civilization.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0103,Asian Studies/Civilization.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,cultural-studies,,
+05.0104,East Asian Studies.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,cultural-studies,,
+05.0105,"Russian, Central European, East European and Eurasian Studies.",25-1062,cultural-studies;history;geography;russian,direct,cultural-studies,,
+05.0106,European Studies/Civilization.,25-1062,cultural-studies;history;geography;french,direct,cultural-studies,,
+05.0107,Latin American Studies.,25-1062,cultural-studies;history;geography;spanish,direct,cultural-studies,,
+05.0108,Near and Middle Eastern Studies.,25-1062,cultural-studies;history;geography;arabic,direct,cultural-studies,,
+05.0109,Pacific Area/Pacific Rim Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0110,Russian Studies.,25-1062,cultural-studies;history;geography;russian,direct,cultural-studies,,
+05.0111,Scandinavian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0112,South Asian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0113,Southeast Asian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0114,Western European Studies.,25-1062,cultural-studies;history;geography;french,direct,cultural-studies,,
+05.0115,Canadian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0116,Balkans Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0117,Baltic Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0118,Slavic Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0119,Caribbean Studies.,25-1062,cultural-studies;history;geography;spanish,direct,cultural-studies,,
+05.0120,Ural-Altaic and Central Asian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0121,Commonwealth Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0122,"Regional Studies (U.S., Canadian, Foreign).",25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0123,Chinese Studies.,25-1062,cultural-studies;history;geography;mandarin-chinese,direct,cultural-studies,,
+05.0124,French Studies.,25-1062,cultural-studies;history;geography;french,direct,cultural-studies,,
+05.0125,German Studies.,25-1062,cultural-studies;history;geography;german,direct,cultural-studies,,
+05.0126,Italian Studies.,25-1062,cultural-studies;history;geography;italian,direct,cultural-studies,,
+05.0127,Japanese Studies.,25-1062,cultural-studies;history;geography;japanese,direct,cultural-studies,,
+05.0128,Korean Studies.,25-1062,cultural-studies;history;geography;korean,direct,cultural-studies,,
+05.0129,Polish Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0130,Spanish and Iberian Studies.,25-1062,cultural-studies;history;geography;spanish,direct,cultural-studies,,
+05.0131,Tibetan Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0132,Ukraine Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0133,Irish Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0134,Latin American and Caribbean Studies.,25-1062,cultural-studies;history;geography;spanish,direct,cultural-studies,,
+05.0135,Appalachian Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0136,Arctic Studies.,25-1062,cultural-studies;history;geography,direct,cultural-studies,,
+05.0199,"Area Studies, Other.",25-1062,cultural-studies;history;geography,direct,cultural-studies,,Other/catch-all code; mapped to family ladders
+05.0200,Ethnic Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0201,African-American/Black Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0202,American Indian/Native American Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0203,"Hispanic-American, Puerto Rican, and Mexican-American/Chicano Studies.",25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0206,Asian-American Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0207,Women's Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0208,Gay/Lesbian Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0209,Folklore Studies.,25-1062,cultural-studies;history;literature;heritage-crafts,direct,cultural-studies,,
+05.0210,Disability Studies.,25-1062,cultural-studies;sociology-and-anthropology;disability-awareness,direct,cultural-studies,,
 05.0211,Deaf Studies.,25-1062;27-3091,american-sign-language;cultural-studies;translation-and-interpreting;asl-basics,direct,american-sign-language,,
-05.0212,Comparative Group Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,
-05.0299,"Ethnic, Cultural Minority, Gender, and Group Studies, Other.",25-1062,cultural-studies;sociology-and-anthropology;history,direct,sociology-and-anthropology,,Other/catch-all code; mapped to family ladders
-05.9999,"Area, Ethnic, Cultural, Gender, and Group Studies, Other.",25-1062,cultural-studies;history;geography,direct,history,,Other/catch-all code; mapped to family ladders
+05.0212,Comparative Group Studies.,25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,
+05.0299,"Ethnic, Cultural Minority, Gender, and Group Studies, Other.",25-1062,cultural-studies;sociology-and-anthropology;history,direct,cultural-studies,,Other/catch-all code; mapped to family ladders
+05.9999,"Area, Ethnic, Cultural, Gender, and Group Studies, Other.",25-1062,cultural-studies;history;geography,direct,cultural-studies,,Other/catch-all code; mapped to family ladders
 09.0100,"Communication, General.",11-2032;11-2033;13-1131;25-1122;27-3011;27-3023;27-3031;27-3041;27-3043,public-speaking;writing;journalism;digital-content-creation,partial,public-speaking,,Broad communication; no single ladder spans it
 09.0101,Speech Communication and Rhetoric.,11-2032;25-1122;27-3011;27-3031;27-3043;27-3099,public-speaking;debate-and-rhetoric;speech-giving,direct,public-speaking,,
 09.0102,Mass Communication/Media Studies.,11-2032;25-1122;27-3023;27-3041;27-3043,journalism;digital-content-creation;broadcasting-and-podcasting;sociology-and-anthropology,partial,journalism,,"Media studies is part analytic, part production"
@@ -549,7 +549,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1799,"Energy Systems Technologies/Technicians, Other.",17-3029,energy-systems,direct,energy-systems,,
 15.9999,"Engineering/Engineering-Related Technologies/Technicians, Other.",,mechanical-engineering;electrical-engineering;manufacturing-technology;mechatronics,partial,mechanical-engineering,,Catch-all engineering technologies
 16.0101,"Foreign Languages and Literatures, General.",25-1124;25-2031;27-3091,linguistics;translation-and-interpreting;literature,partial,translation-and-interpreting,,General multi-language program; no single-language ladder spans it
-16.0102,Linguistics.,25-1124;27-3091,linguistics,direct,,,
+16.0102,Linguistics.,25-1124;27-3091,linguistics,direct,linguistics,,
 16.0103,Language Interpretation and Translation.,25-1124;27-3091,translation-and-interpreting;linguistics,direct,translation-and-interpreting,,
 16.0104,Comparative Literature.,25-1123,literature;linguistics,direct,literature,,
 16.0105,Applied Linguistics.,25-1124;27-3091,linguistics;english-as-an-additional-language;teaching,direct,english-as-an-additional-language,,
@@ -600,11 +600,11 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 16.0908,"Hispanic and Latin American Languages, Literatures, and Linguistics, General.",25-1124;27-3091,spanish;literature,direct,spanish,,
 16.0999,"Romance Languages, Literatures, and Linguistics, Other.",25-1124;25-2031;27-3091,spanish;french;italian;portuguese,partial,spanish,,Romance umbrella over existing language ladders
 16.1001,"American Indian/Native American Languages, Literatures, and Linguistics.",25-1124;25-2031;27-3091,linguistics;cultural-studies,partial,,world-languages,Many distinct languages; no ladder exists
-16.1100,"Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics, General.",25-1124;27-3091,arabic;linguistics,partial,,world-languages,Hebrew and other Semitic languages lack ladders
-16.1101,Arabic Language and Literature.,25-1124;25-2031;27-3091,arabic;literature,direct,literature,,
+16.1100,"Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics, General.",25-1124;27-3091,arabic;linguistics,partial,arabic,world-languages,Hebrew and other Semitic languages lack ladders
+16.1101,Arabic Language and Literature.,25-1124;25-2031;27-3091,arabic;literature,direct,arabic,,
 16.1102,Hebrew Language and Literature.,25-1124;25-2031;27-3091,linguistics;literature,partial,literature,world-languages,No ladder for this language; world-languages reference template
 16.1103,"Ancient Near Eastern and Biblical Languages, Literatures, and Linguistics.",25-1124;27-3091,latin-and-classical-greek;philosophy-and-religious-studies;linguistics,partial,latin-and-classical-greek,world-languages,Ancient Near Eastern and biblical languages
-16.1199,"Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics, Other.",25-1124;27-3091,arabic;linguistics,partial,,world-languages,Hebrew and other Semitic languages lack ladders
+16.1199,"Middle/Near Eastern and Semitic Languages, Literatures, and Linguistics, Other.",25-1124;27-3091,arabic;linguistics,partial,arabic,world-languages,Hebrew and other Semitic languages lack ladders
 16.1200,"Classics and Classical Languages, Literatures, and Linguistics, General.",25-1124;25-2031;27-3091,latin-and-classical-greek;literature,direct,latin-and-classical-greek,,
 16.1202,Ancient/Classical Greek Language and Literature.,25-1124;25-2031;27-3091,latin-and-classical-greek;literature,direct,latin-and-classical-greek,,
 16.1203,Latin Language and Literature.,25-1124;25-2031;27-3091,latin-and-classical-greek;literature,direct,latin-and-classical-greek,,
@@ -919,13 +919,13 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.2201,Ancient Studies/Civilization.,19-3091;19-3093;25-1061;25-1062;25-1125,history;archaeology;latin-and-classical-greek;cultural-studies,direct,history,,
 30.2202,"Classical, Ancient Mediterranean, and Near Eastern Studies and Archaeology.",19-3093;25-1061;25-1062;25-1125,history;archaeology;latin-and-classical-greek;cultural-studies,direct,history,,
 30.2299,"Classical and Ancient Studies, Other.",19-3091;19-3093;25-1061;25-1062;25-1125,history;archaeology;latin-and-classical-greek;cultural-studies,direct,history,,
-30.2301,Intercultural/Multicultural and Diversity Studies.,19-3099;25-1062,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
+30.2301,Intercultural/Multicultural and Diversity Studies.,19-3099;25-1062,cultural-studies;sociology-and-anthropology,direct,cultural-studies,,
 30.2501,"Cognitive Science, General.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
 30.2502,Contemplative Studies/Inquiry.,21-1099;21-2021;21-2099;25-1199;25-3021,philosophy-and-religious-studies;mindfulness;psychology,partial,philosophy-and-religious-studies,,
 30.2599,"Cognitive Science, Other.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
-30.2601,Cultural Studies/Critical Theory and Analysis.,19-3099;25-1062;25-1199,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
+30.2601,Cultural Studies/Critical Theory and Analysis.,19-3099;25-1062;25-1199,cultural-studies;sociology-and-anthropology,direct,cultural-studies,,
 30.2701,Human Biology.,11-9121;19-1029;19-3091;19-3099;25-1042;25-1069,biology;sociology-and-anthropology;medicine,partial,biology,,
-30.2801,Dispute Resolution.,13-1075;23-1022;25-1011;25-1112,mediation,direct,,,
+30.2801,Dispute Resolution.,13-1075;23-1022;25-1011;25-1112,mediation,direct,mediation,,
 30.2901,Maritime Studies.,19-3093;25-1199,history;seamanship-and-boating;archaeology,partial,history,,
 30.3001,Computational Science.,11-9121;15-1251;15-1299;15-2051;15-2099;25-1021;25-1199,computer-science;mathematics;data-science,partial,computer-science,,
 30.3101,Human Computer Interaction.,11-3021;15-1221;15-1255;15-1299;25-1021,ux-design;computer-science;psychology,direct,ux-design,,
@@ -933,7 +933,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.3301,Sustainability Studies.,11-9121;19-1031;19-2041;19-3051;19-3099;19-4042;25-1053;25-1199,environmental-science;conservation-and-natural-resources;sustainability-practices,direct,environmental-science,,
 30.3401,Anthrozoology.,11-9013;11-9121;19-1011;19-3099;25-1199;39-2011;39-2021,animal-science;animal-training-and-care;sociology-and-anthropology,partial,animal-science,,human-animal relations; ladders cover animal side
 30.3501,Climate Science.,11-9121;19-2021;19-3092;25-1051,meteorology;environmental-science;earth-science-and-geology,direct,meteorology,,
-30.3601,Cultural Studies and Comparative Literature.,25-1062;25-1123;25-2031,cultural-studies;literature,direct,literature,,
+30.3601,Cultural Studies and Comparative Literature.,25-1062;25-1123;25-2031,cultural-studies;literature,direct,cultural-studies,,
 30.3701,Design for Human Health.,19-3051;25-1031;27-1025,interior-design;architecture;public-health,partial,interior-design,,
 30.3801,Earth Systems Science.,11-9121;19-2042;19-2043;19-3092;25-1051;25-2031,earth-science-and-geology;environmental-science;geography;oceanography,direct,earth-science-and-geology,,
 30.3901,Economics and Computer Science.,11-3021;11-9199;15-1252;15-2051;19-3011;25-1021;25-1063,computer-science;economics;data-science,direct,computer-science,,
@@ -944,8 +944,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.4401,Geography and Environmental Studies.,11-9121;19-1031;19-2041;19-3092;19-3099;19-4042;25-1053;25-1064,geography;environmental-science;conservation-and-natural-resources,direct,geography,,
 30.4501,History and Language/Literature.,11-9199;19-3093;25-1062;25-1124;25-1125;25-2031;27-3091,history;literature,partial,history,,
 30.4601,History and Political Science.,11-9199;19-3093;19-3094;19-3099;19-4061;25-1065;25-1125,history;civics-and-government,direct,history,,
-30.4701,Linguistics and Anthropology.,11-9199;19-3091;19-3099;25-1061;25-1123;25-1124,linguistics;sociology-and-anthropology,direct,sociology-and-anthropology,,
-30.4801,Linguistics and Computer Science.,15-1252;15-2051;25-1021;25-1123,linguistics;computer-science;artificial-intelligence,direct,computer-science,,
+30.4701,Linguistics and Anthropology.,11-9199;19-3091;19-3099;25-1061;25-1123;25-1124,linguistics;sociology-and-anthropology,direct,linguistics,,
+30.4801,Linguistics and Computer Science.,15-1252;15-2051;25-1021;25-1123,linguistics;computer-science;artificial-intelligence,direct,linguistics,,
 30.4901,Mathematical Economics.,11-9121;15-2021;15-2041;15-2099;19-3011;25-1063,economics;mathematics;statistics,direct,economics,,
 30.5001,Mathematics and Atmospheric/Oceanic Science.,11-9121;15-2021;15-2099;19-2021;25-1022;25-1051,meteorology;oceanography;mathematics,direct,meteorology,,
 30.5101,"Philosophy, Politics, and Economics.",11-9199;19-3011;19-3094;19-3099;25-1063;25-1065;25-1126,economics;philosophy-and-religious-studies;civics-and-government,direct,economics,,
@@ -1112,9 +1112,9 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 40.0602,Geochemistry.,11-9121;19-2042;25-1051;25-1052,earth-science-and-geology;chemistry,direct,earth-science-and-geology,,
 40.0603,Geophysics and Seismology.,11-9121;19-2042;25-1051,earth-science-and-geology;physics,direct,earth-science-and-geology,,
 40.0604,Paleontology.,11-9121;19-2042;25-1051,paleontology;earth-science-and-geology,direct,paleontology,,
-40.0605,Hydrology and Water Resources Science.,11-9121;19-2043;19-4044;25-1051,oceanography;earth-science-and-geology,direct,earth-science-and-geology,,
+40.0605,Hydrology and Water Resources Science.,11-9121;19-2043;19-4044;25-1051,oceanography;earth-science-and-geology,direct,oceanography,,
 40.0606,Geochemistry and Petrology.,11-9121;19-2042;25-1051,earth-science-and-geology,direct,earth-science-and-geology,,
-40.0607,"Oceanography, Chemical and Physical.",11-9121;19-2042;19-2043;25-1051,oceanography;earth-science-and-geology,direct,earth-science-and-geology,,
+40.0607,"Oceanography, Chemical and Physical.",11-9121;19-2042;19-2043;25-1051,oceanography;earth-science-and-geology,direct,oceanography,,
 40.0699,"Geological and Earth Sciences/Geosciences, Other.",11-9121;19-2042;25-1051,earth-science-and-geology,direct,earth-science-and-geology,,
 40.0801,"Physics, General.",11-9121;19-2012;25-1054;25-2031,physics,direct,physics,,
 40.0802,Atomic/Molecular Physics.,11-9121;19-2012;25-1054,physics,direct,physics,,
@@ -1184,7 +1184,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0113,Corrections Administration.,25-1111;33-1011,criminal-justice-and-corrections;law-enforcement;counseling-and-social-work,direct,criminal-justice-and-corrections,,
 43.0114,Law Enforcement Investigation and Interviewing.,25-1111;33-3021;33-3051,law-enforcement,direct,law-enforcement,,
 43.0115,Law Enforcement Record-Keeping and Evidence Management.,11-9199;25-1111;33-1012;33-3021;33-3051;33-9021,law-enforcement,direct,law-enforcement,,
-43.0116,Cyber/Computer Forensics and Counterterrorism.,,digital-forensics;cybersecurity,direct,cybersecurity,,
+43.0116,Cyber/Computer Forensics and Counterterrorism.,,digital-forensics;cybersecurity,direct,digital-forensics,,
 43.0117,Financial Forensics and Fraud Investigation.,,accounting;forensic-science;law-enforcement,partial,accounting,,Fraud examination touches accounting and investigation
 43.0118,Law Enforcement Intelligence Analysis.,,law-enforcement;data-science,direct,law-enforcement,,
 43.0119,Critical Incident Response/Special Police Operations.,11-9161;25-1111;33-1012;33-3051,law-enforcement;emergency-management,direct,law-enforcement,,
@@ -1207,7 +1207,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 43.0399,"Homeland Security, Other.",25-1111;33-1091;33-1099,emergency-management,partial,emergency-management,,Homeland security catch-all; reaches beyond emergency management
 43.0401,"Security Science and Technology, General.",25-1111;33-1012;33-1091;33-1099,security-management;occupational-safety;law-enforcement;emergency-management,direct,security-management,,
 43.0402,Criminalistics and Criminal Science.,19-4092;19-4099;25-1111;33-3021;33-3051,forensic-science,direct,forensic-science,,
-43.0403,Cyber/Computer Forensics and Counterterrorism.,15-1212;15-1299;25-1111;33-3021;33-9021,digital-forensics;cybersecurity,direct,cybersecurity,,
+43.0403,Cyber/Computer Forensics and Counterterrorism.,15-1212;15-1299;25-1111;33-3021;33-9021,digital-forensics;cybersecurity,direct,digital-forensics,,
 43.0404,Cybersecurity Defense Strategy/Policy.,11-9199;25-1111;33-1012;33-1099;55-1017;55-3018,cybersecurity;civics-and-government;military-service,partial,cybersecurity,,Policy and strategy emphasis beyond technical cybersecurity
 43.0405,Financial Forensics and Fraud Investigation.,13-2011;13-2061;25-1111;33-3021;33-9021,accounting;forensic-science;law-enforcement,partial,accounting,,Fraud examination touches accounting and investigation
 43.0406,Forensic Science and Technology.,19-4092;19-4099;25-1111,forensic-science,direct,forensic-science,,
@@ -1417,7 +1417,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 50.0699,"Film/Video and Photographic Arts, Other.",25-1121,filmmaking;photography;animation,partial,filmmaking,,
 50.0701,"Art/Art Studies, General.",25-1121;25-2031;27-1012;27-1013;27-4021,drawing-and-painting;sculpture;art-history,direct,drawing-and-painting,,
 50.0702,"Fine/Studio Arts, General.",25-1121;27-1013;27-1019,drawing-and-painting;illustration,direct,drawing-and-painting,,
-50.0703,"Art History, Criticism and Conservation.",13-2022;25-1121;25-4011;25-4012;25-4013,art-history;museum-curation;historic-preservation,direct,museum-curation,,
+50.0703,"Art History, Criticism and Conservation.",13-2022;25-1121;25-4011;25-4012;25-4013,art-history;museum-curation;historic-preservation,direct,art-history,,
 50.0705,Drawing.,25-1121;27-1012;27-1013;27-1014,drawing-and-painting;illustration,direct,drawing-and-painting,,
 50.0706,Intermedia/Multimedia.,25-1121;27-1011;27-1013;27-1014,animation;drawing-and-painting;sculpture;audio-production,partial,animation,,intermedia spans several arts ladders
 50.0708,Painting.,25-1121;27-1012;27-1013;27-1014,drawing-and-painting;illustration,direct,drawing-and-painting,,
@@ -1741,7 +1741,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 52.0205,Operations Management and Supervision.,11-3013;11-3021;11-3051;11-9021;13-1081;25-1011;49-1011;51-1011,management;supply-chain-and-logistics;project-management;industrial-engineering,direct,management,,
 52.0206,Non-Profit/Public/Organizational Management.,11-1011;11-1021;11-2033;11-9039;11-9111;11-9151;11-9199;13-2099;25-1011,nonprofit-and-community-service;management;public-administration;leadership,direct,nonprofit-and-community-service,,
 52.0207,Customer Service Management.,11-3012;43-1011,retail-and-customer-service;management;customer-service,direct,retail-and-customer-service,,
-52.0208,E-Commerce/Electronic Commerce.,13-1199;41-1011;43-1011,e-commerce;marketing;entrepreneurship,direct,marketing,,
+52.0208,E-Commerce/Electronic Commerce.,13-1199;41-1011;43-1011,e-commerce;marketing;entrepreneurship,direct,e-commerce,,
 52.0209,Transportation/Mobility Management.,11-3071,supply-chain-and-logistics;management,partial,supply-chain-and-logistics,,Transportation systems planning is a distinct body of knowledge
 52.0210,Research and Development Management.,11-9111;11-9121;11-9199;25-1011,management;project-management;scientific-investigation,partial,management,,R&D management blends technology strategy with science
 52.0211,Project Management.,11-9199;13-1082;25-1011,project-management;management;leadership,direct,project-management,,

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (28 Dec 2026)
+
+- Text fix: the note on CS2 no longer says it sits at the same rung as CS 2 on Snowboarding, which moved to 90 there. CS2 stays at 80 here. No can-do changed.
+
 ## 1.0.2 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

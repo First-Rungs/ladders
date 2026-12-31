@@ -3,7 +3,7 @@ name: Heritage Crafts
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: heritage-crafts
 summary: >
   Traditional hand crafts learned from people and carried for communities:
@@ -61,7 +61,9 @@ scope: >
   knitting, weaving, quilting and dyeing go deeper in Fiber Arts; knots,
   lashings and pioneering structures belong to Knots and Lashings and are
   touched here only for light craft frames; museum and archive careers belong
-  to Museum Curation and Conservation and Archives and Records. Basketry,
+  to Museum Curation and Conservation and Archives and Records; the study of
+  the communities and cultures that carry these crafts, without making them,
+  belongs to Cultural Studies. Basketry,
   Leathercraft and Wood Carving are skill ladders that count toward this one,
   and Quilting and Calligraphy and Lettering list it as a parent.
   Beyond 100 (a note, not a rung): a National Heritage Fellowship from the
@@ -76,7 +78,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: []
+  feeds: [cultural-studies]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

@@ -1,5 +1,9 @@
 # Changelog — Marketing
 
+## 1.0.3 (29 Dec 2026)
+
+- Scope names the new E-commerce field ladder (`e-commerce`) as the home of running an online store as a business, and `feeds` lists it. No can-do changed.
+
 ## 1.0.2 (19 Dec 2026)
 
 - Dead link replaced: DePaul University no longer lists its MS in Marketing; its MS in Marketing Analysis is now the worked example, and the note and source line follow its outcomes and courses. No placement changed. No can-do changed.

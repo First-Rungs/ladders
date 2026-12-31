@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (29 Dec 2026)
+- Scope names the new E-commerce field ladder (`e-commerce`) as the home of running an online store as a business, and `feeds` lists it. No can-do changed.
+
 ## 1.0.1 (19 Dec 2026)
 - Dead link replaced: Girl Scouts of the USA's page on the five skills of the Cookie Program, which is gone, is replaced by its guide for volunteers, which names the same five skills. On rung 10 it is now listed as an article. No can-do changed.
 

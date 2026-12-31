@@ -1,5 +1,8 @@
 # Changelog — Entrepreneurship
 
+## 1.0.4 — 29 Dec 2026
+- Scope names E-commerce among the whole fields that are their own ladders, and `feeds` lists the new E-commerce field ladder (`e-commerce`). No can-do changed.
+
 ## 1.0.3 — 28 Dec 2026
 - Credential mapping: Kauffman FastTrac moves from rung 60 to 50, because it ends with a tested plan. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
 

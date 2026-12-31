@@ -3,7 +3,7 @@ name: Parenting
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: parenting
 summary: >
   Raising children well, in every family form: from being gentle with a baby
@@ -148,6 +148,11 @@ credential_crosswalk:
     rung: 80
     url: https://www.ncfr.org/cfle-certification/frequently-asked-questions
     note: About this rung for the content can-do (a bachelor's degree and a passed exam or an approved program, before the work experience for full status). Proposal until the issuer or a maintainer confirms.
+  - credential: Teacher of parent and family education license (Minnesota)
+    issuer: Minnesota Professional Educator Licensing and Standards Board
+    rung: 80
+    url: https://www.revisor.mn.gov/rules/8710.3100/
+    note: "About this rung, being ready to lead parent groups (standards in families, parent-child relationships, child development and adult learning, with supervised practice); rung 100 also asks for training other facilitators and for master's depth. Only Minnesota licenses parent educators this way. Proposal until a maintainer confirms."
   - credential: Certified Family Life Educator (CFLE), full
     issuer: National Council on Family Relations
     rung: 90
@@ -168,11 +173,6 @@ credential_crosswalk:
     rung: 100
     url: https://fsos.umn.edu/academics/parent-ed/family-ed-license
     note: About this rung on completion together with experience training other facilitators; any comparable master's in family education, family science or human development fits. Proposal until a maintainer confirms.
-  - credential: Teacher of parent and family education license (Minnesota)
-    issuer: Minnesota Professional Educator Licensing and Standards Board
-    rung: 100
-    url: https://www.revisor.mn.gov/rules/8710.3100/
-    note: About this rung for knowledge depth (standards in families, parent-child relationships, child development and adult learning, with supervised practice); only Minnesota licenses parent educators this way. Proposal until a maintainer confirms.
 sources:
   - title: Certified Family Life Educator, frequently asked questions
     publisher: National Council on Family Relations
@@ -265,7 +265,7 @@ sources:
   - title: Minnesota Rules 8710.3100, Teachers of parent and family education
     publisher: Minnesota Office of the Revisor of Statutes
     url: https://www.revisor.mn.gov/rules/8710.3100/
-    used_for: rungs 90 and 100 (standards in families, parent-child relationships, child development and adult learning; supervised clinical hours)
+    used_for: rungs 80 to 100 (standards in families, parent-child relationships, child development and adult learning; supervised clinical hours)
   - title: Babysitting Basics (online)
     publisher: American Red Cross
     url: https://www.redcross.org/take-a-class/babysitting/babysitting-child-care-preparation/babysitting-basics

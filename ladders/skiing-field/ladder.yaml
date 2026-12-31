@@ -3,7 +3,7 @@ name: Alpine Skiing
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: skiing
 summary: >
   Alpine skiing from a first day on snow to a master skier and instructor:
@@ -116,7 +116,7 @@ credential_crosswalk:
     issuer: PSIA-AASI
     rung: 80
     url: https://psia-i.org/certification/childrens/
-    note: About this rung, the same rung as CS 2 on the Snowboarding field ladder; needs Level 2 or higher and CS1. Proposal until a maintainer confirms.
+    note: About this rung; needs Level 2 or higher and CS1. Proposal until a maintainer confirms.
   - credential: Outdoor Emergency Care (OEC)
     issuer: National Ski Patrol
     rung: 80

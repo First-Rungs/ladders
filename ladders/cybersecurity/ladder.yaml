@@ -3,7 +3,7 @@ name: Cybersecurity
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: cybersecurity
 summary: >
   Protecting systems, networks and data from people who would misuse them,
@@ -61,7 +61,10 @@ scope: >
   themselves belongs to the Artificial Intelligence ladder (its rung 80 shares
   this ladder's rule for testing others' systems); personal online safety
   habits are also the Cyber Hygiene skill ladder, which counts toward this
-  ladder's lower rungs. The ladder describes capability as outcomes; it never
+  ladder's lower rungs; examining digital evidence so that a court or an
+  organization can rely on it, from preserving and imaging devices to
+  expert testimony, belongs to the Digital Forensics ladder, which shares
+  memory, network and malware analysis with this one. The ladder describes capability as outcomes; it never
   teaches attack techniques, and all practice of finding weaknesses stays on
   practice ranges, competitions and systems the learner owns or has written
   permission to test.
@@ -77,7 +80,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [software-development, it-and-networking]
-  feeds: [artificial-intelligence]
+  feeds: [artificial-intelligence, digital-forensics]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

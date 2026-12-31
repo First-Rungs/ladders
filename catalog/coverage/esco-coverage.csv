@@ -127,7 +127,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 099c6bb0-22d3-4c5d-8bf5-70910af381ef,hairdresser,covered,cosmetology,direct,,,
 09a40a9a-2b60-422c-abe4-96d829bc27df,art restorer,covered,museum-curation;drawing-and-painting,direct,,,
 09a9a956-db70-436f-8398-d85a17f6cdfe,presenter,covered,broadcasting-and-podcasting;public-speaking,direct,,,
-09c2b506-cefa-4ba3-b868-a9c2bc4fc6f1,golf instructor,planned,,none,golf,,
+09c2b506-cefa-4ba3-b868-a9c2bc4fc6f1,golf instructor,covered,golf;coaching,partial,,,playing standard on Golf (first job as an assistant golf professional at 60); teaching method belongs to Coaching
 09e070ce-0afe-40bb-be90-530e5d42cdbd,domestic energy assessor,covered,energy-systems;civil-engineering,direct,,,
 0a3c2d5b-e1f9-4200-9288-62bf3fed3310,membership administrator,covered,office-administration,direct,,,
 0a5001af-ce4b-4787-92e8-62af70089e53,hand lasting operator,covered,leather-and-footwear,direct,,,
@@ -158,7 +158,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0c328e98-6e4e-4e96-b99c-56851e666ad0,cable jointer,covered,power-line-work;electrical-trade,direct,,,underground cable splicing and terminations
 0c3672ed-450b-4fcd-a3d0-579a10004486,horse riding instructor,covered,equestrian,direct,,,
 0c408028-c48f-4df8-ba5d-c3d3be15f5a2,car and van delivery driver,covered,ground-transportation-operations,direct,,,
-0c448a27-10ec-43ba-b880-d9938bade424,digital forensics expert,planned,cybersecurity,partial,digital-forensics,,
+0c448a27-10ec-43ba-b880-d9938bade424,digital forensics expert,covered,digital-forensics,direct,,,examiner casework at 80; expert testimony at 90 and 100
 0c7c9606-fde3-4658-8136-8fe0c9b8bd09,medical device engineer,covered,biomedical-engineering,direct,,,
 0c849f7b-fa3b-4faf-8501-0e50cd200ba1,telecommunication equipment shop manager,covered,retail-and-customer-service;sales,direct,,,
 0cbfa809-2d71-44e5-b736-c4da3c8fe09d,import export manager in agricultural machinery and equipment,covered,supply-chain-and-logistics,direct,,,
@@ -808,7 +808,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 3fa9a480-ceb3-4c2a-8a91-0508e1bb6ba5,footwear CAD patternmaker,covered,leather-and-footwear;cad-and-drafting,partial,,,
 3ff2fdf4-af54-4517-873d-73e9353f112e,"computer games, multimedia and software specialised seller",covered,sales,direct,,,
 40260ee8-c94a-4dc8-a562-f9fbc2fe13b1,sewerage maintenance technician,covered,water-and-wastewater-treatment;civil-engineering;plumbing,direct,,,
-403be630-8d1e-43b7-9f07-098aca5bb689,mediator,planned,debate-and-rhetoric,partial,mediation,,
+403be630-8d1e-43b7-9f07-098aca5bb689,mediator,covered,mediation,direct,,,co-mediation under supervision at 70; sole mediation for a court roster or program and first job at 80; complex multiparty mediation at 100
 404a50e9-61ce-448d-a695-bbfc697a0727,government minister,covered,public-administration;civics-and-government;debate-and-rhetoric;leadership,partial,,,
 40517ed4-2769-4283-a15b-4b0d939bd2d3,production supervisor,covered,manufacturing-technology;leadership,direct,,,
 40b77b1b-6f9c-4d25-8b08-8b3cb0aaf7e7,explosives engineer,covered,mining-engineering;chemistry,partial,,,blast design; explosives handling stays with certified blasters
@@ -890,7 +890,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 480d2853-db07-43d4-847f-7ffdd8d368f5,photojournalist,covered,photography,direct,,,
 48318e0f-b54b-4654-b296-47c8e544da23,edge bander operator,covered,wood-products-manufacturing;cabinetmaking-and-furniture,direct,,,
 484ca14a-8e11-4ae1-ba9c-901cd86df56b,wholesale merchant in pharmaceutical goods,covered,sales,direct,,,trading and merchandising
-4874fa37-0cd1-4a68-aed8-a838851f242d,language engineer,planned,artificial-intelligence;computer-science,partial,linguistics,,
+4874fa37-0cd1-4a68-aed8-a838851f242d,language engineer,covered,linguistics;artificial-intelligence;computer-science,partial,,,"language data, annotation and evaluating language technology across languages at rungs 80 and 90; building and training models belongs to Artificial Intelligence"
 4887c8a5-35d3-44c3-be69-346027e485f0,hospitality entertainment manager,covered,hospitality-management;culinary-arts,direct,,,
 489b9a38-89a2-425c-95b9-79cec66379e1,pedicurist,covered,esthetics-and-nail-technology;cosmetology,direct,,,
 48b336d2-7ffb-49a3-a010-444b68ddd12d,halal butcher,covered,butchery,direct,,,
@@ -906,7 +906,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 497a65bf-04e5-48ed-939e-2a68419f8144,oenologist,covered,fermentation-and-brewing;food-science,direct,,,
 499f80e3-860c-48ef-8286-be929a93e254,sommelier,covered,food-and-beverage-service,direct,,,
 49b21ca8-04be-4912-a2f7-0170550e18fa,bindery operator,covered,printing-and-bookbinding,direct,,,
-49c3db8c-c586-42d1-9726-f65d8303c0b1,lexicographer,planned,writing,partial,linguistics,,
+49c3db8c-c586-42d1-9726-f65d8303c0b1,lexicographer,covered,linguistics;writing,direct,,,dictionary entries from corpus evidence at rungs 30 and 80; junior lexicographer is a first job at 80
 49ca9fe4-4513-4657-b27f-eaad11e6158a,lottery manager,covered,gaming-and-recreation-operations,direct,,,
 49e28648-4fa8-4b36-ac4d-781c108547bf,freight transport dispatcher,covered,supply-chain-and-logistics,direct,,,
 49e4e358-8ba3-4a05-8ef9-abb73156f5f7,chiropractor,covered,complementary-and-integrative-health;medicine,direct,,,
@@ -936,7 +936,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4b6b09e6-e1f6-46d8-b16a-d3522c367983,cylindrical grinder operator,covered,machining,direct,,,
 4b709f9e-6112-4d58-81b0-2d6e6a69d61b,food technologist,covered,food-science,direct,,,
 4b72d306-9781-434d-8522-1fcaf892cdce,non-vessel operating common carrier,covered,supply-chain-and-logistics,direct,,,
-4b759f0e-8fec-4cf5-80d4-d112a9fd4e51,oceanographer,planned,earth-science-and-geology;marine-biology,partial,oceanography,,
+4b759f0e-8fec-4cf5-80d4-d112a9fd4e51,oceanographer,covered,oceanography;marine-biology;earth-science-and-geology,direct,,,research cruise watches and first job as an oceanographic research technician at 70; bachelor's with thesis at 80; research master's and led science at sea at 100
 4b8dced3-ac9e-445d-8787-e07daf52e295,leather laboratory technician,covered,leather-and-footwear;chemistry,partial,,,tanning and leather testing in leather-and-footwear
 4bc4170d-f4df-44e4-a3be-394242ae3017,securities trader,covered,finance-and-investing,direct,,,
 4bdc4e52-1c9c-4d80-898a-18522d905fee,youth offending team worker,covered,counseling-and-social-work;psychology,direct,,,
@@ -1020,7 +1020,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51cd3a7a-eae6-4dc6-9f24-179d7ec6d230,logistics analyst,covered,supply-chain-and-logistics;data-science,direct,,,
 51ec004e-aec8-4f89-b114-952bcc56b0b0,vlogger,covered,digital-content-creation;filmmaking,direct,,,
 521bbfd5-c179-46e3-879b-e74bd6db367c,audiology technician,covered,optometry-and-vision-care,direct,,,Hearing care sits beside speech-language pathology
-52207284-2681-40d3-a317-ec81ca1b3e41,landscape architect,planned,horticulture-and-gardening;architecture,partial,landscape-architecture,,
+52207284-2681-40d3-a317-ec81ca1b3e41,landscape architect,covered,landscape-architecture,direct,,,licensed or chartered practice at 80; leading complex projects at 90 and 100
 522c55ca-ee4a-407d-9fc6-f810c5266523,airline transport pilot,covered,aviation-piloting,direct,,,
 523ab5a0-5e72-418d-9d61-a6126a446123,commercial pilot,covered,aviation-piloting,direct,,,
 526ba8e1-fc71-4657-8d27-52f03e8ca81d,child care coordinator,covered,management;early-childhood-and-childcare;leadership,direct,,,
@@ -1055,7 +1055,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 54cba39a-5bb8-4e4c-89cd-d6097d3c6c3a,advertising assistant,covered,marketing,direct,,,
 54ffd31f-ed90-4af4-b877-cd246351ad39,prepress technician,covered,printing-and-bookbinding;graphic-design,direct,,,
 55076d82-52a7-47eb-b882-f12322c42ecd,textile chemist,covered,chemistry,direct,,,
-55167849-82cf-484e-b818-fa702a4e69e9,hydrologist,planned,earth-science-and-geology;environmental-science,partial,oceanography,,
+55167849-82cf-484e-b818-fa702a4e69e9,hydrologist,covered,oceanography;earth-science-and-geology;environmental-science,direct,,,first job as a hydrologic technician at 70; bachelor's and Hydrologist-in-Training at 80; research master's at 100; Professional Hydrologist beyond 100
 551a6797-3ca9-41fc-9dca-9a982a8fd8a6,robotics engineer,covered,robotics,direct,,,
 5520bfd0-49d3-47e5-abe0-d72354711bc0,cacao beans cleaner,covered,food-processing;food-science,direct,,,
 555235ce-8c45-409b-a6c9-83e69c2d2bce,military engineer,covered,military-service;leadership,partial,,,
@@ -1099,7 +1099,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 57d1be2e-c476-43fb-b014-fa58602cac95,dismantling supervisor,covered,construction-management;occupational-safety;project-management,direct,,,
 57e87533-e523-4ee5-bf21-94a39fcc279b,health safety and environmental manager,covered,occupational-safety,direct,,,
 580c98d4-fb97-4597-864c-54140f058f1b,call centre quality auditor,covered,office-administration,direct,,,
-586fe133-1987-41f4-b89a-f39d4bc58e1e,eBusiness manager,planned,web-development;sales,partial,e-commerce,,
+586fe133-1987-41f4-b89a-f39d4bc58e1e,eBusiness manager,covered,e-commerce,direct,,,channel management at 80; leading e-commerce at 90; commerce strategy at 100
 589efb6c-9080-40b2-ab6a-144955675967,verger,covered,religious-ministry,direct,,,
 58c30193-d29f-4d22-8bf0-fd87346b91dd,installation engineer,covered,industrial-maintenance;mechanical-engineering,direct,,,
 58db35e3-fe1f-44d2-8a9e-ab652fc1cec2,wholesale merchant in meat and meat products,covered,sales,direct,,,trading and merchandising
@@ -1276,7 +1276,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6648103b-6984-4880-b8c3-eacb9b0d2bc9,"wholesale merchant in furniture, carpets and lighting equipment",covered,sales,direct,,,trading and merchandising
 664f7498-8e4b-48f8-9fe2-436a692f1204,floor and wall coverings shop manager,covered,retail-and-customer-service;sales,direct,,,
 665266cb-50dd-44a5-a920-ab04c67e251a,pastoral worker,covered,religious-ministry,direct,,,
-66527cdc-b7a5-4996-9448-7e327b68d08d,art studies lecturer,planned,drawing-and-painting,partial,art-history,,
+66527cdc-b7a5-4996-9448-7e327b68d08d,art studies lecturer,covered,art-history;drawing-and-painting,partial,,,"master's depth in art history at 100 and studio art in drawing-and-painting; college teaching is beyond 100"
 66542dd6-05a6-4d9e-97ff-3f4858c31ff9,photographer,covered,photography,direct,,,
 6656337f-67eb-4f48-b1e4-ecccdfa44dd2,automotive electrician,covered,automotive-technology,direct,,,
 6662e56e-bc3d-4d9b-bed2-79d510d7c4ff,wedding planner,covered,event-planning,direct,,,celebrations and weddings for clients from rung 60
@@ -1783,7 +1783,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8f9b20ff-86b3-478c-8054-73a220973d6f,automated cable vehicle controller,covered,rail-operations,direct,,,
 8fc3d559-d61c-418c-ad4a-bf4c6b2909e3,crowd controller,covered,security-management,direct,,,
 8fdce434-caaa-42c7-a77c-7ba8d1cbc4be,electrolytic cell maker,covered,manufacturing-technology;chemistry,direct,,,
-903dc1bf-2da8-477d-83b2-687d360cf1da,intercultural communication consultant,planned,,none,cultural-studies,,
+903dc1bf-2da8-477d-83b2-687d360cf1da,intercultural communication consultant,covered,cultural-studies,partial,,,advising organizations on working across cultures at rungs 80 and 90; the consulting business itself is not covered
 90569478-805c-4d14-a1ba-e9c9c4ac2818,victim support officer,covered,counseling-and-social-work;psychology,direct,,,
 90a73720-642d-4f45-88e7-8f593a5e0df2,transport technology vocational teacher,covered,automotive-technology;teaching,direct,,,
 90f75f67-495d-49fa-ab57-2f320e251d7e,cook,covered,culinary-arts,direct,,,
@@ -2008,7 +2008,7 @@ a36c14e6-ed96-467d-8390-6f9cf47ac350,history lecturer,covered,history,direct,,,
 a377fafb-7e6e-4925-bc64-8099b58aafb8,drainage engineer,covered,civil-engineering,direct,,,
 a3ef0728-7540-4676-ad18-cf0a7913b3ce,customs and excise officer,covered,law-enforcement,direct,,,border and customs control
 a41acf2b-fb87-496f-aec3-7c5fdc5e9211,industrial waste inspector,covered,waste-and-hazardous-materials;environmental-science,direct,,,compliance inspection field
-a424aa0f-b3f1-41fb-901f-85e05fed83ed,landscape designer,planned,horticulture-and-gardening,partial,landscape-architecture,,
+a424aa0f-b3f1-41fb-901f-85e05fed83ed,landscape designer,covered,landscape-architecture;landscaping,direct,,,first design job at 60; supervised project work at 70
 a429e4fe-22c6-4cb5-89ef-ca4d5b4d0363,aircraft de-icer installer,covered,aviation-maintenance;aerospace-engineering,direct,,,
 a44a1dc5-be08-4840-8bd5-770c4ac1ca6d,ICT security technician,covered,cybersecurity;it-and-networking,direct,,,
 a464015d-a622-44aa-a4fe-bf01e412e120,vessel assembly inspector,covered,shipbuilding-and-ship-repair,direct,,,
@@ -2077,7 +2077,7 @@ a9a41b21-8dd4-476f-96c7-85733fa63d3b,migrant social worker,covered,counseling-an
 a9b20949-897b-481f-8642-d1f69263baff,industrial maintenance supervisor,covered,industrial-maintenance;mechanical-engineering;electrical-trade,direct,,,
 a9bcc9e0-5be7-47a0-818b-acad10fe90d9,physics technician,covered,physics,direct,,,
 a9c30651-ccbc-4a80-900c-7880615cdf6e,instructional designer,covered,education-administration;teaching,direct,,,
-a9c7a04d-807a-41b5-b441-87c73c73c9c5,linguist,planned,,none,linguistics,,
+a9c7a04d-807a-41b5-b441-87c73c73c9c5,linguist,covered,linguistics,direct,,,first job at 80 (bachelor's with thesis); original analysis of a language at master's depth at 100
 aa0fd823-2f45-41c8-a3c6-97d97885e455,water-based aquaculture worker,covered,fisheries-and-aquaculture;fishing-and-angling,direct,,,
 aa3780b7-3b06-40ae-8764-293fec6819d2,drill press operator,covered,machining,direct,,,
 aa50ae49-1e40-4ba9-959f-22a11ff172b4,recording studio technician,covered,audio-production,direct,,,
@@ -2418,7 +2418,7 @@ c4d6d07a-ae90-40ce-bc5a-c952805a9bf3,audiologist,covered,optometry-and-vision-ca
 c52129d9-4656-4ce8-ba13-8a72a51d5400,product development engineering drafter,covered,cad-and-drafting;industrial-design,direct,,,
 c530b0ee-46f8-40fb-818c-d9b44b891cb9,banking products manager,covered,finance-and-investing;accounting,direct,,,
 c5328083-eda0-4ca8-b9cb-99a46e73a9bc,botanicals specialist,covered,botany-and-plant-science,direct,,,
-c549f0de-c415-428e-865c-973bcd224b39,linguistics lecturer,planned,teaching,partial,linguistics,,
+c549f0de-c415-428e-865c-973bcd224b39,linguistics lecturer,covered,linguistics;teaching,partial,,,college teaching is beyond 100 (graduate study); master's depth at 100
 c56295bb-ef33-4ccd-a929-59e3dd73f876,vineyard cellar master,covered,fermentation-and-brewing;food-science,direct,,,
 c56bb750-db0b-487b-89f4-82dee6dcab09,covid tester,covered,medical-assisting,direct,,,
 c5902c47-0c2e-45aa-94dd-951ad641449c,foundry moulder,covered,metal-production,direct,,,

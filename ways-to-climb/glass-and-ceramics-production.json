@@ -321,7 +321,7 @@
     {
      "name": "Inspect",
      "do": [
-      "Tilt each piece under the light",
+      "Have a grown-up check each piece first and put away any that are chipped or cracked, then tilt the others under the light, low over a folded towel",
       "Look at the rim, the middle and the foot",
       "Stick a paper dot beside a bump, bubble or bare spot"
      ]
@@ -405,15 +405,15 @@
     {
      "name": "Trial",
      "do": [
-      "Change one thing, such as more silica for crazing",
-      "Run it beside the standard in the same kiln",
+      "Change one thing, such as more silica for crazing, and have trained lab staff weigh and mix the dry powders under dust extraction in fitted respirators",
+      "Have the kiln operator run it beside the standard in the same kiln",
       "Keep color and gloss samples"
      ]
     },
     {
      "name": "Prove",
      "do": [
-      "Run the autoclave or thermal shock test your product standard names",
+      "Have trained lab staff run the autoclave or thermal shock test your product standard names",
       "Watch a full production run",
       "Put the new limit in the glaze room's sheet"
      ]
@@ -439,25 +439,25 @@
     {
      "name": "Break it down",
      "do": [
-      "Watch your two best operators and list steps, key points and reasons",
+      "Watch your two best operators from a spot the shift supervisor says is safe, and list steps, key points and reasons",
       "Find where they differ",
-      "Settle it with a trial"
+      "Settle it with a trial the shift supervisor approves and a qualified operator runs"
      ]
     },
     {
      "name": "Teach",
      "do": [
-      "Show, tell, then have the learner do it silently, then do it while explaining",
-      "Use a real drift or defect",
-      "Stay near and keep quiet at the third try"
+      "Have a qualified operator show and tell, then have the learner do it silently with the operator beside them, then do it while explaining",
+      "Talk through a real drift or defect from past work, away from the machine",
+      "Watch with the shift supervisor from the safe spot and keep quiet at the third try, but call stop at once if anything looks unsafe"
      ]
     },
     {
      "name": "Qualify",
      "do": [
-      "Check five starts across two shifts",
-      "Include one fault they must notice",
-      "Keep the record and set a date to check again"
+      "With the shift supervisor, check five starts across two shifts from the safe spot",
+      "Include one harmless fault, chosen and set up by the shift supervisor, that they must notice",
+      "Have the shift supervisor decide who qualifies, then keep the record and set a date to check again"
      ]
     }
    ],
@@ -644,15 +644,15 @@
     {
      "name": "Prepare",
      "do": [
-      "Sample incoming cullet for ceramics, metal and color",
-      "Adjust redox and fining agents",
+      "With trained plant staff, sample incoming cullet for ceramics, metal and color, away from moving loaders and in cut-resistant gloves, sleeves, eye protection and a dust mask",
+      "Have the furnace engineer adjust redox and fining agents",
       "Estimate the melting energy saved from a published rule and your own furnace data"
      ]
     },
     {
      "name": "Trial",
      "do": [
-      "Step the share up in stages",
+      "Have the furnace engineer step the share up in stages",
       "Wait for the furnace to turn over each time",
       "Watch seed count, stones, color and pull"
      ]
@@ -892,7 +892,7 @@
     {
      "name": "Seed",
      "do": [
-      "Build a set of good, borderline and bad ware with two judges' agreement",
+      "In cut-resistant gloves and eye protection, build a marked and counted set of good, borderline and bad ware with two judges' agreement",
       "Include dark, dirty and rare defects",
       "Hide the answers from the supplier"
      ]
@@ -900,7 +900,7 @@
     {
      "name": "Challenge",
      "do": [
-      "Run the set at line speed each shift",
+      "With the line supervisor, run the set at line speed each shift, and hold all ware from the run until every test piece is back",
       "Work out missed defects and false rejects separately",
       "Repeat after a lens is dirtied and after a job change"
      ]
@@ -909,7 +909,7 @@
      "name": "Decide",
      "do": [
       "Write which defects a person must still check",
-      "Set a daily challenge piece and stop rule",
+      "Set a stop rule and a marked daily challenge piece that the line supervisor checks is back before ware ships",
       "Tell inspectors how their work changes before it does"
      ]
     }
@@ -1174,7 +1174,7 @@
   {
    "id": "fr-glass-and-ceramics-production-100-10",
    "name": "Peer Review for the Field",
-   "summary": "Referee a real or practice paper on glass or ceramic processing and defend your review before other researchers.",
+   "summary": "Referee a published or practice paper on glass or ceramic processing and defend your review before other researchers.",
    "time": "a few weeks",
    "steps": [
     {

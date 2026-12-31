@@ -41,7 +41,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9081.00,Lodging Managers,covered,hospitality-management,direct,,,
 11-9111.00,Medical and Health Services Managers,covered,health-administration,direct,,,
 11-9121.00,Natural Sciences Managers,covered,management;biology;chemistry,direct,,,
-11-9121.01,Clinical Research Coordinators,covered,public-health;biology;nursing,direct,,,study coordination from rung 70; CCRC and CCRP at 90; the science of each trial belongs to medicine and biology
+11-9121.01,Clinical Research Coordinators,covered,public-health;biology;nursing,direct,,,study coordination from rung 70; CCRC and CCRP at 70; the science of each trial belongs to medicine and biology
 11-9121.02,Water Resource Specialists,covered,environmental-engineering;environmental-science;conservation-and-natural-resources,partial,,,"water supply, stormwater and watershed planning from rung 60; program and policy work at 90 and 100"
 11-9131.00,Postmasters and Mail Superintendents,covered,postal-and-courier-services,direct,,,
 11-9141.00,"Property, Real Estate, and Community Association Managers",covered,real-estate,direct,,,
@@ -89,7 +89,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13-1199.00,"Business Operations Specialists, All Other",covered,management;project-management,direct,,,
 13-1199.04,Business Continuity Planners,covered,emergency-management;project-management,direct,,,
 13-1199.05,Sustainability Specialists,covered,environmental-science,direct,,,
-13-1199.06,Online Merchants,planned,sales;entrepreneurship;web-development,partial,e-commerce,,
+13-1199.06,Online Merchants,covered,e-commerce;sales;entrepreneurship,direct,,,"first job at 70 (e-commerce coordinator, e-commerce assistant or online marketplace specialist, bachelor's); channel management at 80; master's at 100"
 13-1199.07,Security Management Specialists,covered,security-management;cybersecurity;occupational-safety,direct,,,
 13-2011.00,Accountants and Auditors,covered,accounting,direct,,,
 13-2022.00,Appraisers of Personal and Business Property,covered,real-estate;finance-and-investing,partial,,,
@@ -132,7 +132,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15-1299.03,Document Management Specialists,covered,archives-and-records;it-and-networking,direct,,,Document management systems; records field
 15-1299.04,Penetration Testers,covered,cybersecurity,direct,,,
 15-1299.05,Information Security Engineers,covered,cybersecurity;software-development;it-and-networking,direct,,,
-15-1299.06,Digital Forensics Analysts,planned,cybersecurity;it-and-networking,partial,digital-forensics,,
+15-1299.06,Digital Forensics Analysts,covered,digital-forensics;cybersecurity,direct,,,"first job at 70 (digital forensics technician or junior examiner, GCFE); examiner casework, GCFA, CFCE and CCE at 80; master's at 100"
 15-1299.07,Blockchain Engineers,covered,software-development;computer-science;cybersecurity,direct,,,
 15-1299.08,Computer Systems Engineers/Architects,covered,software-development;it-and-networking;computer-science,direct,,,
 15-1299.09,Information Technology Project Managers,covered,project-management;software-development,direct,,,
@@ -147,7 +147,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15-2099.00,"Mathematical Science Occupations, All Other",covered,mathematics;data-science,direct,,,
 15-2099.01,Bioinformatics Technicians,covered,bioinformatics;biology,direct,,,
 17-1011.00,"Architects, Except Landscape and Naval",covered,architecture;cad-and-drafting,direct,,,
-17-1012.00,Landscape Architects,planned,horticulture-and-gardening;architecture,partial,landscape-architecture,,
+17-1012.00,Landscape Architects,covered,landscape-architecture;landscaping;architecture,direct,,,"first job at 60 (landscape designer or junior landscape architect, accredited bachelor's); license after the L.A.R.E. at 80; master's at 100"
 17-1021.00,Cartographers and Photogrammetrists,covered,gis-and-mapping;geography,direct,,,"map compilation, photogrammetry and cartographic design from rung 70"
 17-1022.00,Surveyors,covered,surveying;civil-engineering,direct,,,
 17-1022.01,Geodetic Surveyors,covered,surveying,direct,,,geodesy and control networks at rungs 70 to 100
@@ -232,8 +232,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-2041.01,Climate Change Policy Analysts,covered,public-administration;environmental-science;economics,partial,,,Climate policy analysis
 19-2041.02,Environmental Restoration Planners,covered,environmental-science;conservation-and-natural-resources,direct,,,
 19-2041.03,Industrial Ecologists,covered,environmental-science,direct,,,
-19-2042.00,"Geoscientists, Except Hydrologists and Geographers",covered,earth-science-and-geology,direct,,,
-19-2043.00,Hydrologists,covered,earth-science-and-geology;environmental-science,direct,,,
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",covered,earth-science-and-geology;oceanography,direct,,,
+19-2043.00,Hydrologists,covered,oceanography;earth-science-and-geology;environmental-science,direct,,,"bachelor's and Hydrologist-in-Training at 80 (oceanography); research master's at 100"
 19-2099.00,"Physical Scientists, All Other",covered,physics;earth-science-and-geology;chemistry,direct,,,
 19-2099.01,Remote Sensing Scientists and Technologists,covered,gis-and-mapping;earth-science-and-geology;data-science,direct,,,image processing and classification from rung 70; research methods at 90 and 100
 19-3011.00,Economists,covered,economics,direct,,,
@@ -260,7 +260,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4031.00,Chemical Technicians,covered,chemistry;chemical-engineering,direct,,,chemical engineering technician path on chemical-engineering from rung 60 (RAPIDS 0969 completion at 70)
 19-4042.00,"Environmental Science and Protection Technicians, Including Health",covered,environmental-science,direct,,,
 19-4043.00,"Geological Technicians, Except Hydrologic Technicians",covered,earth-science-and-geology,direct,,,
-19-4044.00,Hydrologic Technicians,covered,earth-science-and-geology;environmental-science,direct,,,
+19-4044.00,Hydrologic Technicians,covered,oceanography;earth-science-and-geology;environmental-science,direct,,,first job at 70 (oceanography)
 19-4051.00,Nuclear Technicians,covered,nuclear-engineering;physics,direct,,,first job at rung 60 with a nuclear technology associate degree
 19-4051.02,Nuclear Monitoring Technicians,covered,nuclear-engineering;occupational-safety;physics,direct,,,radiation protection technician trainee at rung 60; NRRPT at 90
 19-4061.00,Social Science Research Assistants,covered,sociology-and-anthropology;psychology;data-science,direct,,,first job at rung 80
@@ -292,7 +292,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 23-1011.00,Lawyers,covered,law;debate-and-rhetoric,direct,,,Law master level needs licensed practice
 23-1012.00,Judicial Law Clerks,covered,law,direct,,,
 23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers",covered,law;civics-and-government,direct,,,
-23-1022.00,"Arbitrators, Mediators, and Conciliators",planned,debate-and-rhetoric,partial,mediation,,
+23-1022.00,"Arbitrators, Mediators, and Conciliators",covered,mediation;debate-and-rhetoric,direct,,,"first job at 80 (case coordinator or staff mediator, court roster certification); master's depth and complex mediation at 100; serving as an arbitrator is beyond 100"
 23-1023.00,"Judges, Magistrate Judges, and Magistrates",covered,law;civics-and-government,direct,,,
 23-2011.00,Paralegals and Legal Assistants,covered,law,direct,,,
 23-2093.00,"Title Examiners, Abstractors, and Searchers",covered,law;archives-and-records,direct,,,Property records search
@@ -310,7 +310,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-1053.00,"Environmental Science Teachers, Postsecondary",covered,environmental-science,direct,,,
 25-1054.00,"Physics Teachers, Postsecondary",covered,physics;astronomy,direct,,,
 25-1061.00,"Anthropology and Archeology Teachers, Postsecondary",covered,sociology-and-anthropology;archaeology,direct,,,
-25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",planned,,none,cultural-studies,,
+25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",covered,cultural-studies;sociology-and-anthropology,direct,,,college teaching is beyond 100 (Job Zone Five); master's depth at 100; first job at 80 in cultural programs or research
 25-1063.00,"Economics Teachers, Postsecondary",covered,economics,direct,,,
 25-1064.00,"Geography Teachers, Postsecondary",covered,geography,direct,,,
 25-1065.00,"Political Science Teachers, Postsecondary",covered,civics-and-government,direct,,,
@@ -324,7 +324,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-1111.00,"Criminal Justice and Law Enforcement Teachers, Postsecondary",covered,criminal-justice-and-corrections;law-enforcement,direct,,,
 25-1112.00,"Law Teachers, Postsecondary",covered,law,direct,,,
 25-1113.00,"Social Work Teachers, Postsecondary",covered,counseling-and-social-work;psychology,partial,,,
-25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",covered,drawing-and-painting;theater-acting;music-performance,direct,,,
+25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",covered,drawing-and-painting;art-history;theater-acting;music-performance,direct,,,
 25-1122.00,"Communications Teachers, Postsecondary",covered,journalism;public-speaking;broadcasting-and-podcasting,direct,,,
 25-1123.00,"English Language and Literature Teachers, Postsecondary",covered,literature;writing,direct,,,
 25-1124.00,"Foreign Language and Literature Teachers, Postsecondary",covered,spanish;french;mandarin-chinese,direct,,,
@@ -354,7 +354,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-3041.00,Tutors,covered,teaching,direct,,,
 25-3099.00,"Teachers and Instructors, All Other",covered,teaching,direct,,,Subject depends on field taught
 25-4011.00,Archivists,covered,archives-and-records;history,direct,,,
-25-4012.00,Curators,covered,museum-curation,direct,,,
+25-4012.00,Curators,covered,museum-curation;art-history,direct,,,art museum curators: research and interpretation in art-history (curatorial assistant at 80; curator at 100 and beyond)
 25-4013.00,Museum Technicians and Conservators,covered,museum-curation,direct,,,
 25-4022.00,Librarians and Media Collections Specialists,covered,library-science,direct,,,
 25-4031.00,Library Technicians,covered,library-science,direct,,,

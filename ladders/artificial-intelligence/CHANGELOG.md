@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (29 Dec 2026)
+
+- Scope: names the new Linguistics field ladder, which owns the study of language and the linguistic side of language technology (annotation, language data, evaluation across languages); building and training language models stays here. No can-do changed.
+
 ## 1.0.2 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

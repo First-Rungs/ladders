@@ -38,9 +38,6 @@ credentials:
   - credential: Collections merit badge
     issuer: Scouting America
     url: 'https://www.scouting.org/merit-badges/collections/'
-  - credential: Coin Collecting merit badge
-    issuer: Scouting America
-    url: 'https://www.scouting.org/merit-badges/coin-collecting/'
   - credential: Stamp Collecting merit badge
     issuer: Scouting America
     url: 'https://www.scouting.org/merit-badges/stamp-collecting/'
@@ -74,7 +71,7 @@ The learner shows the collection to the public in a small exhibit with clear lab
 The learner borrows a display case at the public library for a month and shows "Coins of Wartime": steel cents, silver nickels and a ration token, in three sections with a short label each. A grandparent lends two coins, credited on the labels and returned in their holders. At a coin club swap, with a parent beside them, the learner trades duplicates for a coin they need after both agree on catalogue values. They pass on an online "Roman coin" with no history at a very low price, and explain to a younger club member how to read a mint mark.
 
 ## Evidence
-Photos of the exhibit with its labels, the learner's trade notes with a parent's agreement, and a mentor's observation of the learner teaching a younger collector (mentor-attested). A completed Collections, Coin Collecting or Stamp Collecting merit badge is good supporting evidence.
+Photos of the exhibit with its labels, the learner's trade notes with a parent's agreement, and a mentor's observation of the learner teaching a younger collector (mentor-attested). A completed Collections or Stamp Collecting merit badge is good supporting evidence.
 
 ## Not yet
 A display with no idea behind it or labels only the learner understands; borrowed items returned late or damaged, or lenders not named; trades online without a parent knowing; buys because a price looks too good; treats the collection mainly as a way to make money.
@@ -93,7 +90,6 @@ None of these is a Safety Gate. A parent or guardian decides with the learner wh
 
 ## Credentials
 - Collections merit badge (Scouting America), about this rung.
-- Coin Collecting merit badge (Scouting America), about this rung.
 - Stamp Collecting merit badge (Scouting America), about this rung.
 Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement. Museum Curation and Conservation also maps these badges at its rung 30.
 

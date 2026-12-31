@@ -479,13 +479,13 @@
      "do": [
       "Size minimum winter and summer airflow",
       "Estimate static pressure and inlet speed",
-      "Test a fan failure and blocked inlet"
+      "Work out a fan failure and blocked inlet on paper or in the model, never by shutting off a fan or blocking an inlet in a real barn"
      ]
     },
     {
      "name": "Prove",
      "do": [
-      "Compare two smoke or airspeed measurements at pen height with the model",
+      "With the barn's owner beside you and from outside the pen, take two flame-free smoke or airspeed measurements at pen height and compare them with the model",
       "State a safeguard for animals and staff",
       "Have a senior engineer review the redesign"
      ]

@@ -3,7 +3,7 @@ name: Tumbling
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: tumbling
 summary: >
   Floor tumbling in a coached class, from a first forward roll on a mat to a
@@ -50,16 +50,16 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+  - credential: Women's Level 1 or Men's Level 1, floor exercise only
+    issuer: USA Gymnastics
+    rung: 2
+    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
+    note: "About this rung (a cartwheel, rolls and a three-quarter handstand; no walkovers or kickovers). The floor strand of the level the Gymnastics ladder places at rung 10. This ladder does not cover beam, bars, vault or the men's apparatus, so it is the floor part only. A proposal until a maintainer confirms it."
   - credential: Trampoline and Tumbling Development Program, tumbling event, preparatory levels (Levels 1 to 4)
     issuer: USA Gymnastics
     rung: 4
     url: https://usagym.org/tt/development/
     note: USA Gymnastics' Trampoline and Tumbling rules describe Levels 1 to 4 as preparatory levels that take a gymnast from first entering the gym to readiness for age-group competition, with Levels 1 to 7 compulsory. The skill content of each level was not read, so no level is tied to a single rung. A learner who finishes this ladder is likely ready to work in these levels with a coach. Level names are USA Gymnastics' own. A proposal until the issuer or a maintainer confirms it.
-  - credential: Women's Level 1 or Men's Level 1, floor exercise only
-    issuer: USA Gymnastics
-    rung: 4
-    url: https://static.usagym.org/PDFs/Women/development/2526update_uo.pdf
-    note: The floor strand of the level the Gymnastics ladder places at rung 10. This ladder does not cover beam, bars, vault or the men's apparatus, so it is the floor part only. A proposal until a maintainer confirms it.
 sources:
   - title: Trampoline and Tumbling Development Program
     publisher: USA Gymnastics

@@ -3,7 +3,7 @@ name: Audio and Music Production
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: audio-production
 summary: >
   Capturing, shaping and delivering sound: recording, editing, mixing and
@@ -136,6 +136,11 @@ credential_crosswalk:
     rung: 60
     url: https://www.apprenticeship.gov/apprenticeship-job-finder
     note: About this rung for a first-year apprentice, matching first-year apprentices on Carpentry and Electrical Trade. Programs vary by sponsor. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Wwise Fundamentals certification
+    issuer: Audiokinetic
+    rung: 60
+    url: https://www.audiokinetic.com/courses/wwise101
+    note: "About this rung for the game audio strand, where putting sounds into a game is a can-do; earned by passing the exam that ends Audiokinetic's Wwise Fundamentals course. Proposal until the issuer or a maintainer confirms."
   - credential: 'Avid Certified Professional: Pro Tools | Music or Pro Tools | Post'
     issuer: Avid
     rung: 70
@@ -146,11 +151,6 @@ credential_crosswalk:
     rung: 70
     url: https://www.audinate.com/press/audinate-launches-completely-revamped-dante-training-program/
     note: Mapped by name only. Proposal until the issuer or a maintainer confirms.
-  - credential: Wwise Fundamentals certification
-    issuer: Audiokinetic
-    rung: 70
-    url: https://www.audiokinetic.com/courses/wwise101
-    note: Mapped by name only, for the game audio strand; earned by passing the exam that ends Audiokinetic's Wwise Fundamentals course. Proposal until the issuer or a maintainer confirms.
   - credential: Bachelor of Music in Music Technology (for example, NYU Steinhardt), strong graduate
     issuer: Universities and colleges
     rung: 80

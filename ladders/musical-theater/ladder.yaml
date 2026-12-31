@@ -3,7 +3,7 @@ name: Musical Theater
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: musical-theater
 summary: >
   Singing, acting and moving as one: telling a story through a song as a
@@ -82,9 +82,9 @@ external_standard: null
 credential_crosswalk:
   - credential: Trinity College London Musical Theatre, Initial (solo)
     issuer: Trinity College London
-    rung: 4
+    rung: 2
     url: https://www.trinitycollege.com/resource?id=8856
-    note: About the Dancing and Moving While Singing rung. At Initial the candidate sings one song from memory, presents a second song or a movement or dance sequence, and answers set questions in a prepared reflection on the work. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+    note: "About the rung on acting through song. At Initial the candidate sings one song from memory, presents a second song or a movement or dance sequence, and answers set questions in a prepared reflection on the work. It can be passed with no dancing, so it sits below the Dancing and Moving While Singing rung. A proposal until the issuer or a maintainer confirms it. Readiness, not requirement."
   - credential: Trinity College London Musical Theatre, Grade 1 (solo)
     issuer: Trinity College London
     rung: 5
@@ -137,7 +137,7 @@ sources:
   - title: Musical Theatre syllabus specifications for graded exams
     publisher: Trinity College London
     url: https://www.trinitycollege.com/resource?id=8856
-    used_for: the Initial and Grade 1 solo exam parts (songs, a monologue or movement sequence, a prepared reflection) and the pair, group and in-production options, for the rung 4 and 5 credential notes; no syllabus text used
+    used_for: the Initial and Grade 1 solo exam parts (songs, a monologue or movement sequence, a prepared reflection) and the pair, group and in-production options, for the rung 2 and 5 credential notes; no syllabus text used
   - title: Musical Theatre graded exams
     publisher: London Academy of Music and Dramatic Art (LAMDA)
     url: https://www.lamda.ac.uk/lamda-exams/explore-exams/qualifications/musical-theatre/

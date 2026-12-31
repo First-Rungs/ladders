@@ -1,5 +1,8 @@
 # Changelog — Landscape Design Basics
 
+## 1.0.2 — 29 Dec 2026
+- Now also counts toward Landscape Architecture rung 20 (drafted as a field ladder): rungs 1 to 4 meet every can-do of its rungs 0, 10 and 20 (site reading, a measured plan to scale, plant choice, design principles, a planting plan, checking an AI tool's suggestions and working with a client). Rung 5 and the entry prerequisite are unchanged. Scope and `feeds` name the new ladder. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 - Dead links replaced: the Texas 4-H page for Junior Master Gardener in the ways to learn, which is gone, is replaced by the program's own website, jmgkids.us; the SketchUp for Schools link now points to the product's current address at Trimble. No can-do changed.
 

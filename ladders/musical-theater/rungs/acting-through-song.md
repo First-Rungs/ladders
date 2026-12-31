@@ -31,7 +31,10 @@ next:
   - ladder: musical-theater
     rung: learning-a-role
 safety: []
-credentials: []
+credentials:
+  - credential: "Trinity College London Musical Theatre, Initial (solo)"
+    issuer: "Trinity College London"
+    url: https://www.trinitycollege.com/resource?id=8856
 ways_to_learn:
   - kind: book
     title: "Audition (Michael Shurtleff), on finding what a character fights for in a scene or song"
@@ -73,3 +76,7 @@ Sings the notes with a blank face; stands as themselves whatever the role; looks
 ## Safety
 - `musical-theater-2-hands-1`: Character movement stays to walking, standing and gestures: no falls, lifts or play fighting. The adult leading the session clears the space of trip hazards first, as on Theater Acting rung 20.
 - `musical-theater-2-hands-2`: The voice carries through breath and clear words, not force: no shouting or pushing to be heard. Vocal care continues from rung 1.
+
+## Credentials
+- Trinity College London Musical Theatre, Initial (solo) (Trinity College London)
+Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.

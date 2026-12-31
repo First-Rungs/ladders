@@ -541,7 +541,7 @@
     {
      "name": "Set the facts",
      "do": [
-      "Record viewing distance, approach speed, wall color, lighting and mounting height",
+      "Record viewing distance, approach speed, wall color, lighting and mounting height, staying on the ground and out of traffic",
       "Note required tactile and contrast rules"
      ]
     },
@@ -562,7 +562,7 @@
     {
      "name": "Prove",
      "do": [
-      "Tape up a full-size paper mockup",
+      "With the owner's okay, tape up a full-size paper mockup where you can reach from the ground, away from traffic",
       "Have an experienced reviewer sign the corrected proof"
      ]
     }
@@ -901,7 +901,7 @@
     {
      "name": "Inventory",
      "do": [
-      "Number every existing sign with type, power, fixing and message",
+      "With the operator's permission and safety staff beside you, number every sign with its type and message, staying off ladders and tracks, and get power and fixing details from the operator's records",
       "Find which ones people depend on for exits and accessible routes"
      ]
     },
@@ -915,7 +915,7 @@
     {
      "name": "Prototype",
      "do": [
-      "Trial one zone and measure questions at the help desk before and after",
+      "Have the operator's own crew put up the new signs in one trial zone, with every exit sign left in place and working, and measure questions at the help desk before and after",
       "Fix the system before ordering the rest"
      ]
     },
@@ -1052,7 +1052,7 @@
     {
      "name": "Trial",
      "do": [
-      "Seed ten jobs with known errors",
+      "Seed ten practice jobs, never to be built, with known errors",
       "Count how many the checks catch"
      ]
     },
@@ -1114,52 +1114,6 @@
      "ladder": "sign-making",
      "rung": 100,
      "can_dos": [
-      "sign-making-100-hands-3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fr-sign-making-100-10",
-   "name": "Apprentice Leads the Install",
-   "summary": "You bring one apprentice from helper to leading an installation of their own and document the evidence for each step of trust.",
-   "time": "ongoing",
-   "steps": [
-    {
-     "name": "Plan",
-     "do": [
-      "Map the trade's tasks, required training and licenses",
-      "Agree on a written path with dates and pay steps"
-     ]
-    },
-    {
-     "name": "Hand over",
-     "do": [
-      "Move each task through watch, assist, do and teach",
-      "Give a reason in writing when you hold one back"
-     ]
-    },
-    {
-     "name": "Test",
-     "do": [
-      "Have a second qualified lead judge them on survey, briefing, quality, safety and customer handover",
-      "Repeat any part they miss on another job"
-     ]
-    },
-    {
-     "name": "Step back",
-     "do": [
-      "Attend their first led install as an observer only",
-      "Review it together and set what they will teach next"
-     ]
-    }
-   ],
-   "helps": [
-    {
-     "ladder": "sign-making",
-     "rung": 100,
-     "can_dos": [
-      "sign-making-100-heart-1",
       "sign-making-100-hands-3"
      ]
     }
