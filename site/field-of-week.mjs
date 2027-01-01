@@ -3,6 +3,7 @@
 // ranking (site/needs-contributors.mjs), skipping fields featured in the 8 weeks before; tools/field-of-week.mjs adds it.
 // The home page shows the row whose week has started most recently. Apache-2.0.
 import { parseCsv } from './questionnaire.mjs';
+import { inSentence } from './names.mjs';
 
 export const FOW_COLUMNS = ['week_start', 'ladder_id', 'who_we_seek', 'notes'];
 export const FOW_GAP_WEEKS = 8;
@@ -54,7 +55,7 @@ const list = (xs) => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(
 // main ladder it is ({slug, name}); need: its row in the needs ranking (or null when it no longer needs anything).
 export function fowSection({ entry, ladder, skills = [], careers = [], need = null, esc, ui, id = 'field-of-the-week', cls = 'hsec fow' }) {
   const name = esc(ladder.name);
-  const lower = esc(ladder.name.toLowerCase());
+  const lower = esc(inSentence(ladder.name));
   const minutes = Math.max(10, ladder.rungsData.length * 4);
   const state = need ? [need.review ? 'it has not yet had an expert review' : '', need.maintainer ? 'it has no Ladder Maintainer' : ''].filter(Boolean) : [];
   const skillLinks = skills.map((s) => `<a href="${reviewHref(s.id)}">${esc(s.name)}<span class="vh"> (review)</span></a>`);
