@@ -3,7 +3,7 @@ name: Equestrian
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.4
 icon: equestrian
 summary: >
   Caring for, handling, riding and training horses: from staying safe near a
@@ -107,6 +107,11 @@ credential_crosswalk:
     rung: 20
     url: https://4h.unl.edu/horsemanship-advancement
     note: Many states run horsemanship advancement levels (Nebraska runs Levels I to IV, some needed before state show classes). The first level is about rung 20 and the higher levels reach toward 40 to 50; levels vary by state. Proposal until a maintainer confirms.
+  - credential: Horsemanship merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/horsemanship/
+    note: "Safety, breeds, parts of the horse and saddle, grooming, feeding, saddling, and riding set patterns at the walk and trot. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: USPC D-3 certification
     issuer: United States Pony Clubs
     rung: 25

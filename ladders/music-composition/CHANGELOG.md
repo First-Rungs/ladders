@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (31 Dec 2026)
+- Credential added: AP Music Theory exam (College Board) at rung 50. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.1 (28 Dec 2026)
 
 - Credential mapping: ABRSM Music Theory Grade 3 moves from rung 30 to 20, because it tests theory on paper, not composing. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.

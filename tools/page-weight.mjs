@@ -23,7 +23,7 @@ export const LIMITS = {
   'careers/index.html': 110,
   'safety/index.html': 110,
   'contribute/ladders-needing-contributors/index.html': 65,
-  'institutions/index.html': 60,
+  'institutions/index.html': 80, // one row for each of about 850 institutions
 };
 const OWN_CSS = new Set(['app/index.html']);
 // Unlisted reference page that draws every component: no size or inline CSS limit.

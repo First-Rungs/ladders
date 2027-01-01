@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4 — 31 Dec 2026
+- Credential added: Horsemanship merit badge (Scouting America) at rung 20. A proposal until the issuer or a maintainer confirms it. No can-do changed.
+
 ## 1.0.3 — 28 Dec 2026
 - Credential mapping: the USPC A certification moves from rung 80 to 60, because it tests riding and schooling, not coaching advanced riders or running a stable. Still a proposal until the issuer or a maintainer confirms it. No can-do changed.
 

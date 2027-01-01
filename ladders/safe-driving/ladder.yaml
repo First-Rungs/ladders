@@ -3,7 +3,7 @@ name: Safe Driving
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: safe-driving
 summary: >
   Being safe on the road from the first walk to school to the first drives
@@ -60,7 +60,12 @@ related_ladders:
   feeds: [occupational-safety, automotive-maintenance]
 entry_prerequisites: []
 external_standard: null
-credential_crosswalk: []
+credential_crosswalk:
+  - credential: Traffic Safety merit badge
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/merit-badges/traffic-safety/
+    note: "Rules, signs and signals, stopping distance, belts and visibility. It is not driver training. The full requirement text did not load when the page was opened, so check it before confirming. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
 sources:
   - title: Teen Driving
     publisher: U.S. National Highway Traffic Safety Administration

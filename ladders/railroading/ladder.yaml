@@ -3,7 +3,7 @@ name: Railroading
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: railroading
 summary: Understanding railroads and their history, from naming trains and staying safe and legal around tracks, to how signals, switches, crews and timetables make a railroad work, to how railroads changed places and lives, to a substantial model railroad or history project and today's rail careers.
 why_it_matters: Railroads built towns, moved armies and harvests, and still carry much of a country's freight. Learning how they work and what they changed joins engineering, geography and history, and track safety may save the learner's life.
@@ -31,7 +31,12 @@ related_ladders:
   - local-history
 entry_prerequisites: []
 external_standard: null
-credential_crosswalk: []
+credential_crosswalk:
+  - credential: Railroading merit badge
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/merit-badges/railroading/
+    note: "Kinds of trains, signals and train crews, timetables, freight and track safety. About this rung; its model railroad and rail fan options and its careers topic reach into rung 4. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
 sources:
 - title: Railroading merit badge
   publisher: Scouting America

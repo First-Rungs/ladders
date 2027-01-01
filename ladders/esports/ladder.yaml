@@ -3,7 +3,7 @@ name: Esports
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Playing video games competitively and well, from balancing play with sleep and activity and staying safe online to playing as a good teammate, studying play to improve, competing in an organized league and running a fair tournament.
 why_it_matters: Many young people already play video games; esports turns that time toward teamwork, strategy, sportsmanship and self-management, and opens doors to school leagues, college programs and the many jobs around games. Done well, it is a healthy hobby with a coach, not a screen habit.
 scope: 'Competitive play of video games for young people: healthy habits, online safety and conduct, team communication, reviewing play, organized league play under a coach, analysing a game''s balance and running a small tournament. Making games belongs to Game Design Basics and the Game Development field ladder; building a gaming computer to Computer Building; sport-specific fitness to Athletics ladders.'
@@ -31,7 +31,12 @@ related_ladders:
   - leadership
 entry_prerequisites: []
 external_standard: null
-credential_crosswalk: []
+credential_crosswalk:
+  - credential: Competitive Gaming merit badge
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/competitive-gaming/
+    note: "Healthy play, privacy and safety online, team play and communication. It began as a test-lab badge and is now on the public lists of current merit badges; its own page could not be opened, so check the requirements before confirming. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
 sources:
 - title: Competitive Gaming badge (test lab)
   publisher: Scouting America

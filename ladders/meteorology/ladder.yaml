@@ -3,7 +3,7 @@ name: Meteorology
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: meteorology
 summary: >
   Understanding, observing and forecasting the atmosphere, from noticing the
@@ -105,6 +105,11 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+  - credential: Weather merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/weather/
+    note: "Weather safety, clouds, fronts, pressure and the water cycle. One requirement is a choice: build an instrument and keep a one-week weather log, or visit or talk with a weather professional, so the badge alone does not show a kept log. About this rung; it does not ask for the several weeks of reports to a community science program. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
   - credential: SKYWARN storm spotter training (basic class), attended
     issuer: National Weather Service
     rung: 35
@@ -173,7 +178,7 @@ sources:
   - title: Weather merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/weather/
-    used_for: cross-check of the topics expected around rungs 10 to 20 (opened in review; topics are safety, instruments and a log, clouds, fronts and pressure, the water cycle and climate, careers); cited only, never copied, and not used as a rung or ladder name
+    used_for: cross-check of the topics expected around rungs 10 to 20 (opened in review; topics are safety, clouds, fronts and pressure, the water cycle and climate, careers, and a choice of an instrument with a one-week log or a talk with a weather professional); cited only, never copied, and not used as a rung or ladder name
   - title: Lightning safety
     publisher: National Weather Service
     url: https://www.weather.gov/safety/lightning

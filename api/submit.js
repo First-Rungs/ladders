@@ -18,6 +18,24 @@ const PUBLIC_REPO = 'First-Rungs/ladders';
 const INTAKE_REPO = process.env.INTAKE_REPO || 'First-Rungs/intake';
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
+// The rungs of a ladder, from the site's own feed, so a rung is always checked against the ladder as published.
+// Returns the rung's address and title; '' when that ladder has no such rung (or no rungs yet); null when the
+// feed could not be read.
+const FEED = 'https://firstrungs.org/feed/v1/ladders/';
+export async function findRung(ladder, rung) {
+  let feed;
+  try {
+    const r = await fetch(`${FEED}${ladder}.json`, { signal: AbortSignal.timeout(6000) });
+    if (r.status === 404) return '';
+    if (!r.ok) return null;
+    feed = await r.json();
+  } catch { return null; }
+  const want = String(rung).trim().toLowerCase().replace(/^rung\s+/, '');
+  // `key` is the rung number on a field ladder and the slug on a skill ladder, whose rungs also have an order.
+  const hit = (feed.rungs || []).find((x) => String(x.key).toLowerCase() === want || (x.slug && String(x.order) === want));
+  return hit ? { key: String(hit.key), title: String(hit.title || ''), url: `https://firstrungs.org/ladders/${ladder}/${hit.key}/` } : '';
+}
+
 // Only strings and numbers count as text: an object such as {"toString":1} would throw in String().
 const str = (v) => (typeof v === 'string' || typeof v === 'number' ? String(v) : '');
 const clean = (v, max = 4000) => str(v).replace(/\r/g, '').slice(0, max).trim();
@@ -95,6 +113,16 @@ export default async function handler(req, res) {
   const problem = (form.check ? form.check(values) : '') || (/^ladder:/.test(values.page_id || '') && !isKnownLadder(values.page_id.slice(7)) ? 'Unknown page.' : '');
   if (problem) return res.status(400).json({ ok: false, error: problem });
   if (form.privateOnly) return privateOnly(req, res, form, values);
+  // A rung field names a rung of the chosen ladder: checked against that ladder, and published with its title and link.
+  const rungField = Object.keys(form.fields).find((k) => form.fields[k].type === 'rung');
+  let rungLine = '';
+  if (rungField) {
+    const rung = await findRung(values.ladder, values[rungField]);
+    if (rung === null) return res.status(503).json({ ok: false, error: 'We could not check that rung just now. Your answers are saved in this browser; please try again in a minute.' });
+    if (!rung) return res.status(400).json({ ok: false, error: 'That rung is not on this ladder. Please choose one from the list.' });
+    values[rungField] = rung.key;
+    rungLine = `${rung.key}: ${safe(rung.title, 200)}\n> ${rung.url}`;
+  }
   const name = clean(d.name, COMMON.name.max);
   const email = clean(d.email, COMMON.email.max);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
@@ -107,7 +135,7 @@ export default async function handler(req, res) {
     const v = values[key];
     if (!v) continue;
     if (f.private) privateParts.push(`**${f.label}:** ${v}`);
-    else publicParts.push(`**${f.label}:**\n${f.type === 'ladder' ? `> ${safe(ladderName)} (\`${v}\`)` : quote(v)}`);
+    else publicParts.push(`**${f.label}:**\n${f.type === 'ladder' ? `> ${safe(ladderName)} (\`${v}\`)` : key === rungField ? `> ${rungLine}` : quote(v)}`);
   }
   if (privateParts.length) publicParts.push('_Private details are with the maintainers._');
   publicParts.push(`---\nSent through the ${form.title.toLowerCase()} form on firstrungs.org. ${credit ? 'They agreed to be credited by name.' : 'Do not credit them by name.'}`);

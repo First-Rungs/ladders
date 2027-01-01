@@ -3,11 +3,20 @@ import assert from 'node:assert/strict';
 import handler from '../api/submit.js';
 import { _resetVisitors } from '../api/_guard.js';
 
-function call(body, { failIntake = false } = {}) {
+const FEEDS = {
+  leadership: { rungs: [{ key: 40, rung: 40, title: 'Leads a <b>team</b>' }, { key: 50, rung: 50, title: 'Leads leaders' }] },
+  'knife-skills': { rungs: [{ key: 'first-cuts', slug: 'first-cuts', order: 1, title: 'First Cuts' }] },
+};
+function call(body, { failIntake = false, feedDown = false } = {}) {
   process.env.GITHUB_TOKEN = 'x';
   const calls = [];
   _resetVisitors();
   globalThis.fetch = async (url, opts) => {
+    if (url.startsWith('https://firstrungs.org/feed/v1/ladders/')) {
+      if (feedDown) throw new Error('down');
+      const feed = FEEDS[url.split('/').pop().replace('.json', '')];
+      return feed ? { ok: true, status: 200, json: async () => feed } : { ok: false, status: 404 };
+    }
     if (opts.method === 'GET') return { ok: true, json: async () => [] }; // site-wide count (tests/api-guard.test.mjs)
     calls.push({ url, method: opts.method, body: JSON.parse(opts.body) });
     if (failIntake && url.includes('/intake/')) return { ok: false, status: 500, text: async () => 'boom' };
@@ -140,4 +149,31 @@ test('per-page video sign-up: email and age band only, keyed by page, newsletter
     assert.equal((await call({ ...b, page_id: '../x' })).code, 400);
     assert.equal((await call({ ...b, age_band: '1990-01-01' })).code, 400);
   } finally { delete process.env.VIDEO_SIGNUP_OPEN; delete process.env.KIT_API_KEY; delete process.env.KIT_FORM_ID; }
+});
+
+test('map a credential: the issuer page is required and the rung must be on the ladder', async () => {
+  const base = { kind: 'credential', elapsedSeconds: 30, ladder: 'leadership', ladderName: 'Leadership', rung: '40', credential: 'Team Leader Certificate, Example Institute', credential_url: 'https://example.org/team-leader', why: 'It asks for a term leading a team.', expertise: 'I teach it.' };
+  const ok = await call(base);
+  assert.equal(ok.j.ok, true);
+  const pub = ok.calls[0].body;
+  assert.match(pub.body, /https:\/\/firstrungs\.org\/ladders\/leadership\/40\//);
+  assert.match(pub.body, /40: Leads a &lt;b>team/, 'the title comes from the feed, made safe');
+  assert.match(pub.body, /https:\/\/example\.org\/team-leader/);
+  assert.match(pub.title, /rung 40$/);
+  const noUrl = await call({ ...base, credential_url: '' });
+  assert.equal(noUrl.code, 400);
+  assert.match(noUrl.j.error, /issuer's page/);
+  assert.equal((await call({ ...base, credential_url: 'example.org' })).code, 400);
+  for (const rung of ['45', 'first-cuts', '40x', 'toString']) {
+    const r = await call({ ...base, rung });
+    assert.equal(r.code, 400, rung);
+    assert.equal(r.calls.length, 0, 'nothing is sent');
+  }
+  assert.equal((await call({ ...base, rung: 'Rung 50' })).j.ok, true);
+  const skill = await call({ ...base, ladder: 'knife-skills', rung: '1' });
+  assert.match(skill.calls[0].body.title, /rung first-cuts$/, 'a skill rung is recorded by its slug');
+  assert.equal((await call({ ...base, ladder: 'skiing' })).code, 400, 'a ladder with no published rungs');
+  const down = await call(base, { feedDown: true });
+  assert.equal(down.code, 503);
+  assert.equal(down.calls.length, 0);
 });

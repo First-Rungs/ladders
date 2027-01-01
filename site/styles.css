@@ -670,6 +670,15 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .term-tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:calc(var(--space-1-5) + var(--border-hairline))}
 .term:hover .term-tip,.term:focus-within .term-tip,.term.open .term-tip{visibility:visible;opacity:1}
 .term.shut .term-tip{visibility:hidden;opacity:0}
+/* Open credentials list (/credentials/). Its longest option is a whole institution name, so the selects shrink to fit. */
+form.credf{margin-top:var(--space-4)}.credf>div{min-width:0;flex-basis:var(--size-grid-chip)}.needsf.credf .select-box select.f{width:100%;min-width:0}
+@media (max-width: token(breakpoint.sm)){.credf>div{flex-basis:100%}}
+.creds{list-style:none;padding:0;margin:var(--space-3) 0 var(--space-4);display:grid;gap:var(--space-3)}
+.creds>li{background:var(--surface);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);padding:var(--card-padding-mobile);min-width:0;overflow-wrap:anywhere}
+.cred-name{margin:0 0 var(--space-1);font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}.creds p{margin:0 0 var(--space-1)}
+.cred-on{list-style:none;padding:0;margin:var(--space-2) 0}.cred-on li{padding:var(--space-1-5) 0;border-top:var(--border-hairline) solid var(--border)}
+.cred-state{margin-left:var(--space-2);color:var(--text-muted);font-size:var(--font-size-xs);white-space:nowrap}.cred-on .hint{display:block}
+.cred-kinds{width:auto}.cred-kinds caption{text-align:left;font-weight:var(--font-weight-bold);margin-bottom:var(--space-1-5)}.cred-kinds .num{text-align:right}
 /* Ladders needing contributors (/contribute/ and /contribute/ladders-needing-contributors/) */
 .needs{margin:var(--space-3) 0 var(--space-4)}
 .needs thead th{border-bottom:var(--border-thick) solid var(--border-strong);white-space:nowrap;font-size:var(--font-size-xs);color:var(--text-muted)}
