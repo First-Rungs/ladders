@@ -28,6 +28,7 @@ import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
 import { buildRungIndex, RUNG_HITS_HTML, RUNG_INDEX_SRC, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
+import { inSentence } from './names.mjs';
 import { loadWays, waysByRung, waysFor, waysSection, waysReview } from './ways-to-climb.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
@@ -285,7 +286,7 @@ const kindChip = (l, { link = true, short = false } = {}) => {
   return link ? `<a class="kchip ${skill ? 'skill' : 'field'}" href="/how-it-works/#sizes">${inner}</a>` : `<span class="kchip ${skill ? 'skill' : 'field'}">${inner}</span>`;
 };
 const refChip = (l) => l.kind === 'reference' ? `<a class="kchip" href="/how-it-works/#kinds">${ui('ladder-reference', 16)}Reference</a>` : '';
-const draftChip = (l, title) => l.status === 'draft' ? `<a class="kchip draft" href="/how-it-works/#status" title="${esc(title || `Not yet reviewed by named experts in ${l.name.toLowerCase()}`)}">${ui('status-draft', 16)}Draft</a>` : (l.status === 'under-review' ? `<span class="kchip review">${ui('status-under-review', 16)}Under review</span>` : `<span class="kchip expert">${ui('status-expert-reviewed', 16)}Expert reviewed</span>`);
+const draftChip = (l, title) => l.status === 'draft' ? `<a class="kchip draft" href="/how-it-works/#status" title="${esc(title || `Not yet reviewed by named experts in ${lcName(l.name)}`)}">${ui('status-draft', 16)}Draft</a>` : (l.status === 'under-review' ? `<span class="kchip review">${ui('status-under-review', 16)}Under review</span>` : `<span class="kchip expert">${ui('status-expert-reviewed', 16)}Expert reviewed</span>`);
 // Body sections of a rung file, in order: [{ title, text }].
 const bodySections = (body) => {
   const list = []; let cur = null;
@@ -524,8 +525,8 @@ ${THEME_TOGGLE}
 }
 // Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
 // ("about an hour" for 45–75 minutes) so it does not read as oddly precise (coordinator, 6 Dec 2026).
-// A ladder name in running text: lowercase, but acronyms (CPR, AED, CAD) kept.
-const lcName = (s) => String(s).split(' ').map((w) => (/^[A-Z0-9&]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
+// A ladder name in running text: lowercase, but acronyms (CPR, AED, CAD) and proper nouns (Russian, American Sign Language) kept.
+const lcName = inSentence;
 const reviewMinutes = (l) => Math.max(10, l.rungsData.length * 4);
 const reviewTime = (l) => { const m = reviewMinutes(l); if (m < 13) return 'about 10 minutes'; if (m < 18) return 'about 15 minutes'; if (m < 25) return 'about 20 minutes'; if (m < 38) return 'about 30 minutes'; if (m < 45) return 'about 40 minutes'; if (m <= 75) return 'about an hour'; if (m <= 105) return 'about an hour and a half'; return `about ${Math.round(m / 60)} hours`; };
 // Draft ladder pages: a call to action for experts under the expert-reviewer count (Jordan, 6 Dec 2026).
@@ -1322,10 +1323,10 @@ ${waysReview(waysOn(l, r), r.key, asked, { esc, plural })}</fieldset>`;
   }).join('');
   write(`ladders/${l.id}/review`, page({ ld: [ladderCrumbs(l, 'Review')], title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
-<p class="lede">Know ${esc(l.name.toLowerCase())} well? Young people use this ladder to get past the first rungs of ${esc(l.name.toLowerCase())} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes ${reviewTime(l)}, and you don't need any account.</p>
+<p class="lede">Know ${esc(lcName(l.name))} well? Young people use this ladder to get past the first rungs of ${esc(lcName(l.name))} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes ${reviewTime(l)}, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
-<label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
+<label class="f" for="rv-exp">Your experience in ${esc(lcName(l.name))}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
 <label class="f" for="rv-email">Your email <span class="hint opt">(recommended)</span></label><p class="hint">Never published. Only so we can thank you and ask a follow-up question.</p><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
 <label class="f" for="rv-ref">Who referred you? <span class="hint opt">(optional)</span></label><p class="hint">The name of the person who asked you to review. Kept private with your contact details; shown beside your credit only if both of you agree to be named.</p><input id="rv-ref" type="text" name="referredBy" maxlength="120" autocomplete="off">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
