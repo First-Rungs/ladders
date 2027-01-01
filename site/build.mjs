@@ -1,6 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+import { words, RECEIPT } from './accounts.mjs';
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
 import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
 import { hasMaintainer } from './needs-contributors.mjs';
@@ -1051,7 +1052,7 @@ ${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
 <div class="pn">${prev ? pnLink(prev, 'prev') : '<span></span>'}${next ? pnLink(next, 'next') : '<span></span>'}</div>
 ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
 };
-const climbWays = waysByRung(loadWays(root));
+const allWays = loadWays(root), climbWays = waysByRung(allWays);
 const waysOn = (l, r) => ((r.safety || []).length ? [] : waysFor(climbWays, l.id, r.key));
 // The review form asks about each activity once, at the ladder's first rung that lists it.
 const waysAskedAt = (l, r) => { const id = waysOn(l, r)[0]?.id; return id ? l.rungsData.find((x) => waysOn(l, x).some((w) => w.id === id)).key : r.key; };
@@ -1420,7 +1421,7 @@ ${audienceLinks([
 <ul><li><strong>Rungs, not ages.</strong> Rungs are placed by what a learner can do, never by age. See <a href="/glossary/#rungs-not-ages">rungs, not ages</a>.</li>
 <li><strong>Safety first.</strong> Some can-dos carry a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a>.</li>
 <li><strong>Parents choose the mentor.</strong> First Rungs never matches mentors with children and never carries messages between them.</li>
-<li><strong>Nothing that identifies your child.</strong> No accounts, no names and nothing that identifies a child are collected on this site. <a href="/privacy/">Privacy</a>.</li></ul>
+<li><strong>Nothing that identifies your child.</strong> ${words(`Parents need no account here. No name and nothing that identifies a child is collected on this site.`, `No accounts, no names and nothing that identifies a child are collected on this site.`)} <a href="/privacy/">Privacy</a>.</li></ul>
 ${STATUS_NOTE}` }));
 write('mentors', page({ title: 'For mentors and teachers', desc: AUDIENCES[2][2], crumbs: audienceCrumbs, body: `
 <h1>For mentors and teachers</h1><p class="lede">${AUDIENCES[2][2]}</p>
@@ -1435,7 +1436,7 @@ ${audienceLinks([
 <h2>What First Rungs never does</h2>
 <ul><li>Find, match or vet mentors. Parents choose who mentors their child, and are responsible for that choice.</li>
 <li>Let mentors and children message each other. Everything goes through the parent.</li>
-<li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.</li></ul>
+<li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.${words(` For each check, First Rungs keeps only a receipt: ${RECEIPT}.`, '')}</li></ul>
 <p>Experts who work at the top of a field can also become its <a href="/maintainers/">Ladder Maintainers</a>.</p>
 ${STATUS_NOTE}` }));
 write('programs', page({ title: 'For schools and programs', desc: AUDIENCES[3][2], crumbs: audienceCrumbs, body: `
@@ -1768,7 +1769,7 @@ ${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="#count
 <li>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag: <a href="/card/demo/">demo and widget</a>.</li>
 <li>Ladder source files: <a href="${REPO}/blob/main/ladders/README.md">file format</a> and <a href="${REPO}">the repository</a>.</li></ul>
 <h2 id="privacy">${ui('safety', 24)}Privacy</h2>
-<p>First Rungs holds nothing that identifies a child. It runs no account, sync or relay server, and the feed is static files. Learner records live on the family's devices and move only as files the parent chooses to send; never send one to First Rungs. An app that holds learner records follows the <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md#rules-for-apps-that-hold-learner-records">holder rules</a> and the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, including the children's privacy laws that apply to it.</p>
+<p>${words(`First Rungs holds nothing that identifies a child. It runs no family accounts and no sync or relay server, and the feed is static files. Mentors who use the First Rungs mentor app have accounts.`, `First Rungs holds nothing that identifies a child. It runs no account, sync or relay server, and the feed is static files.`)} Learner records live on the family's devices and move only as files the parent chooses to send; never send one to First Rungs. An app that holds learner records follows the <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md#rules-for-apps-that-hold-learner-records">holder rules</a> and the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, including the children's privacy laws that apply to it.</p>
 <h2 id="changes">${ui('feed', 24)}Changes to the feed format</h2>
 <p>First Rungs announces every change to the feed's format at least 30 days before it reaches the live feed, as a public issue whose title starts "Feed format:" (<a href="${REPO}/issues?q=%22Feed+format%3A%22">see them</a>). New fields may be added after notice, so read the fields you need and ignore the rest. A breaking change would ship as <code>/feed/v2/</code> alongside <code>v1</code>. Ladder content follows the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">version contract</a>: patch for wording, minor for additions, major for re-scaling with a <code>rescale_map</code>.</p>
 <h2 id="listed">${ui('nominate', 24)}Get listed on Apps</h2>
@@ -1795,7 +1796,7 @@ ${checkSteps()}
 <h2>What First Rungs never does</h2>
 <ul><li>Find, match or vet mentors. <strong>Parents choose who mentors their child, and are responsible for that choice.</strong> To look for a mentor, start with <a href="/mentor-programs/">established programs that screen their own adults</a>.</li>
 <li>Let mentors and children message each other. Everything goes through the parent.</li>
-<li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.</li>
+<li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.${words(` For each check, First Rungs keeps only a receipt: ${RECEIPT}.`, '')}</li>
 <li>Replace a Safety Gate. A gated can-do still needs a qualified adult, and the mentor must confirm they are one. <a href="/safety/">About Safety Gates</a>.</li></ul>
 <h2 id="climb-card">Show your climb</h2><p>A parent can turn the checks the family keeps into a Climb Card: one link that shows the rungs a child has reached, checked in the browser of whoever opens it. It's off until the parent makes one, and the parent picks what goes on it and who gets the link. <a href="/card/demo/">See a demo card</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a></p>
 <h2>For app makers</h2><p>One open standard for ladders and Mentor Checks, free to use. Build it into your app; records stay with the family. Requests and records name can-dos by their permanent IDs in the <a href="/developers/">ladder feed</a>, are signed on the device, and carry only a nickname the parent chooses. First Rungs will also publish a free, simple mentor app that works offline, so mentors never need to learn your app.</p>
@@ -1883,7 +1884,7 @@ const CONFORM = [
 ];
 write('developers/mentor-checks', page({ title: 'Adopt Mentor Checks in your product', desc: 'An engineer\'s guide to adding First Rungs Mentor Checks to an app: architecture, quickstart code, verification, child safety rules and conformance.', crumbs: `${HOME} / <a href="/developers/">Developers</a>`, body: `
 <h1>Adopt Mentor Checks in your product</h1>
-<p class="lede">Let a parent ask someone they trust to confirm a child's can-dos, and get back a signed record the family keeps. No First Rungs account, server or fee.</p>
+<p class="lede">Let a parent ask someone they trust to confirm a child's can-dos, and get back a signed record the family keeps. ${words(`Your app and its families need no First Rungs account, and there is no fee.`, `No First Rungs account, server or fee.`)}</p>
 <p class="notice ok"><strong>Protocol Draft v0.1</strong> (<code>first-rungs-mentor-check/0.1</code>). The core choices are decided; details may still change before v1.0. Read the <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">full spec</a>.</p>
 <h2 id="who">Who this is for</h2>
 <p>Engineers building an app, site or program tool that families use: homeschool and co-op tools, school and club apps, family organisers, coaching apps, learning platforms. You will build the <strong>parent app</strong> side. Mentors use First Rungs' free web mentor app, or a mentor mode you build yourself. Parents and mentors can read <a href="/mentor-checks/">the plain-words version</a>.</p>
@@ -1914,7 +1915,8 @@ ${codeBlock('versions')}
 <ul><li><strong>Revoke a mentor:</strong> add their key to your revoked set (the check in step 4 then refuses their records), stop accepting at the return URLs of requests you sent them, and stop offering them for new requests. The parent chooses whether past records stay.</li>
 <li><strong>Cancel a request:</strong> its return URL stops accepting.</li>
 <li><strong>Delete a record:</strong> remove it everywhere, including your servers, within 30 days.</li>
-<li>There is no central revocation list, because there is no central service.</li></ul>
+${words(`<li>There is no central list of revoked mentors. Revoking one is the parent's choice, kept in your app.</li></ul>
+<h2 id="receipts">Confirm a check with First Rungs (Draft)</h2><p>A mentor who signs in the First Rungs mentor app leaves a receipt: ${RECEIPT}. Make the same fingerprint from the record you hold, <code>sha256(canon(cardForm(record)))</code>, and ask First Rungs about it. The answer is <code>signed</code> with the day and the account's name, <code>withdrawn</code> with the day, or <code>none</code>. Send the fingerprint alone, never the record. Say "Confirmed by First Rungs" only for <code>signed</code>, and never suggest that First Rungs has checked the mentor's skill or background. The address to ask is not open yet. <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts">Section 19 of the protocol</a>.</p>`, `<li>There is no central revocation list, because there is no central service.</li></ul>`)}
 <h2 id="musts">Child safety and privacy: what you must do</h2>
 <ul class="musts">${MUSTS.map(([t, d]) => `<li>${ui('safety', 20)}<span><b>${t}.</b> ${d}</span></li>`).join('')}</ul>
 <p class="hint">A Mentor Check never replaces a Safety Gate, the qualified adult it calls for, local rules or your own program's safety duties. <a href="/safety/">About Safety Gates</a>.</p>
@@ -1960,8 +1962,8 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <h2 id="why">Why First Rungs</h2><p>For generations, people learned a trade or a profession in entry-level work: the first rungs of a career. AI and robots now do much of that work, and employers hire fewer beginners to learn on the job. First Rungs exists so that young people do not depend on those rungs. Each ladder shows what a field takes, from knowing nothing to master level, and most field ladders show <a href="/glossary/#first-job">where a first job starts</a>. A young person chooses a field, climbs it with mentors the family trusts, and starts work already past the first rungs.</p>
 <p>Entry-level work is being automated, in more careers every year. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
-<p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
+<p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us.${words(` We keep only a receipt that a mentor signed: ${RECEIPT}.`, '')} <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
+<p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. ${words(`Mentors and contributors have accounts. Parents do not need one, and nothing that identifies a child is collected on this site.`, `No accounts, and nothing that identifies a child, are collected on this site.`)} We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
 <p>First Rungs is reviewed in the open by experts in each field and run by the people who maintain its ladders. Each field is to have two or three Ladder Maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How Ladder Maintainers are chosen</a></p>
 <h3 id="lead-maintainer">${esc(LEAD_MAINTAINER.title)}</h3>
@@ -2107,10 +2109,10 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>Adopters run their own programs</h2><p>Schools, clubs, companies, apps and anyone else who uses a ladder are responsible for their own programs, activities, staff, safety rules, insurance and claims. Using a ladder does not mean First Rungs has reviewed, approved or endorsed you, and you may not say that it has.</p>
 <h2>Links to others</h2><p>We point to institutions, books, videos, courses and tools that we don't control. Their content and terms are their own. Naming an institution is not an endorsement by it, or of it.</p>
 <h2>Using the ladders</h2><p>Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may copy, adapt and share them if you credit First Rungs and link to firstrungs.org. Code and schemas are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child. If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by Ladder Maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
+${words(`<h2 id="accounts">Accounts, and nothing that identifies a child</h2><p>No account is needed to read this site or to send a form. A mentor needs one to sign a check, and people who review or look after ladders in the mentor app have one too. Accounts are for adults, 18 or older. An account shows that a person controls an email address. It does not mean that First Rungs has checked their skill or background. First Rungs never matches, screens or recommends mentors: a parent chooses who checks. This site holds nothing that identifies a child.`, `<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child.`)} If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by Ladder Maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
 <h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
 <ul><li><strong>Climb Card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a child's card link is never recorded.</li>
-<li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs. Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));
+<li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs.${words(` For each check signed in the mentor app, First Rungs keeps a receipt: ${RECEIPT} (<a href="/privacy/#accounts">Privacy</a>).`, '')} Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));
 
 // ---------- /license/: what the two licenses allow and how to credit (docs/SITE-PLAN.md) ----------
 {
@@ -2259,6 +2261,22 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<
   fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
 }
 
+// ---------- shared by the two installable pages, /app/ and /portal/ ----------
+// Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark. Returns the white used.
+async function homeScreenIcons(dir) {
+  const { Resvg } = await import('@resvg/resvg-js');
+  const { loadTokens } = await import('../tools/tokens.mjs');
+  const WHITE = loadTokens().primitive.get('color.white');
+  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
+  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(dir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  return WHITE;
+}
+// Content Security Policy: only the site's own files and the inline theme scripts (by hash); no other origin.
+function ownFilesOnly() {
+  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
+  return `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+}
+
 // ---------- /app/: the First Rungs app (docs/FAMILY-APP.md) ----------
 // Parent and mentor sides in one offline-capable web app. Everything it knows stays on the device; it loads
 // only its own files and the public feed. No analytics (it does not use page()), noindex, no referrer.
@@ -2266,8 +2284,6 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<
 // preview deployments (VERCEL_ENV other than production).
 const APP_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
-  const { Resvg } = await import('@resvg/resvg-js');
-  const { loadTokens } = await import('../tools/tokens.mjs');
   const appDir = path.join(out, 'app');
   fs.mkdirSync(appDir, { recursive: true });
   const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'safety', 'facet-head', 'facet-hands', 'facet-heart'];
@@ -2281,18 +2297,13 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
-  // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.
-  const WHITE = loadTokens().primitive.get('color.white');
-  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
-  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(appDir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  const WHITE = await homeScreenIcons(appDir);
   fs.writeFileSync(path.join(appDir, 'manifest.webmanifest'), JSON.stringify({
     name: 'First Rungs', short_name: 'First Rungs', description: "Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.",
     id: '/app/', start_url: '/app/', scope: '/app/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
     icons: [{ src: '/app/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/app/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
   }, null, 2));
-  // Content Security Policy: only the app's own files and the inline theme scripts (by hash); no other origin.
-  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
-  const CSP = `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+  const CSP = ownFilesOnly();
   const head = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
 <title>First Rungs app</title><meta name="description" content="Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.">
@@ -2324,6 +2335,54 @@ self.addEventListener('fetch', (e) => {
   if (u.pathname.startsWith('/app/') || u.pathname.startsWith('/fonts/') || u.pathname.startsWith('/icons/')) e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request).then((n) => { if (n.ok && u.pathname.startsWith('/icons/')) { const c = n.clone(); caches.open(V).then((k) => k.put(e.request, c)); } return n; })));
 });
 `);
+}
+
+// ---------- /portal/: the mentor app (docs/PORTAL.md) ----------
+// Two jobs: check a learner's can-dos when a parent asks, and improve the ladder of one's own field. Unlisted, noindex, no analytics, no third-party requests.
+// site/portal.json gates production: until the maintainer's go-ahead it is built only locally and into previews,
+// where it is a demo: sample routines, a demo sign-in, and answers that never reach GitHub (api/portal.js).
+const PORTAL_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'portal.json'), 'utf8')).publish === true;
+if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
+  const demo = process.env.VERCEL_ENV !== 'production';
+  const dir = path.join(out, 'portal');
+  fs.mkdirSync(dir, { recursive: true });
+  const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`portal.js: missing ${marker}`); return src.replace(marker, () => value); };
+  let js = fs.readFileSync(path.join(here, 'portal', 'core.js'), 'utf8');
+  js = fill(js, '/*@DEMO*/true', String(demo));
+  js = fill(js, '/*@ICONS*/{}', JSON.stringify(Object.fromEntries(['chevron-right', 'contribute', 'evidence', 'external-link', 'facet-head', 'facet-hands', 'facet-heart', 'ladder-field', 'mentor-check', 'safety', 'safety-gate', 'star'].map((n) => [n, ui(n, 20)]))));
+  fs.writeFileSync(path.join(dir, 'core.js'), js);
+  // The protocol and the key store are the First Rungs app's own. The stand-in family app, the made-up maintainers'
+  // screens and the samples are for previews only.
+  for (const f of ['portal.js', 'rules.js', 'check.js', 'account.js', 'improve.js', ...(demo ? ['family.js', 'decide.js'] : [])]) fs.copyFileSync(path.join(here, 'portal', f), path.join(dir, f));
+  for (const f of ['protocol.js', 'store.js', 'receipts.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(dir, f));
+  if (demo) fs.copyFileSync(path.join(here, 'portal', 'samples.json'), path.join(dir, 'samples.json'));
+  // The published ways to climb, one file per ladder, with the names of any other rungs each one helps with.
+  fs.mkdirSync(path.join(dir, 'ways'));
+  const byLadder = new Map(), rungName = (h) => { const l = ladders.find((x) => x.id === h.ladder), r = l.rungsData.find((x) => x.key === String(h.rung)); return `${l.name}, rung ${l.size === 'skill' ? r.order : r.rung}`; };
+  for (const w of allWays) { const id = w.helps[0].ladder; if (!byLadder.has(id)) byLadder.set(id, []); byLadder.get(id).push(w); }
+  for (const [id, ways] of byLadder) fs.writeFileSync(path.join(dir, 'ways', `${id}.json`), JSON.stringify({ ways, names: Object.fromEntries(ways.flatMap((w) => w.helps.filter((h) => h.ladder !== id).map((h) => [`${h.ladder}@${h.rung}`, rungName(h)]))) }));
+  fs.writeFileSync(path.join(dir, 'ways', 'index.json'), JSON.stringify(Object.fromEntries([...byLadder].map(([id, ways]) => [id, ways.length]))));
+  // Each authored field with the ladders a reviewer of it sees: the field ladder and the skill ladders that count toward it.
+  const reviewable = ladders.filter((l) => l.kind !== 'reference');
+  fs.writeFileSync(path.join(dir, 'fields.json'), JSON.stringify(reviewable.filter((l) => l.size === 'field').map((f) => ({
+    id: f.id, name: f.name, family: f.family, ladders: [f.id, ...reviewable.filter((l) => l.size === 'skill' && (l.counts_toward || []).some((c) => c.ladder === f.id)).map((l) => l.id)],
+  }))));
+  const WHITE = await homeScreenIcons(dir);
+  const title = 'First Rungs mentor app', desc = "Check a learner's can-dos when a parent asks, and help improve the ladder in your field.";
+  fs.writeFileSync(path.join(dir, 'manifest.webmanifest'), JSON.stringify({
+    name: title, short_name: 'Mentor app', description: desc, id: '/portal/', start_url: '/portal/', scope: '/portal/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
+    icons: [{ src: '/portal/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/portal/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
+  }, null, 2));
+  const css = applyPlaceholders(fs.readFileSync(path.join(here, 'portal', 'portal.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  write('portal', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="${ownFilesOnly()}">
+<title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark"><meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${desc}">${SOCIAL_MARK}
+<link rel="manifest" href="/portal/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/portal/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mentor app">
+<script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}">${CSS_LINK}<style>${css}</style></head><body class="portal"><a class="skip" href="#portal">Skip to content</a>
+<header class="site phead"><div class="wrap"><a class="brand" href="/portal/#/">${MARK}first rungs</a>${THEME_TOGGLE}</div></header><div class="who" id="who" hidden></div>
+<main><div class="wrap"><div class="col" id="portal"><h1>Mentor app</h1><p class="lede">Loading.</p><noscript><p>The mentor app needs JavaScript.</p></noscript></div></div></main>
+<nav class="tabs" id="tabs" aria-label="Mentor app" hidden></nav><div class="flash" id="flash" role="status" hidden></div>
+<script>${THEME_JS}</script><script type="module" src="/portal/portal.js"></script></body></html>`);
 }
 
 // ---------- /design-system/: unlisted reference, built from the repo's own sources (site/design-system.mjs) ----------

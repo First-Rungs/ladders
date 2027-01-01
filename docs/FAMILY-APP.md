@@ -2,6 +2,8 @@
 
 **Status: Draft v0.1.** Product spec for First Rungs' free reference app, decided in outline by the maintainer on 5 Dec 2026 and recorded as a **minimal reference app** on 6 Dec 2026 (section 1). It replaces the "reference mentor app" planned in [MENTOR-CHECKS.md section 14](MENTOR-CHECKS.md#14-what-first-rungs-will-ship-later) with one app that has two sides. The data it keeps and the way other apps use it are specified in [LEARNER-RECORD.md](LEARNER-RECORD.md) and [MENTOR-CHECKS.md](MENTOR-CHECKS.md). Items marked **(to rule)** wait on the maintainer and are listed in `ops/FOR-JORDAN.md`.
 
+> **Superseded in part, 28 Dec 2026.** The maintainer ruled that families use an app that has built in First Rungs, and that First Rungs has no parent account or parent role. The parent side below is no longer planned as a First Rungs product, and the mentor side is replaced by the mentor app ([PORTAL.md](PORTAL.md)). This page and the code in `site/app/` stay for now, switched off. What becomes of them is **(to rule)**.
+
 ## 1. What it is
 
 One free app with two sides:

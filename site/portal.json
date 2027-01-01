@@ -1,0 +1,4 @@
+{
+  "publish": false,
+  "note": "The review portal (site/portal/, api/portal.js, docs/PORTAL.md). While publish is false, its page is built locally and into preview deployments only, never into production, and nothing on the site links to it. Its function answers in production only when PORTAL_LIVE=1 is also set. Both wait on the maintainer's go-ahead."
+}

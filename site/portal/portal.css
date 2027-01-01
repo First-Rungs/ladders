@@ -1,0 +1,82 @@
+/* The mentor app (site/portal/, docs/PORTAL.md). Loaded inside its own page after the shared stylesheet, whose
+   buttons, chips and text styles it reuses. Tokens only; tools/check-tokens.mjs scans this file too. Apache-2.0. */
+body.portal main{padding:var(--space-4) 0 calc(var(--size-touch) + var(--space-12))}
+.portal .phead .wrap{display:flex;align-items:center;justify-content:space-between;min-height:var(--header-height)}
+.portal h1{font-size:var(--font-size-3xl);line-height:var(--font-line-height-snug)}.portal h1:focus{outline:none}
+.portal h2{font-size:var(--font-size-lg);margin:var(--space-4) 0 var(--space-1)}
+.portal .vh{position:absolute;width:1em;height:1em;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.portal blockquote{margin:var(--space-2) 0 var(--space-4);padding:var(--space-2) var(--space-3);border-left:var(--border-rail) solid var(--accent-border)}
+.portal .wide{display:block;width:100%;text-align:center}
+.revcard{background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);padding:var(--space-4);overflow-wrap:anywhere}
+.revcard h1{font-size:var(--font-size-2xl);margin:var(--space-2) 0 var(--space-3)}
+.revcard p{margin:0 0 var(--space-2)}.revcard ol,ul.plain{margin:0 0 var(--space-2);padding-left:var(--space-6)}
+.pmeta{color:var(--text-muted);font-size:var(--font-size-sm)}.chips2{display:flex;flex-wrap:wrap;gap:var(--space-1-5)}
+.psafe{margin:var(--space-4) 0 0;padding:var(--space-3);border:var(--border-hairline) solid var(--safety-gate-border);border-radius:var(--safety-gate-radius);background:var(--safety-gate-bg);color:var(--safety-gate-text)}
+.psafe a{color:inherit}
+.portal dl{margin:var(--space-2) 0 0}.portal dt{font-weight:var(--font-weight-bold);font-size:var(--font-size-sm)}.portal dd{margin:0 0 var(--space-2)}
+.pprog{margin:0 0 var(--space-3);font-size:var(--font-size-sm);color:var(--text-muted)}
+.pprog progress{display:block;width:100%;height:var(--space-1-5);accent-color:var(--link)}
+/* The answers stay in reach of a thumb, above the tab bar. */
+.pacts{position:sticky;bottom:calc(var(--size-touch) + var(--space-5) + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);margin:var(--space-3) 0 0;padding:var(--space-2) 0;background:var(--bg)}
+.pacts.still{position:static}.pacts .btn:only-child{grid-column:1/-1}
+.pacts .btn{margin:0;white-space:normal;min-height:calc(var(--size-touch) + var(--space-3))}.pacts .plainbtn{grid-column:1/-1;min-height:var(--size-touch)}
+.portal .plainbtn{background:none;border-color:transparent;color:var(--link);text-align:center}
+.pacts2{margin:var(--space-4) 0 0}
+.pnote{padding:var(--space-3);border-radius:var(--card-radius);background:var(--draft-bg);color:var(--draft-text);border:var(--border-hairline) solid var(--draft-border)}
+.pform label:not(.tick){display:block;font-weight:var(--font-weight-bold);margin:var(--space-4) 0 0}.pform .hint{margin:0 0 var(--space-1-5)}
+.pform fieldset{border:0;padding:0;margin:var(--space-4) 0 0}.pform legend{font-weight:var(--font-weight-bold);padding:0}
+.pform input:not([type=radio],[type=checkbox]),.pform textarea{width:100%;font:inherit;font-size:var(--input-font-size);background:var(--input-bg);color:var(--input-text);border:var(--border-hairline) solid var(--input-border);border-radius:var(--input-radius);min-height:var(--size-touch);padding:var(--space-2) var(--space-2-5)}
+.portal .tick{display:flex;gap:var(--space-2-5);align-items:flex-start;padding:var(--space-2) 0;min-height:var(--size-touch);cursor:pointer}.portal .tick[hidden]{display:none}
+.portal .tick input{width:var(--size-icon-md);height:var(--size-icon-md);flex-shrink:0;margin:0;accent-color:var(--accent)}
+.portal .tick small{display:block;color:var(--text-muted)}
+.portal .seg{display:inline-flex;margin-right:var(--space-5)}
+.rulesbox{margin:var(--space-4) 0;padding:var(--space-3) var(--space-4);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--card-radius)}
+.stickygo{position:sticky;bottom:calc(var(--size-touch) + var(--space-5) + env(safe-area-inset-bottom));background:var(--bg);padding:var(--space-2) 0;margin:0}
+.pdiff{padding:var(--space-3);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--card-radius)}.pdiff h2{margin-top:0}.pdiff p{margin:0 0 var(--space-1)}.pdiff .was{color:var(--text-muted)}
+.own summary{min-height:var(--size-touch);cursor:pointer;color:var(--link)}
+.perr{color:var(--error-text);font-weight:var(--font-weight-bold)}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-3)}
+.portal .tabs{position:fixed;left:0;right:0;bottom:0;z-index:var(--z-menu);display:flex;justify-content:center;background:var(--header-bg);border-top:var(--border-hairline) solid var(--header-border);padding-bottom:env(safe-area-inset-bottom)}
+.portal .tabs[hidden]{display:none}
+.portal .tabs a{position:relative;flex:1;max-width:var(--size-grid-card);display:flex;flex-direction:column;align-items:center;gap:var(--space-0-5);padding:var(--space-2) var(--space-1);min-height:var(--size-touch);font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--text-muted);text-decoration:none}
+.portal .tabs a[aria-current=page]{color:var(--link)}
+.portal .flash{position:fixed;left:var(--space-4);right:var(--space-4);top:var(--space-1);z-index:var(--z-menu);padding:var(--space-3) var(--space-4);border-radius:var(--card-radius);background:var(--text);color:var(--bg)}
+/* Preview only: the sample family app, which must never look like part of First Rungs. */
+.outside .phead{display:none}
+.outside .who{position:sticky;top:0;z-index:var(--z-menu);background:var(--text);color:var(--bg);border-color:var(--text);padding:var(--space-3) 0}
+.outside .who .oname{font-size:var(--font-size-xl);font-weight:var(--font-weight-bold)}.outside .who p{font-size:var(--font-size-sm)}
+.outside .who .linkbtn{color:inherit;min-height:var(--size-touch);font-weight:var(--font-weight-bold)}
+.outside .flash{background:var(--card-bg);color:var(--text);border:var(--border-thick) solid var(--accent)}
+/* Preview only: the switch between made-up people. */
+.who{background:var(--draft-bg);color:var(--draft-text);border-bottom:var(--border-hairline) solid var(--draft-border);padding:var(--space-2) 0}
+.who[hidden]{display:none}.who p{margin:0 0 var(--space-1);font-size:var(--font-size-2xs)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-1)}
+.roles button,.kinds button{font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);min-height:var(--size-touch);padding:var(--space-1);border:var(--border-hairline) solid var(--input-border);border-radius:var(--button-radius);background:var(--card-bg);color:var(--text);cursor:pointer}
+.roles button[aria-pressed=true],.kinds button[aria-pressed=true]{background:var(--button-primary-bg);color:var(--button-primary-text);border-color:var(--button-primary-bg)}
+.kinds{display:flex;flex-wrap:wrap;gap:var(--space-1);margin:0 0 var(--space-3)}.kinds button{padding:var(--space-1) var(--space-2-5)}
+.jobs{display:grid;gap:var(--space-3);margin:var(--space-4) 0}
+.job{display:flex;gap:var(--space-4);align-items:center;width:100%;padding:var(--space-5) var(--space-4);font:inherit;text-align:left;text-decoration:none;color:var(--text);background:var(--card-bg);border:var(--border-thick) solid var(--card-border);border-radius:var(--card-radius);cursor:pointer}
+.job:hover,.rowlink:hover{border-color:var(--accent)}
+.job svg{width:var(--size-touch);height:var(--size-touch);flex-shrink:0;color:var(--link)}
+.job b{display:block;font-size:var(--font-size-2xl)}.job small{display:block;color:var(--text-muted);font-size:var(--font-size-base)}.job .now{margin-top:var(--space-1);color:var(--link);font-weight:var(--font-weight-bold)}
+.rowlink{display:flex;gap:var(--space-3);align-items:center;justify-content:space-between;width:100%;min-height:var(--size-touch);padding:var(--space-3) var(--space-4);font:inherit;text-align:left;text-decoration:none;color:var(--text);background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);cursor:pointer}
+.rowlink small{display:block;color:var(--text-muted)}.rowlink svg{flex-shrink:0}.rowlink .risk{color:var(--safety-gate-text);font-weight:var(--font-weight-bold)}
+.rowlink.new{border:var(--border-thick) solid var(--accent)}
+.stackbtns{display:grid;gap:var(--space-2-5);margin:var(--space-4) 0}.stackbtns .btn{margin:0;white-space:normal;min-height:calc(var(--size-touch) + var(--space-3))}
+.acts2{display:flex;flex-wrap:wrap;gap:var(--space-2)}.acts2 .btn{margin:0}
+.pacts2 .btn{margin:0 0 var(--space-2)}
+.saved{display:flex;gap:var(--space-2);align-items:center;font-weight:var(--font-weight-bold);color:var(--link)}
+.ans.yes{color:var(--link)}.ticks{list-style:none;margin:0 0 var(--space-3);padding:0}.ticks li{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--space-1)}.ticks svg{flex-shrink:0;color:var(--link)}
+.portal .lab{display:block;font-weight:var(--font-weight-bold);margin:var(--space-3) 0 0}.portal .was{color:var(--text-muted)}
+.opt{padding:var(--space-3) var(--space-4);margin:0 0 var(--space-2);border:var(--border-hairline) solid var(--input-border);border-radius:var(--card-radius);background:var(--card-bg)}.portal .opt{padding:var(--space-3) var(--space-4);font-weight:var(--font-weight-bold)}.opt small{font-weight:var(--font-weight-regular)}.opt:has(input:checked){border-color:var(--accent)}
+.missing a{display:flex;gap:var(--space-2);align-items:center;justify-content:center;min-height:var(--size-touch);margin-top:var(--space-3)}
+.linkbtn{font:inherit;min-height:var(--size-touch);padding:0;border:0;background:none;color:var(--link);text-decoration:underline;cursor:pointer}
+.foot{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-5);align-items:center;margin-top:var(--space-6)}.foot a{display:inline-flex;align-items:center;min-height:var(--size-touch)}
+.portal details{margin:var(--space-2) 0}.portal summary{min-height:var(--size-touch);padding:var(--space-2) 0;cursor:pointer;color:var(--link)}
+.psafe b{display:flex;gap:var(--space-2);align-items:center}.psafe p b,.psafe dl b{display:inline}.psafe .tick{border-top:var(--border-hairline) solid var(--safety-gate-border);margin-top:var(--space-2);font-weight:var(--font-weight-bold)}
+.lines{overflow-x:auto;padding:var(--space-3);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--card-radius);font-size:var(--font-size-sm);overflow-wrap:anywhere}.lines p{margin:0 0 var(--space-1)}
+.lw::before{content:"− "}.ln::before{content:"+ "}.lw{color:var(--text-muted);text-decoration:line-through}.ln{color:var(--link)}
+.dot{position:absolute;top:var(--space-1);left:calc(50% + var(--space-2));text-align:center;display:inline-block;min-width:1.5em;border-radius:1em;background:var(--accent);color:var(--button-primary-text)}
+.tight li{padding:var(--space-2) 0;border-bottom:var(--border-hairline) solid var(--card-border)}
+.st-yes{color:var(--link)}
+@media (min-width:token(breakpoint.sm)){.jobs{grid-template-columns:1fr 1fr}}

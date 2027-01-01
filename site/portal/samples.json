@@ -1,0 +1,450 @@
+{
+ "note": "Eight made-up routines, so the mentor app can be tried on a preview: First Rungs has none yet. Each is marked sample. They are not part of the standard and no family uses them. A routine is a Practice with a repeat (docs/PORTAL.md). Their safety lines draw on the published rung each one cites, with placeholder detail and ages, and have had no safety review. Not copied from the private drafts. Ways to climb are the real public drafts in ways-to-climb/ (docs/WAYS-TO-CLIMB.md).",
+ "routines": [
+  {
+   "id": "sample-routine-skiing-field-010-1",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 10,
+   "can_do_ids": [
+    "skiing-field-10-head-1"
+   ],
+   "name": "Night-Before Gear Check",
+   "shape": "Practice",
+   "repeat": {
+    "often": "Every evening before a ski day",
+    "length": "Ten minutes",
+    "until": "The learner does it five times in a row without a reminder"
+   },
+   "whatItIs": "The learner lays out and checks their own gear the evening before every ski day.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Lay out each layer, helmet, goggles and gloves"
+      },
+      {
+       "name": "Check that buckles and straps close"
+      },
+      {
+       "name": "Put anything that is missing on a list"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-routine-skiing-field-020-1",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 20,
+   "can_do_ids": [
+    "skiing-field-20-hands-1"
+   ],
+   "name": "Three Warm-up Runs",
+   "shape": "Practice",
+   "repeat": {
+    "often": "At the start of every ski day",
+    "length": "Three runs",
+    "until": "A ski instructor sees even turns on all three runs"
+   },
+   "whatItIs": "The learner starts each ski day with three slow runs of linked turns on a green run.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Ski the first run at half speed"
+      },
+      {
+       "name": "Name one thing to work on"
+      },
+      {
+       "name": "Ski two more runs working on that one thing"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 6,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Snow sports helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "An open green run, in daylight",
+     "stop_if": [
+      "The learner is cold, tired or scared",
+      "The run is icy or crowded"
+     ]
+    },
+    "emergency": {
+     "call": "The ski area's safety staff, then the local emergency number",
+     "carry": "A charged phone",
+     "nearest_help": "Agree who to call before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Alpine Skiing rung 20, Safety Gate",
+      "url": "https://firstrungs.org/ladders/skiing-field/20/",
+      "read": "2026-12-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-routine-baking-and-pastry-010-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 10,
+   "can_do_ids": [
+    "baking-and-pastry-10-heart-1"
+   ],
+   "name": "Close the Bench",
+   "shape": "Practice",
+   "repeat": {
+    "often": "After every bake",
+    "length": "Fifteen minutes",
+    "until": "The learner does it for a month without being reminded"
+   },
+   "whatItIs": "The learner cleans the bench, bowls and floor after every bake.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Wash and dry the bowls and tools"
+      },
+      {
+       "name": "Wipe the bench"
+      },
+      {
+       "name": "Sweep the floor and take out the scraps"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-routine-baking-and-pastry-020-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 20,
+   "can_do_ids": [
+    "baking-and-pastry-20-hands-1"
+   ],
+   "name": "Weekly Small Bake",
+   "shape": "Practice",
+   "repeat": {
+    "often": "Once a week",
+    "length": "One to two hours",
+    "until": "Four bakes in a row are done to the recipe's own signs"
+   },
+   "whatItIs": "The learner bakes one simple recipe a week and changes one thing each time.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Choose one recipe for the month"
+      },
+      {
+       "name": "Bake it and write down how it came out"
+      },
+      {
+       "name": "Change one thing the next week"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 10,
+    "adult": "nearby",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Oven mitts",
+      "fit": "Dry, and covering the wrists"
+     }
+    ],
+    "conditions": {
+     "ok": "A clear bench and an adult within earshot",
+     "stop_if": [
+      "A mitt is wet",
+      "The learner feels rushed or unwell"
+     ]
+    },
+    "emergency": {
+     "call": "An adult in the home, then the local emergency number",
+     "carry": "A charged phone",
+     "nearest_help": "Agree who to call before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Baking and Pastry rung 15, Safety Gate",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/15/",
+      "read": "2026-12-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-routine-cycling-010-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 10,
+   "can_do_ids": [
+    "cycling-10-head-1"
+   ],
+   "name": "Check Before Every Ride",
+   "shape": "Practice",
+   "repeat": {
+    "often": "Before every ride",
+    "length": "Two minutes",
+    "until": "The learner does it ten times in a row without a reminder"
+   },
+   "whatItIs": "The learner checks tires, brakes and chain before every ride.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Press both tires"
+      },
+      {
+       "name": "Squeeze each brake and push the bike"
+      },
+      {
+       "name": "Turn the pedals and watch the chain"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-routine-cycling-020-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 20,
+   "can_do_ids": [
+    "cycling-20-hands-2"
+   ],
+   "name": "Look-Back Laps",
+   "shape": "Practice",
+   "repeat": {
+    "often": "Twice a week",
+    "length": "Ten minutes",
+    "until": "An adult sees five straight look-backs in a row"
+   },
+   "whatItIs": "The learner practices looking back while riding straight.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Set out a straight line in a car-free place"
+      },
+      {
+       "name": "Ride it and look back once"
+      },
+      {
+       "name": "Repeat on the other side"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 8,
+    "adult": "nearby",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Bicycle helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "A dry, car-free place",
+     "stop_if": [
+      "Cars enter the area",
+      "The learner is tired"
+     ]
+    },
+    "emergency": {
+     "call": "An adult nearby, then the local emergency number",
+     "carry": "A charged phone",
+     "nearest_help": "Agree who to call before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 20, Safety Gate",
+      "url": "https://firstrungs.org/ladders/cycling/20/",
+      "read": "2026-12-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-routine-welding-010-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 10,
+   "can_do_ids": [
+    "welding-10-heart-1"
+   ],
+   "name": "Last Ten Minutes",
+   "shape": "Practice",
+   "repeat": {
+    "often": "At the end of every session",
+    "length": "Ten minutes",
+    "until": "The shop leader signs off six sessions in a row"
+   },
+   "whatItIs": "The learner ends each shop session by cleaning up the bench and the tools.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Return each tool clean"
+      },
+      {
+       "name": "Brush up the metal chips"
+      },
+      {
+       "name": "Check the floor around the bench"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "low",
+    "min_age": 8,
+    "adult": "nearby",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Work gloves",
+      "fit": "Snug, with no loose cuffs"
+     }
+    ],
+    "conditions": {
+     "ok": "All machines off and still",
+     "stop_if": [
+      "A machine is running"
+     ]
+    },
+    "emergency": {
+     "call": "The shop leader",
+     "carry": "A charged phone",
+     "nearest_help": "Agree who to call before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 10, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/10/",
+      "read": "2026-12-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-routine-welding-035-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 35,
+   "can_do_ids": [
+    "welding-35-hands-1"
+   ],
+   "name": "Ten Beads a Session",
+   "shape": "Practice",
+   "repeat": {
+    "often": "Every shop session",
+    "length": "Thirty minutes",
+    "until": "The instructor passes eight of ten beads"
+   },
+   "whatItIs": "The learner runs ten practice beads each session and marks the best one.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Set up with the instructor"
+      },
+      {
+       "name": "Run ten beads on scrap"
+      },
+      {
+       "name": "Mark the best bead and say why"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "high",
+    "min_age": 14,
+    "adult": "trained",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Welding helmet",
+      "fit": "The filter shade the instructor sets"
+     },
+     {
+      "item": "Leather gloves and jacket",
+      "fit": "No skin showing"
+     }
+    ],
+    "conditions": {
+     "ok": "A training shop with ventilation, and the instructor beside the learner",
+     "stop_if": [
+      "The instructor steps away",
+      "Anything smolders",
+      "The learner feels unwell"
+     ]
+    },
+    "emergency": {
+     "call": "The instructor, then the local emergency number",
+     "carry": "A charged phone",
+     "nearest_help": "Agree who to call before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 35, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/35/",
+      "read": "2026-12-28"
+     }
+    ]
+   }
+  }
+ ]
+}
