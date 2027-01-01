@@ -7,7 +7,8 @@ import { KINDS } from '../tools/credentials.mjs';
 // Index format (version 1): institutions [[id, name]], ladders [[id, name, isSkill]], credentials
 // [id, name, kind no., issuer ('' when it is the one institution's name), [institution no.], url, withdrawn,
 // replaced_by, also known as, note, [[ladder no., rung, rung name, ladder's own wording, confirmed]]].
-export function buildCredentialIndex({ credentials, institutions, ladders }) {
+export function buildCredentialIndex({ credentials, institutions: all, ladders }) {
+  const institutions = all.filter((i) => i.credentials);
   const used = [...new Set(credentials.flatMap((c) => c.placements.map((p) => p.ladder_id)))]
     .map((id) => ladders.get(id)).sort((a, b) => a.name.localeCompare(b.name));
   const li = new Map(used.map((l, i) => [l.id, i]));
@@ -15,6 +16,8 @@ export function buildCredentialIndex({ credentials, institutions, ladders }) {
   return {
     v: 1, kinds: KINDS,
     institutions: institutions.map((i) => [i.id, i.name]),
+    // Merged institutions, old ID to new, so a link with the old one still works.
+    moved: Object.fromEntries(all.filter((i) => i.replaced_by).map((i) => [i.id, i.replaced_by])),
     ladders: used.map((l) => [l.id, l.name, l.size === 'skill' ? 1 : 0]),
     credentials: credentials.map((c) => [
       c.id, c.name, KINDS.indexOf(c.kind),
@@ -90,7 +93,7 @@ export const CREDENTIALS_JS = `
   fetch(list.getAttribute('data-src')).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
     idx=j;fill(kind,j.kinds.map(function(k){return [k,k.charAt(0).toUpperCase()+k.slice(1)]}));fill(inst,j.institutions);fill(lad,[['waiting','Waiting for a ladder']].concat(j.ladders));
     var p=new URLSearchParams(location.search);id=p.get('id')||'';
-    [q,kind,inst,lad].forEach(function(e){var v=p.get(e.name);if(v)e.value=v});
+    [q,kind,inst,lad].forEach(function(e){var v=p.get(e.name);if(v&&e===inst)v=j.moved[v]||v;if(v)e.value=v});
     f.hidden=false;run();
   }).catch(function(){status.textContent='The list could not be loaded just now. You can still download it below.'});
 })();`;
@@ -106,7 +109,7 @@ export function credentialsBody({ credentials, institutions, ladders }, { esc, n
   const onLadders = new Set(placed.flatMap((c) => c.placements.map((p) => p.ladder_id))).size;
   return `
 <h1>Open credentials list</h1>
-<p class="lede">${n(credentials.length)} real credentials from ${n(institutions.length)} named institutions and many state agencies, colleges and programs: badges, exams, certificates, licenses, degrees and more. Nearly all link to the ladders and rungs they fit; the rest wait for a ladder.</p>
+<p class="lede">${n(credentials.length)} real credentials from ${n(institutions.filter((i) => i.credentials).length)} named institutions and many state agencies, colleges and programs: badges, exams, certificates, licenses, degrees and more. Nearly all link to the ladders and rungs they fit; the rest wait for a ladder.</p>
 <p class="hint">${confirmed ? `${n(confirmed)} of ${n(total)} placements are confirmed by the issuer or a Ladder Maintainer. The rest are proposals by First Rungs.` : 'Every placement is a proposal by First Rungs until the issuer or a Ladder Maintainer confirms it.'} The institutions have not reviewed, approved or endorsed this list.</p>
 <form class="search needsf credf" id="cred-f" role="search" action="/credentials/" method="get" hidden>
 <div class="needsf-q"><label for="cred-q">Search the credentials</label><input id="cred-q" type="search" name="q" autocomplete="off" placeholder="Try welding, first aid, AP Biology"></div>

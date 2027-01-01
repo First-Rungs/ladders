@@ -683,7 +683,7 @@ if (isMain) {
   // Open credentials list: permanent IDs, real rungs and institutions (docs/CREDENTIALS.md). A wording with no ID yet is only a notice.
   if (process.argv.length <= 2) {
     const { errors, unregistered } = credentialProblems(process.cwd(), { baseRef });
-    for (const m of errors) { console.log(`  x catalog/credentials.csv [credentials] ${m}`); total++; }
+    for (const m of errors) { console.log(`  x [credentials] ${m}`); total++; }
     if (unregistered.length) console.log(`Notice: ${unregistered.length} credential listing${unregistered.length === 1 ? '' : 's'} with no ID yet, so not on /credentials/. Run: npm run credentials -- --add\n  ${unregistered.slice(0, 10).map((x) => `${x.ladder} ${x.rung}: ${x.credential}`).join('\n  ')}${unregistered.length > 10 ? '\n  …' : ''}`);
   }
   // 12 cut-off text in community/*.yaml.

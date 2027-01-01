@@ -18,6 +18,9 @@
 // and the Poynter Institute" credits both). Issuers that name no single
 // institution ("Accredited universities", "Each state") match nothing and are
 // listed as unmatched.
+//
+// An institution's ID is permanent, because /credentials/v1/ publishes it. To merge two rows, keep both
+// and put the other's ID in replaced_by: every name and alias of the old row then counts for the new one.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -26,7 +29,7 @@ import { credentialGroups } from './credentials.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-export const CSV_COLUMNS = ['id', 'name', 'aliases', 'url', 'founded', 'headquarters', 'type', 'source_url', 'verified'];
+export const CSV_COLUMNS = ['id', 'name', 'aliases', 'url', 'founded', 'headquarters', 'type', 'source_url', 'verified', 'replaced_by'];
 
 export function parseCsv(text) {
   const rows = [];
@@ -68,7 +71,7 @@ const stripTail = (s) => s.replace(/,\s*(one example|two examples|on the recomme
 export function matcher(insts) {
   const byKey = new Map();
   const add = (k, id) => { const key = issuerKey(k); if (!key) return; if (!byKey.has(key)) byKey.set(key, new Set()); byKey.get(key).add(id); };
-  for (const i of insts) { add(i.name, i.id); i.aliases.forEach((a) => add(a, i.id)); }
+  for (const i of insts) { const id = i.replaced_by || i.id; add(i.name, id); i.aliases.forEach((a) => add(a, id)); }
   const look = (s) => byKey.get(issuerKey(s));
   return (issuer) => {
     if (!issuer) return [];

@@ -2,7 +2,9 @@
 // The open credentials list: one record for every credential, with an ID that never changes.
 //
 //   npm run credentials             what the list holds, wordings with no ID yet, and possible duplicates
-//   npm run credentials -- --add    gives an ID to every wording that has none, at the end of the registry
+//   npm run credentials -- --add    gives an ID to every wording that has none, at the end of the registry.
+//                                   If one looks like a credential that has an ID, it stops, adds nothing and asks.
+//                                   Answer with --same new-id=existing-id or --new new-id (both can repeat)
 //   npm run credentials -- --json   the published list, as built
 //
 // The ladder files stay the only source for which rung a credential sits on: ladder.yaml
@@ -17,6 +19,7 @@
 // two records stay apart: they can be merged later with replaced_by, but an ID is never given twice.
 
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -29,6 +32,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE = 'https://firstrungs.org';
 export const REGISTRY = 'catalog/credentials.csv';
 export const CONFIRMATIONS = 'catalog/credential-confirmations.csv';
+// Credentials that left their last ladder on purpose, so npm run check can tell that from a broken match.
+export const REMOVALS = 'catalog/credential-removals.csv';
+export const REMOVAL_COLUMNS = ['credential_id', 'date', 'reason'];
 export const COLUMNS = ['id', 'name', 'kind', 'issuer', 'institution_ids', 'url', 'status', 'replaced_by', 'also_known_as', 'listed_as', 'note'];
 export const CONFIRMATION_COLUMNS = ['credential_id', 'ladder', 'rung', 'confirmed_by', 'role', 'date', 'evidence_url'];
 export const KINDS = ['merit badge', 'AP exam', 'exam', 'certificate', 'license', 'degree', 'apprenticeship', 'award', 'course', 'other'];
@@ -78,6 +84,15 @@ export const csvCell = (v) => { const s = String(v ?? ''); return /[",\n\r]/.tes
 export const csvLine = (cells) => cells.map(csvCell).join(',');
 const registryLine = (r) => csvLine(COLUMNS.map((c) => (Array.isArray(r[c]) ? r[c].join('|') : r[c] ?? '')));
 
+// The registry as it is used: each record also belongs to the institutions its issuer names today, so adding an
+// institution or an alias links its credentials by itself. A merged institution hands over to the one that replaced it.
+export function linkedRegistry(root = ROOT) {
+  const insts = loadInstitutions(root);
+  const match = matcher(insts);
+  const now = new Map(insts.map((i) => [i.id, i.replaced_by || i.id]));
+  return loadRegistry(root).map((r) => ({ ...r, institution_ids: [...new Set([...r.institution_ids.map((i) => now.get(i) || i), ...match(r.issuer)])] }));
+}
+
 // Every ladder's name, size, status and rungs. A skill rung answers to its slug and to its order,
 // because rung pages use one and ladder.yaml the other.
 export function ladderIndex(root = ROOT) {
@@ -115,6 +130,7 @@ export function credentialListings(root = ROOT) {
 const SCOPE = /^(.*\S)\s+@([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/;
 const parseAlias = (a) => { const m = a.match(SCOPE); return m ? { text: m[1], ladder: m[2], rung: m[3] ?? null } : { text: a, ladder: null, rung: null }; };
 const ownersMatch = (a, b) => (!a.length && !b.length) || a.some((x) => b.includes(x));
+const sameOwner = (r, x) => ownersMatch(r.institution_ids, x.institution_ids) || (!!x.issuer && !!r.issuer && issuerKey(r.issuer) === issuerKey(x.issuer));
 
 export function resolver(registry, ladders) {
   const byKey = new Map();
@@ -137,13 +153,13 @@ export function resolver(registry, ladders) {
     if (narrow.length) return uniq(narrow);
     const onLadder = c.filter((e) => e.ladder);
     if (onLadder.length) return uniq(onLadder);
-    return uniq(c.filter((e) => ownersMatch(e.r.institution_ids, x.institution_ids)));
+    return uniq(c.filter((e) => sameOwner(e.r, x)));
   };
 }
 
 // Every listing grouped by the credential it names; a wording with no ID yet stands on its own.
 export function credentialGroups(root = ROOT) {
-  const find = resolver(loadRegistry(root), ladderIndex(root));
+  const find = resolver(linkedRegistry(root), ladderIndex(root));
   const groups = new Map();
   for (const x of credentialListings(root)) {
     const records = find(x);
@@ -159,7 +175,7 @@ export function credentialGroups(root = ROOT) {
 export const rungPath = (ladder, rung) => `/ladders/${ladder.id}/${ladder.size === 'skill' ? rung.slug : rung.rung}/`;
 
 export function buildCredentials(root = ROOT) {
-  const registry = loadRegistry(root);
+  const registry = linkedRegistry(root);
   const ladders = ladderIndex(root);
   const find = resolver(registry, ladders);
   const institutions = loadInstitutions(root);
@@ -176,7 +192,7 @@ export function buildCredentials(root = ROOT) {
     for (const r of records) {
       const key = `${ladder.id}|${rung.slug ?? rung.rung}`;
       const own = placements.get(r.id);
-const wording = x.credential === r.name ? null : x.credential;
+      const wording = x.credential === r.name ? null : x.credential;
       const seen = own.get(key);
       // ladder.yaml carries the note, so its entry leads when the rung page lists the credential too.
       if (seen) { if (!seen.note && x.note) { seen.note = x.note; seen.wording = wording; } continue; }
@@ -198,11 +214,10 @@ const wording = x.credential === r.name ? null : x.credential;
       note: r.note || null, waiting_for_ladder: r.status === 'listed' && !list.length, placements: list,
     };
   }).sort((a, b) => a.name.localeCompare(b.name, 'en') || (a.id < b.id ? -1 : 1));
-  const used = new Set(credentials.flatMap((c) => c.institution_ids));
   return {
     credentials, unregistered, problems, ladders,
-    institutions: institutions.filter((i) => used.has(i.id)).map((i) => ({
-      id: i.id, name: i.name, url: /^https:/.test(i.url) ? i.url : null, type: i.type && i.type !== '—' ? i.type : null, facts_checked: i.verified === 'yes',
+    institutions: institutions.map((i) => ({
+      id: i.id, name: i.name, url: /^https:/.test(i.url) ? i.url : null, type: i.type && i.type !== '—' ? i.type : null, facts_checked: i.verified === 'yes', replaced_by: i.replaced_by || null,
       credentials: credentials.filter((c) => c.institution_ids.includes(i.id)).length,
     })).sort((a, b) => a.name.localeCompare(b.name, 'en')),
   };
@@ -225,6 +240,51 @@ export function credentialsCsv(list) {
   return [csvLine(head), ...rows].join('\n') + '\n';
 }
 
+// ---------- what changed since the base branch ----------
+// What the ladders and the list said at a git ref, read with today's rules. null when the list was not there yet.
+function atRef(root, ref) {
+  const git = (...a) => execFileSync('git', a, { cwd: root, maxBuffer: 1 << 29, stdio: ['ignore', 'pipe', 'ignore'] });
+  try { git('cat-file', '-e', `${ref}:${REGISTRY}`); } catch { return null; }
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-base-'));
+  try {
+    execFileSync('tar', ['-x', '-C', dir], { input: git('archive', ref, 'catalog', 'ladders'), stdio: ['pipe', 'ignore', 'ignore'] });
+    const find = resolver(linkedRegistry(dir), ladderIndex(dir));
+    return {
+      listings: credentialListings(dir).map((x) => ({ x, ids: find(x).map((r) => r.id) })),
+      built: buildCredentials(dir),
+      removals: new Set(readCsv(dir, REMOVALS).map((r) => Object.values(r).join('|'))),
+    };
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+}
+
+// Credentials that lost a rung without anyone saying so. broken: the ladder still lists it, word for word, but it no
+// longer finds its record. reworded: its wording is gone and a wording with no ID took its rung. lost: it is on no ladder now.
+export function lostSince(root, ref) {
+  const base = atRef(root, ref);
+  if (!base) return { broken: [], reworded: [], lost: [] };
+  const now = buildCredentials(root);
+  const at = (p) => `${p.ladder_id}|${p.rung_slug ?? p.rung}`;
+  const byId = new Map(now.credentials.map((c) => [c.id, c]));
+  const live = (id) => byId.get(byId.get(id)?.replaced_by || id);
+  const text = (x) => `${x.ladder}|${x.credential}`;
+  const spot = (ladders, x) => { const g = ladders.get(x.ladder)?.rungs.get(String(x.rung)); return `${x.ladder}|${g?.slug ?? g?.rung}`; };
+  const unmatched = new Set(now.unregistered.map(text));
+  const before = new Set(base.listings.map(({ x }) => text(x)));
+  const fresh = now.unregistered.filter((x) => !before.has(text(x)));
+  const pairs = (list) => [...new Map(list.map((e) => [`${e.id}|${text(e.x)}`, e])).values()];
+  const broken = pairs(base.listings.flatMap(({ x, ids }) => (unmatched.has(text(x)) ? ids.map((id) => ({ id, x })) : [])));
+  const reworded = pairs(base.built.credentials.flatMap((c) => {
+    const c2 = live(c.id);
+    if (!c2 || c2.status === 'withdrawn') return [];
+    const has = new Set(c2.placements.map(at));
+    const gone = new Set(c.placements.map(at).filter((k) => !has.has(k)));
+    return fresh.filter((x) => gone.has(spot(now.ladders, x))).map((x) => ({ id: c2.id, x }));
+  }));
+  const meant = new Set(readCsv(root, REMOVALS).filter((r) => !base.removals.has(Object.values(r).join('|'))).map((r) => r.credential_id));
+  const lost = base.built.credentials.filter((c) => c.placements.length && byId.get(c.id)?.waiting_for_ladder && !meant.has(c.id)).map((c) => ({ id: c.id, from: c.placements[0].ladder_id }));
+  return { broken, reworded, lost };
+}
+
 // ---------- checks (npm run check) ----------
 // A wording with no ID yet is only a notice, so a new ladder is never held up by it.
 export function credentialProblems(root = ROOT, { baseRef = null } = {}) {
@@ -235,7 +295,14 @@ export function credentialProblems(root = ROOT, { baseRef = null } = {}) {
   if (head !== COLUMNS.join(',')) return { errors: [`the columns must be ${COLUMNS.join(',')}`], unregistered: [] };
   const registry = loadRegistry(root);
   const byId = new Map();
-  const insts = new Set(loadInstitutions(root).map((i) => i.id));
+  const instRows = loadInstitutions(root);
+  const insts = new Map(instRows.map((i) => [i.id, i]));
+  for (const i of instRows) {
+    if (!i.replaced_by) continue;
+    const t = insts.get(i.replaced_by);
+    if (!t) errors.push(`catalog/institutions.csv: ${i.id}: replaced_by "${i.replaced_by}" is not in the file`);
+    else if (t.replaced_by) errors.push(`catalog/institutions.csv: ${i.id}: replaced_by must name the current institution, not ${t.id}, which was replaced too`);
+  }
   for (const r of registry) {
     if (!ID.test(r.id)) errors.push(`"${r.id}" is not a valid ID (lowercase letters, numbers and hyphens)`);
     if (byId.has(r.id)) errors.push(`${r.id} is used twice; an ID is never reused`);
@@ -264,9 +331,19 @@ export function credentialProblems(root = ROOT, { baseRef = null } = {}) {
     if (!['issuer', 'maintainer'].includes(c.role)) errors.push(`${CONFIRMATIONS}: ${k} must say role issuer or maintainer`);
     if (!c.confirmed_by || !/^\d{4}-\d{2}-\d{2}$/.test(c.date) || !/^https:\/\/\S+$/.test(c.evidence_url)) errors.push(`${CONFIRMATIONS}: ${k} needs confirmed_by, a date and an evidence_url`);
   }
+  for (const r of readCsv(root, REMOVALS)) {
+    if (!byId.has(r.credential_id)) errors.push(`${REMOVALS}: "${r.credential_id}" is not in the registry`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date) || !r.reason) errors.push(`${REMOVALS}: ${r.credential_id} needs a date and a reason`);
+  }
   if (baseRef) {
-    let before = '';
-    try { before = execFileSync('git', ['show', `${baseRef}:${REGISTRY}`], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }); } catch { /* new in this change */ }
+    const show = (f) => { try { return execFileSync('git', ['show', `${baseRef}:${f}`], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return ''; /* new in this change */ } };
+    for (const i of parseCsv(show('catalog/institutions.csv') || 'id\n')) if (!insts.has(i.id)) errors.push(`catalog/institutions.csv: ${i.id} was removed; keep the row, and set replaced_by if another institution took over`);
+    const before = show(REGISTRY);
+    const gone = lostSince(root, baseRef);
+    for (const { id, x } of gone.broken) errors.push(`${id} lost ${x.ladder} ${x.rung}: the ladder still lists "${x.credential}" [${x.issuer}], but it no longer finds this record. Undo the change to its institution or name, or add the wording to the record's listed_as`);
+    for (const { id, x } of gone.reworded) errors.push(`${id} lost ${x.ladder} ${x.rung}, where "${x.credential}" has no ID. If it is the same credential in new words, run: npm run credentials -- --add --same <new-id>=${id}`);
+    const said = new Set([...gone.broken, ...gone.reworded].map((e) => e.id));
+    for (const { id, from } of gone.lost) if (!said.has(id)) errors.push(`${id} is on no ladder now (it was on ${from}). If that is on purpose, add it to ${REMOVALS} with the date and the reason, or set its status to withdrawn`);
     if (before) for (const r of parseRegistry(before)) if (!byId.has(r.id)) errors.push(`${r.id} was removed; keep the record and set its status to withdrawn (and replaced_by if another record took over)`);
   }
   return { errors, unregistered: built.unregistered };
@@ -290,14 +367,15 @@ export function guessKind(name, institutionIds = []) {
 export function newRecords(root = ROOT) {
   const { unregistered } = buildCredentials(root);
   const taken = new Set(loadRegistry(root).map((r) => r.id));
+  // Each group keeps its listings, so a wording can be filed under an existing record instead.
   const groups = [];
   for (const x of unregistered) {
     const k = credentialKey(x.credential);
     const g = groups.find((y) => y.key === k && ownersMatch(y.institution_ids, x.institution_ids));
-    if (g) { g.institution_ids = [...new Set([...g.institution_ids, ...x.institution_ids])]; continue; }
-    groups.push({ key: k, x, institution_ids: x.institution_ids });
+    if (g) { g.institution_ids = [...new Set([...g.institution_ids, ...x.institution_ids])]; g.listings.push(x); continue; }
+    groups.push({ key: k, x, institution_ids: x.institution_ids, listings: [x] });
   }
-  return groups.map(({ x, institution_ids }) => {
+  return groups.map(({ x, institution_ids, listings }) => {
     let name = credentialName(x.credential, { keepAcronyms: true });
     const kind = guessKind(name, institution_ids);
     if (kind === 'AP exam') name += ' exam';
@@ -307,24 +385,68 @@ export function newRecords(root = ROOT) {
     let id = base;
     for (let i = 2; taken.has(id); i += 1) id = `${base}-${i}`;
     taken.add(id);
-    return { id, name, kind, issuer: x.issuer || '', institution_ids, url: x.url || '', status: 'listed', replaced_by: '', also_known_as: [], listed_as: [], note: '' };
+    return { id, name, kind, issuer: x.issuer || '', institution_ids, url: x.url || '', status: 'listed', replaced_by: '', also_known_as: [], listed_as: [], note: '', listings };
   });
 }
 
 // Records that may be one credential: same institution and nearly the same words. For a person to judge.
+const SKIP = new Set('the a an of and or in for to with from by at on exam certification certificate certified course completion program training level'.split(' '));
+const words = (n) => new Set(n.toLowerCase().replace(/\badvanced placement\b/g, 'ap').replace(/[^a-z0-9+&]+/g, ' ').split(' ').filter((w) => w && !SKIP.has(w)));
+const overlap = (a, b) => { const both = [...a].filter((w) => b.has(w)).length; return both / (a.size + b.size - both || 1); };
+const sameUrl = (a, b) => !!normUrl(a) && normUrl(a) === normUrl(b);
+
 export function nearMatches(registry, only = null) {
-  const skip = new Set('the a an of and or in for to with from by at on exam certification certificate certified course completion program training level'.split(' '));
-  const words = (n) => new Set(n.toLowerCase().replace(/[^a-z0-9+&]+/g, ' ').split(' ').filter((w) => w && !skip.has(w)));
   const rows = registry.filter((r) => !r.replaced_by).map((r) => ({ r, w: words(r.name) }));
   const out = [];
   rows.forEach((a, i) => rows.slice(i + 1).forEach((b) => {
     if (only && !only.has(a.r.id) && !only.has(b.r.id)) return;
     if (!ownersMatch(a.r.institution_ids, b.r.institution_ids)) return;
-    const both = [...a.w].filter((w) => b.w.has(w)).length;
-    const score = both / new Set([...a.w, ...b.w]).size;
-    if (score >= 0.8 || (score >= 0.6 && normUrl(a.r.url) && normUrl(a.r.url) === normUrl(b.r.url))) out.push([a.r.id, b.r.id, score]);
+    const score = overlap(a.w, b.w);
+    if (score >= 0.8 || (score >= 0.6 && sameUrl(a.r.url, b.r.url))) out.push([a.r.id, b.r.id, score]);
   }));
   return out.sort((x, y) => y[2] - x[2]);
+}
+
+// Existing records that a new one may really be. Wider than nearMatches, because a second ID for one credential
+// cannot be taken back: the same name at any institution, nearly the same words, a loose match to a record that is
+// on no ladder (its wording may have just changed), or the record that held the same rung on the base branch.
+export function closeRecords(row, credentials, reworded = []) {
+  const w = words(row.name);
+  const key = credentialKey(row.name);
+  const mine = new Set(row.listings.map((x) => `${x.ladder}|${x.credential}`));
+  const was = new Set(reworded.filter((e) => mine.has(`${e.x.ladder}|${e.x.credential}`)).map((e) => e.id));
+  return credentials.filter((c) => {
+    if (c.replaced_by) return false;
+    if (was.has(c.id)) return true;
+    const names = [c.name, ...c.also_known_as];
+    if (names.some((n) => credentialKey(n) === key)) return true;
+    if (row.institution_ids.length && c.institution_ids.length && !ownersMatch(row.institution_ids, c.institution_ids)) return false;
+    const score = Math.max(...names.map((n) => overlap(w, words(n))));
+    return score >= 0.8 || (score >= 0.6 && sameUrl(row.url, c.url)) || (c.waiting_for_ladder && (score >= 0.5 || (score > 0 && sameUrl(row.url, c.url))));
+  }).map((c) => c.id);
+}
+
+// --add. Writes nothing while any new record may be an existing one and nobody has said which.
+// same: { 'new-id': 'existing-id' } files its wordings under that record. fresh: ['new-id'] says it is its own credential.
+export function addRecords(root = ROOT, { same = {}, fresh = [], baseRef = null } = {}) {
+  const rows = newRecords(root);
+  const { credentials } = buildCredentials(root);
+  const reworded = baseRef ? lostSince(root, baseRef).reworded : [];
+  const registry = loadRegistry(root);
+  const ids = new Map(registry.map((r) => [r.id, r]));
+  const errors = [];
+  for (const id of [...Object.keys(same), ...fresh]) if (!rows.some((r) => r.id === id)) errors.push(`"${id}" is not one of the new IDs`);
+  for (const id of Object.values(same)) if (!ids.has(id) || ids.get(id).replaced_by) errors.push(`"${id}" is not a current record`);
+  const asked = rows.filter((r) => !same[r.id] && !fresh.includes(r.id)).map((r) => ({ row: r, close: closeRecords(r, credentials, reworded) })).filter((a) => a.close.length);
+  if (asked.length || errors.length) return { added: [], filed: [], asked, errors };
+  const filed = rows.filter((r) => same[r.id]);
+  for (const r of filed) {
+    const to = ids.get(same[r.id]);
+    to.listed_as = [...new Set([...to.listed_as, ...r.listings.map((x) => `${credentialName(x.credential, { keepAcronyms: true })} @${x.ladder}`)])];
+  }
+  const added = rows.filter((r) => !same[r.id]);
+  if (rows.length) fs.writeFileSync(path.join(root, REGISTRY), [COLUMNS.join(','), ...[...registry, ...added].map(registryLine)].join('\n') + '\n');
+  return { added, filed, asked, errors };
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -333,21 +455,34 @@ if (isMain) {
   else {
     let added = null;
     if (process.argv.includes('--add')) {
-      const rows = newRecords();
-      if (rows.length) fs.appendFileSync(path.join(ROOT, REGISTRY), rows.map(registryLine).join('\n') + '\n');
+      const values = (flag) => process.argv.flatMap((a, i) => (a === flag ? String(process.argv[i + 1] || '').split(',') : []));
+      const done = addRecords(ROOT, { same: Object.fromEntries(values('--same').map((v) => v.split('='))), fresh: values('--new'), baseRef: process.env.BASE_REF || 'origin/main' });
+      if (done.errors.length || done.asked.length) {
+        done.errors.forEach((e) => console.error(e));
+        if (done.asked.length) console.error(`Nothing was added. ${done.asked.length} new wording${done.asked.length === 1 ? ' looks' : 's look'} like a credential that already has an ID:\n`);
+        for (const { row, close } of done.asked) {
+          console.error(`  "${row.name}" [${row.issuer}] on ${[...new Set(row.listings.map((x) => `${x.ladder} ${x.rung}`))].join(', ')}`);
+          close.slice(0, 5).forEach((id) => console.error(`    the same credential?   --same ${row.id}=${id}`));
+          console.error(`    a different one?       --new ${row.id}`);
+        }
+        console.error('\nRun it again with one answer for each: npm run credentials -- --add --same … --new …');
+        process.exit(1);
+      }
+      const rows = done.added;
+      done.filed.forEach((r) => console.log(`Filed "${r.name}" under its existing record`));
       added = new Set(rows.map((r) => r.id));
       console.log(`Added ${rows.length} record${rows.length === 1 ? '' : 's'} to ${REGISTRY}. Check each name, kind and issuer before you commit:`);
       rows.forEach((r) => console.log(`  ${r.id}  (${r.kind})  ${r.name}`));
     }
     const b = buildCredentials();
     const count = (f) => b.credentials.filter(f).length;
-    console.log(`${b.credentials.length} credentials from ${b.institutions.length} institutions; ${count((c) => c.waiting_for_ladder)} waiting for a ladder; ${count((c) => c.status === 'withdrawn')} withdrawn.`);
+    console.log(`${b.credentials.length} credentials from ${b.institutions.filter((i) => i.credentials).length} institutions; ${count((c) => c.waiting_for_ladder)} waiting for a ladder; ${count((c) => c.status === 'withdrawn')} withdrawn.`);
     for (const k of KINDS) console.log(`  ${String(count((c) => c.kind === k)).padStart(5)}  ${k}`);
     if (b.unregistered.length) {
       console.log(`\n${b.unregistered.length} listings have no ID yet (npm run credentials -- --add):`);
       b.unregistered.forEach((x) => console.log(`  ${x.ladder} ${x.rung}: ${x.credential} [${x.issuer}]`));
     }
-    const near = nearMatches(loadRegistry(), added);
+    const near = nearMatches(linkedRegistry(), added);
     console.log(`\n${near.length} pairs may be one credential${added ? ' among the new records' : ''}${near.length ? ' (merge with replaced_by, or leave them apart if unsure)' : ''}:`);
     near.slice(0, added ? 100 : 20).forEach(([x, y]) => console.log(`  ${x}  =?  ${y}`));
   }

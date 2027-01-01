@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { mkTmp } from './tmpdir.mjs';
 import {
-  buildCredentials, credentialKey, credentialName, credentialProblems, credentialsCsv, credentialGroups, newRecords,
+  buildCredentials, credentialKey, credentialName, credentialProblems, credentialsCsv, credentialGroups, newRecords, addRecords, REMOVALS, REMOVAL_COLUMNS,
   parseRegistry, resolver, COLUMNS, CONFIRMATION_COLUMNS, KINDS, REGISTRY, CONFIRMATIONS,
 } from '../tools/credentials.mjs';
 import { parseCsv, CSV_COLUMNS } from '../tools/institutions.mjs';
@@ -63,12 +63,13 @@ test('matching: the narrowest alias wins, other institutions never match, merged
 });
 
 // A small repository of its own, so the rules can be broken one at a time.
-function fixture({ registry, confirmations = '', credential = 'Welding merit badge' }) {
+function fixture({ registry, confirmations = '', credential = 'Welding merit badge', issuer = 'Scouting America', institutions = '' }) {
   const dir = mkTmp('fr-cred-');
   const put = (f, t) => { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), t); };
-  put('ladders/welding/ladder.yaml', `id: welding\nname: Welding\nsize: field\nstatus: draft\ncredential_crosswalk:\n  - credential: ${credential}\n    issuer: Scouting America\n    rung: 20\n    note: A proposal.\n`);
+  put('ladders/welding/ladder.yaml', `id: welding\nname: Welding\nsize: field\nstatus: draft\ncredential_crosswalk:\n  - credential: ${credential}\n    issuer: ${issuer}\n    rung: 20\n    note: A proposal.\n`);
   put('ladders/welding/rungs/020.md', '---\nrung: 20\ntitle: First beads\n---\n');
-  put('catalog/institutions.csv', `${CSV_COLUMNS.join(',')}\nscouting-america,Scouting America,,https://www.scouting.org,1910,Irving,Youth organization,,no\n`);
+  put('catalog/institutions.csv', `${CSV_COLUMNS.join(',')}\nscouting-america,Scouting America,,https://www.scouting.org,1910,Irving,Youth organization,,no,\n${institutions}`);
+  put(REMOVALS, `${REMOVAL_COLUMNS.join(',')}\n`);
   put(REGISTRY, `${COLUMNS.join(',')}\n${registry.join('\n')}\n`);
   put(CONFIRMATIONS, `${CONFIRMATION_COLUMNS.join(',')}\n${confirmations}\n`);
   return dir;
@@ -107,6 +108,85 @@ test('a new wording is a notice, not an error, and --add gives it an ID', () => 
   assert.equal(p.unregistered.length, 1);
   const [r] = newRecords(dir);
   assert.deepEqual([r.id, r.name, r.kind], ['scouting-america-metalwork-merit-badge', 'Metalwork merit badge', 'merit badge']);
+});
+
+// Commits the fixture, so a later edit can be compared with it.
+function committed(o) {
+  const dir = fixture(o);
+  const git = (...a) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.org', '-c', 'commit.gpgsign=false', ...a], { cwd: dir, stdio: 'pipe' });
+  git('init', '-q'); git('add', '-A'); git('commit', '-qm', 'one');
+  const edit = (f, from, to) => { const p = path.join(dir, f); const s = fs.readFileSync(p, 'utf8'); assert.ok(s.includes(from)); fs.writeFileSync(p, s.replace(from, to)); };
+  return { dir, edit, errors: () => credentialProblems(dir, { baseRef: 'HEAD' }).errors.join('\n'), add: (answers) => addRecords(dir, { baseRef: 'HEAD', ...answers }) };
+}
+const INST = 'catalog/institutions.csv';
+const LADDER = 'ladders/welding/ladder.yaml';
+
+test('naming an institution that had no record keeps its credentials and links them', () => {
+  const t = committed({ registry: ['guild,Guild card,certificate,Guild of Welders,,,listed,,,,'], credential: 'Guild card', issuer: 'Guild of Welders' });
+  fs.appendFileSync(path.join(t.dir, INST), 'guild-of-welders,Guild of Welders,,https://example.org,—,—,—,,no,\n');
+  const [c] = buildCredentials(t.dir).credentials;
+  assert.deepEqual([c.placements.length, c.institution_ids], [1, ['guild-of-welders']]);
+  assert.equal(t.errors(), '');
+  assert.deepEqual(newRecords(t.dir), []);
+});
+
+test('an institution change that does break a match fails the check, and --add asks instead of making a second ID', () => {
+  // The record and the ladder word the issuer differently, and only the ladder's words name the new institution.
+  const t = committed({ registry: ['guild,Guild card,certificate,A welding guild,,,listed,,,,'], credential: 'Guild card', issuer: 'Guild of Welders' });
+  assert.equal(t.errors(), '');
+  fs.appendFileSync(path.join(t.dir, INST), 'guild-of-welders,Guild of Welders,,https://example.org,—,—,—,,no,\n');
+  assert.match(t.errors(), /guild lost welding 20: the ladder still lists "Guild card"/);
+  const before = fs.readFileSync(path.join(t.dir, REGISTRY), 'utf8');
+  const r = t.add();
+  assert.deepEqual(r.asked.map((a) => a.close), [['guild']]);
+  assert.equal(fs.readFileSync(path.join(t.dir, REGISTRY), 'utf8'), before, 'nothing was written');
+  assert.equal(t.add({ same: { [r.asked[0].row.id]: 'guild' } }).filed.length, 1);
+  assert.equal(t.errors(), '');
+});
+
+test('a reworded credential fails the check until it is filed under its record or given its own ID', () => {
+  for (const words of ['Welding badge for Scouts', 'Metal joining award']) {
+    const t = committed({ registry: [WELD] });
+    t.edit(LADDER, 'Welding merit badge', words);
+    assert.match(t.errors(), /weld lost welding 20, where .* has no ID/, words);
+    const [a] = t.add().asked;
+    assert.deepEqual(a.close, ['weld'], words);
+    assert.match(t.add({ same: { [a.row.id]: 'nobody' } }).errors.join(), /not a current record/);
+    t.add({ same: { [a.row.id]: 'weld' } });
+    assert.equal(t.errors(), '');
+    assert.equal(buildCredentials(t.dir).credentials.length, 1, 'still one record');
+  }
+  const t = committed({ registry: [WELD] });
+  t.edit(LADDER, 'Welding merit badge', 'Metal joining award');
+  t.add({ fresh: [t.add().asked[0].row.id] });
+  assert.match(t.errors(), /weld is on no ladder now/, 'a new ID does not excuse the old record');
+});
+
+test('a credential may leave its last ladder only on purpose', () => {
+  const t = committed({ registry: [WELD] });
+  t.edit(LADDER, /credential_crosswalk[\s\S]*/.exec(fs.readFileSync(path.join(t.dir, LADDER), 'utf8'))[0], '');
+  assert.match(t.errors(), /weld is on no ladder now \(it was on welding\)/);
+  fs.appendFileSync(path.join(t.dir, REMOVALS), 'weld,2027-01-02,It did not fit the rung\n');
+  assert.equal(t.errors(), '');
+  const w = committed({ registry: [WELD] });
+  w.edit(LADDER, /credential_crosswalk[\s\S]*/.exec(fs.readFileSync(path.join(w.dir, LADDER), 'utf8'))[0], '');
+  w.edit(REGISTRY, ',listed,', ',withdrawn,');
+  assert.equal(w.errors(), '');
+});
+
+test('institution IDs: never removed, and a merged one hands its credentials over', () => {
+  const t = committed({ registry: [WELD], institutions: 'scouts-of-america,Scouts of America,Old Scouts,https://example.org,—,—,—,,no,\n' });
+  const row = fs.readFileSync(path.join(t.dir, INST), 'utf8').split('\n')[2];
+  t.edit(INST, `${row}\n`, '');
+  assert.match(t.errors(), /scouts-of-america was removed/);
+  const m = committed({ registry: [WELD], institutions: 'scouts-of-america,Scouts of America,Old Scouts,https://example.org,—,—,—,,no,\n' });
+  m.edit(INST, 'Youth organization,,no,', 'Youth organization,,no,scouts-of-america');
+  assert.equal(m.errors(), '');
+  const b = buildCredentials(m.dir);
+  assert.deepEqual([b.credentials[0].institution_ids, b.credentials[0].placements.length], [['scouts-of-america'], 1]);
+  assert.deepEqual(b.institutions.map((i) => [i.id, i.replaced_by, i.credentials]), [['scouting-america', 'scouts-of-america', 0], ['scouts-of-america', null, 1]]);
+  m.edit(INST, 'scouts-of-america\n', 'nobody\n');
+  assert.match(m.errors(), /replaced_by "nobody" is not in the file/);
 });
 
 test('credentialGroups counts every listing once for each credential it names', () => {
