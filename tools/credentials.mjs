@@ -258,12 +258,11 @@ function atRef(root, ref) {
 }
 
 // Credentials that lost a rung without anyone saying so. broken: the ladder still lists it, word for word, but it no
-// longer finds its record. reworded: its wording is gone and a wording with no ID took its rung. lost: it is on no ladder now.
+// longer finds its record. reworded: its wording is gone from a place where a wording with no ID now stands. lost: it is on no ladder now.
 export function lostSince(root, ref) {
   const base = atRef(root, ref);
   if (!base) return { broken: [], reworded: [], lost: [] };
   const now = buildCredentials(root);
-  const at = (p) => `${p.ladder_id}|${p.rung_slug ?? p.rung}`;
   const byId = new Map(now.credentials.map((c) => [c.id, c]));
   const live = (id) => byId.get(byId.get(id)?.replaced_by || id);
   const text = (x) => `${x.ladder}|${x.credential}`;
@@ -273,12 +272,13 @@ export function lostSince(root, ref) {
   const fresh = now.unregistered.filter((x) => !before.has(text(x)));
   const pairs = (list) => [...new Map(list.map((e) => [`${e.id}|${text(e.x)}`, e])).values()];
   const broken = pairs(base.listings.flatMap(({ x, ids }) => (unmatched.has(text(x)) ? ids.map((id) => ({ id, x })) : [])));
-  const reworded = pairs(base.built.credentials.flatMap((c) => {
-    const c2 = live(c.id);
-    if (!c2 || c2.status === 'withdrawn') return [];
-    const has = new Set(c2.placements.map(at));
-    const gone = new Set(c.placements.map(at).filter((k) => !has.has(k)));
-    return fresh.filter((x) => gone.has(spot(now.ladders, x))).map((x) => ({ id: c2.id, x }));
+  // Compared place by place (ladder.yaml and the rung page each list credentials), so a change to only one of them counts.
+  const place = (ladders, x) => `${spot(ladders, x)}|${x.source}`;
+  const still = new Set(credentialListings(root).map((x) => `${place(now.ladders, x)}|${x.credential}`));
+  const reworded = pairs(base.listings.flatMap(({ x: old, ids }) => {
+    const here = place(base.built.ladders, old);
+    if (!ids.length || still.has(`${here}|${old.credential}`)) return [];
+    return ids.map(live).filter((c) => c && c.status === 'listed').flatMap((c) => fresh.filter((x) => place(now.ladders, x) === here).map((x) => ({ id: c.id, x })));
   }));
   const meant = new Set(readCsv(root, REMOVALS).filter((r) => !base.removals.has(Object.values(r).join('|'))).map((r) => r.credential_id));
   const lost = base.built.credentials.filter((c) => c.placements.length && byId.get(c.id)?.waiting_for_ladder && !meant.has(c.id)).map((c) => ({ id: c.id, from: c.placements[0].ladder_id }));
@@ -340,8 +340,8 @@ export function credentialProblems(root = ROOT, { baseRef = null } = {}) {
     for (const i of parseCsv(show('catalog/institutions.csv') || 'id\n')) if (!insts.has(i.id)) errors.push(`catalog/institutions.csv: ${i.id} was removed; keep the row, and set replaced_by if another institution took over`);
     const before = show(REGISTRY);
     const gone = lostSince(root, baseRef);
-    for (const { id, x } of gone.broken) errors.push(`${id} lost ${x.ladder} ${x.rung}: the ladder still lists "${x.credential}" [${x.issuer}], but it no longer finds this record. Undo the change to its institution or name, or add the wording to the record's listed_as`);
-    for (const { id, x } of gone.reworded) errors.push(`${id} lost ${x.ladder} ${x.rung}, where "${x.credential}" has no ID. If it is the same credential in new words, run: npm run credentials -- --add --same <new-id>=${id}`);
+    for (const { id, x } of gone.broken) errors.push(`${id} lost ${x.ladder} ${x.rung}: the ladder still lists "${x.credential}" [${x.issuer}], but it no longer finds this record. If its institution changed, add that institution's ID to the record's institution_ids; if its name changed, add the wording to listed_as`);
+    for (const { id, x } of gone.reworded) errors.push(`${id} was listed at ${x.ladder} ${x.rung}, where "${x.credential}" now stands with no ID. If it is the same credential in new words, run: npm run credentials -- --add, and answer --same <new-id>=${id}. If not, answer --new <new-id>`);
     const said = new Set([...gone.broken, ...gone.reworded].map((e) => e.id));
     for (const { id, from } of gone.lost) if (!said.has(id)) errors.push(`${id} is on no ladder now (it was on ${from}). If that is on purpose, add it to ${REMOVALS} with the date and the reason, or set its status to withdrawn`);
     if (before) for (const r of parseRegistry(before)) if (!byId.has(r.id)) errors.push(`${r.id} was removed; keep the record and set its status to withdrawn (and replaced_by if another record took over)`);

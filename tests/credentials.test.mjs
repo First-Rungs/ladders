@@ -63,11 +63,11 @@ test('matching: the narrowest alias wins, other institutions never match, merged
 });
 
 // A small repository of its own, so the rules can be broken one at a time.
-function fixture({ registry, confirmations = '', credential = 'Welding merit badge', issuer = 'Scouting America', institutions = '' }) {
+function fixture({ registry, confirmations = '', credential = 'Welding merit badge', issuer = 'Scouting America', institutions = '', rungPage = '' }) {
   const dir = mkTmp('fr-cred-');
   const put = (f, t) => { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), t); };
   put('ladders/welding/ladder.yaml', `id: welding\nname: Welding\nsize: field\nstatus: draft\ncredential_crosswalk:\n  - credential: ${credential}\n    issuer: ${issuer}\n    rung: 20\n    note: A proposal.\n`);
-  put('ladders/welding/rungs/020.md', '---\nrung: 20\ntitle: First beads\n---\n');
+  put('ladders/welding/rungs/020.md', '---\nrung: 20\ntitle: First beads\n' + rungPage + '---\n');
   put('catalog/institutions.csv', `${CSV_COLUMNS.join(',')}\nscouting-america,Scouting America,,https://www.scouting.org,1910,Irving,Youth organization,,no,\n${institutions}`);
   put(REMOVALS, `${REMOVAL_COLUMNS.join(',')}\n`);
   put(REGISTRY, `${COLUMNS.join(',')}\n${registry.join('\n')}\n`);
@@ -148,7 +148,7 @@ test('a reworded credential fails the check until it is filed under its record o
   for (const words of ['Welding badge for Scouts', 'Metal joining award']) {
     const t = committed({ registry: [WELD] });
     t.edit(LADDER, 'Welding merit badge', words);
-    assert.match(t.errors(), /weld lost welding 20, where .* has no ID/, words);
+    assert.match(t.errors(), /weld was listed at welding 20, where .* no ID/, words);
     const [a] = t.add().asked;
     assert.deepEqual(a.close, ['weld'], words);
     assert.match(t.add({ same: { [a.row.id]: 'nobody' } }).errors.join(), /not a current record/);
@@ -160,6 +160,14 @@ test('a reworded credential fails the check until it is filed under its record o
   t.edit(LADDER, 'Welding merit badge', 'Metal joining award');
   t.add({ fresh: [t.add().asked[0].row.id] });
   assert.match(t.errors(), /weld is on no ladder now/, 'a new ID does not excuse the old record');
+});
+
+test('rewording only ladder.yaml is caught even while the rung page keeps the old words', () => {
+  const t = committed({ registry: [WELD], rungPage: 'credentials:\n  - credential: Welding merit badge\n    issuer: Scouting America\n' });
+  t.edit(LADDER, 'Welding merit badge', 'Metal joining award');
+  assert.equal(buildCredentials(t.dir).credentials[0].placements.length, 1, 'the rung page still places it');
+  assert.match(t.errors(), /weld was listed at welding 20/);
+  assert.deepEqual(t.add().asked[0].close, ['weld']);
 });
 
 test('a credential may leave its last ladder only on purpose', () => {
