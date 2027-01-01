@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Employment Projections Table 1.2, median annual wage 2025 (released 27 Aug 2026)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "employers", "data": "employers.csv", "title": "Where secretaries and administrative assistants work, 2025", "format": "share", "note": "Share of secretaries' and administrative assistants' jobs for the five largest employers; the rest work elsewhere. Source: BLS Occupational Outlook Handbook, Secretaries and Administrative Assistants, Work Environment (modified 30 Nov 2026)."}
+]

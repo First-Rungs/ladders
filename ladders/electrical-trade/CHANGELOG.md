@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 (31 Dec 2026)
+- Dead link replaced: a school's copy of the SkillsUSA Electrical Construction Wiring project sheet, which is gone, is replaced by the contest's 2021 standards, posted by the Nebraska Department of Education. No can-do changed.
+
 ## 1.0.2 (25 Dec 2026)
 - Scope: names Wind Turbine Technology among the field ladders this one touches only as a building electrician needs it. No can-do changed.
 

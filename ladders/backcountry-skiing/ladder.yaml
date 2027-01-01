@@ -1,0 +1,321 @@
+id: backcountry-skiing
+name: Backcountry Skiing and Ski Mountaineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Ski touring and ski mountaineering from a first uphill climb at a ski area
+  to a master ski mountaineer and guide: choosing and leading terrain through
+  avalanche country, travelling on glaciers and rescuing a partner from a
+  crevasse, skiing steep lines in any snow, planning multi-day traverses,
+  organising rescues and guiding clients to the standard of a certified ski
+  guide.
+why_it_matters: >
+  Ski touring takes young people into winter mountains under their own power
+  and teaches them to read snow, weather, terrain and their own group, with
+  their partners' lives in their hands. It leads to real work as a ski guide,
+  a tail guide at a lodge or an avalanche field observer, and judging the
+  snowpack and the people on a slope stays human work.
+who_masters:
+  summary: >
+    People who master backcountry skiing and ski mountaineering tend to make
+    careful decisions with an incomplete picture of the snowpack, stay calm
+    when a plan has to change, and take the lead for a party while listening
+    to every member of it. They keep their word to partners, keep training
+    through long climbs and hard seasons, and many go on to guide and teach.
+    The work is done outdoors in all weather and rewards close ties with
+    partners, guests and colleagues. These habits are built on the rungs, not
+    given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner says no to a slope in front of the group, at rung 70 leads trained peers on tours in avalanche terrain, and at rung 90 mentors newer guides.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner learns that a weak layer buried weeks ago can still fail, and at rung 80 argues for a hazard rating from field observations that never tell the whole story.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 40 the learner says early that they are cold or unsure and accepts turning around, and at rung 90 holds to a no on terrain when guests have paid for a big day.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner keeps to a ski area's uphill rules without reminders, and at rung 70 debriefs every tour honestly and changes the next plan because of it.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner practises transceiver searches until they are quick, and at rung 60 races a season of ski mountaineering or carries a full share of the load on a multi-day trip.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-7012.00, 33-9092.00, 27-2022.00, 27-2021.00, 19-2021.00, 39-9032.00]
+workforce_entry:
+  rung: 80
+  roles: ["assistant ski guide", "tail guide", "avalanche field observer"]
+  basis:
+    method: credential
+    note: "Paid work in this field starts once the learner holds professional avalanche training (AIARE or A3 Pro 1, or CAA Avalanche Operations Level 1), a Wilderness First Responder certificate and, for guiding, the AMGA Ski Guide Course, the entry course of the ski guide program; all three sit at rung 80, where the learner assists a lead guide or records observations for an operation. Guiding glaciated terrain under supervision, as after the AMGA assistant exam or as an ACMG Apprentice Ski Guide, is rung 90."
+    sources:
+      - title: Ski and Splitboard Guide Program (prerequisites and program route)
+        publisher: American Mountain Guides Association
+        url: https://amga.com/ski-guide
+      - title: AIARE PRO 1
+        publisher: American Institute for Avalanche Research and Education
+        url: https://avtraining.org/aiare-pro-1/
+      - title: Avalanche Operations Level 1
+        publisher: Canadian Avalanche Association
+        url: https://avalancheassociation.ca/itp/avalanche-operations-level-1/
+      - title: Ski Guide Certification (Apprentice Ski Guide and Ski Guide)
+        publisher: Association of Canadian Mountain Guides
+        url: https://acmg.ca/ski-guide-certificate/
+scope: >
+  Backcountry skiing (ski touring) and ski mountaineering as a field: uphill
+  travel on skins, skiing untracked and variable snow, avalanche terrain
+  choice and snowpack observation, mountain weather, companion and organised
+  rescue, steep snow with ice axe and crampons, glacier travel and crevasse
+  rescue, multi-day hut and camping traverses, ski mountaineering racing as a
+  side path, and guiding and teaching others. Splitboarders climb the same
+  rungs on a splitboard, as the AMGA and ACMG guide programs admit both.
+  Rungs 0 to 30 are built inside the ski area, where a young person can
+  honestly start: skiing every kind of inbounds terrain, skinning a ski area's
+  uphill route with permission, beacon park practice, reading the avalanche
+  forecast and programs such as Know Before You Go, Avalanche Canada's youth
+  lessons and the Snow Sports merit badge (at 30). No rung is tied to an age.
+  Neighbouring ladders: Alpine Skiing and Snowboarding own resort skiing and
+  riding, teaching and coaching, and each meets avalanche terrain once with
+  trained partners; Cross-country Skiing owns Nordic skiing and meets this
+  ladder at day touring; Avalanche Safety (reference skill) holds the
+  avalanche courses, which are never taught here; it counts toward rung 50,
+  where the avalanche terrain gate sits, and its rungs are prerequisites at
+  30, 40, 50, 60 and 80; Wilderness Skills owns camping and overnight travel in
+  general and Wilderness First Aid the care of the injured; Outdoor Leadership
+  and Guiding owns leading groups and guiding as a profession across
+  activities, and this ladder keeps the ski guide's own discipline; the
+  catalogued Mountaineering ladder will own climbing on foot (rock, ice and
+  alpine routes), and the catalogued Ski Patrol and Mountain Rescue ladder
+  will own ski patrol work, avalanche control with explosives and organised
+  mountain rescue teams. Neither is drafted yet; this ladder meets them at
+  steep snow and glaciers (60, 70) and at organised rescue (80, 90).
+  Automation check: forecasting software, snowpack and weather models,
+  slope-angle maps and route-planning apps now do much of the routine work of
+  gathering data and drawing routes. No can-do asks only for that work: rung
+  40 checks app slope shading against the ground, rung 80 uses forecasting
+  software as a tool to check rather than the judge in a hazard assessment,
+  and rung 100 judges models and route software against field observations
+  and says when to override them.
+  Safety: five new Safety Gates, put to Jordan in ops/FOR-JORDAN.md, at rung
+  20 (skinning uphill at a ski area), rung 60 (steep snow with ice axe and
+  crampons, and ski mountaineering races), rung 70 (glaciers and crevasses)
+  and rung 80 (working for clients in avalanche terrain, adults only).
+  Reused word for word: the Alpine Skiing field rung 40 gate (trees, powder
+  and steeps, at 30), the Cross-country Skiing rung 50 gate (tours off groomed
+  trails with a qualified adult, at 40; held with that ladder), the Alpine
+  Skiing field rung 60 rescue practice gate (40, 80) and avalanche terrain
+  gate (50, 60, 70), the Wilderness Skills rung 40 overnight trip gate (60)
+  and rung 100 gate (100), and the Outdoor Leadership and Guiding rung 80
+  training gate (90).
+  Placement: Snow Sports merit badge, AIARE Avalanche Awareness and Avy Savvy
+  at 30; AIARE Avalanche Rescue and Avalanche Canada Companion Rescue Skills
+  at 40; AIARE 1 and AST 1 at 50; AIARE 2, AST 2 and Wilderness First Aid at
+  60; Wilderness First Responder and the AMGA Alpine Skills Course at 70;
+  AIARE PRO 1, CAA Avalanche Operations Level 1, a professional rescue course
+  and the AMGA Ski Guide Course at 80, the first job; the AMGA Advanced Ski
+  Guide Course and Assistant Exam, ACMG Apprentice Ski Guide, AIARE PRO 2 and
+  CAA Avalanche Operations Level 2 at 90; AMGA Ski Guide certification and
+  ACMG Ski Guide at 100.
+  Beyond 100 (a note, not a rung): IFMGA mountain guide (AMGA or ACMG
+  Mountain Guide, adding the rock and alpine disciplines); lead guide and
+  operations manager at a heli- or cat-skiing operation; avalanche forecaster
+  at an avalanche center; AIARE course leader and guide program instructor;
+  World Cup and Olympic ski mountaineering racing.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [skiing-field, snowboarding-field, avalanche-safety, wilderness-skills, first-aid, map-and-compass]
+  feeds: [outdoor-leadership-and-guiding, mountaineering, ski-patrol-and-mountain-rescue, search-and-rescue]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Snow Sports merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    note: About this rung for snow sport hazards and first aid, trail marking, the responsibility code, avalanche precautions and skiing varied terrain. Cited only, never copied; requirements read from an unofficial archive because scouting.org refuses some automated requests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Avalanche Awareness
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 30
+    url: https://avtraining.org/recprogram/
+    note: The Avalanche Awareness rung of the Avalanche Safety ladder, placed here. Proposal until a maintainer confirms.
+  - credential: Avy Savvy (online avalanche tutorial)
+    issuer: Avalanche Canada
+    rung: 30
+    url: https://avysavvy.avalanche.ca/en-ca
+    note: Avalanche Canada's free online awareness tutorial, beside AIARE Avalanche Awareness. Proposal until a maintainer confirms.
+  - credential: Avalanche Rescue
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 40
+    url: https://avtraining.org/aiare-avalanche-rescue/
+    note: Companion rescue before the first tour in avalanche terrain (the rung 50 gate asks for it). Proposal until a maintainer confirms.
+  - credential: Companion Rescue Skills
+    issuer: Avalanche Canada
+    rung: 40
+    url: https://avalanche.ca/training/companion-rescue
+    note: Placed beside AIARE Avalanche Rescue. Proposal until a maintainer confirms.
+  - credential: AIARE 1
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 50
+    url: https://avtraining.org/aiare-level-1/
+    note: Part of the rung 50 avalanche terrain Safety Gate. Sits at 60 on Alpine Skiing and Snowboarding and at 80 on Cross-country Skiing, where avalanche terrain is a smaller part of the field. Proposal until a maintainer confirms.
+  - credential: Avalanche Skills Training 1 (AST 1)
+    issuer: Avalanche Canada
+    rung: 50
+    url: https://avalanche.ca/training
+    note: Canada's recreational Level 1, beside AIARE 1. Proposal until a maintainer confirms.
+  - credential: AIARE 2
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 60
+    url: https://avtraining.org/aiare-level-2/
+    note: The second recreational course, for people who plan and lead tours with peers. Proposal until a maintainer confirms.
+  - credential: Avalanche Skills Training 2 (AST 2)
+    issuer: Avalanche Canada
+    rung: 60
+    url: https://avalanche.ca/training
+    note: Placed beside AIARE 2. Proposal until a maintainer confirms.
+  - credential: Wilderness First Aid
+    issuer: NOLS and other providers
+    rung: 60
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: For multi-day trips away from help; the same card the Wilderness Skills gates ask for before adult-free overnight travel. Proposal until a maintainer confirms.
+  - credential: Wilderness First Responder
+    issuer: NOLS and other providers
+    rung: 70
+    url: https://www.nols.edu/courses/wilderness-first-responder-WFR/
+    note: Required by the AMGA and ACMG ski guide programs and by the rung 80 gate; placed at 70, where the learner starts leading peers. Proposal until a maintainer confirms.
+  - credential: Alpine Skills Course
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 70
+    url: https://www.amga.com/programs/mountain-guide-programs/alpine-skills-course
+    note: A course in glacier travel, crevasse rescue and moving on snow and rock; one of the routes into the AMGA ski program. Another recognised glacier travel and crevasse rescue course also fits this rung. Proposal until a maintainer confirms.
+  - credential: AIARE PRO 1
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 80
+    url: https://avtraining.org/aiare-pro-1/
+    note: The first professional course and a prerequisite of the AMGA Ski Guide Course; the Avalanche Professional rung of the Avalanche Safety ladder. Proposal until a maintainer confirms.
+  - credential: Avalanche Operations Level 1
+    issuer: Canadian Avalanche Association (CAA)
+    rung: 80
+    url: https://avalancheassociation.ca/itp/avalanche-operations-level-1/
+    note: Canada's entry professional course, required for the ACMG ski guide program. Proposal until a maintainer confirms.
+  - credential: AIARE PRO Rescue
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 80
+    url: https://avtraining.org/pro-rescue/
+    note: Organised rescue with a party, for people who work in avalanche terrain. Proposal until a maintainer confirms.
+  - credential: Avalanche Search and Rescue Level 1
+    issuer: Canadian Avalanche Association (CAA)
+    rung: 80
+    url: https://avalancheassociation.ca/itp/avalanche-search-and-rescue-level-1/
+    note: Placed beside AIARE PRO Rescue; also required for the ACMG ski guide program. Proposal until a maintainer confirms.
+  - credential: Ski Guide Course
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 80
+    url: https://amga.com/ski-guide
+    note: The entry course of the AMGA ski and splitboard discipline, in non-glaciated terrain, after Pro 1, Wilderness First Responder and years of personal touring. Proposal until a maintainer confirms.
+  - credential: Advanced Ski Guide Course and Assistant Exam
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 90
+    url: https://amga.com/ski-guide
+    note: The course that moves a trainee guide onto glaciers and steep technical ground with several guests at once; passing its assessment allows guiding on glaciers under a certified guide's supervision. Proposal until a maintainer confirms.
+  - credential: Apprentice Ski Guide
+    issuer: Association of Canadian Mountain Guides (ACMG)
+    rung: 90
+    url: https://acmg.ca/ski-guide-certificate/
+    note: After three training courses and a practical exam, one to three years of work under certified guides. Proposal until a maintainer confirms.
+  - credential: AIARE PRO 2
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 90
+    url: https://avtraining.org/aiare-pro-2/
+    note: Required before the AMGA Ski Guide Exam. Proposal until a maintainer confirms.
+  - credential: Avalanche Operations Level 2
+    issuer: Canadian Avalanche Association (CAA)
+    rung: 90
+    url: https://avalancheassociation.ca/itp/avalanche-operations-level-2/
+    note: Required before the ACMG Ski Guide exam. Proposal until a maintainer confirms.
+  - credential: Ski Guide certification
+    issuer: American Mountain Guides Association (AMGA)
+    rung: 100
+    url: https://amga.com/ski-guide
+    note: The AMGA's ski guide certification, assessed at the IFMGA's international standard on ski mountaineering routes. Proposal until a maintainer confirms.
+  - credential: Ski Guide
+    issuer: Association of Canadian Mountain Guides (ACMG)
+    rung: 100
+    url: https://acmg.ca/ski-guide-certificate/
+    note: The ACMG's full ski guide certificate, after the apprenticeship and a practical exam. Proposal until a maintainer confirms.
+sources:
+  - title: Ski and Splitboard Guide Program
+    publisher: American Mountain Guides Association
+    url: https://amga.com/ski-guide
+    used_for: defining rungs 80 to 100 (course order, prerequisites, movement and experience expectations, assistant exam scope and the ski guide exam); no wording reused
+  - title: AMGA Scope of Practice
+    publisher: American Mountain Guides Association
+    url: https://www.amga.com/resources/scope-of-practice
+    used_for: the rule that guides work only in terrain their training covers (rung 80 gate, rung 100)
+  - title: Ski Guide Certification
+    publisher: Association of Canadian Mountain Guides
+    url: https://acmg.ca/ski-guide-certificate/
+    used_for: the Canadian ski guide path (training courses, Apprentice Ski Guide, apprenticeship, certificate exam) at 80 to 100
+  - title: International Federation of Mountain Guides Associations
+    publisher: IFMGA
+    url: https://ifmga.net/
+    used_for: the international guide standard named at 100 and beyond 100
+  - title: AIARE recreational and professional courses
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/recprogram/
+    used_for: course order and placement from Avalanche Awareness (30) to PRO 2 (90); reused from the Avalanche Safety ladder
+  - title: Recreational and professional avalanche education
+    publisher: American Avalanche Association
+    url: https://www.americanavalancheassociation.org/professional-avalanche-education
+    used_for: the US professional levels at 80 and 90
+  - title: Avalanche Canada training and youth programs
+    publisher: Avalanche Canada
+    url: https://avalanche.ca/youth
+    used_for: rungs 0 to 30 (youth winter awareness) and AST 1 and AST 2 at 50 and 60
+  - title: Industry Training Program (Avalanche Operations Levels 1 and 2, AvSAR Level 1)
+    publisher: Canadian Avalanche Association
+    url: https://avalancheassociation.ca/itp/avalanche-operations-level-1/
+    used_for: the Canadian professional courses at 80 and 90 and the avalanche field observer role
+  - title: Know Before You Go
+    publisher: Know Before You Go
+    url: https://www.kbyg.org/
+    used_for: the free awareness program at rungs 10 to 30
+  - title: North American Public Avalanche Danger Scale
+    publisher: Avalanche.org
+    url: https://avalanche.org/avalanche-encyclopedia/human/resources/north-american-public-avalanche-danger-scale/
+    used_for: reading the forecast at rung 20
+  - title: Snow Sports merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    used_for: placing rung 30 (topics only; no requirement text reused)
+  - title: Resort uphill travel policies
+    publisher: Utah Avalanche Center
+    url: https://utahavalanchecenter.org/education/resort-uphill-travel-policies
+    used_for: the rung 20 uphill gate (designated routes, hours and grooming hazards); read from search results, as the site refuses scripts
+  - title: International Ski Mountaineering Federation
+    publisher: ISMF
+    url: https://ismf-ski.com/
+    used_for: ski mountaineering racing at rung 60 (Olympic programme in 2026, race formats)
+  - title: USA Skimo
+    publisher: USA Skimo
+    url: https://usaskimo.org/
+    used_for: the national governing body named in the rung 60 race gate
+  - title: Wilderness First Aid and Wilderness First Responder courses
+    publisher: NOLS
+    url: https://www.nols.edu/courses/wilderness-first-responder-WFR/
+    used_for: wilderness medical credentials at 60 and 70
+  - title: Alpine Skiing, Cross-country Skiing, Wilderness Skills and Outdoor Leadership and Guiding ladders (Safety Gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/skiing-field/
+    used_for: the safety wording reused word for word on rungs 30 to 100
+license: CC-BY-4.0

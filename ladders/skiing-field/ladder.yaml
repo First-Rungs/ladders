@@ -3,7 +3,7 @@ name: Alpine Skiing
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.5
 icon: skiing
 summary: >
   Alpine skiing from a first day on snow to a master skier and instructor:
@@ -55,7 +55,9 @@ scope: >
   with trained partners: technique and terrain, teaching, coaching, ski patrol
   knowledge, avalanche safety and mountain judgment. Rungs 0 to 40 are the
   Skiing skill ladder's ground; its rungs match rungs 10, 20, 30, 35 and 40
-  here, and finishing Skiing meets rung 40. Snowboarding has its own ladders.
+  here, and finishing Skiing meets rung 40. Snowboarding and Cross-country Skiing have
+  their own ladders, and ski touring and ski mountaineering as a field, up to
+  ski guide certification, belong to Backcountry Skiing and Ski Mountaineering.
   Avalanche courses and first aid are named as credentials; avalanche rescue
   and emergency care are never taught here, only in AIARE (or other courses
   the American Avalanche Association recognises), National Ski Patrol and
@@ -73,7 +75,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [skiing, first-aid]
-  feeds: [wilderness-skills, outdoor-leadership-and-guiding]
+  feeds: [wilderness-skills, backcountry-skiing, outdoor-leadership-and-guiding]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

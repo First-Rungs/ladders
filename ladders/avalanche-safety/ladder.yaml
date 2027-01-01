@@ -3,7 +3,7 @@ name: Avalanche Safety
 kind: reference
 size: skill
 status: draft
-version: 0.1.0
+version: 0.1.2
 icon: avalanche-safety
 summary: >
   Knowing, choosing and managing avalanche terrain, from a first awareness
@@ -27,8 +27,10 @@ scope: >
   Each provider sets its own prerequisites, course lengths and minimum ages;
   none is stated here as a rule. When the learner may travel in avalanche
   terrain is not decided on this ladder: the backcountry Safety Gate lives at
-  rung 60 of the Alpine Skiing and Snowboarding field ladders, beside the
-  avalanche line at Wilderness Skills rung 60. Ski and ride technique belongs
+  rung 60 of the Alpine Skiing and Snowboarding field ladders, rung 80 of
+  the Cross-country Skiing field ladder and rung 50 of the Backcountry Skiing
+  and Ski Mountaineering field ladder, beside the avalanche line at
+  Wilderness Skills rung 60. Ski and ride technique belongs
   to those field ladders; winter camping and open-country travel to Wilderness
   Skills; organised search and rescue to Search and Rescue; guiding clients
   for pay to Outdoor Leadership and Guiding. Past the top of this ladder (a
@@ -53,13 +55,17 @@ counts_toward:
     rung: 60
   - ladder: wilderness-skills
     rung: 60
+  - ladder: cross-country-skiing
+    rung: 80
+  - ladder: backcountry-skiing
+    rung: 50
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [skiing, snowboarding, map-and-compass]
-  feeds: [skiing-field, snowboarding-field, wilderness-skills, search-and-rescue, outdoor-leadership-and-guiding]
+  feeds: [skiing-field, snowboarding-field, cross-country-skiing, backcountry-skiing, wilderness-skills, search-and-rescue, outdoor-leadership-and-guiding]
 entry_prerequisites: []
 external_standard:
   - name: AIARE avalanche courses
