@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 (1 Jan 2027)
+
+- Scope note only: Backcountry Skiing and Ski Mountaineering now has its own field ladder; added to `feeds`. No can-do changed.
+
 ## 1.0.4 (31 Dec 2026)
 
 - Scope note only: Cross-country Skiing now has its own field ladder. No can-do changed.
