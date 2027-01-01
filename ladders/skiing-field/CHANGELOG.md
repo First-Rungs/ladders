@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (31 Dec 2026)
+
+- Scope note only: Cross-country Skiing now has its own field ladder. No can-do changed.
+
 ## 1.0.3 (28 Dec 2026)
 
 - Text fix: the note on CS2 no longer says it sits at the same rung as CS 2 on Snowboarding, which moved to 90 there. CS2 stays at 80 here. No can-do changed.
