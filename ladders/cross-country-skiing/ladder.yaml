@@ -1,0 +1,273 @@
+id: cross-country-skiing
+name: Cross-country Skiing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: cross-country-skiing
+summary: >
+  Cross-country (Nordic) skiing from a first glide on flat snow to a master
+  skier, coach and instructor: racing classic and skate at national
+  championships or in FIS races, teaching every level to the top instructor
+  standard or coaching racers as a certified competition coach, reading snow
+  and wax to choose race skis, and leading a club or school program safely
+  through a season on groomed trails and off them.
+why_it_matters: >
+  Cross-country skiing is a sport for life that keeps whole families fit and
+  outside through the winter, and it opens real first jobs teaching at Nordic
+  centers and coaching club and school teams. Reading snow, weather and
+  athletes, and judging training advice from software against the person in
+  front of you, stays human work.
+who_masters:
+  summary: >
+    People who master cross-country skiing tend to keep training through long,
+    cold and dark seasons, stay calm when a race or a tour goes wrong, and do
+    what they promised their partners and teammates. They share the trail, the
+    wax room and the work of a team, and many go on to teach and coach others.
+    Days are spent outdoors in all weather, and the work rewards close ties
+    with athletes, students and colleagues. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps trying a new move after several falls, and at rung 60 follows a yearly training plan through the off-season of running and roller skiing.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 40 the learner keeps racing to the finish after a fall or a bad start, and at rung 70 turns a tour back when the weather or a tired member of the party calls for it.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner comes back from a solo loop at the time they agreed, and at rung 60 keeps an honest training log, the bad days included.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 20 the learner waits at junctions for the slowest skier in the group, and at rung 70 works on a club wax crew that gets every racer's skis ready for the start.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner teaches a beginner's first lesson, and at rung 90 leads clinics for newer instructors and coaches.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-9092.00, 27-2022.00, 27-2021.00, 39-9031.00, 39-7012.00, 29-9091.00]
+workforce_entry:
+  rung: 50
+  roles: ["cross-country ski instructor", "assistant Nordic ski coach"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner starts to teach, taking beginners through a first lesson inside a ski school or club to the entry standard for certified instructors (PSIA-AASI Cross Country Level 1, CANSI Level I, NCCP Community Coaching), which is the work of a new Nordic center instructor or an assistant club coach. Teaching intermediate skiers to the second level and working on a race-day wax crew is rung 70."
+scope: >
+  Cross-country (Nordic) skiing in both techniques, classic and skate, on
+  groomed trails and, from rung 50, on ungroomed snow: technique and its
+  analysis; ski and wax preparation; training design and periodization from
+  the long-term athlete development stages to a yearly plan; racing formats,
+  rules and tactics under FIS rules; teaching and coaching; day touring off
+  groomed trails; and cold-weather safety. Para cross-country skiing (sit-skis
+  and guided skiing) climbs the same rungs with adapted equipment and the
+  program's own classification. Rungs 0 to 30 follow youth programs such as
+  Nordiq Canada's Bunny Rabbit, Jackrabbit and Track Attack, the Bill Koch
+  Youth Ski League and school ski programs; the Snow Sports merit badge's
+  Cross-Country (Nordic) Skiing option sits at 30.
+  Neighbouring ladders: Alpine Skiing owns downhill skiing at ski areas and
+  Snowboarding its own sport; the catalogued Backcountry Skiing and Ski
+  Mountaineering ladder owns ski touring and ski mountaineering in the
+  mountains as a field, and this ladder meets it only at day touring and, at
+  rung 80, a first tour in avalanche terrain with trained partners; Avalanche
+  Safety holds the avalanche courses, which are never taught here; Wilderness
+  Skills owns winter camping and overnight trips; Coaching owns coaching as a
+  profession across sports, and this ladder keeps the sport-specific coaching
+  levels; Running and Track and Field and Fitness and Strength own general
+  endurance and strength training; biathlon's shooting belongs to the
+  catalogued Shooting Sports and Archery ladder, and only its skiing is
+  covered here; ski patrol work belongs to the catalogued Ski Patrol and
+  Mountain Rescue ladder. Telemark turns appear only as a way down on a tour.
+  Automation check: training apps and AI tools now write training plans,
+  suggest intensities and read heart rate and power data, and some wax makers
+  publish wax recommendations by app. No can-do from rung 60 up asks only for
+  that work: rung 60 tests skis and waxes on snow, rung 90 judges training
+  software and AI advice against the athlete's tests and log, and rung 100
+  predicts and tests race skis on the course and revises a development plan
+  from results.
+  Safety: new Safety Gates at rung 30 (groomed trails without an adult
+  beside the learner, following the approved Running and Track and Field
+  rung 25 pattern), rung 40 (hot waxing), rung 50 (tours off groomed trails
+  with a qualified adult), rung 60 (roller skiing) and rung 70 (day tours off
+  groomed trails without an adult, using the approved Map and Compass rung 5
+  and Wilderness Skills rung 60 conditions), all put to Jordan in
+  ops/FOR-JORDAN.md. Reused word for word: the Alpine Skiing field rung 50 and
+  rung 70 teaching gates (rungs 50 and 70) and the Alpine Skiing field rung 60
+  avalanche terrain gate (rung 80). Coaching other people's children at rung 80
+  builds on the Alpine Skiing field rung 70 and Coaching rung 50 gates.
+  Placement: the Snow Sports merit badge's Cross-Country (Nordic) Skiing
+  option at 30; PSIA-AASI Cross Country Level 1, CANSI XC Instructor Level I
+  and NCCP Community Coaching at 50, the first job; PSIA-AASI Level 2, CANSI
+  Level II, NCCP Competition Coaching Introduction (Learning to Train), U.S.
+  Ski & Snowboard Cross Country Level 100 and Wilderness First Aid at 70; NCCP
+  Competition Coaching Introduction Advanced (Training to Train), U.S. Ski &
+  Snowboard Level 200, AIARE 1 and Avalanche Rescue at 80; the PSIA-AASI
+  Level 3 skiing and technical assessments, CANSI Level III and NCCP
+  Competition Coaching Development (Learning to Compete) at 90; PSIA-AASI
+  Cross Country Level 3 and CANSI Level IV at 100.
+  Beyond 100 (a note, not a rung): national team and World Cup racing;
+  PSIA-AASI cross country trainer and examiner roles and CANSI course
+  conductor; NCCP Competition Coaching Development Advanced Gradation and
+  high-performance coaching; national team wax technician; running a Nordic
+  center, a national training center or a national governing body's
+  development program.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, map-and-compass]
+  feeds: [coaching, wilderness-skills, backcountry-skiing, outdoor-leadership-and-guiding]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Snow Sports merit badge (Cross-Country (Nordic) Skiing option)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    note: About this rung for choosing and caring for gear, trail rules, the principles of touring wax, a day pack, map and compass, speed control on a packed slope, weight transfer and glide, a tour in varied snow and ways up and down steep hills. Cited only, never copied; scouting.org refuses some automated requests, so the requirements were read from an unofficial archive. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Cross Country Level 1 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 50
+    url: https://thesnowpros.org/wp-content/uploads/2026/06/PSIA_XC_Cert_Standards_updated06092026.pdf
+    note: About this rung; PSIA-AASI's entry certificate, for teaching first-timers and new skiers on the easiest trails. The same rung as Alpine Level 1 on the Alpine Skiing field ladder. Proposal until a maintainer confirms.
+  - credential: XC Instructor Level I
+    issuer: Canadian Association of Nordic Ski Instructors (CANSI)
+    rung: 50
+    url: https://cansi.ca/
+    note: About this rung; CANSI's entry instructor course, which also opens CANSI membership and its higher levels. Course details are on pages that did not load for scripts; level names checked on the home page. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCP Community Coaching (cross-country)
+    issuer: Nordiq Canada and the Coaching Association of Canada
+    rung: 50
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/coaches/coaching-development/
+    note: About this rung; a workshop on snow and in class that trains coaches to lead a skill program for young skiers in the FUNdamentals stage (Jackrabbits), teach basic classic and skate and prepare their skis. Proposal until a maintainer confirms.
+  - credential: Cross Country Level 2 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 70
+    url: https://thesnowpros.org/wp-content/uploads/2026/06/PSIA_XC_Cert_Standards_updated06092026.pdf
+    note: About this rung; the middle certificate, adding intermediate skiers on moderate trails. The same rung as Alpine Level 2 on the Alpine Skiing field ladder. Proposal until a maintainer confirms.
+  - credential: XC Instructor Level II
+    issuer: Canadian Association of Nordic Ski Instructors (CANSI)
+    rung: 70
+    url: https://cansi.ca/
+    note: About this rung, placed beside PSIA-AASI Level 2. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCP Competition Coaching Introduction (Learning to Train)
+    issuer: Nordiq Canada and the Coaching Association of Canada
+    rung: 70
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/coaches/coaching-development/
+    note: About this rung; dryland and on-snow workshops, practical coaching hours, a camp and a team at a regional race, then evaluation of a practice plan, a seasonal plan and an on-snow session. Proposal until a maintainer confirms.
+  - credential: Cross Country Level 100 coach certification
+    issuer: U.S. Ski & Snowboard
+    rung: 70
+    url: https://nensa.net/usss-coach-certification
+    note: About this rung; the national baseline curriculum for club, school and college coaches, with an online course and an in-person assessment. Read on the New England Nordic Ski Association's page, since the issuer's site refuses automated reads. Proposal until the issuer or a maintainer confirms.
+  - credential: Wilderness First Aid
+    issuer: NOLS and other providers
+    rung: 70
+    url: https://www.nols.edu/courses/wilderness-first-aid-WFA/
+    note: Required by the rung 70 Safety Gate before touring off groomed trails without an adult, as the approved Wilderness Skills rung 60 gate requires it before adult-free overnight trips. Proposal until a maintainer confirms.
+  - credential: NCCP Competition Coaching Introduction Advanced (Training to Train)
+    issuer: Nordiq Canada and the Coaching Association of Canada
+    rung: 80
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/coaches/coaching-development/
+    note: About this rung; energy systems, training intensities, monitoring and recovery, roller skiing, competition plans and ski testing, with evaluation of a yearly training plan. Offered as a pilot course when read. Proposal until a maintainer confirms.
+  - credential: Cross Country Level 200 coach certification
+    issuer: U.S. Ski & Snowboard
+    rung: 80
+    url: https://nensa.net/usss-coach-certification
+    note: About this rung; builds on Level 100 for experienced coaches, adding performance-oriented physical training, with a longer assessment in the classroom, on dryland and on skis. Proposal until the issuer or a maintainer confirms.
+  - credential: AIARE 1
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 80
+    url: https://avtraining.org/aiare-level-1/
+    note: About this rung; part of the rung 80 Safety Gate, the same gate as Alpine Skiing field rung 60. Proposal until a maintainer confirms.
+  - credential: Avalanche Rescue
+    issuer: American Institute for Avalanche Research and Education (AIARE)
+    rung: 80
+    url: https://avtraining.org/aiare-avalanche-rescue/
+    note: About this rung; part of the rung 80 Safety Gate. Proposal until a maintainer confirms.
+  - credential: Cross Country Level 3 skiing and technical assessments
+    issuer: PSIA-AASI
+    rung: 90
+    url: https://thesnowpros.org/wp-content/uploads/2026/06/PSIA_XC_Cert_Standards_updated06092026.pdf
+    note: About this rung, as Alpine Skiing splits Level 3 across 90 and 100. The skiing and technical understanding parts sit here; the full certificate, with the teaching assessment, at 100. Proposal until a maintainer confirms.
+  - credential: XC Instructor Level III
+    issuer: Canadian Association of Nordic Ski Instructors (CANSI)
+    rung: 90
+    url: https://cansi.ca/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCP Competition Coaching Development (Learning to Compete)
+    issuer: Nordiq Canada and the Coaching Association of Canada
+    rung: 90
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/coaches/coaching-development/
+    note: About this rung; for coaches of athletes in the Learning to Compete stage, with multi-sport modules, several days of dryland and on-snow workshops, coaching experience and evaluation. Also one option for the coaching can-do at 100. Proposal until a maintainer confirms.
+  - credential: Cross Country Level 3 Certified Instructor
+    issuer: PSIA-AASI
+    rung: 100
+    url: https://thesnowpros.org/wp-content/uploads/2026/06/PSIA_XC_Cert_Standards_updated06092026.pdf
+    note: About this rung; the top certificate, for teaching skiers of every level across most terrain, in classic and skate. Proposal until a maintainer confirms.
+  - credential: XC Instructor Level IV
+    issuer: Canadian Association of Nordic Ski Instructors (CANSI)
+    rung: 100
+    url: https://cansi.ca/
+    note: CANSI's top instructor level, placed beside PSIA-AASI Level 3. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: PSIA Cross Country Certification Standards, Level 1, Level 2, Level 3 (updated September 2026)
+    publisher: Professional Ski Instructors of America and American Association of Snowboard Instructors
+    url: https://thesnowpros.org/wp-content/uploads/2026/06/PSIA_XC_Cert_Standards_updated06092026.pdf
+    used_for: defining rungs 50, 70, 90 and 100 (terrain and guest level for each level, classic and skate, movement analysis, wax and equipment choices at Level 3); no wording reused
+  - title: Canadian Association of Nordic Ski Instructors (home page and course menu)
+    publisher: CANSI
+    url: https://cansi.ca/
+    used_for: the four cross-country instructor levels, placed at 50, 70, 90 and 100
+  - title: Coach Development (NCCP contexts for cross-country skiing)
+    publisher: Nordiq Canada
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/coaches/coaching-development/
+    used_for: coaching can-dos and credentials at 50, 70, 80 and 90 (Community Coaching to Competition Coaching Development)
+  - title: Long-term Athlete Development (LTAD)
+    publisher: Nordiq Canada
+    url: https://nordiqcanada.ca/athlete-hub/long-term-athlete-development/
+    used_for: the order of training from rung 10 to 100 and the development plan at 100; stages named, never tied to ages on a rung
+  - title: Youth programs (Bunny Rabbit, Jackrabbit, Track Attack)
+    publisher: Nordiq Canada
+    url: https://nordiqcanada.ca/athlete-hub/youth-programs/
+    used_for: rungs 0 to 30
+  - title: Wax Tech 101
+    publisher: Nordiq Canada
+    url: https://nordiqcanada.ca/coaches-and-wax-techs/wax-techs/wax-tech-101/
+    used_for: the topics of ski preparation at 40, 60, 70, 90 and 100
+  - title: Bill Koch Youth Ski League and Nordic Rocks
+    publisher: New England Nordic Ski Association
+    url: https://nensa.net/nensa-and-the-nebkl/
+    used_for: rungs 10 to 30 (youth clubs and school programs)
+  - title: U.S. Ski & Snowboard coach certification (Level 100 and Level 200)
+    publisher: New England Nordic Ski Association
+    url: https://nensa.net/usss-coach-certification
+    used_for: placing the U.S. Ski & Snowboard cross country coach levels at 70 and 80; the issuer's own site refused automated reads
+  - title: Snow Sports merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/snow-sports/
+    used_for: placing rung 30 (topics of the Cross-Country (Nordic) Skiing option only; no requirement text reused)
+  - title: FIS widens scope of fluor testing after successful first season
+    publisher: International Ski and Snowboard Federation (FIS)
+    url: https://fis-ski.com/inside-fis/news/2024-25/fis-widens-scope-of-fluor-testing-after-successful-first-season
+    used_for: the fluorinated wax rule in the rung 40 Safety Gate and the clean-sport can-dos
+  - title: Cross-country documents (competition rules)
+    publisher: International Ski and Snowboard Federation (FIS)
+    url: https://www.fis-ski.com/cross-country/documents
+    used_for: race formats and rules at 80 and 100
+  - title: AIARE 1 and Avalanche Rescue course pages
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/aiare-level-1/
+    used_for: the rung 80 Safety Gate and credentials
+  - title: Cold weather safety and wind chill chart
+    publisher: U.S. National Weather Service
+    url: https://www.weather.gov/safety/cold
+    used_for: cold-weather safety on rungs 0 to 30 and 70
+  - title: Alpine Skiing, Running and Track and Field, Map and Compass, Wilderness Skills and Coaching ladders (Safety Gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/skiing-field/
+    used_for: the safety wording reused or followed on rungs 30 to 80
+license: CC-BY-4.0
